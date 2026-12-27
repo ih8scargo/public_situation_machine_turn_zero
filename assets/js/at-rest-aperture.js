@@ -5958,6 +5958,10 @@ export const AtRestAperture = {
   mounted() {
     this.appliance = new Aperture(this.el.closest("#at-rest"), this)
     this.handleEvent("at-rest:context", packet => this.appliance.receiveContext(packet))
+    this.handleEvent("at-rest:harbor-authority-changed", () => {
+      this.encompassing?.withdrawDoorReceived()
+      this.appliance.docenting?.furnishing?.exchange.withdrawIncoming()
+    })
     this.appliance.syncContext()
     const course = this.appliance.root.querySelector("[data-ninth-course]")
     if (course) {

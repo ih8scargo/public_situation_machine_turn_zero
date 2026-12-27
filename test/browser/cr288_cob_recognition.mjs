@@ -1129,18 +1129,27 @@ async function checkHailing(pair) {
     assert.doesNotMatch(teacherPacket,/Requested comparison|Declined comparison|mark_identity|resumed_at|courses/)
     assert.equal(await pupil.part("ex-lesson-furnish").isDisabled(),true)
   }
-  assert.equal((await teacher.send({action:"withdraw", outgoing:pair.outgoing})).withdrawn, true)
   if (authoredCards) {
     await pupil.press(card("open"))
-    assert.equal((await readReceivedCard(5,false)).door_received,null)
+    const openCard = await readReceivedCard(5,true)
+    assert.equal(openCard.door_received.original.datum,pair.original.datum)
+  }
+  assert.equal((await teacher.send({action:"withdraw", outgoing:pair.outgoing})).withdrawn, true)
+  if (authoredCards) {
+    // Leave Card FIVE open. Its source must clear without navigating or pulling a fresh card.
     await card("door-received").waitFor({state:"hidden"})
+    assert.equal(await card("door-received-frame").textContent(),"")
+    assert.equal(await card("card").inputValue(),"5")
+    assert.equal((await readReceivedCard(5,false)).door_received,null)
     await pupil.press(card("return"))
   }
   assert.ok((await five("read-five",other,restored.center_clip)).refusal)
   assert.ok((await stage(other)).refusal)
   if (lessons) {
-    await pupil.press(pupil.part("ex-lesson-read"))
-    await pupil.part("ex-lesson-status").getByText(/Recover this owner's current grant/).waitFor()
+    if (await pupil.part("ex-lesson-read").isVisible()) {
+      await pupil.press(pupil.part("ex-lesson-read"))
+      await pupil.part("ex-lesson-status").getByText(/Recover this owner's current grant/).waitFor()
+    }
     await pupil.part("ex-lesson-private").waitFor({state:"hidden"})
   }
   if (fiveStations) {

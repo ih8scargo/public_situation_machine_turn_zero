@@ -14,7 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CR292BindingsTest do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+    only: [dot: 2, norm: 1, scale: 2, sub: 2]
 
   test "the filed inclined Square and the ordered SIXTH and SEVENTH return in both charts" do
     crossing = Enum.find(AtRestScene.read().things, &(&1.id == "projectioning-crossing"))

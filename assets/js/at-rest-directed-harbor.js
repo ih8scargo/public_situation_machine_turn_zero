@@ -281,6 +281,12 @@ export class DirectedHarbor {
     }
   }
 
+  withdrawIncoming() {
+    if (!this.stagedCenter) return
+    this.clear()
+    this.part("status").textContent = "The incoming authority is no longer current. Your own Regard remains available."
+  }
+
   clear(reset=false,forget=reset) {
     this.clearLesson()
     this.part("lesson-returned").textContent = ""

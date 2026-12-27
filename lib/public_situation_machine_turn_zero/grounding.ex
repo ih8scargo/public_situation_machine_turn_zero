@@ -1479,7 +1479,15 @@ defmodule PublicSituationMachineTurnZero.Grounding do
         end
       end
     end)
+    |> notify_harbor_withdrawal(recipient)
   end
+
+  defp notify_harbor_withdrawal({:ok, %{withdrawn: true}} = result, recipient) do
+    Phoenix.PubSub.broadcast(PubSub, topic(recipient), :harbor_authority_changed)
+    result
+  end
+
+  defp notify_harbor_withdrawal(result, _recipient), do: result
 
   defp harbor_local_four(stage, interim, {:ok, _, _, frame, saved, cards} = local, recipient) do
     with true <- FurnishingSurface.read(cards)["square"] == 3,

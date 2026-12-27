@@ -3006,6 +3006,26 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_info(:harbor_authority_changed, socket) do
+    case socket.assigns[:harbor_center] do
+      {{owner, holding, _, _, _, revision}, packet, _, _} ->
+        case Grounding.harbor_center_read(owner, holding, Enum.take(revision, 3), packet) do
+          {:ok, _} ->
+            {:noreply, socket}
+
+          _ ->
+            {:noreply,
+             socket
+             |> assign(:harbor_center, nil)
+             |> assign(:harbor_regard, nil)
+             |> push_event("at-rest:harbor-authority-changed", %{})}
+        end
+
+      _ ->
+        {:noreply, socket}
+    end
+  end
+
   def handle_info(change, socket) when change in [:grounding_changed, :card_motor_changed] do
     refresh_after_notification(socket)
   end

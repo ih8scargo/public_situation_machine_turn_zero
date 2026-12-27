@@ -832,6 +832,19 @@ export class EncompassingCards {
     }))
   }
 
+  withdrawDoorReceived() {
+    if (!this.entry || ![2, 5].includes(this.state.ordinal)) return
+    if (!this.reading) {
+      this.elect()
+      return
+    }
+
+    ++this.token
+    this.reading = {...this.reading, door_received: null}
+    this.root.dataset.reading = JSON.stringify(this.reading)
+    this.showDoorReceived(null)
+  }
+
   showDoorReceived(received) {
     this.item("door-received").hidden = !received
     const status = this.item("door-received-status")
@@ -841,7 +854,7 @@ export class EncompassingCards {
     const account = !received ? "" : !original ?
       "The receiving FIVE still needs the authorized original mark and placement datum." :
       `The receiving FIVE verified mark ${original.mark.address}. ` + (received.seat_matches ?
-        "Your prepared Cross is held. I cannot yet verify the authored point for this Door. The signed receiving transform is still needed." :
+        "The authored point reads in the ordered Door frame. A same-occurrence receiving mate is still needed." :
         "Recover the current Door ONE Cross at this receiving Seat to compare it.")
     if (status.textContent !== account) status.textContent = account
     frame.textContent = original ?
@@ -850,8 +863,8 @@ export class EncompassingCards {
       `datum ${original.datum} · native original (${original.inverse.join(", ")}) · ` +
       `Return to the authorized ${received.source_chart} reading (${original.returned_point.join(", ")}) · ` +
       `residual ${original.residual.toExponential(3)} EX-TENT.` +
-      (placement ? ` The signed placement from this authorized section and datum into ${placement.receiver.door} ` +
-        `(${placement.receiver.pocket}, ${placement.receiver.face}) and its inverse are missing.` : "") : ""
+      (placement ? ` ${placement.receiver.door} UV ${point(placement.forward.uv)} · signed gap ${extent(placement.forward.signed_gap)} EX-TENT · ` +
+        `${placement.finite.replaceAll("_", " ")} · reciprocal residual ${placement.inverse.residual.toExponential(3)} · mounted transform held.` : "") : ""
   }
 
   showHeadTail(course) {
