@@ -1646,3 +1646,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-291 From .39 Back to .38 · Worked Return](gobbs-groundward-standing/cr291-back-to-closure/interim.md) · Reversible CAP sections, the available hundredth, the NINTH Square and the held signed receiver.
 
 [Gobbs CR-292 · Receiving Return](gobbs-groundward-standing/cr292-one-line/receiving.md) · ONE E-MERGING-MENTING Line and the entering CR-291 seal.
+
+[Gobbs CR-292 ONE E-MERGING-MENTING Line · Worked Return](gobbs-groundward-standing/cr292-one-line/interim.md) · Original authored address, placed coil and Letter cage, NINTH control and exact receiving refusal.

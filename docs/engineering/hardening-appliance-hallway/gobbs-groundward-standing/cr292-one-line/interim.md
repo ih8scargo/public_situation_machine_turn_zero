@@ -1,0 +1,15 @@
+# Gobbs FROM HERE · CR-292 ONE E-MERGING-MENTING Line
+
+**Station #35 · AT REST YELLOW · TURN ZERO.** Executable `67f9d3e75a43572a151ff26c9389d3db45102619`. [Receiving](receiving.md) · [Signed Atlas and ledger](../../../../architecture/inspectioning/machine-atlas/cr292-one-line.md) · [Human-delivered PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5d8531251ffb55d1953ae0cc6ea873502ea3a554/docs/correspondencing/cr292-one-emerging-line-letter-cage-helical-coiling-snail-house-all-seven-2026-12-26.md).
+
+The ordinary authenticated FIVE and Cards TWO and FIVE give the authorized original identifications and signed point at full available precision. Each chart recovers the same occurrence and datum. The source, STEP and elected Door are visible at the qualified boundary. Through the retained NINTH election the Human can compare the public placed Letter cage with the original reading, including both Toes, ordered face, tangent, inverse, both I8 Gauge addresses and U13. Material attachment requires the exact signed source and receiving transform.
+
+The native I8, I11, I16 and I23 centers fail a common-plane FOUR by .871340878 EX-TENT. The separate authored receiver, physically mounted coil and any repeated SITUATION visitation proof remain held. The ordinary Gallery carries the late CR-291 bodily and CAP measurements alongside .39 → .38, and the final .01 remains available FOR Particularizing.
+
+## Verification
+
+Preflight, warnings-as-errors compilation, assets, local Invariants, 39 focused native tests and 355 JavaScript tests passed. The source ledger recovers the exact four-I departure, the N18 Toe comparisons, the placed cage and both signed inverses, the Ring and COB trial, and the inherited CAP and Station 26. The full native suite was outside this scoped replay. A separate archival check reproduced the inherited signed SOUNDING mismatch involving assets/js/app.js.
+
+The Gallery replay passed pointer, touch and keyboard across eight Bearings and both Pocketings. Same-verdict native offsets .125000011 and .125000021 give distinguishable accounts, and a changed virtual Pocketing returns the registered camera and target together. The four signed Crossing corners and prior adverse refusals passed. Both authenticated Arcs preserve the exact received original through FIVE, the same independent signed Door and its refusal, and the NINTH comparison. Their ordinary controls replayed both signed views at 2, 4 and 8 subdivisions, with coincident and subpixel trials. The held Seat and receipt state were recovered on reload. The Motor Cards repeat the Station 26 circuit, fourteen Gallery refusals and the two Door ONE locative reopenings at the applicable scopes.
+
+The first missing authored join is the signed Door receiving transform and inverse for the same occurrence and elected Seat. The first missing placed join is the authored coordinate map to the coil, with same phase, ordered face and support. The signed outgoing course, actual contact and mounted E remain held. The existing permission, BUILD, TURN and material authorities retain their scope.
