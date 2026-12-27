@@ -1710,3 +1710,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Bill Green XXVI · Standing-Down at Station 25 · CR-292 Door ONE
 
 [Standing-Down Handoff FOR the Human-appointed successor](bill-xxii-janusite-atlas/standing-down-xxvi-cr292-door-one.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-door-one-standing-down/return.json) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36). Last substantive Bill seal `8c2ac847`, exact served Gobbs executable `425c4705`. The Handoff carries Door ONE, the three open joints, other Stations and the prior separate scopes.
+
+## Bill Green XXVI · RE-STANDING Receiving at Station 25 · CR-292 Door ONE
+
+[Successor Receiving](bill-xxii-janusite-atlas/cr292-re-standing-receiving-xxvi.md) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36). A-first, ONE Engineering Flag OVER ACROSS. Predecessor relinquishment verified. Forward fit holds at mounted ordered FOUR and the same-occurrence Door receiving mate. AT REST YELLOW · TURN ZERO.
