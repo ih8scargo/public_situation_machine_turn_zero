@@ -1,0 +1,261 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SIX retained · Station 26</title>
+<style>
+*{box-sizing:border-box}body{max-width:1560px;margin:auto;background:#f7f5eb;color:#163744;font:16px/1.4 system-ui;padding:18px 3vw}header,nav,.flex{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:2px solid;margin-bottom:16px;padding-bottom:14px}h1,h2{font:normal 42px/1.1 Georgia,serif;margin:6px 0}h2{font-size:30px}small,th,label{font:bold 12px/1.4 system-ui;letter-spacing:1px;text-transform:uppercase;color:#046863}mark{padding:4px 9px;background:#f8c35b;color:#123744;font-weight:bold}nav{margin:12px 0}button,select,input{min-height:43px;border:1px solid #95a6a2;padding:8px 12px;border-radius:4px;background:#fffef8;color:#173c45;cursor:pointer;font:bold 15px system-ui}button[aria-pressed=true],#go{background:#193f49;color:white}select{display:block}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #c44422;outline-offset:3px}#status{background:#d9ebe3;border-left:5px solid #03655c;padding:10px 14px;font-weight:600;margin:14px 0}.panels,.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}.facts{grid-template-columns:repeat(4,minmax(0,1fr))}article,.facts>div{background:#fffef9;border:1px solid #b8cbc5;padding:14px;border-radius:6px}svg{width:100%;display:block}svg text{font:600 15px system-ui;paint-order:stroke;stroke:#fffef9;stroke-width:4;stroke-linejoin:round}p{margin:6px 0}article p,footer,details,.facts p{font-size:14px}strong{display:block;font:bold 21px/1.3 monospace;margin:6px 0;overflow-wrap:anywhere}table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}.scroll{overflow:auto}td,th{padding:6px 9px;border-bottom:1px solid #b9cac5}tr.on{background:#f7e5b4}summary{cursor:pointer;padding:9px 0;font-weight:650}pre{white-space:pre-wrap;overflow-wrap:anywhere}footer{margin-top:10px;border-top:1px solid;padding:9px 0}#custom{width:180px}#carry{overflow-wrap:anywhere} [hidden]{display:none!important}
+@media screen and (max-width:850px){.panels{grid-template-columns:1fr}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}body{padding:12px}h1{font-size:33px}article{padding:7px}}
+@media screen and (max-width:500px){.facts{grid-template-columns:1fr}}
+@page{size:A3 landscape;margin:11mm}
+@media print{nav,.flex,details{display:none!important}body{padding:0;zoom:.91;print-color-adjust:exact}article p,.facts p,footer{font-size:16px}svg{max-height:430px}.panels{grid-template-columns:repeat(2,minmax(0,1fr))}.facts{grid-template-columns:repeat(4,minmax(0,1fr))}th,td{padding:4px 7px}header{margin-bottom:8px}h1{font-size:39px}}
+</style>
+<header><div><small>CR-292   /   Projectioning-er MOBS   /   Station 26</small><h1>SIX retained · SEVENTH toward EIGHT</h1></div><div><mark>AT REST YELLOW · TURN ZERO</mark><p>67f9d3e7   /   9910ffce   ·   EX-TENTS</p></div></header>
+<nav id="views" aria-label="Change only the Regard"></nav>
+<div class="flex"><label>Chart<select id="chart"><option>A</option><option>B</option></select></label><label>Pivot magnitude<select id="angle"></select></label><button id="go">Raise 45°</button><button id="reverse">Reverse 45°</button><button id="cancel">Cancel pivot</button><button id="keep">Keep view</button><button id="back">Back to kept view</button><label id="pick">Station<select id="station"></select></label></div>
+<div id="status" role="status" aria-atomic="true"></div><main id="main"></main>
+<div class="flex" id="reflect"><label>Trial offset r <input id="custom" value="0.005" inputmode="decimal"></label><output id="mirror" aria-live="polite"></output></div>
+<footer id="carry"></footer><details><summary>Full available precision · current addresses, retained original and residuals</summary><pre id="raw"></pre></details>
+<details><summary>Reading this documentary PRETEND</summary>
+<p>Choose a Regard above. Raise twice from 0°, then reverse twice. Intermediate measured angles are available in the selector. Cancel returns to the filed ring. Keep view and Back preserve the displayed pose, station, chart and previous control in this tab. No live election or material receipt takes place.</p>
+<p>The dark teal pipe is fixed. Orange shows the separate trial. Native A right, up and depth become B +X, −Z and +Y. Changing Chart changes the coordinate reading. Screen up is labelled in each section. H is the actual station 24. Every trial uses the retained source once. The transverse end looks along X.</p>
+<p>All coordinates are in EX-TENTS. Numerical comparisons use binary64 with tolerance 10⁻⁹. Decimal expressions for the scissors and root use 64 significant digits. The raw ledger keeps full available readings. Sighting and direction arrows are guides. The measured geometry grants no installed hinge or receiver.</p></details>
+<script>
+const D=/*DATA*/, $=id=>document.getElementById(id)
+const ink='#163744',teal='#006963',rust='#b9431e',blue='#344e91',grey='#637879',gold='#edb542',paper='#fffef9',pale='#cee1d9'
+const seq=n=>Array.from({length:n},(_,i)=>i),add=(a,b)=>a.map((x,i)=>x+b[i]),sub=(a,b)=>a.map((x,i)=>x-b[i]),mul=(a,k)=>a.map(x=>x*k),unit=a=>mul(a,1/Math.hypot(...a)),at=(a,v,k)=>add(a,mul(v,k)),fmt=(v,d=6)=>Number(v).toFixed(d).replace(/^-/,'−')
+const B=([x,y,z])=>[x+3,z+5.02,.4-y],coord=(p,n=6)=>(v.chart?B(p):p).map(x=>fmt(x,n)).join(', '),V=([x,y,z])=>v.chart?[x,z,-y]:[x,y,z]
+let f,svg,html,msg,proof,v={page:0,chart:0,idx:0,station:6,trial:'0.005'},saved={...v},prev='angle',last='angle'
+const axis=(a,b)=>v.chart?b:a,rad=t=>t*Math.PI/180,chart=()=>v.chart?'B':'A'
+function spin(p,t=f.angle){let [x,y,z]=sub(p,D.H),s=Math.sin(rad(t)),c=t===90?0:Math.cos(rad(t));return add(D.H,[x,c*y+s*z,c*z-s*y])}
+function line(p,q,c=ink,w=2,d=''){svg+='<line x1="'+p[0]+'" y1="'+p[1]+'" x2="'+q[0]+'" y2="'+q[1]+'" stroke="'+c+'" stroke-width="'+w+'" stroke-dasharray="'+d+'"/>'}
+function path(t,c=ink,w=2,fill='none',dash=''){svg+='<polyline points="'+t.join(' ')+'" fill="'+fill+'" stroke="'+c+'" stroke-width="'+w+'" stroke-linejoin="round" stroke-dasharray="'+dash+'"/>'}
+function dot(p,c=ink,r=4.6){svg+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+r+'" fill="'+c+'" stroke="'+paper+'" stroke-width="1.5"/>'}
+function txt(p,t,c=ink,anchor='middle',size=15){svg+='<text x="'+p[0]+'" y="'+p[1]+'" text-anchor="'+anchor+'" style="font-size:'+size+'px" fill="'+c+'">'+t+'</text>'}
+function call(p,q,t,c=ink,anc='start'){line(p,q,c,1.4);dot(p,c,4);txt(add(q,[anc=='start'?5:-5,5]),t,c,anc)}
+function arrow(a,b,c,w=2.8){let u=unit(sub(b,a)),q=at(b,u,-12),n=[-u[1],u[0]];line(a,b,c,w);path([at(q,n,4),b,at(q,n,-4)],c,1,c)}
+function panel(title,cap){html+='<article><small>'+title+'</small><svg role="img" aria-label="'+title+'" viewBox="0 0 630 380">'+svg+'</svg><p>'+cap+'</p></article>';svg=''}
+function facts(rows){html+='</div><div class="facts">'+rows.map(([a,b,c])=>'<div><small>'+a+'</small><strong>'+b+'</strong><p>'+c+'</p></div>').join('')+'</div>'}
+function table(head,rows,k=-1){html+='<div class="scroll"><table><thead><tr>'+head.map(a=>'<th>'+a+'</th>').join('')+'</tr></thead><tbody>'+rows.map((a,i)=>'<tr class="'+(k===i?'on':'')+'">'+a.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
+function hull(ps){let t=ps.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]);function side(a){let h=[];for(let p of a){while(h.length>=2){let q=h[h.length-2],r=h[h.length-1];if((r[0]-q[0])*(p[1]-q[1])>(r[1]-q[1])*(p[0]-q[0]))break;h.pop()}h.push(p)}return h.slice(0,-1)}return side(t).concat(side(t.reverse()))}
+function stock(map){
+ for(let [start,end,trial,c,fill] of [[0,96,false,teal,'#d1e8df'],[32,64,true,rust,'#f6d4ad']]){
+   for(let i=start;i<end;i+=8){
+    let a=D.cells.slice(i,i+8).flat().map(p=>map(trial?spin(p):p)),h=hull(a)
+    path([...h,h[0]],c,1,fill)
+   }
+   path((trial?f.r:D.R).map(map),c,2.6)
+ }
+ D.R.forEach((p,i)=>dot(map(p),teal,i%4==0?5:3))
+ f.r.forEach(p=>dot(map(p),rust,3.7))
+}
+const track=(p,t=90)=>seq(91).map(i=>spin(p,t*i/90))
+function pivot(){
+ msg='24 stays shared. '+(f.angle?'The pipe walls overlap there. The two 28 centers are '+fmt(f.gap,9)+' apart.':'Both ends coincide. Raise the orange trial. The fixed Return Arc remains in teal.')
+ const map=([x,y,z])=>[167+232*(x-1.7),216-151*(z+3)]
+ stock(map);let h=map(D.H),m=map(f.r[4]),o=map(D.R[8])
+ line([56,h[1]],[570,h[1]],blue,1.8,'7 4');arrow(h,[375,h[1]],blue)
+ arrow(h,[h[0],124],ink)
+ txt([124,114],axis('+Z tangent','+Y tangent'));txt([444,205],'+X radial hinge',blue)
+ call(h,[112,206],'24',ink,'end')
+ call(map(D.R[0]),[298,350],'20  ·  SIX',teal)
+ call(o,[185,41],'28 fixed',teal,'end')
+ txt([511,48],'32  ·  EIGHT',teal)
+ txt([126,303],'SIX',teal)
+ call(map(D.R[6]),[78,152],'26',teal,'end')
+ if(f.angle>5)call(m,[348,Math.max(109,m[1]+31)],'28 trial',rust)
+ if(f.angle>24)call(map(f.r[2]),[94,254],'26 trial',rust,'end')
+ txt([438,329],axis('A   +X →   +Z ↑','B   +X →   +Y ↑'),grey)
+ panel('Plan   /   20–32   ·   depth compressed','Teal retains the original 24–28 and the fixed sides. Orange is the trial. Radial X points through 24 toward the post. The tangent there is A +Z or B +Y.')
+ let u=([x,y])=>[103+339*(x-1.7),290-240*(y-3.6)]
+ stock(u);line(u([3,3.6]),[544,35],teal,3,'6 5')
+ txt([543,22],'SIX post',teal)
+ for(let j of [2,4])path(track(D.R[4+j]).map(u),grey,1.3,'none','4 4')
+ call(u(f.r[4]),[335,Math.max(43,u(f.r[4])[1]-25)],'28 trial',rust)
+ call(u(f.r[2]),[85,Math.max(88,u(f.r[2])[1]-60)],'26',rust,'end')
+ call(u(D.R[8]),[288,333],'28 fixed',teal)
+ txt([104,335],'24',ink)
+ txt([449,113],axis('A   +X →   +Y ↑','B   +X →   −Z ↑'),grey)
+ txt([437,209],'Original EIGHT',teal)
+ panel('Upright   /   SEVEN 24–28','This view collapses Z in A. The two 28s overlap in this view at rest. The end section recovers their true straight separation and sweep.')
+ facts([['26 rise',fmt(f.rise,9),'Remaining to .50 is '+fmt(f.remaining,12)],['28 separation',fmt(f.gap,9),'Straight chord. The path curves.'],['28 stock',f.endtest.status,'Fixed EIGHT retains its original pose.'],['Chart agreement',f.commute.toExponential(2),'Maximum coordinate difference.']])
+ table(['Source station','Fixed · '+chart(),'Trial · '+chart(),'Rise in A'],f.r.map((pt,i)=>[24+i,coord(D.R[i+4],8),coord(pt,8),fmt(pt[1]-D.H[1],9)]),2)
+}
+function end(){
+ msg='At '+f.angle+'° the outgoing tangent has turned '+f.angle+'° at 24. '+(f.angle?'The shared center is inside the bore. A point in the wall belongs to both solid sectors.':'The source sections share a face. The first positive trial cuts into SIX.')
+ const map=([x,y,z])=>[245+(z+3)*233,289-(y-3.6)*233]
+ stock(map);let o=map(D.R[8]),m=map(f.r[4]),h=map(D.H)
+ path(track(D.R[8]).map(map),rust,2,'none','6 5')
+ line(m,o,blue,2.8,'4 3');call(o,[500,327],'28 fixed',teal)
+ call(m,[m[0]+43,m[1]-34],'28 trial',rust)
+ call(h,[214,330],'24  ·  H',ink,'end')
+ if(f.angle>=20)call(map(f.r[2]),[156,135],'26 trial',rust,'end')
+ txt([130,74],'Sweep of 28',rust);txt([125,101],fmt((D.R[8][2]-D.H[2])*rad(f.angle),8),rust)
+ txt([332,365],axis('End   /   +Z →   +Y ↑','End   /   +Y →   −Z ↑'),grey)
+ panel('End   /   the actual path about X','The orange quarter circle is the path available in PRETEND. Blue dashes join the two current 28 centers. The −90° path is longer than its chord.')
+ // True plane cut at the positive .045 radial offset. Ordered edge intersections retain the bore.
+ const cut=([x,y,z])=>[314+(z-D.H[2])*2730,184-(y-D.H[1])*2730]
+ svg+='<clipPath id="cut"><rect x="37" y="27" width="556" height="300"/></clipPath><g clip-path="url(#cut)">'
+ for(let j of [28,36]){
+  let cell=D.cells[j],points=[]
+  for(let k=0;k<8;k++)for(let l of [(k+1)%4+4*Math.floor(k/4),k+4]){
+   if(l>7)continue
+   let P=cell[k],Q=cell[l],t=(D.H[0]+.045-P[0])/(Q[0]-P[0])
+   if(t>=0&&t<=1){let z=at(P,sub(Q,P),t);points.push(cut(j===28?z:spin(z)))}
+  }
+  let a=hull(points),col=j===28?teal:rust
+  if(a.length){svg+='<g opacity=".71">';path([...a,a[0]],col,2.5,j===28?'#8ecbbc':'#f2a461');svg+='</g>'}
+ }
+ svg+='</g>'
+ line([314,26],[314,329],grey,1.4,'4 5');line([37,184],[592,184],grey,1.4,'4 5')
+ let s=cut(f.stock.witness)
+ call(s,[420,252],f.angle?'Inside both':'On the seam',ink)
+ txt([150,125],'23 / 4   ·   SIX',teal)
+ txt([471,52],'24 / 4   ·   trial',rust)
+ txt([310,354],'X = Hₓ + .045   /   sector 4 only',grey)
+ panel('Finite section   /   through the wall at 24','The dot is a tested point in the cut. Its distance to each nearest supporting plane is given below. It stays off the centerline. No installed hinge is assumed.')
+ facts([['Fixed depth',fmt(f.stock.fixedInterior,10),'Cell 23, sector 4'],['Moving depth',fmt(f.stock.movingInterior,10),'Cell 24, sector 4'],['Tangent change at 28',fmt(f.angle28,6)+'°','Angle between the two end normals.'],['Fixed EIGHT',f.endtest.status,'Overlap at 6°. Apart at 7°.']])
+ table(['Same station · '+chart(),'Radial X trial',axis('A +Z control','B +Y control'),'Distance between trials'],[0,2,4].map(i=>[24+i,coord(f.r[i],7),coord(f.wrong[i],7),fmt(Math.hypot(...sub(f.r[i],f.wrong[i])),9)]))
+}
+function purchase(){
+ let [p,q,t]=f.vec,dir=unit(sub(p,q))
+ msg='P − Q in '+chart()+' = ('+V(sub(p,q)).map(x=>fmt(x,7)).join(', ')+'). The HALFs stay .01 apart. P misses SEVEN by '+fmt(D.closest[0].gap,9)+'.'
+ const map=([x,y,z])=>[75+144*(x-1.5),312-59*y]
+ stock(map)
+ let nearest=spin(D.closest[0].point)
+ line(map(nearest),map(p),blue,2,'5 4')
+ call(map(nearest),[210,28],'Nearest surface',teal)
+ call(map(p),[453,map(p)[1]-28],'P / Q',rust,'end')
+ dot(map(D.H),ink);txt([90,78],'24')
+ line(map(D.post[0]),map([3,4.72,-3]),teal,1,'4 4')
+ txt([294,342],axis('A upright   /   X right, Y up','B upright   /   X right, −Z up'),grey)
+ panel('Whole points   /   actual positions','The projection compresses height. P and Q appear nearly coincident. The gap is measured in three dimensions from P to the bounded surface of SEVEN.')
+ const m=([x,y,z])=>[298+(z+3)*68,308-(y-.395)*68]
+ // Draw a true-scale end trace on the left and a separate offset detail on the right.
+ let ref=([x,y,z])=>[66+(z+3)*47,282-(y-.395)*47]
+ path(track(D.phases[0].vec[1]).map(ref),grey,2,'none','4 4')
+ line(ref(D.H),ref(q),teal,1.6)
+ dot(ref(q),ink,5);dot(ref(D.H),teal,5)
+ txt([65,88],'H');txt([143,324],'Q path   ·   1×',grey)
+ line([257,47],[257,320],pale)
+ const zoom=([x,y,z])=>[442+23500*(z-q[2]),184-23500*(y-q[1])]
+ line(zoom(p),zoom(t),blue,3)
+ for(let [z,n,c] of [[t,'Other',blue],[q,'Q',ink],[p,'P',rust]]){
+  dot(zoom(z),c,7);txt(add(zoom(z),[0,-16]),n,c)
+ }
+ txt([436,355],'500×   ·   centered on Q',rust)
+ panel('End   /   displacement detail','Both end drawings use '+axis('A +Z right and +Y up','B +Y right and −Z up')+'. 47 and 23,500 drawing units per EX-TENT. The enlargement translates Q to the detail center.')
+ facts([['Half',' .005','P minus Q'],['Both halves','.010','No debit or new receipt.'],['P to SEVEN',fmt(D.closest[0].gap,9),'Rigid distance, invariant with angle.'],['Q to SEVEN',fmt(D.closest[3].gap,9),'The same moving outer corner.']])
+ table(['Point','Before · '+chart(),'Presented · '+chart(),'Gap to moving surface'],f.vec.map((z,i)=>[['P','Q','Other'][i],coord(D.phases[0].vec[i],8),coord(z,8),fmt(D.closest[3*i].gap,10)]))
+}
+function scissor(){
+ const k=v.station,x=D.sc[k],z=D.ends[k],j=12-k
+ msg='Station '+(k+20)+' pairs with '+(j+20)+'. The trial length is '+fmt(x.length,12)+'. The native ring remains a separate source.'
+ const map=([x,y])=>[78+420*(x-3.85),304-259*(y+.32)]
+ path(D.ends.map(map),grey,2)
+ for(let i of seq(13)){let q=map(D.ends[i]);dot(q,i==k?rust:teal,4);if(i%4==0||i==6)txt(add(q,[16,-13]),20+i)}
+ for(let i of [0,12,j,k])line(map(D.F),map(D.ends[i]),i==k?rust:i==j?blue:grey,i==k?3:1.5)
+ dot(map(z),rust,7);dot(map(D.F));txt([74,329],'F');txt([276,36],'C',teal)
+ txt([332,357],'X →   ·   '+axis('A +Y ↑','B −Z ↑')+'   /   transverse trial',grey)
+ panel('Scissors   /   13 straight addresses','Orange is the selected vector from F. Blue is the exchange. Each endpoint shares Z −3. The two extreme lengths agree. Intermediate vectors shorten.')
+ const b=([x,y,z])=>[196+240*(x-1.7),198-120*(z+3)]
+ path(D.R.map(b),teal,3)
+ D.R.forEach((r,i)=>{let p=b(r);dot(p,i==k?rust:i==j?blue:teal,i==k?7:4);txt(add(p,[-18,-12]),20+i)})
+ line(b(D.R[k]),b([3,3.6,-3]),rust,1.5,'5 4')
+ txt([398,123],'r = 1.30',teal);txt([399,150],'11.25° per edge',teal);txt([322,363],'Plan   /   '+axis('A +Z ↑','B +Y ↑'),grey)
+ panel('Ring   /   same IDs, independent position','Select station 26 then 25. The scalar goes down .0375. The native bearing decreases 11.25°. No attachment maps one track to the other.')
+ facts([['FROM HERE',x.here,'Station '+(20+k)],['OVER ACROSS',x.over,'Station '+(20+j)],['Shortening',fmt(x.shorter,11),'Relative to F → C'],['Reciprocal',String(20+j),'Exchange k ↔ 12 − k.']])
+ table(['Station','Here','Across','Length','Trial point in '+chart()],seq(5).map(i=>D.sc[Math.max(0,Math.min(8,k-2))+i]).map(r=>[r.station,r.here,r.over,fmt(r.length,10),coord(r.trialA,6)]),Math.min(k,Math.max(2,k-8)))
+}
+function source(){
+ msg='The transverse .49 goes along +X. The remainder beyond the Eye-level projection goes along '+axis('A +Z','B +Y')+'. Their dot product is zero.'
+ const p=([x,y,z])=>[249+218*(x-3),197-56*(z+1.01)]
+ line(p(D.eye),p(D.ch),teal,2)
+ const stop=add(D.mon,[0,0,3]),foot=[D.C[0],D.F[1],D.F[2]]
+ arrow(p(D.ch),p(stop),rust)
+ arrow(p(D.F),p(foot),rust)
+ line(p(foot),p(D.C),grey,2,'4 4');line(p(D.F),p(D.C),teal,2)
+ // Compress the two disjoint plan regions horizontally by changing the plan map globally.
+ dot(p(D.ch),teal);dot(p(D.mon),ink);dot(p(D.eye),ink);dot(p(D.F),ink)
+ txt([193,25],'.49',rust);txt([277,66],'CH at Eye',teal,'start')
+ txt([221,156],'2.51',teal,'end')
+ txt([224,202],'Monitor',ink,'end')
+ txt([163,315],'Eye',ink);txt([275,265],'1.99',grey,'start')
+ txt(add(p(D.F),[-8,-15]),'F');txt(add(p(foot),[0,27]),'.49 X',rust)
+ txt([309,362],'Plan   /   '+axis('A +Z ↑','B +Y ↑'),grey)
+ panel('Two directions   /   at Eye and at Floor','The Monitor face is 1.99 from Eye. The nominal setback is 2.00. THREE less the stock Eye setback gives 1.01. The 2.51 comparison uses CH projected to Eye level.')
+ const u=([x,y,z])=>[293+(x-4.34)*421+(z+3)*127,179-(y-.62)*448+(z+3)*80]
+ let all=D.course.slice(1).map(d=>d.vertices.map(u))
+ for(let i of [0,1,2])path([...all[i],all[i][0]],i===0?rust:blue,2)
+ for(let j=0;j<4;j++)line(all[0][j],all[2][j],grey,1)
+ path([...D.opening.map(u),u(D.opening[0])],teal,2,'none','6 3')
+ line(u(at(D.M,sub(D.F,D.M),.28)),u(D.E),rust,2)
+ call(u(D.E),[373,62],'Jamb exit',blue)
+ call(u(D.C),[432,157],'C · center')
+ call(u(D.M),[175,277],'Mouth',rust,'end')
+ txt([468,297],'Head opening',teal);txt([292,349],'.15 to center   /   .15 to exit',grey)
+ panel('Cage   /   finite rims and the Head','Oblique enlargement. The .30 square is dashed in teal. The three solid rims are .12 × .02. Their centers follow the original course. Collar Y is independently 1.275.')
+ facts([['Native remainder',fmt(D.full.binary,16),'From the stored Head'],['Decimal model',fmt(D.full.remainder,16),'Before binary conversion'],['Extra travel',fmt(D.full.extra,15),'Along the inclined course'],['Finite Bar miss',fmt(D.full.finiteBar,9),'At the Eye-level Bar end']])
+ table(['Course','Point in '+chart(),'Office'],[['F',D.F,'Gallery Floor'],['Mouth',D.M,'Leading rim'],['Head',D.head,'Four-corner mean'],['C',D.C,'Cage center'],['Exit',D.E,'Jamb rim']].map(([l,p,s])=>[l,coord(p,11),s]))
+}
+function keep(){
+ msg='The measured COB figure, Seat, Eye, HERE and TABLE Camera remain fixed. The one U13 stays at sample 72. The .01 remains available FOR Particularizing.'
+ const p=([x,y,z])=>[332+120*(x-3)+42*(z+3),306-40*y-7*(z+3)]
+ path(D.post.map(p),ink,2);path(D.R.map(p),teal,2)
+ for(let l of D.cobPaths)path(l.map(p),rust,2)
+ line(p(D.ch),p(D.cob),grey,1.6,'3 4');line(p(D.eye),p(D.ch),teal,2)
+ call(p(D.cob),[421,32],'Civic COB',rust,'end')
+ call(p(D.ch),[511,252],'Projected CH',teal,'end')
+ call(p(D.eye),[213,239],'Eye',ink,'end')
+ call(p(D.seat),[211,284],'Seat ONE',ink,'end')
+ call(p(D.R[6]),[144,121],'26',teal,'end')
+ txt([331,350],'Fixed SIX   /   oblique',grey)
+ panel('COB   /   measured reference','The three native .19-radius curves retain their source center (3,6.13,1.5) in A. The dashed projection drops to Y 1.63. The projected point is separate from Eye.')
+ const q=([x,y,z])=>[311+110*(x-3)+43*(z+3),142-115*y+28*(z+3)]
+ path(D.coil.map(q),teal,3)
+ call(q(D.u13),[140,155],'U13 · 72',rust,'end')
+ call(q(D.i8),[105,300],'I8 · 42',blue,'end')
+ txt([307,54],'One U13   /   four SITUATION readings',ink)
+ txt([319,353],'Original chord path   ·   144 intervals',grey)
+ panel('Original U13   /   the placed course','I8 at 26 is sample 42, distinct from 45 at 25. The four I centers do not define one plane. Preserve the original point, datum and source through every Regard.')
+ facts([['U13','.50','Between twelve Letters on either side.'],['Fourth I',fmt(D.four.departure,9),'Signed plane departure.'],['COB OUT',fmt(D.out.extent,2),'Its own bearing gives UP .005.'],['TURN ZERO','HELD','No automatic receipt.']])
+ table(['Fixed source','Position · '+chart()],['seat','eye','here','camera','u13'].map(k=>[k.toUpperCase(),coord(D[k],10)]))
+}
+function ledger(){
+ msg='All thirteen comparisons are indexed to existing Station identities. The ring and the scissors have different generating rules.'
+ html='';table(['Station','Pair','FROM HERE','OVER ACROSS','Length','Straight endpoint · '+chart(),'Native ring · '+chart()],D.sc.map((s,i)=>[s.station,s.reciprocal,s.here,s.over,fmt(s.length,12),coord(s.trialA,6),coord(D.R[i],9)]),v.station)
+ html+='<p>Step .0375. Sum 1.43. Difference .45 at the ends. Four steps give .15. The proposed HALF .005 and the semantic tick remain separately governed.</p>'
+}
+const names=['Plan & upright','End & hinge','P / Q','Scissors','Floor & Cage','COB & U13','13 rows'],IDs=['chart','angle','station']
+$('views').innerHTML=names.map((n,i)=>'<button id="v'+i+'">'+n+'</button>').join('')
+$('angle').innerHTML=D.phases.map(p=>'<option>'+p.angle+'°</option>').join('')
+$('station').innerHTML=seq(13).map(i=>'<option>'+(20+i)+'</option>').join('')
+function mirror(){
+ let r=Number(v.trial)
+ $('mirror').textContent=v.trial.trim()&&Number.isFinite(r)&&Math.abs(r)<Number.MAX_VALUE/2?'1.275 + r = '+(1.275+r)+'   ·   mirror '+(1.275-r)+'   ·   lower and upper offsets '+(.045+r)+' and '+(.045-r)+'   ·   arithmetic only':'Enter a finite decimal.'
+}
+const key='projectioning.26.pivot.1'
+function persist(){try{sessionStorage.setItem(key,JSON.stringify({v,saved,prev,last}))}catch{}}
+function draw(prefix=''){
+ f=D.phases[v.idx];svg='';html='<div class="panels">'
+ names.forEach((_,i)=>$('v'+i).setAttribute('aria-pressed',i==v.page))
+ for(let [i,id] of IDs.entries())$(id).selectedIndex=[v.chart,v.idx,v.station][i]
+ $('pick').hidden=![3,6].includes(v.page);$('reflect').hidden=v.page!=4
+ $('custom').value=v.trial;mirror()
+ ;[pivot,end,purchase,scissor,source,keep,ledger][v.page]()
+ $('main').innerHTML=html
+ $('status').textContent=prefix+chart()+' · '+f.angle+'° about radial X   /   '+msg
+ $('carry').innerHTML='<b>Held ONE · P1 · '+chart()+' ('+coord(D.author.point,8)+')</b> &nbsp; Datum ('+coord(D.author.reference,7)+') &nbsp; · &nbsp; +X radial, '+axis('A +Y UP, +Z tangent','B −Z UP, +Y tangent')+'. The authored receiver and 27→28 support remain HELD.'
+ $('raw').textContent=JSON.stringify({source:'67f9d3e75a43572a151ff26c9389d3db45102619',rechecked:'9910ffced5644fe7c517187286181fb9440d2f43',pipe:D.pipe,chart:chart(),pivot:f,station:D.sc[v.station],preserved:D.author,sourceResiduals:D.full,faces:D.closest,COB:D.out,U13:D.u13,reflections:D.reflection},null,2)
+ persist()
+}
+names.forEach((n,i)=>$('v'+i).onclick=()=>{v.page=i;last='v'+i;draw()})
+IDs.forEach((id,i)=>$(id).onchange=()=>{v[['chart','idx','station'][i]]=$(id).selectedIndex;last=id;draw()})
+$('go').onclick=()=>{v.idx=D.phases.findIndex(p=>p.angle===(f.angle<45?45:90));last='go';draw()}
+$('reverse').onclick=()=>{v.idx=D.phases.findIndex(p=>p.angle===(f.angle>45?45:0));last='reverse';draw()}
+$('cancel').onclick=()=>{v.idx=0;last='cancel';draw('Pivot withdrawn. ')}
+$('keep').onclick=()=>{saved={...v};prev=last;draw('View kept. ')}
+$('back').onclick=()=>{v={...saved};last=prev;draw('Kept view restored. ');$(prev).focus()}
+$('custom').oninput=()=>{v.trial=$('custom').value;last='custom';mirror();persist()}
+let recover
+try{recover=JSON.parse(sessionStorage.getItem(key))}catch{}
+if(recover)({v,saved,prev,last}=recover)
+draw()
+if(recover)$(last).focus()
+</script></html>
