@@ -22,9 +22,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.CR292BindingsTest do
     for chart <- ~w(A B) do
       square = ProjectioningManifold.crossing_regard(crossing, chart).common_square_binding
       assert square.center == CardRelationings.point([3, 1.75, -2.0875], chart)
-      assert Enum.all?(square.boundary, fn {a, b} -> abs(norm(sub(a, b)) - 4) < 1.0e-9 end)
+      assert Enum.all?(square.boundary, fn [a, b] -> abs(norm(sub(a, b)) - 4) < 1.0e-9 end)
       assert Enum.all?(square.diagonals, &(abs(&1 - 4 * :math.sqrt(2)) < 1.0e-9))
       assert square.inverse_residual < 1.0e-9
+      assert {:ok, _} = Jason.encode(square)
       refute square.installed_crossing
 
       seam = SeventhPivot.seam_reference(chart)

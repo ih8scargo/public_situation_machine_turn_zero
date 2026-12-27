@@ -279,7 +279,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
       ground: sign.(ground),
       from_ground: sub(sign.(center), sign.(ground)),
       basis: Enum.map(basis, &sub(sign.(add(center, &1)), sign.(center))),
-      boundary: Enum.zip(ordered, tl(ordered) ++ [hd(ordered)]),
+      boundary: Enum.zip_with(ordered, tl(ordered) ++ [hd(ordered)], &[&1, &2]),
       diagonals: [
         norm(sub(Enum.at(ordered, 2), hd(ordered))),
         norm(sub(List.last(ordered), Enum.at(ordered, 1)))
