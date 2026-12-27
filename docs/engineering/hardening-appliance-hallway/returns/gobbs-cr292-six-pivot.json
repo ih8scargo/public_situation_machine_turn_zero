@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "80ffe7563249bf2e44cccad335521e195fd8f14c",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-six-pivot.json"
+  },
+  "candidate": "c957846d447495bfd98083445b7711949d7022fe",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "Both authenticated arcs retain the authorized original and the held Door Cross. Cards TWO and FIVE give the two ends of the still-missing signed forward placement and inverse. The two Door ONE locative receipts and fourteen refusals retain their own eligibility."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The Gallery gives both CAP encounters, the distinct bodily coordinates and both .39 to .38 inverses. Groundward and the Wheel carry their previously measured scope. The ordinary pivot restores its focus and camera while the older Camera and signed receipts retain their own source. Both originals of the fixed register are recoverable."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "2 focused native pivot and exact-remainder tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The full native suite was outside this changed executable’s scoped replay. The preceding archival check reproduced the inherited signed SOUNDING mismatch involving assets/js/app.js.",
+      "evidence": {
+        "commit": "0bfa128054369df3b5837f8b0dd8933e2beba0ef",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-six-pivot/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Chromium replayed the signed 0→45→90→45→0 circuit and the finite receiving miss in the local read, kept the source at TURN ZERO, and passed touch, pointer, keyboard, exact camera and focus Return, Groundward reload, stale source and foreign owner refusal.",
+      "evidence": {
+        "commit": "0bfa128054369df3b5837f8b0dd8933e2beba0ef",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-six-pivot/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr292-six-pivot",
+      "served": "c957846d447495bfd98083445b7711949d7022fe",
+      "check": "test/browser/cr292_rugging_steering.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
