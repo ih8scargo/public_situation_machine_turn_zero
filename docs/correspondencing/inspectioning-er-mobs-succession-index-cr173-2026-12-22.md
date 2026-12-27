@@ -6,6 +6,10 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-291
 
+[CR-291 emergency FOUR and FIVE · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/34771eb594c2d9d953b560d8bc2799b0d3257e7a/docs/correspondencing/inspectioning-er-mobs-receiving-cr291-four-five-addendum.md) · Direct Human hand-delivery under the continuing CR-291 charge.
+
+[CR-291 emergency FOUR and FIVE · Independent Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ab33b7560e47f231695ccad4742ad739333f9003/docs/correspondencing/inspectioning-er-mobs-cr291-four-five-addendum-worked-return.md) · On `16d6a388`, FOUR’s Camera Q and D bearings, both prepared Wall cuts, the two owner-local directions and the zero-residual wrong-point contrary were checked. K-04 independently reproduced. Authored placement remains held at the same-occurrence receiving transform. [Invariants Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ab33b7560e47f231695ccad4742ad739333f9003/docs/architecture/constitutional-invariants/rounds/independent-cr291-four-five-addendum/return.json).
+
 [CR-291 Common EIGHT from this one HERE · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1d0e47d2416a56533457e657ce5a5b8cf03c8d69/docs/correspondencing/inspectioning-er-mobs-receiving-cr291-common-eight.md) · Direct Human hand-delivery at the ordinary Station.
 
 [CR-291 B corner · Independent interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f950790bf20a2cc2f076418c4029537ad94e9da6/docs/correspondencing/inspectioning-er-mobs-cr291-common-eight-interim.md) · Entering `67a515ca` passed signed B points directly into the native A renderer. This corrects the native-frame scope of my prior CR-290 check.
