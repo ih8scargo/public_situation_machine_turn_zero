@@ -3,13 +3,13 @@
     "commit": "7777ab158553ea652c0782c7748f2192cb11d476",
     "path": "docs/architecture/constitutional-invariants/rounds/independent-cr291-back-to-38/entry.json"
   },
-  "candidate": "5a4091049f80c4f6c25a24fcb82af3603f8c77a4",
+  "candidate": "a3bdc9ea6f7e48fca0b3244049c9efd8b61388ec",
   "executable": {
     "commit": "fe2d15a093211077c51582d1cdae97299c6f2e7f",
     "profile": "independent-cr291-back-to-38"
   },
   "register": {
-    "commit": "5a4091049f80c4f6c25a24fcb82af3603f8c77a4",
+    "commit": "a3bdc9ea6f7e48fca0b3244049c9efd8b61388ec",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -331,7 +331,7 @@
       "result": "passed",
       "account": "37 focused native tests passed. Recovered all five depth sections, two independently invertible .39-to-.38 courses, raised NINTH boundary, four axle overhangs, near-clearance controls, and ordered Fold/sweep/unfold.",
       "evidence": {
-        "commit": "5a4091049f80c4f6c25a24fcb82af3603f8c77a4",
+        "commit": "a3bdc9ea6f7e48fca0b3244049c9efd8b61388ec",
         "path": "docs/correspondencing/inspectioning-er-mobs-cr291-back-to-38-worked-return.md"
       }
     },
@@ -339,15 +339,15 @@
       "result": "failed",
       "account": "CAP cuts, repeated virtual origins, controlled finite re-aim, signed poses, receipts, both HALFs and owner-local authored and NINTH reads passed in their bounded modes. Dedicated .38 closure/readback is absent. Virtual Return after a changed target restores the prior pose but leaves the later selector. The stock NINTH test failed its stale nested occurrence assertion; own scoped re-election passed.",
       "evidence": {
-        "commit": "5a4091049f80c4f6c25a24fcb82af3603f8c77a4",
+        "commit": "a3bdc9ea6f7e48fca0b3244049c9efd8b61388ec",
         "path": "docs/correspondencing/inspectioning-er-mobs-cr291-back-to-38-worked-return.md"
       }
     },
     "independent": {
       "result": "passed",
-      "account": "Recovered the current CAP consumer, two distinct .01 operands and the held original and receiving transform. Compared owner-local Consoling view and renewed lock, measured reverse, and left installed attachment in its evidenced scope.",
+      "account": "Recovered the current CAP consumer, two distinct .01 operands and the held original and receiving transform. Compared owner-local Consoling view and renewed lock, measured reverse, and left installed attachment in its evidenced scope. The late XXVI K-05 documentary plate reproduced both directions, the hundredth and its exact saved Return.",
       "evidence": {
-        "commit": "5a4091049f80c4f6c25a24fcb82af3603f8c77a4",
+        "commit": "a3bdc9ea6f7e48fca0b3244049c9efd8b61388ec",
         "path": "docs/correspondencing/inspectioning-er-mobs-cr291-back-to-38-worked-return.md"
       }
     },
@@ -359,7 +359,7 @@
       "result": "passed",
       "account": "The exact adopted register, independent custody, original geometry, final .01 and both protected private histories stayed at their appointed evidence scope. Only declared documentary paths changed.",
       "evidence": {
-        "commit": "5a4091049f80c4f6c25a24fcb82af3603f8c77a4",
+        "commit": "a3bdc9ea6f7e48fca0b3244049c9efd8b61388ec",
         "path": "docs/correspondencing/inspectioning-er-mobs-cr291-back-to-38-worked-return.md"
       }
     }
