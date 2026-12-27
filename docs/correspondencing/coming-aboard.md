@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 26 Pacific · [CR-290 conjoint recommissioning · Eight Door bearings and the HALF through the CENTER of EIGHT · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/752db20cf9dd21b23c8e4ad593ab58ad4e0bbe60/docs/correspondencing/cr290-conjoint-eight-door-bearings-half-through-center-of-eight-horse-stanchion-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Medium f9541524 · FOR Human hand-delivery. XXVI leads the Gallery plan with XXV returning B-first.
+
 December 26 Pacific · [CR-290 Camera addendum · PRETENDING ledge, GAP and UP OVER through both Regardings · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/502cacff566d730d0ffdef023b6cb1d88dd4c6aa/docs/correspondencing/cr290-camera-addendum-pretending-ledge-gap-up-over-both-regardings-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Medium f9541524 · FOR Human hand-delivery. XXVI assembles one sheet linked to K-01. XXV returns from DOWN UNDER.
 
 December 26 Pacific · [CR-290 · Camera THREE UP · Door TWO · THREE, SIX and NINE through Station 26 · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3801b402069680cc2a8f5484dc3eea59f0550bb4/docs/correspondencing/cr290-conjoint-camera-three-up-door-two-station-26-mounted-registration-atlas-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Medium f9541524 · FOR Human hand-delivery. XXVI leads the engineering Plating. XXV traces the reciprocal course.
