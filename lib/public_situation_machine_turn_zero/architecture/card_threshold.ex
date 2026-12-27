@@ -88,6 +88,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
   def gallery_rotation(id) do
     doors = ResponsiveApproach.source()["doors"]
     [antecedent | _] = doors
+    %{"bearing" => two_bearing} = Enum.find(doors, &(&1["id"] == "ROOMING/02"))
 
     with {%{"bearing" => onward} = door, index} <-
            doors |> Enum.with_index() |> Enum.find(fn {door, _} -> door["id"] == id end) do
@@ -127,6 +128,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
                )}
             end)
 
+          table_camera = table_camera_reads(stock, center, pocket["key"])
+          transported_two = ProjectioningManifold.finite_incidence(stock, eye, two_bearing)
+
           %{
             ordinal: pocket["ordinal"],
             antecedent: pocket["key"],
@@ -143,7 +147,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
               ),
             pretend: gallery_pocket(door, pocket, center, stock, face_read, face_return),
             optics: optics,
-            table_camera: table_camera_reads(stock, center, pocket["key"])
+            table_camera: table_camera,
+            light_camera_contrary:
+              Map.new(~w(A B), fn chart ->
+                {chart, light_camera_contrary(optics[chart], table_camera[chart], onward)}
+              end),
+            transported_two: %{
+              parameter: transported_two && transported_two.parameter,
+              finite_hit:
+                not is_nil(transported_two) and transported_two.inside and
+                  transported_two.parameter > 0,
+              receiver: nil
+            }
           }
         end)
 
@@ -185,6 +200,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
         mounted: nil
       }
     end
+  end
+
+  defp light_camera_contrary(optics, camera, bearing) do
+    %{target: %{point: target, basis: %{normal: normal}}, chart: chart} = camera
+    light_origin = optics["projection"]["origin"]
+    camera_origin = camera.mount.origin
+    displacement = MaterialRibbon.sub(camera_origin, light_origin)
+
+    signed_bearing =
+      MaterialRibbon.sub(
+        CardRelationings.point(bearing, chart),
+        CardRelationings.point([0, 0, 0], chart)
+      )
+
+    camera_depth = MaterialRibbon.dot(displacement, signed_bearing)
+    arrival = fn origin -> MaterialRibbon.dot(MaterialRibbon.sub(target, origin), normal) end
+
+    %{
+      light_origin: light_origin,
+      camera_origin: camera_origin,
+      camera_minus_light: displacement,
+      origin_separation: MaterialRibbon.norm(displacement),
+      depth_difference: camera_depth,
+      equal_depth: abs(camera_depth) < 1.0e-9,
+      light_arrival: arrival.(light_origin),
+      camera_arrival: arrival.(camera_origin),
+      light_distance: MaterialRibbon.norm(MaterialRibbon.sub(target, light_origin)),
+      camera_distance: camera.aimed.ray.cut && camera.aimed.ray.cut.parameter,
+      replacement: :refused_distinct_optical_origin
+    }
   end
 
   defp gallery_own_aperture(

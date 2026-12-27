@@ -42,6 +42,10 @@ export function boxDistance(p,[lo,hi]) {
   return hypot(...p.map((x,i)=>max(0,lo[i]-x,x-hi[i])))
 }
 export const cutDistance = p => min(...cuts.map(face=>hypot(...add(p,face.nearest(p),-1))))
+const detachedViews = {
+  opening: "Toward the Opening · detached",
+  under: "FROM DOWN UNDER · detached"
+}
 
 // Distance to each convex cut rectangle on the centered vertical is convex,
 // symmetric between sides, and minimized at the inner edge. Bracket both roots.
@@ -78,7 +82,9 @@ function plate(canvas,gap,t,view,reverse,margin) {
     plan:[[1,0,0],[0,0,-1],"X / Z"],
     elevation:[[0,0,1],[0,-1,0],"Z / Y"],
     section:[[1,0,0],[0,-1,0],"X / Y"],
-    volume:[[.8,0,-.6],[-.3,-Math.sqrt(.75),-.4],"XYZ"]
+    volume:[[.8,0,-.6],[-.3,-Math.sqrt(.75),-.4],"XYZ"],
+    opening:[[1,0,0],[0,-.8,.6],"TOWARD OPENING"],
+    under:[[1,0,0],[0,-.6,-.8],"FROM DOWN UNDER"]
   }
   const [u,v,label]=axes[view]
   // B has Y along A Z and Z along negative A Y. Look back from the other side.
@@ -86,7 +92,8 @@ function plate(canvas,gap,t,view,reverse,margin) {
   const project=p=>{
     const d=add(chart(p),chart(datum),-1)
     const local=reverse?[d[0],-d[2],d[1]]:d
-    return [320+scale*(reverse?-1:1)*dot(local,u),244+scale*dot(local,v)]
+    const across = reverse && !detachedViews[view] ? -1 : 1
+    return [320+scale*across*dot(local,u),244+scale*dot(local,v)]
   }
   ctx.fillStyle="#102633"
   ctx.fillRect(0,0,640,500)
@@ -137,32 +144,56 @@ function plate(canvas,gap,t,view,reverse,margin) {
   ctx.stroke()
   ctx.fillStyle="#fff"
   ctx.font="bold 20px sans-serif"
-  ctx.fillText((reverse?"B ← ":"A → ")+(reverse?view==="volume"?"XYZ":"−"+label.replace(/[YZ]/g,c=>c==="Y"?"−Z":"Y"):label),18,30)
+  const axesLabel = reverse && !detachedViews[view] && view !== "volume"
+    ? "−" + label.replace(/[YZ]/g, c => c === "Y" ? "−Z" : "Y") : label
+  ctx.fillText(`${reverse ? "B ←" : "A →"} ${axesLabel}`,18,30)
   ctx.fillText((gap?"CUT":"PAN")+"  "+signed(margin),391,30)
 }
 
 export function mountScoop(root,signal) {
   const find=selector=>root.querySelector(selector)
   const time=find("input")
-  function render() {
+  const trial=find("[data-trial]")
+  const view=find("[data-plane]")
+  const side=find("[data-side]")
+  const output=find("output")
+  const reading=find("[data-reading]")
+  const choice = [trial, view, side, time]
+  let entering
+  function render(returned = false) {
     if (!root.open) return
-    const gap=find("[data-trial]").value==="cut"
+    const gap=trial.value==="cut"
     const t=Number(time.value)/1000
     const p=gap?cutPoint(t):seatPoint(t)
     const margin=(gap?cutDistance(p):boxDistance(p,pan))-radius
-    const reverse=find("[data-side]").value==="B"
+    const reverse=side.value==="B"
     const chart=reverse?toB:p=>p
-    plate(find("canvas"),gap,t,find("[data-plane]").value,reverse,margin)
-    find("output").textContent=(reverse?"B":"A")+" · "+(100*t).toFixed(1)+"% · ("+coord(chart(p))+
-      ") · "+(gap?"cut":"Pan")+" margin "+signed(margin)
-    find("[data-reading]").textContent=gap?
+    plate(find("canvas"),gap,t,view.value,reverse,margin)
+    const viewLabel = detachedViews[view.value] ?? view.selectedOptions[0].textContent
+    const firstCondition = gap
+      ? "Mounted passage held at the OAG wall registration."
+      : "The Seat trial remains detached from the GAP."
+    const account = `${side.value} · ${returned ? "Entering trial restored · " : ""}${viewLabel} · ${(100*t).toFixed(1)}% · (${coord(chart(p))}) · ${gap?"cut":"Pan"} margin ${signed(margin)}. ${firstCondition}`
+    if (output.textContent !== account) output.textContent = account
+    reading.textContent=gap?
       "Layering ZERO · 1 / 31 · center ("+coord(chart(center))+"). Inner width "+fixed(2*halfGap)+
       " · minimum "+signed(halfGap-radius)+" each side. Contact A Y "+gapContact.map(fixed).join(" … ")+
-      ". Both cut faces refuse. Mounted OAG correspondence missing.":
+      ". Both cut faces refuse. The virtual ledge and the historical cut await a signed datum bridge. " +
+      "Mounted OAG wall orientation and the whole loaded body envelope remain open. +0.10 UP in A reads −0.10 along B Z.":
       "Seat ("+coord(chart([3,1,-3]))+"). Front rise then quarter circle · minimum Pan "+
-      signed(rimDistance-radius)+" at "+fixed(critical*180/PI)+"°. Ground +0.050000 at entry, Pan +0.200000 at finish. Local only."
+      signed(rimDistance-radius)+" at "+fixed(critical*180/PI)+"°. Ground +0.050000 at entry, Pan +0.200000 at finish. " +
+      "The local sweep has its own Seat datum. The supporting ledge and the joint to the GAP remain held."
   }
-  root.addEventListener("toggle",render,{signal})
-  root.addEventListener("input",render,{signal})
+  root.addEventListener("toggle", () => {
+    entering = root.open ? choice.map(control => control.value) : undefined
+    render()
+  }, {signal})
+  root.addEventListener("input", () => render(), {signal})
+  find("[data-scoop-return]").addEventListener("click", () => {
+    if (!entering) return
+    choice.forEach((control, index) => { control.value = entering[index] })
+    render(true)
+    root.querySelector("summary").focus()
+  }, {signal})
   render()
 }

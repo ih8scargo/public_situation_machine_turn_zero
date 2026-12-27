@@ -23,9 +23,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCameraRegistrationTe
       assert registration.parent.anchor == CardRelationings.point([6, 3, -2], side)
       assert registration.mount.origin == CardRelationings.point([6, 6, -2], side)
       assert registration.mount.returned_origin == [6, 6, -2]
+
       for {actual, expected} <- Enum.zip(registration.mount.parent_ordinates, [0, 3, 0]) do
         assert_in_delta actual, expected, 1.0e-9
       end
+
       assert_in_delta registration.mount.finished_separation, 2.98, 1.0e-9
       assert registration.aimed.ray.state == :finite_hit
       assert_in_delta registration.aimed.ray.cut.parameter, 5.202898831, 1.0e-9
@@ -84,6 +86,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCameraRegistrationTe
       assert ray.obstruction.source =~ "cb:monitor"
       assert ray.return == registration.mount.origin
       assert registration.installation.receipt == nil
+    end
+  end
+
+  test "a shared Door TWO depth cannot substitute the TABLE Camera for the Light" do
+    for number <- 1..8 do
+      gallery = CardThreshold.gallery_rotation("ROOMING/0#{number}")
+
+      for pocket <- gallery.pockets, chart <- ["A", "B"] do
+        contrary = pocket.light_camera_contrary[chart]
+        assert contrary.equal_depth == (number == 2)
+        assert contrary.light_origin != contrary.camera_origin
+        assert_in_delta contrary.origin_separation, 3.951822364, 1.0e-9
+        assert contrary.replacement == :refused_distinct_optical_origin
+        assert pocket.transported_two.finite_hit == (number == 2)
+        assert pocket.transported_two.receiver == nil
+
+        if number == 2 do
+          assert_in_delta contrary.light_arrival, contrary.camera_arrival, 1.0e-9
+          assert abs(contrary.light_distance - contrary.camera_distance) > 1
+        end
+      end
     end
   end
 end

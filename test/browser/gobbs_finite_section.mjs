@@ -121,9 +121,11 @@ try {
       source:selected.source, revision:el.closest("main").dataset.build}
     const send = changes => new Promise(resolve => app.hook.pushEvent("at-rest-four-crossing",
       {...request,...changes}, response => resolve(response.refusal)))
-    return Promise.all([send({receiver_revision:[]}), send({corner:"unknown"}), send({chart:"C"})])
+    const scoped = await Promise.all([send({receiver_revision:[]}), send({corner:"unknown"}), send({chart:"C"})])
+    return {scoped, displaced: await send({camera_origin:[6,6.02,-2]})}
   })
-  assert.ok(refusals.every(refusal => refusal.includes("current signed Projectioning Crossing")))
+  assert.ok(refusals.scoped.every(refusal => refusal.includes("current signed Projectioning Crossing")))
+  assert.match(refusals.displaced, /substituted origin is refused/)
   await crossing.locator('[data-understage="corner-table-camera"]').press("Enter")
   await result.getByText(/View B.*invariant TABLE Camera.*FOUR Crossing/).waitFor()
   await page.waitForFunction(() => {
@@ -135,7 +137,7 @@ try {
   await result.getByText("Entering Regarding restored").waitFor()
   await page.waitForFunction(([id, pose]) => {
     const aperture = document.querySelector("#at-rest-aperture")
-    return aperture.dataset.selected === id && aperture.dataset.view === pose
+    return aperture.getAttribute("data-selected") === id && aperture.dataset.view === pose
   }, [selected, entering])
   assert.equal(await page.evaluate(() => document.activeElement.dataset.understage), "corner-lower-left")
   await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({

@@ -267,6 +267,15 @@ function pocketOpticsAccount(side, optics, normal) {
     `Prepared Monitor through ${optics.monitorThrough ? "comparison" : "refused"}.`
 }
 
+function lightCameraContraryAccount(reading) {
+  const measure = value => value.toFixed(9)
+  const depth = reading.equal_depth ? "equal signed depth" : `depth difference ${measure(reading.depth_difference)} EX-TENT`
+  const cameraDistance = reading.camera_distance === null ? "no plane cut" : `${measure(reading.camera_distance)} EX-TENT`
+  return `Detached origin contrary · ${depth} · Light (${formatValue(reading.light_origin)}) → ${measure(reading.light_distance)} EX-TENT · ` +
+    `TABLE Camera (${formatValue(reading.camera_origin)}) → ${cameraDistance} · separation ${measure(reading.origin_separation)} EX-TENT. ` +
+    "Substituting the Camera for the Light is refused."
+}
+
 class Aperture {
   constructor(root, hook) {
     this.root = root
@@ -4120,7 +4129,8 @@ class Aperture {
         }
         output.dataset.reading = JSON.stringify(reading)
         output.textContent = cameraView
-          ? tableCameraAccount(registration, "FOUR Crossing")
+          ? tableCameraAccount(registration, "FOUR Crossing") +
+            ` ${reading.selected.corner} marks an independent entrance at ${formatValue(reading.selected.from)}. Returned Camera ${formatValue(registration.mount.returned_origin)} in native A.`
           : reading.chart + " · " + reading.selected.corner + " · " + reading.regard.office +
             " · ZEROETH " + formatValue(reading.zeroeth.from) + " → " + formatValue(reading.zeroeth.toward)
         this.invalidate()
@@ -4615,9 +4625,11 @@ class Aperture {
         ...Object.values(own.table_camera).map(registration => tableCameraAccount(registration, room.id)),
         ...gallery.pockets.map(row => `Pocketing ${row.ordinal} · ${row.pretend.address} · ` +
           `finite shell margin ${formatValue(row.shell_margin)} EX-TENT · exact inverse residual ${row.inverse_residual.toExponential(3)}. ` +
+          `Detached Door TWO bearing ${row.transported_two.finite_hit ? "hits the finite Pocketing" : "misses the finite Pocketing"}. ` +
           Object.entries(row.table_camera).map(([side, registration]) =>
             tableCameraAccount(registration, `Pocketing ${row.ordinal}`) + " " +
-            pocketOpticsAccount(side, row.optics[side], registration.target.basis.normal)).join(" "))
+            pocketOpticsAccount(side, row.optics[side], registration.target.basis.normal) + " " +
+            lightCameraContraryAccount(row.light_camera_contrary[side])).join(" "))
       ].join("\n")
     } else {
       const account = succession ?? notes[native.phase]

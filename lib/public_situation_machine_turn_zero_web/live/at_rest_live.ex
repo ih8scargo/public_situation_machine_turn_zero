@@ -554,6 +554,14 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-four-crossing", %{"camera_origin" => _}, socket) do
+    {:reply,
+     %{
+       refusal:
+         "The TABLE Camera origin comes from its filed registration. A substituted origin is refused."
+     }, socket}
+  end
+
   def handle_event("at-rest-four-crossing", params, socket) when is_map(params) do
     socket = refresh_context(socket)
     %{address: id, build: build, sources: sources, operative_stock: stock} = socket.assigns

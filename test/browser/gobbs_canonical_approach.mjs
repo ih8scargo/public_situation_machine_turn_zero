@@ -235,6 +235,16 @@ try {
         assert.equal(camera.installation.receipt, null)
         assert.equal(camera.aimed.ray.state, row.table_camera.B.aimed.ray.state)
         assert.equal(camera.edges.length, 4)
+        assert.equal(row.transported_two.finite_hit, ordinal === 2)
+        assert.equal(row.transported_two.receiver, null)
+        for (const side of ["A", "B"]) {
+          assert.equal(row.light_camera_contrary[side].equal_depth, ordinal === 2)
+          assert.equal(row.light_camera_contrary[side].replacement, "refused_distinct_optical_origin")
+        }
+      }
+      if (ordinal === 2) {
+        await $("rooming-details").locator(":scope > summary").press("Enter")
+        await $("rooming-signed").getByText(/equal signed depth.*Substituting the Camera for the Light is refused/).waitFor()
       }
       if (ordinal === 2 || ordinal === 3) assert.equal(compared.pockets[0].optics.A.directedReceiving, false)
       if (ordinal === 4) assert.ok(compared.pockets[1].shell_margin < 0)
