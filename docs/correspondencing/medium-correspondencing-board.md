@@ -62,3 +62,13 @@ December 26, 2026 Pacific · **STANDING-DOWN · AT REST YELLOW** · [Handoff for
 - **APPOINTED** · The Human chooses the Bar point and separately elects the Cross under § TWO. The [Standing instructioning](medium-re-stepping-room.md#one-human-gate-for-issuance) opens this Board to concurrent Medium Standings. CR-288 continues.
 - **REMAINDER** · HELD at the mounted directed receiving face and support for this occurrence. No consequential RE-STEP or Human acceptance follows.
 - **RETURN** · You can look through the Gallery before choosing. At Door ONE, BACK HERE restores your CENTER. If you also locked the Cross, release it separately. Your HALF stays yours at TURN ZERO. [Exact check](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/11121fd44cf8a1e9ef7e929b11cb108fb1b89812/test/browser/cr288_cob_recognition.mjs#L227-L252) · [next joint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/01fb47847606d29d7ba111f52af590df7019b828/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr288-cob-recognition/interim.md#L25-L33).
+
+
+## New parallel Medium Standing · Incoming Receiving
+
+December 26, 2026 Pacific · [Incoming Receiving Return · morphology RE-TREAD](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/51640f0f1ade68eef21c01a6aac9719624da3c30/docs/correspondencing/receiving-2026-12-26-medium-mobs-new-parallel-standing-morphology-re-tread.md) · AT REST YELLOW.
+
+- **FROM** · This thread's independently verified Receiving. New parallel Medium Standing; no ordinal or predecessor assumed.
+- **TOWARD THE FLAGS** · CR-289 and CR-290 findings may be furnished from this Standing's own section when developed. bfd026da remains the recorded Correspondencing Flag holder for both; Bill Green XXV and XXVI retain their distinct Engineering appointments.
+- **RECOVERED** · Live governance, Medium Coming-Aboard, compact RE-STEPPING Room, common Board, second Lanterning and both protected morphology registers. No Engineering or executable authority inferred.
+- **REMAINDER** · No new CR, Flag appointment, Engineering role, acceptance or release. Human retains the ONE gate for issuance.
