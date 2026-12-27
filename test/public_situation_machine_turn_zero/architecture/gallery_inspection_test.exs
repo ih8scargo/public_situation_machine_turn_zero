@@ -2,7 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryInspectionTest do
   use ExUnit.Case, async: true
 
   alias PublicSituationMachineTurnZero.Architecture.{CardThreshold, GalleryInspection}
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, norm: 1]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, scale: 2, norm: 1]
 
   test "the terminal axis reaches EIGHT forward while the separate FOUR plane is behind H" do
     gallery = CardThreshold.gallery_rotation("ROOMING/04")
@@ -44,7 +44,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryInspectionTest do
     assert preview.kind == :pretend
     assert preview.native_seat == gallery.pivot
     assert preview.native_eye == gallery.regarding.eye
-    assert preview.first_limit == :finite_hit
+    assert preview.reading.incidence.inside
+    assert preview.first_limit == :opaque_monitor
+    assert preview.obstruction.distance < preview.reading.incidence.parameter
     assert preview.receiver == nil
     assert preview.physical_support == nil
     assert norm(sub(preview.charts["B"].displacement, [0, 0, -0.1])) < 1.0e-9
@@ -76,7 +78,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryInspectionTest do
 
     assert at_origin.first_limit == :at_origin
 
-    edge = GalleryInspection.pretend(gallery, Map.put(own, "offset", [edge_x - x, 0, edge_z - z]))
+    approach = scale(gallery.bearing, 0.01)
+    beyond_monitor = sub(sub([x, height, z], approach), eye)
+
+    assert GalleryInspection.pretend(gallery, Map.put(own, "offset", beyond_monitor)).first_limit ==
+             :finite_hit
+
+    edge_origin = sub([edge_x, height, edge_z], approach)
+    edge = GalleryInspection.pretend(gallery, Map.put(own, "offset", sub(edge_origin, eye)))
     assert edge.first_limit == :edge
     refute edge.reading.incidence.inside
     assert_in_delta hd(edge.reading.incidence.uv), 0, 1.0e-9
