@@ -32,6 +32,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestPurchasingSurfacing,
     CapClosure,
     EmergingLine,
+    RuggingSteering,
     HeldPurchase,
     ReciprocalBearings,
     ConjointRegard,
@@ -168,6 +169,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         operative_stock: stock,
         basis_a: nil,
         succession: succession,
+        rugging_steering_reference: if(succession, do: Jason.encode!(RuggingSteering.reference())),
         two_zero_localities: succession && launch[:two_zero_localities] == true,
         ninth_preview: ninth_preview,
         encompassing_cards: if(launch[:encompassing_cards], do: EncompassingCards.index()),
@@ -236,6 +238,28 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       :sha256 |> :crypto.hash(id) |> Base.url_encode64(padding: false)
     end
   end
+
+  defp valid_rugging_view?(%{
+         "center" => [x, y, z],
+         "yaw" => yaw,
+         "elevation" => elevation,
+         "range" => range,
+         "zoom" => zoom,
+         "chart" => chart,
+         "wheel_chart" => wheel_chart,
+         "target" => target,
+         "pose" => pose,
+         "quarter" => quarter,
+         "counter" => counter
+       } = view) do
+    map_size(view) == 11 and chart in ~w(A B) and wheel_chart in ~w(A B) and
+      quarter in ~w(0 1 2 3 4) and is_boolean(counter) and target in RuggingSteering.target_ids() and
+      (is_nil(pose) or pose in RuggingSteering.pose_names()) and
+      Enum.all?([x, y, z, yaw, elevation, range, zoom], &(is_number(&1) and abs(&1) < 10_000)) and
+      range > 0 and zoom > 0 and abs(elevation) <= :math.pi() / 2
+  end
+
+  defp valid_rugging_view?(_), do: false
 
   @impl true
   def handle_event(
@@ -2727,6 +2751,44 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       _ ->
         {:reply, %{refusal: "Select the current signed NINTH in your own Groundward Holding."},
          assign(socket, observationary_hold: nil, observationary_sweep: nil)}
+    end
+  end
+
+  def handle_event("at-rest-rugging-bookmark", params, socket) do
+    socket = refresh_context(socket)
+    %{context: context, holding: holding, owner: owner} = socket.assigns
+    salt = "at-rest/rugging-regarding/v1"
+
+    with true <- socket.assigns.succession && socket.assigns.identity == :recognized,
+         true <- current_packet?(socket, params),
+         owner_key when is_binary(owner_key) <- regard_scope(owner) do
+      binding = {owner_key, holding, context.geometry_revision, context.receiver_revision}
+
+      case params do
+        %{"action" => "keep", "view" => view} ->
+          if valid_rugging_view?(view) do
+            {:reply, %{bookmark: Phoenix.Token.encrypt(socket, salt, {binding, view})}, socket}
+          else
+            {:reply, %{refusal: "Recover the registered target and camera before saving."}, socket}
+          end
+
+        %{"action" => "recall", "bookmark" => token} when is_binary(token) and byte_size(token) < 4096 ->
+          case Phoenix.Token.decrypt(socket, salt, token, max_age: :infinity) do
+            {:ok, {^binding, view}} ->
+              {:reply, %{view: view}, socket}
+
+            _ ->
+              {:reply, %{refusal: "The saved Regard belongs to a different owner, source or occasion."},
+               socket}
+          end
+
+        _ ->
+          {:reply, %{refusal: "Choose a current Regard to save or recover."}, socket}
+      end
+    else
+      _ ->
+        {:reply, %{refusal: "Recover your authenticated current HERE before using a saved Regard."},
+         socket}
     end
   end
 

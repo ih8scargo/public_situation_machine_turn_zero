@@ -1,0 +1,52 @@
+defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteeringTest do
+  use ExUnit.Case, async: true
+
+  alias PublicSituationMachineTurnZero.Architecture.{CardRelationings, RuggingSteering}
+
+  test "one Groundward center supplies the two contact trials and a signed upright inverse" do
+    reading = RuggingSteering.reference()
+    ground = reading.ground
+    assert ground.center == [3, 0, -3]
+    assert ground.radius == 2
+    assert_in_delta ground.corner_radius, 2 * :math.sqrt(2), 1.0e-12
+    assert ground.midpoints == [[3, 0, -1], [5, 0, -3], [3, 0, -5], [1, 0, -3]]
+    assert ground.fore_edge == [[2.94, 0, -2.94], [3.06, 0, -2.94]]
+    assert ground.unrolling.floor_supported
+    refute ground.unrolling.through_opening.inside
+    assert ground.attachment == nil
+    assert reading.upright.inverse_residual < 1.0e-9
+    assert reading.upright.supported_mount == nil
+    assert length(reading.computer.rugging_contacts) == 2
+    assert reading.effect == :none
+  end
+
+  test "quarter turns return the sacral point and keep the Eye and TABLE references distinct" do
+    reading = RuggingSteering.reference()
+    body = reading.body
+    assert_in_delta body.radius, 0.175, 1.0e-12
+    assert_in_delta body.diameter, 0.35, 1.0e-12
+    assert Enum.map(body.orbit, & &1.quarter) == [0, 1, 2, 3, 4]
+    assert Enum.all?(body.orbit, &(&1.residual < 1.0e-9 and "cb:seat" in &1.stock))
+    assert body.eye == [3, 1.63, -3]
+    assert Enum.zip_with(body.table_up, body.table, &-/2) == [0, 1.0, 0]
+    assert reading.charts["B"].sacral == CardRelationings.point(body.sacral, "B")
+    assert reading.tenth.four == reading.tenth.returned
+    assert reading.course_sample["up"] |> hd() == -0.03228780701204363
+  end
+
+  test "the Cylinder reaches the parent with a separate finite Flat and paired apertures" do
+    reading = RuggingSteering.reference()
+    wheel = reading.wheel
+    assert wheel.parent_hit.inside
+    assert wheel.parent_rim_hits == 32
+    refute wheel.readable.hit.inside
+    assert Enum.map(wheel.openings, & &1.rim_hits) == [0, 0]
+    assert wheel.inverse == wheel.center
+    assert wheel.mount == nil and wheel.outgoing_course == nil
+    assert length(reading.targets) == 9
+    assert Enum.map(reading.targets, & &1.id) == RuggingSteering.target_ids()
+    [u, v, n] = reading.wall.gallery
+    assert reading.wall.restep == [Enum.map(u, &-/1), v, Enum.map(n, &-/1)]
+    assert length(reading.wall.ordered_four) == 4
+  end
+end

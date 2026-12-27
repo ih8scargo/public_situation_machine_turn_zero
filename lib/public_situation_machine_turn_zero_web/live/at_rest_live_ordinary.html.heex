@@ -1320,6 +1320,27 @@
                 <label>Source surface
                   <select data-en-purchasing-relation></select>
                 </label>
+                <details :if={@succession} id="at-rest-regarding-wheel">
+                  <summary>Steering Wheel FOR Regarding</summary>
+                  <p>Turn the Wheel to Regard this piece. Return brings you back to the piece you were Regarding.</p>
+                  <canvas data-rs-dial width="180" height="180" class="max-w-full h-auto"
+                    role="img" aria-label="Projected Cylinder rim, center, and current Regarding bearing"></canvas>
+                  <div class="at-rest-theatre-controls">
+                    <label>Piece
+                      <select id="at-rest-wheel-target" data-rs-target phx-update="ignore"></select>
+                    </label>
+                    <button type="button" data-rs-steer="previous">Previous Faceting</button>
+                    <button type="button" data-rs-steer="next">Next FOR Regarding</button>
+                    <button type="button" data-rs-action="return">Return from the Wheel</button>
+                    <button type="button" data-rs-action="keep">Remember this Regard</button>
+                    <button type="button" data-rs-action="recall">Recover saved Regard</button>
+                  </div>
+                  <p data-rs-wheel-status role="status"></p>
+                  <details>
+                    <summary>Signed face, projection and Return</summary>
+                    <pre data-rs-wheel-reading class="whitespace-pre-wrap"></pre>
+                  </details>
+                </details>
                 <details data-en-purchasing-closure hidden>
                   <summary>PRETEND the returning point on the NINTH Square</summary>
                   <canvas data-en-purchasing-closure-screen width="224" height="224" class="max-w-full h-auto" role="img"
@@ -1713,6 +1734,38 @@
           <button type="button" data-understage="return">Return from Understage</button>
           <span id="at-rest-understage-return-status" role="status"></span>
         </div>
+        <details :if={@succession} id="at-rest-rugging" data-reference={@rugging_steering_reference}>
+          <summary>Groundward HERE HERE · Rugging</summary>
+          <p>Here is the ground beneath your feet. This Square keeps your place when you turn to Regard.</p>
+          <canvas data-rs-ground width="320" height="240" class="max-w-full h-auto"
+            role="img" aria-label="Groundward FOUR, two circle contact trials, and the FORE EDGE"></canvas>
+          <div class="at-rest-theatre-controls">
+            <label>Signed chart
+              <select data-rs-chart><option>A</option><option>B</option></select>
+            </label>
+            <button type="button" data-rs-pose="standing">Regard from standing</button>
+            <button type="button" data-rs-pose="seated">PRETEND from the Seat</button>
+            <button type="button" data-rs-pose="table">COB UP BY ONE</button>
+            <button type="button" data-rs-pose="underside">FROM DOWN UNDER</button>
+            <label>Sacral quarter turn
+              <select data-rs-quarter>
+                <option value="0">0°</option><option value="1">90°</option><option value="2">180°</option>
+                <option value="3">270°</option><option value="4">360° · Return</option>
+              </select>
+            </label>
+            <label><input type="checkbox" data-rs-counter checked /> Keep the Eye bearing</label>
+            <button type="button" data-rs-action="away">Set this Regard aside</button>
+            <button type="button" data-rs-action="resume">Resume this Regard</button>
+            <button type="button" data-rs-action="return">Return to entering Regard</button>
+            <button type="button" data-rs-action="keep">Remember this Regard</button>
+            <button type="button" data-rs-action="recall">Recover saved Regard</button>
+          </div>
+          <p data-rs-ground-status role="status"></p>
+          <details>
+            <summary>Groundward, native offsets and support</summary>
+            <pre data-rs-ground-reading class="whitespace-pre-wrap"></pre>
+          </details>
+        </details>
         <details id="at-rest-four-crossing">
           <summary>FOUR fours · corner Regarding</summary>
           <label for="at-rest-four-crossing-chart">Signed chart</label>
