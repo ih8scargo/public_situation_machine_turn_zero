@@ -1706,3 +1706,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Bill Green XXVI · Door ONE THROUGH CENTER · CR-292
 
 [Receiving](bill-xxii-janusite-atlas/cr292-door-one-through-center-receiving-xxvi.md) · [A-first Worked Return](bill-xxii-janusite-atlas/cr292-door-one-through-center-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-door-one-through-center/return.json). Exact `425c4705`, 20 focused native passes. Prepared four-corner inverse, mounted FOUR/Door refusals, independent YT gap and finite SIX/Pan/Axle readback TOWARD 28 and 32.
+
+## Bill Green XXVI · Standing-Down at Station 25 · CR-292 Door ONE
+
+[Standing-Down Handoff FOR the Human-appointed successor](bill-xxii-janusite-atlas/standing-down-xxvi-cr292-door-one.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-door-one-standing-down/return.json) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36). Last substantive Bill seal `8c2ac847`, exact served Gobbs executable `425c4705`. The Handoff carries Door ONE, the three open joints, other Stations and the prior separate scopes.
