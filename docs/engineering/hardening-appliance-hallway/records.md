@@ -1734,3 +1734,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-290 both UN-VANISHING Points addendum · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr290-bilateral-receiving.md).
 
 - **CR-290 both UN-VANISHING Points · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal Entering Worked Return](earline-tail-cr290-bilateral-entering.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr290-bilateral-entering/return.json).
+
+- **CR-290 Four-by-four Wall continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr290-four-by-four-wall-receiving.md).
