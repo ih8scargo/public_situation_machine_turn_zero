@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-291
 
+[CR-291 THROUGH SIX TOWARD FIVE · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1af342c076f2b0b29933e5414b2236922b467247/docs/correspondencing/inspectioning-er-mobs-receiving-cr291-through-six-toward-five.md) · Direct Human hand-delivery at the ordinary Station. The Seat-back CAP, Station 26 and exact Letter occurrence enter independent inspection.
+
 [CR-291 Eight-Bearing recommissioning · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9c77244e38f54ef4ad7dd768f0bd348417dcf3f0/docs/correspondencing/inspectioning-er-mobs-receiving-cr291-eight-bearing-inspection.md) · Direct Human hand-delivery at the ordinary Station.
 
 [CR-291 Eight-Bearing recommissioning · Independent interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2dbcff10334f79c6934e8c192062ebf13a705584/docs/correspondencing/inspectioning-er-mobs-cr291-eight-bearing-inspection-interim.md) · K-03 backward extension and K-04 shell/plane split reproduced. Current round entered on Gobbs’s sealed Both HALFs.
