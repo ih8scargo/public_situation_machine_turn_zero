@@ -260,7 +260,16 @@ export class DirectedHarbor {
     listen(this.part("marble-chart"), "change", () => this.presentMarble())
     listen(this.part("recepting"), "toggle", () => this.presentRecepting())
     listen(this.part("recepting-chart"), "change", () => this.presentRecepting())
-    for (const key of ["kind","start","count","bearing","pupil","invitation","section"]) {
+    listen(this.part("lesson-read"), "click", () => this.lessonAction())
+    listen(this.part("lesson-actions"), "click", event => {
+      const decision = event.target.closest("button[data-lesson-decision]")?.dataset.lessonDecision
+      if (decision) this.lessonAction(decision)
+    })
+    listen(this.part("lesson-furnish"), "click", () => this.lessonAction("furnish"))
+    listen(this.part("lesson-answer"), "change", () => this.lessonControls())
+    listen(this.part("lesson-example"), "change", () => this.lessonExample())
+    this.lessonExample()
+    for (const key of ["kind","start","count","bearing","pupil","invitation","section","lesson-offer"]) {
       listen(this.part(key),"input",() => {
         this.clear(false,key==="kind")
         if (["start","count","bearing"].includes(key) && this.own?.selected) {
@@ -272,6 +281,8 @@ export class DirectedHarbor {
   }
 
   clear(reset=false,forget=reset) {
+    this.clearLesson()
+    this.part("lesson-returned").textContent = ""
     if (this.ticket || this.request || this.stagedCenter) {
       this.host.appliance.sendPreference("at-rest-harbor-exchange",{action:"return"},()=>{})
     }
@@ -314,6 +325,7 @@ export class DirectedHarbor {
     this.part("status").textContent = this.part("result").textContent = ""
     if (forget) {
       this.part("section").checked = false
+      this.part("lesson-offer").checked = false
       this.own = null
       this.part("outbox").hidden = true
       this.part("issued").replaceChildren()
@@ -549,8 +561,113 @@ export class DirectedHarbor {
     }
   }
 
+  lessonExample() {
+    const example = this.part("lesson-example").value
+    const paths = {
+      direct:"A precedes B → C follows B.",
+      help:"A precedes B → comparison → A precedes B → C follows B.",
+      decline:"A precedes B → offered and declined → C follows B.",
+      revisit:"A precedes B → declined → fresh help election → comparison → A precedes B → C follows B."
+    }
+    this.part("lesson-example-route").textContent = paths[example]
+  }
+
+  clearLesson() {
+    this.lesson = this.lessonRequest = null
+    if (!this.part("lesson-private")) return
+    this.part("lesson-private").hidden = true
+    this.part("lesson-status").textContent = ""
+    this.part("lesson-source").textContent = ""
+    this.part("lesson-routes").replaceChildren()
+    this.part("lesson-answer").replaceChildren(new Option("Choose a result", ""))
+    this.lessonControls()
+  }
+
+  lessonControls() {
+    const available = this.lesson?.actions ?? []
+    const waiting = Boolean(this.lessonRequest)
+    for (const button of this.part("lesson-actions").querySelectorAll("[data-lesson-decision]"))
+      button.disabled = waiting || !available.includes(button.dataset.lessonDecision)
+    this.part("lesson-answer").disabled = waiting || !available.includes("furnish")
+    this.part("lesson-furnish").disabled =
+      waiting || !available.includes("furnish") || !this.part("lesson-answer").value
+  }
+
+  lessonAction(decision) {
+    const staged = this.stagedCenter
+    const {host, part} = this
+    if (!staged?.selection || !this.panel.open || !host.element("harbor").open) {
+      this.clearLesson()
+      part("lesson-status").textContent = "Stage the current authorized offer from your own HERE before reading the lesson."
+      return
+    }
+    if (this.lessonRequest || (decision && !this.lesson?.actions.includes(decision))) return
+    const request = this.lessonRequest = Symbol()
+    this.lessonControls()
+    host.appliance.sendPreference("at-rest-incoming-five", {
+      action:decision ? "lesson-act" : "lesson-read", reference:staged.reference,
+      source:host.source, chart:staged.chart,
+      lesson:decision ? {decision, revision:this.lesson.revision, condition:this.lesson.condition,
+        result:decision === "furnish" ? part("lesson-answer").value : undefined} : undefined
+    }, reply => {
+      if (this.lessonRequest !== request || this.stagedCenter !== staged) return
+      this.lessonRequest = null
+      if (!reply.lesson) {
+        this.clearLesson()
+        part("lesson-status").textContent = reply.lesson_refusal ?? reply.refusal ??
+          "Recover your current signed offer and receiving FIVE."
+        return
+      }
+      this.renderLesson(reply.lesson, reply.lesson_refusal)
+    })
+  }
+
+  renderLesson(lesson, refusal) {
+    this.lesson = lesson
+    const {part} = this
+    const reference = lesson.reference
+    const section = part("lesson-private")
+    section.hidden = false
+    const mark = read => `${read.words} · marks ${read.range.join("–")}`
+    part("lesson-status").textContent = [
+      lesson.location,
+      refusal && "That act needs the current lesson decision. Read it again before trying another.",
+      lesson.returned_result && `You elected to furnish “${lesson.returned_result.text}” to the Teacher.`
+    ].filter(Boolean).join(" ")
+    part("lesson-source").textContent =
+      `Garden Notes · source TURN ${reference.turn} · file revision ${reference.file.revision} · receiving chart ${lesson.chart}.`
+    part("lesson-reference").textContent = `${mark(reference.first)} → ${mark(reference.second)}.`
+    part("lesson-offer-reading").textContent = lesson.actions.includes("enter") ?
+      `IF you ask at “${reference.first.words}”, THEN this comparison is available: ${reference.condition.then}` : ""
+    const names = {start:reference.first.words, help:"Requested comparison", enter:"Entered comparison",
+      decline:"Declined comparison", cancel:"Cancelled help", resume:`Returned to ${reference.first.words}`, continue:reference.second.words}
+    part("lesson-routes").replaceChildren(...lesson.courses.map(events => {
+      const li = document.createElement("li")
+      li.textContent = events.map(event => names[event.decision]).join(" → ")
+      return li
+    }))
+    const receiving = lesson.receiving
+    const filed = receiving.prepared_seventh
+    part("lesson-frame").textContent = [
+      `Receiving FIVE ${receiving.five.slice(0,12)} · retained FOUR · TURN ${receiving.turn}.`,
+      `Signed source bearing ${receiving.purchasing_angle.signed.toFixed(6)}°.`,
+      receiving.authored_point ?
+        `Original source mark at (${receiving.authored_point.map(n => n.toFixed(6)).join(", ")}) · Chart ${lesson.chart}.` :
+        "An authored fifthPoint for this lesson encounter remains held.",
+      filed && `Prepared SEVENTH · prior TURN ${filed.turn} · source fraction retained with this FIVE.`,
+      receiving.prepared_u13 && "Prepared U13 retains sample 72 and its own TWO. The installed transfer remains held.",
+      lesson.comparison
+    ].filter(Boolean).join(" ")
+    const answer = part("lesson-answer")
+    const prior = answer.value
+    answer.replaceChildren(new Option("Choose a result", ""), ...lesson.answers.map(text => new Option(text,text)))
+    answer.value = lesson.returned_result?.text ?? prior
+    this.lessonControls()
+  }
+
   incomingFive(action) {
     const {host, part, stagedCenter} = this
+    if (action === "return") this.clearLesson()
     if (!stagedCenter?.selection || !this.panel.open || !host.element("harbor").open || this.fiveRequest) return
     if (stagedCenter.recovery) {
       stagedCenter.recovery.then(current => {
@@ -1040,6 +1157,7 @@ export class DirectedHarbor {
       if (["prepare","hail"].includes(action)) {
         packet.pupil = part("pupil").value
         if (part("section").checked) packet.includeSection = true
+        if (part("lesson-offer").checked) packet.lessonComparison = true
       }
     }
     if (["fashion","hail","respond"].includes(action)) {
@@ -1254,6 +1372,8 @@ export class DirectedHarbor {
         }
       } else if (reply.outgoing && reply.current) {
         const m=reply.metadata
+        part("lesson-returned").textContent = reply.elected_lesson_result ?
+          `The Student elected to furnish: “${reply.elected_lesson_result.text}”` : ""
         status.textContent="Current private Hailing · "+reply.outcome+". "+
           (reply.hailingReceived ? "Receipt of this Hailing recorded separately." : "No explicit receipt recorded.")+
           " Marks "+m.extent.join("–")+" · "+m.file.id+" · revision "+m.file.revision+

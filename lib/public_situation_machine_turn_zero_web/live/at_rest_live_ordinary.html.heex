@@ -776,6 +776,10 @@
                       <input type="checkbox" data-en-ex-section />
                       Offer Receipt of Hailing at the other TWO. On acceptance, share the selected J06 geometry, signed section, Squares and Ray references for this comparison.
                     </label>
+                    <label>
+                      <input type="checkbox" data-en-ex-lesson-offer />
+                      Offer the optional Garden Notes comparison and allow the recipient to return an elected result.
+                    </label>
                     <button type="button" data-docent="furnishing-ex-prepare">Preview the private particulars</button>
                     <button type="button" data-docent="furnishing-ex-hail" hidden>Make this private Hailing available</button>
                   </div>
@@ -826,6 +830,48 @@
                     </details>
                   </section>
                 </fieldset>
+                <details data-en-ex-lesson>
+                  <summary>Where did I leave the lesson?</summary>
+                  <button type="button" data-en-ex-lesson-read>Read my authorized lesson</button>
+                  <p data-en-ex-lesson-status role="status"></p>
+                  <p data-en-ex-lesson-returned></p>
+                  <section data-en-ex-lesson-private hidden aria-label="My private lesson route">
+                    <p data-en-ex-lesson-source></p>
+                    <div class="flex flex-wrap gap-2" data-en-ex-lesson-actions>
+                      <button type="button" data-lesson-decision="start">Begin at the first constraint</button>
+                      <button type="button" data-lesson-decision="help">Ask for the optional comparison</button>
+                      <button type="button" data-lesson-decision="enter">Enter the comparison</button>
+                      <button type="button" data-lesson-decision="decline">Decline the comparison</button>
+                      <button type="button" data-lesson-decision="cancel">Cancel help and return</button>
+                      <button type="button" data-lesson-decision="resume">Return to the first constraint</button>
+                      <button type="button" data-lesson-decision="continue">Go to the second constraint</button>
+                    </div>
+                    <p data-en-ex-lesson-offer-reading></p>
+                    <dl>
+                      <dt>Furnished reference order</dt><dd data-en-ex-lesson-reference></dd>
+                      <dt>My visit order</dt><dd><ol data-en-ex-lesson-routes></ol></dd>
+                    </dl>
+                    <p data-en-ex-lesson-frame></p>
+                    <label>Result I elect to return
+                      <select data-en-ex-lesson-answer>
+                        <option value="">Choose a result</option>
+                      </select>
+                    </label>
+                    <button type="button" data-en-ex-lesson-furnish disabled>Furnish this result to the Teacher</button>
+                  </section>
+                  <details>
+                    <summary>Detached PRETEND comparison at an equal endpoint</summary>
+                    <label>Example route
+                      <select data-en-ex-lesson-example>
+                        <option value="direct">Pass directly</option>
+                        <option value="help">Ask and enter</option>
+                        <option value="decline">Ask and decline</option>
+                        <option value="revisit">Decline, then revisit</option>
+                      </select>
+                    </label>
+                    <p data-en-ex-lesson-example-route></p>
+                  </details>
+                </details>
                 <fieldset data-en-ex-center-clip hidden>
                   <legend>FIVE · Observationing Harbor Purchasing Surfacing</legend>
                   <label>

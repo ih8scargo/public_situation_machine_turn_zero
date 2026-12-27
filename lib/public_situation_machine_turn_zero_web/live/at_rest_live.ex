@@ -1725,7 +1725,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          fields <-
            Map.take(
              params,
-             ~w(purpose kind reference chart binding occasion pupil invitation outgoing start count bearing includeSection extent phase section term recipient registration center direction pathway_receipt)
+             ~w(purpose kind reference chart binding occasion pupil invitation outgoing start count bearing includeSection lessonComparison extent phase section term recipient registration center direction pathway_receipt)
            ),
          {:ok, packet} <- harbor_packet(action, params, fields, scope, previous),
          {:ok, reply} <-
@@ -2166,20 +2166,25 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             context.receiver_revision},
          {^scope, staged_packet, stage, reference} <- socket.assigns[:harbor_center],
          true <- reference == params["reference"] and stage.chart == params["chart"],
-         action when action in ["elect-five", "read-five", "return-five"] <- params["action"],
+         action when action in ~w(elect-five read-five return-five lesson-read lesson-act) <-
+           params["action"],
          native_action = if(action == "return-five", do: "read-five", else: action),
-         {:ok, %{ordinary_five: five}} <-
+         {:ok, reply} <-
            Grounding.harbor_center_read(
              owner,
              holding,
              Enum.take(context.receiver_revision, 3),
-             staged_packet,
+             Map.put(staged_packet, "lesson", params["lesson"]),
              native_action
            ) do
       reply =
-        if action == "return-five",
-          do: %{returned: five.retained_four, receipt: five.receipt, chart: five.chart},
-          else: %{ordinary_five: five}
+        case {action, reply} do
+          {"return-five", %{ordinary_five: five}} ->
+            %{returned: five.retained_four, receipt: five.receipt, chart: five.chart}
+
+          _ ->
+            reply
+        end
 
       {:reply, reply, socket}
     else

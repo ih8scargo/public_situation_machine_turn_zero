@@ -6,8 +6,9 @@ const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const wobbling = process.env.PSM_CR289_WOBBLING === "1"
 const fiveStations = process.env.PSM_CR290_STATIONS === "1"
+const lessons = process.env.PSM_CR290_COB === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
-assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404|4406|4408|4410)\/machine\/at-rest$/)
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404|4406|4408|4410|4412)\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
 const browser = await chromium.launch({
@@ -605,7 +606,17 @@ async function checkHailing(pair) {
 
   const stage = chart => pupil.send({action:"stage-center", ...invite, chart,
     registration:receipt.registration, center:receipt.projected_hailing.charts[chart].own_two})
-  assert.ok((await stage(side)).stage)
+  const firstStage = await stage(side)
+  assert.ok(firstStage.stage, firstStage.refusal)
+  if (lessons) {
+    const read = fields => pupil.native("at-rest-incoming-five", {
+      action:"lesson-read", reference:firstStage.center_clip, chart:side, ...fields
+    })
+    assert.match((await read()).lesson_refusal ?? "", /retained matching pathway/)
+    assert.ok((await read({chart:side === "A" ? "B" : "A"})).refusal)
+    const received = await pupil.native("at-rest-situation-pathway", {action:"receive", invitation:pair.pathway})
+    assert.ok(received.received?.id, received.refusal)
+  }
   const conjoint = pupil.page.locator("#at-rest-conjoint")
   const wall = conjoint.locator("[data-seated-wall]")
   if (await conjoint.getAttribute("open") === null) await pupil.press(conjoint.locator(":scope > summary"))
@@ -641,9 +652,87 @@ async function checkHailing(pair) {
   const restored = await stage(other)
   assert.equal((await five("read-five",other,restored.center_clip)).ordinary_five?.receipt, selected)
   const teacher = await enter(pair.teacher,"pointer")
+  if (lessons) {
+    const outcome = () => teacher.send({action:"outcome", outgoing:pair.outgoing})
+    assert.equal((await outcome()).elected_lesson_result, null)
+    const fromPupil = pupil.part("lesson")
+    const lessonStatus = pupil.part("lesson-status")
+    const established = pupil.part("lesson-private")
+    const click = action => pupil.press(established.locator(`[data-lesson-decision="${action}"]`))
+    const revealLesson = async chart => {
+      await pupil.part("harbor-chart").selectOption(chart)
+      await pupil.fill(pair.invitation)
+      await pupil.act("metadata", /Receipt of Hailing/)
+      await pupil.act("stage-center", /Staged toward my TWO CENTER/)
+      await pupil.reveal(fromPupil, pupil.part("lesson-read"))
+      await pupil.press(pupil.part("lesson-read"))
+      await established.waitFor()
+    }
+    await revealLesson(side)
+    await lessonStatus.getByText(/No encounter has been recorded/).waitFor()
+    await click("start")
+    await lessonStatus.getByText(/No comparison visit/).waitFor()
+    await click("continue")
+    await lessonStatus.getByText(/You reached ‘C follows B’/).waitFor()
+    await click("start")
+    await click("help")
+    await lessonStatus.getByText(/asked for the comparison/).waitFor()
+    await click("decline")
+    await lessonStatus.getByText(/You declined the comparison/).waitFor()
+    await click("help")
+    await click("enter")
+    await lessonStatus.getByText(/opened the comparison/).waitFor()
+    await click("resume")
+    await lessonStatus.getByText(/came back to that mark/).waitFor()
+    await click("continue")
+    await lessonStatus.getByText(/You reached ‘C follows B’/).waitFor()
+    let routes = await pupil.part("lesson-routes").locator("li").allTextContents()
+    assert.deepEqual(routes, [
+      "A precedes B → C follows B",
+      "A precedes B → Requested comparison → Declined comparison → Requested comparison → Entered comparison → Returned to A precedes B → C follows B"
+    ])
+    assert.equal((await outcome()).elected_lesson_result, null)
+    await pupil.page.reload()
+    await pupil.open()
+    await revealLesson(other)
+    await lessonStatus.getByText(/came back to that mark/).waitFor()
+    assert.deepEqual(await pupil.part("lesson-routes").locator("li").allTextContents(),routes)
+    assert.equal((await pupil.snapshot()).standing.turn,recipientBefore.standing.turn)
+    const currentStage = await stage(other)
+    const packet = {reference:currentStage.center_clip,chart:other}
+    const current = await pupil.native("at-rest-incoming-five", {action:"lesson-read", ...packet})
+    assert.ok(current.lesson, JSON.stringify(current))
+    assert.equal(current.lesson.receiving.five,selected)
+    assert.equal(current.lesson.receiving.turn,0)
+    const wrong = await pupil.native("at-rest-incoming-five", {action:"lesson-act", ...packet,
+      lesson:{decision:"start", revision:current.lesson.revision, condition:"substituted"} })
+    assert.equal(wrong.lesson_refusal,"stale_lesson_decision")
+    const stale = await pupil.native("at-rest-incoming-five", {action:"lesson-act", ...packet,
+      lesson:{decision:"start", revision:0, condition:current.lesson.condition} })
+    assert.equal(stale.lesson_refusal,"stale_lesson_decision")
+    assert.equal(stale.lesson.revision,current.lesson.revision)
+    const foreign = await teacher.native("at-rest-incoming-five", {action:"lesson-read", ...packet})
+    assert.ok(foreign.refusal)
+
+    await revealLesson(other)
+    await pupil.part("lesson-answer").selectOption("I placed A before B.")
+    await pupil.press(pupil.part("lesson-furnish"))
+    await lessonStatus.getByText(/You elected to furnish/).waitFor()
+    const furnished = await outcome()
+    assert.deepEqual(Object.keys(furnished.elected_lesson_result).sort(),["condition_revision","text"])
+    assert.equal(furnished.elected_lesson_result.text,"I placed A before B.")
+    const teacherPacket = JSON.stringify(furnished)
+    assert.doesNotMatch(teacherPacket,/Requested comparison|Declined comparison|mark_identity|resumed_at|courses/)
+    assert.equal(await pupil.part("lesson-furnish").isDisabled(),true)
+  }
   assert.equal((await teacher.send({action:"withdraw", outgoing:pair.outgoing})).withdrawn, true)
   assert.ok((await five("read-five",other,restored.center_clip)).refusal)
   assert.ok((await stage(other)).refusal)
+  if (lessons) {
+    await pupil.press(pupil.part("lesson-read"))
+    await pupil.part("lesson-status").getByText(/Recover this owner's current grant/).waitFor()
+    await pupil.part("lesson-private").waitFor({state:"hidden"})
+  }
   if (fiveStations) {
     const withdrawn = await pupil.snapshot()
     assert.equal(withdrawn.standing.turn, recipientBefore.standing.turn)
@@ -651,7 +740,7 @@ async function checkHailing(pair) {
   }
   await teacher.ctx.close()
   await pupil.ctx.close()
-  return {supplier:pair.supplier, charts, reloadedFirst:other, turn:0, sameReceipt:true, withdrawal:true}
+  return {supplier:pair.supplier, charts, reloadedFirst:other, turn:0, sameReceipt:true, withdrawal:true, privateLesson:lessons}
 }
 
 try {
