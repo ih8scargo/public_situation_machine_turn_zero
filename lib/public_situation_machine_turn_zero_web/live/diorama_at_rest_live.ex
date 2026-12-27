@@ -220,13 +220,16 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
             <p data-cage-seat></p>
             <details data-cage-detail hidden>
               <summary>Groundward source and registration</summary>
-              <p>
+              <p :if={@ninth}>
                 <a href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9910ffced5644fe7c517187286181fb9440d2f43/docs/architecture/constitutional-operationings/seventh-constitutional-succession.md#L32">
                   Filed EIGHTH / NINTH Inscriptioning
                 </a>
                 relates the inspected geometry and the Flat readback of the same source.
                 The signed attachment to this selected underside face remains held.
               </p>
+              <blockquote :if={@ninth}>
+                THE COB STANDS UP OVER ACROSS FROM THERE TOWARD HERE, FROM MY REGARDING FROM HERE OVER ACROSS TOWARD THERE.
+              </blockquote>
               <p data-cage-source></p>
               <p data-cage-signed></p>
               <p data-cage-post></p>

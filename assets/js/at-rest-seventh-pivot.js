@@ -33,7 +33,7 @@ export class SeventhPivot {
     this.route.replaceChildren(...this.register.charts.A.map(row =>
       new Option(row.index === 0 ? "ZERO · origin" : row.index === 32 ? "32 · Return endpoint" : String(row.index), String(row.index))))
     this.route.value = "24"
-    const {documentary, spans, relations, tail} = this.register
+    const {documentary, spans, relations, tail, independent_clearance: clearance} = this.register
     write(this.field("documentary"), [
       ...documentary.map(row => `${row.id} · ${row.role} · ${row.relation}${row.reciprocal ? ` · reciprocal ${row.reciprocal}` : ""}.`),
       "",
@@ -42,6 +42,8 @@ export class SeventhPivot {
       `${relations.computatorium.source}. The vertical rail retains ${relations.computatorium.rail.length} independent addresses.`,
       `Appointed Cage ${relations.cage.elected_grid.join(" × ")} · ${relations.cage.cells} cells from ${relations.cage.endpoints.join(" through ")}. Its correspondence to the ring requires a signed mapping.`,
       `TEN Motor Cards carry ${relations.cards.length} registered cards, with separate A/B facings. The Wheel Cylinder and NINTH Flat keep their respective sources. NINE Facetings need a signed crosswalk.`,
+      `Independent EIGHT slice comparison · ${clearance.scope}: above ${clearance.degrees}°. ${clearance.source}.`,
+      ...relations.inscription_offices.map(row => `${row.id} · ${row.office} · ${row.glyph}.`),
       `FIFTH ${relations.fifth.available} EX-TENT and the original mark retain their existing authority. The same-occurrence Door receiver and recipient rolling stay held.`
     ].join("\n"))
     this.selectFocus = null

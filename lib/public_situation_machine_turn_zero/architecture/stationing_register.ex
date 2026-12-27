@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StationingRegister do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestPipeFaces,
+    AtRestRibbonRegistration,
     CageCensus,
     CardRelationings,
     Computatorium,
@@ -30,7 +31,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StationingRegister do
     {32, "Return FOR Constitutioning Human", "8 × 4 documentary Return and EYE BAR"}
   ]
 
-  @spans [{0, 12}, {0, 20}, {0, 24}, {20, 24}, {20, 32}, {24, 32}, {0, 32}]
+  @spans [{0, 12}, {12, 24}, {0, 16}, {0, 20}, {0, 24}, {20, 24}, {20, 32}, {24, 32}, {0, 32}]
 
   def read do
     ring = AtRestPipeFaces.ring_points()
@@ -53,6 +54,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.StationingRegister do
       charts: Map.new(~w(A B), &{&1, signed_ring(ring, &1)}),
       spans: Enum.map(@spans, &span(&1, edges)),
       closure_gap: norm(sub(List.last(ring), hd(ring))),
+      independent_clearance: %{
+        degrees: "6.872724425046429",
+        scope: "Sufficient continuous bound for the fixed EIGHT slice only",
+        source: "Projectioning-er CR-292 fixed SIX Return · ledger.md"
+      },
       reciprocals: [
         %{
           id: "scissors",
@@ -84,6 +90,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StationingRegister do
           address_to_ring: :unknown
         },
         cards: EncompassingCards.index(),
+        inscription_offices: AtRestRibbonRegistration.offices(),
         ninth: %{
           flat: perch.readable.id,
           flat_source: perch.ancestry.flat,
