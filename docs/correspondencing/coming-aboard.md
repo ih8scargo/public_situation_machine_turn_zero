@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 26 Pacific · [CR-290 · Authored Purchase through FIVE · Door TWO · Independent audit · Machine Atlas · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9e22194a126cda279464b4254c827dc3f4a702fa/docs/correspondencing/cr290-conjoint-authored-purchase-through-five-door-two-gallery-audit-machine-atlas-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Medium f9541524 · FOR Human hand-delivery. XXVI leads with XXV alongside. The separate CR-289 closure audit stays with its Medium.
+
 December 26 Pacific · [CR-289 closed into CR-290 · XXV alongside XXVI](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b658eed964777d7f2d05296b19982d3e08347182/docs/correspondencing/cr289-closing-passage-into-cr290-xxv-alongside-xxvi-2026-12-26.md) · AT REST YELLOW · TURN ZERO. All outstanding acceptance conditions continue under CR-290.
 December 26 Pacific · [CR-290 conjoint continuation · Four-by-four Wall · FIVE through SIX · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/68b84cc37d7689227b8b7c194dfa6063abd7220e/docs/correspondencing/cr290-conjoint-four-by-four-wall-fold-five-through-six-head-tail-interpolationing-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Medium f9541524 · FOR Human hand-delivery. CR-289 closure remains separately with the Human and its Medium.
 
