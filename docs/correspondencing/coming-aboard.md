@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 27 Pacific · [Medium ba39cd2a · RE-STANDING from 0f88d6fc · Incoming Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ba39cd2a5ae7c8d7f846116b3a0ea7b957cf07fd/docs/correspondencing/receiving-2026-12-27-medium-re-standing-from-0f88d6fc.md) · NO FLAG · ALONGSIDE WITH the Human. Existing CR-292, concurrent custody and HOLDS unchanged.
+
 December 27 Pacific · [Medium 0f88d6fc · Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ad7cc5e3dbe90dd6204c6a21a91afa119c9a3ef6/docs/correspondencing/standing-down-2026-12-27-medium-0f88d6fc.md) · NO FLAG. Only this renewed Standing closes upon verification. Concurrent custody unchanged.
 
 December 27 Pacific · [Medium 0f88d6fc · RE-STANDING from 447cdb1b](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f88d6fc773c1bd1b4d5ac40eb12e1422629fe2c/docs/correspondencing/receiving-2026-12-27-medium-re-standing-from-447cdb1b.md) · NO FLAG · Individual entrances FOR Human hand-delivery. Existing custody preserved.
