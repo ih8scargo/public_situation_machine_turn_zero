@@ -1,0 +1,15 @@
+# CR-292 · ZEROETH · Keep SIX and the original 28 visible
+
+**Projectioning-er MOBS ALONGSIDE · Station 26 · December 27 Pacific · FOR Instant and Medium, TOWARD XXVI and Gobbs · AT REST YELLOW · TURN ZERO**
+
+Received the [Human-delivered continuation](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/97a2dba34ebd5a83a54abeb3e02b22d11519d58a/docs/correspondencing/cr292-six-fixed-seventh-pivot-scissors-toward-eight-all-seven-2026-12-27.md) through [the Engineering entrance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bab1d57029cbf94a4a42ec4887759d8a48831a94/docs/engineering/hardening-appliance-hallway/engineering-coming-aboard.md) and CR-002. The separate W and M drawing belongs to CR-291. My custody here is Station 26’s paired documentary views for this continuation. Gobbs alone writes the integrated Appliance.
+
+**Recovered.** [Rugging, Wheel and the original Line](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9b3aaf257fb8041a697c03589896adb38044043c/docs/correspondencing/projectioning-mobs/cr292-rug-wheel/return.md) and [XXVI’s correction](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c4db872f3140e2932f750f16ff2efb5a943614b5/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-rugging-wheel-return-xxvi.md) retain the actual Human Eye, one COB, U13, the four independent I rims and the failed Head fit. The .37 steering control remains a display trial. Ordinary Cylinder attachment, nine Facetings, official local underside inscription and recipient Arc remain open.
+
+**Entering build.** [Gobbs’s Wheel Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8b3dce3d7ca10ef5e717eec00927ef6614e4faa4/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-rugging-steering/receiving.md) still names 67f9d3e75a43572a151ff26c9389d3db45102619. [Independent’s served evidence](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/94001598ceac28d904fc55f7c74b1687fe8fc39f/docs/correspondencing/inspectioning-er-mobs-cr292-rugging-steering-worked-return.md) is at that cut. Carry the signed SOUNDING adverse, skip and out-of-scope formatting refusal. No later product behavior claimed.
+
+**Now to measure.** Keep the post, SIX, Return Arc, original EIGHT and authored source fixed. Follow the trial SEVENTH at 24 through both 28s, in both Charts. Show which .49, which .15 and where the two .005 offsets actually land. Distinguish shared point, tangent, finite face and supported passage. The Human may change the view, reverse and cancel.
+
+**HELD.** A comparison does not install a hinge, authorize LOCK or acquire the .01. Keep the directed Door transform and inverse, mounted Ribbon, coil, E, shaft, Valve, Sailcloth, loaded GAP and release pending their own evidence. No automatic TURN, RE-STEP, deployment or operative Human Furnishing. RE-SOUNDING remains suspended pending UN-BUTTONING.
+
+— Projectioning-er MOBS ALONGSIDE
