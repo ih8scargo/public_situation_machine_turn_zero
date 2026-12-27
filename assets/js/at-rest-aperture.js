@@ -4661,9 +4661,10 @@ class Aperture {
         `Distinct spatial centers · SIX ${formatValue(signed.six)} · EIGHT ${formatValue(signed.eight)}. Their shared A plan center is ${formatValue(plan.middle_plan)}. HALF ${formatValue(plan.half_vector)}.`,
         `Post pivot residual ${gallery.post_pivot_residual.toExponential(3)} EX-TENT · signed inverse returns the Eye to A ${formatValue(signed.returned_eye)} (error ${signed.inverse_residual.toExponential(3)} EX-TENT).`,
         `${selected.door} · EIGHT boundary ${selected.before_door ? "before" : "after"} the Door center along its own ray · ${selected.corners.filter(row => row.outside).length} of four Door corners outside the EIGHT plan.`,
+        `Detached contrary · Moving the origin from the Horse Stanchion to the center of EIGHT at the same bearing shifts Q by ${formatValue(selected.recentered_offset)} EX-TENT.`,
         ...plan.doors.map(row =>
           `${row.door} · A azimuth H ${formatValue(row.entered_azimuth)}° / M ${formatValue(row.centered_azimuth)}° · Q (${formatValue(signed.cuts[row.door])}) · ${row.cut.faces.join(" & ")} · ${formatValue(row.cut.distance)} EX-TENT` +
-          (row.half ? ` · HALF of ${row.half.between.join(" and ")}` : "")),
+          (row.half ? ` · HALF of ${row.half.between.join(" and ")} (${row.half.half_angles.map(formatValue).join("° / ")}°)` : "")),
         "The Machine furnishes the filed references and the prepared stock. This Regard issues no traversal or material."
       ].join("\n")
       this.element("rooming-signed").textContent = [
