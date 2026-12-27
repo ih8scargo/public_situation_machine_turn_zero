@@ -4729,6 +4729,7 @@ class Aperture {
     const stage = regarding.closure
     const row = course[stage]
     const held = this.native.bar_cross
+    const seatOccasion = this.native.first_touch?.occasion
     const trials = closure.pockets[pocket.ordinal - 1]
     const reading = (label, trial) => `${label} · ${trial.edge ? "upper edge" : trial.finite ? "inside face" : "outside face"} · ` +
       `UV ${formatValue(trial.uv)} · Seat-back ${trial.cap?.replaceAll("_", " ") ?? "clear"} · ` +
@@ -4742,8 +4743,9 @@ class Aperture {
     drawClosureScreen(canvas, closure.screen, row)
     output.textContent = [
       `View ${chart} · ${closure.door} · Pocketing ${pocket.ordinal} · target ${point(pocket.optics[chart].target)}.`,
+      Number.isInteger(seatOccasion) ? `Your Seat occasion ${seatOccasion}.` : "",
       held?.door === "ROOMING/01"
-        ? `Your recorded Door ONE point ${point(held.held.point)} in chart ${held.held.chart} · datum ${held.datum.source} · original TURN ${held.datum.turn}.`
+        ? `Your recorded Door ONE point ${point(held.held.point)} in chart ${held.held.chart} · datum ${held.datum.source} · reference ${held.datum.reference} · original TURN ${held.datum.turn}.`
         : "The seated Eye and this Pocketing remain the prepared comparison sources.",
       `FORE EDGE FROM TURN ZERO · ordered A endpoints ${closure.fore_edge.points.map(point).join(" → ")} · directed +X.`,
       ...closure.sections.map(({depth, row}) =>

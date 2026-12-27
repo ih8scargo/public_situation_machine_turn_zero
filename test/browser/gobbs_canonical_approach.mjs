@@ -175,6 +175,7 @@ try {
         await click(resolve)
         await $("native-status").getByText(/back from .39 to .38.*final .01.*TURN ZERO/).waitFor()
         assert.match(await detail.textContent(), /HOLDING IN STANDING/)
+        assert.match(await detail.textContent(), /Your Seat occasion [0-9]+/)
         assert.match(await detail.textContent(), /FORE EDGE FROM TURN ZERO/)
         assert.match(await detail.textContent(), new RegExp(ordinal === 5 ? "0[.]012289036" : "0[.]010879676"))
         assert.notEqual(await $("rooming-closure-screen").getAttribute("data-point"), "null")
