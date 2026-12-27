@@ -3,23 +3,25 @@
     "commit": "5ecae12847e8b80043823744dcbc3bfd49b1fba3",
     "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr290-intervening-standings/entry.json"
   },
-  "candidate": "03f671d483f60e10a6843b373b4c9a1b48a08afc",
+  "candidate": "911fbde9d51c32149d59bfd92f27d07c0f55cd60",
   "executable": {
     "commit": "e24e9e4e8ba41ed4a9897542c857d92a9d9353f9",
     "profile": "cr290-intervening-standings"
   },
   "register": {
-    "commit": "03f671d483f60e10a6843b373b4c9a1b48a08afc",
+    "commit": "911fbde9d51c32149d59bfd92f27d07c0f55cd60",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
   "changedPaths": [
     "assets/js/at-rest-directed-harbor.js",
     "docs/architecture/constitutional-invariants/rounds/gobbs-cr290-intervening-standings/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr290-intervening-standings/return.json",
     "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr290-intervening-standings.json",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-intervening-standings/interim.md",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-intervening-standings/receiving.md",
     "docs/engineering/hardening-appliance-hallway/records.md",
+    "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr290-intervening-standings.json",
     "lib/public_situation_machine_turn_zero/grounding.ex",
     "lib/public_situation_machine_turn_zero/grounding/harbor_lesson.ex",
     "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
@@ -521,9 +523,9 @@
   "witnesses": {
     "local": {
       "result": "passed",
-      "account": "77 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The full native suite is in progress. The entering sealed full suite reported one inherited signed SOUNDING adverse for assets/js/app.js and one skip.",
+      "account": "77 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, asset build and local Invariants passed. Exact full native suite reported 914 tests, 1 failure, 1 skipped. The failure is the inherited signed SOUNDING browser-consumer check. Restore again returned the changed `assets/js/app.js` consumer in the signed unavailable-resource list. The protected archive and that resource's HELD disposition carry. The full suite ran with a 240-second per-test timeout and four concurrent cases.",
       "evidence": {
-        "commit": "03f671d483f60e10a6843b373b4c9a1b48a08afc",
+        "commit": "911fbde9d51c32149d59bfd92f27d07c0f55cd60",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-intervening-standings/interim.md"
       }
     },
@@ -531,7 +533,7 @@
       "result": "passed",
       "account": "Exact authenticated Chromium on the ordinary AT REST appliance passed both signed chart orders, the native own-Seat/Bar and three-Square course, and two separately issued directed Harbor lessons. The current retained-pathway and FIVE gates preserve original point, datum and FOUR at recipient TURN ZERO. Direct, help, decline and revisit reach the same authorized mark and recover distinct private histories after reversal and reopening. A separately elected result returns to the Teacher. Wrong chart, wrong owner, stale condition, replay and withdrawal refuse. Supplier acquisition was seeded.",
       "evidence": {
-        "commit": "03f671d483f60e10a6843b373b4c9a1b48a08afc",
+        "commit": "911fbde9d51c32149d59bfd92f27d07c0f55cd60",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-intervening-standings/interim.md"
       }
     },
@@ -540,8 +542,12 @@
       "account": "Exact changed executable and bounded witnessed scope furnished for separately appointed independent replay."
     },
     "hosted": {
-      "result": "unexecuted",
-      "account": "Hosted Invariants and public readback follow the local seal."
+      "result": "passed",
+      "account": "The first CR-290 seal passed the mandatory hosted Invariants readback in run 52035195808.",
+      "evidence": {
+        "commit": "911fbde9d51c32149d59bfd92f27d07c0f55cd60",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-intervening-standings/interim.md"
+      }
     },
     "protected-archive": {
       "result": "passed",
