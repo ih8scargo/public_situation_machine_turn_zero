@@ -36,7 +36,7 @@ EIGHT admits angular u=.670692 and moved-origin u=.068877. A hit cannot tell whi
 
 ## What actually intervenes
 
-At each of the eight filed bearings both prepared faces give u=v=.5 with ordered dot −1. The distances 1.500000000 and 3.228035085 distinguish them with their Door and address. The first prepared face is a comparison surface. It has no demonstrated opaque role. All sixteen have positive shell margin. At TWO first, Light is on the wrong side (+.397366596). At TWO second, the Eye reaches opaque Monitor before the center. Those are different observers and tests.
+At each of the eight filed bearings both prepared faces give u=v=.5 with ordered dot −1. The distances 1.500000000 and 3.228035085 distinguish them with their Door and address. The first prepared face is a comparison surface. It has no demonstrated opaque role. **Fifteen centers have positive shell margin. FOUR’s own ray reaches the shell at +2.549509757, then its second center at +3.228035085, margin −.678525328.** That forward extension is distinct from transporting TWO to the same plane behind H. At TWO first, Light is on the wrong side (+.397366596). At TWO second, the Eye reaches opaque Monitor before the center. Those are different observers and tests.
 
 **A further limit for the Gallery reader.** [Seat-back bounds and rear face](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8bcf1b3e474f8ead2acf349864f8c96710e7d55b/lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex#L405-L457) give the following encounters at Y=1.63, ahead of both Pocketings.
 
