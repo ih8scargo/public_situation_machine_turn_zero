@@ -1,0 +1,313 @@
+{
+  "entry": {
+    "commit": "fa47b25bbcc84121eb381556de654996ed52b361",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr292-standing-down/entry.json"
+  },
+  "candidate": "149031c75b6f91bec26dfac8d364d48d4c74b8ea",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr292-standing-down/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-standing-down.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "b7f37334519f010b9f7647d1141866552ca4278a",
+    "profile": "Read-only documentary handoff. No operative or fresh native/browser replay. Recover exact adjacent seals and independently witnessed scopes."
+  },
+  "register": {
+    "commit": "149031c75b6f91bec26dfac8d364d48d4c74b8ea",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Filed XT ZERO, Groundward foot, Seat and Eye remain independent origins. Fixed-origin ONE from the addendum is read at the correct signed reference."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The orthonormal UP and +Z/+Y 45-degree comparison is distinct from the already oblique named OUT, which yields the 22.5-degree adverse when added again."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera and prepared viewing scope are retained. No new mounted optical or camera move is asserted."
+    },
+    "CI-033": {
+      "standing": "held",
+      "account": "Prior scoped ordinary Stationing and focus correction carry as Gobbs’s named 66aadc96 witness. The new bindings still await its integrated ordinary replay."
+    },
+    "CI-038": {
+      "standing": "held",
+      "account": "The normalized ONE appointment and exact conditional remainder preserve signed values, finite t/UV and each independently unknown actual scale."
+    },
+    "CI-041": {
+      "standing": "held",
+      "account": "The ordered 4×4 Square, both diagonals, center, signed normal, and correct 1.75 historical frame were recovered. Actual installed Crossing remains held."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "Whole YT native ring, fixed SIX, stationary EIGHT, distinct hinge and held physical support carry to the changed cut."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Prior SIX and sequence references carry. XT ZERO, the native straight YT Collar path and distinct SIX post keep their known coordinates."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "The ordinary strict boundary reference and positive finite sweep refusal preserve deliberately held material support and eligible LOCK."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The observable finite Head and both existing directed E tangents retain their own fixed reference and reverse order."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The civic literal E3, ordered source sequence, U13 and independent authored marks retain their exact occurrence identities."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Directed Door transform, effective signed Gauge arrival, actual Netting and physical bearing retain their unmet consequence gates."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Operative Human Furnishing and RE-SOUNDING remain suspended pending UN-BUTTONING."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Authored File, explicit TERM/TURN, receipt, owner, ordered phase and permission remain required to qualify any binding."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The original held piece of Time and original .01 stand at their own phase. The raised .005 and rotated structural .01 endpoints are separate comparisons."
+    },
+    "CI-101": {
+      "standing": "held",
+      "account": "The civic filed E and folded E share a letter label but each carries distinct source geometry, owner-required stage and receiving duties."
+    },
+    "CI-102": {
+      "standing": "held",
+      "account": "The stated Stage Plate calibration and strict forward locative PRETEND retain their own order, action and exact scope. A second read preserves the receipt."
+    },
+    "CI-104": {
+      "standing": "held",
+      "account": "Known registered PRETEND readbacks carry regardless of unresolved actual physical support, width, phase or consequent."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Signed chart inverse, same-world re-expression and chronological owner return remain differentiated. Owner-local Return keeps the original point and datum."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "The local 24 fixed and differential EIGHT remain. A positive sampled clearance does not furnish an owning supported finite mate."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "Near, originating Down-Under and mounted UPSTANDING use independent actual origins and signed parts. The original Monitor–Eye controls retain their own office."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Finite prepared cage and declared E stage require exact same sourced physical receiver and supported bound attachment. Known reference data may be registered now."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Proper rotation, signed orientation and reverse remain distinct from reflection and same-location display. The same-point re-expression establishes no mounting."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "The finite source-derived signed optical comparison and conditional metric limit preserve axes, positive and adverse parameter results, and actual unknowns."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "FIVE can show authorized original data and a separate held Door, with its ordered point, normal and receipt. The same-occurrence material transform and inverse remain vacant."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "Exact authored glyph, finite extent and phase may be shown at their existing receipt; cross-owner material effect still depends on authorized local incidence, support and original source."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "The original Line, source occurrence, .01 and TURN ZERO are preserved through distinct chart, owner and actual state Return offices."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "The exact committed handoff indexes the continuing remit, checkpoint, open qualifications, operative holds, and the adjacent owner-specific witnessed scopes. Outgoing review was clean before the handoff.",
+      "evidence": {
+        "commit": "149031c75b6f91bec26dfac8d364d48d4c74b8ea",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-standing-down.md"
+      }
+    },
+    "ordinary": {
+      "result": "inapplicable",
+      "account": "Documentary Standing-Down. Earlier ordinary browser witnesses retain their own pinned source scopes. Substantive work ceased with the Human direction."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "No new independent replay during Standing-Down. XXVI, Gobbs, Independent, Head A and Tail B results are linked at their published scopes."
+    },
+    "hosted": {
+      "result": "passed",
+      "account": "Commit-pinned handoff and existing Hallway index blobs were read back on bill-xxv/cr209-material. The exact Station #36 successor pointer 8117486284 resolves to the verified handoff on the established role issue.",
+      "evidence": {
+        "commit": "149031c75b6f91bec26dfac8d364d48d4c74b8ea",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-standing-down.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The scoped documentary preflight verified 138 inherited dependencies and existing authority. Earlier historical and signed SOUNDING archive limitations carry at their exact scope.",
+      "evidence": {
+        "commit": "149031c75b6f91bec26dfac8d364d48d4c74b8ea",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-standing-down.md"
+      }
+    }
+  },
+  "holds": [
+    "SIX post, ring region SIX and inherited Return Arc, original EIGHT, Seat, Eye, HERE, Camera, authored mark, .01, owner scope, TERM and TURN ZERO remain fixed.",
+    "Hold physical SEVENTH hinge, finite mating, eligible LOCK, 27→28 support, acquisition, placement, RE-STEP, push-off, TURN, release and deployment pending their own evidence.",
+    "Retain CR-291 standing and all previous unresolved fitments. Human Furnishing and RE-SOUNDING await UN-BUTTONING. Gobbs retains sole integrated writing.",
+    "Documentary ordinal, native station, Motor Card, Door, Letter, legal owner, physical fixture and movement are distinct. Preserve the first unavailable directed same-occurrence transform and inverse, original Line, .01, support, phase and existing authority.",
+    "Known references remain available, with actual finite support, authored Door receiving, eligible Gauge arrival and mounted E held until their separate owner, source, phase, inverse and consequence are qualified.",
+    "Outgoing XXV review custody relinquishes only after the handoff, index and #36 pointer are read back. Successor appointment remains with the Human; all other existing Office custody and CR scope remain their own."
+  ]
+}
