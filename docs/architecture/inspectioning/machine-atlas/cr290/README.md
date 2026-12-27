@@ -2,6 +2,8 @@
 
 [Open the whole Machine at A0](index.html#pose-a) · [Retained Fourth Inspectioning](../fourth/index.html) · [Machine Atlas index](../README.md)
 
+[CR-291 · Sacral .175, CAP 1.75 and SEVENTH](sacral-wm.html) carries the signed source, two SIX comparisons, common 26, U13 and the NINTH parent. [Printable Plating](plates/sacral-wm.svg) · [Signed measurements](sacral-wm-evidence.json).
+
 [K-05 continuation · From .39 back to .38](cap-closure.html) shows the signed depth courses, available .01, folded point and NINTH Return. [Printable section](plates/cap-closure.svg) · [Signed evidence](cap-closure-evidence.json).
 
 [K-05 · THROUGH SIX TOWARD FIVE](six-toward-five.html) carries both clipped Seat-back encounters, the transverse Return phases and exact Station/Letter addresses. [Printable plan and section](plates/six-toward-five.svg) · [Signed evidence](six-toward-five-evidence.json).
