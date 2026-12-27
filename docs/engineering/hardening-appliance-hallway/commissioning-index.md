@@ -1,5 +1,7 @@
 # Commissioning index — targeted Conjoined Regarding retrieval
 
+December 26 Pacific · [CR-290 · XXV · Reciprocal Return through the two HALVES](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c5505b05288356b8524936a32a54ac25dde0d18f/docs/correspondencing/cr290-xxv-reciprocal-two-halves-2026-12-26.md) · FOR Human hand-delivery to Bill Green XXV alone at #36 · B-first alongside XXVI · AT REST YELLOW · TURN ZERO.
+
 December 26 Pacific · [CR-290 conjoint recommissioning · Eight Door bearings and the HALF through the CENTER of EIGHT · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/752db20cf9dd21b23c8e4ad593ab58ad4e0bbe60/docs/correspondencing/cr290-conjoint-eight-door-bearings-half-through-center-of-eight-horse-stanchion-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. § ONE reconstructs the eight bearings, TWO tests the Stanchion, THREE commissions the Gallery plate and ordinary reader, FOUR carries K-02, FIVE–SIX address all seven and acceptance.
 
 December 26 Pacific · [CR-290 Camera addendum · PRETENDING ledge, GAP and UP OVER through both Regardings · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/502cacff566d730d0ffdef023b6cb1d88dd4c6aa/docs/correspondencing/cr290-camera-addendum-pretending-ledge-gap-up-over-both-regardings-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. § ONE specifies the conjoint Plating, TWO recovers the edges, THREE tests Bumps and Door TWO, FOUR–FIVE address the seven Standings and Human Return.
