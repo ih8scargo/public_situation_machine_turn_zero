@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 26 Pacific · [CR-291 · THROUGH SIX TOWARD FIVE · Seat-back CAP, helical coiling and Letter Caging · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/55d26c2d977e11e90b042b036603ebc5baf3f500/docs/correspondencing/cr291-recommissioning-through-six-toward-five-seat-back-cap-helical-coiling-and-letter-caging-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Continuing PRINT by Medium 6950e233 FOR Human hand-delivery. § SIX addresses all seven.
+
 December 26 Pacific · [Medium b7a76a48 · General unflagged Standing · Incoming Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7a76a48d1162ba41d31f92b3bb26bc1c50ab4b3/docs/correspondencing/receiving-2026-12-26-medium-mobs-general-unflagged-686a2f84.md) · Additional Medium ALONGSIDE WITH for Discussioning; no CR Flag or succession. AT REST YELLOW · TURN ZERO.
 
 December 26 Pacific · [CR-291 · Eight-Bearing Inspectioning and the freedom of Particularizing · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3f787282380da9d38a09ba38113219477c500901/docs/correspondencing/cr291-recommissioning-eight-bearing-inspectioning-and-the-freedom-of-particularizing-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Continuing PRINT FOR Human hand-delivery. XXV now addressed directly B-first under CR-291.
