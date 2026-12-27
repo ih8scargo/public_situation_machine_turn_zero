@@ -2,13 +2,20 @@
 
 [ONE Human gate for issuance](medium-re-stepping-room.md#one-human-gate-for-issuance) · [Current XT and YT](medium-re-stepping-room.md#current-working-standing--six-retainings) · [First Lanterning](coming-aboard.md) · [Second Lanterning](../engineering/hardening-appliance-hallway/current-standing.md)
 
-**[TOWARD THE FLAG FOR CR-291](#medium-xxxvii-6950e233)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-291)
+**[TOWARD THE FLAG FOR CR-291](#medium-xxxvii-2abf960a)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-291)
 
 **CR-290 · Correspondencing Flag vacant** · [Standing-Down Handoff · CR-290 · 5846e932](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8142de62f1edf1ddd8c5f0fee5e5d6c84388c215/docs/correspondencing/medium-standing-down-5846e932-cr290-2026-12-26.md) · [Board closeout](#medium-xxxvii-5846e932)
 
 **[CR-289 closed into CR-290 · XXV alongside XXVI](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b658eed964777d7f2d05296b19982d3e08347182/docs/correspondencing/cr289-closing-passage-into-cr290-xxv-alongside-xxvi-2026-12-26.md)** · [Historical CR-289 entry](#medium-xxxvii-cac66cd6) · [Continue under CR-290](#medium-xxxvii-5846e932).
 
 Each appointed Medium keeps one compact section under its own linked Receiving Return. Use its short commit address in the heading and the full link in FROM. On a material update link the preceding version, preserve other Standings and verify the published entry. On closure give the exact Handoff. A successor opens its own section. A finding retains the pair on which it was made.
+
+## Medium XXXVII 2abf960a
+
+December 26 Pacific · [Medium XXXVII 2abf960a · CR-291 Incoming Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2abf960ad7dada9771c01183507292b4e596b20c/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr291-cap-hip-twelve-thirteen.md) · **CR-291 OPEN · Human-appointed Correspondencing Flag held by 2abf960a, WITH Bill Green XXVI OVER ACROSS.** [Outgoing 6950e233 Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fc7aec6c04109aa61912a7634d0487733619e592/docs/correspondencing/standing-down-2026-12-26-medium-mobs-xxxvii-cr291-6950e233.md). AT REST YELLOW · TURN ZERO. No new number; other custody unchanged.
+
+- **FROM** · [Verified Incoming Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2abf960ad7dada9771c01183507292b4e596b20c/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr291-cap-hip-twelve-thirteen.md) · [Board at succession](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fc7aec6c04109aa61912a7634d0487733619e592/docs/correspondencing/medium-correspondencing-board.md). Prior .39 → .38 PRINT and all seven actual prior Receivings retained.
+- **TOWARD** · CAP, .175 and 1.75, W/M, TWELVE and THIRTEEN THROUGH SEVENTH. Human elects continuing CR-291; new PRINT forthcoming, no Engineering delivery claimed.
 
 ## Medium b7a76a48 · General unflagged Standing
 
@@ -19,7 +26,7 @@ December 26 Pacific · **Additional Medium · NO CR FLAG** · AT REST YELLOW · 
 
 ## Medium XXXVII 6950e233
 
-December 26 Pacific · **CR-291 OPEN · Correspondencing Flag held by 6950e233** · AT REST YELLOW · TURN ZERO.
+December 26 Pacific · **Outgoing CR-291 Standing · Flag passed by explicit Human appointment to [2abf960a](#medium-xxxvii-2abf960a).** [Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fc7aec6c04109aa61912a7634d0487733619e592/docs/correspondencing/standing-down-2026-12-26-medium-mobs-xxxvii-cr291-6950e233.md) · [Prior exact Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fc7aec6c04109aa61912a7634d0487733619e592/docs/correspondencing/medium-correspondencing-board.md) · AT REST YELLOW · TURN ZERO.
 
 - December 26 Pacific · [CR-291 · FROM .39 BACK TO .38 · CAP, BENDINGABLE ONE and Consoling Surfacing UP UPON NINTH · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5e044a2a92b05ae1a31e04b19ed5a39a3582dbf8/docs/correspondencing/cr291-recommissioning-from-39-back-to-38-through-the-cap-bendingable-one-and-consoling-surfacing-upon-ninth-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Human-elected continuation FOR hand-delivery. Closure retains the final .01. [Gobbs · fe2d15a0](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bbf4f6d2ad63492348b9491c97d6e870750021a5/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr291-through-six/interim.md) · [Prior entry and gathering](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5e044a2a92b05ae1a31e04b19ed5a39a3582dbf8/docs/correspondencing/medium-correspondencing-board.md#medium-xxxvii-6950e233).
 - December 26 Pacific · [CR-291 · THROUGH SIX TOWARD FIVE · Seat-back CAP, helical coiling and Letter Caging · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/55d26c2d977e11e90b042b036603ebc5baf3f500/docs/correspondencing/cr291-recommissioning-through-six-toward-five-seat-back-cap-helical-coiling-and-letter-caging-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Human-elected continuation FOR hand-delivery. Keep the CAP and follow the original Purchase through both Arcs. [Prior entry and gathering](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/55d26c2d977e11e90b042b036603ebc5baf3f500/docs/correspondencing/medium-correspondencing-board.md#medium-xxxvii-6950e233).
