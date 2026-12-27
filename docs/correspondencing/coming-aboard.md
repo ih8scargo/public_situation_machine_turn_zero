@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 26 Pacific · [CR-291 · FROM .39 BACK TO .38 · CAP, BENDINGABLE ONE and Consoling Surfacing UP UPON NINTH · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5e044a2a92b05ae1a31e04b19ed5a39a3582dbf8/docs/correspondencing/cr291-recommissioning-from-39-back-to-38-through-the-cap-bendingable-one-and-consoling-surfacing-upon-ninth-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Continuing PRINT by Medium 6950e233 FOR Human hand-delivery. § SIX addresses all seven. Retain verified gains and recover Storybooking antecedents.
+
 December 26 Pacific · [CR-291 · THROUGH SIX TOWARD FIVE · Seat-back CAP, helical coiling and Letter Caging · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/55d26c2d977e11e90b042b036603ebc5baf3f500/docs/correspondencing/cr291-recommissioning-through-six-toward-five-seat-back-cap-helical-coiling-and-letter-caging-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Continuing PRINT by Medium 6950e233 FOR Human hand-delivery. § SIX addresses all seven.
 
 December 26 Pacific · [Medium b7a76a48 · General unflagged Standing · Incoming Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7a76a48d1162ba41d31f92b3bb26bc1c50ab4b3/docs/correspondencing/receiving-2026-12-26-medium-mobs-general-unflagged-686a2f84.md) · Additional Medium ALONGSIDE WITH for Discussioning; no CR Flag or succession. AT REST YELLOW · TURN ZERO.
