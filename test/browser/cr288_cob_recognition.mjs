@@ -960,7 +960,7 @@ async function checkHailing(pair) {
         }
         const summary = card("door-received").locator(":scope > summary")
         if (await card("door-received").getAttribute("open") === null) await pupil.press(summary)
-        await card("door-received-status").getByText(/verified mark.*cannot yet verify the authored point/).waitFor()
+        await card("door-received-status").getByText(/verified mark.*reads in the ordered Door frame/).waitFor()
         await pupil.press(card("return"))
       }
     }
