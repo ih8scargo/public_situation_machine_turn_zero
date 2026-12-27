@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGoldRing do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestBodilySection,
+    AtRestCenterThrough,
     AtRestObservationaryNetting,
     AtRestWobblingSquare,
     AtRestPurchasingSurfacing,
@@ -95,7 +96,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGoldRing do
           "The receiving registration from this marked Line to the separately filed ZERO."
       },
       fold: held_image(ordinates, chart, point, corners, bar),
-      ledge: ledge(),
+      groundward_sources: groundward_sources(chart),
+      structural_comparison: structural_comparison(),
       line_comparison: line_comparison(ordinates, bar),
       conditional_six: conditional_six(chart, point),
       synthetic: synthetic(),
@@ -164,46 +166,68 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGoldRing do
 
   defp line_comparison(_, _), do: nil
 
-  defp ledge do
-    angle = :math.pi() / 6
-    along = [:math.cos(angle), 0, -:math.sin(angle)]
-    across = [0, 1, 0]
-    normal = [:math.sin(angle), 0, :math.cos(angle)]
-    finger = [12, -8, 120]
-    grip = [1, -0.5, 2]
-    worn_center = CardThreshold.resolve(grip, finger, [along, across, normal])
-
-    fingertip =
-      Enum.map([[-10, -10, 0], [10, -10, 0], [10, 10, 0], [-10, 10, 0]], fn coordinates ->
-        CardThreshold.resolve(coordinates, finger, [along, across, normal])
-      end)
+  defp groundward_sources(chart) do
+    source = ProjectioningManifold.reliable()
+    sign = &CardRelationings.point(&1, chart)
+    guide = source["guide"]
 
     %{
-      units: "synthetic mm",
-      grip: grip,
-      worn_center: worn_center,
-      fingertip: fingertip,
-      poses: Enum.map([-2, 0, 2], &ledge_pose(&1, worn_center)),
-      physical_pose: nil
+      guide: %{origin: sign.(guide["origin"]), axis: ClaspedSections.vector(guide["axis"], chart)},
+      frames:
+        for id <- ~w(here monitor staging) do
+          frame = source[id]
+
+          %{
+            id: id,
+            origin: sign.(frame["center"]),
+            corners: Enum.map(frame["corners"], sign),
+            basis: Enum.map(frame["basis"], &ClaspedSections.vector(&1, chart))
+          }
+        end
     }
   end
 
-  defp ledge_pose(travel, worn_center) do
-    distance = [0, 0, travel]
-    face = Enum.map(@monitor, &add(&1, distance))
-    ray = [0, 0, -1]
-    cut = ProjectioningManifold.finite_incidence(face, worn_center, ray)
+  def structural_comparison do
+    tip = AtRestCenterThrough.fifth_endpoint_comparison("A")
+    [x, y, z] = tip.delta
+
+    [[left, low, _], [right, high, _]] =
+      Computatorium.native_world()["stock"]["cb:monitor"]["bounds"]
+
+    [_, _, face] = AtRestStagePlate.first_touch_monitor().faces["A"].origin
+    corners = [[left, low, face], [right, low, face], [right, high, face], [left, high, face]]
+
+    drops =
+      Enum.map([tip.unrotated, tip.rotated], fn [_, _, depth] = point ->
+        direction = [0, 0, face - depth]
+        cut = ProjectioningManifold.finite_incidence(corners, point, direction)
+
+        %{
+          source: point,
+          extension: cut.point,
+          inside: cut.inside,
+          inverse: sub(cut.point, direction)
+        }
+      end)
 
     %{
-      travel: travel,
-      face: face,
-      ray: ray,
-      gap: dot(sub(worn_center, hd(face)), [0, 0, 1]),
-      hit: cut.point,
-      uv: cut.uv,
-      inside: cut.inside,
-      return_face: Enum.map(face, &sub(&1, distance)),
-      return_center: sub(cut.point, scale(ray, cut.parameter))
+      source: tip.source,
+      legs: [tip.extent, tip.extent],
+      developed: tip.extent * 2,
+      delta: tip.delta,
+      inverse: tip.reciprocal,
+      in_xz: [x, 0, z],
+      in_xy: [x, y, 0],
+      separation: tip.magnitude,
+      below_positive_z: :math.atan2(-y, z) * 180 / :math.pi(),
+      monitor: %{
+        source: "native cb:monitor · Civic Instrument near face",
+        corners: corners,
+        x_span: [left, right]
+      },
+      perpendicular_drops: drops,
+      first_missing:
+        "Common axis, datum, signed inverse and installed mount between this inclination and SIX."
     }
   end
 

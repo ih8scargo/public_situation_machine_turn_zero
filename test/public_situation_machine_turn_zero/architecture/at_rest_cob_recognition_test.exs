@@ -279,11 +279,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognitionTest d
     assert length(gauge.tines) == 2
     assert abs(cross.locality.line_comparison.bisector - 23.253718) < 1.0e-6
     assert norm(sub(cross.locality.conditional_six.inverse, cross.point)) < 1.0e-9
-    assert Enum.map(cross.locality.ledge.poses, & &1.travel) == [-2, 0, 2]
-    assert Enum.all?(cross.locality.ledge.poses, & &1.inside)
-    [away, zero, toward] = cross.locality.ledge.poses
-    assert away.gap > zero.gap and zero.gap > toward.gap
-    assert away.return_face == zero.face and toward.return_face == zero.face
+    assert Enum.map(cross.locality.groundward_sources.frames, & &1.id) == ~w(here monitor staging)
+    assert Enum.all?(cross.locality.groundward_sources.frames, &(length(&1.corners) == 4))
+    tips = cross.locality.structural_comparison
+    assert tips.legs == [0.01, 0.01]
+    assert tips.developed == 0.02
+    assert norm(sub(tips.delta, [0, -0.00207106781186548, 0.005])) < 1.0e-9
+    assert norm(sub(tips.inverse, [0, 0.00207106781186548, -0.005])) < 1.0e-9
+    assert abs(tips.below_positive_z - 22.5) < 1.0e-9
+    assert abs(tips.separation - 0.005411961001) < 1.0e-9
+    assert tips.monitor.x_span == [1.8, 4.2]
+    assert Enum.all?(tips.perpendicular_drops, &(!&1.inside and &1.inverse == &1.source))
 
     fold_ticket = %{"action" => "bar-fold", "ticket" => current.ticket}
     assert {:ok, up} = act.(alternate, Map.put(fold_ticket, "sense", 1))

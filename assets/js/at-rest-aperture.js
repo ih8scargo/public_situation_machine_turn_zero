@@ -32,6 +32,7 @@ import {AtRestTablePlane} from "./at-rest-table-plane"
 import {AtRestUndulation} from "./at-rest-undulation"
 import {AtRestSounding} from "./at-rest-sounding"
 import {bindLocalRegard} from "./at-rest-local-regard"
+import {bindGroundwardLedge} from "./at-rest-groundward-ledge"
 import {bindGoldRingCalibration} from "./at-rest-gold-ring"
 import {fountainGaugeGeometry} from "../../docs/architecture/inspectioning/one-working-machine/fountain-geometry.mjs"
 
@@ -299,6 +300,7 @@ class Aperture {
     const localRegard = this.element("local-regard")
     if (localRegard) bindLocalRegard(localRegard, this.abort.signal)
     bindGoldRingCalibration(this.element("ring-calibration"), this.abort.signal)
+    this.groundwardLedge = bindGroundwardLedge(this.element("groundward-ledge"), this.abort.signal)
     this.listen(this.element("reopen-retained"), "click", () => this.toggleRetained())
     this.listen(this.element("out-bearing"), "click", () => this.toggleBearing(this.selected))
     this.listen(this.element("ninth-measure"), "click", () => this.inspectPerch())
@@ -1351,11 +1353,14 @@ class Aperture {
       const value = Number(station.dataset.stationRegard)
       this.fiveStation = Math.abs(value) === 1 ? (this.fiveStation ?? 24) + value : value
       this.renderFiveStations(this.native.bar?.wobbling?.five_stations, this.native.bar_cross)
+      this.syncGroundwardLedge(this.native.bar, this.native.bar_cross)
     }
-    const ledge = event.target.closest("button[data-ring-ledge]")
-    if (ledge && this.native.bar_cross) {
-      this.ringLedge = Number(ledge.dataset.ringLedge)
-      this.renderRingLedge(this.native.bar_cross.locality.ledge)
+    if (event.target.closest("button[data-open-groundward-ledge]") && this.native.bar_cross && this.native.bar_available) {
+      const ledge = this.element("groundward-ledge")
+      this.element("native-iii").open = true
+      ledge.open = true
+      ledge.querySelector("summary").focus()
+      ledge.scrollIntoView({block:"nearest"})
     }
     if (ribbon) this.ribbonAction(ribbon.dataset.ribbon)
     if (theatre) this.showTheatre(theatre.dataset.theatre)
@@ -4310,7 +4315,10 @@ class Aperture {
     this.sendPreference("at-rest-native-iii", params, reply => {
       const current=this.context
       if (action === "touch") this.inauguralTouch = false
-      if (!reply.refusal && action === "bar-return" && current === entering) this.fiveStation = 24
+      if (!reply.refusal && action === "bar-return" && current === entering) {
+        this.fiveStation = 24
+        this.groundwardLedge?.returnToHere()
+      }
       if (reply.context) this.acceptReply({context:reply.context})
       if (!reply.refusal && current === entering && this.native.token === params.ticket) {
         if (action === "bar-find-cross" && this.native.bar_cross) this.findCross(this.native.bar_cross)
@@ -4637,6 +4645,7 @@ class Aperture {
     this.renderRingLocality(cross, point)
     this.renderCrossBearing()
     this.renderWobblingSquare(bar, point)
+    this.syncGroundwardLedge(bar, cross)
     this.drawBarPoints(bar, cross)
     const markerKey = bar ? `${bar.ticket}/${bar.phase}` : null
     const crossKey = cross ? this.native.token : null
@@ -4708,33 +4717,20 @@ class Aperture {
     if (status && status.textContent !== next) status.textContent = next
   }
 
-  renderRingLedge(trial) {
-    const pose = trial.poses.find(row => row.travel === this.ringLedge) ?? trial.poses[1]
-    const status = this.element("ring-ledge-status")
-    const point = p => `(${p.map(x => Number(x.toFixed(6))).join(", ")})`
-    const signed = pose.travel > 0 ? `+${pose.travel}` : pose.travel
-    const reading = `Ledge ${signed} mm in PRETEND. Signed gap ${pose.gap.toFixed(3)} mm. Your point is still held.`
-    if (status.textContent !== reading) status.textContent = reading
-    this.element("ring-ledge-values").textContent = [
-      `Ordered fingertip FOUR ${trial.fingertip.map(point).join(" → ")}.`,
-      `Ordered ledge FOUR ${pose.face.map(point).join(" → ")}.`,
-      `Worn center ${point(trial.worn_center)} · signed grip offset ${point(trial.grip)}.`,
-      `Approach ray ${point(pose.ray)} · finite hit ${point(pose.hit)} · face UV ${point(pose.uv)}.`,
-      `Inverse ledge ${pose.return_face.map(point).join(" → ")} · worn center ${point(pose.return_center)}.`,
-      "Physical pose, scale, occlusion and contact retain their own measurements."
-    ].join("\n")
+  syncGroundwardLedge(bar, cross) {
+    const entrance = this.root.querySelector("[data-open-groundward-ledge]")
+    if (entrance) entrance.disabled = !cross
+    this.groundwardLedge?.sync({
+      token:cross ? this.native.token : null, point:cross?.point, chart:cross?.chart,
+      station:this.fiveStation ?? 24, fold:bar?.wobbling?.square.angle_degrees ?? 0
+    })
   }
 
   renderRingLocality(cross, point) {
     const panel = this.element("ring-locality")
     panel.hidden = !cross
     if (!cross) return
-    const {five, face, ten, zero, prepared_ray: ray, fold, synthetic, conditional_six: six, line_comparison: lines} = cross.locality
-    if (this.ledgeToken !== this.native.token) {
-      this.ringLedge = 0
-      this.ledgeToken = this.native.token
-    }
-    this.renderRingLedge(cross.locality.ledge)
+    const {five, face, ten, zero, prepared_ray: ray, fold, synthetic, conditional_six: six, line_comparison: lines, groundward_sources: sources, structural_comparison: tips} = cross.locality
     const chain = points => points.map(point).join(" → ")
     const n = value => Number(value.toFixed(6))
     this.element("ring-locality-values").textContent = [
@@ -4750,6 +4746,11 @@ class Aperture {
       lines && `Prepared lines to +${n(lines.edge)} Along: held Across ${n(lines.held)}, preview Across ${n(lines.preview)}. Signed bearings ${n(lines.held_bearing)}° and ${n(lines.preview_bearing)}°. Bisector ${n(lines.bisector)}°, from 22.5° by ${n(lines.bisector_from_two)}°. The common angular datum is still needed.`,
       lines && `Signed difference from CENTER ${n(lines.angle_from_center)}° · change of direction through the held mark ${n(lines.angle_through_held)}°.`,
       `Conditional XT TOWARD YT through SIX ${point(six.from)} → ${point(six.toward)} · inverse ${point(six.inverse)}. ${six.first_missing}`,
+      `Native Guide ${point(sources.guide.origin)} · axis ${point(sources.guide.axis)} EX-TENT.`,
+      ...sources.frames.map(frame => `${frame.id} source FOUR ${chain(frame.corners)} · origin ${point(frame.origin)} · basis ${chain(frame.basis)}.`),
+      `Structural tip difference in A ${point(tips.delta)} EX-TENT · XZ ${point(tips.in_xz)} · XY ${point(tips.in_xy)} · inverse ${point(tips.inverse)}.`,
+      `Two .010 legs develop ${tips.developed.toFixed(3)} EX-TENT. Separation ${tips.separation.toFixed(9)} EX-TENT. The direction is ${tips.below_positive_z.toFixed(6)}° below A +Z. ${tips.first_missing}`,
+      `Perpendicular ideal Monitor comparison · finite X-span ${point(tips.monitor.x_span)}. ${tips.perpendicular_drops.map(drop => `${point(drop.source)} → ${point(drop.extension)} · ${drop.inside ? "finite hit" : "finite miss"} · inverse ${point(drop.inverse)}`).join(" / ")}.`,
       "Synthetic optics · mm. One ordered test Square in each plane. Physical fingertip pose remains unmeasured.",
       ...synthetic.map(trial => trial.projected ?
         `${trial.id}: ${trial.ring_diameter} mm ring · gap ${trial.signed_gap} mm · projected marked diameters ${trial.projected.map(n).join(" × ")} mm · ` +

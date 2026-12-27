@@ -7,7 +7,7 @@ const build = process.env.THIRTIETH_EXPECT_BUILD
 const wobbling = process.env.PSM_CR289_WOBBLING === "1"
 const fiveStations = process.env.PSM_CR290_STATIONS === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
-assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404|4406|4408)\/machine\/at-rest$/)
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404|4406|4408|4410)\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
 const browser = await chromium.launch({
@@ -379,17 +379,74 @@ async function checkOwn(profile) {
     await crossReading.getByText(/Elected in Chart B.*Chart A comparison/).waitFor()
     const trialA = await human.snapshot()
     if (fiveStations) {
-      const ring = page.locator("#at-rest-ring-locality")
-      await human.reveal(ring, ring.locator("[data-ring-ledge='2']"))
-      const ledgeStatus = page.locator("#at-rest-ring-ledge-status")
-      for (const [offset, pattern] of [[2, /Ledge \+2 mm/], [-2, /Ledge -2 mm/], [0, /Ledge 0 mm/]]) {
-        await human.press(ring.locator(`[data-ring-ledge="${offset}"]`))
-        await ledgeStatus.getByText(pattern).waitFor()
-        const stayed = (await human.snapshot()).native
-        assert.equal(stayed.token, trialA.native.token)
-        assert.deepEqual(stayed.bar, trialA.native.bar)
-        assert.deepEqual(stayed.bar_cross, trialA.native.bar_cross)
+      const ledge = page.locator("#at-rest-groundward-ledge")
+      const button = name => ledge.locator(`[data-ledge-action="${name}"]`)
+      const status = ledge.locator("[data-ledge-status]")
+      const field = name => ledge.locator(`[name="ledge-${name}"]`)
+      const notes = key => ledge.locator(`[data-ledge-${key}]`)
+      const press = name => human.press(button(name))
+      await human.reveal(ledge, button("accept"))
+      await press("accept")
+      await status.getByText(/100 mm from the fixed Monitor and 100 mm/).waitFor()
+      await press("advance")
+      await status.getByText(/90 mm from the fixed Monitor and 90 mm/).waitFor()
+      await press("level")
+      await press("draw")
+      await status.getByText(/100 mm from the fixed Monitor and 90 mm/).waitFor()
+      await press("advance")
+      await status.getByText(/90 mm from the fixed Monitor and 80 mm/).waitFor()
+      await press("push")
+      await status.getByText(/90 mm from the fixed Monitor and 100 mm/).waitFor()
+      await press("zero")
+      await status.getByText(/90 mm from the fixed Monitor and 90 mm/).waitFor()
+
+      const cases = ledge.locator("details").filter({has:page.getByText("Aim and visibility checks",{exact:true})})
+      await human.reveal(cases, button("tip"))
+      await press("tip")
+      await notes("receiving").getByText(/Current aim \(0, 8.7489, 0\)/).waitFor()
+      await press("hidden-rise")
+      await notes("groundward").getByText(/center \(0, -30, 100\).*height \+40/).waitFor()
+      await notes("receiving").getByText(/Current aim \(0, 0, 0\)/).waitFor()
+      for (const [mode, phrase] of [
+        ["parallel", /Ray parallel/], ["backward", /behind the pointing ray/], ["miss", /misses the finite Monitor/]
+      ]) {
+        await press(mode)
+        await notes("receiving").getByText(phrase).waitFor()
+        await notes("receiving").getByText(/Current aim unavailable.*original ring \(0, 0, 0\)/).waitFor()
       }
+      await press("level")
+      await press("tip")
+      await field("across").fill("10")
+      await press("trial")
+      await notes("receiving").getByText(/Comparison copy \(10, 8.7489, 0\)/).waitFor()
+      await field("up").fill("6")
+      await field("out").fill("9")
+      await field("across").fill("14")
+      await press("draw")
+      for (const [lock, residual] of [["up", "(0, 6, 0)"], ["out", "(0, 0, 9)"], ["across", "(4, 0, 0)"]]) {
+        await notes("lock").selectOption(lock)
+        assert.ok((await notes("receiving").textContent()).includes(`response ${residual} mm`))
+        if (lock === "out") assert.ok((await status.textContent()).includes("drew the copy 0 mm"))
+      }
+      await notes("lock").selectOption("")
+      await press("record")
+      await notes("record-status").getByText(/Recorded synthetic observation 1 at Station 24/).waitFor()
+      const frozen = await notes("receiving").textContent()
+      await press("occlude")
+      await status.getByText(/occlusion.*point is still held.*Last synthetic reading/).waitFor()
+      assert.equal(await field("out").isDisabled(), true)
+      assert.equal(await notes("receiving").textContent(), frozen)
+      await press("resume")
+      await press("permission-loss")
+      await status.getByText(/loss of camera permission/).waitFor()
+      await press("resume")
+
+      const nextStation = page.locator("#at-rest-five-stations").getByRole("button", {name:"Next Station", exact:true})
+      await human.press(nextStation)
+      await notes("context").getByText(/Station 25.*Fold 0°/).waitFor()
+      assert.equal(await field("out").inputValue(), "9")
+      assert.equal(await field("slide").inputValue(), "10")
+      const ledgeBeforeFold = await notes("receiving").textContent()
       let fold = trialA.native.bar_cross.locality.fold
       for (const sense of [1, 0, -1, 0]) {
         await human.press(action("bar-fold").and(page.locator(`[data-fold-sense="${sense}"]`)))
@@ -400,9 +457,22 @@ async function checkOwn(profile) {
         assert.deepEqual(changed.bar_cross.held, trialA.native.bar_cross.held)
         assert.notDeepEqual(changed.bar_cross.locality.fold.image, changed.bar.wobbling.square.particular)
         assert.notDeepEqual(changed.bar_cross.locality.fold.image, fold.image)
+        await notes("context").getByText(/Station 25/).waitFor()
+        assert.equal(await field("out").inputValue(), "9")
+        if (sense === 0) assert.equal(await notes("receiving").textContent(), ledgeBeforeFold)
+        else assert.notEqual(await notes("receiving").textContent(), ledgeBeforeFold)
         fold = changed.bar_cross.locality.fold
       }
       assert.deepEqual(fold, trialA.native.bar_cross.locality.fold)
+      await press("end")
+      await status.getByText(/Observation ended.*Your chosen point is still held/).waitFor()
+      await press("return")
+      await status.getByText(/100 mm from the fixed Monitor and 100 mm/).waitFor()
+      const afterObservation = await human.snapshot()
+      assert.deepEqual(afterObservation.native.bar, trialA.native.bar)
+      assert.deepEqual(afterObservation.native.bar_cross, trialA.native.bar_cross)
+      assert.equal(afterObservation.native.token, trialA.native.token)
+      assert.equal(afterObservation.standing.turn,0)
     }
     assert.deepEqual(trialA.markers, [true, true])
     assert.equal(trialA.native.token, crossed.token)
@@ -499,7 +569,7 @@ async function checkOwn(profile) {
   }
   await human.ctx.close()
   return {door:first.door, charts:["A","B"], turn:0, explicitLock:true, distinctCross:true, exactReturn:true,
-    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling, commonSquare:wobbling, fiveStations}
+    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling, commonSquare:wobbling, fiveStations, threeSquares:fiveStations}
 }
 
 async function checkHailing(pair) {
