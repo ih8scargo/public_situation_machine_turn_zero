@@ -9,6 +9,7 @@ const fiveStations = process.env.PSM_CR290_STATIONS === "1"
 const lessons = process.env.PSM_CR290_COB === "1"
 const motorCards = process.env.PSM_CR290_MOTOR === "1"
 const toeReading = process.env.PSM_CR290_TOES === "1"
+const headViewport = process.env.PSM_CR290_HEAD_VIEWPORT === "1"
 const motorOffices = process.env.PSM_CR290_MOTOR_OFFICES === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
@@ -118,6 +119,52 @@ async function checkOwn(profile) {
   const {page} = human
   const controls = page.locator("#at-rest-native-iii")
   const action = name => controls.locator(`[data-native-iii="${name}"]:visible:enabled`)
+  const viewportReturns = []
+  const checkHeadViewport = async (course, control, read) => {
+    const step = control("head-step")
+    await step.selectOption("1")
+    await control("head-view").selectOption("folded")
+    await step.focus()
+    const details = control("head-details")
+    await details.getByText(/inverse uses the registered depth/).waitFor()
+    const watch = await course.evaluateHandle(root => {
+      const counts = {live: 0}
+      const observer = new MutationObserver(records => { counts.live += records.length })
+      for (const name of ["head-status", "held-door-status", "status"]) {
+        observer.observe(root.querySelector(`#ninth-course-${name}`), {childList: true, characterData: true, subtree: true})
+      }
+      return {counts, observer}
+    })
+    const retained = await course.getAttribute("data-reading")
+    const native = await human.snapshot()
+    const recordedScales = []
+    try {
+      for (const [width, height] of [[1280, 920], [390, 844], [1280, 920]]) {
+        await page.setViewportSize({width, height})
+        await details.getByText(new RegExp(`viewport ${width} × ${height} CSS px`)).waitFor({timeout: 8000})
+        const scale = await control("head-plot").evaluate(canvas => (canvas.clientWidth / canvas.width).toFixed(3))
+        assert.match(await details.textContent(), new RegExp(`display scale ${scale}`))
+        recordedScales.push(scale)
+        assert.equal(await step.inputValue(), "1")
+        assert.equal(await control("head-view").inputValue(), "folded")
+        assert.equal(await step.evaluate(node => node.ownerDocument.activeElement === node), true)
+        assert.equal(await course.getAttribute("data-reading"), retained)
+      }
+      assert.equal(recordedScales[0], recordedScales[2])
+      assert.ok(Number(recordedScales[1]) < Number(recordedScales[0]))
+      assert.equal(await watch.evaluate(({counts}) => counts.live), 0)
+      const after = await human.snapshot()
+      assert.equal(after.standing.turn, native.standing.turn)
+      assert.deepEqual(after.restep, native.restep)
+      assert.deepEqual(after.native.bar_cross, native.native.bar_cross)
+      viewportReturns.push({card: read.ordinal, chart: read.chart, scales: recordedScales, liveMutations: 0})
+    } finally {
+      await watch.evaluate(({observer}) => observer.disconnect())
+      await watch.dispose()
+      await control("head-step").selectOption("0")
+      await control("head-view").selectOption("flat")
+    }
+  }
   const readPurchaseCards = async (held, expected) => {
     const course = page.locator("[data-ninth-course]")
     const control = name => course.locator(`#ninth-course-${name}`)
@@ -165,6 +212,7 @@ async function checkOwn(profile) {
             await control("head-view").selectOption("flat")
             assert.equal(await headStatus.textContent(),sample)
             await control("held-door-status").getByText(/Your prepared Cross is held\. I cannot yet verify the authored point for this Door\./).waitFor()
+            if (headViewport) await checkHeadViewport(course, control, read)
           }
         }
         if (expected === "bisector") {
@@ -699,8 +747,9 @@ async function checkOwn(profile) {
     await crossReading.getByText(/Cross LOCK open/).waitFor()
   }
   await human.ctx.close()
+  if (headViewport) assert.equal(viewportReturns.length, 4)
   return {door:first.door, charts:["A","B"], turn:0, explicitLock:true, distinctCross:true, exactReturn:true,
-    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling, commonSquare:wobbling, fiveStations, threeSquares:fiveStations, motorCards, motorOffices}
+    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling, commonSquare:wobbling, fiveStations, threeSquares:fiveStations, motorCards, motorOffices, viewportReturns}
 }
 
 async function checkHailing(pair) {
@@ -1026,7 +1075,7 @@ try {
     const own = await checkOwn(JSON.parse(await readFile(process.env.PSM_CR288_OWN_FILE,"utf8")))
     console.log(JSON.stringify({build,own}))
   }
-  for (const pair of fixture) {
+  for (const pair of headViewport ? [] : fixture) {
     const hailing = await checkHailing(pair)
     console.log(JSON.stringify({build,hailing}))
   }

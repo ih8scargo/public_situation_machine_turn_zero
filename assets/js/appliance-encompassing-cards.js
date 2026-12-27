@@ -44,6 +44,12 @@ export class EncompassingCards {
     on("head-tail", "toggle", () => {
       if (this.item("head-tail").open) this.showHeadTail(this.reading?.held_door?.head_tail)
     })
+    root.ownerDocument.defaultView.addEventListener("resize", () => {
+      const comparison = this.item("head-tail")
+      if (comparison.open && !comparison.hidden && comparison.getClientRects().length > 0) {
+        this.showHeadTail(this.reading?.held_door?.head_tail)
+      }
+    }, {signal})
     this.item("card").replaceChildren(...this.cards.map(card =>
       new Option(`${ordinals[card.ordinal]} · ${card.title}`, card.ordinal)))
     for (const line of ["actual","pretend"]) on(line, "click", () => {
