@@ -1148,7 +1148,9 @@ async function checkHailing(pair) {
   assert.ok((await five("read-five",other,restored.center_clip)).refusal)
   assert.ok((await stage(other)).refusal)
   if (lessons) {
-    if (await pupil.part("ex-lesson-read").isVisible()) {
+    if (authoredCards) {
+      await pupil.part("ex-status").getByText(/incoming authority is no longer current/).waitFor()
+    } else if (await pupil.part("ex-lesson-read").isVisible()) {
       await pupil.press(pupil.part("ex-lesson-read"))
       await pupil.part("ex-lesson-status").getByText(/Recover this owner's current grant/).waitFor()
     }
