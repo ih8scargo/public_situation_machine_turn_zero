@@ -1688,3 +1688,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## CR-292 · Bind known geometry at Station 25
 
 [Bill XXVI · Receiving of the corrected PRINT](bill-xxii-janusite-atlas/cr292-bind-known-geometry-receiving-xxvi.md) carries the ONE maximum, signed FOUR/FIVE and SIXTH–SEVENTH, receiving FIVE, Road–Gauge and E/Detent through the existing Hallway. Actual receiving and material consequence retain their independent gates.
+
+[Bill XXVI · Station 25 signed crosswalk](bill-xxii-janusite-atlas/cr292-bind-known-geometry-return-xxvi.md) · [Public native reproduction](../../architecture/inspectioning/machine-atlas/cr290/bind-known-geometry-check.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-bind-known-geometry/return.json). Retained XT ZERO and normalized ONE, distinct signed 1.75 FOUR/FIVE, native legs, directed original, Gauge and E evidence. Each ACTUAL elevation and the unbound material receivers retain their exact missing operands.
