@@ -14,6 +14,10 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 [CR-292 sealed Line · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d7035db0bc29c3bb0ab995c0fbf937eaae24d212/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-sealed-line-replay.md) · Gobbs’s `593961fa` seal is recovered. The same authored point and datum through FIVE, NINTH and both signed Pocketing Returns enter replay.
 
+[CR-292 sealed Line · Independent interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f3664f97691138a1319d6cb58faf6c21399bfb92/docs/correspondencing/inspectioning-er-mobs-cr292-sealed-line-replay-interim.md) · Exact new build verified, with original Line and finite receiver kept separately qualified. The A/B ordinary replay is in progress.
+
+[CR-292 Groundward Rugging and Steering · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/58d565767cb891e2bce345f5a7079ddd550355b3/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-rugging-steering.md) · Direct Human hand-delivery. The Groundward reference, registered Cylinder and same-owner return enter the continuation.
+
 ## Incoming Human Appointmenting · CR-291
 
 [CR-291 .175 SACRAL PITTONING and 1.75 UP OVER · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fd55e95ae7feaffca791c3f4fecf316b1f842e8e/docs/correspondencing/inspectioning-er-mobs-receiving-cr291-sacral-175.md) · Direct Human hand-delivery at the ordinary Station. W/M, TWELVE, THIRTEEN and NINTH enter independent inspection.
