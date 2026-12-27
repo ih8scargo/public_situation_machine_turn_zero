@@ -1,6 +1,7 @@
 # From this one HERE · Station 26 · CR-291
 
-**One AT REST overlay for XXVI · YELLOW · TURN ZERO**  
+**One AT REST overlay for XXVI · YELLOW · TURN ZERO**
+
 Save the complete HTML block below as `Regard.html`. Open it locally. It contains the measurements and needs no server. Use Print for the current plan and signed elevation together. The editable [template](scope.html) takes its data from the [independent solve](gallery.py).
 
 1. Choose FOUR, Opening, Seated. The filed bearing goes through the linear midpoint. Select Angular HALF. Read where T crosses the plane beyond the left jamb. Switch charts without changing the Seat.
