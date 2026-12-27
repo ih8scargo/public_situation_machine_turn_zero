@@ -1652,3 +1652,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-292 · Groundward Rugging and Steering Wheel Receiving](gobbs-groundward-standing/cr292-rugging-steering/receiving.md) · December 27 continuation.
 
 [Gobbs CR-292 SIX fixed, SEVENTH pivot and EIGHT · Receiving](gobbs-groundward-standing/cr292-six-pivot/receiving.md) · Recovered the latest ordinary build and the signed radial trial authority.
+
+[Gobbs CR-292 fixed SIX and reversible SEVENTH · Worked Return](gobbs-groundward-standing/cr292-six-pivot/interim.md) · Fixed SIX and original EIGHT, radial Station 24 trial, exact Return and the finite .005 receiver miss.
