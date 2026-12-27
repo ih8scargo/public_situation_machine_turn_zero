@@ -43,6 +43,10 @@ The 138-dependency preflight, local Invariants, warnings-as-errors compilation a
 
 Connected Chromium on the exact ordinary Phoenix route walked 24 → 28 and 28 → 24 in both charts, retaining both addresses, Bar ticket, Cross token, owner’s datum, prior FOUR and both HALFs. The human keyboard controls exercised the five successive Fold looks while the trial and Cross remained distinct, the three synthetic ledge positions, finite miss, Find, separate Try, PRETEND RE-CLASP, release and authenticated reopening. Both independent Harbor supplier courses exercised refusal before receipt, current directed reading, exact prior FOUR, reopening, withdrawal and refusal with unchanged recipient TURN. Only the suppliers used seeded acquisition. The standard Phoenix listener answered HTTP 200 on port 4001.
 
-The full exact native suite is in progress. The entering full suite recorded one inherited signed SOUNDING adverse concerning `assets/js/app.js` and one skip.
+A second connected course held Station 26 with a different Bar preview active. The forced out-of-view case supplied an accessible bearing. Find and its exact camera Return preserved Station 26, both native points, the Bar and Cross token. Reading Station 24 again kept the same Cross.
+
+The full exact native suite reported **911 tests, 1 failure, 1 skipped**. The sole failure is the inherited signed SOUNDING browser-consumer check. Restore returned `assets/js/app.js` in the signed result's unavailable-resource list. The same check failed on the entering executable. The signed resource remains HELD. The full suite used a 240-second per-test timeout and four concurrent cases.
 
 [Connected Chromium witness](../../../../../test/browser/cr288_cob_recognition.mjs) · [Station comparison and OAG adverse cases](../../../../../test/js/at-rest-five-stations.mjs) · [Exact native controls](../../../../../test/public_situation_machine_turn_zero/architecture/at_rest_cob_recognition_test.exs).
+
+The mandatory hosted Invariants readback passed for the first CR-290 seal. [Hosted run](https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/52028239593)
