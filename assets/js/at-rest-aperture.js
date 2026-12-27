@@ -4075,8 +4075,20 @@ class Aperture {
         prior.focus.focus({preventScroll: true})
         output.textContent = "Entering Regarding restored"
       }
-      if (prior.selected !== this.selected) this.select(prior.selected, false, restore)
-      else restore()
+      if (prior.selected === this.selected) restore()
+      else if (prior.selected) this.select(prior.selected, false, restore)
+      else {
+        this.sendPreference("at-rest-docenting-clear", {}, reply => {
+          if (this.fourCrossingRequest !== request) return
+          if (reply.refusal) {
+            this.fourCrossingPrior = prior
+            output.textContent = reply.refusal
+            return
+          }
+          this.acceptReply(reply)
+          restore()
+        })
+      }
       return
     }
 
