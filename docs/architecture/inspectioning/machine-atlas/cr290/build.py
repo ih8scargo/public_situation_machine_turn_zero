@@ -3,6 +3,8 @@ from html import escape
 from itertools import product
 from pathlib import Path
 import json
+import re
+from math import cos, pi, sin
 
 ROOT = Path(__file__).resolve().parent
 D = json.loads((ROOT / "measurements.json").read_text())
@@ -52,7 +54,7 @@ def panel(x, y, w, h, heading, sub=""):
         text(x+16, y+47, sub, 13, SOFT) if sub else "")
 
 
-def write(name, title, subtitle, drawing):
+def write(name, title, subtitle, drawing, edition="Numbered Wall seal 354af692"):
     (ROOT / "plates").mkdir(exist_ok=True)
     (ROOT / "plates" / f"{name}.svg").write_text(
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 592" role="img" '
@@ -69,7 +71,7 @@ def write(name, title, subtitle, drawing):
         + line([(31, 572), (62, 572)], TEAL, 3) + text(70, 576, "filed or witnessed", 13)
         + line([(246, 572), (277, 572)], AMBER, 3, "6 4") + text(285, 576, "prepared comparison", 13)
         + line([(492, 572), (523, 572)], RED, 3, "2 4") + text(531, 576, "open joint or refusal", 13)
-        + text(1090, 576, "Numbered Wall seal 354af692  /  native measures in EX-TENT", 12, SOFT, anchor="end")
+        + text(1090, 576, edition + "  /  native measures in EX-TENT", 12, SOFT, anchor="end")
         + "</svg>\n", encoding="utf-8")
 
 
@@ -363,20 +365,26 @@ page = ['<!doctype html><html lang="en"><head><meta charset="utf-8">'
 for key,title,_ in names:
     page.append(f'<a href="#pose-a">{key.upper()}</a>' if key == "a"
                 else f'<a href="#plate-{key}">{escape(title.split(" · ")[0])}</a>')
-page.append('</nav><main>')
+page.append('<a href="camera.html">Camera THREE UP</a></nav><main>')
 for key,title,caption in names:
     section = "pose-a" if key == "a" else "plate-"+key
     prior = prior_links.get(key, f"../fourth/plates/{key}.html")
+    drawing = f'<img src="plates/{key}.svg" alt="{escape(caption)}" width="1120" height="592">'
+    if key == "a":
+        drawing = ('<div style="position:relative">' + drawing
+                   + '<a href="camera.html" style="position:absolute;left:50.8%;top:38.35%;'
+                   'padding:.12em .32em;background:#fffefa;border:1px solid #08736c;border-radius:.2rem;'
+                   'font-size:clamp(.65rem,1.2vw,.88rem);line-height:1.2" '
+                   'aria-label="K-01, TABLE Camera above the fixed whole Machine">K-01</a></div>')
     page.append(f'<article class="plate" id="{section}" tabindex="-1"><div class="plate-head">'
                 f'<h2>{escape(title)}</h2><a href="{prior}">Prior source pose</a></div>'
-                f'<figure><img src="plates/{key}.svg" alt="{escape(caption)}" width="1120" height="592">'
-                f'<figcaption>{escape(caption)}</figcaption></figure>')
+                f'<figure>{drawing}<figcaption>{escape(caption)}</figcaption></figure>')
     if key == "a":
         page.append('<div class="pose-links" aria-label="Whole-Machine joints">')
         for row in joint_rows:
             j=row["id"]
             page.append(f'<a id="overview-{j}" href="#joint-{j}"><strong>{j}</strong> {escape(row["title"])}</a>')
-        page.append('</div>')
+        page.append('<a id="overview-K-01" href="camera.html"><strong>K-01</strong> Camera THREE UP and Door TWO</a></div>')
     else:
         for row in (r for r in joint_rows if r["plate"] == key):
             j=row["id"]
@@ -405,6 +413,8 @@ for key,title,caption in names:
                     cells.append(f'<td>{escape(value)}</td>')
                 page.append(f'<tr><th scope="row">{door["door"]}</th>{"".join(cells)}</tr>')
             page.append("</tbody></table></details>")
+        if key in {"b", "c", "e", "opening", "bunting"}:
+            page.append('<div class="links"><a href="camera.html">K-01 · Camera origin, reach and signed Return</a></div>')
         if key == "bunting":
             page.append('<div class="links"><a href="#joint-C-01">Both approaches and their finite optics</a>'
                         '<a href="#joint-F-01">Letter-bearing winding and successor order</a>'
@@ -413,3 +423,118 @@ for key,title,caption in names:
 page.append('<footer>Numbered Wall executable <code>'
             + D["executable"] + '</code><a href="#pose-a">Return to the whole Machine</a></footer></main></body></html>')
 (ROOT / "index.html").write_text("\n".join(page)+"\n", encoding="utf-8")
+
+# K-01: the three native views and the interactive reading use the same captured source.
+camera_file = ROOT / "camera-evidence.json"
+camera = json.loads(camera_file.read_text())
+optics = camera["optics"]
+door_two = camera["doors"][1]
+
+
+def circle(x, y, radius, color, dash=""):
+    dashed = f' stroke-dasharray="{dash}"' if dash else ""
+    return (f'<circle cx="{x:.3f}" cy="{y:.3f}" r="{radius:.3f}" fill="none" '
+            f'stroke="{color}" stroke-width="1.5"{dashed}/>')
+
+
+plan = lambda p:(56+43*p[0], 350+39*p[2])
+section = lambda p:(633+46*p[2], 487-47*p[1])
+detail = lambda p:(878+122*(p[0]-6), 399-124*(p[1]-3.02))
+k = panel(26, 113, 419, 414, "Plan · fixed material and four entries", "A plan, +X right and +Z down")
+k += '<defs><clipPath id="k01-plan"><rect x="39" y="168" width="390" height="236"/></clipPath></defs><g clip-path="url(#k01-plan)">'
+for door in camera["doors"]:
+    k += line([plan(p) for p in door["corners"]+[door["corners"][0]]],
+              TEAL if door["id"] == door_two["id"] else "#b4c5bb", 2)
+k += "</g>"
+table = plan(optics["structural_table"])
+k += circle(*table, 1.5*39, TEAL) + circle(*table, .32*39, TEAL, "3 4")
+k += dot(table, TEAL, 4, "TABLE", 8, -8)
+post = plan(camera["post"][0])
+k += circle(*post, 1.3*39, AMBER, "5 4")
+held = camera["corners"]["A"]
+k += line([plan(p) for p in held["circuit"]], TEAL, 2)
+for diagonal in held["diagonals"].values():
+    k += line([plan(diagonal["from"]),plan(diagonal["toward"])], AMBER, 2, "5 4")
+for i,row in enumerate(held["entrances"]):
+    at = plan(row["from"])
+    center = plan(held["regard"]["target"])
+    k += line([at,center], TEAL, 1, "2 4", True)
+    k += dot(at, TEAL, 4, str(i+1), -12 if i<2 else 9, -8)
+k += line([plan(p) for p in camera["bar"]], TEAL, 3)
+k += dot(plan(camera["bar"][-1]), TEAL, 4, "YT", 7, 13)
+eye = camera["signed"]["A"]["eye"]
+aperture = door_two["aperture"]["charts"]["A"]["hit"]
+k += line([plan(eye),plan(aperture)], AMBER, 2, "6 4", True)
+k += dot(plan(aperture), TEAL, 5, "Door TWO", 7, -10)
+for item in door_two["pockets"]:
+    k += dot(plan(item["center"]), AMBER, 4, f'P{item["ordinal"]}', 10, 13)
+k += dot(post, TEAL, 5)
+k += line([post,(94,214),(53,214)], SOFT, 1)
+k += text(51, 187,"Post, Cylinder and Seat",13,TEAL,700)
+k += callout_rows(49, 433, ["1 lower-left · XT toward XT; turning corner",
+                            "2 upper-left · 3 upper-right · 4 lower-right",
+                            "Diagonal A: 1→3 · Diagonal B: 2→4.",
+                            "Door TWO: 4.6 EX-TENT, UV (.5, .795122)."], 23)
+k += panel(463, 113, 330, 414, "Section · TABLE and optical sources", "A side, depth Z along and +Y up")
+k += line([section(p) for p in camera["post"]], SOFT, 2)
+k += line([section(p) for p in camera["stanchion"]], TEAL, 5)
+k += dot(section(camera["seat"]), TEAL, 4, "Seat / Stanchion", 9, 14)
+camera_at = section(optics["invariant_camera"])
+structural = section(optics["structural_table"])
+finished = section(optics["finished_table"])
+k += line([camera_at,finished], TEAL, 2, None, True)
+k += line([(structural[0]-23,structural[1]),(structural[0]+44,structural[1])], TEAL, 2)
+k += dot(camera_at, TEAL, 5, "TABLE Camera", 8, -7)
+k += text(camera_at[0]+10, camera_at[1]+29, "3.00 structural", 12, SOFT)
+k += text(camera_at[0]+10, camera_at[1]+48, "2.98 finished", 12, SOFT)
+k += text(structural[0]+11, structural[1]+22, "TABLE 3.00 / 3.02", 12, TEAL,650)
+for label,key in [("Glass","cb:glass"),("Monitor","cb:monitor")]:
+    low,high = camera["boxes"][key]
+    a0,b0=section(low),section(high)
+    k += box(a0[0],b0[1],max(2,b0[0]-a0[0]),a0[1]-b0[1],
+             "#b4d7d2" if label=="Glass" else RED, TEAL if label=="Glass" else RED)
+ninth = section(camera["ninth"]["opening"])
+for name,value in [("Eye", eye),("Light",camera["signed"]["A"]["light"])]:
+    origin=section(value)
+    k += line([origin,ninth], TEAL if name=="Eye" else AMBER, 2, "5 4" if name=="Light" else None, True)
+    k += dot(origin, TEAL if name=="Eye" else AMBER, 5, name, -11 if name=="Eye" else 10, -12)
+k += dot(ninth, TEAL, 4, "NINTH", 4, -8)
+seam_pt = section(camera["seam"][0])
+k += dot(seam_pt, SOFT, 3)
+k += line([seam_pt,(seam_pt[0]+41,seam_pt[1]+27)],SOFT,1)
+k += text(seam_pt[0]+45,seam_pt[1]+34,"FOUR S-E-A-M",11,SOFT,650)
+k += text(554,435,"Finite Glass and opaque Monitor",12,RED,650)
+k += text(481,479,"SEVENTH Regard (Eye) / independent Light",12)
+k += text(481,507,"Transverse FOUR S-E-A-M at their own office",12,SOFT)
+k += panel(811, 113, 283, 414, "Through Station 26", "Raised overlay around TABLE CENTER")
+k += text(832,178,"1.30 traversal · 1.50 Gauge",15,TEAL,680)
+rows = camera["gauge"]["A"]["comparisons"]
+for radius, color in [(1.50,TEAL),(1.30,AMBER)]:
+    curve = [detail([6+radius*cos(a*pi/180),3.02+radius*sin(a*pi/180),-2]) for a in range(46)]
+    k += line(curve,color,2,"5 4" if radius==1.3 else None)
+center = detail(camera["gauge"]["A"]["center"])
+k += line([center,(center[0]+191,center[1])],SOFT,1,None,True)
+k += line([center,(center[0],center[1]-146)],SOFT,1,None,True)
+k += text(center[0]+8, center[1]-146, "UP",12,SOFT)
+for row in rows:
+    trial=detail(row["raised_traversal"])
+    gauge_point=detail(row["raised_gauge"])
+    accent=RED if row["station"]==26 else SOFT
+    k += line([center,trial,gauge_point], accent, 1, "4 4")
+    k += dot(trial, AMBER, 4)
+    k += dot(gauge_point, TEAL, 4, str(row["address"]), 6, -7)
+k += text(834,423,"+180° about +Y, then +90° about +X.",13,SOFT)
+k += text(834,446,"Opposite signed turns recover the original.",12,SOFT)
+k += text(834,473,"24–28 · 0 / 3 / 6 / 9 / 12",13,TEAL,650)
+k += text(834,501,"26 max +.050 · 27→28 support open",13,RED,650)
+write("camera","Camera THREE UP · Door TWO · Station 26",
+      "K-01 · native plan, vertical section and raised bearing comparison",k,
+      "Exact Camera entering cut 876644ca")
+
+camera_html = ROOT / "camera.html"
+html = camera_html.read_text()
+payload = json.dumps(camera, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+html, count = re.subn(r'(<script type="application/json" id="camera-evidence">).*?(</script>)',
+    lambda m: m[1] + payload + m[2], html, flags=re.S)
+assert count == 1
+camera_html.write_text(html)

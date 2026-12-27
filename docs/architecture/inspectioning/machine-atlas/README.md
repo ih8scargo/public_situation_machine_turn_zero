@@ -1,6 +1,8 @@
 # THE MACHINE ATLAS
 ## Engineering Bill Ten · Bearingings, Inscriptionings and the architecture of approaching · 28 November 2026
 
+> [CR-290 Camera THREE UP · K-01](cr290/camera.html). Navigate from A0 to the plan, section, Station 26 and reciprocal Camera reach.
+
 > [Current CR-290 engineering Platings · start at A0](cr290/index.html#pose-a) · [Text equivalents, source and print guide](cr290/README.md). The historical editions and source poses remain below.
 
 > [CR-290 Engineering plate · Purchase through FIVE and Door TWO](cr290-purchase-gallery.md) · [Printable plate](cr290-purchase-gallery.svg). Connects the whole-Machine overview to the current Cards and Gallery, with exact controls and first missing joints.
