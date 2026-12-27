@@ -1,0 +1,319 @@
+{
+  "entry": {
+    "commit": "2cbd4b78fcbd2c0c037bcc957fa6c88222299407",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-head-cr292-station27-successor-receiving/entry.json"
+  },
+  "candidate": "c73a734115562143e1e08329a4f1cd45ca550ac4",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-head-cr292-station27-successor-receiving/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr292-station27-successor-receiving.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "ac9fc1e83ca02b3aa7d2690f9783c779d894cbaa",
+    "profile": "Documentary successor Receiving at the predecessor seal. Prior connected executable 66aadc96ff5cf6f46475046392de5051759df48a, Gobbs seal ea81ece77c1b8047aa6c8451b87773dc727975b0."
+  },
+  "register": {
+    "commit": "c73a734115562143e1e08329a4f1cd45ca550ac4",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Documentary succession retains the prior Office, source and holds within the inherited scope."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Documentary preflight passed. The Receiving and Hallway index were checked against the declared paths.",
+      "evidence": {
+        "commit": "c73a734115562143e1e08329a4f1cd45ca550ac4",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr292-station27-successor-receiving.md"
+      }
+    },
+    "ordinary": {
+      "result": "inapplicable",
+      "account": "Coming-Aboard records the inherited replay. No executable behavior was changed or replayed."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "The live governance, scoped training, pinned predecessor records and last evidenced Rod custody were read back.",
+      "evidence": {
+        "commit": "c73a734115562143e1e08329a4f1cd45ca550ac4",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr292-station27-successor-receiving.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "GitHub publication and readback of this seal, the index and the #37 pointer follow the local receipt."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Prior custody evidence, protected morphology, source identities and the inherited holds are preserved in the Receiving.",
+      "evidence": {
+        "commit": "c73a734115562143e1e08329a4f1cd45ca550ac4",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr292-station27-successor-receiving.md"
+      }
+    }
+  },
+  "holds": [
+    "ONE Sounding Rod last evidenced with Head A at Bearinging Archway S. Actual station, release, recipient acknowledgment and applicable Human authorization require separate evidence before movement or operative Sounding.",
+    "CR-292 remains open toward 32. Gobbs alone holds integrated executable writing, Tail B has separately filed its Station 29 Receiving, and CR-291 stays open under its own closure.",
+    "Carry CR-215 priority HOLD, signed SOUNDING refusal, consent and J1–J7, mounting and support, acquisition, second PIN, eligible LOCK, consequential RE-STEP, release, deployment and Human acceptance. Operative Human Furnishing and RE-SOUNDING remain suspended pending UN-BUTTONING."
+  ]
+}
