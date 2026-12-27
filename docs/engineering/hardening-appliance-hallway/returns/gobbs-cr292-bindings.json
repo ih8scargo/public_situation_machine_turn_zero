@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "80a81420d1166902bb82a79ea13545ee858b37ba",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-bindings.json"
+  },
+  "candidate": "2ac4ea9c7caca2953dc61bc2dbbc21d2265758b7",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The authorized Mark and datum, ordered receiving frame and its chart inverse are retained. The actual same-occurrence Door mate, Fifth Point, acquisition and onward authority remain held."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Ordinary Cube, fixed 24 and signed local source readings are carried into existing consumers with differentiated finite refusal, reciprocal Gauge control and the existing locative PRETEND E election."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Exact served native source passed 30 focused Elixir tests, 355 JavaScript tests on the same application source, warnings-as-errors compilation and a rebuilt asset bundle. Both chart source readbacks passed finite forward, outside, parallel and backward controls. The local Constitutional Invariants readback passed for 138 scoped dependencies.\n\nExact served Chromium replay passed with both supplier orders through original authored FIVE and Cards TWO/FIVE, registered CENTER and the three explicit actual holds, and exact Return. The authorized original disappears from the already-open Card after withdrawal; the Card ordinal and own Regard survive, and the stale FIVE read refuses. Forward and reverse signed Gauge ticks passed stale, rest, scrub, replay and arrival refusal. Two synthetic owners reached the one ordinary locative PRETEND Detent from a single authored E, retained the same receipt on reread and reload, and carried TURN ZERO.\n\nThe complete native suite was not repeated for this cut. The last broad historical run reported three timeouts and the inherited SOUNDING asset failure. The authored E in the Netting replay was already filed in the test Holding; Head A's independently typed E witness belongs to the preceding executable. The byte-identical preceding application cut passed the extended A-first and B-first private lesson decisions, Card clearance in place and stale FIVE refusal. They reached an obsolete final lesson-status assertion after successful withdrawal. The focused replay verified the changed withdrawal contract in both directions. Full connected acceptance across the single authorized E course remains open.",
+      "evidence": {
+        "commit": "9c8bd0b74bd38ddd12d8cfd097577f5ae5e1db6b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact served Chromium replay passed with both supplier orders through original authored FIVE and Cards TWO/FIVE, registered CENTER and the three explicit actual holds, and exact Return. The authorized original disappears from the already-open Card after withdrawal; the Card ordinal and own Regard survive, and the stale FIVE read refuses. Forward and reverse signed Gauge ticks passed stale, rest, scrub, replay and arrival refusal. Two synthetic owners reached the one ordinary locative PRETEND Detent from a single authored E, retained the same receipt on reread and reload, and carried TURN ZERO.",
+      "evidence": {
+        "commit": "9c8bd0b74bd38ddd12d8cfd097577f5ae5e1db6b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr292-bindings",
+      "served": "2ac4ea9c7caca2953dc61bc2dbbc21d2265758b7",
+      "check": "test/browser/cr221_pointed_netting.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
