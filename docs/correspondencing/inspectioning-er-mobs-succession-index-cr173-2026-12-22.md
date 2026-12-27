@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+[CR-292 · Station 30 Independent Door ONE source and geometry Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb42673086111b350cb46a96bf67a08fadeb6a99/docs/correspondencing/inspectioning-er-mobs-cr292-door-one-through-center-source-return.md) · Fixed Line, Station 26 discriminator, signed finite Pan/Axle and optical checks, separate FIVE refusals and ten-Card evidence. Executable witness remains open.
+
 [CR-292 · Station 30 Independent Door ONE THROUGH CENTER Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/caca5db67f71e2941f54472b37bc8335e247db99/docs/correspondencing/inspectioning-er-mobs-cr292-door-one-through-center-receiving.md) · Human hand-delivery received. Public source and detached geometry proceed on `425c4705`; IT holds the Cloud runtime question.
 
 [CR-292 · Station 30 Independent Three Joints Receiving and source readback](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2ed2cb40bd37cd3229690cba27cb38c18f980cdf/docs/correspondencing/inspectioning-er-mobs-cr292-three-joints-receiving.md) · `425c4705` remains the entering seal. The three producer boundaries and first missing operands are indexed. The executable preflight and fresh replay are blocked by the failed Cloud startup.
