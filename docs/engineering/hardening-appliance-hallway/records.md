@@ -1815,6 +1815,6 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-292 ONE E-MERGING-MENTING Line · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal Worked Return](earline-tail-cr292-emerging-line-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-emerging-line/return.json).
 
-- **CR-292 Rugging and Steering continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr292-rugging-steering-receiving.md).
+- **CR-292 Rugging and Steering continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr292-rugging-steering-receiving.md) · [Interim Return](earline-head-cr292-rugging-steering-interim.md).
 
 - **CR-292 changed-seal B replay · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal Worked Return](earline-tail-cr292-changed-b-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-changed-b/return.json).
