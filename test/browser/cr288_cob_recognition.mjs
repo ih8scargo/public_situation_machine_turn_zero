@@ -433,7 +433,9 @@ async function checkOwn(profile) {
         action:"bar-find-cross", ticket:firstTrial.native.bar.ticket
       })).refusal)
       assert.deepEqual((await human.snapshot()).native.bar_cross, firstTrial.native.bar_cross)
-      for (const [across, expected] of [[-0.25 * 7 / 23, "bisector"], [-0.15, "past"], [-0.125, null]]) {
+      // The native Pocketing scales the entered Across/Along ratio by 2/3.
+      const inputAtEdge = across => 0.25 * across / 0.15 * 1.5
+      for (const [across, expected] of [[inputAtEdge(-0.15 * 7 / 23), "bisector"], [inputAtEdge(-0.09), "past"], [-0.125, null]]) {
         const ticket = (await human.snapshot()).native.bar.ticket
         await page.locator("#at-rest-bar-v").fill(String(across))
         await human.press(action("bar-preview"))
