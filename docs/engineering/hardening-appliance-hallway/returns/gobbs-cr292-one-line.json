@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "a9b1106dd18d02008cf7be57cab4e76a86b2d619",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-one-line.json"
+  },
+  "candidate": "67f9d3e75a43572a151ff26c9389d3db45102619",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "Both authenticated arcs retain the authorized original and the held Door Cross. Cards TWO and FIVE give the two ends of the still-missing signed forward placement and inverse. The two Door ONE locative receipts and fourteen refusals retain their own eligibility."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The Gallery gives both CAP encounters, the distinct bodily coordinates and both .39 to .38 inverses. NINTH gives the placed Letter exact source and signed frame with both inverse readings; the independent TABLE Camera, Monitor and receipts retain their scope."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "39 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The full native suite was outside this scoped replay. A separate archival check reproduced the inherited signed SOUNDING mismatch involving assets/js/app.js.",
+      "evidence": {
+        "commit": "c34f1f8f0e5399f6772e623a93dc54936096bc91",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-one-line/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "The exact Gallery crossed all eight Bearings with pointer, touch and keyboard. Both authenticated Arcs replayed the selected Letter at 2, 4 and 8 divisions in both charts and recovered the authorized original and held receiver. Crossing, Card, Gauge and inherited refusal witnesses passed.",
+      "evidence": {
+        "commit": "c34f1f8f0e5399f6772e623a93dc54936096bc91",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-one-line/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr292-one-line",
+      "served": "67f9d3e75a43572a151ff26c9389d3db45102619",
+      "check": "test/browser/gobbs_canonical_approach.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
