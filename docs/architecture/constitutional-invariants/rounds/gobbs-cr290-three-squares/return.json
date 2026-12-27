@@ -3,13 +3,13 @@
     "commit": "a66fca3077f22f4e23986f9d1c4df87a223408b1",
     "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr290-three-squares/entry.json"
   },
-  "candidate": "5f3bef13c0cc1edc36d1d85c4eedb4ff67a535eb",
+  "candidate": "b644e2e5eff121ad911a396e953fe52e9019f610",
   "executable": {
     "commit": "2eb320ff4ef6e3489921e8473046b7bc2fcef910",
     "profile": "cr290-three-squares"
   },
   "register": {
-    "commit": "5f3bef13c0cc1edc36d1d85c4eedb4ff67a535eb",
+    "commit": "b644e2e5eff121ad911a396e953fe52e9019f610",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -17,10 +17,12 @@
     "assets/js/at-rest-aperture.js",
     "assets/js/at-rest-groundward-ledge.js",
     "docs/architecture/constitutional-invariants/rounds/gobbs-cr290-three-squares/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr290-three-squares/return.json",
     "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr290-three-squares.json",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-three-squares/interim.md",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-three-squares/receiving.md",
     "docs/engineering/hardening-appliance-hallway/records.md",
+    "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr290-three-squares.json",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_gold_ring.ex",
     "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
     "test/browser/cr288_cob_recognition.mjs",
@@ -520,9 +522,9 @@
   "witnesses": {
     "local": {
       "result": "passed",
-      "account": "64 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. Full exact native suite remains in progress. The entering full run recorded one inherited signed SOUNDING failure and one skip.",
+      "account": "64 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, asset build and local Invariants passed. Exact full native suite reported 911 tests, 1 failure, 1 skipped. The sole failure is the inherited signed SOUNDING browser-consumer check. Restore returned `assets/js/app.js` in the signed unavailable-resource list, as on the entering executable. That resource remains HELD. The full suite used a 240-second per-test timeout and four concurrent cases.",
       "evidence": {
-        "commit": "5f3bef13c0cc1edc36d1d85c4eedb4ff67a535eb",
+        "commit": "b644e2e5eff121ad911a396e953fe52e9019f610",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-three-squares/interim.md"
       }
     },
@@ -530,7 +532,7 @@
       "result": "passed",
       "account": "Exact ordinary Chromium verified both signed chart orders and Station directions, both Fold images beside the different active Bar, the independent synthetic hand, aim and ring slide, fixed Monitor gaps, hidden rise, finite refusals and three response locks. Visibility and permission loss froze only the local observation. Exact Cross credentials, FOUR and both HALFs carry across Return. Both owner-specific Hailing directions retained the current authority and prior FOUR, then refused after withdrawal at TURN ZERO.",
       "evidence": {
-        "commit": "5f3bef13c0cc1edc36d1d85c4eedb4ff67a535eb",
+        "commit": "b644e2e5eff121ad911a396e953fe52e9019f610",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-three-squares/interim.md"
       }
     },
@@ -539,8 +541,12 @@
       "account": "Exact changed executable and bounded witnessed scope furnished for separately appointed independent replay."
     },
     "hosted": {
-      "result": "unexecuted",
-      "account": "Hosted Invariants and public readback follow the local seal."
+      "result": "passed",
+      "account": "The first CR-290 seal passed the mandatory hosted Invariants readback in run 52032391667.",
+      "evidence": {
+        "commit": "b644e2e5eff121ad911a396e953fe52e9019f610",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-three-squares/interim.md"
+      }
     },
     "protected-archive": {
       "result": "passed",
