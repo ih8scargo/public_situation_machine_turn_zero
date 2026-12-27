@@ -1628,3 +1628,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-290 ledge, GAP and Camera contrary · Worked Return](gobbs-groundward-standing/cr290-ledge-gap/interim.md) · The ordinary Crossing refuses a displaced Camera, Gallery keeps equal depth distinct from optical origin, and the SCOOP returns two detached views to their same trial.
 
 [Gobbs CR-290 Eight Door bearings and Horse Stanchion · Worked Return](gobbs-groundward-standing/cr290-eight-door-bearings/interim.md) · The Gallery reads the eight plan marks and the four centered HALFs with a fixed Horse Stanchion. The ordinary Crossing renders its native pair from either signed chart.
+
+[Gobbs CR-291 · Receiving Return](gobbs-groundward-standing/cr291-both-halves/receiving.md) · Both HALFs from the fixed Seat and the first evidenced limit through FIVE.
