@@ -1756,3 +1756,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-290 Camera ledge, GAP and UP OVER · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr290-camera-gap-receiving.md).
 
 - **CR-290 PRETENDING ledge continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr290-pretending-ledge-receiving.md) · [Interim Return](earline-head-cr290-pretending-ledge-interim.md) · [Worked Return](earline-head-cr290-pretending-ledge-entering-worked.md).
+
+- **CR-290 Camera PRETENDING ledge, GAP and UP OVER · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal Entering Worked Return](earline-tail-cr290-camera-gap-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr290-camera-gap/return.json).
