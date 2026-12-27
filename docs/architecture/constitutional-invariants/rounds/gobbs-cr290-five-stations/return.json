@@ -3,19 +3,20 @@
     "commit": "27570cdab697baa8558b302107731920c1e35e89",
     "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr290-five-stations/entry.json"
   },
-  "candidate": "66d075880c6e6901378264675781f56b6436727c",
+  "candidate": "beac2e5f5b7e817871e636c1fb4e7c894695066f",
   "executable": {
     "commit": "49fa7bc50ff7ea604f676fa1074772078f904363",
     "profile": "cr290-five-stations"
   },
   "register": {
-    "commit": "66d075880c6e6901378264675781f56b6436727c",
+    "commit": "beac2e5f5b7e817871e636c1fb4e7c894695066f",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
   "changedPaths": [
     "assets/js/at-rest-aperture.js",
     "docs/architecture/constitutional-invariants/rounds/gobbs-cr290-five-stations/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr290-five-stations/return.json",
     "docs/architecture/inspectioning/one-working-machine/model.mjs",
     "docs/architecture/inspectioning/one-working-machine/motor-view.mjs",
     "docs/architecture/inspectioning/one-working-machine/motor.mjs",
@@ -24,6 +25,7 @@
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-five-stations/interim.md",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-five-stations/receiving.md",
     "docs/engineering/hardening-appliance-hallway/records.md",
+    "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr290-five-stations.json",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_cob_recognition.ex",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_five_stations.ex",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_gold_ring.ex",
@@ -527,17 +529,17 @@
   "witnesses": {
     "local": {
       "result": "passed",
-      "account": "23 focused native tests, 41 continuity and guarded offering tests, 350 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. Full exact native run in progress. The entering full suite carried one inherited signed SOUNDING failure and one skip.",
+      "account": "23 focused native tests, 41 continuity and guarded offering tests, 350 JavaScript tests, warnings-as-errors compilation, asset build and local Invariants passed. Exact full native suite reported 911 tests, 1 failure, 1 skipped. The sole failure is the inherited signed SOUNDING browser-consumer check. Restore returned `assets/js/app.js` in the signed result's unavailable-resource list. The same check failed on the entering executable. The signed resource remains HELD. The full suite used a 240-second per-test timeout and four concurrent cases.",
       "evidence": {
-        "commit": "66d075880c6e6901378264675781f56b6436727c",
+        "commit": "beac2e5f5b7e817871e636c1fb4e7c894695066f",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-five-stations/interim.md"
       }
     },
     "ordinary": {
       "result": "passed",
-      "account": "The exact ordinary connected Chromium course reads Stations 24 through 28 and back in A and B. It keeps both distinct Fold images through five looks, the original Cross and datum, same separate Bar, exact FOUR, both HALFs, three synthetic ledge reads and authenticated reopening. Finite miss and wrong or withdrawn Harbor authority refuse. Both current supplier directions retain their exact prior FOUR and recipient TURN ZERO. The documentary Motor readout separately gives Station 26 and +.050 in both regards.",
+      "account": "The exact ordinary connected Chromium course reads Stations 24 through 28 and back in A and B. It keeps both distinct Fold images through five looks, the original Cross and datum, same separate Bar, exact FOUR, both HALFs, three synthetic ledge reads and authenticated reopening. Finite miss and wrong or withdrawn Harbor authority refuse. Both current supplier directions retain their exact prior FOUR and recipient TURN ZERO. The documentary Motor readout separately gives Station 26 and +.050 in both regards. A separate exact out-of-view case preserved Station 26, the distinct active Bar and the Cross token through Find and exact camera Return. Station Regard returned to 24 with the same Cross.",
       "evidence": {
-        "commit": "66d075880c6e6901378264675781f56b6436727c",
+        "commit": "beac2e5f5b7e817871e636c1fb4e7c894695066f",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-five-stations/interim.md"
       }
     },
@@ -546,8 +548,12 @@
       "account": "Exact changed executable and bounded witnessed scope furnished for separately appointed independent replay."
     },
     "hosted": {
-      "result": "unexecuted",
-      "account": "Hosted Invariants and public readback follow the local seal."
+      "result": "passed",
+      "account": "The first CR-290 seal passed the mandatory hosted Invariants readback in run 52028239593.",
+      "evidence": {
+        "commit": "beac2e5f5b7e817871e636c1fb4e7c894695066f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-five-stations/interim.md"
+      }
     },
     "protected-archive": {
       "result": "passed",
