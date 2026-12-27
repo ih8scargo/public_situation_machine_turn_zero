@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "ba4fbe9cc72b15ad830c64d31bda899a0c7784f6",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr291-back-to-closure.json"
+  },
+  "candidate": "428dccc43ea974a58fbadb9e84e8dda873504d5a",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "Both authenticated arcs retain the authorized original and the held Door Cross. Cards TWO and FIVE give the two ends of the still-missing signed forward placement and inverse. The two Door ONE locative receipts and fourteen refusals retain their own eligibility."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The Gallery gives both CAP encounters and the two .39 to .38 inverses. NINTH displays the finite parent and separate readable Flat. The independent TABLE Camera, Monitor, Motor Cards and protected receipts retain their applicable scopes."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "45 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The supplementary full native run was stopped during shared database saturation. The broad run recorded 5 default test timeouts under concurrent browser load, including ROOM FROM HERE. A separate exact replay reproduced the inherited signed SOUNDING archive mismatch involving assets/js/app.js.",
+      "evidence": {
+        "commit": "1b93189b62d885290c6c7cc6cf6d346fb9bb1d3a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr291-back-to-closure/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "The exact Gallery passed both .39 to .38 paths on pointer, touch and keyboard for FIVE and SIX. Both authenticated Harbor routes exercised the separate NINTH Purchasing election, the Square and the signed account. The finite Crossing, Card, Station and earlier refusal replays passed.",
+      "evidence": {
+        "commit": "1b93189b62d885290c6c7cc6cf6d346fb9bb1d3a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr291-back-to-closure/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr291-back-to-closure",
+      "served": "428dccc43ea974a58fbadb9e84e8dda873504d5a",
+      "check": "test/browser/gobbs_canonical_approach.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
