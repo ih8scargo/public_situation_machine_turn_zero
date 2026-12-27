@@ -20,6 +20,10 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 [CR-292 Groundward Rugging and Steering · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/58d565767cb891e2bce345f5a7079ddd550355b3/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-rugging-steering.md) · Direct Human hand-delivery. The Groundward reference, registered Cylinder and same-owner return enter the continuation.
 
+[CR-292 Groundward Rugging and Steering · Independent interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/17a199118937fc2f424905f483fd2c0b1d49d6a4/docs/correspondencing/inspectioning-er-mobs-cr292-rugging-steering-interim.md) · Groundward radius 1.5, upright radius 2, finite FORE and NINTH clipping were recovered at the current executable.
+
+[CR-292 Groundward Rugging and Steering · Independent Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/94001598ceac28d904fc55f7c74b1687fe8fc39f/docs/correspondencing/inspectioning-er-mobs-cr292-rugging-steering-worked-return.md) · Both owners’ signed ordinary Stand Returns, exact Wall inverse, .175 orbit, finite circle/FORE refusals and corrected EYE BAR checked. The ordinary integrated Cylinder and same-source mounted attachments remain held. [Invariants Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a3c57b6683d684972d89ff43a912d1b87c965a2e/docs/architecture/constitutional-invariants/rounds/independent-cr292-rugging-steering/return.json).
+
 ## Incoming Human Appointmenting · CR-291
 
 [CR-291 .175 SACRAL PITTONING and 1.75 UP OVER · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fd55e95ae7feaffca791c3f4fecf316b1f842e8e/docs/correspondencing/inspectioning-er-mobs-receiving-cr291-sacral-175.md) · Direct Human hand-delivery at the ordinary Station. W/M, TWELVE, THIRTEEN and NINTH enter independent inspection.
