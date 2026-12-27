@@ -1625,3 +1625,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - December 26 Pacific · Bill Green XXV · CR-291 Eight-Bearing recommissioning · [B-first Inspectioning and Worked Return](bill-xxii-janusite-atlas/cr291-xxv-eight-bearing-return.md).
 - December 26 Pacific · Bill Green XXV · CR-292 ONE Line through the Snail House · [B-first Reciprocal Return](bill-xxii-janusite-atlas/cr292-xxv-reciprocal-return.md).
 - December 27 Pacific · Bill Green XXV · CR-292 SIX fixed, SEVENTH pivot and EIGHT receiving · [B-first Receiving Return](bill-xxii-janusite-atlas/cr292-xxv-reciprocal-return.md#six-fixed-seventh-pivot-and-eight-receiving--receiving-return).
+- December 27 Pacific · Bill Green XXV · CR-292 SIX fixed, SEVENTH pivot and EIGHT receiving · [B-first Worked Return to XXVI](bill-xxii-janusite-atlas/cr292-xxv-reciprocal-return.md#six-fixed-seventh-pivot-and-eight-receiving--worked-return).
