@@ -5,6 +5,8 @@
 
 > [CR-292 · SIX fixed and SEVENTH toward EIGHT](cr290/six-seventh-eight.html). Signed radial pivot, fixed and trial 28, finite stock and exact PRETEND Return.
 
+> [CR-292 · Seven Stationing localities](cr290/plates/stationing-localities.svg). Signed full dial, phase and the documentary 25–31 Offices returning TOWARD 32. [ONE source register](cr290/stationing-localities.json).
+
 > [CR-292 · EYE BAR toward HERE and common U13](cr290/emerging-line.html). Signed CH reference, Ribbon and Head, four SITUATION readings and the measured receiving limits.
 
 > [CR-291 · Sacral .175 and CAP 1.75](cr290/sacral-wm.html). The A-first Plating carries signed Hip and CAP comparisons, Station 26 and U13 toward NINTH.

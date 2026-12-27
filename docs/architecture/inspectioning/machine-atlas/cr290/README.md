@@ -6,6 +6,8 @@
 
 [CR-292 · SIX fixed and SEVENTH toward EIGHT](six-seventh-eight.html) carries the paired plan, upright and end sections, exact scissors readings, finite stock and both stationary and moving 28. [Numeric ledger](six-seventh-eight-evidence.json).
 
+[CR-292 · Seven Stationing localities](plates/stationing-localities.svg) shows the signed 33-address dial, finite 24 refusal and the existing Offices TOWARD 32. [ONE source register](stationing-localities.json).
+
 [CR-292 · EYE BAR toward HERE and common U13](emerging-line.html) carries the signed Eye-level comparison, exact O/I/0/1/+ offices, four SITUATION bearings and the measured Ribbon and receiving limits. [Printable Plating](plates/emerging-line.svg).
 
 [CR-291 · Sacral .175, CAP 1.75 and SEVENTH](sacral-wm.html) carries the signed source, two SIX comparisons, common 26, U13 and the NINTH parent. [Printable Plating](plates/sacral-wm.svg) · [Signed measurements](sacral-wm-evidence.json).
