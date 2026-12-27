@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
   @moduledoc "The recipient-local material evidence boundary for an existing authorized B58."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestGoldRing,
     AtRestStationRegistration,
     AtRestRibbonRegistration,
     ProjectioningManifold,
@@ -233,6 +234,51 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
   end
 
   def course(_, _, _), do: %{first_missing: "selected_section_or_seat_binding", restep: :held}
+
+  @doc "Inspect the Door ONE join only after the receiver's ordinary FIVE is revalidated."
+  def door_read(%{chart: chart, receipt: receipt, purchase_section: section}, native) do
+    course = section.engaging_menting
+    mounting = get_in(section, [:zero_i, :purchasing_surface, :five_mounting])
+    held = AtRestGoldRing.card_purchase(native, chart)
+    touch = native.first_touch
+
+    source =
+      if course[:material_point] && course[:material_datum] do
+        %{
+          receipt: receipt,
+          scope: course.authored_placement.scope,
+          mark: course.authored_placement.authored_occurrence,
+          point: course.material_point,
+          datum: course.material_datum
+        }
+      end
+
+    with %{state: :held, occasion: occasion, pocket: pocket} <- held,
+         %{"occasion" => ^occasion, "holding" => holding} <- touch,
+         %{receipt: ^receipt, recipient: %{holding: ^holding}, seat: %{occasion: ^occasion}} <-
+           mounting do
+      %{
+        held: Map.take(held, [:door, :point, :datum, :face, :line, :address, :original_chart]),
+        source: source,
+        pocket: pocket,
+        seat_occasion: occasion,
+        fifth_point: nil,
+        first_missing:
+          if(source && course[:section],
+            do: :signed_door_receiving_transform,
+            else: :authorized_material_point_and_datum
+          )
+      }
+    else
+      _ ->
+        %{
+          held: if(held.state == :held, do: Map.take(held, [:door, :point, :datum, :address])),
+          source: source,
+          fifth_point: nil,
+          first_missing: if(held.state == :held, do: :same_seat_occasion, else: :held_door_cross)
+        }
+    end
+  end
 
   defp authored_placement(
          %{

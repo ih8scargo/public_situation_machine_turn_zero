@@ -331,6 +331,7 @@ export class EncompassingCards {
     for (const line of ["actual","pretend"]) this.item(line).setAttribute("aria-pressed","false")
     this.item("stations").hidden = true
     this.item("reading").hidden = true
+    this.showHeldDoor(null)
     for (const name of ["shared-approval", "shared-turn", "shared-support", "shared-standing", "shared-course", "operative-roots"]) {
       this.item(name).replaceChildren()
     }
@@ -510,6 +511,7 @@ export class EncompassingCards {
       half?.length === 2 && "Card HALF · " + half.map(point).join(" → ") + ".",
       reading.purchase_reading].filter(Boolean).join(" ")
     this.item("identities").textContent = `Thing ${reading.thing} · Card ${reading.card} · ${reading.height_station} · Native return ${reading.native_return_to}`
+    this.showHeldDoor(reading.held_door)
     const {from, toward, tangent} = reading.direction
     if (this.view) this.item("move").replaceChildren(...reading.motor.moves.map(move =>
       new Option(move.label)))
@@ -557,6 +559,34 @@ export class EncompassingCards {
       this.referenceElection = null
     }
     if (this.reading) this.measure(this.electedMeasure)
+  }
+
+  showHeldDoor(held) {
+    const section = this.item("held-door")
+    section.hidden = !held
+    const current = held?.state === "held"
+    this.item("held-door-status").textContent = current ?
+      "Your gold Cross is still held on its original Door ONE Line." :
+      held?.first_missing ?? ""
+    const trial = held?.trial
+    const lines = held?.line_comparison
+    const rows = current ? [
+      `${held.source} · ${held.door} · ${held.pocket} · Seat occasion ${held.occasion}.`,
+      `Elected in ${held.original_chart} at ${point(held.address)} · View ${held.chart} · point ${point(held.point)} · datum ${held.datum}.`,
+      `Line ${held.line.map(point).join(" → ")} · face ${held.face.source} · origin ${point(held.face.origin)} · basis ${held.face.basis.map(point).join(" / ")}.`,
+      `Ordered FOUR ${held.face.four.map(point).join(" → ")}.`,
+      `FIRST TOUCH · ${held.halves.map(half => `${half.id} ${half.extent}`).join(" / ")}.`,
+      `Offset from CENTER ${point(held.offset)} ${held.units} · subtract it to recover ${point(held.inverse)} · residual ${held.residual.toExponential(3)} ${held.units} · tolerance ${held.tolerance.toExponential(0)}.`,
+      trial && `Separate Bar ${point(trial.point)} · ${trial.phase} at ${point(trial.address)} · offset from the Cross ${point(trial.offset_from_held)} ${held.units}.`,
+      trial && !trial.same_position && `Substituting the Bar returns ${extent(trial.wrong_mate_residual)} ${held.units} from the held point. The Cross stays held.`,
+      lines && `At ${extent(lines.edge)} Along, the original Line is at ${extent(lines.held)} Across and the trial is at ${extent(lines.preview)} Across, in ${held.units}.`,
+      held.first_missing
+    ] : []
+    this.item("held-door-values").replaceChildren(...rows.filter(Boolean).map(value => {
+      const row = document.createElement("li")
+      row.textContent = value
+      return row
+    }))
   }
 
   showReferences(chart) {
