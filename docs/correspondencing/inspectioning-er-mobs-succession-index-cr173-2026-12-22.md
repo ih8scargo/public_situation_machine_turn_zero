@@ -6,6 +6,10 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-290
 
+[CR-290 Student encounter and Motor Cards · Independent sealed Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f07f10a13c8722bc3f956aa172e8a7ca67e500d8/docs/correspondencing/inspectioning-er-mobs-cr290-student-motor-cards-worked-return.md) · On `e24e9e4e8` both ordinary owner directions recover all four lesson histories and the separately elected result at TURN ZERO. Forty owner/facing Card reads, signed winding and Cage controls, and prepared Door continuity passed within scope. [Invariants Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f07f10a13c8722bc3f956aa172e8a7ca67e500d8/docs/architecture/constitutional-invariants/rounds/independent-cr290-student-motor-cards/return.json).
+
+[CR-289 final Door ONE reciprocal verification · Independent Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/770f92047036a962ee08ab83211f2b1e53a0e083/docs/correspondencing/inspectioning-er-mobs-cr289-final-reciprocal-worked-return.md) · Both charts recover the prepared Cross. The original authored point and datum still lack their join to the held Door election. Wrong-mate point separation is .037831865006 EX-TENT in the detached calculation. CR-289 remains with XXV.
+
 [CR-290 Motor Cards continuation · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1527ecc1e96de64ff47bc1736c3c1c1358de83ac/docs/correspondencing/inspectioning-er-mobs-receiving-cr290-motor-cards.md) · Gobbs’s Intervening Standings seal opens the exact ordinary Student replay, with all Card facings and the Cage, Station, winding and Door ONE boundaries in scope.
 
 [CR-289 final reciprocal verification · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/76838da9b2359cd81ec223088fc841e70a78f9b6/docs/correspondencing/inspectioning-er-mobs-receiving-cr289-final-reciprocity.md) · Re-test the held Door election and Harbor regression on the same seal. The CR-289 Flag remains with XXV.
