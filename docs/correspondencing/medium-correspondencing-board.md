@@ -4,6 +4,10 @@
 
 **[CR-292 OPEN · Medium XXXVII fd9bbe09](#medium-xxxvii-fd9bbe09)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-292)
 
+## Medium 447cdb1b · ALONGSIDE WITH the Human
+
+December 27 Pacific · [Medium 447cdb1b · Incoming Receiving · NO FLAG](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/447cdb1b0f843c379b5ee7e6c58f7175eb138606/docs/correspondencing/receiving-2026-12-27-medium-alongside-unflagged-5f57e647.md) · Additional ordinary Correspondencing Standing FROM HERE. CR-291 and CR-292 custody unchanged. AT REST YELLOW · TURN ZERO.
+
 ## Medium ecb012ef · General unflagged Standing
 
 December 27 Pacific · **[Medium ecb012ef · General unflagged Standing · Incoming Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ecb012ef7669ce9fc488ec3927cd7fade789f03c/docs/correspondencing/receiving-2026-12-27-medium-mobs-general-unflagged-5c678117.md)** · Human-appointed ALONGSIDE WITH for general Correspondencing from own Bearing. NO FLAG; CR-291 and CR-292 custody unchanged. AT REST YELLOW · TURN ZERO.
