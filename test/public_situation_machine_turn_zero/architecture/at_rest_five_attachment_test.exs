@@ -22,9 +22,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachmentTest d
     }
 
     read = AtRestFiveAttachment.door_card_read(five, %{first_touch: nil}, "B")
-    assert read.original.point == [3, 5.02, 0.4]
-    assert read.original.inverse == [0, 0, 0]
-    assert read.original.normal == [0, 1, 0]
+    assert [x, y, z] = read.original.point
+    assert_in_delta x, 3, 1.0e-9
+    assert_in_delta y, 5.02, 1.0e-9
+    assert_in_delta z, 0.4, 1.0e-9
+    for ordinate <- read.original.inverse, do: assert_in_delta(ordinate, 0, 1.0e-9)
+    assert [a, b, c] = read.original.normal
+    assert_in_delta a, 0, 1.0e-9
+    assert_in_delta b, 1, 1.0e-9
+    assert_in_delta c, 0, 1.0e-9
+    assert read.original.residual < 1.0e-9
     assert read.original.datum == "signed-datum"
     assert read.first_missing == :held_door_cross
     assert read.fifth_point == nil

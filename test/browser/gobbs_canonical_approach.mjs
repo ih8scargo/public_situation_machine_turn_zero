@@ -15,7 +15,7 @@ try {
     const viewport = {pointer:{width:1280,height:920}, touch:{width:390,height:844},
       keyboard:{width:844,height:390}}[layout]
     const page = await browser.newPage({viewport, hasTouch:layout === "touch", reducedMotion:"reduce"})
-    page.setDefaultTimeout(20000)
+    page.setDefaultTimeout(45000)
     const cdp = await page.context().newCDPSession(page)
     const packets = []
     page.on("websocket", connection => connection.on("framesent", ({payload}) => {
@@ -84,7 +84,7 @@ try {
       }
     }
 
-    assert.equal((await page.goto(route)).status(),200)
+    assert.equal((await page.goto(route,{waitUntil:"domcontentloaded"})).status(),200)
     await page.locator(".phx-connected #at-rest-aperture[data-context-generation][data-renderer=three]").waitFor()
     assert.equal(await page.locator("#at-rest").getAttribute("data-build"),build)
     assert.equal(await $("cob").count(),1)

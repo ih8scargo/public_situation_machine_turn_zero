@@ -4518,6 +4518,7 @@ class Aperture {
         ? (native.token ? "Pocketing 2 · Cross locked for Confirmationing." : "Pocketing 2 · exact first Pocketing retained through the prospective Crossing.") +
           ` ${native.prospect.source} ${formatValue(native.prospect.address)}.`
         : null
+    const status = this.element("native-status")
     if (regarding) {
       const {room, gallery} = regarding.reading
       const {own_aperture: own} = gallery
@@ -4527,20 +4528,22 @@ class Aperture {
           row.optics.A.directedReceiving ? "directed comparison" : "wrong-side receiving"
         return `Pocketing ${row.ordinal} · PRETEND registration ${projected} · ${optical}`
       })
-      this.element("native-status").textContent =
+      const account =
         `FROM WITHIN ${room.id} · ${formatValue(gallery.degrees)}° around the fixed Seat. ` +
         `Its own threshold ray ${own.incidence?.inside && own.incidence.parameter > 0 ? "hits within the opening" : "misses the finite opening"}. ` +
         `${pockets.join(" · ")}. ${own.first_missing ? "This Door needs its own directed receiver." : "Mounted passage held."} Back to Gallery returns the prior Regard.`
+      if (status.textContent !== account) status.textContent = account
       this.element("rooming-signed").textContent = [
         own.source,
         ...Object.entries(own.charts).map(([side, row]) =>
-          `View ${side} · opening origin ${formatValue(row.origin)} · axes ${formatValue(row.basis)} · ` +
+          `View ${side} · opening origin ${formatValue(row.origin)} · axes ${row.basis.map(axis => `[${formatValue(axis)}]`).join(" / ")} · ` +
           `Eye ${formatValue(row.eye)} → ${row.hit ? formatValue(row.hit) : "no plane cut"} · Return ${row.return ? formatValue(row.return) : "held"}.`),
         ...gallery.pockets.map(row => `Pocketing ${row.ordinal} · ${row.pretend.address} · ` +
           `finite shell margin ${formatValue(row.shell_margin)} EX-TENT · exact inverse residual ${row.inverse_residual.toExponential(3)}.`)
       ].join("\n")
     } else {
-      this.element("native-status").textContent = succession ?? notes[native.phase]
+      const account = succession ?? notes[native.phase]
+      if (status.textContent !== account) status.textContent = account
       this.element("rooming-signed").textContent = ""
     }
     this.element("rooming-details").hidden = !regarding

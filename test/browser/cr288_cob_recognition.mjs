@@ -841,6 +841,7 @@ async function checkHailing(pair) {
           const reciprocal = JSON.parse(await pupil.page.locator("[data-ninth-course]").getAttribute("data-reading"))
           assert.ok(Math.hypot(...reciprocal.door_received.original.inverse.map((coordinate,i) =>
             coordinate - entry.door_received.original.inverse[i])) < 1e-9)
+          assert.ok(reciprocal.door_received.original.residual < 1e-9)
           assert.equal(reciprocal.held_door.datum,held.datum)
         }
         const summary = card("door-received").locator(":scope > summary")

@@ -12,7 +12,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
     FirstXtLineage
   }
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
 
   @requirements [
     %{
@@ -290,6 +290,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
         %{point: point, datum: datum, mark: mark} = join.source
         original = CardRelationings.native_point(point, source_chart)
         signed = CardRelationings.point(original, chart)
+        inverse = CardRelationings.native_point(signed, chart)
+        returned = CardRelationings.point(inverse, source_chart)
 
         native_normal =
           sub(
@@ -302,8 +304,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
           point: signed,
           normal: ClaspedSections.vector(native_normal, chart),
           datum: datum.reference,
-          inverse: CardRelationings.native_point(signed, chart),
-          returned_point: point
+          inverse: inverse,
+          returned_point: returned,
+          residual: norm(sub(returned, point))
         }
       end
 
