@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
     CardRelationings,
     Computatorium,
     EmbodiedRegarding,
+    GalleryPlan,
     InauguralComingAboard,
     ProjectioningManifold,
     ResponsiveApproach
@@ -102,7 +103,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
       radians = degrees * :math.pi() / 180
       pivot = &turn_about(&1, seat, normal, radians)
       inverse = &turn_about(&1, seat, normal, -radians)
-      limit = gallery_limit(eye, onward, world["eight"])
+      plan = GalleryPlan.read(world, doors, eye)
+      selected_plan = Enum.at(plan.doors, index)
+      limit = selected_plan.cut.distance
+      fixed = [foot, top, seat, eye]
       opening = gallery_opening(door)
       source_opening = gallery_opening(antecedent)
       face_read = &chart(&1, opening.center, opening.axes)
@@ -136,6 +140,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
             antecedent: pocket["key"],
             center: center,
             footprint: stock,
+            eight_plan: GalleryPlan.footprint(stock, world["eight"]),
             basis: basis,
             extent: pocket["distance"],
             shell_margin: limit - pocket["distance"],
@@ -147,6 +152,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
               ),
             pretend: gallery_pocket(door, pocket, center, stock, face_read, face_return),
             optics: optics,
+            eye_monitor:
+              ProjectioningManifold.monitor_between(
+                optics["A"]["eye"]["origin"],
+                optics["A"]["target"]
+              ),
             table_camera: table_camera,
             light_camera_contrary:
               Map.new(~w(A B), fn chart ->
@@ -190,6 +200,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
           gallery_residual([antecedent["threshold"]], [door["threshold"]], pivot),
         outline_residual: gallery_residual(antecedent["points"], door["points"], pivot),
         finite_shell_limit: limit,
+        plan: %{
+          plan
+          | charts:
+              Map.new(plan.charts, fn {side, references} ->
+                {side, Map.put(references, :selected_cut, references.cuts[id])}
+              end)
+        },
+        selected_plan: selected_plan,
+        post_pivot_residual: gallery_residual(fixed, fixed, pivot),
+        post_inverse_residual: gallery_residual(Enum.map(fixed, pivot), fixed, inverse),
         pretend: %{
           opening:
             Map.put(opening, :source, "responsive-registration.json#/doors/#{index}/points"),
@@ -319,15 +339,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
 
   defp turn_about(point, pivot, axis, radians) do
     MaterialRibbon.add(pivot, RoomRibbon.rotate(MaterialRibbon.sub(point, pivot), axis, radians))
-  end
-
-  defp gallery_limit([x, _, z], [u, _, v], [[left, _, back], [right, _, front]]) do
-    Enum.flat_map([{x, u, left, right}, {z, v, back, front}], fn
-      {start, component, _, high} when component > 0 -> [(high - start) / component]
-      {start, component, low, _} when component < 0 -> [(low - start) / component]
-      _ -> []
-    end)
-    |> Enum.min()
   end
 
   def here_chart(side),

@@ -289,6 +289,8 @@ class Aperture {
     this.abort = new AbortController()
     const scoop = this.element("scoop")
     if (scoop) mountScoop(scoop, this.abort.signal)
+    this.listen(this.element("rooming-pocketing"), "change", () => this.updateRoomingView())
+    this.listen(this.element("rooming-chart"), "change", () => this.renderNative())
     this.contacts = new Map()
     this.offsets = new Map()
     this.placements = new Map()
@@ -4293,15 +4295,8 @@ class Aperture {
       return
     }
     if (action === "rooming-camera" && this.roomingRegard) {
-      const regard = this.roomingRegard
-      const registration = regard.reading.gallery.own_aperture.table_camera.A
-      const {origin, target} = registration.aimed.render
-      regard.tableCamera = !regard.tableCamera
-      regard.cameraDrawing.visible = regard.tableCamera
-      if (regard.tableCamera) this.viewFrom(origin, target)
-      else this.viewFrom(regard.reading.eye, regard.reading.toward)
-      this.invalidate()
-      this.renderNative()
+      this.roomingRegard.tableCamera = !this.roomingRegard.tableCamera
+      this.updateRoomingView()
       return
     }
     if (action === "back-gallery" || (action === "return" && this.roomingRegard)) {
@@ -4443,20 +4438,41 @@ class Aperture {
         const directed = row.shell_margin >= 0 && row.optics.A.directedReceiving
         drawing.add(stroke(row.footprint, directed ? 0x82cbbf : 0xf18c79, {closed: true, dashed: true}))
       }
-      const registration = reading.gallery.own_aperture.table_camera.A
-      const {ray, render} = registration.aimed
-      const stop = ray.obstruction?.point ?? ray.cut?.point ?? render.target
-      const cameraDrawing = new THREE.Group()
-      cameraDrawing.add(stroke([render.origin, stop], 0x87cac7, {dashed: true}), marker(stop, 0x87cac7))
-      cameraDrawing.visible = false
-      drawing.add(cameraDrawing)
+      const cameraDrawings = [reading.gallery.own_aperture, ...pockets].map(row => {
+        const {ray, render} = row.table_camera.A.aimed
+        const stop = ray.obstruction?.point ?? ray.cut?.point ?? render.target
+        const path = new THREE.Group()
+        path.add(stroke([render.origin, stop], 0x87cac7, {dashed: true}), marker(stop, 0x87cac7))
+        path.visible = false
+        drawing.add(path)
+        return path
+      })
       this.scene.add(drawing)
-      this.roomingRegard = {...request, reading, drawing, cameraDrawing, tableCamera: false}
-      this.viewFrom(reading.eye, reading.toward)
-      this.invalidate()
-      this.renderNative()
+      this.roomingRegard = {...request, reading, drawing, cameraDrawings, tableCamera: false}
+      this.element("rooming-pocketing").value = "0"
+      this.element("rooming-chart").value = "A"
+      this.updateRoomingView()
       this.element("native-iii").querySelector('[data-native-iii="back-gallery"]').focus({preventScroll: true})
     })
+  }
+
+  updateRoomingView() {
+    const regard = this.roomingRegard
+    if (!regard) return
+    const target = Number(this.element("rooming-pocketing").value)
+    const {eye, toward, gallery} = regard.reading
+    const pocket = gallery.pockets[target - 1]
+    for (const [index, drawing] of regard.cameraDrawings.entries()) {
+      drawing.visible = regard.tableCamera && index === target
+    }
+    if (regard.tableCamera) {
+      const {origin, target: aim} = (pocket ?? gallery.own_aperture).table_camera.A.aimed.render
+      this.viewFrom(origin, aim)
+    } else {
+      this.viewFrom(eye, pocket?.center ?? toward)
+    }
+    this.invalidate()
+    this.renderNative()
   }
 
   renderSeatedWedging(w) {
@@ -4541,6 +4557,7 @@ class Aperture {
     visible["regard-rooming"] = selectedDoor && !regarding
     visible["back-gallery"] = Boolean(regarding)
     visible["rooming-camera"] = Boolean(regarding)
+    this.element("rooming-options").hidden = !regarding
     this.element("native-doors").hidden = !within || Boolean(regarding)
     const offer = this.element("first-turn-offer")
     const prepared = native.gallery?.prepared
@@ -4601,6 +4618,8 @@ class Aperture {
     if (regarding) {
       const {room, gallery} = regarding.reading
       const {own_aperture: own} = gallery
+      const chart = this.element("rooming-chart").value
+      const pocket = gallery.pockets[Number(this.element("rooming-pocketing").value) - 1]
       const pockets = gallery.pockets.map(row => {
         const projected = row.pretend.inside_opening ? "within the projected Opening" : "outside the projected Opening"
         const optical = row.shell_margin < 0 ? "outside the finite EIGHT comparison" :
@@ -4611,12 +4630,42 @@ class Aperture {
         `FROM WITHIN ${room.id} · ${formatValue(gallery.degrees)}° around the fixed Seat. ` +
         `Its own threshold ray ${own.incidence?.inside && own.incidence.parameter > 0 ? "hits within the opening" : "misses the finite opening"}. ` +
         `${pockets.join(" · ")}. ${own.first_missing ? "This Door needs its own directed receiver." : "Mounted passage held."} Back to Gallery returns the prior Regard.`
-      const account = regarding.tableCamera
-        ? tableCameraAccount(own.table_camera.A, room.id) +
-          (own.first_missing ? " This Door needs its own directed receiver." : "") +
-          " Back to Gallery returns the prior Regard."
-        : seated
+      const next = (own.first_missing ? " This Door needs its own directed receiver." : " Mounted passage held.") +
+        " Back to Gallery returns the prior Regard."
+      let account = seated
+      if (pocket) {
+        const optics = pocket.optics[chart]
+        const optical = pocket.shell_margin < 0 ? "The prepared Pocketing exceeds the finite EIGHT comparison."
+          : optics.directedReceiving
+            ? pocket.eye_monitor
+              ? `The prepared pair is directed at CENTER. The seated Eye reaches the opaque Monitor first at ${formatValue(pocket.eye_monitor.distance)} EX-TENT.`
+              : "The prepared pair is directed at CENTER. Monitor passage remains held."
+            : optics.projection.receiving?.signed > 0 && optics.projection.receiving.inside
+              ? "The Light reaches finite CENTER from the wrong side."
+              : "The prepared Eye and Light do not qualify as a directed pair."
+        const view = regarding.tableCamera ? `TABLE Camera at ${formatValue(pocket.table_camera[chart].mount.origin)}`
+          : `Seated Eye at ${formatValue(optics.eye.origin)}`
+        account = `View ${chart} · ${view} · ${room.id} Pocketing ${pocket.ordinal}. ${optical}${next}`
+      } else if (regarding.tableCamera) {
+        account = tableCameraAccount(own.table_camera[chart], room.id) +
+          " You are still seated at the Horse Stanchion." + next
+      } else if (chart === "B") {
+        account = `View B · Horse Stanchion Seat ${formatValue(gallery.plan.charts.B.seat)}. ${seated}`
+      }
       if (status.textContent !== account) status.textContent = account
+      const plan = gallery.plan
+      const signed = plan.charts[chart]
+      const selected = gallery.selected_plan
+      this.element("rooming-plan-reading").textContent = [
+        `Chart ${chart} · Post ${signed.post.map(formatValue).join(" → ")} · Seat ${formatValue(signed.seat)} · Eye ${formatValue(signed.eye)} · Camera ${formatValue(signed.camera)}.`,
+        `Distinct spatial centers · SIX ${formatValue(signed.six)} · EIGHT ${formatValue(signed.eight)}. Their shared A plan center is ${formatValue(plan.middle_plan)}. HALF ${formatValue(plan.half_vector)}.`,
+        `Post pivot residual ${gallery.post_pivot_residual.toExponential(3)} EX-TENT · signed inverse returns the Eye to A ${formatValue(signed.returned_eye)} (error ${signed.inverse_residual.toExponential(3)} EX-TENT).`,
+        `${selected.door} · EIGHT boundary ${selected.before_door ? "before" : "after"} the Door center along its own ray · ${selected.corners.filter(row => row.outside).length} of four Door corners outside the EIGHT plan.`,
+        ...plan.doors.map(row =>
+          `${row.door} · A azimuth H ${formatValue(row.entered_azimuth)}° / M ${formatValue(row.centered_azimuth)}° · Q (${formatValue(signed.cuts[row.door])}) · ${row.cut.faces.join(" & ")} · ${formatValue(row.cut.distance)} EX-TENT` +
+          (row.half ? ` · HALF of ${row.half.between.join(" and ")}` : "")),
+        "The Machine furnishes the filed references and the prepared stock. This Regard issues no traversal or material."
+      ].join("\n")
       this.element("rooming-signed").textContent = [
         own.source,
         ...Object.entries(own.charts).map(([side, row]) =>
@@ -4625,6 +4674,8 @@ class Aperture {
         ...Object.values(own.table_camera).map(registration => tableCameraAccount(registration, room.id)),
         ...gallery.pockets.map(row => `Pocketing ${row.ordinal} · ${row.pretend.address} · ` +
           `finite shell margin ${formatValue(row.shell_margin)} EX-TENT · exact inverse residual ${row.inverse_residual.toExponential(3)}. ` +
+          `${row.eight_plan.filter(corner => corner.outside).length} of four footprint corners outside the EIGHT plan. ` +
+          (row.eye_monitor ? `A Eye’s first opaque Monitor cut ${formatValue(row.eye_monitor.point)} at ${formatValue(row.eye_monitor.distance)} EX-TENT. ` : "") +
           `Detached Door TWO bearing ${row.transported_two.finite_hit ? "hits the finite Pocketing" : "misses the finite Pocketing"}. ` +
           Object.entries(row.table_camera).map(([side, registration]) =>
             tableCameraAccount(registration, `Pocketing ${row.ordinal}`) + " " +
@@ -4635,8 +4686,10 @@ class Aperture {
       const account = succession ?? notes[native.phase]
       if (status.textContent !== account) status.textContent = account
       this.element("rooming-signed").textContent = ""
+      this.element("rooming-plan-reading").textContent = ""
     }
     this.element("rooming-details").hidden = !regarding
+    this.element("rooming-plan").hidden = !regarding
     this.renderSeatedWedging(restep?.wedging)
     const standing = this.element("restep-status")
     if (standing) {

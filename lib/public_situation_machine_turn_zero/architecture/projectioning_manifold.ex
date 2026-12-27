@@ -341,10 +341,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
     sign = &CardRelationings.point(&1, chart)
     cut = finite_incidence(four, origin, direction)
 
-    obstruction =
-      origin
-      |> camera_monitor_cut(direction, cut)
-      |> Enum.min_by(& &1.distance, fn -> nil end)
+    obstruction = first_monitor_cut(origin, direction, cut)
 
     returned =
       cut && cut.point |> sub(scale(direction, cut.parameter)) |> sign.()
@@ -366,6 +363,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
       inverse_residual:
         returned && norm(sub(CardRelationings.native_point(returned, chart), origin))
     }
+  end
+
+  @doc "First opaque Monitor cut strictly between a measured origin and target."
+  def monitor_between(origin, target) do
+    direction = sub(target, origin)
+    distance = norm(direction)
+
+    if distance > 1.0e-9 do
+      first_monitor_cut(origin, scale(direction, 1 / distance), %{parameter: distance})
+    end
+  end
+
+  defp first_monitor_cut(origin, direction, target) do
+    origin
+    |> camera_monitor_cut(direction, target)
+    |> Enum.min_by(& &1.distance, fn -> nil end)
   end
 
   defp camera_monitor_cut(origin, direction, %{parameter: target_distance})

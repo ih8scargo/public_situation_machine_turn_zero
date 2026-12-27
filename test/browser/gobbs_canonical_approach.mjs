@@ -170,6 +170,9 @@ try {
         await $("native-status").getByText(/hits within the opening.*Pocketing 1.*wrong-side receiving.*own directed receiver/).waitFor()
       }
       assert.deepEqual(compared.pivot, [3, 1, -3])
+      assert.ok(compared.post_pivot_residual < 1e-9 && compared.post_inverse_residual < 1e-9)
+      assert.equal(compared.selected_plan.before_door, [4, 5, 6].includes(ordinal))
+      assert.ok(compared.plan.charts.B.inverse_residual < 1e-9)
       assert.deepEqual(compared.rotated_seat, compared.pivot)
       assert.deepEqual(compared.signed_axis, [0, 1, 0])
       assert.equal(compared.degrees + compared.inverse_degrees, 0)
@@ -215,6 +218,24 @@ try {
         await use("rooming-camera")
         await waitForCamera(compared.regarding.eye, compared.regarding.direction)
         await $("native-status").getByText(/around the fixed Seat/).waitFor()
+        await $("rooming-chart").selectOption("B")
+        await $("native-status").getByText(/View B.*Horse Stanchion/).waitFor()
+        await $("rooming-pocketing").selectOption("1")
+        await $("native-status").getByText(/Pocketing 1.*wrong side/).waitFor()
+        await $("rooming-pocketing").selectOption("2")
+        await $("native-status").getByText(/Pocketing 2.*opaque Monitor first/).waitFor()
+        await use("rooming-camera")
+        const second = compared.pockets[1].table_camera.A
+        await waitForCamera(second.mount.origin, second.aimed.forward)
+        if (await $("rooming-plan").getAttribute("open") === null) {
+          await $("rooming-plan").locator(":scope > summary").press("Enter")
+        }
+        await $("rooming-plan-reading").getByText(/Chart B.*Post.*HALF of ROOMING\/07 and ROOMING\/01/).waitFor()
+        assert.deepEqual(await read(),galleryStanding)
+        await $("rooming-pocketing").selectOption("0")
+        await use("rooming-camera")
+        await $("rooming-chart").selectOption("A")
+        await waitForCamera(compared.regarding.eye, compared.regarding.direction)
       }
       assert.deepEqual(compared.pockets.map(row => row.ordinal), [1, 2])
       assert.equal(compared.pretend.opening.source, `responsive-registration.json#/doors/${ordinal - 1}/points`)
@@ -268,6 +289,24 @@ try {
     }
     assert.equal(new Set(comparisons.map(row => row.degrees)).size, 8)
     comparisons.sort((a,b)=>a.door.localeCompare(b.door))
+
+    if (layout === "pointer") {
+      for (const ordinal of [8, 7, 6, 5, 4, 3, 2, 1]) {
+        const door = `ROOMING/${String(ordinal).padStart(2, "0")}`
+        await click(panel.locator(`[data-native-door="${door}"]`))
+        await page.locator(`#at-rest-aperture[data-selected="${door}"]`).waitFor()
+        const entering = await $("aperture").getAttribute("data-view")
+        const held = await read()
+        await use("regard-rooming")
+        await $("native-status").getByText(new RegExp(`FROM WITHIN ${door}.*around the fixed Seat`)).waitFor()
+        await $("rooming-chart").selectOption("B")
+        await $("native-status").getByText(/View B.*Horse Stanchion/).waitFor()
+        assert.deepEqual(await read(), held)
+        await use("back-gallery")
+        await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === view, entering)
+        assert.deepEqual(await read(), held)
+      }
+    }
 
     await click(panel.locator('[data-native-door="ROOMING/01"]'))
     await page.locator('#at-rest-aperture[data-selected="ROOMING/01"]').waitFor()
@@ -355,7 +394,7 @@ try {
       innerRadiusRefused:innerRefusal!=null, staleRefused:true, wrongDoorRefused:true, outsideAddressRefused:true, missingLockRefused:true,
       usedLockRefused:true, materialSweepWithoutLockRefused:true, sameCOB:true,
       roundaboutReturned:true, surveyedDoorCount:seated.gallery.doors, farDoorRegardReturned:true,
-      galleryComparisons:comparisons, secondPocketing,
+      galleryComparisons:comparisons, secondPocketing, reverseFromB:layout === "pointer",
       reopenedSameTrace:true, terminalBearing:confirmed.approach.terminal, electedDoor:confirmed.approach.door, turn:confirmed.turn, locativeConfirmation:true, materialReceipt:null})
     console.log("Connected canonical Approach: " + layout)
     await page.close()
