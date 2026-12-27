@@ -379,6 +379,7 @@
                 <option value="moved_origin">Move the origin, keep the filed bearing</option>
                 <option value="camera_door">TABLE Camera to Door center</option>
                 <option value="camera_shell">TABLE Camera to EIGHT boundary mark</option>
+                <option value="axis">Horse Stanchion to TABLE axis</option>
               </select>
             </label>
             <label>
@@ -388,6 +389,16 @@
                 <option value="B">B</option>
               </select>
             </label>
+            <details id="at-rest-rooming-virtual">
+              <summary>PRETEND a different viewpoint</summary>
+              <label>Heading (degrees) <input id="at-rest-rooming-yaw" type="number" value="0" step="any" /></label>
+              <label>Elevation (degrees) <input id="at-rest-rooming-pitch" type="number" value="0" min="-90" max="90" step="any" /></label>
+              <label>Eye offset in native X <input id="at-rest-rooming-offset-x" type="number" value="0" step="any" /></label>
+              <label>Eye offset UP in native Y <input id="at-rest-rooming-offset-y" type="number" value="0" step="any" /></label>
+              <label>Eye offset in native Z <input id="at-rest-rooming-offset-z" type="number" value="0" step="any" /></label>
+              <button id="at-rest-rooming-virtual-preview" type="button">PRETEND and compare the selected target</button>
+              <button id="at-rest-rooming-virtual-return" type="button" disabled>Return to registered Gallery view</button>
+            </details>
           </fieldset>
           <button type="button" data-native-iii="back-gallery" hidden>Back to Gallery</button>
           <button type="button" data-native-iii="door" hidden>Open ROOMING</button>

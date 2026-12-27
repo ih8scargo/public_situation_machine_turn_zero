@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
     CardRelationings,
     Computatorium,
     EmbodiedRegarding,
+    GalleryInspection,
     GalleryPlan,
     InauguralComingAboard,
     ProjectioningManifold,
@@ -207,6 +208,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
               end)
         },
         selected_plan: selected_plan,
+        inspection: GalleryInspection.plan(world, eye, plan.middle_plan, doors),
         post_pivot_residual: gallery_residual(fixed, fixed, pivot),
         post_inverse_residual: gallery_residual(Enum.map(fixed, pivot), fixed, inverse),
         pretend: %{

@@ -283,7 +283,8 @@ const openingRayLabels = {
   centered_ray: "From plan center to the same boundary mark",
   moved_origin: "Moved origin, same filed bearing",
   camera_door: "TABLE Camera to Door center",
-  camera_shell: "TABLE Camera to EIGHT boundary mark"
+  camera_shell: "TABLE Camera to EIGHT boundary mark",
+  axis: "Horse Stanchion to TABLE axis"
 }
 
 function openingRayRead(row, trial) {
@@ -312,6 +313,16 @@ function openingRayAccount(row, trial, chart) {
   return `${openingRayLabels[trial]} · ${openingRayResult(read)} · chart ${chart} from ${formatValue(signed.origin)} along ${formatValue(signed.direction)} · A azimuth ${formatValue(read.azimuth)}°. ${target}${crossing}`
 }
 
+const galleryLimits = {
+  opaque_monitor: "The opaque Monitor stops the reliable ray before its comparison endpoint.",
+  parallel: "The ray is parallel to the selected face.",
+  behind: "The selected face is behind the virtual origin.",
+  at_origin: "The virtual origin touches the selected face.",
+  finite_hit: "The ray reaches the interior of the finite face.",
+  edge: "The ray reaches the boundary of the finite face.",
+  outside: "The ray meets the plane outside the finite face."
+}
+
 class Aperture {
   constructor(root, hook) {
     this.root = root
@@ -325,7 +336,12 @@ class Aperture {
     this.abort = new AbortController()
     const scoop = this.element("scoop")
     if (scoop) mountScoop(scoop, this.abort.signal)
-    this.listen(this.element("rooming-pocketing"), "change", () => this.updateRoomingView())
+    this.listen(this.element("rooming-pocketing"), "change", () => {
+      if (this.roomingRegard?.virtual) this.inspectRoomingRay()
+      else this.updateRoomingView()
+    })
+    this.listen(this.element("rooming-virtual-preview"), "click", () => this.inspectRoomingRay())
+    this.listen(this.element("rooming-virtual-return"), "click", () => this.restoreRoomingRay())
     this.listen(this.element("rooming-ray"), "change", () => this.updateRoomingRay())
     this.listen(this.element("gallery-regard-chart"), "change", () => this.renderNative())
     this.contacts = new Map()
@@ -4332,6 +4348,7 @@ class Aperture {
       return
     }
     if (action === "rooming-camera" && this.roomingRegard) {
+      this.restoreRoomingRay(false)
       this.roomingRegard.tableCamera = !this.roomingRegard.tableCamera
       this.updateRoomingView()
       return
@@ -4485,9 +4502,14 @@ class Aperture {
         return path
       })
       const comparison = new THREE.Group()
-      drawing.add(comparison)
+      const virtualDrawing = new THREE.Group()
+      drawing.add(comparison, virtualDrawing)
       this.scene.add(drawing)
-      this.roomingRegard = {...request, reading, drawing, cameraDrawings, comparison, tableCamera: false}
+      this.roomingRegard = {...request, reading, drawing, cameraDrawings, comparison, virtualDrawing, tableCamera: false}
+      this.element("rooming-virtual").open = false
+      this.element("rooming-yaw").value = reading.gallery.selected_plan.entered_azimuth
+      this.element("rooming-pitch").value = "0"
+      for (const axis of ["x", "y", "z"]) this.element(`rooming-offset-${axis}`).value = "0"
       this.element("rooming-pocketing").value = "0"
       const ray = this.element("rooming-ray")
       ray.value = "own"
@@ -4527,6 +4549,16 @@ class Aperture {
       discard(part)
     }
     const chosen = this.element("rooming-ray").value
+    if (chosen === "axis") {
+      const {axis} = reading.gallery.inspection
+      const {origin, point} = axis.charts.A
+      const cut = axis.cuts[reading.gallery.door].incidence
+      comparison.add(stroke([origin, point], 0x82cbbf, {dashed: true}), marker(point, 0x82cbbf))
+      if (cut) comparison.add(stroke([origin, cut.point], 0xf18c79, {dashed: true}), marker(cut.point, 0xf18c79))
+      this.invalidate()
+      this.renderNative()
+      return
+    }
     const ray = openingRayRead(reading.gallery.selected_plan, chosen)
     const endpoint = ray.obstruction?.point ?? ray.target ?? (ray.incidence?.parameter > 0 ? ray.incidence.point : null)
     if (chosen !== "own" && endpoint) {
@@ -4535,6 +4567,67 @@ class Aperture {
     }
     this.invalidate()
     this.renderNative()
+  }
+
+  inspectRoomingRay() {
+    const regard = this.roomingRegard
+    if (!regard) return
+    const value = name => this.element(`rooming-${name}`).valueAsNumber
+    const pitch = value("pitch")
+    const yaw = value("yaw")
+    const offset = ["x", "y", "z"].map(axis => value(`offset-${axis}`))
+    if (![yaw, pitch, ...offset].every(Number.isFinite) || Math.abs(pitch) > 90) {
+      this.element("native-status").textContent = "Enter a heading, an elevation between −90° and 90°, and each Eye offset."
+      return
+    }
+
+    const request = {}
+    regard.inspectionRequest = request
+    this.sendPreference("at-rest-native-iii", {
+      action: "inspect-rooming-ray",
+      source: this.context.selected.source,
+      target: Number(this.element("rooming-pocketing").value),
+      pitch, yaw: yaw % 360, offset
+    }, ({rooming_inspection: reading, refusal}) => {
+      if (this.roomingRegard !== regard || regard.inspectionRequest !== request) return
+      regard.inspectionRequest = null
+      if (!reading) {
+        this.element("native-status").textContent = refusal
+        return
+      }
+
+      const {origin, aim, endpoint} = reading.render
+      const prior = this.viewFrom(origin, aim)
+      regard.registeredView ??= prior
+      regard.virtual = reading
+      const drawing = regard.virtualDrawing
+      for (const part of [...drawing.children]) {
+        part.removeFromParent()
+        discard(part)
+      }
+      drawing.add(stroke([origin, endpoint], 0x82cbbf, {dashed: true}), marker(endpoint, 0x82cbbf))
+      if (reading.obstruction) drawing.add(marker(reading.obstruction.point, 0xf18c79))
+      this.invalidate()
+      this.renderNative()
+    })
+  }
+
+  restoreRoomingRay(render = true) {
+    const regard = this.roomingRegard
+    if (!regard) return
+    regard.inspectionRequest = null
+    if (!regard.registeredView) return
+    this.model.view = regard.registeredView
+    regard.registeredView = regard.virtual = null
+    for (const part of [...regard.virtualDrawing.children]) {
+      part.removeFromParent()
+      discard(part)
+    }
+    if (render) {
+      this.invalidate()
+      this.renderNative()
+      this.element("rooming-virtual-preview").focus({preventScroll: true})
+    }
   }
 
   renderSeatedWedging(w) {
@@ -4620,6 +4713,7 @@ class Aperture {
     visible["back-gallery"] = Boolean(regarding)
     visible["rooming-camera"] = Boolean(regarding)
     this.element("rooming-options").hidden = !regarding
+    this.element("rooming-virtual-return").disabled = !regarding?.virtual
     this.element("native-doors").hidden = !within || Boolean(regarding)
     const offer = this.element("first-turn-offer")
     const prepared = native.gallery?.prepared
@@ -4723,10 +4817,23 @@ class Aperture {
       const signed = plan.charts[chart]
       const selected = gallery.selected_plan
       const trial = this.element("rooming-ray").value
-      const trials = [...new Set([trial, "camera_door", "camera_shell", ...(selected.half ? ["linear", "angular"] : [])])]
-      if (trial !== "own") {
+      const trials = [...new Set([trial, "camera_door", "camera_shell", ...(selected.half ? ["linear", "angular"] : [])])].filter(key => key !== "axis")
+      const {axis, elevations} = gallery.inspection
+      const axisOpening = axis.cuts[room.id]
+      const axisShell = axis.charts[chart]
+      const axisCut = axisOpening.charts[chart]
+      const height = elevations.charts[chart]
+      const virtual = regarding.virtual
+      if (trial === "axis") {
+        account += ` TABLE axis · forward EIGHT boundary at ${formatValue(axis.shell.distance)} EX-TENT. ` +
+          (axisOpening.incidence?.parameter < 0 ? "The separate Door plane lies behind the seated Eye." : "The separate Door plane misses the finite opening.")
+      } else if (trial !== "own") {
         const reading = openingRayRead(selected, trial)
         account += ` ${openingRayLabels[trial]} ${openingRayResult(reading)}.`
+      }
+      if (virtual) {
+        account = `You are still seated at the Horse Stanchion. PRETEND viewpoint in chart ${chart}, ${room.id} ${virtual.target}. ` +
+          galleryLimits[virtual.first_limit] + " Return to the registered view or Back to Gallery."
       }
       if (native.bar_cross?.door === "ROOMING/01") account += " Your Door ONE point is held."
       if (status.textContent !== account) status.textContent = account
@@ -4737,6 +4844,25 @@ class Aperture {
         `${selected.door} · EIGHT boundary ${selected.before_door ? "before" : "after"} the Door center along its own ray · ${selected.corners.filter(row => row.outside).length} of four Door corners outside the EIGHT plan.`,
         `Detached contrary · Moving the origin from the Horse Stanchion to the center of EIGHT at the same bearing shifts Q by ${formatValue(selected.recentered_offset)} EX-TENT.`,
         ...trials.map(key => openingRayAccount(selected, key, chart)),
+        `TABLE axis · entered direction ${formatValue(axisShell.direction)} from ${formatValue(axisShell.origin)}.`,
+        `Forward EIGHT boundary ${formatValue(axisShell.point)} · t +${formatValue(axis.shell.distance)} EX-TENT · native inverse ${formatValue(axisShell.inverse)}.`,
+        axisOpening.incidence
+          ? `Separate Door plane endpoint ${formatValue(axisCut.point)} · signed t ${formatValue(axisOpening.incidence.parameter)} EX-TENT · ${openingRayResult(axisOpening)} · native inverse ${formatValue(axisCut.returned)}.`
+          : "The TABLE axis is parallel to the selected Door plane.",
+        `UP FROM HERE · Groundward ZERO ${formatValue(height.groundward_zero)} · Post foot ${formatValue(height.foot)} · Seat ${formatValue(height.seat)} · Eye ${formatValue(height.eye)}.`,
+        `Swapping ZERO for the Post foot shifts A by ${formatValue(elevations.wrong_foot_displacement)} EX-TENT. Raising the Eye comparison by .10 gives signed offset ${formatValue(height.offset)} EX-TENT. ` +
+          `Eight horizontal depth changes ${formatValue(elevations.horizontal_depths)} · native inverse ${formatValue(height.inverse)}.`,
+        ...(virtual ? [
+          `PRETENDING · chart ${chart} origin ${formatValue(virtual.charts[chart].origin)} · offset ${formatValue(virtual.charts[chart].displacement)} EX-TENT · direction ${formatValue(virtual.charts[chart].direction)}.`,
+          `REGARDING · ${virtual.door} ${virtual.target} · ${galleryLimits[virtual.first_limit]}`,
+          virtual.reading.incidence
+            ? `Plane endpoint ${formatValue(virtual.charts[chart].point)} · t ${formatValue(virtual.reading.incidence.parameter)} EX-TENT · UV ${formatValue(virtual.reading.incidence.uv)} · signed incidence ${formatValue(virtual.reading.incidence.signed)}.`
+            : "The comparison has no finite plane cut.",
+          virtual.obstruction
+            ? `First Monitor cut ${formatValue(virtual.charts[chart].obstruction)} at ${formatValue(virtual.obstruction.distance)} EX-TENT.`
+            : "The named Monitor is clear on this tested segment.",
+          `PURCHASING and TRAVERSALING require their own authorized receiving. Native Eye Return ${formatValue(virtual.charts[chart].constitutional_return)}.`
+        ] : []),
         ...(selected.half ? [`Linear minus angular bearing at the fixed Eye · ${formatValue(selected.half.separation)}°.`] : []),
         `Opposite ${selected.opposite.door} · Half-turn about M maps Q with residual ${formatValue(selected.opposite.cut_residual)} EX-TENT. ` +
           `Finite Door center residual ${formatValue(selected.opposite.center_residual)} EX-TENT · four corner residuals ${formatValue(selected.opposite.corner_residuals)} EX-TENT. ` +
@@ -4758,7 +4884,8 @@ class Aperture {
           (row.eye_monitor ? `A Eye’s first opaque Monitor cut ${formatValue(row.eye_monitor.point)} at ${formatValue(row.eye_monitor.distance)} EX-TENT. ` : "") +
           `Detached Door TWO bearing ${row.transported_two.finite_hit ? "hits the finite Pocketing" : "misses the finite Pocketing"}. ` +
           `Transported from the same Eye · ${Object.entries(row.transported_bearings).map(([door, read]) =>
-            `${door} ${read.limit.replaceAll("_", " ")}` + (read.uv ? ` UV ${formatValue(read.uv)}` : "")).join(" / ")}. ` +
+            `${door} ${read.limit === "behind" ? "extension behind H" : read.limit.replaceAll("_", " ")}` +
+            (read.uv ? ` · t ${formatValue(read.parameter)} EX-TENT · UV ${formatValue(read.uv)} · side ${formatValue(read.side)} · inverse residual ${read.return_residual.toExponential(3)} EX-TENT` : "")).join(" / ")}. ` +
           Object.entries(row.table_camera).map(([side, registration]) =>
             tableCameraAccount(registration, `Pocketing ${row.ordinal}`) + " " +
             pocketOpticsAccount(side, row.optics[side], registration.target.basis.normal) + " " +

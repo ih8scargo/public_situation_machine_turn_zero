@@ -64,6 +64,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     BarLettering,
     CardRelationings,
     CardThreshold,
+    GalleryInspection,
     DirectedHarbor,
     SituatedCamera,
     FurnishingSurface,
@@ -1065,6 +1066,20 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
        context: socket.assigns.context,
        arrangements: AtRestArrangement.read(socket.assigns.owner)
      }, socket}
+  end
+
+  def handle_event("at-rest-native-iii", %{"action" => "inspect-rooming-ray"} = params, socket) do
+    %{address: selected, context: context} = socket.assigns
+
+    with true <-
+           current_packet?(socket, params) &&
+             params["source"] == get_in(context, [:selected, :source]),
+         %{} = gallery <- CardThreshold.gallery_rotation(selected),
+         %{} = proposal <- GalleryInspection.pretend(gallery, params) do
+      {:reply, %{rooming_inspection: proposal}, socket}
+    else
+      _ -> {:reply, %{refusal: "Elect the current Gallery Door and enter a valid viewpoint."}, socket}
+    end
   end
 
   def handle_event("at-rest-native-iii", %{"action" => "regard-rooming"} = params, socket) do

@@ -262,6 +262,30 @@ try {
         await $("rooming-ray").selectOption("camera_door")
         await $("native-status").getByText(/TABLE Camera to Door center/).waitFor()
         assert.match(await planReadout.textContent(), /TABLE Camera to Door center.*A azimuth -90.746535°/)
+        await $("rooming-ray").selectOption("axis")
+        await $("native-status").getByText(/forward EIGHT boundary at 5.797509 EX-TENT.*Door plane lies behind/).waitFor()
+        assert.match(await planReadout.textContent(), /Separate Door plane endpoint.*signed t -5.298055 EX-TENT/)
+        await $("gallery-regard-chart").selectOption("B")
+        assert.match(await planReadout.textContent(), /Forward EIGHT boundary.*t [+]5.797509 EX-TENT/)
+        assert.match(await planReadout.textContent(), /Separate Door plane endpoint.*signed t -5.298055 EX-TENT/)
+        const registered = await $("aperture").getAttribute("data-view")
+        await $("rooming-virtual").locator(":scope > summary").press("Enter")
+        await $("rooming-offset-y").fill("0.1")
+        await $("rooming-pitch").fill("15")
+        await $("rooming-virtual-preview").press("Enter")
+        await $("native-status").getByText(/still seated at the Horse Stanchion.*PRETEND viewpoint in chart B/).waitFor()
+        await page.waitForFunction(() => {
+          const el = document.querySelector("#at-rest-hook")
+          const {camera} = window.liveSocket.owner(el).getHook(el).appliance
+          return Math.abs(camera.position.y - 1.73) < 1e-6 &&
+            Math.abs(camera.getWorldDirection(camera.position.clone()).y - Math.sin(Math.PI / 12)) < 1e-6
+        })
+        assert.match(await planReadout.textContent(), /PRETENDING.*offset 0 · 0 · -0.1 EX-TENT/)
+        assert.deepEqual(await read(), galleryStanding)
+        await $("rooming-virtual-return").press("Enter")
+        await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === view, registered)
+        assert.equal(await $("rooming-virtual-preview").evaluate(el => document.activeElement === el), true)
+        await $("gallery-regard-chart").selectOption("A")
         await $("rooming-ray").selectOption("own")
         assert.deepEqual(await read(), galleryStanding)
       }

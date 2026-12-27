@@ -45,9 +45,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryPlan do
           corners: footprint(corners, world["eight"]),
           recentered_offset: norm(sub(cut.point, recentered.point)),
           opening: %{
-            own: opening_read(corners, eye, bearing),
-            moved_origin: opening_read(corners, center_on_plan, bearing),
-            centered_ray: opening_read(corners, center_on_plan, centered_bearing),
+            own: read_opening(corners, eye, bearing),
+            moved_origin: read_opening(corners, center_on_plan, bearing),
+            centered_ray: read_opening(corners, center_on_plan, centered_bearing),
             camera_door: camera_read(corners, camera, center),
             camera_shell: camera_read(corners, camera, cut.point)
           }
@@ -108,7 +108,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryPlan do
             Enum.zip_with(corners, opposite_corners, fn from, toward ->
               norm(sub(turn_plan(from, middle), toward))
             end),
-          camera: opening_read(opposite_corners, camera, unit(sub(target, camera)))
+          camera: read_opening(opposite_corners, camera, unit(sub(target, camera)))
         })
 
       if rem(index, 2) == 1 do
@@ -125,8 +125,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryPlan do
             angle_difference(prev.centered_azimuth, row.centered_azimuth) / 2,
             angle_difference(next.centered_azimuth, row.centered_azimuth) / 2
           ],
-          linear: opening_read(corners, eye, linear),
-          angular: opening_read(corners, eye, angular),
+          linear: read_opening(corners, eye, linear),
+          angular: read_opening(corners, eye, angular),
           separation: angle_difference(azimuth(linear), azimuth(angular))
         })
       else
@@ -137,7 +137,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryPlan do
 
   defp camera_read(corners, origin, target) do
     vector = sub(target, origin)
-    read = opening_read(corners, origin, unit(vector))
+    read = read_opening(corners, origin, unit(vector))
 
     charts =
       Map.new(read.charts, fn {chart, reading} ->
@@ -152,7 +152,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryPlan do
     })
   end
 
-  defp opening_read([a, b, _, _] = corners, origin, direction) do
+  @doc "Read the ordered finite opening and reciprocal coordinates for a given ray."
+  def read_opening([a, b, _, _] = corners, origin, direction) do
     incidence = ProjectioningManifold.finite_incidence(corners, origin, direction)
 
     %{
