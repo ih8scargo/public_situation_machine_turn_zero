@@ -1,0 +1,324 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Seat and the final hundredth • Station 26</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:24px 3%;max-width:1490px;background:#f5f3eb;color:#123742;font:16px/1.4 system-ui,sans-serif}
+header,.row,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:2px solid;padding-bottom:12px}
+small,label,th{font:bold 12px/1.45 system-ui;letter-spacing:1.1px;color:#03685e;text-transform:uppercase}
+h1,h2{font:normal clamp(30px,4vw,54px)/1.04 Georgia;margin:5px 0}h2{font-size:29px}p{margin:6px 0}mark{background:#f5dc92;color:#123742;font-weight:bold;padding:3px 9px}
+nav,.row{margin:12px 0}button,select{font:600 15px system-ui;color:#123742;border:1px solid #94a9a9;background:#fffefa;border-radius:6px;padding:8px 12px;min-height:42px;cursor:pointer}select{display:block;max-width:100%}button[aria-pressed=true],#back{background:#123742;color:white}button:hover{border-color:#008268}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c34e19;outline-offset:2px}
+#status{padding:11px 14px;background:#dcece4;border-left:5px solid #087967;min-height:47px;font-weight:600;margin:14px 0}
+.grid,.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+.facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+article,.facts>div{border:1px solid #c0cfca;background:#fffefa;border-radius:7px;padding:14px;min-width:0}
+article p,.facts p,footer,details{font-size:14px}
+b.value{font:bold 22px/1.3 ui-monospace,monospace;display:block;margin:6px 0;color:#123742;overflow-wrap:anywhere}
+footer{margin-top:12px;padding:11px 0;border-top:1px solid}details{margin:12px 0;overflow:auto}summary{cursor:pointer;font-weight:bold;padding:9px 0}
+svg{width:100%;display:block;font:15px system-ui}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:left;font-size:14px}
+td,th{padding:7px 9px;border-bottom:1px solid #c0cfca;white-space:nowrap}tr.pick{background:#f8e7b3}
+[hidden]{display:none!important}.scroll{overflow:auto}.note{color:#41626a;font-size:14px}
+@media screen and (max-width:840px){.grid{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}body{padding:12px 3%}article{padding:10px}svg{font-size:17px}}
+@media screen and (max-width:450px){.facts{grid-template-columns:1fr}header{align-items:start}b.value{font-size:19px}}
+@page{size:A3 landscape;margin:12mm}
+@media print{nav,.row,details{display:none!important}.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.facts{grid-template-columns:repeat(4,minmax(0,1fr))!important}#status{margin:9px 0;padding:9px}body{padding:0;max-width:none;print-color-adjust:exact;zoom:.91}h1{font-size:42px}svg{max-height:386px}article p,.facts p,footer,.note{font-size:16px}td,th{padding:4px 8px}.grid,.facts{margin:10px 0}}
+#resolve{background:#006d61;color:white}#renew{border-color:#996702} #head{margin-top:12px} .signal{color:#9e3e20;font-weight:700} article small{font-size:13px}
+</style>
+<header><div><small>Projectioning-er MOBS &nbsp;/&nbsp; Station 26 &nbsp;/&nbsp; CR-291</small><h1>The Seat and the final hundredth</h1></div><div><mark>AT REST YELLOW · TURN ZERO</mark><p class="note">bbf4f6d2 &nbsp; / &nbsp; fe2d15a0 &nbsp; / &nbsp; EX-TENTS</p></div></header>
+<nav id="tabs" aria-label="Views of one comparison"></nav>
+<div class="row" id="controls"></div>
+<div class="row"><button id="keep">Keep this view</button><button id="back">Back to kept view</button><button id="reset">Reset SIX</button><button id="resolve">Resolve .38</button><button id="renew">Particularize +.01</button><button id="withdraw">Cancel trial</button><button id="reverse" aria-pressed="false">Reverse course</button></div>
+<h2 id="head"></h2><div role="status" aria-atomic="true" id="status"></div>
+<main id="main"></main>
+<footer id="foot"></footer>
+<details><summary>Reading the sheet and limits of Return</summary>
+<p>Views 10–15 extend views 01–09. One documentary comparison. Nothing here changes an owner’s actual Seat, files, grant or TURN. The independent Door ONE fixture stays visible in the footer. A and B read the same scene. The drawing uses native A. B maps (x,y,z) to (x+3,z+5.02,.4−y).</p>
+<p>Resolve at .38, then Particularize to .39. Choose a different operation to see what else moves. Repeat without spending the hundredth. Cancel removes a trial. Keep this view saves all controls. Back restores that comparison and its prior control. Reset SIX restores the opening defaults while preserving the saved view. Reload uses this tab’s storage where available. Print any current comparison in A3 landscape.</p>
+<p>The CAP is a finite box. Its crossing settles geometry alone. The registered Monitor has its own opacity test. Neither fitted contact nor an operative Door transform is granted. The NINTH preview uses a structural FIVE reference. Only the separately authorized change of Consoling Surfacing can confirm RE-STAGING.</p></details>
+<script>
+const D=/*DATA*/, $=id=>document.getElementById(id)
+const teal='#007765',navy='#163947',red='#ba4321',gold='#efae33',blue='#375bae',muted='#59737a',pale='#e0e8e4',paper='#fffefa',ochre='#8b5d00'
+const add=(a,b)=>a.map((x,i)=>x+b[i]),sub=(a,b)=>a.map((x,i)=>x-b[i]),mul=(a,s)=>a.map(x=>x*s),at=(a,v,t)=>add(a,mul(v,t)),dot=(a,b)=>a.reduce((t,x,i)=>t+x*b[i],0),norm=a=>Math.hypot(...a),unit=a=>mul(a,1/norm(a)),mean=a=>mul(a.reduce(add),1/a.length)
+const fmt=(x,d=6)=>Number(x).toFixed(d).replace(/^-/,'−'),vec=(a,d=5)=>a.map(x=>fmt(x,d)).join(', '),point=a=>v.chart?[a[0]+3,a[2]+5.02,.4-a[1]]:a,coord=(a,d)=>vec(point(a),d)
+const line=(a,b,c=navy,w=2,d='')=>'<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="'+c+'" stroke-width="'+w+'" stroke-dasharray="'+d+'"/>'
+const poly=(a,c=navy,w=2,b='none',dash='')=>'<polyline points="'+a.join(' ')+'" fill="'+b+'" stroke="'+c+'" stroke-width="'+w+'" stroke-dasharray="'+dash+'"/>'
+const rect=(a,b,fill=pale,c=muted)=>'<rect x="'+Math.min(a[0],b[0])+'" y="'+Math.min(a[1],b[1])+'" width="'+Math.abs(a[0]-b[0])+'" height="'+Math.abs(a[1]-b[1])+'" fill="'+fill+'" stroke="'+c+'"/>'
+const txt=(a,s,c=navy,anchor='middle',size=15)=>'<text x="'+a[0]+'" y="'+a[1]+'" fill="'+c+'" text-anchor="'+anchor+'" font-size="'+size+'" font-weight="600" stroke="'+paper+'" stroke-width="4" paint-order="stroke">'+s+'</text>'
+const dotAt=(p,c=navy,r=5)=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+r+'" fill="'+c+'" stroke="'+paper+'" stroke-width="1.6"/>'
+function arrow(a,b,c=teal,w=2.5){
+ let d=unit(sub(b,a)),n=[d[1],-d[0]],q=at(b,d,-12)
+ return line(a,b,c,w)+poly([at(q,n,5),b,at(q,n,-5)],c,1,c)
+}
+const seq=n=>Array.from({length:n},(_,i)=>i)
+const arc=(p,r,a,b)=>seq(81).map(i=>{let z=(a+(b-a)*i/80)*Math.PI/180;return at(p,[Math.cos(z),-Math.sin(z)],r)})
+const graph=(title,a,desc)=>'<article><small>'+title+'</small><svg role="img" aria-label="'+title+'" viewBox="0 0 610 362">'+a+'</svg><p>'+desc+'</p></article>'
+const pair=(l,r)=>'<div class="grid">'+l+r+'</div>'
+const facts=rows=>'<div class="facts">'+rows.map(([h,t,d])=>'<div><small>'+h+'</small><b class="value">'+t+'</b><p>'+d+'</p></div>').join('')+'</div>'
+const table=(heads,rows,pick=-1)=>'<div class="scroll"><table><thead><tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map((row,i)=>'<tr class="'+(pick===i?'pick':'')+'">'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+const names=['FIVE','SIX'],pages=['01   Return','02   Upper edge','03   Raising','04   NINTH','05   Fold and sweep','06   Closure','07   Station 26','08   I8 detail','09   Letter rims','10   Seat','11   1.75 UP','12   W and M','13   Pipe 20–32','14   U13 and Bar','15   Seams and signs']
+const defaults={page:0,pipe:6,pitch:0,level:0,door:1,pocket:0,method:0,stage:0,chart:0,trial:4,depth:0,angle:1,station:2,letter:7,res:1,rim:0,rev:false,confirm:false},copy=x=>({...x})
+let v={...defaults,page:9},held=copy(v),lastControl='door',prior='door',result,db='station26.hundredth.2'
+const choices={pitch:['Pivot about P',['Original','−45° trial','−90° twice · contrary']],level:['Upper point',['NEAR','Midpoint','REAR']],pipe:['Pipe address',seq(13).map(i=>i+20)],door:['Bearing',names],pocket:['Target',['Pocketing 1','Pocketing 2']],method:['Operation',['Fixed X · normal','Fixed bearing · oblique']],chart:['Coordinates',['A','B']],depth:['Depth',['.34 · NEAR','.36 · first .02','.38 · section','.39 · section','.40 · REAR']],trial:['Approach',['Eye · center','UP .10 · level','UP .13 · level','UP .13 · re-aim','UP .13 · +.09975','UP .13 · +.09948','UP .13 · +.10','UP .13 · tangency']],angle:['Bend',['0°','30°','60°','90°']],station:['Station',['24','25','26','27','28']],letter:['Occurrence',D.bands[8].map(x=>x.id)],res:['Subdivisions',['4','8']],rim:['Rim',['Leading','Trailing']]}
+$('tabs').innerHTML=[9,10,11,12,13,14,0,1,2,3,4,5,6,7,8].map(i=>'<button id="tab'+i+'">'+pages[i]+'</button>').join('')
+$('controls').innerHTML=Object.entries(choices).map(([k,[title,l]])=>'<label>'+title+'<select id="'+k+'">'+l.map(x=>'<option>'+x+'</option>').join('')+'</select></label>').join('')+'<button id="screen">Show comparison on Flat</button>'
+const sections=()=>D.grid.slice(5*v.door,5*v.door+5),curr=()=>D.courses[2*v.door+v.method],trial=()=>D.clearance[16*v.door+v.pocket*8+v.trial]
+const oct=()=>D.caps[8+v.door*2+v.pocket],label=()=>names[v.door]+' · P'+(v.pocket+1),cname=()=>v.chart?'B':'A'
+const selected=()=>v.stage==1?curr().end:curr().original
+function plan(){
+ let r=curr(),grid=sections(),q=oct(),h=q.eye['seat-back'],name=label(),up=v.stage!=1
+ let x=p=>304+(p-3)*680,z=d=>74+(d-.34)*3350
+ const pt=m=>[x(m[0]),z(-m[2]-3)]
+ let a=rect([x(2.65),z(.34)],[x(3.35),z(.4)],'#ede9dc',muted)
+ for(let k=0;k<5;k++){
+  let m=grid[k],y=z(m.depth)
+  a+=line([66,y],[542,y],k===4?navy:k==2?teal:muted,k===4?4:1.4,k==4||!k?'':'5 4')+txt([56,y+5],fmt(m.depth,2),k==2?teal:navy,'end',14)
+ }
+ for(let k of [0,1]){
+  let rs=D.grid.slice(k*5,k*5+5),p=rs.map(s=>pt(s.original))
+  a+=poly(p,k==v.door?teal:muted,3)+p.map((m,i)=>dotAt(m,i==3?gold:k==v.door?teal:muted,i==3?6:4)).join('')+txt([p[0][0],49],names[k])
+ }
+ a+=txt([292,94],'E  ·  NEAR',muted)+txt([291,222],'Closure section',teal)+txt([290,299],'R  ·  registered rear')+txt([300,336],'A plan   ·   +Z ↑     +X →     depth enlarged',muted)
+ const sx=r.original[0],map=p=>[305+23500*(p[0]-sx),281+21900*(-p[2]-3.39)]
+ let base=map(r.original),ends=D.courses.slice(v.door*2,v.door*2+2).map(t=>map(t.end))
+ let b=line([60,62],[551,62],pale,2)+line([60,281],[551,281],pale,2)+txt([44,67],'.38')+txt([44,286],'.39')
+ for(let k of [0,1]){
+ const e=ends[k],col=v.method==k?teal:muted
+ b+=arrow(...(v.stage===2?[e,base]:[base,e]),col,k==v.method?4:1.5)+dotAt(e,col,6)+txt([e[0],38],k?'Bearing':'Normal',col)
+ }
+ b+=dotAt(base,up?gold:navy,7)+dotAt(map(selected()),gold,7)+txt([305,310],'Original   /   .39')+txt([305,341],'Same normal depth   ·   two different points',ochre)
+ let note=v.stage==1?'You brought the comparison back from .39 to .38. The final .01 remains available.':v.stage==2?'The same hundredth is available again. You are back at the original .39.':'The original .39 stays held. Compare the two endpoints at .38, then resolve or return.'
+ let rows=[['E · near',h.first,h.t[0]],['R · rear',h.last,h.t[1]],['Target',D.targets[v.door+4].p[v.pocket],q.depth]]
+ return {heading:name+'   /   '+(v.method?'Keep the bearing':'Keep X fixed')+'   /   '+cname(),note:name+'. '+note,view:pair(graph('Plan   /   Five depth sections',a,'The two slopes follow different entered bearings. E is a bounds cut. R is the KNOTTING RAIL locality. Interior rows are proposed sections.'),graph('Detail   /   .39 ↔ .38',b,'Gold locates the current proposal. The selected operation is green. Resolving gives +.01 Z toward HERE. Renewing reverses the chosen path.'))+facts([['.39 → .38 length',fmt(r.length,9),'Along the chosen comparison.'],['Native X change',fmt(r.delta[0],9),'The other endpoint differs by '+fmt(Math.abs(ends[0][0]-ends[1][0])/23500,9)+'.'],['Current point · '+cname(),fmt(selected()[0]+(v.chart?3:0),8),'Full point ('+coord(selected(),8)+')'],['Still available','.01 EX-TENT','No debit, new receipt or TURN.']])+table(['Original seated course','Point in '+cname(),'From H','From target'],rows.map(([l,p,t])=>[l,coord(p,8),fmt(t,9),fmt(q.depth-t,9)]))+'<p class="note">Reverse the original course from the target through R then E to H. The proposed .38 section supplies no installed Tongue contact.</p>'}
+}
+function upper(){
+ let t=trial(),g=oct(),rows=D.clearance.slice(16*v.door+8*v.pocket,16*v.door+8*v.pocket+8)
+ const y=h=>286-(h-1.55)*920,x=d=>60+495*d/t.length,ray=d=>1.63+t.lift+(t.aim-t.lift)*d/t.length
+ let a=rect([x(t.entry),y(1.75)],[x(t.rear),285],'#f3debe',ochre)+line([x(t.rear),y(1.75)],[x(t.rear),285],navy,3)
+ for(let h of [1.63,1.73,1.75])a+=line([60,y(h)],[555,y(h)],muted,1,'4 4')+txt([53,y(h)+4],fmt(h,2),muted,'end',13)
+ let s=[60,y(ray(0))],e=[555,y(ray(t.length))]
+ a+=line([555,y(1.53)],[555,y(1.73)],navy,6)+arrow(...(v.rev?[e,s]:[s,e]),teal,3)+dotAt(s,teal)+dotAt([555,y(1.63)],gold,7)+dotAt(e,red,4)
+ a+=txt([60,38],'Eye +'+fmt(t.lift,2),teal,'start')+txt([555,38],'Aim +'+fmt(t.aim,6),red,'end')+txt([x(t.entry)-9,62],'E')+txt([x(t.rear)+9,62],'R')+txt([305,339],'Horizontal depth '+fmt(t.length,9))
+ let b='',limit=Math.max(.0001,Math.abs(t.clearance))*1.24,yy=h=>185-124*h/limit
+ b+=rect([85,185],[306,317],'#f3debe',ochre)+line([306,185],[306,317],navy,4)+txt([195,252],'Seat-back')+txt([195,278],'Y ≤ 1.75',muted)
+ let slope=(t.aim-t.lift)/t.length,dx=Math.min(.022,.28*limit/Math.max(Math.abs(slope),1e-9))
+ b+=line([85,yy(t.clearance-slope*dx)],[527,yy(t.clearance+slope*dx)],teal,3)+dotAt([306,yy(t.clearance)],teal,6)+line([306,yy(t.clearance)],[306,185],red,2,'4 3')+dotAt([306,185],red)
+ b+=txt([320,174],'Upper rear edge',red,'start')+txt([306,33],'Ray minus top   '+fmt(t.clearance,9),t.clearance>1e-9?teal:red,'middle',19)+txt([306,343],'Local detail   /   vertical scale varies',muted)
+ let face=t.v>1+1e-9?'Outside':t.v>=1-1e-9?'Edge':'Interior'
+ return {heading:label()+'   /   '+choices.trial[1][v.trial],note:label()+' · '+t.trial+'. '+(t.hit=='clear'?'Clear of Seat-back stock.':t.hit=='touch'?'Touches the upper rear edge.':'Crosses Seat-back stock.')+' Target face is '+face.toLowerCase()+'. The opaque Monitor check is independent.',view:pair(graph('Section   /   aim relative to the center',a,'Vertical scale enlarged. Gold is the unchanged center. Red is the plane point. E and R are the near and rear depth references.'),graph('Rear clearance   /   detail at R',b,'Positive clearance is above stock. At zero the line touches R. The top of the target is separately .10 above center.'))+facts([['Rear clearance',fmt(t.clearance,9),'EX-TENTS at Z −3.40.'],['Target margin',fmt(t.top,8),'Remaining height at u=.5.'],['Vertical v',fmt(t.v,7),face+' on the target face.'],['Elevation',fmt(t.pitch,8)+'°','Virtual aim, seated heading.']])+table(['Aim change','At R','Target v','Seat-back'],[0,1,2,3,4,v.trial>5?v.trial:5].map(i=>[rows[i].trial,fmt(rows[i].clearance,9),fmt(rows[i].v,7),rows[i].hit]),Math.min(v.trial,5))}
+}
+function raise(){
+ let r=sections()[v.depth],p=([x,y,z])=>[305+(x-3)*750,87-(z+2.94)*478],e=D.edge.map(p),q=p(r.foot),o=e[v.door]
+ let a=rect([260,87],[350,144],pale,navy)+line([51,87],[559,87],muted,2,'6 5')+arrow(...e,navy,5)+txt([305,36],'FORE EDGE FROM TURN ZERO')+txt([305,69],'2.94   →   3.06',muted)+txt([305,122],'Axle')
+ a+=rect([42.5,278.2],[567.5,306.9],'#ede9dc',muted)+line(p(D.H),p(sections()[4].foot),teal,2)+dotAt(p(D.H))+txt([305,167],'G',navy)
+ let h=[q[0],87]
+ a+=line(q,h,teal,2,'4 4')+line(h,o,red,4)+dotAt(q,teal,6)+dotAt(h,red,6)+txt([v.door?483:123,66],fmt(r.overhang,6),red)+txt([305,337],'Groundward plan   /   stock footprint below',muted)
+ let ax=[358,279],R=481*r.raised[1],start=add(ax,[-R,0]),end=add(ax,[0,-R])
+ let b=line([55,279],[551,279],navy)+line([358,29],[358,320],navy)+poly(arc(ax,R,180,90),teal,3)+arrow(add(end,[-20,1]),end)+dotAt(ax,red,6)+dotAt(start,teal,6)+dotAt(end,teal,6)
+ b+=txt([372,275],'Axis   Z −2.94',red,'start')+txt([start[0],305],'−Z    d + .06')+txt([377,end[1]+5],'UP   '+fmt(r.raised[1],2),teal,'start',19)+txt([149,102],'+90° about +X',teal)+txt([308,343],'Opposite sign gives Y '+fmt(r.wrongY,2),red)
+ return {heading:names[v.door]+'   /   Raising at d = '+fmt(r.depth,2),note:'Project to Groundward. Retain Eye height 1.63. Only the extended line reaches this cut.',view:pair(graph('Finite edge   /   signed extension in red',a,'The occupied axle stays fixed. All four E and R cuts fall beyond the finite .12 edge. Red measures the extra reach required.'),graph('Section   /   +Z right, +Y up',b,'Sweep the projected point. Carry the saved height separately. Inverse sweep −90°, then restore the height.'))+table(['d','Eye in '+cname(),'Raised in '+cname(),'Overhang'],sections().map(t=>[fmt(t.depth,2),coord(t.original,8),coord(t.raised,8),fmt(t.overhang,9)]),v.depth)+'<p class="note">The .06 offset to the fore edge accounts for the difference between d and raised Y. No bearing extension or material hinge is installed.</p>'}
+}
+function ninth(){
+ const r=sections()[v.depth],p=([x,y])=>[306-(x-3)*67,325-67*y],f=D.ninth.readable.corners
+ let a=rect(p([1,.4]),p([5,4.4]),paper,navy)+poly(arc(p(D.center),134,-33,213),muted,1.6,'none','5 4')+dotAt(p(D.center))+txt([306,236],'Upright   /   r 2   ·   cropped')
+ for(let h of D.ninth.supports)a+=rect(...h.bounds.map(p),pale,muted)
+ a+=rect(p(f[0]),p(f[2]),'#d0ede4',teal)+rect(p([1.63,3.57]),p([2.31,4.25]),'none',teal)+txt(p([1.97,3.84]),'Flat',teal)+txt(p([3.79,3.84]),'THROUGH',muted)
+ let q=p(r.parent)
+ a+=line(q,[95,q[1]],red,2)+dotAt(q,red,6)+txt([93,q[1]-10],'Y '+fmt(r.parent[1],2),red)+txt([305,349],'Parent   /   −X →     +Y ↑     front at Z −1')+txt([306,149],'YT TOWARD YT TOWARD HERE',teal)+txt([306,174],'Separate proposal on the Flat',muted)
+ const sq=([u,w])=>[160+296*u,324-296*w],project=t=>{let [x,y,z]=D.screenBasis.map(b=>dot(sub(t,D.out),b));return sq([.5+D.screenScale*x/z,.5+D.screenScale*y/z])}
+ let b=rect([160,28],[456,324],'#f1f5ee',teal)+txt([308,352],'Square .68   /   from structural FIVE',teal)
+ if(v.confirm){
+ let box=D.stock['seat-back'],corners=seq(8).map(i=>project(seq(3).map(j=>box[(i>>j)&1][j])))
+ b+='<clipPath id="sq"><rect x="160" y="28" width="296" height="296"/></clipPath><g clip-path="url(#sq)">'
+ for(let i=0;i<8;i++)for(let j of [1,2,4])if(!(i&j))b+=line(corners[i],corners[i+j],muted,1.4)
+ let pts=sections().map(t=>sq(t.screen.square)),orig=pts[3],end=sq(curr().screen.square)
+ b+=poly(pts,teal,3)+dotAt(sq(r.screen.square),teal,4)+line(orig,end,red,2)+dotAt(orig,ochre,4)+dotAt(end,red,2.6)+'</g>'
+ b+=line(orig,[130,107],ochre,1)+txt([129,100],'Original .39',ochre,'end')+line(end,[477,260],red,1)+txt([480,281],'Proposal .38',red,'start')+txt([307,55],'Seat-back   /   outline',muted)+txt([307,304],v.stage==1?'Resolved .38':'Available .01',teal)+txt([307,325],v.method?'Fixed bearing':'Fixed X',muted)
+ }else b+=txt([308,164],'Separate election required')+txt([308,191],'Show comparison on Flat',teal)
+ let s=r.stock.map(([t,k,u])=>k+' '+fmt(u-t,6)).join(', ')||'Clear'
+ return {heading:names[v.door]+'   /   NINTH   /   '+(v.confirm?'Comparison shown':'Surface held'),note:'At depth '+fmt(r.depth,2)+' the raised point is '+fmt(3.54-r.parent[1],2)+' below the Flat. '+(v.confirm?'The Square shows an analytical view only.':'The presentation remains unelected.'),view:pair(graph('NINTH   /   one parent, two openings',a,'+1.94 Z reaches the parent. NEAR just meets its lower edge. The paired aperture continues to Z −.88. The Flat faces −Z.'),graph('PRETEND   /   proposed readable image',b,'Structural FIVE aims at the CAP at Y 1.63. Stock is drawn through for study. This proxy is behind the Flat. Directed feed and authorization remain open.'))+facts([['Parent · '+cname(),fmt(r.parent[1],2)+' Y in A',coord(r.parent,7)],['Depth '+fmt(r.depth,2)+' · stock',s,'EX-TENTS to the chosen section. Zero is an endpoint.'],['Image at '+fmt(r.depth,2)+' · '+cname(),fmt(r.screen.distance,6)+' deep',coord(r.screen.point,7)],['Current proposal',v.stage==1?'.38':'.39',coord(selected(),7)+' · .38 through '+fmt(curr().through,6)+' stock.']])+table(['Reference','Center in '+cname(),'Plane','Radius'],[['Groundward',coord([3,0,-3],3),'XZ','1.5'],['Sacral pivot',coord(D.pivot,3),'A bodily point','—'],['Standing',coord(D.center,3),'XY','2']])}
+}
+function fold(){
+ let t=D.folds[v.angle],path=D.folds.slice(0,v.angle+1).map(m=>m.fold)
+ function drawFold(sw){
+ const rot=([x,y,z])=>[x,-z-2.94,y-2.94],pr=([x,y,z])=>[299+72*(x-3)-30*(z+(sw?1.19:2)),175-(sw?47:45)*(y-(sw?-.85:1.75))+(sw?17:-28)*(z+(sw?1.19:2))],ps=p=>pr(sw?rot(p):p),c=t.after.map(ps),o=ps(t.fold)
+ let m=poly([c[0],c[1],c[3],c[0]],navy,1.8,pale)+poly([c[1],c[2],c[3],c[1]],teal,2,'#c0e4db')+arrow(c[3],c[1],navy)+poly([c[0],ps(mean([t.after[1],t.after[3]])),c[2]],muted,1,'none','4 4')+txt(add(c[0],[0,19]),'XT')+txt(add(c[2],[0,-9]),'YT',teal)
+ m+=poly(path.map(ps),ochre,2)+arrow(o,ps(at(t.fold,t.normal,.75)),red)+dotAt(o,ochre,6)+txt(add(o,[-11,-8]),'[3,3]',ochre,'end')
+ return m
+ }
+ return {heading:'BENDINGABLE ONE   /   '+t.deg+'°   /   HERE',note:'B carries the ordered fold. Then turn the comparison about the extended FORE EDGE. Reverse the sweep first.',view:pair(graph('Fold   /   B from upper left to lower right',drawFold(false),'A runs from lower left XT to upper right YT in the original. Only u + v > 4 moves. Red shows the signed normal.'),graph('Sweep   /   +90° about +X',drawFold(true),'The two panels use separate oblique projections. The sweep is a proposal. The moving point keeps its face and its signed side.'))+table(['Course','Point in '+cname(),'Inverse'],[['Original',coord(t.before,9),'Hold [3,3]'],['After B',coord(t.fold,9),'Unfold '+t.deg+'°'],['Swept',coord(t.swing,9),'−90° about +X'],['Recovered',coord(t.restored,9),'Original restored']])+'<p class="note">Folded normal in A ('+vec(t.normal,8)+'). The occupied axle remains fixed. A material mounting and a shared inter-owner Return are HELD.</p>'}
+}
+function closure(){
+ let a='',s=D.steps.map((t,i)=>[86+144*i,267-506*(t.reference_height-2.63)])
+ a+=poly(s,teal,3)
+ s.forEach((p,i)=>{a+=line(p,[p[0],290],muted,1,'4 4')+dotAt(p,teal,6)+txt(add(p,[0,-17]),fmt(D.steps[i].reference_height,2),teal)+txt([p[0],312],String(i+24))})
+ a+=txt([307,344],'Prepared   /   Tail held',muted)+txt([146,64],'Three × .13',teal,'middle',20)
+ let p=([x,y,z])=>[307+(z+2)*210,300-142*(y-1)],b=poly(D.tongue.map(p),teal,3)+dotAt(p(D.seat),navy,6)+dotAt(p(D.tongue[0]),teal,6)+txt([517,75],'Tongue',teal)+txt([97,326],'Seat')+txt([125,177],'HOLDING IN STANDING',navy,'start')+line([98,290],[124,187],navy,1.5)
+ b+=txt([305,351],'A section   /   X 3     +Z →',muted)
+ return {heading:'HOLDING IN STANDING   /   TURN ZERO',note:'The final .01 is available. This comparison grants no successor receipt. The prepared rise and the stock sections have separate axes.',view:pair(graph('Prepared rise   /   24 through 27',a,'Station 28 remains a separate Projectioning. TABLE 3.00, trial 3.01 and prepared finish 3.02 have different evidence.'),graph('Evidenced Closure   /   Tongue to Seat',b,'The receiving reference follows the ordered path to Seat. The Human appoints .38. No installed conversion from CAP depth is proved.'))+facts([['Mixing','.94 → 1.00','Three .02 intervals'],['Valve','1.00 → 1.04','Two .02 intervals'],['Pan','1.04 → 1.10','Three .02 intervals'],['Transverse ring','.380761184457','Independent of CAP depth.']])+table(['Measure','A displacement','Direction or condition'],[['Normal .39 to .38','0, 0, +.01','Toward HERE'],['COB OUT .01',vec(D.outvec,9),'Own signed support'],['Prepared advance','0, +.13, 0','Three stages, Tail held']])}
+}
+const S=D.s,G=[3,0,-3],mt=S.landmarks
+function pan(){
+ const p=([x,y,z])=>[303+374*(x-3),166-374*(z+3)],P=p(S.sac),s=p(D.seat),h=p(mt.hip)
+ let a=rect(...S.pan.map(p),'#e0eee8',teal)+rect(...D.stock['seat-back'].map(p),'#f0dcbc',ochre)
+ a+=line([303,35],[303,298],muted,1,'4 3')+line([172,166],[434,166],muted,1,'4 3')
+ for(let patch of Object.values(S.patches))a+=poly([...patch,patch[0]].map(p),blue,1.5,'#dae4f8')
+ for(let [t,n,c] of [[P,'P',red],[s,'S',navy],[h,'H',blue]])a+=dotAt(t,c,6)+txt(add(t,[16,5]),n,c,'start')
+ for(let [f,g,n,x] of [[35,297,'.70',118],[35,P[1],'.525',498],[P[1],297,'.175',498]]){
+ a+=line([x,f],[x,g],navy,1.5)+line([x-9,f],[x+9,f])+line([x-9,g],[x+9,g])+txt([x,(f+g)/2+5],n)
+ }
+ a+=txt([303,25],'Front   Z −2.65')+txt([303,345],'Back stock   /   Pan rear Z −3.35',ochre)+txt([374,114],'+Z ↑',muted)
+ const q=([x,y,z])=>[306+505*(z+3),300-(y-.94)*309]
+ let b=rect(...S.pan.map(q),'#d5eae1',teal)+rect(...D.stock['seat-back'].map(q),'#f0dcbc',ochre)+line([305,35],[305,313],muted,1,'5 4')
+ for(let [t,n,c,x,y] of [[D.seat,'S · ONE',navy,404,303],[S.sac,'P · Sacral',red,160,196],[mt.hip,'H · Hip',blue,344,178],[S.contact,'Contact',blue,410,221],[mt.back,'Body back',muted,163,123],[D.H,'Eye',navy,381,56]]){
+ b+=line(q(t),[x,y-5],c,1)+dotAt(q(t),c,5)+txt([x,y],n,c)
+ }
+ b+=txt([306,341],'A section   /   +Z →     +Y ↑',muted)+txt([119,29],'CAP',ochre)
+ return {heading:'Seat ONE   /   the .175 behind S',note:'Keep S fixed. P is three quarters of the .70 Pan back from its front. The neutral hip is .08 above the contact mean.',view:pair(graph('Plan   /   Front, Seat, sacral and rear',a,'Blue patches are the archived contact samples. H and contact coincide in this projection. Half the neutral hip span is .175 along X.'),graph('Section   /   the same stock from the side',b,'P uses Monitor midpoint X, mean contact Y and Pan rear + .175 Z. The body back lies ahead of Seat-back stock.'))+table(['Occurrence','Point in '+cname(),'What survives projection'],[['G',G,'Groundward HERE HERE'],['S',D.seat,'Fixed Seat ONE'],['P',S.sac,'−.175 Z from S in A'],['Contact',S.contact,'Eight vertices averaged'],['H',mt.hip,'Neutral hip proxy'],['Eye',D.H,'Origin for the Door rays']].map(([l,p,d])=>[l,coord(p,5),d]))}
+}
+function level(){
+ let p=([x,y,z])=>[142+287*(z+3),309-139*y],q=p(G),t=S.top[v.level],u=p(t),c=p(S.square.center)
+ let a=rect(...D.stock['seat-back'].map(p),'#f0dcbc',ochre)+rect(...S.pan.map(p),pale,teal)+line([21,u[1]],[562,u[1]],teal,2,'6 4')+line(q,[142,u[1]],navy)+line(q,u,red,2.5)
+ a+=dotAt(u,red,5)+dotAt(c,teal,6)+dotAt(q)+txt([144,337],'G')+txt([90,34],'CAP   /   '+['NEAR','Middle','REAR'][v.level],red)+txt([400,34],'Inclined HERE CENTER',teal)+txt([200,133],'1.75 UP',navy,'start')
+ for(let [r,n] of [[D.seat,'Seat ONE  ·  1.00'],[D.H,'Eye  ·  1.63']])a+=dotAt(p(r))+txt(add(p(r),[29,14]),n,navy,'start')
+ a+=txt([381,232],'Diagonal from G',red)+txt([381,259],fmt(norm(sub(t,G)),9),red,'middle',20)
+ let b='',x=d=>72+(d-.34)*7520
+ for(let i=0;i<3;i++)b+=rect([x(.34+i*.02),128],[x(.36+i*.02),219],['#e8dec8','#dfede7','#dce5f7'][i],navy)
+ for(let d of [.34,.35,.36,.38,.39,.40])b+=line([x(d),105],[x(d),246],d==.35||d==.39?red:navy,1.5,'5 3')+txt([x(d),92],fmt(d,2))+txt([x(d),267],fmt(d+.06,2),teal)
+ b+=txt([298,39],'Depth along −Z in A')+txt([298,309],'Raised Y on the extended axis',teal)+txt([x(.35),167],'Pan rear',red)+txt([x(.39),167],'.39',red)+txt([x(.37),188],'.02')+arrow([x(.39),204],[x(.38),204])
+ return {heading:'1.75 UP   /   '+choices.level[1][v.level],note:'The CAP and inclined HERE CENTER share Y. Their Z separation here is '+fmt(Math.abs(t[2]-S.square.center[2]),4)+'. The upper points stand .12 above Eye.',view:pair(graph('Elevation   /   one level across two localities',a,'The red diagonal measures from G. Seat ONE to the same level is .75 vertically. The rear plane and inclined HERE remain separate.'),graph('Depth section   /   .35 and .39',b,'The Pan rear at 1.10 and the Eye ray at 1.63 share a depth. Raising .35 to .41 is a point trial. The Pan stays seated.'))+table(['Top centerline','Point in '+cname(),'Distance from G'],S.top.map((p,i)=>[['Near','Middle','Rear'][i],coord(p,5),fmt(norm(sub(p,G)),9)]).concat([['Inclined HERE',coord(S.square.center,5),fmt(norm(sub(S.square.center,G)),9)]]),v.level)+'<p class="note">At .35 the FIVE and SIX Eye points in '+cname()+' are ('+coord(S.half[0].original,4)+') and ('+coord(S.half[1].original,4)+'). Both save their own original height.</p>'}
+}
+function hip(){
+ let t=S.pitch[v.pitch],p=([x,y,z])=>[312+1060*(x-3),207-(z+3.175)*1035],q=([x,y,z])=>[312+1060*(x-3),285-(y-1.10)*1500]
+ const tri=(f,r,c)=>poly([f(r[0]),f(S.sac),f(r[1])],c,3)+line(f(r[0]),f(r[1]),c,1.2,'6 4')+r.map(z=>dotAt(f(z),c,6)).join('')
+ function frame(f){
+ let a=tri(f,S.pitch[0],muted)+tri(f,t,teal)+dotAt(f(S.sac),red,6)+txt(add(f(S.sac),[0,26]),'P',red)
+ for(let i of [0,1])a+=txt(add(f(t[i]),[0,-16]),i?'YT  /  right':'XT  /  left',teal)
+ return a
+ }
+ let a=frame(p)+txt([307,338],'W  ·  FROM HERE     /     +X →     +Z ↑',muted)
+ let b=frame(q)+txt([307,347],'Before twist   /   M from the approaching Standing',muted)
+ return {heading:'W and M   /   '+choices.pitch[1][v.pitch],note:'World Y difference is '+fmt(t[1][1]-t[0][1],9)+'. In the original inclined frame YT is UP OVER XT along V. The two owners keep separate HEREs.',view:pair(graph('Plan   /   ordered hip, sacral, hip',a,'Green is the chosen comparison. Gray retains the original civic pair. XT left and YT right are bodily addresses. P and Seat remain fixed.'),graph('Elevation   /   same points, World UP',b,'The −45° trial raises both hips about P. The twice-applied trial shows the error. Both panels use A axes. No twist or fitted W/M strokes are presumed.'))+facts([['Original inclined V',fmt(S.inc[1],9),'YT minus XT'],['Inclined normal',fmt(S.inc[2],9),'Directed component'],['Original flat V',fmt(S.flatread[1],9),'Flat normal is zero'],['Current World ΔY',fmt(t[1][1]-t[0][1],9),'A +Y equals B −Z']])+table(['Ordered THREE','Original in '+cname(),'Shown in '+cname()],[['XT',0],['Sacral',-1],['YT',1]].map(([n,i])=>[n,coord(i<0?S.sac:S.pitch[0][i],8),coord(i<0?S.sac:t[i],8)]))}
+}
+function pipe(){
+ let k=v.pipe,r=S.pipe,p=([x,y,z])=>[416+116*(x-3),199-116*(z+3)],o=p(G),q=r.map(p),a=''
+ for(let i of [0,6,12])a+=line(o,q[i],muted,1.4,'6 3')
+ a+=poly(q.slice(0,7),teal,4)+poly(q.slice(6),blue,4)+dotAt(o)+txt([430,204],'Axis',navy,'start')
+ for(let i=0;i<13;i++)a+=dotAt(q[i],i===k?red:i===6?gold:i<6?teal:blue,i===k?7:5)+txt(at(q[i],unit(sub(q[i],o)),24).map((x,j)=>j?x+5:x),i+20,i===k?red:navy)
+ a+=txt([85,137],'26 to 32',blue)+txt([85,259],'20 to 26',teal)+txt([380,346],'Plan   /   Y 3.60   ·   +Z ↑',muted)
+ const x=i=>59+i*41,y=244,up=i=>[x(i+4),y-i*(4-i)*36]
+ let b=rect([x(4),62],[x(8),268],'#edf3eb',pale)+line([59,y],[551,y])+poly(seq(5).map(up),teal,3)
+ for(let i=0;i<13;i++)b+=dotAt([x(i),y],k==i?red:navy,k==i?7:4)+txt([x(i),291],i+20,i==k?red:navy)
+ for(let i=1;i<4;i++)b+=dotAt(up(i),teal)+txt(add(up(i),[0,i==2?-18:-10]),i==2?'.050':'.0375',teal)
+ b+=txt([304,35],'UP above the Reference',teal)+txt([130,222],'3.60')+txt([302,341],'Unrolled by address   /   UP enlarged',muted)
+ let ids=seq(5).map(i=>Math.min(8,Math.max(0,k-2))+i);if(v.rev)ids.reverse()
+ return {heading:'20–32   /   Station '+(k+20)+'   /   '+(v.rev?'Returning':'Outward'),note:'Seven positions from each end share 26. Each side spans six intervals or 67.5°. The twelve edges carry 96 prepared outer faces.',view:pair(graph('Two seven-position reads   /   shared 26',a,'SIX 20–24, SEVEN 24–28 and EIGHT 28–32 retain their names. Count six edges on either side of the common address.'),graph('Paired Glass Arcs   /   24–28',b,'The paths agree in plan. Their elevations meet at 24 and 28. The Excursion above 26 is independent of the .0625 helical rise.'))+table(['Station','Point in '+cname(),'From 24','Membership'],ids.map(i=>[20+i,coord(r[i],8),fmt(i===4?0:S.angles[i],2)+'°',i==6?'Both':i<6?'20–26':'26–32']),ids.indexOf(k))+'<p class="note">The chosen address stays red in both drawings. Reverse reads the ledger in opposite order. A 135° plan span gives no transverse Wall mount.</p>'}
+}
+function count(){
+ let a='',b='',x=i=>57+i*19
+ for(let i=0;i<25;i++){
+  let t=D.bands[8][i].id
+  a+=rect([x(i),128],[x(i+1)-1,203],i==12?'#f4bf54':i==7?'#a5d9cd':i==17?'#bfccef':pale,muted)+txt([x(i)+9,170],t[0],navy,'middle',13)
+  if([7,12,17].includes(i))a+=txt([x(i)+9,229],t)
+ }
+ a+=txt([306,42],'Civic Letters   /   25')+txt([169,104],'12')+txt([427,104],'12')+txt([307,288],'U13 at .50   /   sample 72',ochre)+txt([307,324],'I8 at 7/24   /   sample 42',teal)
+ b+=txt([305,42],'Bar   /   26 offices')
+ for(let i=0;i<26;i++)b+=rect([x(i),122],[x(i+1)-1,188],i<13?'#c1e5df':'#dbe5fa',muted)
+ b+=txt([175,100],'13 HERE',teal)+txt([425,100],'13 OVER ACROSS',blue)+txt([305,222],'Two THIRTEEN offices')+txt([306,283],'LOOKING FOR FINDING',teal)+txt([305,317],'6 HERE   +   6 OVER ACROSS    /    4 THROUGH')
+ return {heading:'THIRTEEN through SEVENTH   /   What is counted?',note:'Keep the common Stitch at U13. Both Tails retain their PINNING. A visit may be declined. The prepared reservation alone gives no supported crossing.',view:pair(graph('12 │ U13 │ 12   /   ordered occurrence',a,'The Letter address is measured on the placed path. Equal boxes show order only. Rim details and signed Toes remain under Letter rims.'),graph('13 + 13   /   schematic count',b,'These are offices on the Bar. The two known six-unit controls overlap by 3.6 and cover 8.4. A common receiving course is still required.'))+table(['Reference','Point in '+cname(),'Address'],[['Pipe 26',S.pipe[6],'20–32'],['Excursion',S.arcs.A.excursion.native[2],'26 · +.05'],['I8',D.placed[45],'25 · 45/144'],['I8',D.placed[42],'26 · 42/144'],['U13',D.placed[72],'72/144']].map(([n,p,k])=>[n,coord(p,9),k]))}
+}
+function seam(){
+ let a='',b='',p=([x,y,z])=>[139+171*(z+3),309-98*y]
+ const pairs=[['S',D.seat,navy],['Pan front',[3,1.1,-2.65],teal],['Near aperture',[3,1.63,-2.5],blue],['Waist',mean(S.wedge.waist_seam),muted],['TWO',mean(S.wedge.seam),red]]
+ a+=rect(...S.pan.map(p),pale,teal)+line([p(pairs[2][1])[0],48],[p(pairs[2][1])[0],309],blue,1,'4 4')+line([481,40],[481,309],muted,2)
+ pairs.forEach(([l,r,c],i)=>{let o=p(r),t=[[120,249],[298,230],[316,130],[536,206],[532,81]][i];a+=dotAt(o,c,6)+line(o,t,c,1)+txt(t,l,c)})
+ a+=txt([302,33],'A side view   /   +Z →')+txt([303,339],'−2.65 to −2.50    /    .15 forward',blue)
+ const e=oct().eye['seat-back'],u=unit(sub(e.last,e.first)),sign=v.rev?-1:1
+ b+=rect([125,131],[492,232],'#f2e7ce',ochre)+line([125,232],[492,232],navy,4)+arrow([414,131],[414,55],blue)+arrow([414,232],[414,310],teal)+txt([414,35],'NEAR outward +Z',blue)+txt([414,338],'REAR outward −Z',teal)
+ b+=arrow([505,232],[505,155],navy)+txt([515,151],'Order',navy,'start')
+ const r=[249,232],s=[249-101*u[0]/-u[2],131],d=unit(sub(r,s)),l=at(s,d,-102),h=at(r,d,100)
+ b+=arrow(...(v.rev?[h,l]:[l,h]),red,3)+dotAt(s,red)+dotAt(r,red)+txt(add(s,[20,-9]),'E',red)+txt([221,255],'R',red)
+ return {heading:'Directed references   /   '+label(),note:'The reliable seam and waist are 1.30 apart in Y. The CAP is separate. Its rear corner winding points +Z. Its outward stock side points −Z.',view:pair(graph('Seat front   /   crossing and seam datums',a,'TWO is the civic Cross at the reliable midpoint. The two ordered edges run +X at Z −1. Table THREE has its own structural center (6,3,−2).'),graph('CAP cut   /   enlarged local plan',b,'Red follows the actual seated bearing through the two planes. The cropped strip shows local incidence. Reverse starts at the selected target.'))+table(['Surface','Point in '+cname(),'Signed dot','Meaning'],[['Reliable seam',pairs[4][1],'—','X 1 → 5 in A'],['Waist seam',pairs[3][1],'—','X 1 → 5 in A'],['Near',e.first,fmt(sign*u[2],9),'Outward'],['Rear',e.last,fmt(-sign*u[2],9),'Outward'],['Rear',e.last,fmt(sign*u[2],9),'Ordered winding']].map(([l,p,x,y])=>[l,coord(p,8),x,y]))}
+}
+function sector(){
+ const rows=D.stations,k=v.station,r=rows[k],ax=[540,308],sx=p=>[540+(p[0]-3)*300,308-(p[2]+3)*240]
+ let a='',b='',x=j=>62+120*j,y=h=>287-h*1860
+ const rz=(u,g)=>at(ax,[-Math.cos(u*Math.PI/180),-Math.sin(u*Math.PI/180)],g*240)
+ for(let g of [1.3,1.5])a+=poly(seq(41).map(i=>rz(i*45/40,g)),g==1.3?blue:teal,3)
+ for(let j=0;j<5;j++){
+ let p=rows[j],h=rz(p.angle,1.5),f=rz(p.angle,1.3)
+ a+=line(ax,h,j==k?gold:pale,j==k?3:1.5)+dotAt(f,blue,5)+dotAt(h,j==k?gold:teal,6)+txt(rz(p.angle,1.68),p.station,j==k?ochre:navy)
+ b+=line([x(j),38],[x(j),287],pale,1)+txt([x(j),316],p.station,j==k?ochre:navy)
+ }
+ a+=dotAt(ax)+txt([542,333],'Post')+txt([87,34],'Sample arc  1.50',teal,'start')+txt([87,60],'Station arc  1.30',blue,'start')+txt([302,337],'Common radius direction',muted)
+ for(let j=0;j<5;j++)b+=line([62,y(j/32)],[542,y(j/32)],pale,1)+txt([53,y(j/32)+5],fmt(j/32,3),muted,'end',12)
+ for(let [key,c] of [['up',teal],['trial',blue]]){
+ let path=rows.map((r,j)=>[x(j),y(r[key])])
+ b+=poly(path,c,3)+path.map((p,j)=>dotAt(p,j==k?gold:c,j==k?7:4)).join('')
+ }
+ b+=txt([196,47],'Helical UP',teal)+txt([385,274],'Trial UP',blue)+txt([308,344],v.rev?'28 → 24    /    returning':'24 → 28    /    descending samples')
+ return {heading:'Station '+r.station+'  →  sample '+r.sample+'  →  '+r.id,note:'The projected directions agree. The Station radius remains .20 inside the Gauge. The trial returns to zero at 28 while the winding continues UP.',view:pair(graph('Plan   /   radial alignment at the Post',a,'The two arcs are concentric only in this alignment. Each interval spans 11.25°. One sector gives a Little ROUNDING Footing. Two give quarter-turn Framing.'),graph('Elevation   /   UP from Station 24',b,'Vertical scale enlarged. Each 96 dense intervals carries one winding and one UP. ZERO, EIGHT and SIXTEEN share phase at Y = −1, 0 and 1.'))+table(['Station','A04','Sample','Bearing','Helical UP','Trial UP','Address','Letter'],(v.rev?[...rows].reverse():rows).map(t=>[t.station,t.division,t.sample,fmt(t.angle,2)+'°',fmt(t.up,5),fmt(t.trial,5),t.sample+'/144',t.id]),v.rev?4-k:k)+'<p>Original placed point in '+(v.chart?'B':'A')+' &nbsp; <b>'+coord(r.point,9)+'</b>. &nbsp; The trial and the helical heights differ by '+fmt(r.up-r.trial,5)+' EX-TENT.</p><p class="note">The 17 station occurrences span two windings. Letters use a distinct 144-chord placed path. The common direction supplies no transport from Station 27 to 28.</p>'}
+}
+function original(){
+ const path=D.placed,r=D.bands[8][7],p=path[42],l=r.sample[2],q=r.sample[3],blend=at(l,sub(q,l),1/3),dir=unit(sub(q,l)),delta=unit(sub(p,blend))
+ const up=unit(sub(delta,mul(dir,dot(dir,delta))))
+ function pos(z){let d=sub(z,l);return [80+450*dot(d,dir)/norm(sub(q,l)),255-138000*dot(d,up)]}
+ let a=line(pos(l),pos(q),red,2,'6 4')+poly([pos(l),pos(p),pos(q)],teal,3)+line(pos(p),pos(blend),ochre,2,'3 3')
+ a+=dotAt(pos(l),red)+dotAt(pos(q),teal)+dotAt(pos(blend),red)+dotAt(pos(p),gold,7)+txt([80,283],'.290')+txt([530,283],'.295')+txt([230,283],'1/3',red)+txt([231,77],'42  /  7⁄24',ochre,'middle',22)+txt([305,317],'Straight Letter interpolation',red)
+ let b='',x=t=>50+(1/3-t)*5650
+ for(let [idx,l,h,c] of [[8,1/3,.32,blue],[7,.32,.28,teal],[6,.28,.24,navy]]){
+ b+=rect([x(l),133],[x(h),191],c,c)+txt([(x(h)+x(l))/2,169],D.bands[8][idx].id,navy,'middle',19)}
+ for(let z of [.32,.28])b+=line([x(z),113],[x(z),250],muted,2,'4 4')+txt([x(z),273],fmt(z,2))
+ for(let i of [48,45,42,39,36]){
+ let z=x(i/144)
+ b+=line([z,88],[z,137],muted,1)+dotAt([z,133],i==42?gold:navy,5)+txt([z,77],i)}
+ b+=arrow(...(v.rev?[[560,310],[53,310]]:[[53,310],[560,310]]))+txt([299,34],'Placed samples')+txt([303,345],v.rev?'Increasing address':'Decreasing address')
+ return {heading:'Which point inside I8 comes back?',note:'Station 25 and Station 26 both fall inside I8. The original address selects the vertex at sample 42. A straight shortcut between Letter samples bypasses it.',view:pair(graph('Detail   /   42 on the original placed chords',a,'Local coordinates. Perpendicular deviation exaggerated about 22×. Teal changes direction at the original point. The dotted red chord skips it.'),graph('Seam order   /   C9, I8 and L7',b,'On the descending course, C9 leads into I8’s trailing end at .32. I8 leads into L7’s trailing end at .28. Preserve both face keys at each seam.'))+facts([['Nearest .290',fmt(D.snap,9),'Miss from sample 42.'],['Straight shortcut',fmt(D.blend,9),'One third from .290 to .295.'],['45 ↔ 42',fmt(norm(sub(path[45],p)),9),'Different I8 points.'],['Placed path','144 chords','145 vertices. No remeshing.']])+table(['Retained sample','Address','Point in '+(v.chart?'B':'A')],(v.rev?[42,45]:[45,42]).map(k=>[k,k+'/144',coord(path[k],9)]))+'<p class="note">Read the original cumulative length first and then locate the Letter. Reversing travel preserves its identity. Neither interpolation nor snapping authorizes a new point.</p>'}
+}
+function toes(){
+ let i=v.letter,k=v.res?8:4,r=D.bands[k][i],q=D.bands[k==4?8:4][i],z=v.rim,p=r.toes[z],x=r.sample[z?r.sample.length-1:0]
+ let a='',b='',gap=norm(sub(p,q.toes[z])),near=D.bands[k][i+(z?1:-1)]
+ for(let j=0;j<2;j++){
+ const o=[302,184],verts=[[184,302],[420,302],[420,66],[184,66]],order=j?[0,3,2,1]:[0,1,2,3],edge=j?[420,184]:[302,66],toe=[302,66]
+ let t=rect(verts[0],verts[2],'#eef2eb',muted)+line(verts[order[2]],verts[order[3]],teal,7)
+ t+=arrow(o,[302,83],navy,2)+arrow(o,[397,184],navy,2)+txt([316,132],'N',navy,'start')+txt([354,209],'Across',navy)
+ t+=line(toe,edge,red,2,'4 4')+dotAt(o)+dotAt(edge,teal,7)+dotAt(toe,gold,6)
+ t+=txt([302,43],j?'Toe':'Toe and edge midpoint',ochre)+txt([302,334],j?'Trailing  ·  source 1, 4, 3, 2':'Leading  ·  1, 2, 3, 4')
+ if(j)t+=txt([431,189],'Midpoint',teal,'start')
+ order.forEach((h,m)=>{t+=txt(add(verts[h],[verts[h][0]>300?19:-19,5]),m+1)})
+ if(j)b=t;else a=t
+ }
+ return {heading:r.id+'   /   '+k+' subdivisions   /   '+(z?'trailing':'leading')+' rim',note:r.id+' · '+k+' subdivisions · '+(z?'trailing':'leading')+' rim. In the local rim frame, the gold Toe stays +.5 along the ribbon normal N. The last two ordered corners select a different edge when the end winding reverses.',view:pair(graph('From   /   leading face',a,'Teal marks the last two ordered rim vertices and their edge. On this end its midpoint equals the Toe.'),graph('Toward   /   trailing face',b,'The stored midpoint stands +.5 across. The positive-normal edge uses the second and third ordered vertices at this end.'))+facts([['Selected address',fmt(r.a[z],3),'Keep occurrence '+r.id+' and the ordered face.'],['4 vs 8 · same end',fmt(gap,9),'Difference between the two Toes.'],['Adjacent Toe',near?fmt(norm(sub(p,near.toes[1-z])),9):'End',near?'Distance to '+near.id+' at this same seam.':'No adjacent Letter here.'],['Edge vs Toe',fmt(z?Math.SQRT1_2:0,9),'At the selected rim.']])+table(['Placed carrier','Center','Signed Toe'],[4,8].map(n=>{let r=D.bands[n][i];return [n+' subdivisions',coord(x,7),coord(r.toes[z],7)]}),v.res)+'<p class="note">Local frames shown face-on. Numerals mark the stored order. This tests a midpoint substitution. No ordinary misuse or new attachment is inferred.</p>'}
+}
+function persist(){
+ try{sessionStorage.setItem(db,JSON.stringify({v,held,lastControl,prior,focus:document.activeElement.id}))}catch{}
+}
+function draw(msg=''){
+ let c=[['door','pocket','method'],['door','pocket','trial'],['door','depth'],['door','depth','method'],['angle'],[],['station'],[],['letter','res','rim'],[],['level'],['pitch'],['pipe'],[],['door','pocket']][v.page].concat(v.page===5?[]:['chart'])
+ $('resolve').hidden=$('renew').hidden=![0,3].includes(v.page)
+ $('screen').hidden=v.page!==3
+ $('screen').textContent=v.confirm?'Withdraw comparison':'Show comparison on Flat'
+ $('screen').setAttribute('aria-pressed',v.confirm)
+ for(let k in choices){$(k).parentElement.hidden=!c.includes(k);$(k).selectedIndex=v[k]}
+ pages.forEach((p,i)=>$('tab'+i).setAttribute('aria-pressed',i==v.page))
+ $('withdraw').hidden=![0,1,3].includes(v.page)
+ $('reverse').hidden=![1,6,7,12,14].includes(v.page)
+ $('reverse').setAttribute('aria-pressed',v.rev)
+ result=[plan,upper,raise,ninth,fold,closure,sector,original,toes,pan,level,hip,pipe,count,seam][v.page]()
+ $('head').textContent=result.heading
+ $('main').innerHTML=result.view
+ $('foot').innerHTML='<b>'+label()+' · Target ('+coord(D.targets[v.door+4].p[v.pocket],7)+') · Datum H ('+coord(D.H,2)+') · A study · TURN ZERO</b><br><b>Independent held ONE · P1 &nbsp; / &nbsp; '+(v.chart?'B':'A')+' ('+coord(D.held.point,7)+')</b> &nbsp; · &nbsp; Line .625 &nbsp; · &nbsp; The signed original-to-Door placement remains open. No receipt or TURN.'
+ let note=msg+(v.page>0&&v.page!=5?(v.chart?'B · ':'A · '):'')+(v.rev&&[1,6,7,12,14].includes(v.page)?'Reverse. ':'')+result.note
+ if($('status').textContent!==note)$('status').textContent=note
+ persist()
+}
+pages.forEach((_,i)=>$('tab'+i).onclick=()=>{v.page=i;lastControl='tab'+i;draw()})
+for(let k in choices)$(k).onchange=()=>{v[k]=$(k).selectedIndex;lastControl=k;draw()}
+$('reverse').onclick=()=>{v.rev=!v.rev;lastControl='reverse';draw()}
+$('keep').onclick=()=>{held=copy(v);prior=lastControl;draw('View kept. ')}
+$('back').onclick=()=>{v=copy(held);lastControl=prior;draw('Kept view restored. ');$(prior).focus();persist()}
+$('reset').onclick=()=>{v=copy(defaults);lastControl='door';draw('Defaults restored. ')}
+$('withdraw').onclick=()=>{v.trial=v.page===1?0:defaults.trial;v.stage=0;v.confirm=false;lastControl=v.page===1?'trial':'door';$(lastControl).focus();draw('Trial withdrawn. ')}
+$('screen').onclick=()=>{v.confirm=!v.confirm;lastControl='screen';draw()}
+for(let [i,k] of ['resolve','renew'].entries())$(k).onclick=()=>{v.stage=i+1;lastControl=k;draw(i?'Original .39 recovered. ':'.38 comparison. ')}
+let saved
+try{saved=JSON.parse(sessionStorage.getItem(db))}catch{}
+if(saved){({v,held,lastControl,prior}=saved);draw();$(saved.focus)?.focus();persist()}else draw()
+</script></html>
