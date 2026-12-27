@@ -655,17 +655,17 @@ async function checkHailing(pair) {
   if (lessons) {
     const outcome = () => teacher.send({action:"outcome", outgoing:pair.outgoing})
     assert.equal((await outcome()).elected_lesson_result, null)
-    const fromPupil = pupil.part("lesson")
-    const lessonStatus = pupil.part("lesson-status")
-    const established = pupil.part("lesson-private")
+    const fromPupil = pupil.part("ex-lesson")
+    const lessonStatus = pupil.part("ex-lesson-status")
+    const established = pupil.part("ex-lesson-private")
     const click = action => pupil.press(established.locator(`[data-lesson-decision="${action}"]:enabled`))
     const revealLesson = async chart => {
       await pupil.part("harbor-chart").selectOption(chart)
       await pupil.fill(pair.invitation)
       await pupil.act("metadata", /Receipt of Hailing/)
       await pupil.act("stage-center", /Staged toward my TWO CENTER/)
-      await pupil.reveal(fromPupil, pupil.part("lesson-read"))
-      await pupil.press(pupil.part("lesson-read"))
+      await pupil.reveal(fromPupil, pupil.part("ex-lesson-read"))
+      await pupil.press(pupil.part("ex-lesson-read"))
       await established.waitFor()
     }
     await revealLesson(side)
@@ -697,7 +697,7 @@ async function checkHailing(pair) {
     await lessonStatus.getByText(/came back to that mark/).waitFor()
     await click("continue")
     await lessonStatus.getByText(/You reached ‘C follows B’/).waitFor()
-    const routes = await pupil.part("lesson-routes").locator("li").allTextContents()
+    const routes = await pupil.part("ex-lesson-routes").locator("li").allTextContents()
     assert.deepEqual(routes, [
       "A precedes B → C follows B",
       "A precedes B → Requested comparison → Entered comparison → Returned to A precedes B → C follows B",
@@ -709,7 +709,7 @@ async function checkHailing(pair) {
     await pupil.open()
     await revealLesson(other)
     await lessonStatus.getByText(/came back to that mark/).waitFor()
-    assert.deepEqual(await pupil.part("lesson-routes").locator("li").allTextContents(),routes)
+    assert.deepEqual(await pupil.part("ex-lesson-routes").locator("li").allTextContents(),routes)
     assert.equal((await pupil.snapshot()).standing.turn,recipientBefore.standing.turn)
     const currentStage = await stage(other)
     const packet = {reference:currentStage.center_clip,chart:other}
@@ -728,23 +728,23 @@ async function checkHailing(pair) {
     assert.ok(foreign.refusal)
 
     await revealLesson(other)
-    await pupil.part("lesson-answer").selectOption("I placed A before B.")
-    await pupil.press(pupil.part("lesson-furnish"))
+    await pupil.part("ex-lesson-answer").selectOption("I placed A before B.")
+    await pupil.press(pupil.part("ex-lesson-furnish"))
     await lessonStatus.getByText(/You elected to furnish/).waitFor()
     const furnished = await outcome()
     assert.deepEqual(Object.keys(furnished.elected_lesson_result).sort(),["condition_revision","text"])
     assert.equal(furnished.elected_lesson_result.text,"I placed A before B.")
     const teacherPacket = JSON.stringify(furnished)
     assert.doesNotMatch(teacherPacket,/Requested comparison|Declined comparison|mark_identity|resumed_at|courses/)
-    assert.equal(await pupil.part("lesson-furnish").isDisabled(),true)
+    assert.equal(await pupil.part("ex-lesson-furnish").isDisabled(),true)
   }
   assert.equal((await teacher.send({action:"withdraw", outgoing:pair.outgoing})).withdrawn, true)
   assert.ok((await five("read-five",other,restored.center_clip)).refusal)
   assert.ok((await stage(other)).refusal)
   if (lessons) {
-    await pupil.press(pupil.part("lesson-read"))
-    await pupil.part("lesson-status").getByText(/Recover this owner's current grant/).waitFor()
-    await pupil.part("lesson-private").waitFor({state:"hidden"})
+    await pupil.press(pupil.part("ex-lesson-read"))
+    await pupil.part("ex-lesson-status").getByText(/Recover this owner's current grant/).waitFor()
+    await pupil.part("ex-lesson-private").waitFor({state:"hidden"})
   }
   if (fiveStations) {
     const withdrawn = await pupil.snapshot()
