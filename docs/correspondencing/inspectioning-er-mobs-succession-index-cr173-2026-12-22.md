@@ -6,7 +6,9 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
-[CR-292 · Station 30 Independent ONE Original Purchase · Entering evidence](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e0a0c2b24775acd3ad0d6fa9eaf25f6e4f8ed336/docs/correspondencing/inspectioning-er-mobs-cr292-original-purchase-worked-return.md) · Independent preflight and 355 JavaScript checks passed on the sealed `2ac4ea9c`. Gobbs’s evolving `425c4705` is separately observed.
+[CR-292 · Station 30 Independent ONE Original Purchase · Worked Return on 2ac4ea9c](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/83d55a1bd59ac91e338a345f19bb7891ac96d847/docs/correspondencing/inspectioning-er-mobs-cr292-original-purchase-worked-return.md) · Both Station Returns and both original supplier orders recovered. Prefiled locative E persisted. Road tick and directed arrival retain separate scopes. [Verified Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4e52adb73568659d37afe848857da13209986e73/docs/architecture/constitutional-invariants/rounds/independent-cr292-original-purchase/return.json).
+
+[CR-292 · Station 30 Independent changed Original Purchase Entry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/631d6e5cca2e9cde21a7a6e2bfdad2784df25186/docs/architecture/constitutional-invariants/rounds/independent-cr292-original-purchase-changed/entry.json) · Gobbs has sealed the exact changed `425c4705`. Independent changed-build work opened.
 
 [CR-292 · Station 30 Independent ONE Original Purchase Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e26c6a4d20b03bdae1449ae9a717c80dc5a807f0/docs/correspondencing/inspectioning-er-mobs-cr292-original-purchase-receiving.md) · Continuing Human hand-delivery received. Entering Gobbs bindings seal serves `2ac4ea9c`; the independent comparison at `66aadc96` carries.
 
