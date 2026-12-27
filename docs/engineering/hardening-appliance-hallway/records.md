@@ -1844,3 +1844,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-292 ONE Original Purchase Worked Return · Station 29 · EARLINE FROM HERE, FROM HERE · Tail B.** [Worked Return](earline-tail-cr292-original-e-reciprocal-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-original-e-reciprocal/return.json).
 
 - **CR-292 Door ONE THROUGH CENTER · Station 29 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving](earline-tail-cr292-door-one-center-receiving.md) · [Worked Return](earline-tail-cr292-door-one-center-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-door-one-center/return.json).
+
+- **CR-292 · Station 29 · EARLINE FROM HERE, FROM HERE · Tail B.** [Human-appointed recovery Receiving](earline-tail-cr292-eye-recovery-receiving.md)
