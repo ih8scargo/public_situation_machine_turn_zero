@@ -1825,6 +1825,6 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-292 Station 29 fixed SIX and reversible SEVENTH · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal Worked Return](earline-tail-cr292-station-29-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-station-29/return.json).
 
-- **CR-292 Known Geometry continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr292-known-geometry-receiving.md) · [Interim Return](earline-head-cr292-known-geometry-interim.md).
+- **CR-292 Known Geometry continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr292-known-geometry-receiving.md) · [Interim Return](earline-head-cr292-known-geometry-interim.md) · [Worked Return](earline-head-cr292-known-geometry-entering-worked.md).
 
 - **CR-292 Station 29 ordinary THROUGH-ALONG and withdrawal · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal Worked Return](earline-tail-cr292-station-29-through-along-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-station-29-through-along/return.json).
