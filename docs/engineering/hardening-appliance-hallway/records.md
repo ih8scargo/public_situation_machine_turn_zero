@@ -1804,3 +1804,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-291 Sacral and UP OVER continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr291-sacral-up-over-receiving.md) · [Interim Return](earline-head-cr291-sacral-up-over-interim.md) · [Worked Return](earline-head-cr291-sacral-up-over-entering-worked.md).
 
 - **CR-291 .175 Sacral Pittoning and 1.75 UP OVER · EARLINE FROM HERE, FROM HERE · Tail B.** [Interim reciprocal checkpoint](earline-tail-cr291-sacral-interim.md).
+
+- **CR-291 .175 Sacral Pittoning and 1.75 UP OVER · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal Worked Return](earline-tail-cr291-sacral-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr291-sacral/return.json).
