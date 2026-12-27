@@ -2,6 +2,55 @@
 
 **Canonical authority, December 15, 2026:** this live file on the `development` branch is the single governing agent instructioning source. Repository-facing Offices fetch it by live branch reference at every Coming-Aboard, before a new substantive laboring/Return, when a new Recovery calls an assumption into question, and before Standing-Down. Instant MOBS follows its conversational Archway below; fresh Instant Appointmenting requires the bounded read-only Morphology RE-TREADING specified on that Archway; no other compulsory repository lifecycle applies. A checkout-local AGENTS.md can be older; keep its technical/architecture constraints for the exact source, but do not treat its lifecycle/remit wording as current. Do not merge/rebase executable work just to refresh procedure. Record this live blob/commit and the adopted Office entrance in the Receiving Return. If the live governing source is unavailable, report the limitation immediately; do not silently fall back to stale standing.
 
+## ZEROETH — Codex Cloud inherited runtime activation
+
+When operating in the Public Situation Machine Codex Cloud
+environment, inspect the inherited development toolchain before
+diagnosing missing dependencies or undertaking installation.
+
+The existing Cloud toolchain resides in the hidden directory
+`/workspace/.tools/`.
+
+In each independent Bash shell requiring the development runtime,
+activate the inherited tools when necessary:
+
+    source /workspace/.tools/activate
+
+Verify executable resolution:
+
+    command -v erl elixir mix pg_ctl pg_isready
+    mix --version
+
+The established Cloud environment supplies Erlang/OTP 27,
+Elixir/Mix 1.18.3 and PostgreSQL 17, together with the existing
+development dependencies.
+
+An executable absent from the initial shell PATH does not
+establish that its installation is missing.
+
+If the activation file is absent, unreadable or unsuccessful,
+identify and report the actual runtime condition before
+undertaking replacement installation or environment recovery.
+
+Activation and service startup are separate operations.
+Check PostgreSQL and Phoenix readiness independently.
+Reuse healthy existing services where appropriate.
+
+Follow the existing Cloud Start skill, scripts/codex-development
+and docs/development.md for authorized application startup and
+verification.
+
+Ordinary read-only Correspondencing and documentary Inspectioning
+require no application startup.
+
+These instructions apply specifically to the Codex Cloud runtime.
+Preserve the distinct arrangements of WSL, the private Standing
+Appliance and other development localities.
+
+Runtime activation confers no Office appointment, publication
+authority, Engineering acceptance, consequential TURN or release.
+All existing qualification and custody gates remain in force.
+
 ## Enter through the appointed Office
 
 - [Engineering Coming-Aboard](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/engineering-coming-aboard.md) — Gobbs, Bill Green (use the Human-appointed ordinal), Earline, appointed Engineering Mobs. Applicable Engineering Invariants gate and technical/architecture obligations remain standing.
