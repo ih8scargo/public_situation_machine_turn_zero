@@ -10,7 +10,7 @@ const lessons = process.env.PSM_CR290_COB === "1"
 const motorCards = process.env.PSM_CR290_MOTOR === "1"
 const motorOffices = process.env.PSM_CR290_MOTOR_OFFICES === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
-assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404|4406|4408|4410|4412|4414|4416)\/machine\/at-rest$/)
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
 const browser = await chromium.launch({
