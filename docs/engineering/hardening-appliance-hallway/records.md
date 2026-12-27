@@ -1714,3 +1714,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Bill Green XXVI · RE-STANDING Receiving at Station 25 · CR-292 Door ONE
 
 [Successor Receiving](bill-xxii-janusite-atlas/cr292-re-standing-receiving-xxvi.md) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36). A-first, ONE Engineering Flag OVER ACROSS. Predecessor relinquishment verified. Forward fit holds at mounted ordered FOUR and the same-occurrence Door receiving mate. AT REST YELLOW · TURN ZERO.
+
+## Bill Green XXVI · CR-292 · EYE BAR FOR REGARDING at Station 25
+
+[Receiving](bill-xxii-janusite-atlas/cr292-eye-bar-receiving-xxvi.md) · [Signed Return TOWARD Gobbs and 32](bill-xxii-janusite-atlas/cr292-eye-bar-signed-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-eye-bar/return.json). Fixed Eye and moving bodily pose, reciprocal A/B and finite Pan/Axle refusal on detached `425c4705`. Seventeen focused native tests passed. AT REST YELLOW · TURN ZERO.
