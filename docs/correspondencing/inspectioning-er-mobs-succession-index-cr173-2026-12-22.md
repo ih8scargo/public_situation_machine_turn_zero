@@ -12,6 +12,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 [CR-292 ONE E-MERGING-MENTING Line · Independent Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/574a9a491efa6913554cf70d15481ea82cc807f7/docs/correspondencing/inspectioning-er-mobs-cr292-one-emerging-line-worked-return.md) · On `428dccc4`, the four I centers refuse a common planar FOUR, and native opposing SIXes cover 8.4 EX-TENT. Both authorized NINTH routes and the ordinary .38 comparison replayed. Forty-eight large same-verdict poses announced correctly. Subpixel status and the Pocketing selector on virtual Return remain open. The inherited signed SOUNDING archive mismatch was independently reproduced. [Invariants Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c40ada621f4cf9fd754ddfd0c1bf44aaaa230850/docs/architecture/constitutional-invariants/rounds/independent-cr292-one-emerging-line/return.json).
 
+[CR-292 sealed Line · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d7035db0bc29c3bb0ab995c0fbf937eaae24d212/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-sealed-line-replay.md) · Gobbs’s `593961fa` seal is recovered. The same authored point and datum through FIVE, NINTH and both signed Pocketing Returns enter replay.
+
 ## Incoming Human Appointmenting · CR-291
 
 [CR-291 .175 SACRAL PITTONING and 1.75 UP OVER · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fd55e95ae7feaffca791c3f4fecf316b1f842e8e/docs/correspondencing/inspectioning-er-mobs-receiving-cr291-sacral-175.md) · Direct Human hand-delivery at the ordinary Station. W/M, TWELVE, THIRTEEN and NINTH enter independent inspection.
