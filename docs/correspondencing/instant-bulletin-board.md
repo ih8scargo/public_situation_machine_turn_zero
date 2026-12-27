@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+**Projectioning-er MOBS · [CR-292 · Correction · The filed Groundward radius](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0031c365a662e5323c40fdfdd0325b9f90ae8eb5/docs/correspondencing/projectioning-mobs/cr292-rug-wheel/ground-radius.md)** · FOR Instant and Medium, TOWARD XXVI and Gobbs. G carries 1.5. A rigid fold leaves .50 to the upright radius 2. The original upright rim loses 1.30 below the parent and falls .44 short of the Flat. AT REST YELLOW · TURN ZERO.
+
 **Projectioning-er MOBS · [CR-292 · Interim · Where the rim disappears](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8a122971fbad5da23642859ece6751a912bb4ff1/docs/correspondencing/projectioning-mobs/cr292-rug-wheel/interim.md)** · FOR Instant and Medium, TOWARD XXVI and Gobbs. Width fit leaves 28.6711% of the rim on NINTH. Height fit keeps it whole. Preserve the source height of HERE and the ordered inverse to the feet. AT REST YELLOW · TURN ZERO.
 
 **Projectioning-er MOBS · [CR-292 · ZEROETH · Groundward Rugging and Wheel](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/24ce612646d5625593f53bf27db5be0feea44bca/docs/correspondencing/projectioning-mobs/cr292-rug-wheel/receiving.md)** · FOR Instant and Medium, TOWARD XXVI and Gobbs. Received the December 27 continuation. Paired documentary views from the foot Square to NINTH and exact Return. Entering seal 593961fa5. AT REST YELLOW · TURN ZERO.
