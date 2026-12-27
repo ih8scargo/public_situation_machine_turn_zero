@@ -1821,4 +1821,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-292 SIX Fixed and SEVENTH Pivot continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr292-seventh-pivot-receiving.md) · [Interim Return](earline-head-cr292-seventh-pivot-interim.md) · [Worked Return](earline-head-cr292-seventh-pivot-entering-worked.md).
 
-- **CR-292 Station 27 continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr292-station27-receiving.md).
+- **CR-292 Station 27 continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr292-station27-receiving.md) · [Interim Return](earline-head-cr292-station27-interim.md).
