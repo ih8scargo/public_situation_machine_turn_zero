@@ -1,0 +1,230 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>From this one HERE · Station 26</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:22px 3%;max-width:1530px;font:16px/1.42 system-ui;color:#153844;background:#f4f3ec}header,nav,.flex,.controls{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+h1,h2{font:normal clamp(30px,4vw,54px)/1.05 Georgia;margin:6px 0}h2{font-size:26px}small,summary,label,.cap,th{font:bold 12px/1.5 system-ui;letter-spacing:1.15px;text-transform:uppercase;color:#27685e}header{border-bottom:2px solid #153844;padding-bottom:9px}nav,.controls{justify-content:flex-start;margin:9px 0}button,select,input{font:600 15px system-ui;color:#153844;background:#fffef9;border-radius:5px;border:1px solid #96aaa8;min-height:41px;padding:7px 10px;cursor:pointer}select,input[type=number]{display:block}input[type=number]{width:98px}input[type=range]{display:block;accent-color:#027964;width:178px;padding:0}button:hover{background:#d6e9e3}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c94825;outline-offset:2px}
+#back{background:#153844;color:white}#status{border-left:5px solid #057862;padding:12px 15px;background:#e2ede6;margin:8px 0;font-weight:550}
+.grid{display:grid;gap:10px;grid-template-columns:1fr 1fr}.panel{background:#fffef9;border:1px solid #d3ddd6;padding:13px 15px;border-radius:7px;min-width:0}
+svg{width:100%;display:block;font:14px system-ui;overflow:visible}svg text{paint-order:stroke;stroke:#fffef9;stroke-width:3;stroke-linejoin:round}svg .pt{font:bold 14px ui-monospace,monospace}svg .tiny{font-size:12px}#stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}.value{font:600 20px/1.7 ui-monospace,monospace}
+.meta{font-size:14px;min-height:2.8em}.legend{font-size:14px;display:flex;gap:19px;flex-wrap:wrap;margin:10px 0}.g{color:#007462}.r{color:#b43e21}.b{color:#325ba3}details{padding:11px 0;border-top:1px solid #9eb1b1}summary{cursor:pointer}.scroll{overflow:auto}table{font:14px/1.55 ui-monospace,monospace;width:100%;text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}td{border-top:1px solid #d6dcd6;padding:5px}.tog label{display:inline-flex;align-items:center;text-transform:none;letter-spacing:0;font-size:14px;gap:4px}.tog input{min-height:22px;accent-color:#007462}.tog{gap:14px}
+#held{border-top:2px solid #153844;padding:10px 0;font-size:15px}footer{font-size:13px;padding:8px 0}p{margin:7px 0}.flag{background:#efdb9d;padding:3px 8px;font-size:12px;letter-spacing:1px;font-weight:700}
+@media screen and (max-width:950px){.grid{grid-template-columns:1fr}#stats{grid-template-columns:1fr 1fr}input[type=range]{width:145px}.panel{padding:10px}.grid svg{min-width:485px}.view{overflow:auto}nav, .controls{gap:6px}.value{font-size:16px}}
+@media print{body{max-width:1400px;padding:0;font-size:16px;print-color-adjust:exact;-webkit-print-color-adjust:exact}nav,details,.controls{display:none}h1{font-size:42px}.panel{break-inside:avoid}.grid{grid-template-columns:1fr 1fr}.meta{font-size:15px}#stats{grid-template-columns:repeat(4,1fr)}}
+@page{size:A3 landscape;margin:11mm}
+</style>
+<header><div><small>Station 26 &nbsp; / &nbsp; Projectioning-er MOBS &nbsp; / &nbsp; CR-291</small><h1>From this one HERE</h1></div><div><span class="flag">AT REST YELLOW · TURN ZERO</span><p>Eight bearings &nbsp; / &nbsp; 16d6a388 → 8bcf1b3e &nbsp; / &nbsp; EX-TENTS</p></div></header>
+<nav aria-label="Gallery">
+<label>Door<select id="door"></select></label><button id="prior">← Prior</button><button id="next">Next →</button>
+<label>Face<select id="face"><option>Opening</option><option>Pocketing 1</option><option>Pocketing 2</option></select></label>
+<label>Course<select id="op"><option value="own">Seated · own bearing</option><option value="axis">H–M–C axis</option><option value="two">Transport TWO</option><option value="half">Angular HALF at H</option><option value="shift">Shift origin to M</option><option value="aim">M toward Q</option><option value="table">TABLE to face center</option><option value="mark">TABLE to shell Q</option><option value="light">Light to face center</option><option value="upper">Eye through NINTH</option><option value="screen">Eye to Screen</option><option value="snail">Snail Camera · trial</option><option value="held">Eye to held P</option><option value="virtual">Free PRETEND</option></select></label>
+<label>Chart<select id="chart"><option>A</option><option>B</option></select></label>
+<button id="keep">Keep HERE</button><button id="back">Back to Gallery</button><button id="reset">Reset TWO</button>
+</nav>
+<details id="freedom"><summary>Free PRETEND · move a virtual origin or look in any direction</summary>
+<p>Start from the current ray. Change the virtual eye in native A or turn the aim above, below or between the eight bearings. The dotted proposal may continue beyond an obstruction. Return to the saved view with Back to Gallery.</p>
+<div class="controls">
+<label>Virtual X<input type="number" step="any" id="ox"></label><label>Virtual Y<input type="number" step="any" id="oy"></label><label>Virtual Z<input type="number" step="any" id="oz"></label>
+<label>OUT <output id="azv"></output><input type="range" min="-180" max="180" step=".01" id="az"></label><label>UP <output id="elv"></output><input type="range" min="-90" max="90" step=".01" id="el"></label><label>Reach<input type="number" min=".001" step="any" id="far"></label>
+<button id="raise">Origin +.10 UP</button><button id="withdraw">Withdraw proposal</button></div></details>
+<div class="controls tog" id="layers"></div>
+<p id="status" role="status" aria-atomic="true"></p>
+<div class="flex"><h2 id="heading"></h2><small id="stamp"></small></div>
+<div class="legend"><b class="g">→ Entered forward</b><b class="r">┄ Behind / outside</b><b class="b">◆ Shell</b><b>▰ Ordered face</b><b class="r">× First stock</b><b>● Gold · held P</b><span>O · observer &nbsp; T · selected plane</span></div>
+<div class="grid">
+<div class="panel"><div class="flex"><small>01 &nbsp; Plan · native XZ</small><small>+Z ↑ &nbsp; +X →</small></div><div class="view"><svg viewBox="0 0 620 412" id="plan" role="img" aria-label="The entered line and signed endpoints in plan"></svg></div><div class="meta" id="pnote"></div></div>
+<div class="panel"><div class="flex"><small>02 &nbsp; Elevation · along the entered aim</small><small>+Y ↑ &nbsp; OUT →</small></div><div class="view"><svg viewBox="0 0 620 412" id="section" role="img" aria-label="Signed elevation with stock and projected landmarks"></svg></div><div class="meta" id="enote"></div></div>
+</div>
+<div id="stats"></div><div id="held"></div>
+<details><summary>Ordered encounters, signed coordinates and Return</summary><p id="coords"></p><div id="log" class="scroll"></div><p id="return"></p><p>Positions use the selected chart. The drawings retain native axes. B(x,y,z) = (x+3,z+5.02,.4−y). Return to A by (X−3,.4−Z,Y−5.02). A negative parameter marks a construction behind the entered origin. A plane outside its four edges supplies no finite arrival. Opaque Monitor is identified separately. Seat, Glass and presentation stock show geometric contact only. The TABLE outline is a reference, excluded from the box tests. Lines are clipped only by the drawing window.</p></details>
+<details><summary>UP FROM HERE · lift a comparison point while all eight plan depths hold</summary><div class="controls"><label>Reference<select id="landmark"></select></label><button id="lift">Lift copy +.10</button></div><p id="raised"></p><div class="scroll" id="depths"></div></details>
+<details><summary>All sixteen prepared addresses · same Seat, distinct depths</summary><div class="scroll" id="addresses"></div><p>These are own Eye readings. Only ONE has the two previously demonstrated locative reopenings. The other fourteen lack an ordinary receiver. Neither a displayed incidence nor the free viewpoint appoints an authored point.</p></details>
+<details><summary>What stays mine?</summary><p id="mine"></p><p>PRETEND sets a proposal. REGARDING compares it to the measured faces. PURCHASING still needs an authorized original and election. TRAVERSALING needs the accomplished course and receipt. This sheet provides the first two as local comparisons. It does not write to the Machine. Keep HERE runs in this tab only. Back restores it. Reset TWO restores the starting controls independently. Withdrawing a proposal never withdraws a real grant.</p></details>
+<footer>Documentary comparison for XXVI · Fixed Horse Stanchion · Computational Camera poses · Mounting, support, material and permission held</footer>
+<script>
+const data=/*start*/DATA/*end*/,G=data.doors,P=data.points,E=P.Eye,names='ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT'.split(' ')
+const $=x=>document.getElementById(x),add=(p,q)=>p.map((x,i)=>x+q[i]),sub=(p,q)=>p.map((x,i)=>x-q[i]),mul=(p,t)=>p.map(x=>x*t),at=(p,v,t)=>add(p,mul(v,t)),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),norm=v=>Math.hypot(...v),unit=v=>mul(v,1/norm(v)),cross=([a,b,c],[x,y,z])=>[b*z-c*y,c*x-a*z,a*y-b*x]
+const eps=1e-9,rad=Math.PI/180,fmt=(x,k=6)=>x==null?'—':(Math.abs(x)<.5*10**-k?0:x).toFixed(k).replace('-','−'),sg=(x,k=6)=>(x>.5*10**-k?'+':'')+fmt(x,k),vec=(a,k=4)=>a.map(x=>fmt(x,k)).join(', '),center=f=>mul(add(f[0],f[2]),.5)
+const az=v=>Math.atan2(v[0],v[2])/rad,el=v=>Math.atan2(v[1],Math.hypot(v[0],v[2]))/rad,direct=(a,b)=>[Math.sin(a*rad)*Math.cos(b*rad),Math.sin(b*rad),Math.cos(a*rad)*Math.cos(b*rad)]
+const sign=([x,y,z])=>$('chart').value=='A'?[x,y,z]:[x+3,z+5.02,.4-y],coord=p=>vec(sign(p),5)
+function plane(o,v,f){
+ const u=sub(f[1],f[0]),w=sub(f[3],f[0]),n=unit(cross(u,w)),s=dot(v,n),a=dot(sub(f[0],o),n)
+ if(Math.abs(s)<eps)return {state:Math.abs(a)<eps?'coplanar':'parallel',s}
+ const t=a/s,p=at(o,v,t),u0=dot(sub(p,f[0]),u)/dot(u,u),v0=dot(sub(p,f[0]),w)/dot(w,w),e=Math.min(u0,1-u0,v0,1-v0)
+ return {t,p,u:u0,v:v0,s,margin:Math.min(u0,1-u0)*norm(u),state:t< -eps?'behind':Math.abs(t)<eps?'origin':e< -eps?'outside':e<=eps?'edge':'interior'}
+}
+function slab(o,v,box,ids=[0,1,2]){
+ let l=-Infinity,h=Infinity
+ for(let k of ids){let a=box[0][k],b=box[1][k]
+ if(Math.abs(v[k])<eps){if(o[k]<a-eps||o[k]>b+eps)return null;continue}
+ let x=(a-o[k])/v[k],y=(b-o[k])/v[k]
+ l=Math.max(l,Math.min(x,y));h=Math.min(h,Math.max(x,y))}
+ return h<l-eps?null:[l,h]
+}
+const ink='#193c47',green='#047664',red='#bc4126',blue='#335da3',gold='#f1ac23',muted='#769097',cream='#fffef9'
+const txt=([x,y],s,c=ink,a='start',cl='pt')=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" class="'+cl+'" text-anchor="'+a+'">'+s+'</text>'
+const line=(a,b,c=ink,w=1,d='')=>'<path d="M'+a+' L'+b+'" stroke="'+c+'" stroke-width="'+w+'" fill="none" stroke-dasharray="'+d+'"/>'
+const dotAt=([x,y],c,r=4,b=cream)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="'+b+'" stroke-width="1.6"/>'
+const poly=(a,c,f='none',dash='')=>'<polygon points="'+a.join(' ')+'" stroke="'+c+'" fill="'+f+'" stroke-dasharray="'+dash+'"/>'
+const tab=(h,rows)=>'<table><thead><tr>'+h.map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(s=>'<td>'+s+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
+const keys=['door','face','op','chart','landmark'],tog=['forward','behind','shell','boundary','support','stock','whole'],vals=['ox','oy','oz','az','el','far']
+$('door').innerHTML=names.map((s,i)=>'<option value="'+i+'">'+s+'</option>').join('')
+$('landmark').innerHTML=Object.keys(P).map(k=>'<option>'+k+'</option>').join('')
+$('layers').innerHTML=tog.map((id,i)=>'<label><input type="checkbox" id="'+id+'" checked>'+['Forward ray','Behind','Shell','Finite face','Held FOUR','Stock','Fit both endpoints'][i]+'</label>').join('')
+const on=k=>$(k).checked
+let lifted=false,proposal=null,keep,initial,db='station26.regard.v2',last
+function read(){return {sel:keys.map(k=>$(k).value),vis:tog.map(on),lifted,proposal:proposal&&structuredClone(proposal),opened:$('freedom').open}}
+function restore(s){if(s.proposal){const {o,v,reach}=s.proposal;vals.forEach((k,m)=>$(k).value=[...o,az(v),el(v),reach][m])}keys.forEach((k,i)=>$(k).value=s.sel[i]);tog.forEach((k,i)=>$(k).checked=s.vis[i]);lifted=s.lifted;proposal=structuredClone(s.proposal);$('freedom').open=s.opened;draw()}
+function solve(){
+ const i=+$('door').value,j=$('face').selectedIndex,r=G[i],f=r.faces[j],mode=$('op').value,q=r.q
+ let o=E,v=r.d,tgt=null,reach=0
+ if(mode=='axis')v=data.axis
+ if(mode=='two')v=G[1].d
+ if(mode=='half')v=r.angular||r.d
+ if(mode=='shift'||mode=='aim'){o=data.M;if(mode=='aim')v=unit(sub(q,o))}
+ if(['mark','table','light','screen','held','upper','snail'].includes(mode)){
+ o=['table','mark'].includes(mode)?P.Camera:mode=='light'?P.Light:mode=='snail'?P['Snail trial']:E
+ tgt=mode=='mark'?q:mode=='upper'?P.EIGHTH:mode=='screen'?P.Screen:mode=='held'?P.P:mode=='snail'?data.snail.aim:center(f)
+ v=unit(sub(tgt,o));reach=norm(sub(tgt,o))}
+ if(mode=='virtual'&&proposal){o=proposal.o;v=proposal.v;reach=proposal.reach;tgt=at(o,v,reach)}
+ const b=plane(o,v,f),w=slab(o,v,data.bounds),s=w?.find(x=>x>eps),end=s==null?null:at(o,v,s)
+ const target=reach||((b.t>eps)?b.t:s||6)
+ const stock=Object.entries(data.stock).flatMap(([k,box])=>{
+ let r=slab(o,v,box);return r&&r[1]>=-eps&&r[0]<=target+eps?[{k,t:Math.max(0,r[0]),exit:r[1]}]:[]}).sort((a,b)=>a.t-b.t)
+ const windows=[...data.windows,data.ninth].map(h=>plane(o,v,h))
+ return {i,j,r,f,mode,o,v,b,s,end,stock,target,tgt,windows}
+}
+function render(g,side){
+ const {i,j,r,f,mode,o,v,b,s,end,stock,target,tgt,windows}=g
+ const horiz=Math.hypot(v[0],v[2]),axis=horiz<eps?[0,0,1]:unit([v[0],0,v[2]]),project=p=>side?[dot(sub(p,o),axis),p[1]]:[p[0],p[2]]
+ const bounds=data.bounds,box=(x,y,X,Y)=>[[x,y],[X,y],[X,Y],[x,Y]]
+ const cover=side?box(-4,0,6,8):box(.25,-6.75,8.75,1.75)
+ const pts=[...cover,project(o),project(P.P),...f.map(project)]
+ if(on('whole'))for(let p of [b.p,end,tgt])if(p)pts.push(project(p))
+ const [xx,yy]=[0,1].map(n=>pts.map(a=>a[n])),x0=Math.min(...xx),x1=Math.max(...xx),y0=Math.min(...yy),y1=Math.max(...yy),scale=Math.min(528/(x1-x0),318/(y1-y0))
+ const xy=([x,y])=>[310+scale*(x-(x1+x0)/2),198-scale*(y-(y1+y0)/2)],p=x=>xy(project(x)),name=side?'slice':'over'
+ let a='<defs><clipPath id="'+name+'"><rect x="6" y="9" width="608" height="365"/></clipPath></defs><g clip-path="url(#'+name+')">'
+ const step=10**Math.ceil(Math.log10(13/scale))
+ for(let k=Math.ceil((x0-1)/step)*step;k<=x1+1&&k+step>k;k+=step)a+=line(xy([k,y0]),xy([k,y1]),'#e4e9e4')
+ for(let k=Math.ceil((y0-1)/step)*step;k<=y1+1&&k+step>k;k+=step)a+=line(xy([x0,k]),xy([x1,k]),'#e4e9e4')
+ const outline=(z,c,w=1.5,d='')=>z.forEach((x,h)=>a+=line(x,z[(h+1)%z.length],c,w,d))
+ if(!side){
+  if(on('shell')){outline(box(.5,-6.5,8.5,1.5).map(xy),blue)
+  G.forEach((l,n)=>{let z=p(l.q);a+=line(p(E),z,'#bccac4',1,'2 4')+dotAt(z,blue,3)
+   if(scale>24)a+=txt(add(z,[Math.sign(l.q[0]-4.5)*13,5-Math.sign(l.q[2]+2.5)*13]),n+1,blue,'middle','tiny')})}
+  if(on('boundary'))G.forEach(l=>{a+=line(p(l.faces[0][0]),p(l.faces[0][1]),'#798b88',3)})
+ }else{
+  let h=slab(o,axis,bounds,[0,2])
+  if(h&&on('shell'))outline(box(h[0],0,h[1],8).map(xy),blue)
+  a+=line(xy([x0,0]),xy([x1,0]),muted,2)
+  a+=line(xy([0,y0]),xy([0,y1]),muted,1,'4 4')
+  a+=line(p(P.Post),p(P['Stanchion top']),muted,3)
+  a+=line(p(P.TABLE),p(P.Camera),blue,1.5,'3 4')
+ }
+ if(on('stock')){
+  for(const [k,z] of Object.entries(data.stock)){
+   let [l,h]=z,cut=slab(o,axis,z,[0,2]);if(side&&!cut)continue
+   let rect=side?box(cut[0],l[1],cut[1],h[1]):box(l[0],l[2],h[0],h[2])
+   a+=poly(rect.map(xy),k==='monitor'?red:'#9d9e93',k==='monitor'?'#fae1d9':'#e4e3da')
+  }
+  for(const f0 of data.windows)outline(f0.map(p),'#4e9189',1.5,'5 3')
+ }
+ if(on('boundary')){
+  outline(f.map(p),ink,3)
+  if(!side)a+=line(p(f[0]),p(f[1]),ink,6)
+  a+=dotAt(p(center(f)),cream,4,ink)
+ }
+ if(on('support')){outline(data.held.face.four.map(p),'#a6730d',2);a+=line(...data.held.line.map(p),'#a6730d',2)}
+ const O=p(o),dist=Math.max(s||0,b.t>0?b.t:0,target),stop=stock[0]?.t
+ if(on('behind'))a+=line(O,p(at(o,v,Math.min(-1.2,b.t??0))),red,2,'6 5')
+ if(on('forward')){
+  a+=line(O,p(at(o,v,dist)),green,2,'3 4')+line(O,p(at(o,v,stop??target)),green,3)
+  let dir=sub(p(at(o,v,1)),O)
+  if(norm(dir)>eps){let d=unit(dir),z=add(O,mul(d,Math.min(31,.7*target*norm(dir)))),t=[d[1],-d[0]]
+   a+=poly([z,add(at(z,d,-9),mul(t,4)),add(at(z,d,-9),mul(t,-4))],green,green)}
+ }
+ const marks=[]
+ function label(x,t,c,bias=1){let [u,w]=x
+ if(u<5||u>615||w<5||w>374)return
+ for(let v1 of [-12,21,-30,39,-48,57])for(let z of [bias,-bias]){
+  let l=u+(z==1?9:-10-t.length*8),m=w+v1
+  if(l<3||l+t.length*8>614||m<16||m>369||marks.some(([a,b,c])=>Math.abs(b-m)<16&&a<l+t.length*8+3&&l<c+3))continue
+  marks.push([l,m,l+t.length*8]);a+=txt([l,m],t,c);return}}
+ const pin=(x,k,c,h=4)=>{a+=dotAt(x,c,h);label(x,k,c===gold?'#925300':c)}
+ if(on('shell')&&end){const z=p(end);a+=poly([[0,-7],[7,0],[0,7],[-7,0]].map(u=>add(z,u)),blue,blue);label(z,'S',blue)}
+ if(on('boundary')&&b.p&&(b.t>=0||on('behind')))pin(p(b.p),'T',b.state=='interior'?green:red,5)
+ if(tgt&&on('forward'))pin(p(tgt),'Aim',green,4)
+ if(on('stock')&&stock.length){
+   let z=p(at(o,v,stock[0].t));a+=line(add(z,[-6,-6]),add(z,[6,6]),red,3)+line(add(z,[6,-6]),add(z,[-6,6]),red,3)
+   label(z,stock[0].k,red,-1)}
+ pin(O,'O',ink,5)
+ if(on('support'))pin(p(P.P),'P',gold,5)
+ if(lifted){
+ const base=P[$('landmark').value],copy=at(base,[0,1,0],.10)
+ a+=dotAt(p(base),'none',8,'#774088')
+ pin(p(copy),'↑ .10','#774088',3)
+ }
+ for(const [k,x] of side?[['Seat',P.Seat],['C',P.Camera],['Table',P.TABLE],['9',P.NINTH]]:[['H',E],['M',data.M],['C',P.Camera],['0',P.ZERO]]){let z=p(x);if(norm(sub(z,O))>5)pin(z,k,ink,3)}
+ a+='</g>'+line([17,393],[17+scale*step*2,393],ink,2)+txt([25+scale*step*2,398],fmt(step*2,step<1?2:0)+' units',ink,'start','tiny')+txt([607,398],side?'Signed range in plan × height':'Groundward plan · equal scale',muted,'end','tiny')
+ $(side?'section':'plan').innerHTML=a
+}
+function draw(){
+ const g=solve(),{i,j,r,f,mode,o,v,b,s,end,stock,target,tgt,windows}=g
+ last=g
+ const focus=$('landmark').value,h=P[focus],raised=at(h,[0,1,0],lifted?.1:0)
+ const contact=stock[0],seen=b.state=='interior',why=mode=='half'&&!r.angular?'Odd mark. Using the own corner bearing. ':mode=='virtual'?'Virtual O '+coord(o)+' · OUT '+sg(az(v),2)+'° · UP '+sg(el(v),2)+'° · reach '+fmt(target,4)+'. ':mode=='axis'?'Horizontal axis through M. ':mode=='two'?'Entered TWO kept. ':''
+ const active=names[i],phase=mode=='half'&&!r.angular?'Own corner':$('op').selectedOptions[0].text
+ const msg=mode=='half'&&i==3&&!j?'The midpoint reaches the opening. Halfway through your turn takes you beyond the left jamb. You may still PRETEND beyond it.':b.state=='behind'?'The plane lies behind the entered ray.':b.state=='outside'?'The plane crossing is outside the face.':seen?(b.t>target+eps?'The face lies beyond the aim.':'The ray intersects the finite face.'):'Plane result · '+b.state+'.'
+ const why2=i==1&&j==1?' Independent Light reaches the center from the wrong side.':i==1&&j==2?' The seated Eye meets opaque Monitor before the center.':''
+ const summary='Still seated at the Horse Stanchion. '+active+' · '+$('face').value+' · '+phase+' · '+$('chart').value+'. '+why+msg+why2+(contact?' First stock on this course is '+contact.k+' at '+fmt(contact.t,5)+'.':'')+(lifted?' '+focus+' copy lifted .10.':'')+' Your Cross stays held.'
+ if($('status').textContent!==summary)$('status').textContent=summary
+ $('heading').textContent='Door '+active+'   /   '+$('face').value+'   /   '+phase
+ $('stamp').textContent='OUT '+sg(az(v),3)+'°    ·    UP '+sg(el(v),3)+'°   /   '+$('chart').value
+ render(g,false);render(g,true)
+ const t=(x,k=6)=>sg(x,k),bar=(h,a,d,c='')=>'<div class="panel"><small>'+h+'</small><div class="value '+c+'">'+a+'</div><div class="meta">'+d+'</div></div>'
+ $('pnote').textContent='H → Q '+sg(az(r.d),3)+'°    ·    M → Q '+sg(az(sub(r.q,data.M)),3)+'°.   TABLE azimuth to Q '+sg(az(sub(r.q,P.Camera)),3)+'°, to Door center D '+sg(az(sub(center(r.faces[0]),P.Camera)),3)+'°.'
+ $('enote').textContent='O '+coord(o)+'   ·   Aim '+coord(at(o,v,target))+'. Landmarks project sideways. Shaded stock is cut at the entered heading.'
+ $('stats').innerHTML=bar('S / Forward shell',s==null?'No cut':t(s),s==null?'No forward boundary':coord(end),'b')+bar('T / Door plane',b.t==null?b.state:t(b.t),b.p?coord(b.p):'No unique point',seen?'g':'r')+bar('Finite face',b.state,b.p?'u '+fmt(b.u,5)+'   v '+fmt(b.v,5)+'<br>Jamb '+t(b.margin):'No finite arrival',seen?'g':'r')+bar('First stock to aim',contact?contact.k:'None found',contact?t(contact.t)+' · '+(contact.k=='monitor'?'opaque Monitor':'geometric contact'):'Only the listed stock was tested.',contact?'r':'g')
+ $('held').textContent='ONE · P1   /   Held P ('+coord(P.P)+')   ·   Line .625   /   '+(i?'No ordinary receiver here.':'Two locative records only.')+' Authored placement at FIVE remains open.'
+ const events=[{k:'S · EIGHT',t:s},{k:'T · '+$('face').value,t:b.t},...stock.map(x=>({k:x.k,t:x.t})),{k:'Aim',t:target}]
+ windows.forEach((z,m)=>{if(z.state=='interior'||z.state=='edge')events.push({k:['NINTH front opening','NINTH rear opening','Readable NINTH'][m],t:z.t})})
+ const list=events.filter(x=>x.t!=null).sort((a,b)=>a.t-b.t)
+ $('log').innerHTML=tab(['Event','Signed t','Point in '+$('chart').value,'Order'],list.map(x=>[x.k,sg(x.t,9),coord(at(o,v,x.t)),x.t< -eps?'behind':x.t>target+eps?'beyond aim':Math.abs(x.t)<eps?'at origin':'forward']))
+ const diff=sub(o,E),delta=$('chart').value=='A'?diff:[diff[0],diff[2],-diff[1]]
+ $('coords').textContent='Origin offset from Eye '+vec(delta,6)+'. Entered unit direction in A '+vec(v,8)+'. Direction dot face normal '+sg(b.s,7)+'. Selected face corners '+f.map(coord).join(' / ')+'.'
+ $('return').textContent='O = endpoint − t × entered direction. Maximum round-trip error for these events '+Math.max(...list.map(x=>norm(sub(at(at(o,v,x.t),v,-x.t),o)))).toExponential(2)+' EX-TENT. A long extension can be clipped when Fit is off.'
+ $('raised').textContent=focus+' · original '+coord(h)+' · comparison '+coord(raised)+' · '+(lifted?'A +.10 UP equals B (0, 0, −.10).':'Original point.')+' The measured scene stays fixed.'
+ $('lift').textContent=lifted?'Return copy':'Lift copy +.10'
+ $('depths').innerHTML=tab(['Reference','OUT before','OUT after','UP before','UP after'],G.map((r,i)=>[names[i],sg(dot(sub(h,E),r.d)),sg(dot(sub(raised,E),r.d)),sg(h[1]-E[1]),sg(raised[1]-E[1])]))
+ $('addresses').innerHTML=tab(['Target','Depth','Shell','Light side','First stock','Receiver'],G.flatMap((z,i)=>z.optics.map((x,j)=>[names[i]+' · '+(j+1),fmt(z.planes[j+1].own.t),sg(x.shell),sg(x.light),x.monitor?'Monitor '+fmt(x.monitor.distance):[4,5].includes(i)?'Seat back':'—',i?'Absent':'Locative'])))
+ $('mine').textContent='My local prepared P '+coord(P.P)+' on '+data.held.face.source+'. Original retained Line '+data.held.line.map(coord).join(' → ')+'. Datum '+coord(data.held.reference)+'. Held FOUR '+data.held.face.four.map(coord).join(' / ')+'. The signed original-to-Door transform is still absent.'
+ if(mode!='virtual'||!proposal||document.activeElement.id==='back'||document.activeElement===document.body){vals.forEach((k,m)=>$(k).value=[...o,az(v),el(v),target][m])}
+ $('azv').value=sg(az(v),2)+'°';$('elv').value=sg(el(v),2)+'°'
+ $('withdraw').disabled=!proposal
+ try{sessionStorage.setItem(db,JSON.stringify({active:read(),keep,focus:document.activeElement.id}))}catch{}
+}
+function update(k){
+ if(vals.includes(k)){
+ let a=vals.map(x=>+$(x).value);if(!a.every(x=>Number.isFinite(x)&&Math.abs(x)<1e9)||a[5]<=0||!$(k).value)return
+ if(!proposal||$('op').value!='virtual')proposal={o:[...last.o],v:[...last.v],reach:last.target}
+ if(['ox','oy','oz'].includes(k))proposal.o[vals.indexOf(k)]=+$(k).value
+ if(k=='el'||k=='az')proposal.v=direct(a[3],a[4])
+ if(k=='far')proposal.reach=a[5]
+ $('op').value='virtual'
+ }else if(k=='op'){
+ if($('op').value=='virtual'){proposal={o:[...last.o],v:[...last.v],reach:last.target};$('freedom').open=true}
+ else proposal=null
+ }
+ draw()
+}
+for(const k of [...keys,...vals,...tog])$(k).addEventListener(vals.includes(k)?'input':'change',()=>update(k))
+for(let [k,n] of [['prior',7],['next',1]])$(k).onclick=()=>{$('door').value=(+$('door').value+n)%8;draw()}
+$('keep').onclick=()=>{keep=read();draw();$('status').textContent='View kept. '+$('status').textContent}
+$('reset').onclick=()=>restore(initial)
+$('back').onclick=()=>{restore(keep);$('back').focus({preventScroll:true})}
+$('withdraw').onclick=()=>{proposal=null;$('op').value='own';$('op').focus();draw()}
+$('lift').onclick=()=>{lifted=!lifted;draw()}
+$('raise').onclick=()=>{$('oy').value=+($('oy').value)+.1;update('oy')}
+$('door').value='1';$('landmark').value='P';initial=read();keep=initial
+let saved
+try{saved=JSON.parse(sessionStorage.getItem(db))}catch{}
+if(saved){keep=saved.keep;const focus=saved.focus;restore(saved.active);$(focus)?.focus({preventScroll:true})}else draw()
+</script></html>
