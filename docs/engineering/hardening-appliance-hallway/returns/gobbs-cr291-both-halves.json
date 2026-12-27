@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "cc3973efece8ce90bb214486a25a8dd682fa3473",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr291-both-halves.json"
+  },
+  "candidate": "8bcf1b3e474f8ead2acf349864f8c96710e7d55b",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "Both authenticated arcs retain the authorized original and the held Door Cross. Cards TWO and FIVE give the two ends of the still-missing signed forward placement and inverse. The two Door ONE locative receipts and fourteen refusals retain their own eligibility."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The Gallery compares the linear and angular HALFs, both centered contraries and the two native Camera targets. The opaque Monitor, wrong-side Light and shell retain independent addresses. A and B preserve the same native Crossing and Return."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "19 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The full native run recorded 926 tests, 1 failure, 1 skipped. The single failure is the inherited signed SOUNDING expectation in assets/js/app.js.",
+      "evidence": {
+        "commit": "8d953b1825a3fca22d57f5490f79775c8764f863",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr291-both-halves/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact pointer, touch and keyboard replays exercised both HALFs, chart A and B, all eight Doors, both Pocketings and the two earlier locative reopenings. The reverse pointer pass retained chart B. Both FOUR Camera aims, all four reciprocal detached Crossing corner poses, both Harbor directions and four Head/Tail viewport returns passed. Native receiving remained held.",
+      "evidence": {
+        "commit": "8d953b1825a3fca22d57f5490f79775c8764f863",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr291-both-halves/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr291-both-halves",
+      "served": "8bcf1b3e474f8ead2acf349864f8c96710e7d55b",
+      "check": "test/browser/gobbs_canonical_approach.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
