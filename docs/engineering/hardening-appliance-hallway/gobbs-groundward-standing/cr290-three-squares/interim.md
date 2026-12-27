@@ -42,6 +42,8 @@ The 138-dependency preflight, local Invariants, warnings-as-errors compilation a
 
 Connected Chromium on the exact ordinary build walked the five Stations in both charts. With a different active Bar, it exercised the four gap rows, signed push and zero, 5° tip, hidden rise, finite refusals, each Understage lock, occlusion, permission loss, renewed observation, a fresh trial reference and the five Fold looks at a separately selected Station. Return restored the original trial state with the same Cross credentials, both HALFs and FOUR. Both directed Harbor courses preserved the exact prior FOUR and refused withdrawal, with receiving TURN ZERO. Only the suppliers used seeded acquisition. The standard Phoenix listener answered HTTP 200 on port 4001.
 
-The full exact native suite is in progress. The entering full suite recorded one inherited signed SOUNDING adverse concerning `assets/js/app.js` and one skip.
+The full exact native suite reported **911 tests, 1 failure, 1 skipped**. The sole failure is the inherited signed SOUNDING browser-consumer check. Restore returned `assets/js/app.js` in the signed unavailable-resource list, as on the entering executable. That resource remains HELD. The full suite used a 240-second per-test timeout and four concurrent cases.
 
 [Connected Chromium witness](../../../../../test/browser/cr288_cob_recognition.mjs) · [Groundward comparison tests](../../../../../test/js/at-rest-groundward-ledge.mjs) · [Native structural and receipt checks](../../../../../test/public_situation_machine_turn_zero/architecture/at_rest_cob_recognition_test.exs).
+
+The mandatory hosted Invariants readback passed for the first CR-290 seal. [Hosted run](https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/52032391667)
