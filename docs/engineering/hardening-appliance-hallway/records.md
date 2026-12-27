@@ -1694,3 +1694,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Bill Green XXVI · Standing-Down at Station 25 · CR-292
 
 [Standing-Down Handoff FOR the Human-appointed successor](bill-xxii-janusite-atlas/standing-down-xxvi-cr292.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-standing-down-cr292/return.json) · [Bill Stationing #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36). Last substantive Bill seal `47cb6bc9f71958cf3a74d53446607053535f8833`; verified entering ordinary executable `66aadc96ff5cf6f46475046392de5051759df48a`. Exact open bindings, separate older scopes, custody and the Human’s successor appointment are accounted for.
+
+## Bill Green XXVI · successor Receiving at Station 25 · CR-292
+
+[A-first Receiving Return](bill-xxii-janusite-atlas/cr292-successor-receiving-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-successor-receiving/return.json) · [Bill Station #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36). ONE Engineering Flag OVER ACROSS. Inherited A-first seal `47cb6bc9`, entering ordinary `66aadc96`, changed bindings executable `2ac4ea9c`. Gobbs’s bindings branch ends at the outgoing Standing-Down seal. CR-292 continues at AT REST YELLOW, TURN ZERO.
