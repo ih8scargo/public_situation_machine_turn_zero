@@ -1660,3 +1660,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-292 Stationing 28 and the ordinary THROUGH-ALONG · Worked Return](gobbs-groundward-standing/cr292-stationing/interim.md) · Full native 0–32, separate reciprocal readings and exact ordinary Return with the fixed Station 24 interference.
 
 [Gobbs CR-292 · Constitutional bindings · Receiving](gobbs-groundward-standing/cr292-bindings/receiving.md) · Corrected Human hand-delivery and inherited Stationing 28 seal.
+
+[Gobbs CR-292 · XT ZERO and ONE maximum · Addendum Receiving](gobbs-groundward-standing/cr292-bindings/addendum-receiving.md) · Signed basis and three distinct ACTUAL elevation offices.
+
+[Gobbs CR-292 · Constitutional bindings · Worked Return](gobbs-groundward-standing/cr292-bindings/interim.md) · Ordinary known native source geometry and the finite receiving gates at documentary Stationing 28.
