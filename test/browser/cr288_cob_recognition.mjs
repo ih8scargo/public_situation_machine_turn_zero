@@ -116,7 +116,7 @@ async function checkOwn(profile) {
   const {page} = human
   const controls = page.locator("#at-rest-native-iii")
   const action = name => controls.locator(`[data-native-iii="${name}"]:visible:enabled`)
-  const readPurchaseCards = async (held, wrongMate) => {
+  const readPurchaseCards = async (held, expected) => {
     const course = page.locator("[data-ninth-course]")
     const control = name => course.locator(`#ninth-course-${name}`)
     const before = await human.snapshot()
@@ -140,9 +140,16 @@ async function checkOwn(profile) {
         assert.equal(current.face.four.length, 4)
         assert.ok(current.residual <= 1e-9)
         assert.ok(Math.hypot(...current.inverse.map((value,index) => value - current.reference[index])) <= 1e-9)
-        if (wrongMate) {
+        if (expected === "separate") {
           assert.ok(Math.abs(current.trial.wrong_mate_residual - 0.037831865) < 1e-9)
           assert.ok(Math.abs(current.line_comparison.preview - current.line_comparison.held - 0.03) < 1e-9)
+        }
+        if (expected === "bisector") {
+          assert.ok(Math.abs(current.line_comparison.bisector - 22.5) < 1e-9)
+          assert.ok(Math.abs(current.line_comparison.held - current.line_comparison.preview + 0.034347826) < 1e-9)
+        }
+        if (expected === "past") {
+          assert.ok(Math.abs(current.line_comparison.held - current.line_comparison.preview - 0.01) < 1e-9)
         }
         if (prior) assert.equal(read.native_return_to, prior.card)
         prior = {chart:read.chart,card:read.card}
@@ -419,14 +426,25 @@ async function checkOwn(profile) {
     await human.press(action("bar-preview"))
     await page.locator('#at-rest-bar-points[data-regard-address="0.25,-0.125"][data-cross-address="0.125,-0.1"][data-cross-chart="B"]').waitFor()
     await crossReading.getByText(/Elected in Chart B.*Chart A comparison/).waitFor()
-    const trialA = await human.snapshot()
+    const firstTrial = await human.snapshot()
     if (motorCards) {
-      await readPurchaseCards(trialA.native.bar_cross, true)
+      await readPurchaseCards(firstTrial.native.bar_cross, "separate")
       assert.ok((await human.native("at-rest-native-iii", {
-        action:"bar-find-cross", ticket:trialA.native.bar.ticket
+        action:"bar-find-cross", ticket:firstTrial.native.bar.ticket
       })).refusal)
-      assert.deepEqual((await human.snapshot()).native.bar_cross, trialA.native.bar_cross)
+      assert.deepEqual((await human.snapshot()).native.bar_cross, firstTrial.native.bar_cross)
+      for (const [across, expected] of [[-0.25 * 7 / 23, "bisector"], [-0.15, "past"], [-0.125, null]]) {
+        const ticket = (await human.snapshot()).native.bar.ticket
+        await page.locator("#at-rest-bar-v").fill(String(across))
+        await human.press(action("bar-preview"))
+        await page.waitForFunction(previous => {
+          const node = document.querySelector("#at-rest-hook")
+          return window.liveSocket.owner(node).getHook(node).appliance.context.native_iii.bar?.ticket !== previous
+        }, ticket)
+        if (expected) await readPurchaseCards(firstTrial.native.bar_cross, expected)
+      }
     }
+    const trialA = await human.snapshot()
     if (fiveStations) {
       const ledge = page.locator("#at-rest-groundward-ledge")
       const button = name => ledge.locator(`[data-ledge-action="${name}"]`)
@@ -580,7 +598,7 @@ async function checkOwn(profile) {
     await page.locator("#at-rest-bar-chart").selectOption("B")
     await human.press(action("bar-chart"))
     await crossReading.getByText(/Elected in Chart A.*Chart B comparison/).waitFor()
-    if (motorCards) await readPurchaseCards((await human.snapshot()).native.bar_cross, false)
+    if (motorCards) await readPurchaseCards((await human.snapshot()).native.bar_cross)
     assert.deepEqual((await human.snapshot()).markers, [true, true])
     await page.locator("#at-rest-wobbling-reststanding").getByText(/no qualified RE-STANDING/).waitFor()
     // Keep this Cross through reload to witness exactly what reopens.
@@ -724,6 +742,10 @@ async function checkHailing(pair) {
     const crossed = await pupil.native("at-rest-native-iii", {action:"bar-cross",ticket})
     const held = crossed.context?.native_iii?.bar_cross
     assert.ok(held, crossed.refusal)
+    const confirmation = await pupil.native("at-rest-native-iii", {
+      action:"confirm", token:crossed.context.native_iii.token, face:"A"
+    })
+    assert.match(confirmation.refusal ?? "",/confirmed Seat.*for Regarding/)
     await pupil.open()
     for (const chart of [side, other]) {
       const current = await stage(chart)

@@ -565,11 +565,15 @@ export class EncompassingCards {
     const section = this.item("held-door")
     section.hidden = !held
     const current = held?.state === "held"
-    this.item("held-door-status").textContent = current ?
-      "Your gold Cross is still held on its original Door ONE Line." :
-      held?.first_missing ?? ""
     const trial = held?.trial
     const lines = held?.line_comparison
+    const across = lines && lines.held - lines.preview
+    const correction = !lines ? "" : across === 0 ?
+      " The compared edge has zero Across correction." :
+      ` Move ${Math.abs(across).toFixed(3)} EX-TENT toward ${across < 0 ? "negative" : "positive"} Across at this edge.`
+    this.item("held-door-status").textContent = current ?
+      "Your gold Cross is still held on its original Door ONE Line." + correction :
+      held?.first_missing ?? ""
     const rows = current ? [
       `${held.source} · ${held.door} · ${held.pocket} · Seat occasion ${held.occasion}.`,
       `Elected in ${held.original_chart} at ${point(held.address)} · View ${held.chart} · point ${point(held.point)} · datum ${held.datum}.`,
@@ -578,8 +582,10 @@ export class EncompassingCards {
       `FIRST TOUCH · ${held.halves.map(half => `${half.id} ${half.extent}`).join(" / ")}.`,
       `Offset from CENTER ${point(held.offset)} ${held.units} · subtract it to recover ${point(held.inverse)} · residual ${held.residual.toExponential(3)} ${held.units} · tolerance ${held.tolerance.toExponential(0)}.`,
       trial && `Separate Bar ${point(trial.point)} · ${trial.phase} at ${point(trial.address)} · offset from the Cross ${point(trial.offset_from_held)} ${held.units}.`,
+      trial && `From the trial toward the Cross ${point(trial.toward_held)} ${held.units} in the signed axes of View ${held.chart}.`,
       trial && !trial.same_position && `Substituting the Bar returns ${extent(trial.wrong_mate_residual)} ${held.units} from the held point. The Cross stays held.`,
       lines && `At ${extent(lines.edge)} Along, the original Line is at ${extent(lines.held)} Across and the trial is at ${extent(lines.preview)} Across, in ${held.units}.`,
+      lines && `Bisector ${lines.bisector.toFixed(6)}° · departure from 22.5° ${lines.bisector_from_two.toFixed(6)}° · signed edge correction toward the held Line ${extent(across)} ${held.units} Across.`,
       held.first_missing
     ] : []
     this.item("held-door-values").replaceChildren(...rows.filter(Boolean).map(value => {

@@ -177,6 +177,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGoldRing do
       datum: bar.datum.reference,
       phase: bar.phase,
       offset_from_held: sub(point, held),
+      toward_held: sub(held, point),
       native_return: returned,
       wrong_mate_residual: difference,
       same_position: difference <= @return_tolerance

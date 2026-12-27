@@ -199,10 +199,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
 
   def operate(owner, cards, local, %{"action" => "bar-cross", "ticket" => ticket}, selected) do
     with nil <- local.lock,
-         %{phase: :locked, ticket: ^ticket, address: address} = bar <-
+         %{phase: :locked, ticket: ^ticket} = bar <-
            AtRestCobRecognition.bar(cards, owner, selected, local[:bar]),
-         {:ok, prepared} <-
-           operate(owner, cards, local, %{"action" => "pocket", "address" => address}, selected),
+         prepared = %{local | prospect: local.bar.prospect},
          {:ok, locked} <- operate(owner, cards, prepared, %{"action" => "lock"}, selected) do
       reference =
         bar
@@ -218,7 +217,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
           native_basis: prepared.prospect["reference"]["pocketBasis"]
         })
 
-      {:ok, put_in(locked, [:lock, :bar_appointment], reference)}
+      lock =
+        locked.lock
+        |> Map.put(:bar_appointment, reference)
+        |> Map.put(:regarding_only, InauguralComingAboard.phase(cards) == "confirmed")
+
+      {:ok, %{locked | lock: lock}}
     else
       {:error, reason} -> {:error, reason}
       _ -> {:error, "Recover the exact own Bar LOCK and a free native Projectioning Cross."}
@@ -445,6 +449,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
 
   def operate(_owner, _cards, local, %{"action" => "unlock"}, _selected),
     do: {:ok, %{local | lock: nil}}
+
+  def operate(
+        _owner,
+        _cards,
+        %{lock: %{regarding_only: true}},
+        %{"action" => "confirm"},
+        _selected
+      ),
+      do: {:error, "This confirmed Seat's local Cross is for Regarding."}
 
   def operate(
         owner,
