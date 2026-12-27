@@ -47,6 +47,7 @@ export class SeventhPivot {
       `FIFTH ${relations.fifth.available} EX-TENT and the original mark retain their existing authority. The same-occurrence Door receiver and recipient rolling stay held.`
     ].join("\n"))
     this.selectFocus = null
+    const opener = element.querySelector(":scope > summary")
 
     appliance.listen(element, "toggle", () => { if (element.open) this.render() })
     appliance.listen(this.chart, "change", () => this.render())
@@ -59,6 +60,7 @@ export class SeventhPivot {
     })
     appliance.listen(this.field("decimal"), "input", () => this.readDecimal())
     appliance.listen(element, "click", event => {
+      if (opener.contains(event.target) && !element.open) this.selectFocus = opener
       const control = event.target.closest("[data-sp-action]")
       const action = control?.dataset.spAction
       if (action === "six") {
@@ -70,6 +72,7 @@ export class SeventhPivot {
       }
       if (action === "cancel") return this.cancel()
       if (action === "advance" || action === "reverse") {
+        this.selectFocus ??= control
         const increment = action === "advance" ? 1 : -1
         const limit = this.reference.comparison_angles.length - 1
         this.step = Math.max(0, Math.min(this.step + increment, limit))

@@ -27,16 +27,16 @@ export class RuggingSteering {
     appliance.listen(this.field(ground, "chart"), "change", () => this.render())
     appliance.listen(this.wheelChart, "change", () => this.render())
     for (const name of ["quarter", "counter"]) {
-      appliance.listen(this.field(ground, name), "change", () => this.regardPose("seated"))
+      appliance.listen(this.field(ground, name), "change", event => this.regardPose("seated", event.currentTarget))
     }
     for (const region of [ground, wheel]) {
       appliance.listen(region, "toggle", () => this.render())
       appliance.listen(region, "click", event => {
         const control = event.target.closest("button")
         const {rsPose, rsSteer, rsAction} = control?.dataset ?? {}
-        if (rsPose) this.regardPose(rsPose)
+        if (rsPose) this.regardPose(rsPose, control)
         if (rsSteer) this.step(rsSteer === "next" ? 1 : -1, control)
-        if (rsAction) this.operate(rsAction, region)
+        if (rsAction) this.operate(rsAction, region, control)
       })
     }
     this.render()
@@ -95,8 +95,8 @@ export class RuggingSteering {
     writeStatus(this.field(region, region === this.ground ? "ground-status" : "wheel-status"), message)
   }
 
-  regardPose(pose) {
-    if (this.appliance.roomingRegard || !this.begin(this.ground)) return
+  regardPose(pose, focus) {
+    if (this.appliance.roomingRegard || !this.begin(this.ground, focus)) return
     const {ground, seat, table_up: table, eye} = this.reference.body
     const [x, y, z] = this.reference.wheel.projected.map((value, i) => value - eye[i])
     const quarter = Number(this.field(this.ground, "quarter").value)
@@ -132,7 +132,7 @@ export class RuggingSteering {
     this.steer(targets[(index + offset + targets.length) % targets.length].id, focus)
   }
 
-  operate(action, region) {
+  operate(action, region, focus) {
     if (this.appliance.roomingRegard) return
     const entering = this.entering.get(region)
     if (action === "return" && this.match(entering, region)) {
@@ -148,11 +148,11 @@ export class RuggingSteering {
     } else if (action === "resume" && this.match(this.away, region)) {
       this.apply(this.away.view)
     } else if (action === "keep" || action === "recall") {
-      this.bookmark(action, region)
+      this.bookmark(action, region, focus)
     }
   }
 
-  bookmark(action, region) {
+  bookmark(action, region, focus) {
     const binding = this.binding()
     if (!binding) return
     const payload = action === "keep" ? {view: this.snapshot()} : {bookmark: sessionStorage.getItem(key)}
@@ -168,7 +168,7 @@ export class RuggingSteering {
         sessionStorage.setItem(key, reply.bookmark)
         this.note(region, "This owner’s target and camera are saved for Return in this tab.")
       } else if (reply.view) {
-        this.begin(region)
+        this.begin(region, focus)
         this.apply(reply.view)
         this.note(region, "The saved target and camera are recovered.")
       }

@@ -227,6 +227,16 @@ try {
     await status.filter({hasText: /Returned to the entering Regard/}).waitFor()
     assert.equal(await lock.evaluate(node => node === document.activeElement), true)
     console.log("Wheel focus and fixed EIGHTH precision, panel and Escape focus passed")
+    const root = page.locator("#diorama-dimensional")
+    await root.locator('[data-layer="cage"]').click()
+    const groundward = root.locator("[data-cage-groundward]")
+    await groundward.click()
+    const underside = root.locator("[data-cage-detail]")
+    await underside.locator("blockquote").filter({hasText: /THE COB STANDS UP OVER ACROSS/}).waitFor()
+    assert.match(await underside.textContent(), /signed attachment to this selected underside face remains held/)
+    await root.locator("[data-cage-return]").click()
+    assert.equal(await groundward.evaluate(node => node === document.activeElement), true)
+    console.log("Filed underside reading and signed attachment hold passed")
   }
   await person.context.close()
 
@@ -246,12 +256,15 @@ try {
     assert.equal(await otherWheel.locator('[data-rs-steer="next"]').evaluate(node => node === document.activeElement), true)
   if (process.env.PSM_CR292_SEVENTH) {
     const pivot = other.page.locator("#at-rest-seventh-pivot")
-    await other.press(pivot.locator(":scope > summary"))
+    const underEntry = pivot.locator(":scope > summary")
+    await other.press(underEntry)
     const before = await other.state()
     await other.press(pivot.locator('[data-sp-action="advance"]'))
     await pivot.locator("[data-sp-status]").filter({hasText: /SEVENTH 45°/}).waitFor()
     await other.press(pivot.locator('[data-sp-action="cancel"]'))
     assert.deepEqual(await other.state(), before)
+    if (process.env.PSM_CR292_STATIONING)
+      assert.equal(await underEntry.evaluate(node => node === document.activeElement), true)
     console.log("Touch pivot and cancel passed")
   }
   await other.context.close()
