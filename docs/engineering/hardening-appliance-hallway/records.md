@@ -1839,6 +1839,8 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-292 ONE original Purchase through FIVE, Detent and Road · EARLINE FROM HERE · Head A · Station 27.** [Receiving Return](earline-head-cr292-one-original-replay-receiving.md) · [Interim Return](earline-head-cr292-one-original-replay-interim.md) · [Worked Return](earline-head-cr292-one-original-replay-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-one-original-replay/return.json).
 
+- **CR-292 Human-appointed recovery · EARLINE FROM HERE · Head A · Station 27.** [Receiving Return](earline-head-cr292-recovery-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-recovery-receiving/return.json).
+
 - **CR-292 ONE Original Purchase · Station 29 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving](earline-tail-cr292-original-e-reciprocal-receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-original-e-reciprocal/entry.json).
 
 - **CR-292 ONE Original Purchase Worked Return · Station 29 · EARLINE FROM HERE, FROM HERE · Tail B.** [Worked Return](earline-tail-cr292-original-e-reciprocal-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-original-e-reciprocal/return.json).
