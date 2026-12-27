@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img"><title>What counted as a visit?</title><desc>One TERM can take several TURNS. These are public lesson fixtures. Keep the recorded decision, including a decline or a return.</desc>
+<rect x="0" y="0" width="1440" height="960" rx="10" fill="#f6f5ef"/>
+<rect x="40" y="30" width="54" height="49" rx="10" fill="#112f3b"/>
+<text x="67" y="64" font-family="DejaVu Sans, sans-serif" fill="#ffffff" font-weight="700" font-size="24" text-anchor="middle">04</text>
+<text x="114" y="68" font-family="DejaVu Sans, sans-serif" fill="#112f3b" font-weight="700" font-size="39" text-anchor="start">What counted as a visit?</text>
+<text x="42" y="113" font-family="DejaVu Sans, sans-serif" fill="#46616b" font-weight="400" font-size="20" text-anchor="start">One TERM can take several TURNS. These are public lesson fixtures. Keep the recorded decision, including a decline or a return.</text>
+<text x="1170" y="48" font-family="DejaVu Sans, sans-serif" fill="#46616b" font-weight="700" font-size="16" text-anchor="start">CR–292   /   STATION 26</text>
+<text x="1170" y="74" font-family="DejaVu Sans, sans-serif" fill="#007469" font-weight="700" font-size="16" text-anchor="start">PROJECTIONING-ER MOBS</text>
+<rect x="40" y="142" width="1360" height="447" rx="10" fill="#ffffff"/>
+<text x="67" y="181" font-family="DejaVu Sans, sans-serif" fill="#007469" font-weight="700" font-size="16" text-anchor="start">01    /    AUTHOR’S TWO TERMS   ·   ORDER C A B</text>
+<text x="66" y="227" font-family="DejaVu Sans, sans-serif" fill="#112f3b" font-weight="700" font-size="23" text-anchor="start">1     [14–25]     A precedes B</text>
+<text x="543" y="227" font-family="DejaVu Sans, sans-serif" fill="#112f3b" font-weight="700" font-size="23" text-anchor="start">2     [28–38]     C follows B</text>
+<circle cx="1071" cy="219" r="7" stroke="#007469" fill="#007469" stroke-width="3"/>
+<text x="1089" y="225" font-family="DejaVu Sans, sans-serif" fill="#46616b" font-weight="400" font-size="17" text-anchor="start">visit</text>
+<circle cx="1193" cy="219" r="7" stroke="#46616b" fill="#ffffff" stroke-width="3"/>
+<text x="1210" y="225" font-family="DejaVu Sans, sans-serif" fill="#46616b" font-weight="400" font-size="17" text-anchor="start">decision only</text>
+<text x="68" y="295" font-family="DejaVu Sans, sans-serif" fill="#2755a1" font-weight="700" font-size="16" text-anchor="start">DIRECT</text>
+<circle cx="248" cy="289" r="9" stroke="#007469" fill="#007469" stroke-width="3"/>
+<text x="248" y="321" font-family="DejaVu Sans, sans-serif" fill="#007469" font-weight="700" font-size="17" text-anchor="middle">start 1</text>
+<polyline points="266.0000,289.0000 366.0000,289.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="355.0000,294.0000 366.0000,289.0000 355.0000,284.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="382" cy="289" r="9" stroke="#007469" fill="#007469" stroke-width="3"/>
+<text x="382" y="321" font-family="DejaVu Sans, sans-serif" fill="#007469" font-weight="700" font-size="17" text-anchor="middle">continue 2</text>
+<text x="68" y="376" font-family="DejaVu Sans, sans-serif" fill="#2755a1" font-weight="700" font-size="16" text-anchor="start">DECLINE</text>
+<circle cx="248" cy="370" r="9" stroke="#007469" fill="#007469" stroke-width="3"/>
+<text x="248" y="402" font-family="DejaVu Sans, sans-serif" fill="#007469" font-weight="700" font-size="17" text-anchor="middle">start 1</text>
+<polyline points="266.0000,370.0000 366.0000,370.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="355.0000,375.0000 366.0000,370.0000 355.0000,365.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="382" cy="370" r="9" stroke="#46616b" fill="#ffffff" stroke-width="3"/>
+<text x="382" y="402" font-family="DejaVu Sans, sans-serif" fill="#46616b" font-weight="700" font-size="17" text-anchor="middle">help</text>
+<polyline points="400.0000,370.0000 500.0000,370.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="489.0000,375.0000 500.0000,370.0000 489.0000,365.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="516" cy="370" r="9" stroke="#ad5906" fill="#ffffff" stroke-width="3"/>
+<text x="516" y="402" font-family="DejaVu Sans, sans-serif" fill="#ad5906" font-weight="700" font-size="17" text-anchor="middle">decline</text>
+<polyline points="534.0000,370.0000 634.0000,370.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="623.0000,375.0000 634.0000,370.0000 623.0000,365.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="650" cy="370" r="9" stroke="#007469" fill="#007469" stroke-width="3"/>
+<text x="650" y="402" font-family="DejaVu Sans, sans-serif" fill="#007469" font-weight="700" font-size="17" text-anchor="middle">continue 2</text>
+<text x="68" y="457" font-family="DejaVu Sans, sans-serif" fill="#2755a1" font-weight="700" font-size="16" text-anchor="start">RETURN</text>
+<circle cx="248" cy="451" r="9" stroke="#007469" fill="#007469" stroke-width="3"/>
+<text x="248" y="483" font-family="DejaVu Sans, sans-serif" fill="#007469" font-weight="700" font-size="17" text-anchor="middle">start 1</text>
+<polyline points="266.0000,451.0000 366.0000,451.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="355.0000,456.0000 366.0000,451.0000 355.0000,446.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="382" cy="451" r="9" stroke="#46616b" fill="#ffffff" stroke-width="3"/>
+<text x="382" y="483" font-family="DejaVu Sans, sans-serif" fill="#46616b" font-weight="700" font-size="17" text-anchor="middle">help</text>
+<polyline points="400.0000,451.0000 500.0000,451.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="489.0000,456.0000 500.0000,451.0000 489.0000,446.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="516" cy="451" r="9" stroke="#007469" fill="#007469" stroke-width="3"/>
+<text x="516" y="483" font-family="DejaVu Sans, sans-serif" fill="#007469" font-weight="700" font-size="17" text-anchor="middle">enter ↗</text>
+<polyline points="534.0000,451.0000 634.0000,451.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="623.0000,456.0000 634.0000,451.0000 623.0000,446.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="650" cy="451" r="9" stroke="#007469" fill="#007469" stroke-width="3"/>
+<text x="650" y="483" font-family="DejaVu Sans, sans-serif" fill="#007469" font-weight="700" font-size="17" text-anchor="middle">resume 1</text>
+<polyline points="668.0000,451.0000 768.0000,451.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="757.0000,456.0000 768.0000,451.0000 757.0000,446.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="784" cy="451" r="9" stroke="#007469" fill="#007469" stroke-width="3"/>
+<text x="784" y="483" font-family="DejaVu Sans, sans-serif" fill="#007469" font-weight="700" font-size="17" text-anchor="middle">continue 2</text>
+<text x="68" y="538" font-family="DejaVu Sans, sans-serif" fill="#2755a1" font-weight="700" font-size="16" text-anchor="start">REVISIT</text>
+<circle cx="248" cy="532" r="9" stroke="#007469" fill="#007469" stroke-width="3"/>
+<text x="248" y="564" font-family="DejaVu Sans, sans-serif" fill="#007469" font-weight="700" font-size="17" text-anchor="middle">start 1</text>
+<polyline points="266.0000,532.0000 366.0000,532.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="355.0000,537.0000 366.0000,532.0000 355.0000,527.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="382" cy="532" r="9" stroke="#46616b" fill="#ffffff" stroke-width="3"/>
+<text x="382" y="564" font-family="DejaVu Sans, sans-serif" fill="#46616b" font-weight="700" font-size="17" text-anchor="middle">help</text>
+<polyline points="400.0000,532.0000 500.0000,532.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="489.0000,537.0000 500.0000,532.0000 489.0000,527.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="516" cy="532" r="9" stroke="#ad5906" fill="#ffffff" stroke-width="3"/>
+<text x="516" y="564" font-family="DejaVu Sans, sans-serif" fill="#ad5906" font-weight="700" font-size="17" text-anchor="middle">cancel</text>
+<polyline points="534.0000,532.0000 634.0000,532.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="623.0000,537.0000 634.0000,532.0000 623.0000,527.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="650" cy="532" r="9" stroke="#46616b" fill="#ffffff" stroke-width="3"/>
+<text x="650" y="564" font-family="DejaVu Sans, sans-serif" fill="#46616b" font-weight="700" font-size="17" text-anchor="middle">help</text>
+<polyline points="668.0000,532.0000 768.0000,532.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="757.0000,537.0000 768.0000,532.0000 757.0000,527.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="784" cy="532" r="9" stroke="#ad5906" fill="#ffffff" stroke-width="3"/>
+<text x="784" y="564" font-family="DejaVu Sans, sans-serif" fill="#ad5906" font-weight="700" font-size="17" text-anchor="middle">decline</text>
+<polyline points="802.0000,532.0000 902.0000,532.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="891.0000,537.0000 902.0000,532.0000 891.0000,527.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="918" cy="532" r="9" stroke="#46616b" fill="#ffffff" stroke-width="3"/>
+<text x="918" y="564" font-family="DejaVu Sans, sans-serif" fill="#46616b" font-weight="700" font-size="17" text-anchor="middle">help</text>
+<polyline points="936.0000,532.0000 1036.0000,532.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="1025.0000,537.0000 1036.0000,532.0000 1025.0000,527.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="1052" cy="532" r="9" stroke="#007469" fill="#007469" stroke-width="3"/>
+<text x="1052" y="564" font-family="DejaVu Sans, sans-serif" fill="#007469" font-weight="700" font-size="17" text-anchor="middle">enter ↗</text>
+<polyline points="1070.0000,532.0000 1170.0000,532.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="1159.0000,537.0000 1170.0000,532.0000 1159.0000,527.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="1186" cy="532" r="9" stroke="#007469" fill="#007469" stroke-width="3"/>
+<text x="1186" y="564" font-family="DejaVu Sans, sans-serif" fill="#007469" font-weight="700" font-size="17" text-anchor="middle">resume 1</text>
+<polyline points="1204.0000,532.0000 1304.0000,532.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="1293.0000,537.0000 1304.0000,532.0000 1293.0000,527.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="1320" cy="532" r="9" stroke="#007469" fill="#007469" stroke-width="3"/>
+<text x="1320" y="564" font-family="DejaVu Sans, sans-serif" fill="#007469" font-weight="700" font-size="17" text-anchor="middle">continue 2</text>
+<rect x="40" y="608" width="699" height="245" rx="10" fill="#ffffff"/>
+<text x="66" y="645" font-family="DejaVu Sans, sans-serif" fill="#007469" font-weight="700" font-size="16" text-anchor="start">02    /    THE CONDITION AND ITS RESULT</text>
+<text x="66" y="693" font-family="DejaVu Sans, sans-serif" fill="#112f3b" font-weight="400" font-size="19" text-anchor="start">Help opens a choice. Enter visits the comparison.</text>
+<text x="66" y="732" font-family="DejaVu Sans, sans-serif" fill="#112f3b" font-weight="400" font-size="19" text-anchor="start">Resume returns to the exact mark at 14.</text>
+<text x="66" y="771" font-family="DejaVu Sans, sans-serif" fill="#46616b" font-weight="400" font-size="19" text-anchor="start">A separate seated test returns only after passage.</text>
+<text x="66" y="810" font-family="DejaVu Sans, sans-serif" fill="#46616b" font-weight="400" font-size="19" text-anchor="start">Touch, reverse, stale and empty stay unevaluated.</text>
+<rect x="757" y="608" width="643" height="245" rx="10" fill="#ffffff"/>
+<text x="782" y="645" font-family="DejaVu Sans, sans-serif" fill="#2755a1" font-weight="700" font-size="16" text-anchor="start">03    /    ROAD TO FINITE GAUGE    ·    /02</text>
+<polyline points="810.0000,731.0000 1346.0000,731.0000" fill="none" fill-opacity="1" stroke="#b03731" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="810" cy="731" r="7" stroke="#2755a1" fill="#ffffff" stroke-width="3"/>
+<circle cx="1346" cy="731" r="7" stroke="#007469" fill="#ffffff" stroke-width="3"/>
+<text x="792" y="700" font-family="DejaVu Sans, sans-serif" fill="#2755a1" font-weight="700" font-size="17" text-anchor="start">Road</text>
+<text x="1366" y="700" font-family="DejaVu Sans, sans-serif" fill="#007469" font-weight="700" font-size="17" text-anchor="end">Gauge</text>
+<text x="1083" y="707" font-family="DejaVu Sans, sans-serif" fill="#b03731" font-weight="700" font-size="24" text-anchor="middle">+0.756992307</text>
+<text x="1083" y="779" font-family="DejaVu Sans, sans-serif" fill="#112f3b" font-weight="600" font-size="19" text-anchor="middle">Nearest filed gap   /   zero finite contacts</text>
+<text x="1083" y="819" font-family="DejaVu Sans, sans-serif" fill="#46616b" font-weight="400" font-size="18" text-anchor="middle">A tick moves the reading. Arrival remains held.</text>
+<polyline points="42.0000,875.0000 1398.0000,875.0000" fill="none" fill-opacity="1" stroke="#d7dfdc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="45" y="919" font-family="DejaVu Sans, sans-serif" fill="#ad5906" font-weight="700" font-size="16" text-anchor="start">AT REST YELLOW    /    TURN ZERO</text>
+<text x="1394" y="919" font-family="DejaVu Sans, sans-serif" fill="#46616b" font-weight="400" font-size="17" text-anchor="end">Synthetic traces only    /    4 courses    /    20 decisions    /    no visitor history or owner grants</text>
+</svg>
