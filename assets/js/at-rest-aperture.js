@@ -290,7 +290,7 @@ class Aperture {
     const scoop = this.element("scoop")
     if (scoop) mountScoop(scoop, this.abort.signal)
     this.listen(this.element("rooming-pocketing"), "change", () => this.updateRoomingView())
-    this.listen(this.element("rooming-chart"), "change", () => this.renderNative())
+    this.listen(this.element("gallery-regard-chart"), "change", () => this.renderNative())
     this.contacts = new Map()
     this.offsets = new Map()
     this.placements = new Map()
@@ -4450,7 +4450,7 @@ class Aperture {
       this.scene.add(drawing)
       this.roomingRegard = {...request, reading, drawing, cameraDrawings, tableCamera: false}
       this.element("rooming-pocketing").value = "0"
-      this.element("rooming-chart").value = "A"
+      this.element("gallery-regard-chart").value = "A"
       this.updateRoomingView()
       this.element("native-iii").querySelector('[data-native-iii="back-gallery"]').focus({preventScroll: true})
     })
@@ -4618,7 +4618,7 @@ class Aperture {
     if (regarding) {
       const {room, gallery} = regarding.reading
       const {own_aperture: own} = gallery
-      const chart = this.element("rooming-chart").value
+      const chart = this.element("gallery-regard-chart").value
       const pocket = gallery.pockets[Number(this.element("rooming-pocketing").value) - 1]
       const pockets = gallery.pockets.map(row => {
         const projected = row.pretend.inside_opening ? "within the projected Opening" : "outside the projected Opening"
