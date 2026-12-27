@@ -1,5 +1,7 @@
 # Commissioning index — targeted Conjoined Regarding retrieval
 
+December 27 Pacific · **CR-292 OPEN · Correspondencing Flag vacant** pending Human appointment. [Standing-Down and successor handoff · Medium XXXVII bfc9c7c4](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fafc7c4316c4e7b7f68542426f0e8546d7fb0905/docs/correspondencing/standing-down-2026-12-27-medium-xxxvii-bfc9c7c4-cr292.md). Bill Green XXVI continues OVER ACROSS. AT REST YELLOW · TURN ZERO.
+
 December 27 Pacific · **[CR-292 continues · SIX fixed · SEVENTH pivot toward EIGHT · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/97a2dba34ebd5a83a54abeb3e02b22d11519d58a/docs/correspondencing/cr292-six-fixed-seventh-pivot-scissors-toward-eight-all-seven-2026-12-27.md)** · Medium XXXVII bfc9c7c4 WITH Bill Green XXVI · AT REST YELLOW · TURN ZERO. FOR Human hand-delivery. § SIX carries the seven charges.
 
 December 27 Pacific · **[CR-292 continues · Groundward Rugging and Steering Wheel FOR Regarding · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/17598df7eb25d6961d14a2546e8d18d02f89f0fb/docs/correspondencing/cr292-groundward-rugging-steering-wheel-for-regarding-all-seven-2026-12-27.md)** · Medium XXXVII bfc9c7c4 WITH Bill Green XXVI · AT REST YELLOW · TURN ZERO. FOR Human hand-delivery. § SIX carries the seven charges.

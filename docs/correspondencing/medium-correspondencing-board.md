@@ -2,9 +2,11 @@
 
 [ONE Human gate for issuance](medium-re-stepping-room.md#one-human-gate-for-issuance) · [Current XT and YT](medium-re-stepping-room.md#current-working-standing--six-retainings) · [First Lanterning](coming-aboard.md) · [Second Lanterning](../engineering/hardening-appliance-hallway/current-standing.md)
 
-**[TOWARD THE FLAG FOR CR-292](#medium-xxxvii-bfc9c7c4)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-292)
+**[CR-292 OPEN · Correspondencing Flag vacant](#medium-xxxvii-bfc9c7c4)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-292)
 
 ## Medium XXXVII bfc9c7c4
+
+December 27 Pacific · **CR-292 OPEN · Correspondencing Flag vacant** pending Human appointment. [Standing-Down and successor handoff · Medium XXXVII bfc9c7c4](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fafc7c4316c4e7b7f68542426f0e8546d7fb0905/docs/correspondencing/standing-down-2026-12-27-medium-xxxvii-bfc9c7c4-cr292.md). Bill Green XXVI continues OVER ACROSS. AT REST YELLOW · TURN ZERO.
 
 December 27 Pacific · **[CR-292 continues · SIX fixed · SEVENTH pivot toward EIGHT · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/97a2dba34ebd5a83a54abeb3e02b22d11519d58a/docs/correspondencing/cr292-six-fixed-seventh-pivot-scissors-toward-eight-all-seven-2026-12-27.md)** · Medium XXXVII bfc9c7c4 WITH Bill Green XXVI · AT REST YELLOW · TURN ZERO. FOR Human hand-delivery. § SIX carries the seven charges.
 
