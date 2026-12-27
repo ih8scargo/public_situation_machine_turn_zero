@@ -1684,3 +1684,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Bill XXVI · Station 25 Receiving](bill-xxii-janusite-atlas/cr292-stationing-receiving-xxvi.md) carries the Human’s Standing FROM HERE TOWARD 24, appointed 25–31 Offices, independent native source phases and the single Return TOWARD 32.
 
 [Bill XXVI · A-first Return TOWARD 32](bill-xxii-janusite-atlas/cr292-stationing-return-xxvi.md) · [ONE native/documentary register](../../architecture/inspectioning/machine-atlas/cr290/stationing-localities.json) · [Signed Plating](../../architecture/inspectioning/machine-atlas/cr290/plates/stationing-localities.svg) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-stationing-localities/return.json). All 33 native positions, both address inverses, the distinct 0 and 32 phases, and the seven Offices are indexed. The existing 24 interference remains FOR Particularizing. Qualified 27→28 support and material receipt remain HELD.
+
+## CR-292 · Bind known geometry at Station 25
+
+[Bill XXVI · Receiving of the corrected PRINT](bill-xxii-janusite-atlas/cr292-bind-known-geometry-receiving-xxvi.md) carries the ONE maximum, signed FOUR/FIVE and SIXTH–SEVENTH, receiving FIVE, Road–Gauge and E/Detent through the existing Hallway. Actual receiving and material consequence retain their independent gates.
