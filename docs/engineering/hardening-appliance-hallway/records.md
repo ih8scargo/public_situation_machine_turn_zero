@@ -1626,3 +1626,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - December 26 Pacific · Bill Green XXV · CR-292 ONE Line through the Snail House · [B-first Reciprocal Return](bill-xxii-janusite-atlas/cr292-xxv-reciprocal-return.md).
 - December 27 Pacific · Bill Green XXV · CR-292 SIX fixed, SEVENTH pivot and EIGHT receiving · [B-first Receiving Return](bill-xxii-janusite-atlas/cr292-xxv-reciprocal-return.md#six-fixed-seventh-pivot-and-eight-receiving--receiving-return).
 - December 27 Pacific · Bill Green XXV · CR-292 SIX fixed, SEVENTH pivot and EIGHT receiving · [B-first Worked Return to XXVI](bill-xxii-janusite-atlas/cr292-xxv-reciprocal-return.md#six-fixed-seventh-pivot-and-eight-receiving--worked-return).
+- December 27 Pacific · Bill Green XXV · CR-292 documentary Station 31 · [B-first Receiving Return](bill-xxii-janusite-atlas/cr292-xxv-reciprocal-return.md#documentary-station-31--receiving-return).
