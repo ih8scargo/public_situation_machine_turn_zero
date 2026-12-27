@@ -1749,4 +1749,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-290 Camera THREE UP, Door TWO and Station 26 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr290-camera-receiving.md).
 
-- **CR-290 Camera THREE UP continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr290-camera-three-up-receiving.md).
+- **CR-290 Camera THREE UP continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr290-camera-three-up-receiving.md) · [Interim Return](earline-head-cr290-camera-three-up-interim.md).
