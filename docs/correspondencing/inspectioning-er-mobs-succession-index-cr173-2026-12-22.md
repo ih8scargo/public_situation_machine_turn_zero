@@ -6,7 +6,7 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
-[CR-292 · Station 30 Independent Three Joints Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b8c3fb16d9496f6fe0548a7e86174cf3bebf271f/docs/correspondencing/inspectioning-er-mobs-cr292-three-joints-receiving.md) · Immediate continuing charge received. Entering seal serves `425c4705`. Preserve ordinary `ordered_vertices` and the prepared same-seat Door-mate hold at their own scopes.
+[CR-292 · Station 30 Independent Three Joints Receiving and source readback](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e0409e2f82e364954cb17576fcef48de371549f1/docs/correspondencing/inspectioning-er-mobs-cr292-three-joints-receiving.md) · `425c4705` remains the entering seal. The three producer boundaries and first missing operands are indexed. The executable preflight and fresh replay are pending.
 
 [CR-292 · Station 30 Independent ONE Original Purchase · Worked Return on 2ac4ea9c](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/83d55a1bd59ac91e338a345f19bb7891ac96d847/docs/correspondencing/inspectioning-er-mobs-cr292-original-purchase-worked-return.md) · Both Station Returns and both original supplier orders recovered. Prefiled locative E persisted. Road tick and directed arrival retain separate scopes. [Verified Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4e52adb73568659d37afe848857da13209986e73/docs/architecture/constitutional-invariants/rounds/independent-cr292-original-purchase/return.json).
 
