@@ -1,0 +1,233 @@
+{
+  "entry": {
+    "commit": "1335f919f61669984990dc6f099717568e1ffc83",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr292-eye-bar/entry.json"
+  },
+  "candidate": "b53f38bd937da3f433e811baf4a5f8b212f809ae",
+  "executable": {
+    "commit": "b53f38bd937da3f433e811baf4a5f8b212f809ae",
+    "profile": "gobbs-cr292-eye-bar"
+  },
+  "register": {
+    "commit": "b53f38bd937da3f433e811baf4a5f8b212f809ae",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-conjoint.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr292-eye-bar/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-eye-bar.json",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_five_seven.ex",
+    "lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex",
+    "test/public_situation_machine_turn_zero/architecture/embodied_regarding_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-011": {
+      "standing": "integrated",
+      "account": "Signed reliable seated Eye and source bar direction now reach the existing ordinary reader."
+    },
+    "CI-013": {
+      "standing": "held",
+      "account": "Independent axis, finite support and permissible travel remain separately qualified."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Historical bodily pivot retains its signed moved Eye, distinct from the seated datum."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "TABLE Camera remains a distinct fixed source in the bodily comparison."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "Main Projectioning Light retains its separate origin and direction."
+    },
+    "CI-038": {
+      "standing": "integrated",
+      "account": "Ordinary readout differentiates the Eye, source bar, Light and Camera."
+    },
+    "CI-105": {
+      "standing": "integrated",
+      "account": "Both charts read the signed result at the existing ordinary control and recover Exact Return."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted verification is separate from the locally verified Invariants records and associated source readback."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Station 30's fresh independent browser replay belongs to the entering 425c4705 cut."
+    },
+    "local": {
+      "result": "failed",
+      "account": "Warnings-as-errors compilation, asset builds, changed-file formatting, eight focused native tests and all 355 JavaScript tests passed. The changed full native run returned 950 tests, five failures and one skip. Four cases exceeded the 60-second timeout (ordinary NINTH, the retained Doorway presentation, compact reservation, and Opening Slice appointments). Each passed in a targeted retry with a longer limit. The remaining failure was inherited: the signed SOUNDING Return lists `assets/js/app.js` in `unavailableSensoryResources`, reproduced on both cuts. The skip is `places little naming stitches on their originating shelves and the FOR across the seam`. Repository-wide format check still reports the ordinary and encompassing HEEx templates. The entering full native run at `425c4705` returned 949 tests, one failure and one skip. Preflight closed 137 dependencies, and the local Invariants check passed.",
+      "evidence": {
+        "commit": "3a5c89969b2baf78f327db0e3dc3dd192ba9c112",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/eye-bar-return.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Chromium read the exact candidate SHA on `/machine/at-rest`. The pointer profile read A then B and the touch profile read B then A. Each saw the source Eye, direction, the held status and separate pose, Light and Camera. The signed read did not change either running view or material state. Exact Return restored the entering view for both. The targeted `cr288_cob_recognition.mjs` Hailing replay cleared the received material while Card TWO stayed open in both supplier orders (483 ms and 533 ms through the harness). The local reading, selected Card, view and TURN ZERO survived, the document stayed open, and fresh FIVE refused.",
+      "evidence": {
+        "commit": "3a5c89969b2baf78f327db0e3dc3dd192ba9c112",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/eye-bar-return.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact entry and inherited Register readback and local Invariants gate passed. Source and assurance archives are carried through the candidate range.",
+      "evidence": {
+        "commit": "3a5c89969b2baf78f327db0e3dc3dd192ba9c112",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/eye-bar-return.md"
+      }
+    }
+  },
+  "holds": [
+    "Independent EYE BAR motion requires an elected axis, allowable travel and finite support. Preserve the historical corporeal pivot and independent camera and light.",
+    "Carry the exact original, Card TWO withdrawal, both FIVE refusals, E Detent, Stage/Road and signed Gauge witnesses at their own scope.",
+    "Actual mount, physical support, acquisition, consequential RE-STEP/TURN, LOCK, signed SOUNDING and release retain their holds."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr292-eye-bar.json"
+}

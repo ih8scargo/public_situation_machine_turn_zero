@@ -1,0 +1,67 @@
+{
+  "entry": {
+    "commit": "1335f919f61669984990dc6f099717568e1ffc83",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-eye-bar.json"
+  },
+  "candidate": "b53f38bd937da3f433e811baf4a5f8b212f809ae",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "The existing Conjoint control now shows the signed reliable seated Eye, source forward direction and separate posed Eye."
+    },
+    {
+      "id": "AC-28",
+      "disposition": "unresolved",
+      "account": "Source bar, Light and Camera are visibly differentiated. Same-occurrence independent election, supported travel and a finite receiver are held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "failed",
+      "account": "Warnings-as-errors compilation, asset builds, changed-file formatting, eight focused native tests and all 355 JavaScript tests passed. The changed full native run returned 950 tests, five failures and one skip. Four cases exceeded the 60-second timeout (ordinary NINTH, the retained Doorway presentation, compact reservation, and Opening Slice appointments). Each passed in a targeted retry with a longer limit. The remaining failure was inherited: the signed SOUNDING Return lists `assets/js/app.js` in `unavailableSensoryResources`, reproduced on both cuts. The skip is `places little naming stitches on their originating shelves and the FOR across the seam`. Repository-wide format check still reports the ordinary and encompassing HEEx templates. The entering full native run at `425c4705` returned 949 tests, one failure and one skip. Preflight closed 137 dependencies, and the local Invariants check passed.",
+      "evidence": {
+        "commit": "3a5c89969b2baf78f327db0e3dc3dd192ba9c112",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/eye-bar-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Two synthetic owner-local profiles saw the signed Eye readout and exact Return. Used the approach and chart controls from the filed seated-yaw browser course in a targeted probe.",
+      "evidence": {
+        "commit": "3a5c89969b2baf78f327db0e3dc3dd192ba9c112",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/eye-bar-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr292-eye-bar",
+      "served": "b53f38bd937da3f433e811baf4a5f8b212f809ae",
+      "check": "test/browser/gobbs_seated_yaw.mjs",
+      "covers": [
+        "AC-23",
+        "AC-28"
+      ],
+      "encompassing": false
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "The existing Hailing withdrawal course passed both supplier orders with Card TWO open. Own view and TURN ZERO stood, and a fresh FIVE refused.",
+      "evidence": {
+        "commit": "3a5c89969b2baf78f327db0e3dc3dd192ba9c112",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/eye-bar-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr292-eye-bar",
+      "served": "b53f38bd937da3f433e811baf4a5f8b212f809ae",
+      "check": "test/browser/cr288_cob_recognition.mjs",
+      "covers": [
+        "AC-23",
+        "AC-28"
+      ],
+      "encompassing": false
+    }
+  ]
+}
