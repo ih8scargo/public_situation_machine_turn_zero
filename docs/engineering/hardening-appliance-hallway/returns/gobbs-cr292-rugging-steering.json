@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "2880d13c42a91fa05a4cd31585537c662140f031",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-rugging-steering.json"
+  },
+  "candidate": "9910ffced5644fe7c517187286181fb9440d2f43",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "Both authenticated arcs retain the authorized original and the held Door Cross. Cards TWO and FIVE give the two ends of the still-missing signed forward placement and inverse. The two Door ONE locative receipts and fourteen refusals retain their own eligibility."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The Gallery gives both CAP encounters, the distinct bodily coordinates and both .39 to .38 inverses. Groundward gives the known Circle and reciprocal Wall comparison. NINTH gives the measured Wheel bearing trial and exact Return. The mounted receiver and the independent TABLE Camera, Monitor and receipts retain their recorded scope."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "42 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The full native suite was outside this scoped replay. A separate archival check reproduced the inherited signed SOUNDING mismatch involving assets/js/app.js.",
+      "evidence": {
+        "commit": "4a4da87a927230e33ae5e43a18813d040b4abc0c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-rugging-steering/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Groundward, the NINTH Wheel and the exact owner-bound Regard returned at TURN ZERO. Reload passed and a different owner and a changed receiver were refused. The Gallery crossed all eight Bearings with pointer, touch and keyboard. Both authenticated Arcs replayed the selected Letter at 2, 4 and 8 divisions in both charts and recovered the authorized original and held receiver. Crossing, Card, Gauge and inherited refusal witnesses passed.",
+      "evidence": {
+        "commit": "4a4da87a927230e33ae5e43a18813d040b4abc0c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-rugging-steering/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr292-rugging-steering",
+      "served": "9910ffced5644fe7c517187286181fb9440d2f43",
+      "check": "test/browser/cr292_rugging_steering.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
