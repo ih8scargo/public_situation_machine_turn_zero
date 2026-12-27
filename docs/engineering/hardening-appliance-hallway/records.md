@@ -1672,3 +1672,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-292 · ONE Original Purchase · Station 28 Worked Return](gobbs-groundward-standing/cr292-bindings/original-purchase-return.md) · Open Card TWO withdrawal in both owner directions, fixed XT ZERO through CENTER, ordinary authored E through its locative Detent, and the first held same-occurrence joints.
 
 [Gobbs CR-292 · Station 28 · Three joints Receiving](gobbs-groundward-standing/cr292-bindings/three-joints-receiving.md) · Continuing custody from 425c4705 through d69f1a72.
+
+[Gobbs CR-292 · Station 28 · RE-STANDING Receiving](gobbs-groundward-standing/cr292-bindings/re-standing-receiving.md) · Continuing sole integrated custody, last witnessed served build and first Card Motor result boundary.
