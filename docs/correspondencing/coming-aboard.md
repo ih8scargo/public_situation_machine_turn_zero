@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 26 Pacific · [CR-291 · Eight-Bearing Inspectioning and the freedom of Particularizing · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3f787282380da9d38a09ba38113219477c500901/docs/correspondencing/cr291-recommissioning-eight-bearing-inspectioning-and-the-freedom-of-particularizing-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Continuing PRINT FOR Human hand-delivery. XXV now addressed directly B-first under CR-291.
+
 December 26 Pacific · [CR-291 · EMERGENCY ADDENDUM · PARTICULARIZING THROUGH FOUR AND FIVE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a19e739d086110b00d6a011a9ce55ffc82f05c82/docs/correspondencing/cr291-emergency-addendum-particularizing-through-four-and-five-2026-12-26.md) · AT REST YELLOW · TURN ZERO. FOR Human hand-delivery to the six CR-291 Standings. XXV alongside through his CR-290 recheck.
 
 December 26 Pacific · [CR-291 · PARTICULARIZING THROUGH THE COMMON EIGHT FROM THIS ONE HERE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a7d0fe3121bf7c96a3ab37a4b7d7bad35c70dd12/docs/correspondencing/cr291-conjoint-particularizing-through-the-common-eight-from-this-one-here-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Medium 6950e233 with Bill Green XXVI · ONE conjoint PRINT FOR Human hand-delivery to SIX. Bill Green XXV continues B-first under CR-290.
