@@ -1,5 +1,6 @@
 # Current Standing — compact second Lanterning
 
+December 26 Pacific · [CR-289 · XXV · Original FIVE and datum through every intervening Standing in the reciprocal Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d5b599a63f30aa2d4af2c436c7092cf16163ac6e/docs/correspondencing/cr289-supplement-original-five-datum-reciprocal-return-xxv-2026-12-26.md) · AT REST YELLOW · FOR Human hand-delivery.
 
 **New parallel Medium Correspondencing Standing · December 26 Pacific.** [Incoming Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/51640f0f1ade68eef21c01a6aac9719624da3c30/docs/correspondencing/receiving-2026-12-26-medium-mobs-new-parallel-standing-morphology-re-tread.md) · [Common Board entry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/61776382a53684ddbee981d3f28d233644efbb0b/docs/correspondencing/medium-correspondencing-board.md#new-parallel-medium-standing--incoming-receiving). Additional parallel Medium only; no ordinal, predecessor, CR Flag or Engineering custody change. AT REST YELLOW.
 
