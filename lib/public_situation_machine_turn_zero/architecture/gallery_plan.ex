@@ -4,7 +4,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryPlan do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
     Computatorium,
-    ProjectioningManifold
+    ProjectioningManifold,
+    SeatBackCap
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
@@ -148,6 +149,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryPlan do
       charts: charts,
       target: target,
       target_distance: norm(vector),
+      cap: SeatBackCap.read(origin, target),
       obstruction: ProjectioningManifold.monitor_between(origin, target)
     })
   end
@@ -161,6 +163,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryPlan do
       direction: direction,
       origin: origin,
       incidence: incidence,
+      cap:
+        if(incidence && incidence.parameter > @tolerance,
+          do: SeatBackCap.read(origin, incidence.point)
+        ),
       jamb_margin: jamb_margin(incidence, norm(sub(b, a))),
       charts:
         Map.new(["A", "B"], fn chart ->

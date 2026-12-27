@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
     GalleryPlan,
     InauguralComingAboard,
     ProjectioningManifold,
+    SeatBackCap,
     ResponsiveApproach
   }
 
@@ -157,6 +158,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
               ),
             pretend: gallery_pocket(door, pocket, center, stock, face_read, face_return),
             optics: optics,
+            eye_cap: SeatBackCap.read(eye, center),
+            camera_cap: SeatBackCap.read(table_camera["A"].aimed.render.origin, center),
+            light_cap:
+              SeatBackCap.read(optics["A"]["projection"]["origin"], optics["A"]["target"]),
             eye_monitor:
               ProjectioningManifold.monitor_between(
                 optics["A"]["eye"]["origin"],
@@ -178,6 +183,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
       %{
         door: id,
         own_aperture: own_aperture,
+        opening_cap: SeatBackCap.read(eye, own_aperture.charts["A"].hit),
         door_source: door["source"],
         regarding: %{
           carrier: "Human PIVOTING of Regarding",

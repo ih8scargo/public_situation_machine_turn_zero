@@ -289,6 +289,33 @@ try {
         await $("rooming-ray").selectOption("own")
         assert.deepEqual(await read(), galleryStanding)
       }
+      if (layout === "pointer" && [5, 6].includes(ordinal)) {
+        await $("gallery-regard-chart").selectOption("B")
+        await $("rooming-pocketing").selectOption("2")
+        await $("native-status").getByText(/line meets the Seat-back bounds first/).waitFor()
+        if (await $("rooming-plan").getAttribute("open") === null) {
+          await $("rooming-plan").locator(":scope > summary").press("Enter")
+        }
+        const readout = $("rooming-plan-reading")
+        assert.match(await readout.textContent(), /Z− is the registered rear face/)
+        assert.match(await readout.textContent(), /From the selected endpoint back · Z−/)
+        await $("rooming-virtual").locator(":scope > summary").press("Enter")
+        for (const height of ["0.1", "0.13"]) {
+          await $("rooming-offset-y").fill(height)
+          await $("rooming-virtual-preview").press("Enter")
+          await $("native-status").getByText(/PRETEND viewpoint in chart B/).waitFor()
+          await page.waitForFunction(({height, crossing}) => {
+            const el = document.querySelector("#at-rest-hook")
+            const {roomingRegard} = window.liveSocket.owner(el).getHook(el).appliance
+            return roomingRegard.virtual?.offset[1] === height &&
+              Boolean(roomingRegard.virtual.cap) === crossing
+          }, {height: Number(height), crossing: height === "0.1"})
+        }
+        await $("rooming-virtual-return").press("Enter")
+        await $("rooming-pocketing").selectOption("0")
+        await $("gallery-regard-chart").selectOption("A")
+        assert.deepEqual(await read(), galleryStanding)
+      }
       assert.deepEqual(compared.pockets.map(row => row.ordinal), [1, 2])
       assert.equal(compared.pretend.opening.source, `responsive-registration.json#/doors/${ordinal - 1}/points`)
       assert.ok(Math.abs(compared.pretend.offset[2] - 1.728035085) < 1e-9)

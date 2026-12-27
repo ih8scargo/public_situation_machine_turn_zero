@@ -486,7 +486,13 @@ async function checkOwn(profile) {
       await click("Start at Station 24")
       for (let n = 24; n <= 28; n++) {
         await status.getByText(new RegExp(`Station ${n}\\. Your point is still held.*Chart ${chart}`)).waitFor()
-        if (n === 26) await status.getByText(/\+0.0500 EX-TENT UP. Greatest departure/).waitFor()
+        if (n === 26) {
+          await status.getByText(/[+]0.0500 EX-TENT UP. Greatest departure/).waitFor()
+          const comparison = await page.locator("#at-rest-wobbling-values").textContent()
+          assert.match(comparison, /Station 26 · coil sample 42\/144 · 0.06250 EX-TENT relative UP · I8/)
+          assert.match(comparison, /8 subdivisions · inscription-letter-8 · bracket 0.290→0.295/)
+          assert.match(comparison, /N18 · common leading CENTER error/)
+        }
         if (n < 28) await click("Next Station")
       }
       await status.getByText(/mounted receiver/).waitFor()

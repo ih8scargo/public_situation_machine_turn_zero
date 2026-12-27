@@ -59,6 +59,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.InscriptionResolution do
     end)
   end
 
+  @doc "Resolve a selected transported occurrence against the same ordered source as the whole cage."
+  def transported_cage(%{"id" => id, "samples" => samples}, basis) do
+    original = Enum.find(letters(), &(&1["id"] == id))
+    cage(original, samples, basis)
+  end
+
   defp cage(letter, samples, basis) do
     half = OneCubicalDoorway.unit_half_extent()
     original = letter["samples"]

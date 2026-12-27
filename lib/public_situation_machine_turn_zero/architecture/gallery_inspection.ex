@@ -4,7 +4,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryInspection do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
     GalleryPlan,
-    ProjectioningManifold
+    ProjectioningManifold,
+    SeatBackCap
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
@@ -101,6 +102,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryInspection do
         reading: reading,
         first_limit: first,
         obstruction: obstruction,
+        cap: SeatBackCap.read(origin, limit),
         render: %{origin: origin, aim: add(origin, direction), endpoint: limit},
         charts:
           Map.new(reading.charts, fn {chart, ray} ->

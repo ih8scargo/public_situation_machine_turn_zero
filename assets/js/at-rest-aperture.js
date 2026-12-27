@@ -313,6 +313,21 @@ function openingRayAccount(row, trial, chart) {
   return `${openingRayLabels[trial]} · ${openingRayResult(read)} · chart ${chart} from ${formatValue(signed.origin)} along ${formatValue(signed.direction)} · A azimuth ${formatValue(read.azimuth)}°. ${target}${crossing}`
 }
 
+function seatBackAccount(cap, chart, origin) {
+  if (!cap) return `${origin} · Seat-back bounds clear on the selected finite segment.`
+  const signed = cap.charts[chart]
+  const cut = row => `${row.faces.map(face => `${face.label} (side ${face.side.toFixed(9)})`).join(" & ")} ` +
+    `at ${row.distance.toFixed(9)} EX-TENT · point ${formatValue(row.point)} · A inverse ${formatValue(row.native_inverse)}.`
+  return [
+    `${origin} · Seat-back ${cap.state.replaceAll("_", " ")} · length in bounds ${cap.length.toFixed(9)} EX-TENT.`,
+    ...signed.forward.map(cut),
+    cap.clips_at_target ? "The selected endpoint clips the interval." : "",
+    ...signed.reverse.map(row => "From the selected endpoint back · " + cut(row)),
+    "Z− is the registered rear face. Its declared outward normal is −Z in A; the ordered face winding gives +Z.",
+    "These are stock encounters. Optical behavior, fitted support and directed receiving remain held."
+  ].filter(Boolean).join(" ")
+}
+
 const galleryLimits = {
   opaque_monitor: "The opaque Monitor stops the reliable ray before its comparison endpoint.",
   parallel: "The ray is parallel to the selected face.",
@@ -4503,9 +4518,10 @@ class Aperture {
       })
       const comparison = new THREE.Group()
       const virtualDrawing = new THREE.Group()
-      drawing.add(comparison, virtualDrawing)
+      const capDrawing = new THREE.Group()
+      drawing.add(comparison, virtualDrawing, capDrawing)
       this.scene.add(drawing)
-      this.roomingRegard = {...request, reading, drawing, cameraDrawings, comparison, virtualDrawing, tableCamera: false}
+      this.roomingRegard = {...request, reading, drawing, cameraDrawings, comparison, virtualDrawing, capDrawing, tableCamera: false}
       this.element("rooming-virtual").open = false
       this.element("rooming-yaw").value = reading.gallery.selected_plan.entered_azimuth
       this.element("rooming-pitch").value = "0"
@@ -4536,8 +4552,28 @@ class Aperture {
     } else {
       this.viewFrom(eye, pocket?.center ?? toward)
     }
+    this.drawRoomingCap(regard.tableCamera
+      ? (pocket ? pocket.camera_cap : gallery.selected_plan.opening.camera_door.cap)
+      : (pocket ? pocket.eye_cap : gallery.opening_cap))
     this.invalidate()
     this.renderNative()
+  }
+
+  drawRoomingCap(cap) {
+    const group = this.roomingRegard.capDrawing
+    for (const part of [...group.children]) {
+      part.removeFromParent()
+      discard(part)
+    }
+    if (!cap) return
+
+    const contacts = cap.charts.A.forward
+    if (contacts.length === 2) {
+      group.add(stroke(contacts.map(row => row.point), 0xcda868, {dashed: true}))
+    }
+    for (const [index, contact] of contacts.entries()) {
+      group.add(marker(contact.point, index === 0 ? 0xcda868 : 0xf18c79))
+    }
   }
 
   updateRoomingRay() {
@@ -4607,6 +4643,10 @@ class Aperture {
       }
       drawing.add(stroke([origin, endpoint], 0x82cbbf, {dashed: true}), marker(endpoint, 0x82cbbf))
       if (reading.obstruction) drawing.add(marker(reading.obstruction.point, 0xf18c79))
+      regard.capDrawing.visible = false
+      for (const [index, event] of (reading.cap?.charts.A.forward ?? []).entries()) {
+        drawing.add(marker(event.point, index === 0 ? 0xcda868 : 0xf18c79))
+      }
       this.invalidate()
       this.renderNative()
     })
@@ -4619,6 +4659,7 @@ class Aperture {
     if (!regard.registeredView) return
     this.model.view = regard.registeredView
     regard.registeredView = regard.virtual = null
+    regard.capDrawing.visible = true
     for (const part of [...regard.virtualDrawing.children]) {
       part.removeFromParent()
       discard(part)
@@ -4835,6 +4876,18 @@ class Aperture {
         account = `You are still seated at the Horse Stanchion. PRETEND viewpoint in chart ${chart}, ${room.id} ${virtual.target}. ` +
           galleryLimits[virtual.first_limit] + " Return to the registered view or Back to Gallery."
       }
+      const cap = virtual ? virtual.cap : regarding.tableCamera
+        ? (pocket ? pocket.camera_cap : selected.opening.camera_door.cap)
+        : (pocket ? pocket.eye_cap : gallery.opening_cap)
+      const observer = virtual ? "Virtual origin" : regarding.tableCamera ? "TABLE Camera" : "Seated Eye"
+      if (cap) {
+        const monitor = virtual ? virtual.obstruction : regarding.tableCamera
+          ? (pocket ?? own).table_camera.A.aimed.ray.obstruction
+          : pocket?.eye_monitor
+        account += cap.interval[0] <= (monitor?.distance ?? Infinity)
+          ? " The line meets the Seat-back bounds first."
+          : " The line also meets the Seat-back bounds."
+      }
       if (native.bar_cross?.door === "ROOMING/01") account += " Your Door ONE point is held."
       if (status.textContent !== account) status.textContent = account
       this.element("rooming-plan-reading").textContent = [
@@ -4844,6 +4897,11 @@ class Aperture {
         `${selected.door} · EIGHT boundary ${selected.before_door ? "before" : "after"} the Door center along its own ray · ${selected.corners.filter(row => row.outside).length} of four Door corners outside the EIGHT plan.`,
         `Detached contrary · Moving the origin from the Horse Stanchion to the center of EIGHT at the same bearing shifts Q by ${formatValue(selected.recentered_offset)} EX-TENT.`,
         ...trials.map(key => openingRayAccount(selected, key, chart)),
+        seatBackAccount(cap, chart, observer),
+        ...(pocket ? [seatBackAccount(pocket.light_cap, chart, "Aimed Light")] : []),
+        ...(trial !== "own" && trial !== "axis"
+          ? [seatBackAccount(openingRayRead(selected, trial).cap, chart, openingRayLabels[trial])]
+          : []),
         `TABLE axis · entered direction ${formatValue(axisShell.direction)} from ${formatValue(axisShell.origin)}.`,
         `Forward EIGHT boundary ${formatValue(axisShell.point)} · t +${formatValue(axis.shell.distance)} EX-TENT · native inverse ${formatValue(axisShell.inverse)}.`,
         axisOpening.incidence
@@ -5330,6 +5388,16 @@ class Aperture {
       `U13 .50, prepared TWO at sample ${seventh.helix.u13.prepared_next.dense_sample} · prepared comparison alongside FIVE.`,
       `OAG at the registered Table center ${point(seventh.gauge.center)} · pivot ${seventh.gauge.pivot_degrees}° about ${point(seventh.gauge.axis)} · reciprocal ${seventh.gauge.reciprocal_degrees}°.`,
       ...seventh.gauge.comparisons.map(row => `Station ${row.station} · A04 ${row.address} · raised arc ${point(row.raised_traversal)} · raised Gauge ${point(row.raised_gauge)} · inverse ${point(row.inverse)} · radial gap ${row.radial_gap.toFixed(3)} EX-TENT.`),
+      ...seventh.gauge.sector.rows.map(row =>
+        `Station ${row.station} · coil sample ${row.sample}/${seventh.gauge.sector.chord_count} · ${row.relative_up.toFixed(5)} EX-TENT relative UP · ${row.letter}${row.occurrence.split("-").at(-1)} · ${point(row.chart_point)} → native ${point(row.inverse)}.`),
+      `Station 26 · placed-chord point ${point(seventh.gauge.sector.address_26.exact)} · sample offset ${seventh.gauge.sector.address_26.placed_sample_offset.toFixed(9)} EX-TENT.`,
+      ...Object.entries(seventh.gauge.sector.address_26.resolutions).map(([divisions, reading]) =>
+        `${divisions} subdivisions · ${reading.occurrence} · bracket ${reading.bracket.map(n => n.toFixed(3)).join("→")} · snap error ${reading.snapped_offset.toFixed(9)}, straight interpolation error ${reading.interpolated_offset.toFixed(9)} EX-TENT · leading Toe ${point(reading.toes.leading.point)} · trailing Toe ${point(reading.toes.trailing.point)}.`),
+      ...seventh.gauge.sector.seams.map(seam =>
+        `Seam ${seam.address.toFixed(2)} at ${point(seam.point)} · descending into ${seam.descending_into} · ascending into ${seam.ascending_into}.`),
+      `N18 · common leading CENTER error ${seventh.gauge.sector.n18_comparison.common_rim_center_error.toExponential(3)} EX-TENT · leading-Toe separation ${seventh.gauge.sector.n18_comparison.leading_toe_separation.toFixed(9)} EX-TENT.`,
+      `FOUR · centered ${seventh.gauge.sector.four_bearing.centered}° · from H ${seventh.gauge.sector.four_bearing.actual.toFixed(6)}° · Station 25 ${seventh.gauge.sector.four_bearing.station_25}° · difference ${seventh.gauge.sector.four_bearing.difference.toFixed(6)}° · finite UV ${formatValue(seventh.gauge.sector.four_bearing.station_25_read.uv)}.`,
+      seventh.gauge.sector.first_missing,
       `Station 26 and coil sample 42 · aligned bearing residual ${seventh.gauge.sample_42.bearing_residual.toExponential(2)}. U13 and prepared TWO retain sample ${seventh.gauge.u13.dense_sample}. ${seventh.gauge.first_missing}`,
       ...seventh.gauge.tines.map(tine => `${tine.office} · ${line(tine.endpoints)} · inverse ${line([...tine.endpoints].reverse())}.`),
       `ZEROETH Bearing ${line(seventh.gauge.zeroeth.line)} · return ${line([...seventh.gauge.zeroeth.line].reverse())}.`

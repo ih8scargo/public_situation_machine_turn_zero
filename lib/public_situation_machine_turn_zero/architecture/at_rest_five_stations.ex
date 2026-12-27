@@ -8,15 +8,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveStations do
     CardRelationings,
     ClaspedSections,
     Computatorium,
+    CubicalFaceRegistration,
     InscriptionResolution,
     ProjectioningLaw,
+    ResponsiveApproach,
+    GalleryPlan,
     TraversalingPurchase
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2]
 
-  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
+  alias PublicSituationMachineTurnZero.Workshop.{RoomRibbon, SnailBody}
 
   @gauge_path "docs/architecture/inspectioning/one-working-machine/fountain-geometry-sources.json"
   @gauge_source Path.expand("../../../" <> @gauge_path, __DIR__)
@@ -123,7 +126,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveStations do
 
     rows =
       frame.points
-      |> Enum.filter(&(&1.address in 25..27))
       |> Enum.map(fn row ->
         a04 = 3 * (row.address - hd(@addresses))
         overlay = Enum.at(reference["overlay"], a04)
@@ -154,7 +156,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveStations do
     sample = Enum.at(coil.roundabout.spatial, 42).a
     sample_offset = sub(sample, [x, Enum.at(sample, 1), z])
     raised_sample = rotate.(rotate.(sample_offset, normal, :math.pi()), axis, lift)
-    aligned_peak = sub(Enum.at(rows, 1).raised_traversal, sign.(table_center))
+    aligned_peak = sub(Enum.at(rows, 2).raised_traversal, sign.(table_center))
     signed_sample = ClaspedSections.vector(raised_sample, chart)
 
     bearing_residual =
@@ -172,7 +174,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveStations do
       axis: ClaspedSections.vector(axis, chart),
       pivot_degrees: 90,
       reciprocal_degrees: 180,
-      comparisons: rows,
+      comparisons: Enum.slice(rows, 1, 3),
+      sector: sector(chart, coil, rows),
       sample_42: %{point: sign.(sample), bearing_residual: bearing_residual},
       u13: caging.u13.prepared_next,
       tines:
@@ -183,6 +186,138 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveStations do
       zeroeth: %{source: zero.zeroeth.source, line: Enum.map(zero.zeroeth.line, sign)},
       first_missing:
         "Same-occurrence signed transfer through installed coil axis, pitch, phase and supported Gauge."
+    }
+  end
+
+  @doc "Compare the five prepared addresses through the placed chords and signed cages."
+  def sector(chart, coil, rows) do
+    path = Enum.map(coil.roundabout.spatial, & &1.a)
+    chord_count = length(path) - 1
+    distances = Enum.zip_with(path, tl(path), &norm(sub(&2, &1)))
+    developed = Enum.sum(distances)
+    index = div(chord_count * 7, 24)
+    fraction = index / chord_count
+    address = fn u -> List.last(SnailBody.prefix(path, u * developed)) end
+    signed = &CardRelationings.point(&1, chart)
+    letters = InscriptionResolution.letters()
+    letter = fn u -> Enum.at(letters, trunc(u * length(letters))) end
+    sample = Enum.at(path, index)
+    exact = address.(fraction)
+    baseline = Enum.at(path, 48)
+
+    resolutions =
+      Map.new([4, 8], fn divisions ->
+        transported = InscriptionResolution.transport(path, developed, divisions)
+        center = Enum.at(transported, letter.(fraction)["index"] - 1)
+
+        {a, b} =
+          Enum.find(Enum.zip(center["samples"], tl(center["samples"])), fn {from, to} ->
+            from["address"] <= fraction and to["address"] >= fraction
+          end)
+
+        blend = (fraction - a["address"]) / (b["address"] - a["address"])
+        linear = add(a["point"], scale(sub(b["point"], a["point"]), blend))
+        snap = if blend <= 0.5, do: a["point"], else: b["point"]
+
+        cage =
+          center
+          |> InscriptionResolution.transported_cage(nil)
+          |> CubicalFaceRegistration.read(chart)
+
+        n18 =
+          transported
+          |> Enum.at(17)
+          |> InscriptionResolution.transported_cage(nil)
+          |> CubicalFaceRegistration.read(chart)
+
+        {divisions,
+         %{
+           n18_leading: n18.toes.leading,
+           bracket: [a["address"], b["address"]],
+           snapped_offset: norm(sub(snap, exact)),
+           interpolated_offset: norm(sub(linear, exact)),
+           occurrence: cage.occurrence,
+           faces: length(cage.faces),
+           toes: cage.toes
+         }}
+      end)
+
+    %{
+      source: coil.source,
+      chord_count: chord_count,
+      radius: coil.radius,
+      winding_up: coil.next_pitch,
+      phase_0_8_16: Enum.map([0, 8, 16], fn i -> signed.(Enum.at(coil.stations, i).point) end),
+      rows:
+        Enum.map(rows, fn row ->
+          i = 48 - row.address
+          point = Enum.at(path, i)
+          u = i / chord_count
+          occurrence = letter.(u)
+
+          %{
+            station: row.station,
+            address: row.address,
+            sample: i,
+            chart_point: signed.(point),
+            inverse: CardRelationings.native_point(signed.(point), chart),
+            relative_up: Enum.at(sub(point, baseline), 1),
+            radial_gap: row.radial_gap,
+            bearing_residual: row.bearing_residual,
+            fraction: u,
+            occurrence: occurrence["id"],
+            letter: occurrence["letter"]
+          }
+        end),
+      address_26: %{
+        fraction: fraction,
+        exact: signed.(exact),
+        inverse: CardRelationings.native_point(signed.(exact), chart),
+        placed_sample_offset: norm(sub(sample, exact)),
+        occurrence: letter.(fraction)["id"],
+        resolutions: resolutions
+      },
+      n18_comparison: %{
+        common_rim_center_error:
+          norm(sub(resolutions[4].n18_leading.rim_center, resolutions[8].n18_leading.rim_center)),
+        leading_toe_separation:
+          norm(sub(resolutions[4].n18_leading.point, resolutions[8].n18_leading.point))
+      },
+      four_bearing: four_bearing(coil, rows, chart),
+      seams:
+        Enum.map(
+          [0.32, 0.28],
+          &%{
+            address: &1,
+            point: signed.(address.(&1)),
+            descending_into: letter.(&1 - 1.0e-9)["id"],
+            ascending_into: letter.(&1 + 1.0e-9)["id"]
+          }
+        ),
+      first_missing:
+        "The prepared chord and cage still need the original material attachment and signed, supported receiving transform."
+    }
+  end
+
+  defp four_bearing(coil, rows, chart) do
+    door = Enum.find(ResponsiveApproach.source()["doors"], &(&1["id"] == "ROOMING/04"))
+    [x, _, z] = door["bearing"]
+    actual = :math.atan2(x, z) * 180 / :math.pi()
+    station = Enum.find(rows, &(&1.station == 25))
+    aligned = -90 + coil.station_step.degrees * station.address / 12
+    angle = aligned * :math.pi() / 180
+
+    cut =
+      GalleryPlan.read_opening(door["points"], coil.eye, [:math.sin(angle), 0, :math.cos(angle)])
+
+    %{
+      actual: actual,
+      centered: -90,
+      station_25: aligned,
+      difference: actual - aligned,
+      station_25_read: cut.incidence,
+      station_25_signed_point: cut.charts[chart].point,
+      inverse: cut.charts[chart].returned
     }
   end
 

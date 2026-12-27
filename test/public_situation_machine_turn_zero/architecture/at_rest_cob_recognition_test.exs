@@ -275,6 +275,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognitionTest d
     assert Enum.all?(gauge.comparisons, &(abs(&1.radial_gap - 0.2) < 1.0e-9))
     assert Enum.all?(gauge.comparisons, &(&1.bearing_residual < 1.0e-9))
     assert gauge.sample_42.bearing_residual < 1.0e-9
+    sector = gauge.sector
+    assert sector.chord_count == 144
+    assert Enum.map(sector.rows, & &1.sample) == [48, 45, 42, 39, 36]
+    assert Enum.map(sector.rows, & &1.letter) == ~w(C I I L L)
+
+    assert Enum.map(sector.rows, &Float.round(&1.relative_up, 5)) == [
+             0.0,
+             0.03125,
+             0.0625,
+             0.09375,
+             0.125
+           ]
+
+    assert Enum.all?(sector.rows, &(abs(&1.radial_gap - 0.2) < 1.0e-9))
+    assert sector.address_26.occurrence == "inscription-letter-8"
+    assert_in_delta sector.address_26.fraction, 7 / 24, 1.0e-12
+    assert sector.address_26.resolutions[8].bracket == [0.29, 0.295]
+    assert sector.address_26.resolutions[8].snapped_offset > 0
+    assert sector.address_26.resolutions[8].interpolated_offset > 0
+    assert sector.address_26.resolutions[8].faces > sector.address_26.resolutions[4].faces
+
+    assert Enum.map(sector.seams, & &1.descending_into) ==
+             ~w(inscription-letter-8 inscription-letter-7)
+
     assert gauge.u13.dense_sample == 72
     assert length(gauge.tines) == 2
     assert abs(cross.locality.line_comparison.bisector - 23.253718) < 1.0e-6
