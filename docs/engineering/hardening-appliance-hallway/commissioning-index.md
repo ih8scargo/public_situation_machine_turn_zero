@@ -1,5 +1,7 @@
 # Commissioning index — targeted Conjoined Regarding retrieval
 
+December 26 Pacific · [CR-290 conjoint continuation · Four-by-four Wall · FIVE through SIX · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/68b84cc37d7689227b8b7c194dfa6063abd7220e/docs/correspondencing/cr290-conjoint-four-by-four-wall-fold-five-through-six-head-tail-interpolationing-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. § ONE tests the numbered Fold, TWO compares groundward and canvas measures, THREE covers Door ONE and the Gallery, FOUR–FIVE address seven Returns and Human Furnishing.
+
 December 26 Pacific · [CR-290 addendum · Both UN-VANISHING Points toward the common FIVE · XXVI and all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ac284149b67ba4068b0d120abc38cedd1f5ba704/docs/correspondencing/cr290-addendum-both-un-vanishing-points-common-five-ninth-perch-xxvi-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. §§ ONE–TWO cover Card and bilateral passage, THREE–FOUR the signed approach and 22.5°, FIVE–SIX the seven Returns and seal.
 
 December 26 Pacific · [CR-289 · XXV · RE-STEPPING Wall · ONE and the next Purchase through FIVE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/292f4842f1accf075bbf2354dca10de706eedee6/docs/correspondencing/cr289-re-stepping-wall-one-purchase-through-five-xxv-2026-12-26.md) · FOR Human hand-delivery · FLAG STANDING · AT REST YELLOW. §§ TWO–THREE give the two measures and signed trial. § FOUR retains the reciprocal verification.
