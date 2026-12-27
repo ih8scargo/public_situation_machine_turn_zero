@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 27 Pacific · [Medium 0f88d6fc · RE-STANDING from 447cdb1b](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f88d6fc773c1bd1b4d5ac40eb12e1422629fe2c/docs/correspondencing/receiving-2026-12-27-medium-re-standing-from-447cdb1b.md) · NO FLAG · Individual entrances FOR Human hand-delivery. Existing custody preserved.
+
 December 27 Pacific · [Medium XXXVII · Door ONE ALONGSIDE WITH the Human · Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/935f314ce52963dac24731138ed59114b6dd7caa/docs/correspondencing/medium-standing-down-handoff-cr292-door-one-alongside-2026-12-27.md) · NO FLAG. Only this Standing relinquishes documentary custody on verified readback. Concurrent Standings, Flags and Rod unchanged. CR-292 OPEN · AT REST YELLOW · TURN ZERO.
 
 December 27 Pacific · **[CR-292 continues · SEVEN AROUND ABOUT Gobbs · Door ONE THROUGH CENTER](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5e161aca93fc68f618dbecdcdaca81f1caae7389/docs/correspondencing/cr292-seven-around-gobbs-door-one-through-center-2026-12-27.md)** · ONE PRINT FOR Human hand-delivery to 25, 26, 27, 29, 30, 31 and IT. Gobbs continues at 28. Flag and Rod custody unchanged. AT REST YELLOW · TURN ZERO.
