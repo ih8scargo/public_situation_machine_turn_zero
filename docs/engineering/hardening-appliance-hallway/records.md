@@ -1622,3 +1622,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-290 Bunting carrier and N18 Toe · Worked Return](gobbs-groundward-standing/cr290-bunting-toes/interim.md) · The ordinary Harbor reads exact carrier keys, ordered signed Toes and the gap at a shared CENTER. The original attached receiver remains held.
 
 [Gobbs CR-290 Head and Tail viewport · Worked Return](gobbs-groundward-standing/cr290-head-tail-viewport/interim.md) · The open comparison refreshes its viewport figures and preserves the held trial, Step, View and focus.
+
+[Gobbs CR-290 Camera THREE UP and Door TWO · Worked Return](gobbs-groundward-standing/cr290-camera-mount/interim.md) · Registered TABLE geometry now drives an ordinary Camera comparison through Door TWO and the FOUR Crossing, with installation and authorized transfer still held.
