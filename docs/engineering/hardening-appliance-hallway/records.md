@@ -1798,3 +1798,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-291 From .39 Back to .38 · EARLINE FROM HERE, FROM HERE · Tail B.** [Interim reciprocal checkpoint](earline-tail-cr291-closure-interim.md).
 
 - **CR-291 From .39 Back to .38 · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal Worked Return](earline-tail-cr291-closure-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr291-closure/return.json).
+
+- **CR-291 .175 Sacral Pittoning and 1.75 UP OVER · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr291-sacral-receiving.md).
