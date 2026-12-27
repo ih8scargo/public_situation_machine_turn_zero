@@ -96,7 +96,14 @@ try {
     assert.deepEqual(rows[0].diagonals.b.from, rows[0].entrances[1].from)
     assert.ok(rows[0].diagonals.b.current_turn)
     assert.equal(rows[0].local_registrations.length, 4)
-    assert.equal(rows[0].mounted_registration, null)
+    for (const row of rows) {
+      const camera = row.mounted_registration
+      assert.equal(camera.id, "invariant-table-camera")
+      assert.deepEqual(camera.mount.returned_origin, [6, 6, -2])
+      assert.deepEqual(camera.corner, row.selected)
+      assert.equal(camera.installation.receipt, null)
+      assert.ok(camera.aimed.ray.inverse_residual < 1e-9)
+    }
     assert.deepEqual(rows[0].zeroeth.axis,[1,0,0])
     assert.equal(rows[0].zeroeth.width,0)
     assert.equal(new Set(rows.map(row=>JSON.stringify(row.zeroeth))).size,1)
@@ -117,6 +124,13 @@ try {
     return Promise.all([send({receiver_revision:[]}), send({corner:"unknown"}), send({chart:"C"})])
   })
   assert.ok(refusals.every(refusal => refusal.includes("current signed Projectioning Crossing")))
+  await crossing.locator('[data-understage="corner-table-camera"]').press("Enter")
+  await result.getByText(/View B.*invariant TABLE Camera.*FOUR Crossing/).waitFor()
+  await page.waitForFunction(() => {
+    const hook = document.querySelector("#at-rest-hook")
+    const {camera} = window.liveSocket.owner(hook).getHook(hook).appliance
+    return camera.position.toArray().every((value, i) => Math.abs(value - [6, 6, -2][i]) < 1e-6)
+  })
   await crossing.locator('[data-understage="corner-return"]').press("Enter")
   await result.getByText("Entering Regarding restored").waitFor()
   await page.waitForFunction(([id, pose]) => {

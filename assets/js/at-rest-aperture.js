@@ -243,6 +243,30 @@ function formatValue(value) {
   return String(value)
 }
 
+function tableCameraAccount(registration, target) {
+  const {aimed: {ray}, vertical, mount, chart} = registration
+  const cut = ray.cut ? ` at ${ray.cut.parameter.toFixed(9)} EX-TENT` : ""
+  const obstruction = ray.obstruction
+    ? ` · opaque Monitor at ${ray.obstruction.distance.toFixed(9)} EX-TENT` : ""
+  const returned = ray.return ? ` · Return ${formatValue(ray.return)}` : ""
+  return `View ${chart} · invariant TABLE Camera at ${formatValue(mount.origin)} toward ${target} · ` +
+    `${ray.state.replaceAll("_", " ")}${cut}${obstruction}${returned}. ` +
+    `Structural downward ray ${vertical.state.replaceAll("_", " ")}. Physical installation held.`
+}
+
+function pocketOpticsAccount(side, optics, normal) {
+  const ray = (office, reading) => {
+    const receiver = reading.receiving
+    const aperture = reading.aperture
+    const cut = receiver ? ` · receiving t=${receiver.parameter.toFixed(9)}, signed ${receiver.signed.toFixed(9)}` : ""
+    const monitor = aperture ? ` · aperture t=${aperture.parameter.toFixed(9)}` : " · parallel to aperture"
+    return `${office} ${formatValue(reading.origin)}${cut}${monitor}`
+  }
+  return `View ${side} · target ${formatValue(optics.target)} · ordered face normal ${formatValue(normal)} · ` +
+    `${ray("seated Eye", optics.eye)} · ${ray("aimed Light", optics.projection)}. ` +
+    `Prepared Monitor through ${optics.monitorThrough ? "comparison" : "refused"}.`
+}
+
 class Aperture {
   constructor(root, hook) {
     this.root = root
@@ -4042,6 +4066,7 @@ class Aperture {
     if (corner === "return") {
       const prior = this.fourCrossingPrior
       this.fourCrossingPrior = null
+      this.fourCrossingCorner = null
       delete output.dataset.reading
       if (!prior) return
       const restore = () => {
@@ -4055,6 +4080,8 @@ class Aperture {
       return
     }
 
+    const cameraView = corner === "table-camera"
+    const selectedCorner = cameraView ? this.fourCrossingCorner ?? "lower-left" : corner
     const chart = this.element("four-crossing-chart").value
     this.fourCrossingPrior ??= {
       view: {...this.model.view, center: this.model.view.center.clone()},
@@ -4064,17 +4091,26 @@ class Aperture {
       if (request !== this.fourCrossingRequest) return
       const context = this.context
       this.sendPreference("at-rest-four-crossing", {
-        corner, chart, revision: this.root.dataset.build, source: context.selected.source
+        corner: selectedCorner, chart, revision: this.root.dataset.build, source: context.selected.source
       }, ({reading, refusal}) => {
         if (request !== this.fourCrossingRequest || context !== this.context) return
         if (!reading) {
           output.textContent = refusal
           return
         }
-        this.viewFrom(reading.selected.from, reading.regard.target)
+        this.fourCrossingCorner = reading.selected.corner
+        const registration = reading.mounted_registration
+        if (cameraView) {
+          const {origin, target} = registration.aimed.render
+          this.viewFrom(origin, target)
+        } else {
+          this.viewFrom(reading.selected.from, reading.regard.target)
+        }
         output.dataset.reading = JSON.stringify(reading)
-        output.textContent = reading.chart + " · " + reading.selected.corner + " · " + reading.regard.office +
-          " · ZEROETH " + formatValue(reading.zeroeth.from) + " → " + formatValue(reading.zeroeth.toward)
+        output.textContent = cameraView
+          ? tableCameraAccount(registration, "FOUR Crossing")
+          : reading.chart + " · " + reading.selected.corner + " · " + reading.regard.office +
+            " · ZEROETH " + formatValue(reading.zeroeth.from) + " → " + formatValue(reading.zeroeth.toward)
         this.invalidate()
       })
     }
@@ -4234,6 +4270,18 @@ class Aperture {
       this.readRooming()
       return
     }
+    if (action === "rooming-camera" && this.roomingRegard) {
+      const regard = this.roomingRegard
+      const registration = regard.reading.gallery.own_aperture.table_camera.A
+      const {origin, target} = registration.aimed.render
+      regard.tableCamera = !regard.tableCamera
+      regard.cameraDrawing.visible = regard.tableCamera
+      if (regard.tableCamera) this.viewFrom(origin, target)
+      else this.viewFrom(regard.reading.eye, regard.reading.toward)
+      this.invalidate()
+      this.renderNative()
+      return
+    }
     if (action === "back-gallery" || (action === "return" && this.roomingRegard)) {
       const previous = this.roomingRegard
       this.roomingRegard = this.roomingRequest = null
@@ -4373,8 +4421,15 @@ class Aperture {
         const directed = row.shell_margin >= 0 && row.optics.A.directedReceiving
         drawing.add(stroke(row.footprint, directed ? 0x82cbbf : 0xf18c79, {closed: true, dashed: true}))
       }
+      const registration = reading.gallery.own_aperture.table_camera.A
+      const {ray, render} = registration.aimed
+      const stop = ray.obstruction?.point ?? ray.cut?.point ?? render.target
+      const cameraDrawing = new THREE.Group()
+      cameraDrawing.add(stroke([render.origin, stop], 0x87cac7, {dashed: true}), marker(stop, 0x87cac7))
+      cameraDrawing.visible = false
+      drawing.add(cameraDrawing)
       this.scene.add(drawing)
-      this.roomingRegard = {...request, reading, drawing}
+      this.roomingRegard = {...request, reading, drawing, cameraDrawing, tableCamera: false}
       this.viewFrom(reading.eye, reading.toward)
       this.invalidate()
       this.renderNative()
@@ -4463,6 +4518,7 @@ class Aperture {
     this.element("successor-address").hidden = !visible.successor
     visible["regard-rooming"] = selectedDoor && !regarding
     visible["back-gallery"] = Boolean(regarding)
+    visible["rooming-camera"] = Boolean(regarding)
     this.element("native-doors").hidden = !within || Boolean(regarding)
     const offer = this.element("first-turn-offer")
     const prepared = native.gallery?.prepared
@@ -4491,6 +4547,7 @@ class Aperture {
     for (const button of panel.querySelectorAll("[data-native-iii]")) {
       const action = button.dataset.nativeIii
       button.hidden = !visible[action]
+      if (action === "rooming-camera") button.setAttribute("aria-pressed", String(Boolean(regarding?.tableCamera)))
       if (action === "bar-fold" && !button.hidden) {
         const sense = Math.sign(native.bar.wobbling.square.angle_degrees)
         const selected = Number(button.dataset.foldSense) === sense
@@ -4528,18 +4585,27 @@ class Aperture {
           row.optics.A.directedReceiving ? "directed comparison" : "wrong-side receiving"
         return `Pocketing ${row.ordinal} · PRETEND registration ${projected} · ${optical}`
       })
-      const account =
+      const seated =
         `FROM WITHIN ${room.id} · ${formatValue(gallery.degrees)}° around the fixed Seat. ` +
         `Its own threshold ray ${own.incidence?.inside && own.incidence.parameter > 0 ? "hits within the opening" : "misses the finite opening"}. ` +
         `${pockets.join(" · ")}. ${own.first_missing ? "This Door needs its own directed receiver." : "Mounted passage held."} Back to Gallery returns the prior Regard.`
+      const account = regarding.tableCamera
+        ? tableCameraAccount(own.table_camera.A, room.id) +
+          (own.first_missing ? " This Door needs its own directed receiver." : "") +
+          " Back to Gallery returns the prior Regard."
+        : seated
       if (status.textContent !== account) status.textContent = account
       this.element("rooming-signed").textContent = [
         own.source,
         ...Object.entries(own.charts).map(([side, row]) =>
           `View ${side} · opening origin ${formatValue(row.origin)} · axes ${row.basis.map(axis => `[${formatValue(axis)}]`).join(" / ")} · ` +
           `Eye ${formatValue(row.eye)} → ${row.hit ? formatValue(row.hit) : "no plane cut"} · Return ${row.return ? formatValue(row.return) : "held"}.`),
+        ...Object.values(own.table_camera).map(registration => tableCameraAccount(registration, room.id)),
         ...gallery.pockets.map(row => `Pocketing ${row.ordinal} · ${row.pretend.address} · ` +
-          `finite shell margin ${formatValue(row.shell_margin)} EX-TENT · exact inverse residual ${row.inverse_residual.toExponential(3)}.`)
+          `finite shell margin ${formatValue(row.shell_margin)} EX-TENT · exact inverse residual ${row.inverse_residual.toExponential(3)}. ` +
+          Object.entries(row.table_camera).map(([side, registration]) =>
+            tableCameraAccount(registration, `Pocketing ${row.ordinal}`) + " " +
+            pocketOpticsAccount(side, row.optics[side], registration.target.basis.normal)).join(" "))
       ].join("\n")
     } else {
       const account = succession ?? notes[native.phase]

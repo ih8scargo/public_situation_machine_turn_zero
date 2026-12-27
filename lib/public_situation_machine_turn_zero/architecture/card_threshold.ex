@@ -24,6 +24,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
   @personal ~w(originate_rooming elect_pocket particularize)
 
   def source, do: @source
+  def source_revision, do: @seam_revision
   def questions, do: @source["questions"]
   def operations("A"), do: @common ++ @personal
   def operations(_), do: @common
@@ -118,7 +119,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
           optics =
             Map.new(~w(A B), fn side ->
               sight = EmbodiedRegarding.receiving(rotated, [0, 0], 0, side)
-              {side, Map.take(sight, ~w(eye projection directedReceiving monitorThrough target))}
+
+              {side,
+               Map.take(
+                 sight,
+                 ~w(eye projection directedReceiving monitorThrough monitorObstruction target)
+               )}
             end)
 
           %{
@@ -136,7 +142,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
                 inverse
               ),
             pretend: gallery_pocket(door, pocket, center, stock, face_read, face_return),
-            optics: optics
+            optics: optics,
+            table_camera: table_camera_reads(stock, center, pocket["key"])
           }
         end)
 
@@ -186,11 +193,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
          index
        ) do
     own = gallery_opening(door)
+    source = "responsive-registration.json#/doors/#{index}/points"
     cut = ProjectioningManifold.finite_incidence(points, eye, bearing)
     returned = cut && MaterialRibbon.sub(cut.point, MaterialRibbon.scale(bearing, cut.parameter))
 
     %{
-      source: "responsive-registration.json#/doors/#{index}/points",
+      source: source,
+      table_camera: table_camera_reads(points, own.center, source),
       charts:
         Map.new(~w(A B), fn side ->
           sign = &CardRelationings.point(&1, side)
@@ -211,6 +220,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
       inverse_residual: returned && MaterialRibbon.norm(MaterialRibbon.sub(returned, eye)),
       first_missing: if(InauguralComingAboard.pockets(id) == [], do: :directed_receiver)
     }
+  end
+
+  defp table_camera_reads(four, center, source) do
+    Map.new(~w(A B), fn side ->
+      {side,
+       four
+       |> ProjectioningManifold.table_camera_regard(center, side)
+       |> Map.put(:target_source, source)}
+    end)
   end
 
   defp gallery_opening(%{"points" => [low, across, high, _], "bearing" => forward}) do
