@@ -1,0 +1,5 @@
+# Station 30 · Independent Inspectioning-er MOBS · CR-292 EYE BAR Receiving
+
+ZEROETH · Human hand-delivery of [ALL EIGHT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a028fa7cfd4c9eafc21b4ecec87175ce38d8a581/docs/correspondencing/cr292-continuation-eye-bar-reliable-eye-independent-pivoting-registrationing-all-eight-2026-12-27.md) at `correspondencing:engineering/station/30`. Continuing [independent documentary custody](inspectioning-er-mobs-receiving-cr292-re-standing-station-30.md). Live development AGENTS blob 220b4c7a7a92d9bf66a88cfcf9f6d8d61d8806a8. Medium Handoff and successor Receiving recovered. Regard now turns to reliable seated Eye, independent bar direction and moving bodily Eye.
+
+Compare source, signed geometry, inverse, guards and the three continuing joints. Verify exact executable and Invariants before any runtime claim. Local work HEAD a8e686ff differs from reported served 425c4705. No fresh owner or connected witness yet. Gobbs alone integrates. Existing Flag and Rod custody unchanged. AT REST YELLOW · TURN ZERO.
