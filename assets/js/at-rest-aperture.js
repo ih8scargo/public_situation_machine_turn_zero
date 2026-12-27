@@ -8,6 +8,7 @@ import {GalleryPlan} from "./at-rest-gallery"
 import {AtRestDoorRegard} from "./at-rest-door-regard"
 import {AtRestConjoint} from "./at-rest-conjoint"
 import {AtRestRoomingFashion} from "./at-rest-rooming-fashion"
+import {drawClosureScreen} from "./at-rest-en-furnishing.js"
 import {EncompassingCards} from "./appliance-encompassing-cards"
 import {foldedSquareCanvasPoint} from "./continuity-production.js"
 import * as THREE from "three"
@@ -357,6 +358,15 @@ class Aperture {
     })
     this.listen(this.element("rooming-virtual-preview"), "click", () => this.inspectRoomingRay())
     this.listen(this.element("rooming-virtual-return"), "click", () => this.restoreRoomingRay())
+    this.listen(this.element("rooming-closure-mode"), "change", () => this.renderNative())
+    for (const [control, stage] of [["start", "from"], ["return", "toward"], ["cancel", null]]) {
+      this.listen(this.element(`rooming-closure-${control}`), "click", () => {
+        if (!this.roomingRegard) return
+        this.roomingRegard.closure = stage
+        this.renderNative()
+        if (!stage) this.element("rooming-closure-start").focus({preventScroll: true})
+      })
+    }
     this.listen(this.element("rooming-ray"), "change", () => this.updateRoomingRay())
     this.listen(this.element("gallery-regard-chart"), "change", () => this.renderNative())
     this.contacts = new Map()
@@ -4523,6 +4533,8 @@ class Aperture {
       this.scene.add(drawing)
       this.roomingRegard = {...request, reading, drawing, cameraDrawings, comparison, virtualDrawing, capDrawing, tableCamera: false}
       this.element("rooming-virtual").open = false
+      this.element("rooming-closure").open = false
+      this.element("rooming-closure-mode").value = "bearing"
       this.element("rooming-yaw").value = reading.gallery.selected_plan.entered_azimuth
       this.element("rooming-pitch").value = "0"
       for (const axis of ["x", "y", "z"]) this.element(`rooming-offset-${axis}`).value = "0"
@@ -4700,6 +4712,61 @@ class Aperture {
       ". ONE CUBICAL · "+w.cubicle.purchases.map(p=>p.office+" ½ · fold "+p.fold).join(" / ")+". THROUGH and WITHIN axes held. OAG "+w.surfacing.gauge.office+". Ordered support, WIDTH, Window and Road arrival held."
   }
 
+  renderRoomingClosure(regarding, pocket, chart) {
+    const closure = regarding?.reading.gallery.cap_closure
+    const panel = this.element("rooming-closure")
+    const output = this.element("rooming-closure-reading")
+    const canvas = this.element("rooming-closure-screen")
+    panel.hidden = !closure || !pocket
+    if (panel.hidden) {
+      output.textContent = ""
+      canvas.hidden = true
+      return ""
+    }
+
+    const mode = this.element("rooming-closure-mode").value
+    const course = closure.comparisons[mode]
+    const stage = regarding.closure
+    const row = course[stage]
+    const held = this.native.bar_cross
+    const trials = closure.pockets[pocket.ordinal - 1]
+    const reading = (label, trial) => `${label} · ${trial.edge ? "upper edge" : trial.finite ? "inside face" : "outside face"} · ` +
+      `UV ${formatValue(trial.uv)} · Seat-back ${trial.cap?.replaceAll("_", " ") ?? "clear"} · ` +
+      `Monitor ${trial.monitor ? "intersects" : "clear"} · rear clearance ${trial.rear_clearance.toFixed(9)} EX-TENT.`
+    const point = values => values.map(value => value.toFixed(9)).join(", ")
+    const prepared = row?.charts[chart]
+    const original = course.from.charts[chart].original
+    this.element("rooming-closure-return").disabled = !stage
+    this.element("rooming-closure-cancel").disabled = !stage
+    canvas.hidden = !row
+    drawClosureScreen(canvas, closure.screen, row)
+    output.textContent = [
+      `View ${chart} · ${closure.door} · Pocketing ${pocket.ordinal} · target ${point(pocket.optics[chart].target)}.`,
+      held?.door === "ROOMING/01"
+        ? `Your recorded Door ONE point ${point(held.held.point)} in chart ${held.held.chart} · datum ${held.datum.source} · original TURN ${held.datum.turn}.`
+        : "The seated Eye and this Pocketing remain the prepared comparison sources.",
+      `FORE EDGE FROM TURN ZERO · ordered A endpoints ${closure.fore_edge.points.map(point).join(" → ")} · directed +X.`,
+      ...closure.sections.map(({depth, row}) =>
+        `Depth ${depth.toFixed(2)} EX-TENT · Eye cut ${point(row.charts[chart].original)} · raised ${point(row.charts[chart].raised)}.`),
+      `Saved .39 point ${point(original)} · proposed .38 point ${point(course.toward.charts[chart].original)}.`,
+      `Normal depth .01 EX-TENT · ${mode === "fixed_x" ? "fixed native X" : "retained bearing"} path ${course.distance.toFixed(9)} EX-TENT · A inverse offset ${point(course.reverse)}.`,
+      ...(prepared ? [
+        `Groundward ${point(prepared.ground)} · raised ${point(prepared.raised)} · A axis extension at ${point(row.axis_extension)} · signed overhang ${row.signed_overhang.toFixed(9)} EX-TENT.`,
+        `YT TOWARD YT TOWARD HERE · NINTH parent Square ${point(prepared.ninth)} · readable Flat UV ${point(row.ninth.readable_uv)}.`,
+        `Inverse to ${point(prepared.inverse)} · residual ${row.error.toExponential(2)} EX-TENT.`
+      ] : []),
+      reading("+.10 horizontal", trials.horizontal_10),
+      reading("+.13 horizontal", trials.horizontal_13),
+      reading("+.13 aimed at original center", trials.center_reaim),
+      reading("+.13 aimed .09975 above center", trials.upper_reaim),
+      stage === "toward" ? "Closure comparison · HOLDING IN STANDING · the final .01 EX-TENT is available at TURN ZERO." : "",
+      "Signed attachment to the elected receiver remains held."
+    ].filter(Boolean).join("\n")
+    if (stage === "toward") return " You brought the comparison back from .39 to .38. The final .01 is still available. You can change your Regard or return to the point you held. You remain at TURN ZERO."
+    if (stage === "from") return " PRETEND comparison at .39. You can resolve back to .38."
+    return ""
+  }
+
   renderNative() {
     if (this.native?.first_touch && this.element("first-touch-purchase")?.textContent === "")
       this.renderFirstTouch(null)
@@ -4874,7 +4941,8 @@ class Aperture {
       }
       if (virtual) {
         account = `You are still seated at the Horse Stanchion. PRETEND viewpoint in chart ${chart}, ${room.id} ${virtual.target}. ` +
-          galleryLimits[virtual.first_limit] + " Return to the registered view or Back to Gallery."
+          galleryLimits[virtual.first_limit] +
+          ` Origin ${formatValue(virtual.charts[chart].origin)} · heading ${formatValue(virtual.yaw)}° · elevation ${formatValue(virtual.pitch)}°. Return to the registered view or Back to Gallery.`
       }
       const cap = virtual ? virtual.cap : regarding.tableCamera
         ? (pocket ? pocket.camera_cap : selected.opening.camera_door.cap)
@@ -4889,6 +4957,7 @@ class Aperture {
           : " The line also meets the Seat-back bounds."
       }
       if (native.bar_cross?.door === "ROOMING/01") account += " Your Door ONE point is held."
+      account += this.renderRoomingClosure(regarding, pocket, chart)
       if (status.textContent !== account) status.textContent = account
       this.element("rooming-plan-reading").textContent = [
         `Chart ${chart} · Post ${signed.post.map(formatValue).join(" → ")} · Seat ${formatValue(signed.seat)} · Eye ${formatValue(signed.eye)} · Camera ${formatValue(signed.camera)}.`,
@@ -4950,6 +5019,7 @@ class Aperture {
             lightCameraContraryAccount(row.light_camera_contrary[side])).join(" "))
       ].join("\n")
     } else {
+      this.renderRoomingClosure(null)
       const account = succession ?? notes[native.phase]
       if (status.textContent !== account) status.textContent = account
       this.element("rooming-signed").textContent = ""

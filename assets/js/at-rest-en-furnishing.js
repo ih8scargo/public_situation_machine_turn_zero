@@ -6,6 +6,35 @@ import {SameMaterial} from "./at-rest-same-material"
 import {Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
 
+export function drawClosureScreen(canvas, square, row) {
+  const coordinates = row?.ninth.parent_uv
+  const key = JSON.stringify(coordinates ?? null)
+  if (canvas.dataset.point === key) return
+  canvas.dataset.point = key
+  const ctx = canvas.getContext("2d")
+  if (!ctx) return
+  const edge = 16
+  const side = canvas.width - 2 * edge
+  const x = u => edge + u * side
+  const y = v => edge + (1 - v) * side
+  ctx.clearRect(0, 0, canvas.width, canvas.height)
+  if (!coordinates) return
+  ctx.fillStyle = "#14272d"
+  ctx.fillRect(0, 0, canvas.width, canvas.height)
+  ctx.strokeStyle = "#b6d8cc"
+  ctx.lineWidth = 2
+  ctx.strokeRect(edge, edge, side, side)
+  const [[lowerU, lowerV], [upperU, upperV]] = square.readable_outline
+  ctx.setLineDash([4, 4])
+  ctx.strokeStyle = "#8ab8cb"
+  ctx.strokeRect(x(lowerU), y(upperV), (upperU - lowerU) * side, (upperV - lowerV) * side)
+  ctx.setLineDash([])
+  ctx.beginPath()
+  ctx.arc(x(coordinates[0]), y(coordinates[1]), 5, 0, 2 * Math.PI)
+  ctx.fillStyle = "#ffcf89"
+  ctx.fill()
+}
+
 export function localAzimuth(direction, zero) {
   return ((direction - zero) % 360 + 360) % 360
 }
@@ -28,6 +57,7 @@ export class AtRestEnFurnishing {
       appliance.listen(this.element(field), "change", () => this.renderOverlays())
     }
     appliance.listen(this.element("purchasing"), "toggle", () => this.renderOverlays())
+    appliance.listen(this.element("purchasing-closure"), "toggle", () => this.renderOverlays())
     const netting = this.element("netting")
     const hold = this.element("netting-hold")
     const endPress = () => {
@@ -1456,6 +1486,25 @@ export class AtRestEnFurnishing {
     if (!purchase || !this.element("purchasing").open) return
     const chart = this.element("purchasing-chart").value
     const frame = purchase.charts[chart]
+    const closure = this.reading.cap_closure_ninth
+    const closurePanel = this.element("purchasing-closure")
+    closurePanel.hidden = !closure
+    if (closure && closurePanel.open) {
+      const row = closure.reference.comparisons.bearing.toward
+      const original = closure.reference.comparisons.bearing.from.charts[chart].original
+      const record = row.charts[chart]
+      const point = value => value.map(n => n.toFixed(9)).join(", ")
+      const details = this.element("purchasing-closure-reading")
+      details.textContent = [
+        "YT TOWARD YT TOWARD HERE · PRETEND view of the registered SIX comparison.",
+        `Chart ${chart} · .39 saved comparison point ${point(original)} · .38 proposed point ${point(record.original)} · raised point ${point(record.raised)}.`,
+        `NINTH parent Square ${point(record.ninth)} · parent UV ${point(row.ninth.parent_uv)} · readable Flat UV ${point(row.ninth.readable_uv)}.`,
+        `Native A Standing Landinging ${point(closure.landing.center)} · radius ${closure.landing.radius} EX-TENTS · bodily pivot ${point(closure.landing.sacral)}.`,
+        `Inverse to the saved comparison point ${point(record.inverse)}. The final .01 EX-TENT is available. TURN ZERO.`,
+        "The owner’s elected Purchasing view is available here. The CAP attachment is held pending a signed Door receiving transform and inverse."
+      ].join("\n")
+      drawClosureScreen(this.element("purchasing-closure-screen"), closure.reference.screen, row)
+    }
     const index = this.element("purchasing-relation").value
     const relation = frame?.relations[index]
     if (!relation) return

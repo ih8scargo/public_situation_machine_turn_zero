@@ -399,6 +399,21 @@
               <button id="at-rest-rooming-virtual-preview" type="button">PRETEND and compare the selected target</button>
               <button id="at-rest-rooming-virtual-return" type="button" disabled>Return to registered Gallery view</button>
             </details>
+            <details id="at-rest-rooming-closure" hidden>
+              <summary>PRETEND Closure · .39 back to .38</summary>
+              <label>Return course
+                <select id="at-rest-rooming-closure-mode">
+                  <option value="bearing">Along the entered bearing</option>
+                  <option value="fixed_x">At fixed native X</option>
+                </select>
+              </label>
+              <button id="at-rest-rooming-closure-start" type="button">Particularize at .39</button>
+              <button id="at-rest-rooming-closure-return" type="button">Resolve back to .38</button>
+              <button id="at-rest-rooming-closure-cancel" type="button">Cancel Closure comparison</button>
+              <canvas id="at-rest-rooming-closure-screen" width="224" height="224" class="max-w-full h-auto" role="img"
+                aria-label="NINTH parent Square, readable Flat and projected Closure point"></canvas>
+              <pre id="at-rest-rooming-closure-reading" class="whitespace-pre-wrap"></pre>
+            </details>
           </fieldset>
           <button type="button" data-native-iii="back-gallery" hidden>Back to Gallery</button>
           <button type="button" data-native-iii="door" hidden>Open ROOMING</button>
@@ -1305,6 +1320,12 @@
                 <label>Source surface
                   <select data-en-purchasing-relation></select>
                 </label>
+                <details data-en-purchasing-closure hidden>
+                  <summary>PRETEND the returning point on the NINTH Square</summary>
+                  <canvas data-en-purchasing-closure-screen width="224" height="224" class="max-w-full h-auto" role="img"
+                    aria-label="NINTH parent Square, readable Flat and projected Closure point"></canvas>
+                  <pre data-en-purchasing-closure-reading class="whitespace-pre-wrap"></pre>
+                </details>
                 <pre data-en-purchasing-reading tabindex="0" aria-label="Signed FIVE and selected seat source" style="white-space:pre-wrap"></pre>
               </details>
               <details data-en-embodied hidden>

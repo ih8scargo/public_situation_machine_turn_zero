@@ -30,6 +30,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestPurchaseComparison,
     AtRestPlaneRegister,
     AtRestPurchasingSurfacing,
+    CapClosure,
     HeldPurchase,
     ReciprocalBearings,
     ConjointRegard,
@@ -2750,6 +2751,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
           reference
           |> Map.put(:purchase_reading, HeldPurchase.describe(held))
+          |> Map.put(:cap_closure_ninth, CapClosure.ninth_reference())
           |> Map.put(:readiness, AtRestReadiness.local(groundward, cards, context.restep, chart))
           |> Map.put(
             :purchasing_surfacing,

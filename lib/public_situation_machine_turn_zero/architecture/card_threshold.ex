@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
     AtRestStationRegistration,
     Bearingings,
     CardRelationings,
+    CapClosure,
     Computatorium,
     EmbodiedRegarding,
     GalleryInspection,
@@ -184,6 +185,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
         door: id,
         own_aperture: own_aperture,
         opening_cap: SeatBackCap.read(eye, own_aperture.charts["A"].hit),
+        cap_closure: CapClosure.read(id, eye, onward, pockets),
         door_source: door["source"],
         regarding: %{
           carrier: "Human PIVOTING of Regarding",

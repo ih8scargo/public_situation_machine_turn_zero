@@ -957,6 +957,30 @@ async function checkHailing(pair) {
   }
   await pupil.page.reload()
   await pupil.open()
+  if (process.env.PSM_CR291_CLOSURE === "1") {
+    const before = await pupil.snapshot()
+    await pupil.press(pupil.control("ask"))
+    await pupil.part("purchasing-open").waitFor()
+    await pupil.press(pupil.part("purchasing-open"))
+    const closure = pupil.part("purchasing-closure")
+    await closure.waitFor()
+    await pupil.press(closure.locator(":scope > summary"))
+    const detail = pupil.part("purchasing-closure-reading")
+    await detail.getByText(/YT TOWARD YT TOWARD HERE.*registered SIX comparison/).waitFor()
+    for (const chart of [side, side === "A" ? "B" : "A", side]) {
+      await pupil.part("purchasing-chart").selectOption(chart)
+      assert.match(await detail.textContent(), new RegExp(`Chart ${chart}.*[.]39 saved comparison point.*[.]38 proposed point`))
+      assert.match(await detail.textContent(), /final .01 EX-TENT is available.*TURN ZERO/)
+      assert.match(await detail.textContent(), /held pending a signed Door receiving transform and inverse/)
+      assert.notEqual(await pupil.part("purchasing-closure-screen").getAttribute("data-point"), "null")
+    }
+    assert.match(await pupil.part("purchasing-reading").textContent(), /COB OUT 0[.]01 EX-TENT/)
+    const after = await pupil.snapshot()
+    assert.deepEqual(after.standing, before.standing)
+    assert.deepEqual(after.native, before.native)
+    assert.deepEqual(after.restep, before.restep)
+    await pupil.press(closure.locator(":scope > summary"))
+  }
   const restored = await stage(other)
   assert.equal((await five("read-five",other,restored.center_clip)).ordinary_five?.receipt, selected)
   if (authoredCards) {

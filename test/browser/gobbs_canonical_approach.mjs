@@ -158,6 +158,48 @@ try {
       await $("native-status").getByText(new RegExp(`FROM WITHIN ${door}.*around the fixed Seat`)).waitFor()
       const compared = await $("hook").evaluate(el =>
         window.liveSocket.owner(el).getHook(el).appliance.roomingRegard.reading.gallery)
+      if ([5, 6].includes(ordinal)) {
+        await $("rooming-pocketing").selectOption("1")
+        const closure = $("rooming-closure")
+        await closure.waitFor()
+        await click(closure.locator(":scope > summary"))
+        const detail = $("rooming-closure-reading")
+        const start = $("rooming-closure-start")
+        const resolve = $("rooming-closure-return")
+        const cancel = $("rooming-closure-cancel")
+        assert.equal(await resolve.isDisabled(), true)
+
+        const initialView = await $("aperture").getAttribute("data-view")
+        await click(start)
+        await $("native-status").getByText(/PRETEND comparison at .39/).waitFor()
+        await click(resolve)
+        await $("native-status").getByText(/back from .39 to .38.*final .01.*TURN ZERO/).waitFor()
+        assert.match(await detail.textContent(), /HOLDING IN STANDING/)
+        assert.match(await detail.textContent(), /FORE EDGE FROM TURN ZERO/)
+        assert.match(await detail.textContent(), new RegExp(ordinal === 5 ? "0[.]012289036" : "0[.]010879676"))
+        assert.notEqual(await $("rooming-closure-screen").getAttribute("data-point"), "null")
+        await $("rooming-closure-mode").selectOption("fixed_x")
+        assert.match(await detail.textContent(), /fixed native X path 0[.]010000000/)
+        assert.equal(await $("aperture").getAttribute("data-view"), initialView)
+        await $("gallery-regard-chart").selectOption("B")
+        await $("rooming-pocketing").selectOption("2")
+        assert.match(await detail.textContent(), /View B.*Pocketing 2/)
+        assert.match(await detail.textContent(), /[+]\.13 aimed \.09975 above center · inside face · .*Seat-back clear/)
+        assert.deepEqual(await read(), galleryStanding)
+
+        await click(cancel)
+        assert.equal(await start.evaluate(el => document.activeElement === el), true)
+        assert.equal(await resolve.isDisabled(), true)
+        assert.equal(await $("rooming-closure-screen").isHidden(), true)
+        await click(start)
+        await click(resolve)
+        assert.match(await detail.textContent(), /0[.]010000000/)
+        assert.deepEqual(await read(), galleryStanding)
+        await click(cancel)
+        await $("rooming-pocketing").selectOption("0")
+        await $("gallery-regard-chart").selectOption("A")
+        compared.closureReplayed = true
+      }
       if (ordinal === 2) {
         const own = compared.own_aperture
         assert.equal(own.source,"responsive-registration.json#/doors/1/points")
@@ -220,6 +262,13 @@ try {
         await $("native-status").getByText(/around the fixed Seat/).waitFor()
         await $("gallery-regard-chart").selectOption("B")
         await $("native-status").getByText(/View B.*Horse Stanchion/).waitFor()
+        if ([5, 6].includes(ordinal)) {
+          await $("rooming-pocketing").selectOption("1")
+          await click($("rooming-closure").locator(":scope > summary"))
+          assert.equal(await $("rooming-closure-return").isDisabled(), true)
+          assert.equal(await $("rooming-closure-mode").inputValue(), "bearing")
+          await $("rooming-pocketing").selectOption("0")
+        }
         await $("rooming-pocketing").selectOption("1")
         await $("native-status").getByText(/Pocketing 1.*wrong side/).waitFor()
         await $("rooming-pocketing").selectOption("2")
