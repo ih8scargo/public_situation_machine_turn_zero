@@ -197,6 +197,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
         }
       },
       regard: %{office: "OVER ACROSS BEARINGING", target: target, basis: signed_basis},
+      render: %{origin: Map.fetch!(points, corner), target: center},
       local_registrations: local_registrations,
       zeroeth:
         Map.put(Bearingings.zeroeth(chart), "source", "ProjectioningManifold.reliable/0#/guide"),

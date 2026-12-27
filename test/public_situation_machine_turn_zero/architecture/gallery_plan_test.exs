@@ -73,6 +73,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryPlanTest do
     assert gallery.post_inverse_residual < 1.0e-9
     assert gallery.plan.charts["A"].post == [[3, 0, -3], [3, 6, -3]]
     assert_in_delta gallery.selected_plan.remaining_to_shell, 0.14341649, 1.0e-7
+    assert_in_delta gallery.selected_plan.recentered_offset, 4 / 3, 1.0e-9
     assert gallery.own_aperture.first_missing == :directed_receiver
 
     [one, two] = gallery.pockets

@@ -4127,7 +4127,7 @@ class Aperture {
           const {origin, target} = registration.aimed.render
           this.viewFrom(origin, target)
         } else {
-          this.viewFrom(reading.selected.from, reading.regard.target)
+          this.viewFrom(reading.render.origin, reading.render.target)
         }
         output.dataset.reading = JSON.stringify(reading)
         output.textContent = cameraView
@@ -4622,12 +4622,17 @@ class Aperture {
       const pocket = gallery.pockets[Number(this.element("rooming-pocketing").value) - 1]
       const pockets = gallery.pockets.map(row => {
         const projected = row.pretend.inside_opening ? "within the projected Opening" : "outside the projected Opening"
-        const optical = row.shell_margin < 0 ? "outside the finite EIGHT comparison" :
-          row.optics.A.directedReceiving ? "directed comparison" : "wrong-side receiving"
+        const optics = row.optics[chart]
+        const light = optics.projection.receiving
+        const optical = row.shell_margin < 0 ? "outside the finite EIGHT comparison"
+          : optics.directedReceiving && row.eye_monitor ? "directed pair, with the Eye cut earlier by the opaque Monitor"
+          : optics.directedReceiving ? "directed comparison"
+          : light?.inside && light.signed > 0 ? `wrong-side receiving · Light at finite CENTER, signed +${light.signed.toFixed(9)} EX-TENT`
+          : "receiving pair refused"
         return `Pocketing ${row.ordinal} · PRETEND registration ${projected} · ${optical}`
       })
       const seated =
-        `FROM WITHIN ${room.id} · ${formatValue(gallery.degrees)}° around the fixed Seat. ` +
+        `FROM WITHIN ${room.id} · ${formatValue(gallery.degrees)}° around the fixed Seat. You are still seated at the Horse Stanchion. ` +
         `Its own threshold ray ${own.incidence?.inside && own.incidence.parameter > 0 ? "hits within the opening" : "misses the finite opening"}. ` +
         `${pockets.join(" · ")}. ${own.first_missing ? "This Door needs its own directed receiver." : "Mounted passage held."} Back to Gallery returns the prior Regard.`
       const next = (own.first_missing ? " This Door needs its own directed receiver." : " Mounted passage held.") +

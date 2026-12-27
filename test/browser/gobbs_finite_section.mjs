@@ -86,7 +86,14 @@ try {
     for (const name of ["lower-left", "upper-left", "upper-right", "lower-right"]) {
       await crossing.locator(`[data-understage="corner-${name}"]`).press("Enter")
       await result.getByText(new RegExp(`^${chart} · ${name} · OVER ACROSS`)).waitFor()
-      rows.push(JSON.parse(await result.getAttribute("data-reading")))
+      const reading = JSON.parse(await result.getAttribute("data-reading"))
+      await page.waitForFunction(({origin, target}) => {
+        const node = document.querySelector("#at-rest-hook")
+        const {camera, model} = window.liveSocket.owner(node).getHook(node).appliance
+        return camera.position.toArray().every((axis, i) => Math.abs(axis - origin[i]) < 1e-6) &&
+          model.view.center.toArray().every((axis, i) => Math.abs(axis - target[i]) < 1e-6)
+      }, reading.render)
+      rows.push(reading)
     }
     assert.equal(new Set(rows.map(row => JSON.stringify(row.selected.from))).size, 4)
     assert.ok(rows.every(row => row.selected.inverse_residual < 1e-9))
@@ -110,6 +117,8 @@ try {
     cornerReadings[chart] = rows
   }
   assert.notDeepEqual(cornerReadings.A[0].regard.target, cornerReadings.B[0].regard.target)
+  assert.notDeepEqual(cornerReadings.A[0].selected.from, cornerReadings.B[0].selected.from)
+  assert.deepEqual(cornerReadings.A.map(row => row.render), cornerReadings.B.map(row => row.render))
   for (const key of ["from","toward"]) {
     const [x,y,z]=cornerReadings.A[0].zeroeth[key]
     assert.deepEqual(cornerReadings.B[0].zeroeth[key],[x+3,z+5.02,.4-y])
