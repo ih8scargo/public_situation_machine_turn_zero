@@ -1648,3 +1648,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-292 · Receiving Return](gobbs-groundward-standing/cr292-one-line/receiving.md) · ONE E-MERGING-MENTING Line and the entering CR-291 seal.
 
 [Gobbs CR-292 ONE E-MERGING-MENTING Line · Worked Return](gobbs-groundward-standing/cr292-one-line/interim.md) · Original authored address, placed coil and Letter cage, NINTH control and exact receiving refusal.
+
+[Gobbs CR-292 · Groundward Rugging and Steering Wheel Receiving](gobbs-groundward-standing/cr292-rugging-steering/receiving.md) · December 27 continuation.
