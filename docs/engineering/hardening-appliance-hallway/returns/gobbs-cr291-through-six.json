@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "1c102b1aecb8b79aadcc34e3f55e3d4416f6c95a",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr291-through-six.json"
+  },
+  "candidate": "fe2d15a093211077c51582d1cdae97299c6f2e7f",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "Both authenticated arcs retain the authorized original and the held Door Cross. Cards TWO and FIVE give the two ends of the still-missing signed forward placement and inverse. The two Door ONE locative receipts and fourteen refusals retain their own eligibility."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The Gallery gives the first Seat-back encounter, both cuts, and Return; it retains the independent TABLE Camera and Monitor comparisons. The Motor Card relates the five stations to the same placed winding and Letter occurrences."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "26 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The earlier Both HALFs executable recorded 926 tests, one inherited signed SOUNDING failure involving assets/js/app.js and one skip. This executable has the scoped verification recorded here.",
+      "evidence": {
+        "commit": "fbf2f50d200d1730c0dbb90ed9d2ca9d937552c2",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr291-through-six/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "The exact Gallery replay exercised sixteen prepared Eye comparisons across pointer, touch and keyboard. The signed CAP, preserved opaque Monitor, reversible virtual UP trials, Cards, Station circuit and both authenticated Harbor courses passed.",
+      "evidence": {
+        "commit": "fbf2f50d200d1730c0dbb90ed9d2ca9d937552c2",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr291-through-six/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr291-through-six",
+      "served": "fe2d15a093211077c51582d1cdae97299c6f2e7f",
+      "check": "test/browser/gobbs_canonical_approach.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
