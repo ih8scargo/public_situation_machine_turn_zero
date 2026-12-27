@@ -1774,3 +1774,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-291 FOUR and FIVE emergency addendum continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr291-four-five-addendum-receiving.md) · [Interim Return](earline-head-cr291-four-five-addendum-interim.md).
 
 - **CR-291 Emergency FOUR and FIVE · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr291-four-five-receiving.md).
+
+- **CR-291 Emergency Addendum on Particularizing through FOUR and FIVE · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal Worked Return](earline-tail-cr291-four-five-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr291-four-five/return.json).
