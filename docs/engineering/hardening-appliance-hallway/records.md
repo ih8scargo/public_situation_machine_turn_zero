@@ -1742,3 +1742,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-290 four-by-four Wall · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal Entering Worked Return](earline-tail-cr290-wall-entering.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr290-wall-entering/return.json).
 
 - **CR-290 Authored Purchase, Door TWO and Machine Atlas · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr290-atlas-receiving.md).
+
+- **CR-290 Door TWO and Atlas continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr290-door-two-atlas-receiving.md).
