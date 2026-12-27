@@ -171,6 +171,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.ThereHereRegard do
     }
   end
 
+  @doc "Carry the filed opening E in both directions through its own signed SEAM frame."
+  def detent_reference(chart) when chart in ~w(A B) do
+    opening = opening()
+    e = opening.e
+    forward = signed([e.from, e.toward], chart)
+    tangents = Enum.map([e.start_tangent, e.end_tangent], &vector(&1, chart))
+    [first, last] = tangents
+    remaining = :math.sqrt(2)
+
+    %{
+      source: opening.source,
+      chart: chart,
+      mark: "E",
+      addresses: e.addresses,
+      forward: forward,
+      inverse: Enum.reverse(forward),
+      forward_tangents: tangents,
+      inverse_tangents: [scale(last, -1), scale(first, -1)],
+      native_return: Enum.map(forward, &CardRelationings.native_point(&1, chart)),
+      filed_extent: e.developed,
+      appointed_seam_reference: %{
+        whole: 2,
+        developed: 2 - remaining,
+        remaining_at_zero: remaining
+      },
+      mounted_receiver: nil
+    }
+  end
+
   defp opening_span(letters) do
     samples = Enum.flat_map(letters, & &1["samples"])
     first = hd(samples)

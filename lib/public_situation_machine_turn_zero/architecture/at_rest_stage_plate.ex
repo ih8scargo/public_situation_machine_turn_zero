@@ -372,7 +372,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
         boundaries: calibration.boundaries,
         calibration: calibration.offices,
         furnishing: ~w(LARGE MEDIUM LITTLE),
-        traversaling: ~w(LITTLE MEDIUM LARGE)
+        traversaling: ~w(LITTLE MEDIUM LARGE),
+        shared_e:
+          PublicSituationMachineTurnZero.Architecture.ThereHereRegard.detent_reference(
+            tuple.chart
+          )
       }
     }
   end

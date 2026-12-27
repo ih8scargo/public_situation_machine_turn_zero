@@ -69,18 +69,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
       motor_card = CardMotor.face(cards["ordinal"], "A")
       segment = [from, toward]
       [gauge_from, gauge_toward] = gauge.section
+      filed_direction = if reverse, do: [toward, from], else: [from, toward]
+
+      scope = %{
+        holding: holding,
+        turn: binding.turn,
+        authored_revision: binding.term,
+        file: binding.file,
+        road_revision: revision
+      }
 
       %{
         station: toy_station(),
         phase: Map.take(turn["deformation"], ~w(fraction carried)),
-        source: %{
-          holding: holding,
-          turn: binding.turn,
-          authored_revision: binding.term,
-          file: binding.file,
-          road_revision: revision,
-          motor_card: Map.take(motor_card, ~w(id ordinal source))
-        },
+        source: Map.put(scope, :motor_card, Map.take(motor_card, ~w(id ordinal source))),
         tick_seconds: @tick,
         settings: %{working: @working_acceleration, maxSpeed: @max_speed},
         drive: %{distance: distance, velocity: 0, reverse: reverse},
@@ -93,9 +95,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
         seat_back_comparison: %{
           stock: gauge.stock,
           fixed_ray: seat_back_hits(gauge.stock, gauge.section),
-          filed_road:
-            seat_back_hits(gauge.stock, if(reverse, do: [toward, from], else: [from, toward])),
-          station_binding: nil
+          filed_road: seat_back_hits(gauge.stock, filed_direction),
+          station_binding: road_gauge(scope, filed_direction, :registered_road)
         },
         gauge_pose:
           Map.merge(ordered_pose(gauge_from, unit(sub(gauge_toward, gauge_from))), %{
@@ -151,14 +152,43 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
         displacement_components: displacement_components(movement),
         realized_seat_back:
           seat_back_hits(scope.gauge_pose.seat_back, [scope.road_pose.origin, position]),
+        station_binding:
+          road_gauge(scope.source, [scope.road_pose.origin, position], :realized_tick),
         station_arrival: nil,
         refusal:
-          "The ordinary tick is registered. Its common signed Road-to-Gauge transform is held."
+          "The ordinary tick has a signed Gauge comparison. Arrival awaits a unique finite receiver and elected LOCK."
       })
     end
   end
 
   def treadmill_tick(_, _), do: nil
+
+  defp road_gauge(scope, [_, point] = segment, phase) do
+    cut = finite_station_course(segment, "A")
+
+    %{
+      source: scope,
+      phase: phase,
+      gauge: cut.source,
+      charts:
+        Map.new(~w(A B), fn chart ->
+          signed = CardRelationings.point(point, chart)
+
+          {chart,
+           station_reference(signed, chart)
+           |> Map.take([:point, :native, :control, :separation, :distance, :inverse_residual])}
+        end),
+      forward: cut.forward,
+      inverse: cut.reciprocal,
+      finite_crossing: cut.forward.crosses_both,
+      arrival: nil,
+      first_missing:
+        if(cut.forward.crosses_both,
+          do: :unique_elected_gauge_receiver_and_lock,
+          else: :finite_gauge_crossing
+        )
+    }
+  end
 
   defp signed_road_point(point, [from, toward]) do
     segment = sub(toward, from)

@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhReference do
     FurnishingSurface,
     ProjectioningManifold,
     ResponsiveApproach,
+    SeventhPivot,
     SheetAugmentation,
     TheatreStanding,
     TransverseRegarding,
@@ -61,6 +62,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhReference do
     guide = reliable["guide"]
     half_sections = CardThreshold.source()["seam"]["halfSections"]
     [middle | _] = hd(half_sections)["path"]
+    seams = SeventhPivot.seam_reference(face)
 
     %{
       "appointment" => @appointment,
@@ -109,9 +111,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhReference do
         "nativeQuarterStart" => middle,
         "cageMouth" => ribbon["reservation"]["opening"],
         "cageChart" => ribbon["reservation"]["frame"],
-        "sixth" => nil,
-        "seventh" => nil,
-        "commonPoint" => nil,
+        "sixth" => seams.sixth,
+        "seventh" => seams.seventh,
+        "commonPoint" => seams.common_point,
+        "purchaseReference" => seams.purchase,
+        "mountedCommonPoint" => seams.mounted_common_point,
         "triangleRequired" => ["directedSixthLeg", "directedSeventhLeg", "mountedCageCommonPoint"]
       },
       "bar" => %{

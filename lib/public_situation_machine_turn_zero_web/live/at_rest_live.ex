@@ -170,7 +170,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         operative_stock: stock,
         basis_a: nil,
         succession: succession,
-        rugging_steering_reference: if(succession, do: Jason.encode!(RuggingSteering.reference())),
+        rugging_steering_reference:
+          if(succession, do: Jason.encode!(RuggingSteering.reference())),
         seventh_pivot_reference: if(succession, do: Jason.encode!(SeventhPivot.reference())),
         two_zero_localities: succession && launch[:two_zero_localities] == true,
         ninth_preview: ninth_preview,
@@ -241,19 +242,21 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
-  defp valid_rugging_view?(%{
-         "center" => [x, y, z],
-         "yaw" => yaw,
-         "elevation" => elevation,
-         "range" => range,
-         "zoom" => zoom,
-         "chart" => chart,
-         "wheel_chart" => wheel_chart,
-         "target" => target,
-         "pose" => pose,
-         "quarter" => quarter,
-         "counter" => counter
-       } = view) do
+  defp valid_rugging_view?(
+         %{
+           "center" => [x, y, z],
+           "yaw" => yaw,
+           "elevation" => elevation,
+           "range" => range,
+           "zoom" => zoom,
+           "chart" => chart,
+           "wheel_chart" => wheel_chart,
+           "target" => target,
+           "pose" => pose,
+           "quarter" => quarter,
+           "counter" => counter
+         } = view
+       ) do
     map_size(view) == 11 and chart in ~w(A B) and wheel_chart in ~w(A B) and
       quarter in ~w(0 1 2 3 4) and is_boolean(counter) and target in RuggingSteering.target_ids() and
       (is_nil(pose) or pose in RuggingSteering.pose_names()) and
@@ -1106,7 +1109,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          %{} = proposal <- GalleryInspection.pretend(gallery, params) do
       {:reply, %{rooming_inspection: proposal}, socket}
     else
-      _ -> {:reply, %{refusal: "Elect the current Gallery Door and enter a valid viewpoint."}, socket}
+      _ ->
+        {:reply, %{refusal: "Elect the current Gallery Door and enter a valid viewpoint."},
+         socket}
     end
   end
 
@@ -2771,16 +2776,19 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           if valid_rugging_view?(view) do
             {:reply, %{bookmark: Phoenix.Token.encrypt(socket, salt, {binding, view})}, socket}
           else
-            {:reply, %{refusal: "Recover the registered target and camera before saving."}, socket}
+            {:reply, %{refusal: "Recover the registered target and camera before saving."},
+             socket}
           end
 
-        %{"action" => "recall", "bookmark" => token} when is_binary(token) and byte_size(token) < 4096 ->
+        %{"action" => "recall", "bookmark" => token}
+        when is_binary(token) and byte_size(token) < 4096 ->
           case Phoenix.Token.decrypt(socket, salt, token, max_age: :infinity) do
             {:ok, {^binding, view}} ->
               {:reply, %{view: view}, socket}
 
             _ ->
-              {:reply, %{refusal: "The saved Regard belongs to a different owner, source or occasion."},
+              {:reply,
+               %{refusal: "The saved Regard belongs to a different owner, source or occasion."},
                socket}
           end
 
@@ -2789,7 +2797,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       end
     else
       _ ->
-        {:reply, %{refusal: "Recover your authenticated current HERE before using a saved Regard."},
+        {:reply,
+         %{refusal: "Recover your authenticated current HERE before using a saved Regard."},
          socket}
     end
   end
@@ -3879,7 +3888,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
                 case Grounding.meet_netting(owner, holding, expected, lock, held, prior, next) do
                   {:ok, {receipt, first}} ->
-                    Map.merge(reply, %{receipt: receipt, detent: first})
+                    Map.merge(reply, %{
+                      receipt: receipt,
+                      detent: first,
+                      locative_detent:
+                        AtRestObservationaryNetting.locative_detent(receipt, params["chart"])
+                    })
 
                   _ ->
                     Map.put(
@@ -3942,7 +3956,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             reading.reference
           )
 
-        put_in(read, [:disposition, :appointed_netting], receipt)
+        AtRestObservationaryNetting.with_netting_receipt(read, receipt, reading.chart)
       end
 
     Map.put(reading, :grounding_registration, read)

@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNettingSweep do
     CardThreshold,
     ClaspedSections,
     ProjectioningManifold,
+    ReceivedHailing,
     ResponsiveApproach
   }
 
@@ -119,11 +120,45 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNettingSweep do
         reverse_direction: sub(seat, centered.center),
         seat_in_centered_basis: CardThreshold.chart(seat, centered.center, centered.basis)
       },
-      opposite_face_correspondence: nil
+      opposite_face_correspondence: opposite_faces(centered, locked, reading, elected)
     }
   end
 
   def centered(_, _, _), do: nil
+
+  defp opposite_faces(near, rear, reading, elected) do
+    near_frame = %{"center" => near.center, "basis" => near.basis}
+    rear_frame = %{"center" => rear.center, "basis" => rear.basis}
+    [a, b, c, d] = reading.crossing.corners
+    [e, f, g, h] = elected.corners
+
+    %{
+      qualification: :registered_face_comparison,
+      near: %{
+        source: reading.crossing.source,
+        ordered_four: [a, b, c, d],
+        center: near.center,
+        normal: List.last(near.basis)
+      },
+      rear: %{
+        source: elected.reference,
+        ordered_four: [e, f, g, h],
+        center: rear.center,
+        normal: List.last(rear.basis)
+      },
+      near_toward_rear: %{
+        direction: sub(rear.center, near.center),
+        boundary: ReceivedHailing.face_coordinates([a, b, c, d], near_frame, rear_frame)
+      },
+      rear_toward_near: %{
+        direction: sub(near.center, rear.center),
+        boundary: ReceivedHailing.face_coordinates([h, g, f, e], rear_frame, near_frame)
+      },
+      opposite_regard: %{degrees: 180, ordered_local_signs: [-1, 1, -1]},
+      common_mounted_boundary: nil,
+      first_missing: :same_occurrence_finite_opposite_face_mate
+    }
+  end
 
   defp source_frame(%{center: center, basis: basis} = frame, [a, b, c, d] = corners) do
     offsets =

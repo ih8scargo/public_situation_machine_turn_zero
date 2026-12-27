@@ -5,8 +5,9 @@ import {randomUUID} from "node:crypto"
 const url = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const database = process.env.PSM_DEV_DATABASE
-assert.equal(url, "http://127.0.0.1:4371/machine/at-rest")
-assert.equal(database, "psm_thirtieth_gobbs_cr221_candidate")
+const bindingRound = process.env.PSM_CR292_BINDINGS === "1"
+assert.equal(url, bindingRound ? "http://127.0.0.1:4435/machine/at-rest" : "http://127.0.0.1:4371/machine/at-rest")
+assert.equal(database, bindingRound ? "psm_thirtieth_restep_cr292_bindings" : "psm_thirtieth_gobbs_cr221_candidate")
 assert.match(build, /^[a-f0-9]{40}$/)
 
 const password = "fixture-only-" + randomUUID()
@@ -39,7 +40,7 @@ const output = execFileSync("mix", ["run", "-e", `
     {:ok, entrance} = CoStewardingProfile.claim(owner, name, password, preserve_standing: true)
     {:ok, _, file} = Grounding.ordinary_resources(entrance, "personal", ["garden"], "garden-notes", 0)
     {:ok, _} = Grounding.card_event(entrance, :ft, "ordinary_text", %{
-      "turn" => "0", "text" => "Identical disposable Groundward text",
+      "turn" => "0", "text" => if(System.get_env("PSM_CR292_BINDINGS") == "1", do: "E", else: "Identical disposable Groundward text"),
       "draft_source" => %{"path" => ["garden"], "descriptor" => file}
     }, CardMotor.initial())
   end
@@ -125,7 +126,13 @@ async function read(profile, pointer) {
 
     const a = await packet()
     assert.equal(a.registration.centered.ordered_face_references, 8)
-    assert.equal(a.registration.centered.opposite_face_correspondence, null)
+    const faces = a.registration.centered.opposite_face_correspondence
+    assert.equal(faces.near.ordered_four.length, 4)
+    assert.equal(faces.rear.ordered_four.length, 4)
+    assert.equal(faces.opposite_regard.degrees, 180)
+    assert.ok(faces.near_toward_rear.boundary.every(point => point.reverse_residual < 1e-9))
+    assert.equal(faces.common_mounted_boundary, null)
+    await reading.getByText(/Near .* Rear .*mounted common boundary held/).waitFor()
     await netting.locator('[data-en-net-move="right"]').click()
     await page.waitForFunction(() => {
       const node = document.querySelector("#at-rest-hook")
@@ -185,7 +192,14 @@ async function read(profile, pointer) {
     assert.ok(receipt.selection.pointing.pointed_extent > 0)
     assert.equal(receipt.selection.pointing.finite, true)
     assert.deepEqual(receipt.selection.pointing.from, a.registration.pointing.from)
-    assert.deepEqual(receipt.selection.centered, a.registration.centered)
+    assert.deepEqual(receipt.selection.centered, {...a.registration.centered, opposite_face_correspondence: null})
+    assert.equal(after.registration.disposition.locative_detent.receipt, receipt.reference)
+    assert.equal(after.registration.disposition.locative_detent.e.mark, "E")
+    if (bindingRound) {
+      assert.equal(receipt.authored_e.mark, "E")
+      assert.equal(receipt.authored_e.address, 1)
+      await reading.getByText(/Same authored E · address 1/).waitFor()
+    }
     assert.equal(receipt.moved_pointing.finite, false)
     assert.equal(receipt.moved_pointing.pointed_extent, null)
     await reading.getByText(/Filed Pointed EX-TENT · native A/).waitFor()
@@ -268,7 +282,9 @@ try {
   assert.notEqual(a.elected_cross.file.file, b.elected_cross.file.file)
   const receipt = a.disposition.appointed_netting
   console.log(JSON.stringify({
-    witness: "CR-221 · two authenticated owners, pointed extent, durable Netting, LOCK and TURN retained",
+    witness: "Two authenticated owners, finite faces, signed E, durable Netting, LOCK and TURN retained",
+    build,
+    authoredE: receipt.authored_e?.mark ?? null,
     pointedExtent: receipt.selection.pointing.pointed_extent,
     originalParameter: receipt.selection.pointing.incidence.parameter,
     movedFinite: receipt.moved_pointing.finite,

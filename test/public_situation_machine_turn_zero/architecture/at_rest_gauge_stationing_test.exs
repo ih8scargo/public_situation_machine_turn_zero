@@ -82,7 +82,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGaugeStationingTest 
       refute control.forward.crosses_both
       refute control.reciprocal.crosses_both
       assert Enum.all?(read.stationings.control, &(&1.inverse_residual < 1.0e-9))
-      assert read.stationings.station_binding == nil
+      assert read.stationings.station_binding.phase == :registered_reference
+      assert read.stationings.station_binding.endpoints == read.stationings.forward
+      assert read.stationings.station_binding.reciprocal == read.stationings.reciprocal
+      refute read.stationings.station_binding.installed
       assert read.bellows.station_transform == nil
       assert read.station_arrival == nil
     end

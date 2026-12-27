@@ -283,7 +283,9 @@ async function inspectSurfacing(pupil, teacher, pair) {
     const read = first.clip.groundward_incidence
     assert.equal(read.ninth.id, "ninth-flat")
     assert.deepEqual(read.choices.map(row => row.address), Array.from({length:16}, (_, i) => i))
-    assert.equal(read.sq_binding, null)
+    assert.equal(read.sq_binding.ordered_four.length, 4)
+    assert.ok(read.sq_binding.inverse_residual < 1e-9)
+    assert.equal(read.sq_binding.installed_crossing, null)
     for (const row of read.choices) {
       const chosen = await clip("regard", row.address)
       assert.ok(chosen.clip, chosen.refusal)
@@ -1603,7 +1605,8 @@ try {
     assert.deepEqual(bridge.cushioning.comparison_quanta, [3, 2, 3])
     assert.deepEqual(bridge.cushioning.proportional_24, [9, 6, 9])
     assert.deepEqual(bridge.helix.stations.map(station => station.index), [0, 2, 4, 8])
-    assert.equal(bridge.common_seam, null)
+    assert.equal(bridge.common_seam.common_point.id, "cb:yt-pipe/station/24")
+    assert.equal(bridge.common_seam.mounted_common_point, null)
     assert.equal(bridge.hip.mounted_w_m, null)
     assert.equal(bridge.caging.mounted_toes, null)
     assert.deepEqual(joined.section.authored_extent, shared.source.extent)

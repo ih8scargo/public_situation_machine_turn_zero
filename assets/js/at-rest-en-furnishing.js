@@ -1324,7 +1324,10 @@ export class AtRestEnFurnishing {
     }, reply => {
       if (this.netting !== reading) return
       const registration = reading.grounding_registration
-      if (reply.receipt) registration.disposition.appointed_netting = reply.receipt
+      if (reply.receipt) {
+        registration.disposition.appointed_netting = reply.receipt
+        registration.disposition.locative_detent = reply.locative_detent
+      }
       if (reply.detent) this.element("netting-status").textContent =
         "PRETEND Detent · last edge cleared. Netting registered in this TURN."
       else if (reply.refusal && this.nettingSweep === gesture) {
@@ -1364,6 +1367,9 @@ export class AtRestEnFurnishing {
     const registration = read.grounding_registration
     const receipt = registration?.disposition.appointed_netting
     const placed = registration?.centered
+    const faces = placed?.opposite_face_correspondence
+    const sharedE = registration?.disposition.shared_e_receiver
+    const detent = registration?.disposition.locative_detent
     const filed = receipt?.selection?.pointing
     const extent = pointing => pointing.finite
       ? `${pointing.pointed_extent.toFixed(8)} EX-TENT`
@@ -1383,7 +1389,18 @@ export class AtRestEnFurnishing {
         `${registration.axle.points.length} filed ROOMING thresholds · EYE on the signed axle`,
         ...(placed ? [
           `Seated ↔ Regarding · ${point(placed.seated_to_regarding.from)} ↔ ${point(placed.seated_to_regarding.toward)}`,
-          `Crossing FOUR and LOCK FOUR · ${placed.ordered_face_references} ordered references · normal dot ${placed.signed_normal_dot.toFixed(6)} · cubical opposite face held`
+          `Crossing FOUR and LOCK FOUR · ${placed.ordered_face_references} ordered references · normal dot ${placed.signed_normal_dot.toFixed(6)}`
+        ] : []),
+        ...(faces ? [
+          `Near ${point(faces.near.center)} ↔ Rear ${point(faces.rear.center)} · 180° opposite Regard · ordered boundary inverse · mounted common boundary held`
+        ] : []),
+        ...(sharedE ? [
+          `E · filed addresses ${sharedE.addresses.join(", ")} · ${sharedE.forward.map(point).join(" → ")} · reverse ${sharedE.inverse.map(point).join(" → ")} · mounted receiving held`,
+          `SEAM ${sharedE.appointed_seam_reference.developed.toFixed(9)} developed · ${sharedE.appointed_seam_reference.remaining_at_zero.toFixed(9)} at ZERO`
+        ] : []),
+        ...(detent ? [
+          `Locative PRETEND Detent · authorized TURN ${detent.source.turn} · ${detent.receipt}`,
+          ...(detent.authored_e ? [`Same authored E · address ${detent.authored_e.address} · TERM ${detent.source.term}`] : [])
         ] : []),
         ...(receipt ? [`Appointed PRETEND Netting · TURN ${receipt.identity.turn} · ${receipt.reference}`] : []),
         ...(filed ? [

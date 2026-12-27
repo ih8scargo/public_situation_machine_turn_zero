@@ -81,7 +81,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardIncidence 
         },
         unit_diagonal: :math.sqrt(2),
         ground_diagonal: norm(sub(Enum.at(ground.corners, 2), hd(ground.corners))),
-        sq_binding: manifold.common_square_binding,
+        sq_binding:
+          Map.merge(manifold.common_square_binding, %{
+            current_registration: clip.registration,
+            finite_near: surface(source, near, inverse),
+            finite_far: surface(far.source, far.corners, inverse)
+          }),
         place: place,
         physical_place: nil,
         resource: "External editing requires a separately available, authorized source.",

@@ -73,7 +73,9 @@ defmodule PublicSituationMachineTurnZero.ChairTest do
       assert length(circuit.local_squares) == 4
       assert length(Enum.flat_map(circuit.local_squares, & &1.corners)) == 16
       assert hd(circuit.circuit) == List.last(circuit.circuit)
-      refute circuit.common_square_binding
+      assert length(circuit.common_square_binding.ordered_four) == 4
+      assert circuit.common_square_binding.inverse_residual < 1.0e-9
+      refute circuit.common_square_binding.installed_crossing
 
       for angle <- [0, 30, 60, 90] do
         body = EmbodiedRegarding.read(angle, "monitorPlane", nil, side)

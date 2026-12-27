@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeventhBridge do
     HelicalNext,
     ReciprocalRegistration,
     SameMaterialSource,
+    SeventhPivot,
     TraversalingPurchase
   }
 
@@ -85,7 +86,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeventhBridge do
           mounted_toes: nil
         },
         helix: helical_reference(chart),
-        common_seam: nil
+        common_seam:
+          SeventhPivot.seam_reference(chart)
+          |> Map.put(
+            :selected_occurrence,
+            Map.take(selected, [:registration, :screen, :term, :road, :extent])
+          )
       }
     else
       _ -> nil

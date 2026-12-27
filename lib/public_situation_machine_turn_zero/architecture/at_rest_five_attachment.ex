@@ -8,11 +8,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
     ClaspedSections,
     ProjectioningManifold,
     CardRelationings,
+    CardThreshold,
     DirectedHarbor,
     FirstXtLineage
   }
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [dot: 2, norm: 1, sub: 2]
 
   @requirements [
     %{
@@ -258,20 +259,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
          %{"occasion" => ^occasion, "holding" => holding} <- touch,
          %{receipt: ^receipt, recipient: %{holding: ^holding}, seat: %{occasion: ^occasion}} <-
            mounting do
-      placement =
-        if source && course[:section] do
-          %{
-            source: %{section: course[:reference], datum: source.datum.reference},
-            receiver: %{
-              door: held.door,
-              face: held.face.source,
-              pocket: pocket,
-              datum: held.datum
-            },
-            forward: nil,
-            inverse: nil
-          }
-        end
+      placement = door_coordinates(source, course, held, pocket, chart)
 
       %{
         held: Map.take(held, [:door, :point, :datum, :face, :line, :address, :original_chart]),
@@ -282,7 +270,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
         fifth_point: nil,
         first_missing:
           if(placement,
-            do: :signed_door_receiving_transform,
+            do: placement.first_missing,
             else: :authorized_material_point_and_datum
           )
       }
@@ -296,6 +284,70 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
         }
     end
   end
+
+  defp door_coordinates(
+         %{point: point, datum: datum, mark: %{}},
+         %{section: %{} = section} = course,
+         held,
+         pocket,
+         chart
+       ) do
+    %{origin: origin, basis: basis, four: corners} = held.face
+    local = CardThreshold.chart(point, origin, basis)
+    returned = CardThreshold.resolve(local, origin, basis)
+    [u, v, signed_gap] = local
+    [a, b, _, d] = corners
+    width = norm(sub(b, a))
+    height = norm(sub(d, a))
+    uv = [u / width, v / height]
+    closed = Enum.all?(uv, &(&1 >= -1.0e-9 and &1 <= 1.0 + 1.0e-9))
+    native_point = CardRelationings.native_point(returned, chart)
+
+    %{
+      qualification: :original_in_signed_receiver_coordinates,
+      chart: chart,
+      source: %{
+        section: course.reference,
+        order: section.source_order,
+        datum: datum.reference,
+        original_normal: datum.normal,
+        ordered_faces: course[:source_material_faces]
+      },
+      receiver: %{
+        door: held.door,
+        face: held.face.source,
+        pocket: pocket,
+        datum: held.datum,
+        ordered_four: corners,
+        origin: origin,
+        basis: basis
+      },
+      forward: %{
+        point: point,
+        local: local,
+        uv: uv,
+        signed_gap: signed_gap,
+        normal_dot: dot(datum.normal, List.last(basis))
+      },
+      inverse: %{
+        local: local,
+        returned: returned,
+        native: native_point,
+        residual: norm(sub(returned, point))
+      },
+      finite:
+        cond do
+          not closed -> :outside_face
+          abs(signed_gap) > 1.0e-9 -> :off_face
+          Enum.all?(uv, &(&1 > 1.0e-9 and &1 < 1.0 - 1.0e-9)) -> :interior
+          true -> :boundary
+        end,
+      mounted_transform: nil,
+      first_missing: :authorized_same_occurrence_door_receiving_mate
+    }
+  end
+
+  defp door_coordinates(_, _, _, _, _), do: nil
 
   @doc "Display the authorized original beside, and separate from, the held Door purchase."
   def door_card_read(%{chart: source_chart} = five, native, chart) do

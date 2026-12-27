@@ -209,7 +209,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   defp netting_context(row, owner, holding, [_, _, _] = expected, reference) do
     with true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
          {:ok, scope, %{"cardMotor" => cards} = lane} <- filing_lane(row, holding),
-         %{"draftSource" => draft, "text" => text} <- FurnishingSurface.read(cards),
+         %{"draftSource" => draft, "text" => text} = surface <- FurnishingSurface.read(cards),
          root <- registration_root(owner, scope, lane, cards, row.revision),
          %{status: "registered", file: file} = prepared <-
            registered_file(root, lane, draft, "authored PRETEND", owner) do
@@ -221,9 +221,20 @@ defmodule PublicSituationMachineTurnZero.Grounding do
         "turn" => root.turn
       }
 
-      {:ok, scope, lane, Map.put(root, :files, %{prepared: prepared}), identity}
+      root = Map.merge(root, %{files: %{prepared: prepared}, authored_e: exact_draft_e(surface)})
+      {:ok, scope, lane, root, identity}
     end
   end
+
+  defp exact_draft_e(%{
+         "text" => "E",
+         "draftSource" => source,
+         "authoredMarks" => %{"source" => source, "marks" => [%{"mark" => "E"} = mark]}
+       }) do
+    Map.take(mark, ~w(identity address mark))
+  end
+
+  defp exact_draft_e(_), do: nil
 
   defp store_netting(row, scope, lane, root, identity, registration, displacement) do
     %{elected_cross: elected, sweep: sweep, crossing: crossing} = registration
@@ -239,7 +250,9 @@ defmodule PublicSituationMachineTurnZero.Grounding do
         address: elected.address,
         road: elected.road,
         pointing: pointing,
-        centered: registration.centered
+        # The directed face comparison is recomputable readback. Preserve the
+        # persisted selection identity across versions and ordinary replay.
+        centered: Map.replace(registration.centered, :opposite_face_correspondence, nil)
       })
 
     receipts = lane["observationaryNetting"] || %{}
@@ -266,6 +279,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
             standing_landinging: root.locative,
             selection: selection,
             prepared_four: prepared_four,
+            authored_e: root.authored_e,
             file: elected.file,
             pocket: elected.pocket,
             address: elected.address,

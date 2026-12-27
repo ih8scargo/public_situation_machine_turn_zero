@@ -36,6 +36,45 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhPivot do
   @cells @pipe.source_geometry.cells
   @precision 48
 
+  @doc "Read the existing native 20 → 24 → 28 ordered legs separately from a mounted joint."
+  def seam_reference(chart) when chart in ~w(A B) do
+    ring = AtRestStationRegistration.ring(chart)
+    stations = Map.new(ring.stations, fn row -> {List.last(row.address), row} end)
+
+    leg = fn ids ->
+      rows = Enum.map(ids, &stations[&1])
+      from = hd(rows).point
+      toward = List.last(rows).point
+
+      %{
+        stations: rows,
+        direction: sub(toward, from),
+        inverse: Enum.reverse(rows),
+        inverse_direction: sub(from, toward),
+        ideal_degrees: 45
+      }
+    end
+
+    %{
+      source: %{native: ring.revision, namespace: ring.namespace, motor: @motor},
+      chart: chart,
+      sixth: leg.(20..24),
+      seventh: leg.(24..28),
+      common_point: stations[24],
+      native_up:
+        CardRelationings.point([0, 1, 0], chart) |> sub(CardRelationings.point([0, 0, 0], chart)),
+      purchase: %{
+        available: 0.01,
+        comparison: 0.005,
+        comparison_direction: if(chart == "A", do: [0, 0, 1], else: [0, 1, 0]),
+        mounting: nil
+      },
+      fixed_six: true,
+      mounted_common_point: nil,
+      first_missing: :same_occurrence_mounted_cage_common_point
+    }
+  end
+
   def reference do
     ring = AtRestStationRegistration.ring("A")
     stations = Map.new(ring.stations, fn row -> {List.last(row.address), row} end)

@@ -766,6 +766,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
 
   def depth_gap(_, _), do: nil
 
+  @doc "Read a fixed point in each ordered face frame and measure the signed round trip."
+  def face_coordinates(points, issuing, receiving),
+    do: reciprocal_coordinates(points, issuing, receiving)
+
   defp transport(point, from, to) do
     local = CardThreshold.chart(point, from["center"], from["basis"])
     world = CardThreshold.resolve(local, from["center"], from["basis"])

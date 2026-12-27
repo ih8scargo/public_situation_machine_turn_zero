@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
     Bearingings,
     BowStringRegard,
     CardRelationings,
+    CardThreshold,
     ClaspedSections,
     Computatorium,
     FurnishingSurface,
@@ -79,7 +80,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
         selected_comparison:
           line(five.center, clip.clip.tip, "Accepted FIVE · " <> clip.clip.choice, chart)
       },
-      cob: cob_read(retained, five, groundward, gallery, chart)
+      cob: cob_read(retained, five, groundward, gallery, near, clip)
     }
   end
 
@@ -242,8 +243,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
     end
   end
 
-  defp cob_read(retained, prepared, groundward, gallery, chart) do
-    up = unit(ClaspedSections.vector(Computatorium.axes().up, chart))
+  defp cob_read(retained, prepared, groundward, gallery, near, %{chart: chart} = clip) do
+    axes = Computatorium.axes()
+    up = unit(ClaspedSections.vector(axes.up, chart))
+    out = unit(ClaspedSections.vector(axes.out, chart))
+    here = ProjectioningManifold.reliable()["here"]
+    prepared_here = CardRelationings.point(here["center"], chart)
+    screen = retained && retained.screen
+    maximum = maximum_offset(chart, up)
+
+    current =
+      clip
+      |> Map.take([:registration, :receiver, :pathway, :term, :turn])
+      |> Map.put(:reference, maximum.reference)
 
     %{
       office: "Human COB · BOBBINING STRINGING · OAG Regarding",
@@ -255,21 +267,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
           qualification: :prepared
         },
         near_actual: %{
+          scope: current,
           origin: gallery.threshold,
           origin_source: gallery.threshold_source,
+          reference: elevation_reference(gallery.threshold, near, up, out, chart),
+          first_missing: :same_owner_actual_near_approach,
           required: "same-owner actual Near approach and finite aperture incidence",
           actual: nil
         },
         down_under_originating_actual: %{
+          scope: current,
           origin: groundward.center,
           origin_source: groundward.source,
+          reference: elevation_reference(groundward.center, screen || prepared, up, out, chart),
+          first_missing: :same_owner_down_under_originating_face,
           required: "same-owner actual Down-Under origin-to-face elevation and incidence",
           actual: nil
         },
         down_under_upstanding_actual: %{
-          prepared_origin:
-            ProjectioningManifold.reliable()["here"]["center"] |> CardRelationings.point(chart),
+          scope: current,
+          prepared_origin: prepared_here,
           prepared_origin_source: "ProjectioningManifold.reliable/0#/here",
+          reference: elevation_reference(prepared_here, prepared, up, out, chart),
+          first_missing: :mounted_upstanding_receiver,
           required: "same-owner mounted UPSTANDING reference and measured finite incidence",
           actual: nil
         }
@@ -278,8 +298,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
         if(retained) do
           actual = retained.screen
           delta = sub(prepared.center, actual.center)
-          axes = Computatorium.axes()
-          out = unit(ClaspedSections.vector(axes.out, chart))
 
           %{
             actual: Map.take(actual, [:center, :source, :phase, :turn]),
@@ -301,11 +319,96 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
             pretend_elevation: elevation(sub(prepared.center, groundward.center), up)
           }
         end,
+      maximum_offset: maximum,
       endpoint_inquiry: fifth_endpoint_comparison(chart),
       parameter: nil,
       cushioning: nil,
       refusal:
         "The COB's own paired actual/PRETEND elevation endpoints, finite support and lawful interpolation parameter remain unbound."
+    }
+  end
+
+  defp elevation_reference(from, face, up, out, chart) do
+    direction = sub(face.center, from)
+
+    %{
+      qualification: :registered_reference,
+      target_source: face.source,
+      line: line(from, face.center, face.source, chart),
+      up: dot(direction, up),
+      out: dot(direction, out),
+      elevation: elevation(direction, up),
+      reciprocal: %{
+        up: dot(scale(direction, -1), up),
+        out: dot(scale(direction, -1), out),
+        elevation: elevation(scale(direction, -1), up)
+      },
+      incidence: if(is_list(Map.get(face, :corners)), do: encounters(face, from, face.center))
+    }
+  end
+
+  @doc "Read the appointed fixed-origin ONE reference and the filed 45-degree FOOT comparison."
+  def maximum_offset(chart, up) when chart in ~w(A B) do
+    %{"ground" => ground, "sacral" => sacral} = CardThreshold.source()["here"]
+    %{"native" => native, "comparison" => [from, toward]} = CardRelationings.source()["foot"]
+    sign = &CardRelationings.point(&1, chart)
+    [first, last] = Enum.map([from, toward], sign)
+    diagonal = sub(last, first)
+    orthogonal_out = unit(sub(diagonal, scale(up, dot(up, diagonal))))
+    scale_reference = Enum.at(sacral, 1) - Enum.at(ground, 1)
+    unit_remainder = 1 - 1 / :math.sqrt(2)
+    reference = "CR-292 · YT axle UPON XT ZERO · ONE maximum"
+
+    %{
+      reference: reference,
+      authority: "d19ae9cdd8ae48c7d04f614bf8b5ab7dd21a56b1",
+      chart: chart,
+      appointment: %{maximum: "ONE", normalized: 1.0},
+      pivot: %{
+        office: "XT ZERO",
+        axle: "YT",
+        point: nil,
+        axis: nil,
+        known_foot_reference: first,
+        separate_sacral: sign.(sacral),
+        first_missing: :same_occurrence_xt_zero_point_and_yt_axle_axis
+      },
+      axes: %{up: up, orthonormal_out: orthogonal_out},
+      source: "lawful-relationings.json#/foot · CardThreshold.source/0#/here",
+      foot: %{
+        native_nine_tenths: Enum.map(native, sign),
+        unit_comparison: [first, last],
+        direction: diagonal,
+        return: [last, first],
+        reverse: scale(diagonal, -1),
+        native_return: Enum.map([first, last], &CardRelationings.native_point(&1, chart))
+      },
+      comparison:
+        for degrees <- [0, 22.5, 45] do
+          angle = degrees * :math.pi() / 180
+          height = :math.cos(angle)
+          extent = :math.sin(angle)
+          direction = add(scale(up, height), scale(orthogonal_out, extent))
+
+          %{
+            degrees: degrees,
+            up: height,
+            out: extent,
+            remainder: 1 - height,
+            direction: direction,
+            reciprocal: %{up: -height, out: -extent, direction: scale(direction, -1)}
+          }
+        end,
+      unit_remainder: unit_remainder,
+      conditional: %{
+        extent: scale_reference * unit_remainder,
+        scale_reference: scale_reference,
+        components_at_45: scale_reference / :math.sqrt(2),
+        scale_office: :sacral_height
+      },
+      limiting_reference: %{origin_office: "XT ZERO", maximum: "ONE", parameter: nil},
+      installed_metric: nil,
+      first_missing: :compatible_signed_monitor_run_and_scale
     }
   end
 

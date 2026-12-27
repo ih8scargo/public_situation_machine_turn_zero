@@ -769,6 +769,9 @@ export class DirectedHarbor {
             "Cushioning / Valve / Pan · comparative quanta " + bridge.cushioning.comparison_quanta.join(" : ") +
               " · Caging marks " + bridge.caging.selected_addresses.at(0) + "–" + bridge.caging.selected_addresses.at(-1) +
               " · prepared helix stations " + bridge.helix.stations.map(station => station.index).join(", "),
+            ...(bridge.common_seam ? [
+              `Native SIXTH and SEVENTH · ${bridge.common_seam.sixth.stations.at(0).azimuth}° → ${bridge.common_seam.common_point.azimuth}° → ${bridge.common_seam.seventh.stations.at(-1).azimuth}° · fixed ${bridge.common_seam.common_point.id}`
+            ] : []),
             "Common W/M mount and SEVENTH S-E-A-M held"
           ] : []),
           ...(engaging.authored_placement ? [engaging.material_point && engaging.material_datum ?
@@ -805,7 +808,8 @@ export class DirectedHarbor {
           held_door_cross: "Elect your current Door ONE Cross to compare this offering with it.",
           same_seat_occasion: "Recover the receiving FIVE and held Door ONE at the same authenticated Seat occasion.",
           authorized_material_point_and_datum: "Recover the authorized original material point and datum in this signed section.",
-          signed_door_receiving_transform: "Your prepared Cross is held. I cannot yet verify the authored point for this Door. Its signed receiving transform is still needed."
+          signed_door_receiving_transform: "Your prepared Cross is held. Its signed receiving transform is still needed.",
+          authorized_same_occurrence_door_receiving_mate: "Original authoring reads through your Door’s ordered frame. The same-occurrence finite mate is held."
         }
         drawFiveProfile(part("five-profile"), comparison)
         part("five-section").textContent = [
@@ -815,10 +819,10 @@ export class DirectedHarbor {
           "Separation " + comparison.separation.toFixed(6) + " EX-TENT",
           ...contacts.map(contact => contact.face + " · " + point(contact.forward.point)),
           "Separate structural comparison · gap " + structural.magnitude.toFixed(12) + " EX-TENT",
-          ...(join ? [missingDoor[join.first_missing]] : []),
+          ...(join && missingDoor[join.first_missing] ? [missingDoor[join.first_missing]] : []),
           ...(join?.placement ? [
-            `The required placement runs from the authorized section and original datum to ${join.placement.receiver.door} ` +
-              `(${join.placement.receiver.pocket}, ${join.placement.receiver.face}) and back to the same original datum.`
+            `Original in ${join.placement.receiver.door} coordinates · signed gap ${join.placement.forward.signed_gap.toFixed(9)} · UV ${point(join.placement.forward.uv)} · ${join.placement.finite.replaceAll("_", " ")}`,
+            `Back to original ${point(join.placement.inverse.returned)} · inverse residual ${join.placement.inverse.residual.toExponential(3)} · Door mounting held`
           ] : []),
           ...materialCourse,
           ...(registration ? [
@@ -934,6 +938,9 @@ export class DirectedHarbor {
         `Water Table ${trial.cuts.map(cut => `${cut.face} ${cut.bore ? "bore" : cut.finite ? "stock" : "outside"}`).join(" · ")} · fitted clearance held`
       ]
       const groundwardRead = this.groundwardRead(incidence, point)
+      const bobbining = oag?.center_through?.cob ?? oag?.bobbining_read
+      const maximum = bobbining?.maximum_offset
+      const square = incidence?.sq_binding
       const oagRead = host.appliance.conjointRegard?.showHarborOag(oag) ?? []
       const course = oag?.centered_course
       status.textContent = "Clipped signed FIVE through own visual COB."
@@ -954,6 +961,15 @@ export class DirectedHarbor {
         ...this.centeredCourseRead(course, point),
         ...(oag?.bobbining_read?.comparison ? [
           `BOBBINING elevation · recorded ${oag.bobbining_read.comparison.actual_elevation?.toFixed(6) ?? "held"}° · PRETEND ${oag.bobbining_read.comparison.pretend_elevation?.toFixed(6) ?? "held"}° · interpolation held`
+        ] : []),
+        ...(maximum ? [
+          `YT axle upon XT ZERO · maximum ONE · filed 45° UP ${maximum.comparison[2].up.toFixed(9)} / OUT ${maximum.comparison[2].out.toFixed(9)}`,
+          `Projected UP remainder ${maximum.unit_remainder.toFixed(9)} at ONE · conditional ${maximum.conditional.extent.toFixed(12)} EX-TENT at the sacral-height comparison · installed run and axle held`,
+          ...Object.entries(bobbining.elevation_offices).filter(([id]) => id.endsWith("_actual"))
+            .map(([id, office]) => `${id.replaceAll("_", " ")} · reference ${office.reference.elevation?.toFixed(6) ?? "coincident"}° · ${office.reference.incidence?.forward.status ?? "finite face open"} · ${office.first_missing.replaceAll("_", " ")}`)
+        ] : []),
+        ...(square ? [
+          `Registered common Square · CENTER ${point(square.center)} · diagonals ${square.diagonals.map(n => n.toFixed(9)).join(" / ")} EX-TENTS · native inverse ${square.inverse_residual.toExponential(3)}`
         ] : []),
         ...groundwardRead,
         ...(pair ? [
@@ -1504,7 +1520,7 @@ export class DirectedHarbor {
         if (!preview && reply.comparison) {
           const {own, offered, same_text: same} = reply.comparison
           part("choice").textContent += ` Literal comparison · own marks ${own.extent.join("–")} ` +
-            `and offered marks ${offered.extent.join("–")} · ${same ? "identical text" : "different text"}.`
+            `and offered marks ${offered.extent.join("–")} · ${same ? "exact phrase match" : "different text"}. The directed offer remains yours to regard, decline or return.`
         }
         if (!preview && reply.marble) {
           this.marble = {

@@ -3127,8 +3127,13 @@ class Aperture {
         furnishing.treadmillReading = tick
         const movement = tick?.realized
         const displacement = movement ? `${movement.displacement > 0 ? "+" : ""}${movement.displacement.toFixed(8)}` : ""
+        const gauge = tick?.station_binding
+        const cut = gauge?.finite_crossing ? "finite crossing" : "finite miss"
+        const correspondence = gauge
+          ? ` · Gauge ${cut}, signed separation ${formatValue(gauge.charts.A.separation)} · ${gauge.charts.A.distance.toFixed(9)} EX-TENT`
+          : ""
         this.element("gauge-treadmill-status").textContent = movement ?
-          `Acquired TURN ${tick.source.turn} · realized ${displacement} u · Road Point ${formatValue(tick.road_point.a)} · ${tick.station_arrival == null ? "Gauge station arrival held" : "Gauge station arrival recorded"}. ${tick.refusal || ""}` :
+          `Acquired TURN ${tick.source.turn} · realized ${displacement} u · Road Point ${formatValue(tick.road_point.a)}${correspondence} · ${tick.station_arrival == null ? "Gauge station arrival held" : "Gauge station arrival recorded"}. ${tick.refusal || ""}` :
           stepRefusal || ""
       })
     })

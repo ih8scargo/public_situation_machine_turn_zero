@@ -198,7 +198,10 @@ defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
         assert report.pointing.finite
         assert report.pointing.elected_rooming == nil
         assert report.centered.ordered_face_references == 8
-        assert report.centered.opposite_face_correspondence == nil
+        faces = report.centered.opposite_face_correspondence
+        assert faces.opposite_regard.degrees == 180
+        assert length(faces.near_toward_rear.boundary) == 4
+        refute faces.common_mounted_boundary
         assert Enum.all?(report.centered.crossing.corners, &(&1.residual < 1.0e-9))
         assert Enum.all?(report.centered.locked.corners, &(&1.residual < 1.0e-9))
 

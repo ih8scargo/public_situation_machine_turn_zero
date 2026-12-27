@@ -119,7 +119,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGaugeStationing do
           inclination: :math.atan2(vertical, horizontal) * 180 / :math.pi(),
           control: Enum.map(points, &AtRestTableGauge.station_reference(&1, chart)),
           finite_face_comparison: AtRestTableGauge.finite_station_course(native, chart),
-          station_binding: nil
+          station_binding: %{
+            phase: :registered_reference,
+            road: @witness <> "#/route/ribbon",
+            gauge: AtRestTableGauge.gauge().source,
+            endpoints: points,
+            reciprocal: Enum.reverse(points),
+            installed: nil,
+            first_missing: :same_occurrence_road_receiver_and_lock
+          }
         }
 
       [] ->

@@ -302,7 +302,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
               "The signed PRETEND edge is available. Common E receiving remains held."
           end,
         threshold: references.edge,
-        shared_e_receiver: nil,
+        shared_e_receiver:
+          ThereHereRegard.detent_reference(chart)
+          |> Map.put(:first_missing, :same_occurrence_mounted_e_receiver),
         locative_detent: nil,
         appointed_netting: nil
       }
@@ -310,6 +312,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
   end
 
   def registration(_, _, _), do: nil
+
+  @doc "Read the existing owner-local once-only PRETEND receipt in the current signed Chart."
+  def with_netting_receipt(read, receipt, chart) do
+    read
+    |> put_in([:disposition, :appointed_netting], receipt)
+    |> put_in([:disposition, :locative_detent], locative_detent(receipt, chart))
+  end
+
+  def locative_detent(
+        %{"phase" => "locative PRETEND", "reference" => receipt, "identity" => identity} = read,
+        chart
+      ) do
+    %{
+      qualification: :registered_locative_pretend,
+      receipt: receipt,
+      source: Map.take(identity, ~w(file term turn crossing)),
+      occurrence: read["originating_occurrence"],
+      elected_lock: read["lock"],
+      authored_e: read["authored_e"],
+      e: ThereHereRegard.detent_reference(chart),
+      mounted_receiver: nil
+    }
+  end
+
+  def locative_detent(_, _), do: nil
 
   defp elected_cross(
          %{token: token, prepared: %{documented_source: source}, elected_line: line},

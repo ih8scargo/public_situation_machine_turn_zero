@@ -196,7 +196,9 @@ async function owner(profile, electedTurn, [width, height, mode]) {
         "grounded-HERE", "constitutional:HERE", "monitor-FOUR-projected-HERE", "field-side"
       ])
       assert.equal(crossing.local_squares.length, 4)
-      assert.equal(crossing.common_square_binding, null)
+      assert.equal(crossing.common_square_binding.ordered_four.length, 4)
+      assert.ok(crossing.common_square_binding.inverse_residual < 1e-9)
+      assert.equal(crossing.common_square_binding.installed_crossing, null)
       assert.equal(crossing.installed_crossing, null)
       for (const diagonal of Object.values(crossing.diagonals)) {
         close(diagonal.unit_diagonal, Math.SQRT2)

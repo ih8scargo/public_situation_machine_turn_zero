@@ -254,7 +254,41 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
       edge_extent: crossing.registration["extent"],
       camera_registration: course.mounted_registration,
       installed_crossing: course.mounted_registration.installation.receipt,
-      common_square_binding: nil
+      common_square_binding: common_square_binding(crossing, course, chart)
+    }
+  end
+
+  defp common_square_binding(crossing, course, chart) do
+    %{"center" => center, "basis" => basis, "ground" => ground} = CardThreshold.source()["here"]
+    %{"corners" => corners} = square(center, basis, four())
+    sign = &CardRelationings.point(&1, chart)
+    ordered = Enum.map(corners, sign)
+    world_return = Enum.map(ordered, &CardRelationings.native_point(&1, chart))
+
+    reference_match =
+      Enum.zip_with(corners, crossing.registration["corners"], &norm(sub(&1, &2)))
+      |> Enum.max()
+
+    %{
+      source: "twentieth-c-relationings.json#/here",
+      selected_source: course.source,
+      state: if(reference_match < 1.0e-9, do: :same_registered_square, else: :known_reference),
+      chart: chart,
+      ordered_four: ordered,
+      center: sign.(center),
+      ground: sign.(ground),
+      from_ground: sub(sign.(center), sign.(ground)),
+      basis: Enum.map(basis, &sub(sign.(add(center, &1)), sign.(center))),
+      boundary: Enum.zip(ordered, tl(ordered) ++ [hd(ordered)]),
+      diagonals: [
+        norm(sub(Enum.at(ordered, 2), hd(ordered))),
+        norm(sub(List.last(ordered), Enum.at(ordered, 1)))
+      ],
+      native_return: world_return,
+      inverse_residual: Enum.max(Enum.zip_with(corners, world_return, &norm(sub(&1, &2)))),
+      selected_residual: reference_match,
+      prepared_receipt: nil,
+      installed_crossing: course.mounted_registration.installation.receipt
     }
   end
 

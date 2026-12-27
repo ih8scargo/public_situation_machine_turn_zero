@@ -97,7 +97,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchasingSurfacing 
            %{
              seat: point.(medium["seat"]),
              involuming: involuming(cards, restep, crossing, groundward, chart),
-             crossing_registration: AtRestPreparedCrossing.read(netting, groundward, chart),
+             crossing_registration: prepared_crossing(crossing, netting, groundward, chart),
              from: from,
              toward: toward,
              direction: direction,
@@ -107,6 +107,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchasingSurfacing 
            }}
         end)
     }
+  end
+
+  defp prepared_crossing(crossing, netting, groundward, chart) do
+    case AtRestPreparedCrossing.read(netting, groundward, chart) do
+      nil ->
+        nil
+
+      prepared ->
+        with %{registration: %{}, origin: _, source: _} <- crossing,
+             %{common_square_binding: common} <-
+               ProjectioningManifold.crossing_regard(crossing, chart) do
+          residual =
+            Enum.zip_with(common.ordered_four, prepared.ordered_four, &norm(sub(&1, &2)))
+            |> Enum.max()
+
+          comparison = %{
+            reference: common.source,
+            measured_corner_residual: residual,
+            relation:
+              if(residual < 1.0e-9, do: :same_registered_square, else: :distinct_prepared_square),
+            receipt: prepared.receipt,
+            originating_occurrence: prepared.originating_occurrence,
+            mounted: nil
+          }
+
+          Map.put(prepared, :common_square_comparison, comparison)
+        else
+          _ -> prepared
+        end
+    end
   end
 
   defp involuming(cards, restep, crossing, groundward, chart) do

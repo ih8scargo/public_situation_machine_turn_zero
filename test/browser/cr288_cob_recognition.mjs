@@ -918,13 +918,14 @@ async function checkHailing(pair) {
       assert.equal(join.held.datum,held.datum)
       assert.equal(join.seat_occasion,held.occasion)
       assert.equal(join.source.mark.identity,pair.original.mark.identity)
-      assert.equal(join.first_missing,"signed_door_receiving_transform")
+      assert.equal(join.first_missing,"authorized_same_occurrence_door_receiving_mate")
       assert.equal(join.fifth_point,null)
       assert.equal(join.placement.source.datum,pair.original.datum)
       assert.equal(join.placement.receiver.door,"ROOMING/01")
       assert.equal(join.placement.receiver.datum,held.datum)
-      assert.equal(join.placement.forward,null)
-      assert.equal(join.placement.inverse,null)
+      assert.deepEqual(join.placement.forward.point, join.source.point)
+      assert.ok(join.placement.inverse.residual < 1e-9)
+      assert.equal(join.placement.mounted_transform, null)
       if (authoredCards) {
         await pupil.press(card("open"))
         for (const ordinal of [2,5]) {
@@ -934,7 +935,7 @@ async function checkHailing(pair) {
           assert.equal(entry.door_received.source_chart,chart)
           assert.equal(entry.door_received.receiving_five,selected)
           assert.equal(entry.door_received.seat_matches,true)
-          assert.equal(entry.door_received.first_missing,"signed_door_receiving_transform")
+          assert.equal(entry.door_received.first_missing,"authorized_same_occurrence_door_receiving_mate")
           assert.equal(entry.door_received.fifth_point,null)
           assert.deepEqual(entry.door_received.placement,join.placement)
           if (process.env.PSM_CR292_LINE === "1") {
