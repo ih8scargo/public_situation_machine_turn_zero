@@ -1,0 +1,5 @@
+# Bill Green XXV · Station 31 · Five conjoint Relationings Receiving
+
+[Human delivery](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/30b48560173fe5d985ff79b326ec81511291a046/docs/correspondencing/cr292-conjoint-sacral-hip-reliable-eye-suspended-framing-re-cupping-four-02s-all-eight-2026-12-27.md) received at continuing #36, B-first review TOWARD 28 and 32. CR-292 OPEN · AT REST YELLOW · TURN ZERO. Carry [Eye Return](cr292-xxv-eye-return.md) and all holds. No Flag, Rod, integration or material election.
+
+PSM Cloud bill-xxv/cr209-material clean baseline 9ffb4c8ea5d529fd304b8920209bb6b41adaa47c. Live AGENTS 6255a055, [preflight](../../../architecture/constitutional-invariants/rounds/bill-xxv-cr292-conjoint/entry.json) passed. Activated Elixir 1.18.3 OTP 27. PostgreSQL 5432 and HTTP 4000 gave no response. Review Gobbs 58cf66f2999408751c1407597e2bba73c787a5e5 against 425c47054 and XXVI 9fdf8c75. Test signed inverses, finite stock and missing authority. No connected claim.
