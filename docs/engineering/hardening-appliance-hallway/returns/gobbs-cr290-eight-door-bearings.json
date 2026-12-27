@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "b8f3771b5c31b39230e8a28a1ccbd930b93db866",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr290-eight-door-bearings.json"
+  },
+  "candidate": "16d6a3883343467437383e52b144c074da938e63",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The authorized authored source and held Door Cross retain their verified reads. The plan and the distinct selected optics leave the current two installed locative receipts and fourteen receiving refusals in scope. The authored-to-Cross placement and Door TWO’s own receiver retain their separate requirements."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Use the Gallery’s independent Pocketing, Camera and chart choices. The live status distinguishes Door TWO’s wrong-side Light and the Eye’s first opaque Monitor cut. The ordinary Crossing keeps the native pose through Chart B and exact Return."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "16 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The carried full native baseline recorded 914 tests, one inherited signed SOUNDING failure involving `assets/js/app.js`, and one skip. This increment changes only the ordinary JavaScript reading and its browser check.",
+      "evidence": {
+        "commit": "70c384855ff0934eb6c502ad3c3ad93cea6a4a1a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-eight-door-bearings/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "On the exact ordinary build, pointer, touch and keyboard opened Door TWO first and surveyed all sixteen addresses. The reverse pointer course returned through every Door in chart B. The measured H, two spatial centers, native Crossing pairs and first light and Monitor refusals remained separate. Both Door ONE locative receipts reopened, and fourteen receiver attempts refused. Both authorized Harbor directions revalidated and withdrew the derivative beside the held Purchase. Four exact Head/Tail viewport checks returned.",
+      "evidence": {
+        "commit": "70c384855ff0934eb6c502ad3c3ad93cea6a4a1a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-eight-door-bearings/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr290-eight-door-bearings",
+      "served": "16d6a3883343467437383e52b144c074da938e63",
+      "check": "test/browser/gobbs_canonical_approach.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
