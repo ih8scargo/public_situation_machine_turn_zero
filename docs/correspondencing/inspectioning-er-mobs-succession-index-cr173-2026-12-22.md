@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+[CR-292 · Station 30 Independent ONE Original Purchase · Entering evidence](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e0a0c2b24775acd3ad0d6fa9eaf25f6e4f8ed336/docs/correspondencing/inspectioning-er-mobs-cr292-original-purchase-worked-return.md) · Independent preflight and 355 JavaScript checks passed on the sealed `2ac4ea9c`. Gobbs’s evolving `425c4705` is separately observed.
+
 [CR-292 · Station 30 Independent ONE Original Purchase Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e26c6a4d20b03bdae1449ae9a717c80dc5a807f0/docs/correspondencing/inspectioning-er-mobs-cr292-original-purchase-receiving.md) · Continuing Human hand-delivery received. Entering Gobbs bindings seal serves `2ac4ea9c`; the independent comparison at `66aadc96` carries.
 
 [CR-292 Station 30 · Independent Successor Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a4880d8b73843258f6442f56ab65921cf6c6c85a/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-station-30-successor.md) · Human-appointed succession, protected training complete and documentary custody received. Last verified independent executable `66aadc96`. Gobbs’s bindings Receiving is recovered. A changed executable seal is awaited.
