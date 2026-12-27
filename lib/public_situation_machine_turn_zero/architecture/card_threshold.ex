@@ -24,6 +24,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
   @personal ~w(originate_rooming elect_pocket particularize)
 
   def source, do: @source
+  def source_revision, do: @seam_revision
   def questions, do: @source["questions"]
   def operations("A"), do: @common ++ @personal
   def operations(_), do: @common
@@ -87,6 +88,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
   def gallery_rotation(id) do
     doors = ResponsiveApproach.source()["doors"]
     [antecedent | _] = doors
+    %{"bearing" => two_bearing} = Enum.find(doors, &(&1["id"] == "ROOMING/02"))
 
     with {%{"bearing" => onward} = door, index} <-
            doors |> Enum.with_index() |> Enum.find(fn {door, _} -> door["id"] == id end) do
@@ -118,8 +120,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
           optics =
             Map.new(~w(A B), fn side ->
               sight = EmbodiedRegarding.receiving(rotated, [0, 0], 0, side)
-              {side, Map.take(sight, ~w(eye projection directedReceiving monitorThrough target))}
+
+              {side,
+               Map.take(
+                 sight,
+                 ~w(eye projection directedReceiving monitorThrough monitorObstruction target)
+               )}
             end)
+
+          table_camera = table_camera_reads(stock, center, pocket["key"])
+          transported_two = ProjectioningManifold.finite_incidence(stock, eye, two_bearing)
 
           %{
             ordinal: pocket["ordinal"],
@@ -136,7 +146,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
                 inverse
               ),
             pretend: gallery_pocket(door, pocket, center, stock, face_read, face_return),
-            optics: optics
+            optics: optics,
+            table_camera: table_camera,
+            light_camera_contrary:
+              Map.new(~w(A B), fn chart ->
+                {chart, light_camera_contrary(optics[chart], table_camera[chart], onward)}
+              end),
+            transported_two: %{
+              parameter: transported_two && transported_two.parameter,
+              finite_hit:
+                not is_nil(transported_two) and transported_two.inside and
+                  transported_two.parameter > 0,
+              receiver: nil
+            }
           }
         end)
 
@@ -180,17 +202,49 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
     end
   end
 
+  defp light_camera_contrary(optics, camera, bearing) do
+    %{target: %{point: target, basis: %{normal: normal}}, chart: chart} = camera
+    light_origin = optics["projection"]["origin"]
+    camera_origin = camera.mount.origin
+    displacement = MaterialRibbon.sub(camera_origin, light_origin)
+
+    signed_bearing =
+      MaterialRibbon.sub(
+        CardRelationings.point(bearing, chart),
+        CardRelationings.point([0, 0, 0], chart)
+      )
+
+    camera_depth = MaterialRibbon.dot(displacement, signed_bearing)
+    arrival = fn origin -> MaterialRibbon.dot(MaterialRibbon.sub(target, origin), normal) end
+
+    %{
+      light_origin: light_origin,
+      camera_origin: camera_origin,
+      camera_minus_light: displacement,
+      origin_separation: MaterialRibbon.norm(displacement),
+      depth_difference: camera_depth,
+      equal_depth: abs(camera_depth) < 1.0e-9,
+      light_arrival: arrival.(light_origin),
+      camera_arrival: arrival.(camera_origin),
+      light_distance: MaterialRibbon.norm(MaterialRibbon.sub(target, light_origin)),
+      camera_distance: camera.aimed.ray.cut && camera.aimed.ray.cut.parameter,
+      replacement: :refused_distinct_optical_origin
+    }
+  end
+
   defp gallery_own_aperture(
          %{"id" => id, "points" => points, "bearing" => bearing} = door,
          eye,
          index
        ) do
     own = gallery_opening(door)
+    source = "responsive-registration.json#/doors/#{index}/points"
     cut = ProjectioningManifold.finite_incidence(points, eye, bearing)
     returned = cut && MaterialRibbon.sub(cut.point, MaterialRibbon.scale(bearing, cut.parameter))
 
     %{
-      source: "responsive-registration.json#/doors/#{index}/points",
+      source: source,
+      table_camera: table_camera_reads(points, own.center, source),
       charts:
         Map.new(~w(A B), fn side ->
           sign = &CardRelationings.point(&1, side)
@@ -211,6 +265,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
       inverse_residual: returned && MaterialRibbon.norm(MaterialRibbon.sub(returned, eye)),
       first_missing: if(InauguralComingAboard.pockets(id) == [], do: :directed_receiver)
     }
+  end
+
+  defp table_camera_reads(four, center, source) do
+    Map.new(~w(A B), fn side ->
+      {side,
+       four
+       |> ProjectioningManifold.table_camera_regard(center, side)
+       |> Map.put(:target_source, source)}
+    end)
   end
 
   defp gallery_opening(%{"points" => [low, across, high, _], "bearing" => forward}) do

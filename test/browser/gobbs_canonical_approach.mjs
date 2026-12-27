@@ -188,6 +188,34 @@ try {
       }, compared.regarding)
       assert.deepEqual(await read(), galleryStanding)
       assert.equal(compared.mounted, null)
+      if (ordinal === 2) {
+        const registration = compared.own_aperture.table_camera.A
+        const reciprocal = compared.own_aperture.table_camera.B
+        assert.deepEqual(registration.mount.origin, [6, 6, -2])
+        assert.deepEqual(reciprocal.mount.returned_origin, registration.mount.origin)
+        assert.equal(registration.installation.receipt, null)
+        assert.equal(registration.aimed.ray.state, reciprocal.aimed.ray.state)
+        assert.ok(registration.aimed.ray.inverse_residual < 1e-9)
+        const waitForCamera = (expected, forward) => page.waitForFunction(({expected, forward}) => {
+          const el = document.querySelector("#at-rest-hook")
+          const {camera} = window.liveSocket.owner(el).getHook(el).appliance
+          return camera.position.toArray().every((value, i) => Math.abs(value - expected[i]) < 1e-6) &&
+            camera.getWorldDirection(camera.position.clone()).toArray().every((value, i) =>
+              Math.abs(value - forward[i]) < 1e-6)
+        }, {expected, forward})
+        await use("rooming-camera")
+        await $("native-status").getByText(/invariant TABLE Camera.*ROOMING\/02.*own directed receiver/).waitFor()
+        await waitForCamera(registration.mount.origin, registration.aimed.forward)
+        assert.deepEqual(await read(), galleryStanding)
+        if (layout === "pointer") {
+          await page.setViewportSize({width: 390, height: 844})
+          await waitForCamera(registration.mount.origin, registration.aimed.forward)
+          await page.setViewportSize(viewport)
+        }
+        await use("rooming-camera")
+        await waitForCamera(compared.regarding.eye, compared.regarding.direction)
+        await $("native-status").getByText(/around the fixed Seat/).waitFor()
+      }
       assert.deepEqual(compared.pockets.map(row => row.ordinal), [1, 2])
       assert.equal(compared.pretend.opening.source, `responsive-registration.json#/doors/${ordinal - 1}/points`)
       assert.ok(Math.abs(compared.pretend.offset[2] - 1.728035085) < 1e-9)
@@ -202,6 +230,21 @@ try {
         assert.notDeepEqual(row.optics.A.eye.origin, row.optics.A.projection.origin)
         assert.equal(row.optics.A.directedReceiving, row.optics.B.directedReceiving)
         assert.equal(row.optics.A.monitorThrough, false)
+        const camera = row.table_camera.A
+        assert.equal(camera.id, "invariant-table-camera")
+        assert.equal(camera.installation.receipt, null)
+        assert.equal(camera.aimed.ray.state, row.table_camera.B.aimed.ray.state)
+        assert.equal(camera.edges.length, 4)
+        assert.equal(row.transported_two.finite_hit, ordinal === 2)
+        assert.equal(row.transported_two.receiver, null)
+        for (const side of ["A", "B"]) {
+          assert.equal(row.light_camera_contrary[side].equal_depth, ordinal === 2)
+          assert.equal(row.light_camera_contrary[side].replacement, "refused_distinct_optical_origin")
+        }
+      }
+      if (ordinal === 2) {
+        await $("rooming-details").locator(":scope > summary").press("Enter")
+        await $("rooming-signed").getByText(/equal signed depth.*Substituting the Camera for the Light is refused/).waitFor()
       }
       if (ordinal === 2 || ordinal === 3) assert.equal(compared.pockets[0].optics.A.directedReceiving, false)
       if (ordinal === 4) assert.ok(compared.pockets[1].shell_margin < 0)

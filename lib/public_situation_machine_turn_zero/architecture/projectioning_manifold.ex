@@ -17,6 +17,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
   @toward_here [0, 0, -1]
   @origin [0, 0, 0]
   @crossing_corners ~w(lower-left lower-right upper-right upper-left)
+  @monitor_source "Computatorium.native_world/0#/stock/cb:monitor/bounds"
   defp four, do: Computatorium.measures().contiguous_square
 
   def bearing_axis, do: @up
@@ -199,7 +200,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
       local_registrations: local_registrations,
       zeroeth:
         Map.put(Bearingings.zeroeth(chart), "source", "ProjectioningManifold.reliable/0#/guide"),
-      mounted_registration: nil
+      mounted_registration:
+        table_camera_regard(registration["corners"], center, chart)
+        |> Map.merge(%{corner: entrance.(corner), target_source: source})
     }
   end
 
@@ -248,10 +251,140 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
       native_squares: native_squares,
       diagonals: diagonals,
       edge_extent: crossing.registration["extent"],
-      installed_crossing: course.mounted_registration,
+      camera_registration: course.mounted_registration,
+      installed_crossing: course.mounted_registration.installation.receipt,
       common_square_binding: nil
     }
   end
+
+  @doc "Read a finite target from the invariant TABLE Camera. A computational pose cannot install a joint."
+  def table_camera_regard(four, target, chart) when chart in ~w(A B) do
+    optics = Computatorium.optics()
+    anchor = optics.structural_table
+    origin = add(anchor, optics.displacement)
+    [foot, top] = post = Computatorium.native_world()["fixed"]["post"]
+    vertical = unit(sub(top, foot))
+    vertical_forward = scale(vertical, -1)
+    sign = &CardRelationings.point(&1, chart)
+    signed_vector = &sub(sign.(&1), sign.(@origin))
+    inverse = &CardRelationings.native_point(&1, chart)
+    parent_axes = Enum.map([@guide, vertical, cross(@guide, vertical)], signed_vector)
+    signed_anchor = sign.(anchor)
+    signed_origin = sign.(origin)
+    local_origin = CardThreshold.chart(signed_origin, signed_anchor, parent_axes)
+    reconstructed = CardThreshold.resolve(local_origin, signed_anchor, parent_axes)
+    aimed = unit(sub(target, origin))
+    side = cross(aimed, vertical)
+    right = if norm(side) <= 1.0e-9, do: @guide, else: unit(side)
+    up = cross(right, aimed)
+    target_face = Enum.map(four, sign)
+    measure = &camera_cut(origin, &1, four, chart)
+
+    %{
+      id: "invariant-table-camera",
+      state: :registered,
+      chart: chart,
+      source: optics.source,
+      revision: CardThreshold.source_revision(),
+      owner: "fixed Machine furnishing",
+      occasion: "filed AT REST datum",
+      units: "EX-TENT",
+      parent: %{
+        frame: "structural TABLE",
+        anchor: signed_anchor,
+        finished_anchor: sign.(optics.finished_table),
+        axes: parent_axes,
+        post: Enum.map(post, sign)
+      },
+      mount: %{
+        origin: signed_origin,
+        displacement: signed_vector.(optics.displacement),
+        parent_ordinates: local_origin,
+        reconstructed: reconstructed,
+        returned_origin: inverse.(reconstructed),
+        inverse_residual: norm(sub(inverse.(reconstructed), optics.invariant_camera)),
+        finished_separation: dot(sub(origin, optics.finished_table), vertical),
+        structural_forward: signed_vector.(vertical_forward)
+      },
+      target: %{
+        point: sign.(target),
+        four: target_face,
+        basis: finite_basis(target_face),
+        returned_point: inverse.(sign.(target))
+      },
+      aimed: %{
+        forward: signed_vector.(aimed),
+        up: signed_vector.(up),
+        from_down_degrees:
+          :math.atan2(norm(cross(vertical_forward, aimed)), dot(vertical_forward, aimed)) *
+            180 / :math.pi(),
+        axes: Enum.map([right, up, scale(aimed, -1)], signed_vector),
+        ray: measure.(aimed),
+        render: %{origin: origin, target: target}
+      },
+      vertical: measure.(vertical_forward),
+      edges:
+        four
+        |> Enum.zip(tl(four) ++ [hd(four)])
+        |> Enum.map(fn {from, to} -> measure.(unit(sub(scale(add(from, to), 0.5), origin))) end),
+      installation: %{
+        state: :held,
+        receipt: nil,
+        first_missing: "measured physical TABLE-to-target support and installed Camera mounting"
+      },
+      field: :unmeasured,
+      motion: :regarding_only
+    }
+  end
+
+  defp camera_cut(origin, direction, four, chart) do
+    sign = &CardRelationings.point(&1, chart)
+    cut = finite_incidence(four, origin, direction)
+
+    obstruction =
+      origin
+      |> camera_monitor_cut(direction, cut)
+      |> Enum.min_by(& &1.distance, fn -> nil end)
+
+    returned =
+      cut && cut.point |> sub(scale(direction, cut.parameter)) |> sign.()
+
+    state =
+      case {cut, obstruction} do
+        {_, %{}} -> :occluded
+        {nil, _} -> :parallel
+        {%{parameter: t}, _} when t <= 0 -> :behind
+        {%{inside: true}, _} -> :finite_hit
+        {%{}, _} -> :outside
+      end
+
+    %{
+      state: state,
+      cut: cut && %{cut | point: sign.(cut.point)},
+      obstruction: obstruction && %{obstruction | point: sign.(obstruction.point)},
+      return: returned,
+      inverse_residual:
+        returned && norm(sub(CardRelationings.native_point(returned, chart), origin))
+    }
+  end
+
+  defp camera_monitor_cut(origin, direction, %{parameter: target_distance})
+       when target_distance > 0 do
+    [low, high] = Computatorium.native_world()["stock"]["cb:monitor"]["bounds"]
+
+    for axis <- 0..2,
+        speed = Enum.at(direction, axis),
+        abs(speed) > 1.0e-9,
+        bound <- [Enum.at(low, axis), Enum.at(high, axis)],
+        distance = (bound - Enum.at(origin, axis)) / speed,
+        distance > 1.0e-9 and distance < target_distance - 1.0e-9,
+        point = add(origin, scale(direction, distance)),
+        Enum.zip([point, low, high])
+        |> Enum.all?(fn {value, min, max} -> value >= min - 1.0e-9 and value <= max + 1.0e-9 end),
+        do: %{source: @monitor_source, distance: distance, point: point}
+  end
+
+  defp camera_monitor_cut(_, _, _), do: []
 
   defp crossing_half(office, from, toward) do
     direction = sub(toward, from)

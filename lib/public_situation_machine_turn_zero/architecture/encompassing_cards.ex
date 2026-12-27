@@ -546,7 +546,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     [
       locality("Originating Eye", things["regarding-eye"], chart),
       locality("Civic X", things["projectioning-cross"], chart),
-      locality("FOUR Projectioning Crossing", things["projectioning-crossing"], chart)
+      locality("FOUR Projectioning Crossing", things["projectioning-crossing"], chart),
+      crossing_camera(things["projectioning-crossing"], chart)
     ]
   end
 
@@ -595,7 +596,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
         structural.registration.reciprocal_five,
         chart,
         finite_limits(miss)
-      )
+      ),
+      crossing_camera(things["projectioning-crossing"], chart)
     ]
   end
 
@@ -637,6 +639,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
   end
 
   defp observations(_, _, _), do: []
+
+  defp crossing_camera(crossing, chart) do
+    registration =
+      ProjectioningManifold.corner_regard(crossing, "lower-left", chart).mounted_registration
+
+    %{mount: mount, target: target, aimed: %{ray: ray}} = registration
+    cut = ray.cut
+    distance = if cut, do: " at #{Float.round(cut.parameter * 1.0, 9)} EX-TENT", else: ""
+    state = ray.state |> Atom.to_string() |> String.replace("_", " ")
+
+    obstruction =
+      if ray.obstruction, do: " · first obstruction #{ray.obstruction.source}", else: ""
+
+    %{
+      label: "Invariant TABLE Camera · FOUR Crossing",
+      source: registration.source,
+      points: [mount.origin, target.point, ray.return] |> Enum.reject(&is_nil/1),
+      limit:
+        "Registered TABLE Camera · #{state}#{distance}#{obstruction}. " <>
+          "Return to the same Camera. Physical installation held.",
+      camera_registration: registration
+    }
+  end
 
   defp locality(label, thing, chart), do: observed(label, thing.source, [thing.origin], chart)
 

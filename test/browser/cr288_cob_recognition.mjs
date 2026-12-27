@@ -10,6 +10,7 @@ const lessons = process.env.PSM_CR290_COB === "1"
 const motorCards = process.env.PSM_CR290_MOTOR === "1"
 const toeReading = process.env.PSM_CR290_TOES === "1"
 const headViewport = process.env.PSM_CR290_HEAD_VIEWPORT === "1"
+const cameraMount = process.env.PSM_CR290_CAMERA === "1"
 const motorOffices = process.env.PSM_CR290_MOTOR_OFFICES === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
@@ -182,6 +183,15 @@ async function checkOwn(profile) {
             (!chart || chart !== read.chart)
         }, {ordinal, chart:prior?.chart})
         const read = JSON.parse(await course.getAttribute("data-reading"))
+        if (cameraMount) {
+          const observed = read.observations.find(row => row.camera_registration)
+          const camera = observed.camera_registration
+          assert.equal(camera.id, "invariant-table-camera")
+          assert.equal(camera.chart, read.chart)
+          assert.deepEqual(camera.mount.returned_origin, [6, 6, -2])
+          assert.equal(camera.installation.receipt, null)
+          await control("observations").getByText(/Invariant TABLE Camera.*FOUR Crossing/).waitFor({state: "attached"})
+        }
         const current = read.held_door
         assert.equal(current.datum, held.datum)
         assert.equal(current.original_chart, held.held.chart)
@@ -1075,7 +1085,7 @@ try {
     const own = await checkOwn(JSON.parse(await readFile(process.env.PSM_CR288_OWN_FILE,"utf8")))
     console.log(JSON.stringify({build,own}))
   }
-  for (const pair of headViewport ? [] : fixture) {
+  for (const pair of headViewport || cameraMount ? [] : fixture) {
     const hailing = await checkHailing(pair)
     console.log(JSON.stringify({build,hailing}))
   }

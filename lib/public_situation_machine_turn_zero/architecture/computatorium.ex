@@ -143,7 +143,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.Computatorium do
     [lower, _, upper | _] = hd(world_paths())
     [_, _, across | _] = Enum.at(world_paths(), 1)
     [x, y, z] = sub(across, lower)
-    cup = get_in(CardThreshold.source(), ["tongue", "cup", "centers"])
 
     %{
       world: %{
@@ -153,18 +152,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.Computatorium do
         extent: [x, y, z]
       },
       measures: measures(),
-      optics: %{
-        source: "twentieth-c-relationings.json#/tongue/cup/centers",
-        invariant_camera: cup["camera"],
-        structural_table: cup["table"],
-        finished_table: cup["tableSurface"],
-        displacement: sub(cup["camera"], cup["table"])
-      },
+      optics: optics(),
       intervening: intervening(),
       ninth_join: ninth_join(),
       vertical_rail: vertical_rail(),
       joins: joining_lines(),
       inscriptions: inscriptions()
+    }
+  end
+
+  def optics do
+    cup = get_in(CardThreshold.source(), ["tongue", "cup", "centers"])
+
+    %{
+      source: "twentieth-c-relationings.json#/tongue/cup/centers",
+      invariant_camera: cup["camera"],
+      structural_table: cup["table"],
+      finished_table: cup["tableSurface"],
+      displacement: sub(cup["camera"], cup["table"])
     }
   end
 

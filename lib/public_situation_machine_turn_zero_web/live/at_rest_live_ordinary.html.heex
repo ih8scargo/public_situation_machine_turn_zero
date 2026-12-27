@@ -356,6 +356,9 @@
             <p data-door-status role="status"></p>
           </details>
           <button type="button" data-native-iii="regard-rooming" hidden>Regard ROOMING FROM WITHIN</button>
+          <button type="button" data-native-iii="rooming-camera" aria-pressed="false" hidden>
+            Regard from the invariant TABLE Camera
+          </button>
           <button type="button" data-native-iii="back-gallery" hidden>Back to Gallery</button>
           <button type="button" data-native-iii="door" hidden>Open ROOMING</button>
           <button type="button" data-native-iii="pocket" hidden>Prepare Pocketing 1</button>
@@ -622,9 +625,11 @@
                 <option value="plan">Plan</option>
                 <option value="elevation">Elevation</option>
                 <option value="section">Transverse</option>
+                <option value="opening">Toward the Opening · detached</option>
+                <option value="under">FROM DOWN UNDER · detached</option>
               </select>
             </label>
-            <label>Side
+            <label>Signed chart
               <select data-side>
                 <option>A</option>
                 <option>B</option>
@@ -636,9 +641,10 @@
             <input type="range" min="0" max="1000" value="500" step="1" />
           </label>
           <output aria-live="polite"></output>
+          <button type="button" data-scoop-return>Return to entering trial</button>
           <p data-reading></p>
-          <p>Gold marks the .16 × .04 cut faces. Red marks contact. Side B reads the same stock
-            from across. Civic Card 6 crosses Ground, 13→14 enters the solid Pan.
+          <p>Gold marks the .16 × .04 cut faces. Red marks contact. Changing signed chart keeps the same stock and trial.
+            Civic Card 6 crosses Ground, 13→14 enters the solid Pan.
             The Bellows window is separate. No mounted entrance, loaded Feet, Needle, Tail,
             support or TABLE Landinging has been verified. HOLD · no CATCH or TURN.</p>
         </details>
@@ -1627,6 +1633,9 @@
             <button type="button" data-understage="corner-upper-left">Upper-left XT</button>
             <button type="button" data-understage="corner-upper-right">Upper-right YT</button>
             <button type="button" data-understage="corner-lower-right">Lower-right YT</button>
+            <button type="button" data-understage="corner-table-camera">
+              Regard from the invariant TABLE Camera
+            </button>
             <button type="button" data-understage="corner-return">Return from corner</button>
           </div>
           <output id="at-rest-four-crossing-reading" role="status"></output>

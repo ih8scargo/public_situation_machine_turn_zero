@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "7400ed14501ae6cb527a47eba5871f8994e03a67",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr290-ledge-gap.json"
+  },
+  "candidate": "67a515ca07e916f91408048c296957ffb94f21d9",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The authorized authored source and held Door Cross retain their verified reads. The transported TWO bearing furnishes only its own two prepared finite hits. Door TWO’s receiver, the original-to-Door transform and the mounted OAG Walls and ledge require their own evidence."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Open the Crossing for the registered Camera and displaced-origin refusal, the Gallery for the two independent rays, and the SCOOP for matched detached views and exact Return."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "16 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The carried full native baseline recorded 914 tests, one inherited signed SOUNDING failure involving `assets/js/app.js`, and one skip. This increment changes only the ordinary JavaScript reading and its browser check.",
+      "evidence": {
+        "commit": "60d3e73ac4e03462e280d445d2c623b1e3a9203b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-ledge-gap/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact connected pointer, touch and keyboard Gallery rehearsals preserved fourteen receiver refusals and both native Door ONE locative reopenings at TURN ZERO. The existing Crossing selected the TABLE Camera in both signed views, refused a displaced origin and returned the entering view and focus. Desktop and touch SCOOP replays presented matching detached Opening and DOWN UNDER views with signed A/B readouts and restored the entering trial. No SCOOP native action was dispatched.",
+      "evidence": {
+        "commit": "60d3e73ac4e03462e280d445d2c623b1e3a9203b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-ledge-gap/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr290-ledge-gap",
+      "served": "67a515ca07e916f91408048c296957ffb94f21d9",
+      "check": "test/browser/gobbs_canonical_approach.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}

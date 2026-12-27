@@ -66,12 +66,35 @@ try {
       }
     }
     assert.match(await notes.textContent(),/2.791181 … 3.154696/)
+    const matched = []
+    for (const side of ["A", "B"]) {
+      await panel.locator("[data-side]").selectOption(side)
+      const fixedPose = []
+      for (const plane of ["opening", "under"]) {
+        await panel.locator("[data-plane]").selectOption(plane)
+        const account = await panel.locator("output").textContent()
+        assert.match(account, plane === "opening" ? /Toward the Opening/ : /FROM DOWN UNDER/)
+        assert.match(account, /Mounted passage held/)
+        fixedPose.push(account.slice(account.indexOf("50.0%")))
+        assert.match(await notes.textContent(), /signed datum bridge/)
+      }
+      assert.equal(fixedPose[0], fixedPose[1])
+      matched.push(fixedPose[0])
+    }
+    assert.notEqual(matched[0], matched[1])
     if(process.env.SCOOP_SCREEN) await panel.screenshot({path:process.env.SCOOP_SCREEN+width+".png"})
+    await panel.locator("[data-scoop-return]").press("Enter")
+    await panel.locator("output").getByText(/Entering trial restored/).waitFor()
+    assert.equal(await panel.locator("[data-trial]").inputValue(),"seat")
+    assert.equal(await panel.locator("[data-plane]").inputValue(),"volume")
+    assert.equal(await panel.locator("[data-side]").inputValue(),"A")
+    assert.equal(await range.inputValue(),"500")
+    assert.equal(await panel.locator("summary").evaluate(el=>el.ownerDocument.activeElement===el),true)
     await click(panel.locator("summary"))
     assert.deepEqual(await read(),before)
     assert.deepEqual(actions,[])
     assert.deepEqual(errors,[])
-    results.push({width,readouts,nativeActions:actions,unchanged:true})
+    results.push({width,readouts,matched,nativeActions:actions,unchanged:true,returned:true})
     await page.close()
   }
   await writeFile(process.argv[2],JSON.stringify({build,results},null,2)+"\n")
