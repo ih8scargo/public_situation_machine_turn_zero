@@ -1610,3 +1610,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-290 Groundward ledge and three Squares · Worked Return](gobbs-groundward-standing/cr290-three-squares/interim.md) · Independent synthetic hand pose, finite aim, fixed Monitor and signed ring-copy slide. Original Cross, both Fold images, the axis locks and the exact structural comparison retain their distinct scope. Physical support and consequential RE-STEP remain held.
 
 [Gobbs CR-290 Intervening Standings · Worked Return](gobbs-groundward-standing/cr290-intervening-standings/interim.md) · Exact Garden Notes grant and receiving FIVE carry the Student’s ordered decisions, resumption and private read. The Teacher can recover the separately elected result. Same-occurrence mounted transfer remains held.
+
+[Gobbs CR-290 Motor Card purchase · Worked Return](gobbs-groundward-standing/cr290-motor-card-purchase/interim.md) · Current own Door ONE Cross, independent Bar and signed native inverse read through the Cross and FIVE Cards. The authorized original mark and receiving Seat retain the first unbound Door transform.
