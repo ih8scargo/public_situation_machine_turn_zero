@@ -1834,3 +1834,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **Standing-Down after CR-292 Known Geometry · EARLINE FROM HERE · Head A.** [Successor Handoff](earline-head-standing-down-cr292.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-standing-down-cr292-concurrent-custody/return.json).
 
 - **CR-292 Station 29 Coming-Aboard · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-station-29-receiving-cr292.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-station-29-receiving-cr292/return.json).
+
+- **CR-292 successor Coming-Aboard, Station 27 · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr292-station27-successor-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-station27-successor-receiving/return.json).
