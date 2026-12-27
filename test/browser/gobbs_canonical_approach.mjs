@@ -230,7 +230,11 @@ try {
         if (await $("rooming-plan").getAttribute("open") === null) {
           await $("rooming-plan").locator(":scope > summary").press("Enter")
         }
-        await $("rooming-plan-reading").getByText(/Chart B.*Post.*HALF of ROOMING\/07 and ROOMING\/01/).waitFor()
+        const planReadout = $("rooming-plan-reading")
+        await planReadout.waitFor({state: "visible"})
+        const planText = await planReadout.textContent()
+        assert.match(planText, /^Chart B · Post/)
+        assert.match(planText, /HALF of ROOMING\/07 and ROOMING\/01/)
         assert.deepEqual(await read(),galleryStanding)
         await $("rooming-pocketing").selectOption("0")
         await use("rooming-camera")
