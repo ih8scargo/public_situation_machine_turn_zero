@@ -1665,4 +1665,4 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 
 [Gobbs CR-292 · Constitutional bindings · Worked Return](gobbs-groundward-standing/cr292-bindings/interim.md) · Ordinary known native source geometry and the finite receiving gates at documentary Stationing 28.
 
-[Gobbs FROM HERE · Standing-Down Handoff after CR-292 constitutional bindings](gobbs-groundward-standing/standing-down-cr292-bindings.md) · Exact served executable and verified Worked Return at #35, inherited HOLDS and successor custody boundary.
+[Gobbs FROM HERE · Standing-Down Handoff after CR-292 constitutional bindings](gobbs-groundward-standing/standing-down-cr292-bindings.md) · Exact operative executable `2ac4ea9c`, verified Worked Return at #35, inherited HOLDS and successor custody boundary.
