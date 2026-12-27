@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+[Station 30 · EYE BAR connected Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4f8899e2c959e5150923ba4bae6766c6948f768f/docs/correspondencing/inspectioning-er-mobs-cr292-eye-bar-worked-return.md) · [Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4f8899e2c959e5150923ba4bae6766c6948f768f/docs/architecture/constitutional-invariants/rounds/independent-cr292-eye-bar/return.json) · Independent served 425c4705. Two seated view Returns verified. Forward bearing and both transverse bars differentiated. Material joints HELD.
+
 [Station 30 · CR-292 EYE BAR · continuing Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/269871ea42067cb0a6a3dffa321388a916c69469/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-eye-bar-station-30.md)
 
 [Station 30 · Independent successor Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f0e569c8efa6f370d0d451410802d88fcbb20ba1/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-re-standing-station-30.md) · Human appointment received. Independent documentary custody resumed. Three Joints executable preflight and connected replay remain HELD.
