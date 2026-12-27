@@ -365,7 +365,7 @@ page = ['<!doctype html><html lang="en"><head><meta charset="utf-8">'
 for key,title,_ in names:
     page.append(f'<a href="#pose-a">{key.upper()}</a>' if key == "a"
                 else f'<a href="#plate-{key}">{escape(title.split(" · ")[0])}</a>')
-page.append('<a href="camera.html">Camera THREE UP</a><a href="ledge-gap.html">Ledge and GAP</a><a href="gallery-bearings.html">Eight Door Bearings</a></nav><main>')
+page.append('<a href="camera.html">Camera THREE UP</a><a href="ledge-gap.html">Ledge and GAP</a><a href="gallery-bearings.html">Eight Door Bearings</a><a href="common-eight.html">Both HALVES · CR-291</a></nav><main>')
 for key,title,caption in names:
     section = "pose-a" if key == "a" else "plate-"+key
     prior = prior_links.get(key, f"../fourth/plates/{key}.html")
@@ -386,7 +386,8 @@ for key,title,caption in names:
             page.append(f'<a id="overview-{j}" href="#joint-{j}"><strong>{j}</strong> {escape(row["title"])}</a>')
         page.append('<a id="overview-K-01" href="camera.html"><strong>K-01</strong> Camera THREE UP and Door TWO</a>'
                     '<a id="overview-K-02" href="ledge-gap.html"><strong>K-02</strong> PRETENDING ledge, GAP and UP OVER</a>'
-                    '<a id="overview-K-03" href="gallery-bearings.html"><strong>K-03</strong> Eight Door Bearings and the four HALFs</a></div>')
+                    '<a id="overview-K-03" href="gallery-bearings.html"><strong>K-03</strong> Eight Door Bearings and the four HALFs</a>'
+                    '<a id="overview-K-04" href="common-eight.html"><strong>K-04</strong> Both HALVES through common EIGHT</a></div>')
     else:
         for row in (r for r in joint_rows if r["plate"] == key):
             j=row["id"]
@@ -420,6 +421,8 @@ for key,title,caption in names:
             page.append('<div class="links"><a href="camera.html">K-01 · Camera origin, reach and signed Return</a></div>')
         if key in {"b", "c", "e"}:
             page.append('<div class="links"><a href="ledge-gap.html">K-02 · Both Regardings of the ledge and GAP</a></div>')
+        if key in {"c", "d"}:
+            page.append('<div class="links"><a href="common-eight.html">K-04 · Both HALVES, Wall and authored Purchase</a></div>')
         if key == "bunting":
             page.append('<div class="links"><a href="#joint-C-01">Both approaches and their finite optics</a>'
                         '<a href="#joint-F-01">Letter-bearing winding and successor order</a>'
@@ -777,3 +780,78 @@ source_html,count=re.subn(r'(<script type="application/json" id="gallery-bearing
     lambda m:m[1]+payload+m[2],source_html,flags=re.S)
 assert count==1
 browser_path.write_text(source_html)
+
+# K-04: reproduce both HALF operations and display their different first boundaries.
+half_doc = json.loads((ROOT / "common-eight-evidence.json").read_text())
+doors = half_doc["gallery"]
+even_doors = [row for row in doors if row["angular"]]
+lo,hi=half_doc["face"]
+whole=panel(26,113,579,420,"One native Seat · two ways toward HALF",
+            "Native A, XZ · centered EIGHT and offset H remain separately indexed")
+plot = lambda p:(158+38*p[0],228-38*p[2])
+box_path = [[lo[0],1.63,lo[1]],[hi[0],1.63,lo[1]],[hi[0],1.63,hi[1]],
+            [lo[0],1.63,hi[1]],[lo[0],1.63,lo[1]]]
+whole += line([plot(p) for p in box_path],TEAL,2.4)
+h = [half_doc["H"][0],1.63,half_doc["H"][1]]
+m = [half_doc["M"][0],1.63,half_doc["M"][1]]
+c = [half_doc["C"][0],1.63,half_doc["C"][1]]
+for i,door in enumerate(doors):
+    q=plot(door["Q"])
+    whole += line([plot(m),q],"#9aaba0",1,"3 4")
+    whole += dot(q,TEAL,4,"Q"+str(i+1),8 if i<2 or i>=6 else -20,-6 if i<4 else 15)
+    a,b,_,_=door["ordered"]
+    col=RED if door["name"]=="FOUR" else SOFT
+    whole += line([plot(a),plot(b)],col,3.0)
+    if not door["angular"]:
+        continue
+    linear=door["own"]["opening"]["p"]
+    angular=door["angular"]["opening"]["p"]
+    whole += line([plot(h),plot(linear)],TEAL,2.1)
+    whole += line([plot(h),plot(angular)],AMBER,1.8,"5 4")
+    whole += dot(plot(linear),TEAL,4)
+    whole += dot(plot(angular),RED if door["angular"]["opening"]["state"]=="outside" else AMBER,4)
+for route in half_doc["shellCourses"][:2]:
+    whole += line([plot(p) for p in route["points"]], "#597486", 1.3, "8 4")
+four=doors[3]
+whole += line([plot(c),plot(four["Q"])], "#896b9b", 1.5, "3 4")
+whole += line([plot(c),plot(four["center"])], "#896b9b", 1.5)
+whole += dot(plot(four["center"]),TEAL,4,"D4",-23,18)
+whole += line([plot(h),plot(m),plot(c)],INK,2)
+whole += dot(plot(h),INK,5,"H",6,17)+dot(plot(m),INK,5,"M",4,-11)+dot(plot(c),INK,5,"C",8,-7)
+whole += text(47,204,"Solid · edge midpoint",13,TEAL,650)
+whole += text(47,227,"Dashed · angular HALF",13,AMBER,650)
+whole += text(47,250,"Red · jamb miss",13,RED,650)
+whole += text(47,273,"Violet · C to Q4 and D4",12,"#896b9b",650)
+whole += text(47,418,"H→M = M→C",13,INK,650)
+whole += text(47,442,"√2.5 EX-TENT each",12,SOFT)
+whole += callout_rows(47,492,["EIGHT to ONE wraps.", "Every odd Q has its opposite."],19)
+
+whole += panel(625,113,469,216,"Each angular HALF reaches a different jamb address",
+               "Linear u=.5 in all four cases · margins to nearer jamb, EX-TENT")
+for n,row in enumerate(even_doors):
+    show=row["angular"]["opening"]
+    y=189+n*34
+    whole+=text(646,y,row["name"],14,INK,650)
+    whole+=text(760,y,f'u {show["uv"][0]:+.6f}',14)
+    whole+=text(916,y,f'{show["horizontal"]:+.6f}',14,RED if show["horizontal"]<0 else TEAL,650)
+    whole+=line([(645,y+12),(1074,y+12)],"#dce4db",1)
+whole += panel(625,347,469,186,"FOUR → FIVE · same point, unresolved connection",
+               "Detached face example with fixed Seat · no signed authoring mate")
+for x,label in [(645,"Own Wall"),(803,"Finite face"),(962,"Authored FIVE")]:
+    whole+=box(x,415,110,42)+text(x+8,441,label,13,TEAL,650)
+whole += line([(755,436),(803,436)],AMBER,2,"5 4",True)
+whole += line([(913,436),(931,436)],RED,2,"2 4")+line([(944,436),(962,436)],RED,2,"2 4")
+whole += text(650,484,"Face-only t=1 outward; t=0 at that face on Return.",12)
+whole += text(650,509,"Original Line, datum and ordered signed mate still required.",12,RED,650)
+write("common-eight","Both HALVES through the common EIGHT",
+      "CR-291 · K-04 · same Horse Stanchion, opposite marks and the bounded Wall/FIVE inquiry",
+      whole,"Entering ordinary seal 67a515ca")
+
+common_path=ROOT/"common-eight.html"
+html=common_path.read_text()
+half_doc["light"]=gn["fixed"]["light"]["origin"]
+payload=json.dumps(half_doc,ensure_ascii=False,separators=(",", ":")).replace("<","\\u003c")
+html,count=re.subn(r'(<script type="application/json" id="common-eight-evidence">).*?(</script>)',
+    lambda match:match[1]+payload+match[2],html,flags=re.S)
+assert count==1
+common_path.write_text(html)

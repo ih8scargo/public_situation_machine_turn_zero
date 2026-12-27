@@ -1,0 +1,11 @@
+.camera-fields label{min-width:0}
+.camera-fields select{width:100%}
+.eight-actions{display:flex;align-items:center;gap:.7rem 1rem;flex-wrap:wrap;margin-top:.8rem}
+.eight-actions button{font:inherit;background:#08736c;color:white;padding:.38rem .55rem;border:1px solid #08736c;border-radius:.2rem}
+#eight-drawing{display:block;width:100%;max-height:240px;margin:.8rem 0;border:1px solid #c7d4cf;background:#eff5ee}
+#eight-drawing text{font:650 12px system-ui,sans-serif;fill:#182d33}
+#eight-status{font-weight:700}
+#eight-detail{display:grid;grid-template-columns:minmax(6rem,1fr) minmax(0,4fr);gap:.32rem .6rem}
+#eight-detail dt{font-weight:650}
+#eight-detail dd{margin:0;overflow-wrap:anywhere}
+#wall-case{border-left:.22rem solid #08736c;padding-left:.8rem;font-weight:600}

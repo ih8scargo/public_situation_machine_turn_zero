@@ -1,6 +1,8 @@
 # THE MACHINE ATLAS
 ## Engineering Bill Ten · Bearingings, Inscriptionings and the architecture of approaching · 28 November 2026
 
+> [CR-291 · Both HALVES from the same HERE](cr290/common-eight.html). K-04 extends K-03 with the opposite pairs, the three origin bearings and the directed FOUR→FIVE comparison.
+
 > [CR-290 · Eight Door Bearings and the four HALFs](cr290/gallery-bearings.html). K-03 links the native Horse Stanchion, centered EIGHT plan, Door TWO and exact frame checks.
 
 > [CR-290 · PRETENDING ledge, GAP and UP OVER](cr290/ledge-gap.html). K-02 joins both Regardings on one landscape sheet with an exact reciprocal and swept-envelope witness.
