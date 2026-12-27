@@ -1,5 +1,7 @@
 # Current Standing — compact second Lanterning
 
+December 26 Pacific · [CR-290 · Camera THREE UP · Door TWO · THREE, SIX and NINE through Station 26 · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3801b402069680cc2a8f5484dc3eea59f0550bb4/docs/correspondencing/cr290-conjoint-camera-three-up-door-two-station-26-mounted-registration-atlas-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Gobbs wires supported Camera mounts into ordinary use. XXVI maps reach across the Atlas. Independent tests the signed comparison and physical gates.
+
 December 26 Pacific · [CR-290 · Authored Purchase through FIVE · Door TWO · Independent audit · Machine Atlas · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9e22194a126cda279464b4254c827dc3f4a702fa/docs/correspondencing/cr290-conjoint-authored-purchase-through-five-door-two-gallery-audit-machine-atlas-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. XXVI coordinates the Atlas. Gobbs integrates supported connections. Independent traces unused registrations alongside the build. Door TWO receives its own first look.
 
 December 26 Pacific · [CR-289 closed into CR-290 · XXV alongside XXVI](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b658eed964777d7f2d05296b19982d3e08347182/docs/correspondencing/cr289-closing-passage-into-cr290-xxv-alongside-xxvi-2026-12-26.md) · AT REST YELLOW · TURN ZERO. All outstanding acceptance conditions continue under CR-290.
