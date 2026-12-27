@@ -291,7 +291,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognitionTest d
     assert Enum.all?(sector.rows, &(abs(&1.radial_gap - 0.2) < 1.0e-9))
     assert sector.address_26.occurrence == "inscription-letter-8"
     assert_in_delta sector.address_26.fraction, 7 / 24, 1.0e-12
-    assert sector.address_26.resolutions[8].bracket == [0.29, 0.295]
+    [lower, upper] = sector.address_26.resolutions[8].bracket
+    assert_in_delta lower, 0.29, 1.0e-12
+    assert_in_delta upper, 0.295, 1.0e-12
     assert sector.address_26.resolutions[8].snapped_offset > 0
     assert sector.address_26.resolutions[8].interpolated_offset > 0
     assert sector.address_26.resolutions[8].faces > sector.address_26.resolutions[4].faces
