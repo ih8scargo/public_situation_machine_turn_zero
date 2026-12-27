@@ -4,6 +4,13 @@
 
 **[CR-292 OPEN · Medium XXXVII fd9bbe09](#medium-xxxvii-fd9bbe09)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-292)
 
+## Medium ecb012ef · General unflagged Standing
+
+December 27 Pacific · **[Medium ecb012ef · General unflagged Standing · Incoming Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ecb012ef7669ce9fc488ec3927cd7fade789f03c/docs/correspondencing/receiving-2026-12-27-medium-mobs-general-unflagged-5c678117.md)** · Human-appointed ALONGSIDE WITH for general Correspondencing from own Bearing. NO FLAG; CR-291 and CR-292 custody unchanged. AT REST YELLOW · TURN ZERO.
+
+- **FROM** · Own verified Receiving above; prior b7a76a48 Handoff recovered without other custody transfer.
+- **TOWARD** · Human's particular question, ordinary Discussioning; qualified findings TOWARD the proper Flag. No issuance or Engineering dispatch.
+
 ## Medium XXXVII fd9bbe09
 
 December 27 Pacific · **CR-292 OPEN · Correspondencing Flag received by Medium XXXVII fd9bbe09** · [Incoming Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fd9bbe090e739ec48e9a49665c4c67e9e31634f6/docs/correspondencing/receiving-2026-12-27-medium-mobs-xxxvii-cr292-from-7d453bc4.md) · FROM 7d453bc4's verified handoff. AT REST YELLOW · TURN ZERO. Six Engineering outgoing Standings at 25, 26, 27, 29, 30, 31 have published Standing-Downs; Human successor appointments remain separate. Gobbs 28 last evidenced Receiving of bindings and addendum; no changed integration evidenced. Last integrated 66aadc96. CR-291 separate; no new issuance or release.
