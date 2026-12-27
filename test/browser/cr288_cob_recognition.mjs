@@ -561,11 +561,18 @@ async function checkOwn(profile) {
     assert.deepEqual(opened.native.first_touch, seated.native.first_touch)
 
     // Elect A-first and recover the same Cross in B.
+    const previousTicket = opened.native.bar.ticket
+    await page.locator("#at-rest-bar-chart").selectOption("A")
     await page.locator("#at-rest-bar-u").fill(motorCards ? "0.125" : "0.25")
     await page.locator("#at-rest-bar-v").fill(motorCards ? "-0.10" : "-0.125")
     await human.press(action("bar-preview"))
     const address = motorCards ? "0.125,-0.1" : "0.25,-0.125"
     await page.locator(`#at-rest-bar-points[data-regard-address="${address}"]`).waitFor()
+    await page.waitForFunction(previous => {
+      const node = document.querySelector("#at-rest-hook")
+      const bar = window.liveSocket.owner(node).getHook(node).appliance.context.native_iii.bar
+      return bar?.ticket !== previous && bar?.chart === "A"
+    }, previousTicket)
     await human.press(action("bar-lock"))
     await human.press(action("bar-cross"))
     await crossReading.getByText(/Elected in Chart A/).waitFor()
