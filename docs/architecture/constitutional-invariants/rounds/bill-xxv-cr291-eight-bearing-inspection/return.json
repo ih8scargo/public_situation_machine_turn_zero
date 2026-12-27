@@ -1,0 +1,289 @@
+{
+  "entry": {
+    "commit": "9e7b1b734a327b12d4050cbb2c7de9cfd871796c",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr291-eight-bearing-inspection/entry.json"
+  },
+  "candidate": "3b6bcdf5f3f909ab2277fcda83d72db93104b235",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr291-eight-bearing-inspection/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr291-xxv-eight-bearing-return.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "executable": {
+    "commit": "44078afae79cb5836d9d1be6b45a5709cc6b669d",
+    "profile": "Read-only XXV verification. Entering Gobbs seal c27c85f52bfaa7ef5071c73bb59083c44f2f7eb2 serves 16d6a3883343467437383e52b144c074da938e63. K-03 and K-04 are separate Atlas sources at XXVI e8011a908fb3b15805059108f198b06a53071520."
+  },
+  "register": {
+    "commit": "3b6bcdf5f3f909ab2277fcda83d72db93104b235",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dispositions": {
+    "CI-001": {
+      "standing": "held",
+      "account": "SIX rim renderer uses the registered volumetric ring and keeps the alternate legacy cylinder. Its Groundward mounting is still nil."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The appropriate directed source, inverse, units and separate receiver authority are retained. No operative change was made by XXV."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The appropriate directed source, inverse, units and separate receiver authority are retained. No operative change was made by XXV."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The appropriate directed source, inverse, units and separate receiver authority are retained. No operative change was made by XXV."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The appropriate directed source, inverse, units and separate receiver authority are retained. No operative change was made by XXV."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The registered NINTH readable rectangle and actual direction are distinct from the finite apertures and legacy screen."
+    },
+    "CI-027": {
+      "standing": "held",
+      "account": "The ordinary NINTH display used the verified seated Eye and EIGHTH target, while upper entrance and prior receiving occasion remain unqualified."
+    },
+    "CI-031": {
+      "standing": "held",
+      "account": "Named Snail House issuing relation is separate. Actual ceiling pupil, installed receiver and common mount remain nil."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Keep positive seated Eye aperture incidences and the separately blocked upper and FIVE cases."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "Ordinary view and selected state returned through Theatre. Current Theatre focus remains at its Return control; current work adds no passage."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "THREE UP remains from structural TABLE. The corrected CR-290 signed corner comparison is carried once."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The appropriate directed source, inverse, units and separate receiver authority are retained. No operative change was made by XXV."
+    },
+    "CI-055": {
+      "standing": "integrated",
+      "account": "Gobbs’s later executable exposes the two named HALF comparisons while keeping H, eye and authority. XXV independently verified both and surfaced K-03/K-04 endpoint differences to XXVI."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "All sixteen prepared targets keep their own native source and eligibility; the changed ordinary comparison adds no receiving action."
+    },
+    "CI-069": {
+      "standing": "held",
+      "account": "The filed bodily root is ONE above structural TABLE and signs back. Qualified articulated loaded root after a material switch and all foot contacts remain unproved."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "The appropriate directed source, inverse, units and separate receiver authority are retained. No operative change was made by XXV."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "The appropriate directed source, inverse, units and separate receiver authority are retained. No operative change was made by XXV."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The appropriate directed source, inverse, units and separate receiver authority are retained. No operative change was made by XXV."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "The appropriate directed source, inverse, units and separate receiver authority are retained. No operative change was made by XXV."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "Native TABLE pose is fixed. Actual Camera support retains its physical hold."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "The current reader presents both endpoints. The same-Seat authored forward and inverse remain nil."
+    },
+    "CI-145": {
+      "standing": "held",
+      "account": "The prepared Return issues no receipt or material. Human Furnishing, signed SOUNDING and other release gates remain under their existing authority."
+    }
+  },
+  "holds": [
+    "Preserve CR-290 closure evidence and current Standing. No change of Engineering or Correspondencing Flag and no implicit closing decision.",
+    "Preserve authority, private records, authored point/datum, directed Door receiver and installed support including Camera, Wall, ledge, loaded GAP and 27→28.",
+    "Installed Gauge and Law, Hailing, U13, TEN, separate ZERO, Tail, permission and Human acceptance remain subject to their existing holds. Human Furnishing and RE-SOUNDING are suspended pending UN-BUTTONING."
+  ],
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Eleven focused native tests passed on 16d6a388, nineteen on 8bcf1b3e. Checked all sixteen own and transported rays, all four directed counterexamples, actual K-03/K-04 rendering and signed inverse.",
+      "evidence": {
+        "commit": "3b6bcdf5f3f909ab2277fcda83d72db93104b235",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr291-xxv-eight-bearing-return.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "The exact changed browser passed the canonical Gallery controls and backward B course after a local diagnostic assertion used the real option disabled property. The original locator assertion failed. Additional Theatre and virtual viewpoint checks returned; no XXV new authenticated placement or assisted speech.",
+      "evidence": {
+        "commit": "3b6bcdf5f3f909ab2277fcda83d72db93104b235",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr291-xxv-eight-bearing-return.md"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Retained the separate Independent Common EIGHT and emergency FOUR/FIVE readbacks; the later Independent full eight-bearing entry remains at its own Office."
+    },
+    "hosted": {
+      "result": "inapplicable",
+      "account": "Documentary review branch with independent exact GitHub readback."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact newly appointed authority and 138-dependency preflight verified.",
+      "evidence": {
+        "commit": "9e7b1b734a327b12d4050cbb2c7de9cfd871796c",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr291-eight-bearing-inspection/entry.json"
+      }
+    }
+  }
+}
