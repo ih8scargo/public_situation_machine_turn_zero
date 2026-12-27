@@ -1678,3 +1678,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-292 · Station 28 · EYE BAR continuation Receiving](gobbs-groundward-standing/cr292-bindings/eye-bar-receiving.md) · Reliable seated Eye, independent Regarding and continuing native joints.
 
 [Gobbs CR-292 · Station 28 · EYE BAR Worked Return](gobbs-groundward-standing/cr292-bindings/eye-bar-return.md) · Signed ordinary readout, exact-return witness and both open Card TWO withdrawal orders. Independent bar motion and the three material joints remain held.
+
+[Gobbs CR-292 · Station 28 · FIVE Relationings Receiving](gobbs-groundward-standing/cr292-bindings/five-relationings-receiving.md) · Continuing five signed relations and three material HOLDS.
