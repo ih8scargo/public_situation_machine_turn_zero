@@ -1,5 +1,8 @@
 # Current Standing — compact second Lanterning
 
+
+**New parallel Medium Correspondencing Standing · December 26 Pacific.** [Incoming Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/51640f0f1ade68eef21c01a6aac9719624da3c30/docs/correspondencing/receiving-2026-12-26-medium-mobs-new-parallel-standing-morphology-re-tread.md) · [Common Board entry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/61776382a53684ddbee981d3f28d233644efbb0b/docs/correspondencing/medium-correspondencing-board.md#new-parallel-medium-standing--incoming-receiving). Additional parallel Medium only; no ordinal, predecessor, CR Flag or Engineering custody change. AT REST YELLOW.
+
 [Medium XXXVII bfd026da · Standing-Down Handoff · CR-289 and CR-290](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4b6273e80ab2b2fb429a845d49c0e740edf32da7/docs/correspondencing/medium-standing-down-bfd026da-cr289-cr290-2026-12-26.md) · December 26 Pacific.
 
 [Medium XXXVII cac66cd6 · CR-289 Receiving alongside XXV](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cac66cd634cd693699538d28958489d5f937f483/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr289-alongside-xxv.md) · December 26 Pacific · AT REST YELLOW · [Flag status](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md#medium-xxxvii-cac66cd6).
