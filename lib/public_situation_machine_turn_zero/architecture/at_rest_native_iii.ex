@@ -200,9 +200,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
   def operate(owner, cards, local, %{"action" => "bar-cross", "ticket" => ticket}, selected) do
     with nil <- local.lock,
          %{phase: :locked, ticket: ^ticket} = bar <-
-           AtRestCobRecognition.bar(cards, owner, selected, local[:bar]),
-         prepared = %{local | prospect: local.bar.prospect},
-         {:ok, locked} <- operate(owner, cards, prepared, %{"action" => "lock"}, selected) do
+           AtRestCobRecognition.bar(cards, owner, selected, local[:bar]) do
       reference =
         bar
         |> Map.take([:door, :pocket, :address, :chart, :point, :occasion])
@@ -214,15 +212,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
           native_center: bar.native_return,
           native_four: Enum.map(bar.datum.four, &CardRelationings.native_point(&1, bar.chart)),
           native_line: Enum.map(bar.datum.line, &CardRelationings.native_point(&1, bar.chart)),
-          native_basis: prepared.prospect["reference"]["pocketBasis"]
+          native_basis: local.bar.prospect["reference"]["pocketBasis"]
         })
 
-      lock =
-        locked.lock
-        |> Map.put(:bar_appointment, reference)
-        |> Map.put(:regarding_only, InauguralComingAboard.phase(cards) == "confirmed")
+      lock = %{
+        token: Ecto.UUID.generate(),
+        sequence: cards["sequence"],
+        bar_appointment: reference,
+        regarding_only: InauguralComingAboard.phase(cards) == "confirmed"
+      }
 
-      {:ok, %{locked | lock: lock}}
+      {:ok, %{local | lock: lock, prospect: local.bar.prospect}}
     else
       {:error, reason} -> {:error, reason}
       _ -> {:error, "Recover the exact own Bar LOCK and a free native Projectioning Cross."}

@@ -21,13 +21,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
   def bar_action?(action), do: action in @bar_actions
 
   def available?(cards, owner, door) when is_binary(owner) and is_binary(door) do
-    with %{"id" => ^door} <- InauguralComingAboard.elected_rooming(cards),
-         [%{} | _] <- InauguralComingAboard.pockets(door),
+    with [%{} | _] <- InauguralComingAboard.pockets(door),
          %{"firstTouch" => %{"holding" => holding, "occasion" => occasion}} = standing <-
            cards["inaugural_coming_aboard"],
          true <-
            is_binary(holding) and is_integer(occasion) and is_nil(standing["firstTouchRelease"]) do
-      local_regarding?(InauguralComingAboard.phase(cards), cards, holding, occasion)
+      local_regarding?(InauguralComingAboard.phase(cards), cards, door, holding, occasion)
     else
       _ -> false
     end
@@ -35,14 +34,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
 
   def available?(_, _, _), do: false
 
-  defp local_regarding?("within", _, _, _), do: true
+  defp local_regarding?("within", cards, door, _, _),
+    do: match?(%{"id" => ^door}, InauguralComingAboard.elected_rooming(cards))
 
-  defp local_regarding?("confirmed", cards, holding, occasion) do
+  defp local_regarding?("confirmed", cards, door, holding, occasion) do
     is_nil(TheatreStanding.current_turn(cards)) and
+      get_in(cards, ~w(inaugural_coming_aboard evidence door)) == door and
       match?(%{"seatOccasion" => ^occasion}, FirstXtLineage.issuing_origin(cards, holding))
   end
 
-  defp local_regarding?(_, _, _, _), do: false
+  defp local_regarding?(_, _, _, _, _), do: false
 
   def bar(cards, owner, selected, held) do
     with true <- available?(cards, owner, selected),
