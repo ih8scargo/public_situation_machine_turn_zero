@@ -28,7 +28,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteeringTest do
     assert Enum.map(body.orbit, & &1.quarter) == [0, 1, 2, 3, 4]
     assert Enum.all?(body.orbit, &(&1.residual < 1.0e-9 and "cb:seat" in &1.stock))
     assert body.eye == [3, 1.63, -3]
-    assert Enum.zip_with(body.table_up, body.table, &-/2) == [0, 1.0, 0]
+    assert [dx, dy, dz] = Enum.zip_with(body.table_up, body.table, &-/2)
+    assert_in_delta dx, 0, 1.0e-12
+    assert_in_delta dy, 1, 1.0e-12
+    assert_in_delta dz, 0, 1.0e-12
     assert reading.charts["B"].sacral == CardRelationings.point(body.sacral, "B")
     assert reading.tenth.four == reading.tenth.returned
     assert reading.course_sample["up"] |> hd() == -0.03228780701204363

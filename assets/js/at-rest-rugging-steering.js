@@ -16,6 +16,7 @@ export class RuggingSteering {
     this.appliance = appliance
     this.ground = ground
     this.wheel = wheel
+    this.wheelChart = wheel.closest("[data-en-purchasing]").querySelector("[data-en-purchasing-chart]")
     this.reference = JSON.parse(ground.dataset.reference)
     this.target = this.reference.targets[0].id
     this.pose = null
@@ -24,7 +25,7 @@ export class RuggingSteering {
     target.replaceChildren(...this.reference.targets.map(row => new Option(row.label, row.id)))
     appliance.listen(target, "change", () => this.steer(target.value))
     appliance.listen(this.field(ground, "chart"), "change", () => this.render())
-    appliance.listen(appliance.element("purchasing-chart"), "change", () => this.render())
+    appliance.listen(this.wheelChart, "change", () => this.render())
     for (const name of ["quarter", "counter"]) {
       appliance.listen(this.field(ground, name), "change", () => this.regardPose("seated"))
     }
@@ -55,7 +56,7 @@ export class RuggingSteering {
 
   snapshot() {
     return {...viewOf(this.appliance.model.view), chart: this.chart(),
-      wheel_chart: this.appliance.element("purchasing-chart").value,
+      wheel_chart: this.wheelChart.value,
       target: this.target, pose: this.pose, quarter: this.field(this.ground, "quarter").value,
       counter: this.field(this.ground, "counter").checked}
   }
@@ -80,7 +81,7 @@ export class RuggingSteering {
     active.center.set(...center)
     Object.assign(active, camera)
     this.field(this.ground, "chart").value = chart
-    this.appliance.element("purchasing-chart").value = wheel_chart
+    this.wheelChart.value = wheel_chart
     this.field(this.ground, "quarter").value = quarter
     this.field(this.ground, "counter").checked = counter
     this.field(this.wheel, "target").value = this.target = target
@@ -222,7 +223,7 @@ export class RuggingSteering {
   drawWheel() {
     const {wheel, targets, charts} = this.reference
     const row = targets.find(row => row.id === this.target)
-    const chart = this.appliance.element("purchasing-chart").value
+    const chart = this.wheelChart.value
     const canvas = this.field(this.wheel, "dial")
     const pen = this.canvas(canvas)
     if (pen) {
