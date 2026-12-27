@@ -110,9 +110,12 @@ async function checkCards(profile, startChart, touch) {
     await act("cage-opposite")
     await waitRead("cage_addressing","EIGHT/3/4/3/face/Y/-1")
     const opposite = (await read()).cage_addressing.registered
+    assert.equal(opposite.face.interface,selected.registered.face.interface)
     assert.deepEqual(opposite.signed.origin,selected.registered.signed.origin)
-    assert.deepEqual(opposite.signed.basis[0],selected.registered.signed.basis[0])
-    assert.ok(opposite.signed.basis[2].every((n,i) => n === -selected.registered.signed.basis[2][i]))
+    for (const [axis, sign] of [[0,1],[1,-1],[2,-1]]) {
+      assert.ok(opposite.signed.basis[axis].every((n,i) =>
+        Math.abs(n - sign * selected.registered.signed.basis[axis][i]) < 1e-9))
+    }
     await item("cage-cell").fill("EIGHT/0/0/0")
     await item("cage-normal").selectOption("X/-1")
     await act("cage-read")

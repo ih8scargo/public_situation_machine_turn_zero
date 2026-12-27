@@ -805,6 +805,8 @@ async function checkHailing(pair) {
     const lessonStatus = pupil.part("ex-lesson-status")
     const established = pupil.part("ex-lesson-private")
     const click = action => pupil.press(established.locator(`[data-lesson-decision="${action}"]:enabled`))
+    const focused = action => pupil.page.waitForFunction(action =>
+      document.activeElement.dataset.lessonDecision === action, action)
     const revealLesson = async chart => {
       await pupil.part("harbor-chart").selectOption(chart)
       await pupil.fill(pair.invitation)
@@ -823,6 +825,7 @@ async function checkHailing(pair) {
     await click("start")
     await click("help")
     await lessonStatus.getByText(/asked for the comparison/).waitFor()
+    if (motorOffices) await focused("enter")
     await click("enter")
     await click("resume")
     await click("continue")
@@ -843,18 +846,29 @@ async function checkHailing(pair) {
     await lessonStatus.getByText(/came back to that mark/).waitFor()
     await click("continue")
     await lessonStatus.getByText(/You reached ‘C follows B’/).waitFor()
-    const routes = await pupil.part("ex-lesson-routes").locator("li").allTextContents()
-    assert.deepEqual(routes, [
+    const expected = [
       "A precedes B → C follows B",
       "A precedes B → Requested comparison → Entered comparison → Returned to A precedes B → C follows B",
       "A precedes B → Requested comparison → Declined comparison → C follows B",
       "A precedes B → Requested comparison → Declined comparison → Requested comparison → Entered comparison → Returned to A precedes B → C follows B"
-    ])
+    ]
+    if (motorOffices) {
+      await click("start")
+      await click("help")
+      await focused("enter")
+      await click("cancel")
+      await focused("help")
+      await click("continue")
+      expected.push("A precedes B → Requested comparison → Cancelled help → C follows B")
+      await lessonStatus.getByText(/You reached ‘C follows B’/).waitFor()
+    }
+    const routes = await pupil.part("ex-lesson-routes").locator("li").allTextContents()
+    assert.deepEqual(routes, expected)
     assert.equal((await outcome()).elected_lesson_result, null)
     await pupil.page.reload()
     await pupil.open()
     await revealLesson(other)
-    await lessonStatus.getByText(/came back to that mark/).waitFor()
+    await lessonStatus.getByText(motorOffices ? /You reached ‘C follows B’/ : /came back to that mark/).waitFor()
     assert.deepEqual(await pupil.part("ex-lesson-routes").locator("li").allTextContents(),routes)
     assert.equal((await pupil.snapshot()).standing.turn,recipientBefore.standing.turn)
     const currentStage = await stage(other)
