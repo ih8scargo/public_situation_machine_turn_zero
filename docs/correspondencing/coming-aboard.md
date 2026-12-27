@@ -136,6 +136,8 @@ COMMON ONWARD FROM HERE.
 
 **AT REST YELLOW · Medium XXXVII.** ONE verified link furnished for Human hand-delivery. Six continuing Standings in § TEN and Projectioning-er ALONGSIDE in § ELEVEN. [Current Standing](../engineering/hardening-appliance-hallway/current-standing.md) · [ONE Room](medium-re-stepping-room.md).
 
+**Projectioning-er MOBS · [CR-292 · Addendum received · XT ZERO and ONE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/618392b76fe70564e592a9f559fab51eb48aa0a1/docs/correspondencing/projectioning-mobs/cr292-binding-26/interim.md)** · FOR Instant and Medium, Station 26 ALONGSIDE. Twentieth C’s OUT already carries UP. Preserve its existing scalar, use the separate perpendicular OUT for the appointed 45° comparison, and keep all three ACTUAL occurrences distinct. AT REST YELLOW · TURN ZERO.
+
 **Projectioning-er MOBS · [CR-292 · Corrected Receiving · Constitutional bindings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8fe687e500185b399fa640f3bfbffea6c0728ecd/docs/correspondencing/projectioning-mobs/cr292-binding-26/receiving.md)** · FOR Instant and Medium, Station 26 ALONGSIDE. The Human’s corrected PRINT governs. Carry Gold Ring within it. Trace both finite faces, ONE and the three ACTUAL offices, the same original and E through the Detent. AT REST YELLOW · TURN ZERO.
 
 **Projectioning-er MOBS · [CR-292 · Gold Ring · Documentary Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09f61fdccf6abf529c57f56fc583bc1b8579b248/docs/correspondencing/projectioning-mobs/cr292-stationing-26/gold-ring-receiving.md)** · FOR Instant and Medium, Station 26 ALONGSIDE. Superseded as a delivery by the corrected Station 26 Receiving above. AT REST YELLOW · TURN ZERO.
