@@ -1624,3 +1624,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-290 Head and Tail viewport · Worked Return](gobbs-groundward-standing/cr290-head-tail-viewport/interim.md) · The open comparison refreshes its viewport figures and preserves the held trial, Step, View and focus.
 
 [Gobbs CR-290 Camera THREE UP and Door TWO · Worked Return](gobbs-groundward-standing/cr290-camera-mount/interim.md) · Registered TABLE geometry now drives an ordinary Camera comparison through Door TWO and the FOUR Crossing, with installation and authorized transfer still held.
+
+[Gobbs CR-290 ledge, GAP and Camera contrary · Worked Return](gobbs-groundward-standing/cr290-ledge-gap/interim.md) · The ordinary Crossing refuses a displaced Camera, Gallery keeps equal depth distinct from optical origin, and the SCOOP returns two detached views to their same trial.
