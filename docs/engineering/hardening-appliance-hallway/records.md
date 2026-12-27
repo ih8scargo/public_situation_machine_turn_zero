@@ -1782,3 +1782,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-291 Eight-Bearing Inspectioning and freedom of Particularizing · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr291-freedom-receiving.md).
 
 - **CR-291 Eight-Bearing Inspectioning and the Freedom of Particularizing · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal Worked Return](earline-tail-cr291-freedom-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr291-freedom/return.json).
+
+- **CR-291 Seat-back CAP continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr291-seat-back-cap-receiving.md).
