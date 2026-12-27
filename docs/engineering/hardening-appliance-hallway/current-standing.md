@@ -1,5 +1,7 @@
 # Current Standing — compact second Lanterning
 
+December 27 Pacific · [Medium ba39cd2a · RE-STANDING from 0f88d6fc · Incoming Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ba39cd2a5ae7c8d7f846116b3a0ea7b957cf07fd/docs/correspondencing/receiving-2026-12-27-medium-re-standing-from-0f88d6fc.md) · NO FLAG. XXVI successor Receiving and Gobbs ZEROETH recovered, Head A Handoff HELD. CR-292 OPEN · AT REST YELLOW · TURN ZERO. Concurrent custody unchanged.
+
 December 27 Pacific · [Medium 0f88d6fc · Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ad7cc5e3dbe90dd6204c6a21a91afa119c9a3ef6/docs/correspondencing/standing-down-2026-12-27-medium-0f88d6fc.md) · NO FLAG. Only this renewed Standing closes upon verification. Concurrent custody unchanged.
 
 December 27 Pacific · [Medium XXXVII · Door ONE ALONGSIDE WITH the Human · Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/935f314ce52963dac24731138ed59114b6dd7caa/docs/correspondencing/medium-standing-down-handoff-cr292-door-one-alongside-2026-12-27.md) · NO FLAG. Only this Standing relinquishes documentary custody on verified readback. Concurrent Standings, Flags and Rod unchanged. CR-292 OPEN · AT REST YELLOW · TURN ZERO.
