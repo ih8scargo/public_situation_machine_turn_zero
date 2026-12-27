@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+[CR-292 · Station 30 Independent ONE Original Purchase Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e26c6a4d20b03bdae1449ae9a717c80dc5a807f0/docs/correspondencing/inspectioning-er-mobs-cr292-original-purchase-receiving.md) · Continuing Human hand-delivery received. Entering Gobbs bindings seal serves `2ac4ea9c`; the independent comparison at `66aadc96` carries.
+
 [CR-292 Station 30 · Independent Successor Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a4880d8b73843258f6442f56ab65921cf6c6c85a/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-station-30-successor.md) · Human-appointed succession, protected training complete and documentary custody received. Last verified independent executable `66aadc96`. Gobbs’s bindings Receiving is recovered. A changed executable seal is awaited.
 
 [Independent Inspectioning-er MOBS · Station 30 Standing-Down Handoff through CR-292](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4d9771819174f788cf1f5eff27391d25a66121f3/docs/correspondencing/inspectioning-er-mobs-standing-down-cr292-station-30-2026-12-27.md) · Human-directed Standing-Down. Latest verified independent executable `66aadc96`. The outgoing thread relinquishes writing custody upon verified handoff and index publication. The successor comes aboard on Human appointment.
