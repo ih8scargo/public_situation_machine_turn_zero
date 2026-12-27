@@ -267,7 +267,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
       case held do
         %{state: :held, face: %{four: four}, reference: center, datum: datum, line: line} ->
           targets = AtRestCenterThrough.five_targets(%{center: center, corners: four})
-          scope = %{card: card, datum: datum, line: line, door: held.door, occasion: held.occasion}
+
+          scope = %{
+            card: card,
+            datum: datum,
+            line: line,
+            door: held.door,
+            occasion: held.occasion
+          }
+
           comparison = AtRestBilateralPurchasing.centered(center, targets, scope, chart)
           [within, across] = comparison.sides
           last_target = List.last(across.arms).return
@@ -285,7 +293,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
                 held.point,
                 native.bar_cross.native_ordinates
               ),
-            prepared_wrap: %{from: last_target, toward: within.from, gap: wrap, extent: norm(wrap)},
+            prepared_wrap: %{
+              from: last_target,
+              toward: within.from,
+              gap: wrap,
+              extent: norm(wrap)
+            },
             first_missing: :same_occurrence_ordered_transfer_to_ten,
             filed_zero: %{
               point: CardRelationings.point(zero, chart),

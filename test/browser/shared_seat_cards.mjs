@@ -141,6 +141,22 @@ async function checkCards(profile, startChart, touch) {
     assert.equal(beforeWrap.station.winding,0)
     assert.equal(beforeWrap.adjacent.next.sample_step,-12)
     assert.ok(beforeWrap.adjacent.next.residual < 1e-9)
+
+    await item("card").selectOption("0")
+    await at(0,other)
+    const five = (await read()).prepared_stations
+    assert.deepEqual(five.rows.map(row => row.station),[24,25,26,27,28])
+    assert.equal(five.maximum,26)
+    const fixed = five.rows[2].reference
+    await expose("prepared-stations")
+    await item("prepared-station").selectOption("26")
+    await item("hip-pitch").selectOption("45")
+    await item("prepared-station-status").getByText(/Station 26.*0.050000000.*45°/).waitFor()
+    await item("hip-pitch").selectOption("-45")
+    await item("prepared-station-status").getByText(/Station 26.*-45°/).waitFor()
+    await item("hip-pitch").selectOption("0")
+    await item("prepared-station-status").getByText(/Station 26.*pitch 0°/).waitFor()
+    assert.deepEqual((await read()).prepared_stations.rows[2].reference,fixed)
   }
 
   await item("return").click()

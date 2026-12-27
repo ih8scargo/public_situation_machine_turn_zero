@@ -8,8 +8,9 @@ const wobbling = process.env.PSM_CR289_WOBBLING === "1"
 const fiveStations = process.env.PSM_CR290_STATIONS === "1"
 const lessons = process.env.PSM_CR290_COB === "1"
 const motorCards = process.env.PSM_CR290_MOTOR === "1"
+const motorOffices = process.env.PSM_CR290_MOTOR_OFFICES === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
-assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404|4406|4408|4410|4412|4414)\/machine\/at-rest$/)
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404|4406|4408|4410|4412|4414|4416)\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
 const browser = await chromium.launch({
@@ -150,6 +151,26 @@ async function checkOwn(profile) {
         }
         if (expected === "past") {
           assert.ok(Math.abs(current.line_comparison.held - current.line_comparison.preview - 0.01) < 1e-9)
+        }
+        if (motorOffices && ordinal === 5) {
+          const bilateral = read.door_bilateral
+          assert.equal(bilateral.targets.length,5)
+          assert.equal(bilateral.sides.length,2)
+          assert.ok(bilateral.sides.every(side => side.arms.length === 5))
+          assert.deepEqual(bilateral.four,current.face.four)
+          assert.deepEqual(bilateral.held,current.point)
+          assert.ok(Math.abs(bilateral.door_limit.maximum - 0.17) < 1e-9)
+          assert.ok(Math.abs(bilateral.door_limit.available - 0.1275) < 1e-9)
+          assert.equal(bilateral.door_limit.authorized_wall_maximum,null)
+          assert.equal(bilateral.filed_zero_receiving,null)
+          const controls = control("bilateral-five")
+          if (await controls.getAttribute("open") === null) await human.press(controls.locator(":scope > summary"))
+          await control("bilateral-side").selectOption("within_voice")
+          await control("bilateral-target").selectOption("center")
+          await control("bilateral-status").getByText(/WITHIN.*center/).waitFor()
+          await control("bilateral-side").selectOption("across_cage")
+          await control("bilateral-status").getByText(/OVER ACROSS.*center/).waitFor()
+          assert.equal(await control("bilateral-target").inputValue(),"center")
         }
         if (prior) assert.equal(read.native_return_to, prior.card)
         prior = {chart:read.chart,card:read.card}
@@ -648,7 +669,7 @@ async function checkOwn(profile) {
   }
   await human.ctx.close()
   return {door:first.door, charts:["A","B"], turn:0, explicitLock:true, distinctCross:true, exactReturn:true,
-    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling, commonSquare:wobbling, fiveStations, threeSquares:fiveStations, motorCards}
+    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling, commonSquare:wobbling, fiveStations, threeSquares:fiveStations, motorCards, motorOffices}
 }
 
 async function checkHailing(pair) {
