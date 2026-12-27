@@ -840,6 +840,9 @@ export class EncompassingCards {
     }
 
     ++this.token
+    if (this.reading.door_received) {
+      this.item("status").textContent = "Receiving FIVE authorization ended. Your current Card remains open."
+    }
     this.reading = {...this.reading, door_received: null}
     this.root.dataset.reading = JSON.stringify(this.reading)
     this.showDoorReceived(null)

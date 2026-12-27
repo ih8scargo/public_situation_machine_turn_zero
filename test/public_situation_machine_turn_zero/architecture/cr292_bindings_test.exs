@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CR292BindingsTest do
   use ExUnit.Case, async: true
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestAxleRegarding,
     AtRestCenterThrough,
     AtRestObservationaryNetting,
     AtRestScene,
@@ -49,6 +50,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.CR292BindingsTest do
       assert read.pivot.office == "XT ZERO"
       assert read.pivot.axle == "YT"
       assert read.appointment.maximum == "ONE"
+      xt = AtRestAxleRegarding.foot_restinging(chart).xt_to_xt
+      assert read.pivot.fixed_xt_zero.point == hd(xt.path)
+      assert read.pivot.fixed_xt_zero.path == xt.path
+      assert read.pivot.fixed_xt_zero.return == xt.return
+      assert read.pivot.fixed_xt_zero.source == xt.source
       refute read.pivot.point
       refute read.installed_metric
       refute read.limiting_reference.parameter

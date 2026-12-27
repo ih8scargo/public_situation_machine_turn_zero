@@ -970,6 +970,7 @@ export class DirectedHarbor {
         ] : []),
         ...(maximum ? [
           `YT axle upon XT ZERO · maximum ONE · filed 45° UP ${maximum.comparison[2].up.toFixed(9)} / OUT ${maximum.comparison[2].out.toFixed(9)}`,
+          `Fixed XT ZERO ${point(maximum.pivot.fixed_xt_zero.point)} · signed XT Return ${maximum.pivot.fixed_xt_zero.return.map(point).join(" → ")}`,
           `Projected UP remainder ${maximum.unit_remainder.toFixed(9)} at ONE · conditional ${maximum.conditional.extent.toFixed(12)} EX-TENT at the sacral-height comparison · installed run and axle held`,
           ...Object.entries(bobbining.elevation_offices).filter(([id]) => id.endsWith("_actual"))
             .map(([id, office]) => `${id.replaceAll("_", " ")} · reference ${office.reference.elevation?.toFixed(6) ?? "coincident"}° · ${office.reference.incidence?.forward.status ?? "finite face open"} · ${office.first_missing.replaceAll("_", " ")}`)

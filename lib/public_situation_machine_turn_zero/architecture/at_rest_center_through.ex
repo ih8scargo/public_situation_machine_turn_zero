@@ -352,6 +352,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
     %{"ground" => ground, "sacral" => sacral} = CardThreshold.source()["here"]
     %{"native" => native, "comparison" => [from, toward]} = CardRelationings.source()["foot"]
     sign = &CardRelationings.point(&1, chart)
+    xt_path = Computatorium.native_world()["fixed"]["zero_one"] |> Enum.take(2) |> Enum.map(sign)
     [first, last] = Enum.map([from, toward], sign)
     diagonal = sub(last, first)
     orthogonal_out = unit(sub(diagonal, scale(up, dot(up, diagonal))))
@@ -369,6 +370,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
         axle: "YT",
         point: nil,
         axis: nil,
+        fixed_xt_zero: %{
+          point: hd(xt_path),
+          path: xt_path,
+          return: Enum.reverse(xt_path),
+          source: "source-world.json#/fixed/zero_one/0–1"
+        },
         known_foot_reference: first,
         separate_sacral: sign.(sacral),
         first_missing: :same_occurrence_xt_zero_point_and_yt_axle_axis

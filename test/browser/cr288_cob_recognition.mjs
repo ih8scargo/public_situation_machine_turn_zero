@@ -12,6 +12,7 @@ const toeReading = process.env.PSM_CR290_TOES === "1"
 const headViewport = process.env.PSM_CR290_HEAD_VIEWPORT === "1"
 const cameraMount = process.env.PSM_CR290_CAMERA === "1"
 const motorOffices = process.env.PSM_CR290_MOTOR_OFFICES === "1"
+const cardTwoWithdrawal = process.env.PSM_CR292_CARD_TWO_WITHDRAWAL === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
@@ -1131,17 +1132,28 @@ async function checkHailing(pair) {
     assert.doesNotMatch(teacherPacket,/Requested comparison|Declined comparison|mark_identity|resumed_at|courses/)
     assert.equal(await pupil.part("ex-lesson-furnish").isDisabled(),true)
   }
+  const withdrawalCard = cardTwoWithdrawal ? 2 : 5
+  let openCard, timeOrigin, withdrawalMs
   if (authoredCards) {
     await pupil.press(card("open"))
-    const openCard = await readReceivedCard(5,true)
+    openCard = await readReceivedCard(withdrawalCard,true)
     assert.equal(openCard.door_received.original.datum,pair.original.datum)
+    assert.equal(openCard.door_received.original.mark.identity,pair.original.mark.identity)
+    timeOrigin = await pupil.page.evaluate(() => performance.timeOrigin)
   }
+  const withdrawalStart = performance.now()
   assert.equal((await teacher.send({action:"withdraw", outgoing:pair.outgoing})).withdrawn, true)
   if (authoredCards) {
-    // Leave Card FIVE open. Its source must clear without navigating or pulling a fresh card.
     await card("door-received").waitFor({state:"hidden"})
+    withdrawalMs = Math.round(performance.now() - withdrawalStart)
     assert.equal(await card("door-received-frame").textContent(),"")
-    assert.equal(await card("card").inputValue(),"5")
+    assert.equal(await card("card").inputValue(),String(withdrawalCard))
+    assert.equal(await pupil.page.evaluate(() => performance.timeOrigin),timeOrigin)
+    const refreshed = JSON.parse(await pupil.page.locator("[data-ninth-course]").getAttribute("data-reading"))
+    assert.deepEqual(refreshed,{...openCard, door_received:null})
+    if (cardTwoWithdrawal) {
+      assert.match(await card("status").textContent(), /authorization ended.*Card remains open/)
+    }
     assert.equal((await readReceivedCard(5,false)).door_received,null)
     await pupil.press(card("return"))
   }
@@ -1164,7 +1176,7 @@ async function checkHailing(pair) {
   await teacher.ctx.close()
   await pupil.ctx.close()
   return {supplier:pair.supplier, charts, reloadedFirst:other, turn:0, sameReceipt:true, withdrawal:true,
-    privateLesson:lessons, authoredCards}
+    privateLesson:lessons, authoredCards, withdrawalCard:authoredCards ? withdrawalCard : null, withdrawalMs}
 }
 
 try {
