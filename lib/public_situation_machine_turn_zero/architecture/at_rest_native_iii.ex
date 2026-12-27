@@ -19,6 +19,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
   def initial, do: %{prospect: nil, lock: nil}
 
   def read(cards, local, owner \\ nil, selected \\ nil) do
+    sequence = cards["sequence"]
+    touch = get_in(cards, ~w(inaugural_coming_aboard firstTouch))
+    holding = touch["holding"]
+    occasion = touch["occasion"]
     phase = InauguralComingAboard.phase(cards)
     room = InauguralComingAboard.elected_rooming(cards)
     approach = InauguralComingAboard.approach(cards)
@@ -31,12 +35,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
 
     %{
       phase: if(phase == "within" && room, do: "rooming", else: phase),
-      first_touch: get_in(cards, ["inaugural_coming_aboard", "firstTouch"]),
+      first_touch: touch,
       holding_release: get_in(cards, ~w(inaugural_coming_aboard firstTouchRelease)),
       holding_release_challenge: holding_release_challenge(cards, owner),
       bar_available: AtRestCobRecognition.available?(cards, owner, selected),
       bar: bar,
       bar_cross: cross,
+      cross_released:
+        match?(
+          %{owner: ^owner, sequence: ^sequence, holding: ^holding, occasion: ^occasion},
+          local[:released_cross]
+        ),
       preparation: preparation(phase),
       approach: approach,
       independent_pointer: %{
@@ -222,7 +231,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
         regarding_only: InauguralComingAboard.phase(cards) == "confirmed"
       }
 
-      {:ok, %{local | lock: lock, prospect: local.bar.prospect}}
+      {:ok, Map.delete(%{local | lock: lock, prospect: local.bar.prospect}, :released_cross)}
     else
       {:error, reason} -> {:error, reason}
       _ -> {:error, "Recover the exact own Bar LOCK and a free native Projectioning Cross."}
@@ -262,8 +271,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
 
   def operate(owner, cards, local, %{"action" => "unlock", "cross_token" => token}, selected) do
     with %{token: ^token} <- local.lock,
-         %{door: ^selected} <- bar_cross(local, cards, owner, nil) do
-      operate(owner, cards, local, %{"action" => "unlock"}, selected)
+         %{door: ^selected, occasion: occasion} <- bar_cross(local, cards, owner, nil),
+         %{"holding" => holding} <- get_in(cards, ~w(inaugural_coming_aboard firstTouch)),
+         {:ok, released} <- operate(owner, cards, local, %{"action" => "unlock"}, selected) do
+      %{"sequence" => sequence} = cards
+      reference = %{owner: owner, sequence: sequence, holding: holding, occasion: occasion}
+      {:ok, Map.put(released, :released_cross, reference)}
     else
       _ -> {:error, "Recover the current own Cross LOCK before release."}
     end

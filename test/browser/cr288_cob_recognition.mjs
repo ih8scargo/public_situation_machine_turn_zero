@@ -601,6 +601,15 @@ async function checkOwn(profile) {
     assert.deepEqual(opened.markers, [true, false])
     assert.deepEqual(opened.native.bar.native_point, crossed.bar.native_point)
     assert.deepEqual(opened.native.first_touch, seated.native.first_touch)
+    if (motorOffices) {
+      const card = name => page.locator(`#ninth-course-${name}`)
+      await human.press(card("open"))
+      await card("card").selectOption("2")
+      await card("held-door-status").getByText(/You released the Door ONE Cross/).waitFor()
+      await human.press(card("return"))
+      await card("sign").waitFor({state:"hidden"})
+      assert.equal((await human.snapshot()).native.token,null)
+    }
 
     // Elect A-first and recover the same Cross in B.
     const previousTicket = opened.native.bar.ticket
