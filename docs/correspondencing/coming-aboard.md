@@ -1,5 +1,6 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 26 Pacific · [CR-289 · XXV · RE-STEPPING Wall · ONE and the next Purchase through FIVE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/292f4842f1accf075bbf2354dca10de706eedee6/docs/correspondencing/cr289-re-stepping-wall-one-purchase-through-five-xxv-2026-12-26.md) · FOR Human hand-delivery · FLAG STANDING · AT REST YELLOW.
 December 26 Pacific · [CR-289 · Final reciprocal verification · Original FIVE at Door ONE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/68a2ce00921946b3a271c7aa675b4dc5284e8b7f/docs/correspondencing/cr289-final-reciprocal-verification-original-five-door-one-2026-12-26.md) · Gobbs, Inspectioning-er MOBS and Bill Green XXV · FLAG STANDING · AT REST YELLOW · FOR Human hand-delivery.
 December 26 Pacific · [CR-290 · Motor Cards, CUBICAL Letter Caging, Stations and helical coiling · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6a2c5cd6aff2024cd9c2e74f2a3a587e20a2a5f0/docs/correspondencing/cr290-continuation-motor-cards-cubical-letter-caging-stations-helical-coiling-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Medium f9541524 with XXVI. One PRINT for Human hand-delivery. Preserve CR-289 reciprocal Closure.
 
