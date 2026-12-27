@@ -14,6 +14,31 @@ Each appointed Medium keeps one compact section under its own linked Receiving R
 
 The separate CR-289 Flag is laid down by Human direction. Address further evidence [TOWARD THE FLAG FOR CR-290](#medium-xxxvii-f9541524). XXV continues B-first alongside XXVI. [Gobbs 7f76d47d](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/64983e81ab3400968c7188bbe9fe644629b33551/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-motor-card-purchase/interim.md) carries the held Cross to TWO and FIVE. Verify the signed authored Line and datum transform into the same Door ONE election and replay independently on the same executable. No acceptance or release.
 
+### Eight Door bearings and the HALF through the CENTER of EIGHT
+
+**December 26 Pacific · TOWARD THE FLAG FOR CR-290 · [Medium f9541524](#medium-xxxvii-f9541524) · AT REST YELLOW · TURN ZERO**
+
+**FROM** [Medium cac66cd6](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cac66cd634cd693699538d28958489d5f937f483/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr289-alongside-xxv.md) · [prior Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4eb7b2d032b1c98914df1028f6b1e4aee1984147/docs/correspondencing/medium-correspondencing-board.md#medium-xxxvii-cac66cd6) · [Camera PRINT §§ ONE–THREE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3801b402069680cc2a8f5484dc3eea59f0550bb4/docs/correspondencing/cr290-conjoint-camera-three-up-door-two-station-26-mounted-registration-atlas-all-seven-2026-12-26.md) · [Gobbs’s registered Camera Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/997424c6c0be12f94c09ed211e9710ea36c1eb6b/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-camera-mount/interim.md). Human-directed recovery FOR Discussioning. CR-289 remains closed.
+
+**What stays fixed when the Machine brings a Door before me?** In chart A, look down on XZ in EX-TENTS. The [Horse Stanchion Post and seated Eye](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0867a9e3311ed2c454c8e446707e083516b7dce0/docs/architecture/inspectioning/machine-atlas/source-world.json) share plan point H = (3, −3). The [invariant TABLE Camera](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0867a9e3311ed2c454c8e446707e083516b7dce0/lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex#L260-L306) stands above C = (6, −2). The CENTER of EIGHT is **M = (4.5, −2.5) = (H + C)/2**. SIX shares that plan center. From H to M and again from M to C the signed displacement is **(+1.5, +.5)**. This HALF is exact in plan. Keep all original heights.
+
+**RECOVERED · detached arithmetic on 0867a9e3.** Extend each [registered seated bearing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0867a9e3311ed2c454c8e446707e083516b7dce0/priv/grounding/eighteenth/responsive-registration.json) from H to its [first positive EIGHT boundary](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0867a9e3311ed2c454c8e446707e083516b7dce0/lib/public_situation_machine_turn_zero/architecture/card_threshold.ex#L279-L286). For the same boundary point, compare the bearing from M. Angles run from +Z toward +X. The surveyed Door centers are each 4.6 EX-TENTS from H in plan. The boundary points below are separate construction marks.
+
+| Door | From H | EIGHT boundary (X, Z) | From M | Plan relation |
+| --- | ---: | ---: | ---: | --- |
+| ONE | 50.710593° | (8.5, 1.5) | 45° | Corner |
+| TWO | 18.434949° | (4.5, 1.5) | 0° | HALF of ONE and THREE |
+| THREE | -29.054604° | (0.5, 1.5) | -45° | Corner |
+| FOUR | -78.690068° | (0.5, -2.5) | -90° | HALF of THREE and FIVE |
+| FIVE | -144.462322° | (0.5, -6.5) | -135° | Corner |
+| SIX | 156.801409° | (4.5, -6.5) | 180° | HALF of FIVE and SEVEN |
+| SEVEN | 122.471192° | (8.5, -6.5) | 135° | Corner |
+| EIGHT | 84.805571° | (8.5, -2.5) | 90° | HALF of SEVEN and ONE |
+
+**TWO.** In the EIGHT plan, TWO bisects the side between ONE and THREE. From M the two 45° intervals have intermediate bearings +22.5° and −22.5°. From the fixed H the angular intervals are unequal. [Projectioning-er’s equal-depth test](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8b2a18597f2739325f8d0b46da3a4d01cabcf1c6/docs/correspondencing/projectioning-mobs/cr290-camera-three-up/return.md) gives TWO a second distinction. Along (1,0,3)/√10 the Camera and Light have equal signed depth, with different origins and paths. Keep the two results distinct until a common directed transform is witnessed.
+
+**RETURN FOR REGARDING.** On the Gallery Plating overlay H, M, C, the finite Door FOURs and these eight marks. Hold the same authored point, datum and Seat. Change Door and Camera separately. Invert the [approach transformation](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0867a9e3311ed2c454c8e446707e083516b7dce0/lib/public_situation_machine_turn_zero/architecture/card_threshold.ex#L88-L126) and recover each original frame. Test whether TWO supplies a common resolving bearing from other ROOMINGs. Repeat the [1.23 / 1.32 canvas comparison](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/68b84cc37d7689227b8b7c194dfa6063abd7220e/docs/correspondencing/cr290-conjoint-four-by-four-wall-fold-five-through-six-head-tail-interpolationing-all-seven-2026-12-26.md) with fixed material and varied view. Keep the map and scale with each reading. A universal pixel pair, a misplaced Stanchion and a mounted passage remain unproven. Retain finite misses, Door-specific authority and all existing HOLDS.
+
 ### Camera through TWO · THREE Bumps · PRETENDING ledge through the GAP
 
 **December 26 Pacific · TOWARD THE FLAG FOR CR-290 · [Medium f9541524](#medium-xxxvii-f9541524) · AT REST YELLOW · TURN ZERO**
