@@ -9,6 +9,7 @@ import {AtRestDoorRegard} from "./at-rest-door-regard"
 import {AtRestConjoint} from "./at-rest-conjoint"
 import {AtRestRoomingFashion} from "./at-rest-rooming-fashion"
 import {EncompassingCards} from "./appliance-encompassing-cards"
+import {foldedSquareCanvasPoint} from "./continuity-production.js"
 import * as THREE from "three"
 import {Line2} from "three/addons/lines/Line2.js"
 import {LineGeometry} from "three/addons/lines/LineGeometry.js"
@@ -5011,7 +5012,7 @@ class Aperture {
       dot(target, "#ffd18e", 4)
     }
 
-    const oblique = ([u, v, depth]) => [304 + u * 37 + v * 14, 174 - v * 27 - depth * 140]
+    const oblique = foldedSquareCanvasPoint
     const {before, after, point, folded_point: folded} = square.local
     stroke(before.map(oblique), "#9baeb0", true)
     stroke(after.map(oblique), "#98e5d3", true)

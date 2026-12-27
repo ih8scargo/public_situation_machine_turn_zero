@@ -982,8 +982,16 @@
                     <button type="button" data-en-ex-handle-reopen disabled>Reopen saved choice</button>
                     <button type="button" data-en-ex-handle-fold disabled>Compare Diagonal B fold</button>
                     <button type="button" data-en-ex-handle-back disabled>BACK HERE</button>
+                    <label data-en-ex-wall-numbering hidden>
+                      Prepared numbering origin
+                      <select data-en-ex-wall-origin>
+                        <option value="upper_left">Upper left, Across then down</option>
+                        <option value="lower_left">Lower left, Across then up</option>
+                      </select>
+                    </label>
                     <canvas data-en-ex-hinge-view width="330" height="198" hidden
                       style="max-width:100%;height:auto" aria-label="Prepared sixteen-Square fold with the fixed Diagonal B crease"></canvas>
+                    <p data-en-ex-wall-reading role="status"></p>
                     <pre data-en-ex-handle-values style="white-space:pre-wrap" aria-live="polite"></pre>
                   </details>
                   <p data-en-ex-center-status role="status"></p>

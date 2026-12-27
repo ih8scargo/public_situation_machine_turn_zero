@@ -10,7 +10,7 @@ const lessons = process.env.PSM_CR290_COB === "1"
 const motorCards = process.env.PSM_CR290_MOTOR === "1"
 const motorOffices = process.env.PSM_CR290_MOTOR_OFFICES === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
-assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404|4406|4408|4410|4412|4414|4416)\/machine\/at-rest$/)
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
 const browser = await chromium.launch({
@@ -144,6 +144,27 @@ async function checkOwn(profile) {
         if (expected === "separate") {
           assert.ok(Math.abs(current.trial.wrong_mate_residual - 0.037831865) < 1e-9)
           assert.ok(Math.abs(current.line_comparison.preview - current.line_comparison.held - 0.03) < 1e-9)
+          if (process.env.PSM_CR290_WALL === "1") {
+            assert.deepEqual(current.head_tail.finite_face.map(({label, incidence, inside}) => [label, incidence, inside]),
+              [["edge",true,false],["corner",true,false],["inside",true,true],["outside",true,false]])
+            const summary = control("head-tail").locator(":scope > summary")
+            if (await control("head-tail").getAttribute("open") === null) await human.press(summary)
+            const headStatus = control("head-status")
+            for (const [index, spatial, pixels] of [
+              [0,"0.037831865","1.324398"], [1,"0.037703606","1.336899"],
+              [2,"0.037606339","1.350093"], [1,"0.037703606","1.336899"], [0,"0.037831865","1.324398"]
+            ]) {
+              await control("head-step").selectOption(String(index))
+              await headStatus.getByText(new RegExp(`${spatial} EX-TENT, ${pixels} canvas px`)).waitFor()
+            }
+            const sample = await headStatus.textContent()
+            await control("head-details").getByText(/viewport.*552 × 212.*display scale/).waitFor()
+            await control("head-view").selectOption("folded")
+            await control("head-details").getByText(/inverse uses the registered depth/).waitFor()
+            await control("head-view").selectOption("flat")
+            assert.equal(await headStatus.textContent(),sample)
+            await control("held-door-status").getByText(/Your prepared Cross is held\. I cannot yet verify the authored point for this Door\./).waitFor()
+          }
         }
         if (expected === "bisector") {
           assert.ok(Math.abs(current.line_comparison.bisector - 22.5) < 1e-9)

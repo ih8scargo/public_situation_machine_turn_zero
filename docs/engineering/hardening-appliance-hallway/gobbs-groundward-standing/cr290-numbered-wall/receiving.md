@@ -1,0 +1,9 @@
+# Gobbs FROM HERE · Receiving the numbered Wall
+
+**AT REST YELLOW · Station #35 · TURN ZERO.** Sole integrated Constructioning continues in CR-290. The Human closed CR-289 as a separate commissioning and carried its tests, refusal cases and acceptance conditions forward. XXV’s B-first evidence carries once alongside XXVI. [Closing passage](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b658eed964777d7f2d05296b19982d3e08347182/docs/correspondencing/cr289-closing-passage-into-cr290-xxv-alongside-xxvi-2026-12-26.md) · [CR-290 conjoint PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/68b84cc37d7689227b8b7c194dfa6063abd7220e/docs/correspondencing/cr290-conjoint-four-by-four-wall-fold-five-through-six-head-tail-interpolationing-all-seven-2026-12-26.md) · [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8109118582)
+
+CR-286 supplies the signed sixteen-cell Fold and the fixed Diagonal B. The new PRINT supplies a prepared numbering with the upper-left cell first and Across before down. The original authored numbering and installed receiver are due. Existing Door ONE faithfully retains the authenticated prepared Cross and the current source and Seat read. The signed Door receiving transform is the first missing joint. The other surveyed Doors each need their own directed receiver.
+
+Keep the held Tail and separately trialed Head recoverable through the existing controls. Compare original signed distance, edge correction, bearing and rendered pixel distance in their own units. Carry the finite edge refusal and the held receiving YT, mounted support, installed Law and Human election. [CR-286 Return](../cr286-bendingable-one/interim.md) · [Door ONE Return](../cr290-motor-card-purchase/interim.md)
+
+[Motor Card offices and bilateral Return](../cr290-motor-offices/interim.md) received on the exact verified prior executable.

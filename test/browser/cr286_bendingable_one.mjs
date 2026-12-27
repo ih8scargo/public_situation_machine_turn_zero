@@ -5,7 +5,7 @@ const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const fixture = JSON.parse(await readFile(process.env.PSM_CR286_FIXTURE_FILE, "utf8"))
-assert.match(entrance, /^http:\/\/127\.0\.0\.1:4396\/machine\/at-rest$/)
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
 const browser = await chromium.launch({
@@ -204,6 +204,12 @@ async function checkPair(pair) {
     assert.equal(hinge.diagonals.b.control.standing, "shared_crease")
     assert.ok(hinge.inverse_residual < 1e-9)
     assert.deepEqual(hinge.exact_return, hinge.before)
+    const wall = hinge.numbered_wall
+    assert.deepEqual(wall.course.map(cell => wall.labels[cell].upper_left),[5,6,2])
+    assert.deepEqual(wall.crease_center,rigid.trial.hinge.numbered_wall.crease_center)
+    assert.deepEqual(wall.direct_crossing,rigid.trial.hinge.numbered_wall.direct_crossing)
+    assert.deepEqual(wall.return,[...wall.course].reverse())
+    assert.equal(wall.passage.standing,"held")
     assert.equal(folded.trial.references.valve_order.disposition, "refused_valve_before_rigid_cloth")
     assert.ok((await trialEvent("fold", {trial_stamp, angle:91})).refusal)
     assert.ok((await trialEvent("fold", {trial_stamp:"foreign-stamp", angle:30})).refusal)
@@ -257,10 +263,17 @@ async function checkPair(pair) {
   await pupil.press(handle("read"))
   await handle("mark").selectOption(localMark.identity)
   await pupil.press(handle("hold"))
+  await handle("values").getByText(/HOLD HERE/).waitFor()
   await handle("angle").selectOption("30")
   await pupil.press(pupil.page.locator("[data-en-ex-handle-fold]:enabled"))
+  await handle("values").getByText(/16 Squares · 25 vertices · 40 unit edges/).waitFor().catch(async error => {
+    throw new Error(`Fold read: ${await handle("values").textContent()}`, {cause:error})
+  })
   await pupil.part("ex-hinge-view").waitFor({state:"visible"})
-  assert.match(await handle("values").textContent(), /16 Squares · 25 vertices · 40 unit edges/)
+  await pupil.part("ex-wall-reading").getByText(/5 → 6 → 2.*Crease CENTER 6.*vertex\/1\/3/).waitFor()
+  await pupil.part("ex-wall-reading").getByText(/Through CENTER 2\.000000 EX-TENT.*chord 1\.366025/).waitFor()
+  await pupil.part("ex-wall-origin").selectOption("lower_left")
+  await pupil.part("ex-wall-reading").getByText(/9 → 10 → 14.*Crease CENTER 10.*Return 14 → 10 → 9/).waitFor()
   await pupil.press(handle("back"))
   await pupil.part("ex-hinge-view").waitFor({state:"hidden"})
 

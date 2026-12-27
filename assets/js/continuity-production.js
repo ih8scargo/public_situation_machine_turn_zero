@@ -1,6 +1,10 @@
 const number = n => Number(n.toFixed(9))
 const point = p => "[" + p.map(number).join(", ") + "]"
 
+export function foldedSquareCanvasPoint([u, v, depth]) {
+  return [304 + u * 37 + v * 14, 174 - v * 27 - depth * 140]
+}
+
 function writeList(node, rows) {
   node.replaceChildren(...rows.map(text => {
     const row = document.createElement("li")

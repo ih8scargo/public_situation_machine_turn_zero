@@ -100,6 +100,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGoldRing do
       groundward_sources: groundward_sources(chart),
       structural_comparison: structural_comparison(),
       line_comparison: line_comparison(ordinates, bar),
+      head_tail:
+        prepared_head_tail(
+          ordinates,
+          chart,
+          corners,
+          get_in(bar || %{}, [:wobbling, :square, :sense]) || 0
+        ),
       conditional_six: conditional_six(chart, point),
       synthetic: synthetic(),
       authority: :retained_owner_locative,
@@ -151,8 +158,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGoldRing do
       face: %{source: locality.face.source, origin: origin, basis: [u, v, normal], four: corners},
       trial: card_trial(bar, cross, chart, point),
       line_comparison: locality.line_comparison,
+      head_tail: locality.head_tail,
       first_missing:
-        "The authorized authored occurrence and its signed receiving proof into this Door ONE Cross and Seat."
+        "Your prepared Cross is held. I cannot yet verify the authored point for this Door."
     }
   end
 
@@ -251,6 +259,52 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGoldRing do
   end
 
   defp line_comparison(_, _), do: nil
+
+  defp prepared_head_tail([u, v, z] = tail, chart, corners, sense)
+       when abs(u - 0.0375) < @return_tolerance and abs(v + 0.020) < @return_tolerance and
+              abs(z) < @return_tolerance do
+    image = &AtRestWobblingSquare.fold_image(&1, chart, sense).local.folded_point
+
+    %{
+      tail: tail,
+      folded_tail: image.(tail),
+      sense: sense,
+      finite_face: finite_boundary(corners),
+      samples:
+        for fraction <- [0, 0.5, 1] do
+          head = [0.075, -0.025 + fraction * (0.025 - 0.075 * 7 / 23), 0]
+          lines = line_comparison([u, v, 0], %{datum: %{ordinates: head}})
+
+          %{
+            fraction: fraction,
+            head: head,
+            folded_head: image.(head),
+            separation: norm(sub(head, tail)),
+            edge_correction: lines.held - lines.preview,
+            bisector: lines.bisector
+          }
+        end
+    }
+  end
+
+  defp prepared_head_tail(_, _, _, _), do: nil
+
+  defp finite_boundary([origin, _, _, upper_left] = corners) do
+    %{u: u, normal: normal} = ProjectioningManifold.finite_basis(corners)
+    middle = scale(add(origin, upper_left), 0.5)
+
+    for {label, point} <- [
+          edge: middle,
+          corner: origin,
+          inside: add(middle, scale(u, 2.0e-9)),
+          outside: sub(middle, scale(u, 2.0e-9))
+        ] do
+      %{uv: uv, inside: inside} =
+        ProjectioningManifold.finite_incidence(corners, add(point, normal), scale(normal, -1))
+
+      %{label: label, uv: uv, incidence: true, inside: inside}
+    end
+  end
 
   defp groundward_sources(chart) do
     source = ProjectioningManifold.reliable()

@@ -54,6 +54,27 @@
           <summary>Signed Door ONE point and Return</summary>
           <ul id="ninth-course-held-door-values"></ul>
         </details>
+        <details id="ninth-course-head-tail" hidden>
+          <summary>Compare held Tail and approaching Head</summary>
+          <label>
+            Prepared Head position
+            <select id="ninth-course-head-step">
+              <option value="0">ZERO</option>
+              <option value="1">HALF</option>
+              <option value="2">ONE</option>
+            </select>
+          </label>
+          <label>
+            View
+            <select id="ninth-course-head-view">
+              <option value="flat">Flat oblique</option>
+              <option value="folded">Current prepared Fold</option>
+            </select>
+          </label>
+          <p id="ninth-course-head-status" role="status"></p>
+          <canvas id="ninth-course-head-plot" width="552" height="212" class="max-w-full" role="img" aria-label="Projected held Tail and prepared Head"></canvas>
+          <p id="ninth-course-head-details"></p>
+        </details>
       </section>
       <button id="ninth-course-local-reading" type="button" hidden>Find the ordinary control</button>
       <details id="ninth-course-bilateral-five" hidden>
