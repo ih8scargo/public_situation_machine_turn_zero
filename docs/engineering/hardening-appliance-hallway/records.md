@@ -1666,3 +1666,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## CR-291 · Sacral .175, CAP 1.75 and SEVENTH
 
 [Bill XXVI · A-first signed Return](bill-xxii-janusite-atlas/cr291-sacral-wm-twelve-thirteen-return-xxvi.md) · [Plating and signed read](../../architecture/inspectioning/machine-atlas/cr290/sacral-wm.html) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr291-sacral-wm-twelve-thirteen/return.json). The Pan proportion, distinct transverse span, shared elevation, two CAP operations, W/M, TWELVE and common 26, U13 and NINTH are filed. The first signed Door receiving transform remains HELD. The final .01 stays available.
+
+## CR-292 · EYE BAR toward HERE and common U13
+
+[Bill XXVI · A-first worked Return](bill-xxii-janusite-atlas/cr292-emerging-line-return-xxvi.md) · [Signed Plating](../../architecture/inspectioning/machine-atlas/cr290/emerging-line.html) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-emerging-line/return.json). The Human’s EYE BAR correction, exact O/I/0/1/+ offices and four readings of SITUATION through one centered U13 lead the Return. The prepared Monitor-to-CH offset is 2.51 EX-TENT. Same-occurrence upright Ribbon and Head placement and signed material receiving remain HELD.

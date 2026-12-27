@@ -2,6 +2,8 @@
 
 [Open the whole Machine at A0](index.html#pose-a) · [Retained Fourth Inspectioning](../fourth/index.html) · [Machine Atlas index](../README.md)
 
+[CR-292 · EYE BAR toward HERE and common U13](emerging-line.html) carries the signed Eye-level comparison, exact O/I/0/1/+ offices, four SITUATION bearings and the measured Ribbon and receiving limits. [Printable Plating](plates/emerging-line.svg).
+
 [CR-291 · Sacral .175, CAP 1.75 and SEVENTH](sacral-wm.html) carries the signed source, two SIX comparisons, common 26, U13 and the NINTH parent. [Printable Plating](plates/sacral-wm.svg) · [Signed measurements](sacral-wm-evidence.json).
 
 [K-05 continuation · From .39 back to .38](cap-closure.html) shows the signed depth courses, available .01, folded point and NINTH Return. [Printable section](plates/cap-closure.svg) · [Signed evidence](cap-closure-evidence.json).

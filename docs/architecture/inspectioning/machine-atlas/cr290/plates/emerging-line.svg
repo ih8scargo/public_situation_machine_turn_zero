@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 706" role="img" aria-labelledby="title desc">
+<title id="title">CR-292 · EYE BAR toward HERE and four readings through U13</title>
+<desc id="desc">Left, the signed Eye-level section from the native Monitor face to the CH COB locator, with actual globular stock and the separate prepared Head. Right, four readings of the same SITUATION registration around one common center U13. The lower ledger gives the inscription offices and the independent Toe and receiving gates.</desc>
+<style>
+  text{font-family:system-ui,sans-serif;fill:#172928}.title{font-size:29px;font-weight:750}.sub{font-size:18px;font-weight:700}.label{font-size:13px}.strong{font-size:14px;font-weight:680}.panel{fill:#fff;stroke:#a9b9b3}.stock,.guide,.axis,.bearing,.ray{fill:none;stroke:#163d39;stroke-width:2}.stock{stroke-width:6}.guide{stroke-dasharray:6 4;stroke:#646f67}.axis{stroke-width:1;stroke:#acb9af}.ray{stroke:#006777;stroke-width:3;marker-end:url(#arrow)}.b0{stroke:#006675}.b1{stroke:#88501d;stroke-dasharray:6 3}.b2{stroke:#1c593f;stroke-dasharray:2 2}.b3{stroke:#5d4b81;stroke-dasharray:8 3 2 3}.dot{fill:#1b3c36}.eye{fill:#006777}.head{fill:#ad6528}.center{fill:#173d32}.orbit{fill:none;stroke:#7b8f87;stroke-width:1.4;stroke-dasharray:4 3}
+</style>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#006777"/></marker></defs>
+<rect width="1120" height="706" fill="#edf1ed"/>
+<text x="27" y="41" class="title">CR-292 · EYE BAR toward HERE · U13 through the center</text>
+<text x="29" y="65" class="label">Bill Green XXVI · A-first · EX-TENT · positive UP in A Y / negative B Z · AT REST YELLOW</text>
+<rect x="26" y="82" width="532" height="290" rx="8" class="panel"/><text x="44" y="110" class="sub">Monitor to CH Machine Piece · Eye-level section</text>
+<line x1="79" y1="334" x2="485" y2="334" class="axis"/>
+<line x1="225.30000000000004" y1="286" x2="225.30000000000004" y2="228.4" class="stock"/>
+<line x1="401" y1="281.84000000000003" x2="225.30000000000004" y2="281.84000000000003" class="ray"/>
+<line x1="401" y1="281.84000000000003" x2="401" y2="137.84" class="guide"/>
+<line x1="89.70695675648969" y1="318.1423306869718" x2="149.875" y2="278" class="guide"/>
+<circle cx="225.30000000000004" cy="281.84000000000003" r="4" class="eye"/><text x="183.30000000000004" y="309.84000000000003" class="label">Monitor face</text>
+<circle cx="401" cy="281.84000000000003" r="4" class="eye"/><text x="361" y="307.84000000000003" class="label">CH reference at Eye Y</text>
+<circle cx="401" cy="137.84" r="4" class="dot"/><text x="348" y="127.84" class="label">Filed CH center at Y=6.13</text>
+<circle cx="86.00000000000001" cy="281.84000000000003" r="4" class="dot"/><text x="72.00000000000001" y="270.84000000000003" class="label">Seated Eye</text>
+<circle cx="89.70695675648969" cy="318.1423306869718" r="4" class="head"/><text x="102.70695675648969" y="323.1423306869718" class="label">Prepared Head</text>
+<text x="235" y="253" class="strong">2.51 · toward HERE ←</text>
+<text x="45" y="351" class="label">CH stock starts 4.31 above Eye level. Head shown in side projection.</text>
+<rect x="571" y="82" width="523" height="290" rx="8" class="panel"/><text x="589" y="110" class="sub">Four SITUATION readings · one U13</text>
+<polyline points="753,329 937,329 937,145 753,145 753,329" class="axis"/>
+<polyline points="782.0685968179588,255.67645368826223 797.4725281749045,246.06005030627603 819.4595569278906,239.41448908269462 845,236.99999999999997 870.5404430721094,239.5242216197615 892.5274718250955,246.92994019209382 907.931403182041,258.51148562193373 914.6389377712336,272.9820351637677 911.6907091059483,288.647291162081" class="bearing b0"/><text x="920.6907091059483" y="295.647291162081" class="label">0°</text><polyline points="863.6764536882622,299.93140318204115 854.060050306276,284.52747182509546 847.4144890826947,262.5404430721094 845,236.99999999999997 847.5242216197615,211.45955692789062 854.9299401920938,189.47252817490448 866.5114856219337,174.06859681795896 880.9820351637677,167.3610622287664 896.647291162081,170.30929089405168" class="bearing b1"/><text x="905.647291162081" y="166.30929089405168" class="label">+90°</text><polyline points="907.9314031820412,218.32354631173774 892.5274718250955,227.93994969372395 870.5404430721094,234.58551091730536 845,236.99999999999997 819.4595569278906,234.47577838023844 797.4725281749045,227.07005980790615 782.068596817959,215.48851437806627 775.3610622287664,201.01796483623224 778.3092908940517,185.35270883791898" class="bearing b2"/><text x="743.3092908940517" y="192.35270883791898" class="label">+180°</text><polyline points="826.3235463117378,174.0685968179588 835.939949693724,189.47252817490454 842.5855109173053,211.45955692789056 845,236.99999999999997 842.4757783802385,262.5404430721093 835.0700598079062,284.52747182509546 823.4885143780663,299.931403182041 809.0179648362323,306.6389377712336 793.352708837919,303.69070910594826" class="bearing b3"/><text x="802.352708837919" y="310.69070910594826" class="label">+270°</text>
+<circle cx="845" cy="236.99999999999997" r="4" class="center"/><text x="855" y="227.99999999999997" class="label">U13</text>
+<text x="589" y="346" class="label">Each bearing returns the same registered word and pivot.</text>
+<text x="589" y="363" class="label">Signed depth is retained for the inverse.</text>
+<rect x="26" y="385" width="532" height="206" rx="8" class="panel"/><text x="44" y="413" class="sub">Head, Interim Interim Tail and Crossing</text>
+<text x="47" y="444" class="strong">O</text><text x="85" y="444" class="label">LETTER O · Head of String</text><text x="459" y="444" class="label">I11 / I26</text><text x="47" y="470" class="strong">0</text><text x="85" y="470" class="label">Numeral ZERO FOR the Head</text><text x="459" y="470" class="label">O</text><text x="47" y="496" class="strong">I</text><text x="85" y="496" class="label">LETTER I · Interim Interim Tail of String</text><text x="459" y="496" class="label">I16 / I27</text><text x="47" y="522" class="strong">1</text><text x="85" y="522" class="label">Numeral ONE FOR the Tail</text><text x="459" y="522" class="label">I</text><text x="47" y="548" class="strong">+</text><text x="85" y="548" class="label">PLUS · Projectioning Crossing</text><text x="459" y="548" class="label">Crossing</text>
+<rect x="571" y="385" width="523" height="206" rx="8" class="panel"/><text x="589" y="413" class="sub">The Ribbon and the signed receiving gates</text>
+<text x="589" y="445" class="label">N18 → M19 centerline · zero separation at all three subdivisions.</text>
+<text x="589" y="470" class="label">Toe gaps 2 / 4 / 8 · 0.253790794 / 0.295837492 / 0.319059503</text>
+<text x="589" y="495" class="label">COB OUT .01 → world UP +.005 · signed inverse retains structural FIVE.</text>
+<text x="589" y="524" class="label">EYE BAR needs the same-occurrence upright Ribbon face and Head.</text>
+<text x="589" y="549" class="label">FIVE needs the signed Door receiving transform and its inverse.</text>
+<rect x="26" y="606" width="1068" height="73" rx="8" class="panel"/><text x="44" y="634" class="sub">AT REST YELLOW · TURN ZERO</text>
+<text x="45" y="657" class="label">Station 26 / I8 sample 42 and placed U13 / sample 72 retain distinct addresses. CAP .39→.38 leaves .01 available.</text>
+</svg>

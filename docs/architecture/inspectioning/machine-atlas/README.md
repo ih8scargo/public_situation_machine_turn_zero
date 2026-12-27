@@ -1,6 +1,8 @@
 # THE MACHINE ATLAS
 ## Engineering Bill Ten · Bearingings, Inscriptionings and the architecture of approaching · 28 November 2026
 
+> [CR-292 · EYE BAR toward HERE and common U13](cr290/emerging-line.html). Signed CH reference, Ribbon and Head, four SITUATION readings and the measured receiving limits.
+
 > [CR-291 · Sacral .175 and CAP 1.75](cr290/sacral-wm.html). The A-first Plating carries signed Hip and CAP comparisons, Station 26 and U13 toward NINTH.
 
 > [CR-291 · From .39 back to .38](cr290/cap-closure.html). The K-05 continuation carries the signed depth, finite FORE EDGE, two Landinging references and NINTH preview.

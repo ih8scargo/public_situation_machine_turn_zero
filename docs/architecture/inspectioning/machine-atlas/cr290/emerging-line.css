@@ -1,0 +1,64 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #172928;
+  background: #edf1ed;
+}
+body { margin: 0; }
+main { max-width: 1120px; margin: auto; padding: 1.25rem clamp(1rem, 3vw, 2rem); }
+header, section, footer { margin-bottom: 1.2rem; }
+h1 { font-size: clamp(1.65rem,4vw,2.65rem); margin: .7rem 0; line-height: 1.12; }
+h2 { font-size: 1.25rem; }
+a { color: #07545c; text-underline-offset: .15em; }
+nav, footer, .actions { display: flex; flex-wrap: wrap; gap: .6rem 1rem; }
+figure { margin: 0; }
+figure img { display: block; height: auto; width: 100%; border: 1px solid #a9b9b3; }
+figcaption { margin-block: .55rem; }
+form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,13rem),1fr));
+  gap: .65rem;
+}
+label { min-width: 0; display: grid; gap: .3rem; font-weight: 650; }
+button, select, input {
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 44px;
+  padding: .35rem .6rem;
+  border: 1px solid #506c68;
+  border-radius: .26rem;
+  background: #fff;
+  color: #173931;
+  font: inherit;
+}
+.actions { grid-column: 1 / -1; }
+#keep { color: #fff; background: #07545c; }
+:focus-visible { outline: 3px solid #8b4717; outline-offset: 3px; }
+.skip { position: absolute; top: .5rem; left: .5rem; transform: translateY(-200%); background: #fff; padding: .65rem; }
+.skip:focus { transform: none; }
+#reading-status { font-weight: 700; }
+#precision-readout { overflow-wrap: anywhere; }
+dl {
+  display: grid;
+  grid-template-columns: minmax(8rem,1fr) minmax(0,3fr);
+  gap: .5rem 1rem;
+  background: #fff;
+  border: 1px solid #a9b9b3;
+  padding: .9rem;
+}
+dt, th { font-weight: 670; }
+dd { margin: 0; overflow-wrap: anywhere; }
+table { border-collapse: collapse; width: 100%; background: #fff; }
+th, td { border-bottom: 1px solid #a9b9b3; padding: .55rem .4rem; text-align: left; }
+@media(max-width: 520px) {
+  dl { grid-template-columns: minmax(0,1fr); }
+  dd + dt { border-top: 1px solid #a9b9b3; padding-top: .5rem; }
+  th, td { padding: .35rem .3rem; }
+}
+@page { size: A4 landscape; margin: 9mm; }
+@media print {
+  main { padding: 0; }
+  main > :not(figure), figcaption, .skip { display: none; }
+  figure img { width: 100%; height: 172mm; border: 0; object-fit: contain; }
+}
