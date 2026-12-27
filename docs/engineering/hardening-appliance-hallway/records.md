@@ -1638,3 +1638,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-291 Eight-Bearing Inspectioning and the virtual viewpoint · Worked Return](gobbs-groundward-standing/cr291-eight-bearing-inspectioning/interim.md) · Ordinary virtual viewpoint, separately signed axis endpoints and the eight present consumer dispositions.
 
 [Gobbs CR-291 Through SIX toward FIVE · Receiving Return](gobbs-groundward-standing/cr291-through-six/receiving.md) · Seat-back crossings and the prepared winding-to-letter comparison.
+
+[Gobbs CR-291 Through SIX toward FIVE · Worked Return](gobbs-groundward-standing/cr291-through-six/interim.md) · Native Seat-back encounters, five Station addresses, the exact I8 point and the held Door placement.

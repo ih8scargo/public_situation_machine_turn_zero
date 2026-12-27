@@ -1,0 +1,19 @@
+# Gobbs FROM HERE · CR-291 Through SIX toward FIVE
+
+**Station #35 · AT REST YELLOW · TURN ZERO.** Executable `fe2d15a093211077c51582d1cdae97299c6f2e7f`. [Receiving](receiving.md) · [Ordinary comparison and signed ledger](../../../../architecture/inspectioning/machine-atlas/cr291-through-six.md) · [Human-delivered PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/55d26c2d977e11e90b042b036603ebc5baf3f500/docs/correspondencing/cr291-recommissioning-through-six-toward-five-seat-back-cap-helical-coiling-and-letter-caging-all-seven-2026-12-26.md).
+
+From the seated Eye the CAP is the first stock encounter toward both prepared Pocketings of FIVE and SIX. The other twelve Eye courses clear the filed Seat-back bounds. The ordinary control gives both crossings and recovers them in reverse order from the selected target. The near bounds cut, declared rear face, earlier opaque Monitor where applicable, and receiver refusal keep their own addresses. A higher virtual Regard can clear the bounds without changing the Seat or the held point. No new receipt is issued.
+
+The prepared sector gives Station 26 at sample 42, occurrence I8. Station 25 also has I8, at sample 45. The Motor Card displays the two addresses and the wound height alongside the independent trial height. It reads the exact chord at 7/24 and the snap and straight interpolation errors at both cage resolutions. It carries the distinct N18 Leading Toes, reciprocal seams and the finite Station 25/FOUR bearing comparison. The native U13 and Gauge controls retain their own phases and supports.
+
+The first missing authored join remains `signed_door_receiving_transform` into the same elected Door face, supported and reversible from the authorized original. The proposed owner-local course from reliable SIX through the Seat-back CAP toward FIVE remains held there. Both Arcs retain their original point and datum and their separate authorized Returns. A named bounds encounter establishes no fit, optical opacity or traversal authority.
+
+## Verification
+
+Preflight, warnings-as-errors compilation, assets, local Invariants, 26 focused native tests and 355 JavaScript tests passed. The native read checked sixteen target segments in A and B, finite clipping, graze, an inside origin, exact reverse and separate heights. It recovered the five placed samples, protected both U13 directions and compared the I8 addresses and two cage resolutions. The earlier Both HALFs executable recorded 926 tests, one inherited signed SOUNDING failure involving assets/js/app.js and one skip. This executable has the scoped verification recorded here.
+
+Exact Chromium pointer, touch and keyboard repeats exercised all eight Doors and both prepared targets. Pointer retained chart B on the reverse course. FIVE and SIX showed both signed Seat-back encounters, while virtual +.10 retained and +.13 cleared the CAP. The four A/B Crossing corners, distinct TABLE Camera and focus Return passed. The approved Station trials recovered 24 through 28 and back with the original point still held, and the Motor Card reported both I8 cage resolutions. Both authenticated Harbor directions recovered the same original and withdrew their private disclosure. TURN ZERO, the two earlier Door ONE locative reopenings and fourteen receiver refusals held throughout.
+
+Independent and spoken replay of this executable remain due. The mounted rail, Valve Collar, material and Cup contact, actual U13 Return, CAP-to-FIVE placement and physical HOLDS remain at their last evidenced limits.
+
+**For the Human.** From your Seat toward FIVE or SIX, your line meets the Seat-back before the Pocketing. You may still PRETEND a view above it. Your Seat and original point stay here. Use Back to Gallery to recover your earlier view. Cards TWO and FIVE can show your authorized point and datum while the receiving placement is held.
