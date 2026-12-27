@@ -4450,7 +4450,6 @@ class Aperture {
       this.scene.add(drawing)
       this.roomingRegard = {...request, reading, drawing, cameraDrawings, tableCamera: false}
       this.element("rooming-pocketing").value = "0"
-      this.element("gallery-regard-chart").value = "A"
       this.updateRoomingView()
       this.element("native-iii").querySelector('[data-native-iii="back-gallery"]').focus({preventScroll: true})
     })
