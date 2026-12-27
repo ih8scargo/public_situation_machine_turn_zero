@@ -50,6 +50,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     Continuity,
     DevelopedCourse,
     FourAReturn,
+    HarborLesson,
     Operation,
     Pocketing,
     Resources,
@@ -828,7 +829,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
         %{"purpose" => "harbor-regard"} = request,
         action
       )
-      when action in ["read-center", "elect-five", "read-five", "save-handle-choice"] do
+      when action in ~w(read-center elect-five read-five save-handle-choice lesson-read lesson-act) do
     with true <- enabled?() and Cabinet.enabled?(),
          %CoStewardingProfile{owner_id: caller} <- CoStewardingProfile.active(entrance) do
       consult_harbor(entrance, caller, holding, expected, action, request)
@@ -952,9 +953,9 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                frame,
                cards
              ),
-           true <- source.id == request["binding"] and occasion == request["occasion"] do
-        meta = DirectedHarbor.metadata(source, selection)
-
+           true <- source.id == request["binding"] and occasion == request["occasion"],
+           meta <- DirectedHarbor.metadata(source, selection),
+           {:ok, lesson} <- HarborLesson.offer(source, meta, section, request["lessonComparison"]) do
         prepared =
           with %Standing{} <- receiver,
                {:ok, _, _, toward, _, _} <- current_pathway_room(receiver, recipient) do
@@ -985,6 +986,9 @@ defmodule PublicSituationMachineTurnZero.Grounding do
               else
                 grant
               end
+
+            grant =
+              if lesson, do: Map.put(grant, "lesson", Map.take(lesson, ["revision"])), else: grant
 
             {grant, origin.updated_at, receiver.updated_at}
           else
@@ -1142,6 +1146,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
           "outcome" ->
             study = outgoing_study(stored, selection, meta, source, {frame, cards}, receiving)
+            five = if study, do: outgoing_five(stored, source, meta, receiving)
 
             {:ok,
              %{
@@ -1160,12 +1165,14 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                    }
                  ),
                shared_study: study,
-               ordinary_five: if(study, do: outgoing_five(stored, source, meta, receiving)),
-               hailingReceived: is_binary(stored["acceptance"])
+               ordinary_five: five,
+               hailingReceived: is_binary(stored["acceptance"]),
+               elected_lesson_result:
+                 if(five, do: HarborLesson.public_result(grant, toward_saved, visitor))
              }}
 
           incoming
-          when incoming in ~w(metadata respond stage-center read-center elect-five read-five save-handle-choice) ->
+          when incoming in ~w(metadata respond stage-center read-center elect-five read-five save-handle-choice lesson-read lesson-act) ->
             with true <-
                    is_nil(stored["response"]) or
                      (incoming in ["metadata", "stage-center"] and is_binary(stored["acceptance"])),
@@ -1191,7 +1198,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
               receipt = hailing_seam_disposition(receipt, stored["response"])
 
               cond do
-                incoming in ~w(stage-center read-center elect-five read-five save-handle-choice) ->
+                incoming in ~w(stage-center read-center elect-five read-five save-handle-choice lesson-read lesson-act) ->
                   with {:ok, stage} <-
                          ReSeatingThroughSix.stage(
                            receipt,
@@ -1290,6 +1297,27 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                       )
 
                     cond do
+                      incoming in ~w(lesson-read lesson-act) ->
+                        original =
+                          source
+                          |> AuthoredPlacement.selected(selection, cards)
+                          |> AuthoredPlacement.reference(grant["authoredPlacement"], stage.chart)
+
+                        stage = Map.put(stage, :authorized_original_placement, original)
+
+                        finish_harbor_lesson(
+                          incoming,
+                          grant,
+                          binding,
+                          stage,
+                          election,
+                          receiving,
+                          receiver,
+                          request,
+                          meta,
+                          HarborLesson.offer(source, meta, section, is_map(grant["lesson"]))
+                        )
+
                       incoming == "save-handle-choice" ->
                         with %{} = choice <-
                                AtRestHandleTrial.appointed_choice(
@@ -1559,6 +1587,73 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   end
 
   defp staged_study(_, _, _, _, _, _), do: nil
+
+  defp finish_harbor_lesson(
+         action,
+         grant,
+         binding,
+         stage,
+         election,
+         room,
+         receiver,
+         request,
+         meta,
+         lesson_read
+       ) do
+    {:ok, scope, lane, frame, saved, cards} = room
+    selected = get_in(saved, ["harborSelections", binding["nonce"]])
+
+    cond do
+      not is_map(grant["lesson"]) ->
+        {:ok,
+         %{lesson_refusal: "This current offering does not include an elected lesson comparison."}}
+
+      not match?({:ok, %{"revision" => _}}, lesson_read) or
+          get_in(elem(lesson_read, 1), ["revision"]) != grant["lesson"]["revision"] ->
+        {:ok,
+         %{lesson_refusal: "Recover the original lesson revision and both authorized marks."}}
+
+      not is_binary(stage.path.receipt) ->
+        {:ok, %{lesson_refusal: "Recover the retained matching pathway for this staged lesson."}}
+
+      not is_map(election) or election != selected ->
+        {:ok,
+         %{
+           lesson_refusal:
+             "Elect this offering at the current ordinary FIVE before entering the lesson."
+         }}
+
+      true ->
+        {:ok, lesson} = lesson_read
+        key = HarborLesson.key(grant)
+        path = ["harborLessons", key]
+        record = get_in(saved, path) || HarborLesson.initial(lesson, binding)
+
+        five = AtRestReceivingCourse.incoming_read(selected, stage, meta, cards)
+
+        if record["study"] != binding do
+          {:ok,
+           %{lesson_refusal: "This lesson record belongs to an earlier receiving reference."}}
+        else
+          if action == "lesson-read" do
+            {:ok, %{lesson: HarborLesson.read(record, lesson, stage, five)}}
+          else
+            case HarborLesson.advance(record, lesson, request["lesson"] || %{}) do
+              {:ok, next} ->
+                updated =
+                  Map.update(saved, "harborLessons", %{key => next}, &Map.put(&1, key, next))
+
+                store_pathway_room(receiver, scope, lane, frame, updated)
+                {:ok, %{lesson: HarborLesson.read(next, lesson, stage, five)}}
+
+              {:error, reason} ->
+                {:ok,
+                 %{lesson: HarborLesson.read(record, lesson, stage, five), lesson_refusal: reason}}
+            end
+          end
+        end
+    end
+  end
 
   defp study_binding(receipt, stored, source, toward, visitor, pathway) do
     %{

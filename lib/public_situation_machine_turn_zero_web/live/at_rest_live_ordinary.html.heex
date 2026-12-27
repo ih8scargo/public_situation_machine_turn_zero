@@ -396,17 +396,86 @@
             <details id="at-rest-ring-locality" hidden>
               <summary>Signed Square, FIVE, TEN and ZERO</summary>
               <pre id="at-rest-ring-locality-values" class="whitespace-pre-wrap"></pre>
-              <fieldset>
-                <legend>Synthetic shelf ledge</legend>
-                <button type="button" data-ring-ledge="2">Draw toward the fingertip</button>
-                <button type="button" data-ring-ledge="-2">Push away</button>
-                <button type="button" data-ring-ledge="0">Return the ledge to zero</button>
-                <p id="at-rest-ring-ledge-status" role="status"></p>
+            </details>
+            <details id="at-rest-groundward-ledge" hidden>
+              <summary>Groundward receiving ledge · three Squares</summary>
+              <p>Synthetic millimetres. OUT advances the hand toward the fixed Monitor. A positive slide draws the PRETEND copy toward you.</p>
+              <button type="button" data-ledge-action="accept">Accept level HERE</button>
+              <fieldset data-ledge-controls hidden>
+                <legend>Observation from accepted HERE</legend>
+                <div class="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                  <label>Hand ACROSS (mm) <input name="ledge-across" type="number" min="-150" max="150" step="any" value="0" /></label>
+                  <label>Hand UP (mm) <input name="ledge-up" type="number" min="-30" max="150" step="any" value="0" /></label>
+                  <label>Hand OUT (mm) <input name="ledge-out" type="number" min="-100" max="100" step="any" value="0" /></label>
+                  <label>Tip (°) <input name="ledge-tip" type="number" min="-90" max="90" step="any" value="0" /></label>
+                  <label>Turn hand across (°) <input name="ledge-turn" type="number" min="-180" max="180" step="any" value="0" /></label>
+                  <label>Aim UP from hand (°) <input name="ledge-aimUp" type="number" min="-90" max="90" step="any" value="0" /></label>
+                  <label>Aim ACROSS from hand (°) <input name="ledge-aimAcross" type="number" min="-180" max="180" step="any" value="0" /></label>
+                  <label>Copy slide (mm) <input name="ledge-slide" type="number" min="-50" max="50" step="any" value="0" /></label>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" data-ledge-action="level">Level hand</button>
+                  <button type="button" data-ledge-action="advance">Advance 10 mm</button>
+                  <button type="button" data-ledge-action="draw" data-slide="10">Draw copy 10 mm</button>
+                  <button type="button" data-ledge-action="push" data-slide="-10">Push copy 10 mm away</button>
+                  <button type="button" data-ledge-action="zero" data-slide="0">Zero the slide</button>
+                </div>
                 <details>
-                  <summary>Ordered Squares and inverse</summary>
-                  <pre id="at-rest-ring-ledge-values" class="whitespace-pre-wrap"></pre>
+                  <summary>Aim and visibility checks</summary>
+                  <div class="flex flex-wrap gap-2">
+                    <button type="button" data-ledge-action="tip">Tip UP 5°</button>
+                    <button type="button" data-ledge-action="hidden-rise">Raise 10 mm and keep the aim</button>
+                    <button type="button" data-ledge-action="parallel">Aim parallel</button>
+                    <button type="button" data-ledge-action="backward">Aim backward</button>
+                    <button type="button" data-ledge-action="miss">Aim past the face</button>
+                    <button type="button" data-ledge-action="occlude">Simulate a covered corner</button>
+                    <button type="button" data-ledge-action="permission-loss">Simulate permission loss</button>
+                  </div>
                 </details>
+                <fieldset>
+                  <legend>Understage PRETEND response</legend>
+                  <label>Lock one axis
+                    <select data-ledge-lock>
+                      <option value="">All axes free</option>
+                      <option value="up">UP</option><option value="out">OUT</option><option value="across">ACROSS</option>
+                    </select>
+                  </label>
+                  <button type="button" data-ledge-action="trial">Elect current aim for a fresh trial</button>
+                </fieldset>
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" data-ledge-action="record">Record observation</button>
+                  <button type="button" data-ledge-action="end">End observation</button>
+                  <button type="button" data-ledge-action="resume">Observe again</button>
+                  <button type="button" data-ledge-action="return">Return to accepted HERE</button>
+                </div>
               </fieldset>
+              <p data-ledge-status role="status"></p>
+              <section data-ledge-results hidden>
+                <p data-ledge-context></p>
+                <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                  <section class="min-w-0">
+                    <h3>Approaching Square</h3>
+                    <canvas data-ledge-view="approach" class="w-full max-w-72" width="288" height="156" role="img" aria-label="Approaching Square viewed from the side. Coordinates follow."></canvas>
+                    <pre data-ledge-approaching class="whitespace-pre-wrap break-words"></pre>
+                  </section>
+                  <section class="min-w-0">
+                    <h3>Groundward footprint</h3>
+                    <canvas data-ledge-view="ground" class="w-full max-w-72" width="288" height="156" role="img" aria-label="Groundward footprint from above. Coordinates follow."></canvas>
+                    <pre data-ledge-groundward class="whitespace-pre-wrap break-words"></pre>
+                  </section>
+                  <section class="min-w-0">
+                    <h3>Receiving Square</h3>
+                    <canvas data-ledge-view="receiving" class="w-full max-w-72" width="288" height="156" role="img" aria-label="Monitor viewed from the front. An open ring marks the original and a disk marks current aim. Coordinates follow."></canvas>
+                    <pre data-ledge-receiving class="whitespace-pre-wrap break-words"></pre>
+                  </section>
+                </div>
+                <p>Diagram scales vary by view. Read the synthetic dimensions in the signed coordinates.</p>
+              </section>
+              <p data-ledge-record-status role="status"></p>
+              <details>
+                <summary>Recorded observations</summary>
+                <pre data-ledge-observations class="whitespace-pre-wrap break-words"></pre>
+              </details>
             </details>
             <details id="at-rest-ring-calibration">
               <summary>Measure a Monitor ring</summary>
@@ -707,6 +776,10 @@
                       <input type="checkbox" data-en-ex-section />
                       Offer Receipt of Hailing at the other TWO. On acceptance, share the selected J06 geometry, signed section, Squares and Ray references for this comparison.
                     </label>
+                    <label>
+                      <input type="checkbox" data-en-ex-lesson-offer />
+                      Offer the optional Garden Notes comparison and allow the recipient to return an elected result.
+                    </label>
                     <button type="button" data-docent="furnishing-ex-prepare">Preview the private particulars</button>
                     <button type="button" data-docent="furnishing-ex-hail" hidden>Make this private Hailing available</button>
                   </div>
@@ -757,6 +830,48 @@
                     </details>
                   </section>
                 </fieldset>
+                <details data-en-ex-lesson>
+                  <summary>Where did I leave the lesson?</summary>
+                  <button type="button" data-en-ex-lesson-read>Read my authorized lesson</button>
+                  <p data-en-ex-lesson-status role="status"></p>
+                  <p data-en-ex-lesson-returned></p>
+                  <section data-en-ex-lesson-private hidden aria-label="My private lesson route">
+                    <p data-en-ex-lesson-source></p>
+                    <div class="flex flex-wrap gap-2" data-en-ex-lesson-actions>
+                      <button type="button" data-lesson-decision="start">Begin at the first constraint</button>
+                      <button type="button" data-lesson-decision="help">Ask for the optional comparison</button>
+                      <button type="button" data-lesson-decision="enter">Enter the comparison</button>
+                      <button type="button" data-lesson-decision="decline">Decline the comparison</button>
+                      <button type="button" data-lesson-decision="cancel">Cancel help and return</button>
+                      <button type="button" data-lesson-decision="resume">Return to the first constraint</button>
+                      <button type="button" data-lesson-decision="continue">Go to the second constraint</button>
+                    </div>
+                    <p data-en-ex-lesson-offer-reading></p>
+                    <dl>
+                      <dt>Furnished reference order</dt><dd data-en-ex-lesson-reference></dd>
+                      <dt>My visit order</dt><dd><ol data-en-ex-lesson-routes></ol></dd>
+                    </dl>
+                    <p data-en-ex-lesson-frame></p>
+                    <label>Result I elect to return
+                      <select data-en-ex-lesson-answer>
+                        <option value="">Choose a result</option>
+                      </select>
+                    </label>
+                    <button type="button" data-en-ex-lesson-furnish disabled>Furnish this result to the Teacher</button>
+                  </section>
+                  <details>
+                    <summary>Detached PRETEND comparison at an equal endpoint</summary>
+                    <label>Example route
+                      <select data-en-ex-lesson-example>
+                        <option value="direct">Pass directly</option>
+                        <option value="help">Ask and enter</option>
+                        <option value="decline">Ask and decline</option>
+                        <option value="revisit">Decline, then revisit</option>
+                      </select>
+                    </label>
+                    <p data-en-ex-lesson-example-route></p>
+                  </details>
+                </details>
                 <fieldset data-en-ex-center-clip hidden>
                   <legend>FIVE · Observationing Harbor Purchasing Surfacing</legend>
                   <label>
@@ -1481,6 +1596,7 @@
           <button type="button" data-understage="gauge">Oscillationing Airiness Gauge</button>
           <button type="button" data-understage="tables">Standing-UP Table</button>
           <button type="button" data-understage="optics">Eye, Camera and square Glass</button>
+          <button type="button" data-open-groundward-ledge disabled>Groundward ledge and axis locks</button>
           <button type="button" data-understage="seat">Cushion and the under-Seat course</button>
           <button type="button" data-understage="mixing">Regard THE MIXING REGION on the Gallery Floor</button>
           <button type="button" data-understage="draft">STAGING FOR STANDING · Continue on the Slate</button>

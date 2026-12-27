@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "a66fca3077f22f4e23986f9d1c4df87a223408b1",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr290-three-squares.json"
+  },
+  "candidate": "2eb320ff4ef6e3489921e8473046b7bc2fcef910",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The explicit receipt identifies the signed own and offered Screen references. Existing B58 and Pocketing retain original point and datum through exact prior FOUR. Same-occurrence mounted receiving vertices, Seat/Stanchion fit and supported contact remain unresolved."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The three-Square local course preserves the original Cross, prior FOUR, the separate Bar and both HALFs. Pose, aim and copy slide remain distinct. Station navigation and Fold are independently reversible. The physical camera, supported joint and consequential RE-STEP retain their prerequisites."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "64 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, asset build and local Invariants passed. Exact full native suite reported 911 tests, 1 failure, 1 skipped. The sole failure is the inherited signed SOUNDING browser-consumer check. Restore returned `assets/js/app.js` in the signed unavailable-resource list, as on the entering executable. That resource remains HELD. The full suite used a 240-second per-test timeout and four concurrent cases.",
+      "evidence": {
+        "commit": "b644e2e5eff121ad911a396e953fe52e9019f610",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-three-squares/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact ordinary Chromium verified both signed chart orders and Station directions, both Fold images beside the different active Bar, the independent synthetic hand, aim and ring slide, fixed Monitor gaps, hidden rise, finite refusals and three response locks. Visibility and permission loss froze only the local observation. Exact Cross credentials, FOUR and both HALFs carry across Return. Both owner-specific Hailing directions retained the current authority and prior FOUR, then refused after withdrawal at TURN ZERO.",
+      "evidence": {
+        "commit": "b644e2e5eff121ad911a396e953fe52e9019f610",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-three-squares/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr290-three-squares",
+      "served": "2eb320ff4ef6e3489921e8473046b7bc2fcef910",
+      "check": "test/browser/cr288_cob_recognition.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "5ecae12847e8b80043823744dcbc3bfd49b1fba3",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr290-intervening-standings.json"
+  },
+  "candidate": "e24e9e4e8ba41ed4a9897542c857d92a9d9353f9",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The staged Hailing and matching retained pathway recover the actual elected ordinary FIVE, original datum, Screen and prior FOUR. Same-occurrence lesson comparison points, mounted vertices and supported contact remain unresolved."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The authorized Garden Notes marks carry an ordered owner-local record of explicit acts and the exact resumption. The Teacher can recover the separately elected result under the current grant. The original Cross, three Squares, prepared SEVENTH, U13 and the consequential stop retain their own sources."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "77 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The full native suite is in progress. The entering sealed full suite reported one inherited signed SOUNDING adverse for assets/js/app.js and one skip.",
+      "evidence": {
+        "commit": "03f671d483f60e10a6843b373b4c9a1b48a08afc",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-intervening-standings/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact authenticated Chromium on the ordinary AT REST appliance passed both signed chart orders, the native own-Seat/Bar and three-Square course, and two separately issued directed Harbor lessons. The current retained-pathway and FIVE gates preserve original point, datum and FOUR at recipient TURN ZERO. Direct, help, decline and revisit reach the same authorized mark and recover distinct private histories after reversal and reopening. A separately elected result returns to the Teacher. Wrong chart, wrong owner, stale condition, replay and withdrawal refuse. Supplier acquisition was seeded.",
+      "evidence": {
+        "commit": "03f671d483f60e10a6843b373b4c9a1b48a08afc",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-intervening-standings/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr290-intervening-standings",
+      "served": "e24e9e4e8ba41ed4a9897542c857d92a9d9353f9",
+      "check": "test/browser/cr288_cob_recognition.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}

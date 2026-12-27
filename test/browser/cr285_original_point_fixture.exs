@@ -22,6 +22,8 @@ Code.require_file("test/browser/appliance_observationing_harbor_fixture.exs")
 alias CR058HarborFixture, as: Fixture
 
 holding = "personal"
+lesson? = System.get_env("PSM_CR290_COB") == "1"
+lesson_text = "Order C A B. A precedes B; C follows B."
 cards = fn profile -> Grounding.diorama_standing(profile.token).cards end
 
 expected = fn profile ->
@@ -93,7 +95,7 @@ paired =
   for {source_side, recipient_chart} <- [{"A", "B"}, {"B", "A"}] do
     [first, second, foreign] = Enum.map(1..3, fn _ -> Fixture.profile() end)
     {teacher, pupil} = if source_side == "A", do: {first, second}, else: {second, first}
-    {:ok, _} = prepare.(teacher, "Atlas A · same File")
+    {:ok, _} = prepare.(teacher, if(lesson?, do: lesson_text, else: "Atlas A · same File"))
     {:ok, _} = prepare.(pupil, "B distinct File B")
     {:ok, _} = AtRestRestep.regard(teacher.token, cards.(teacher), holding, 9)
 
@@ -193,7 +195,7 @@ paired =
         "occasion" => nil,
         "bearing" => "provision",
         "start" => 1,
-        "count" => 11
+        "count" => if(lesson?, do: 39, else: 11)
       })
 
     {:ok, %{guard: guard}} = exchange.(teacher, "inquire", selection)
@@ -204,6 +206,7 @@ paired =
         "binding" => chosen.source,
         "occasion" => chosen.occasion,
         "includeSection" => true,
+        "lessonComparison" => lesson?,
         "pupil" => pupil.name
       })
 
@@ -224,6 +227,31 @@ paired =
     {:ok, %{review: %{}, shared_study: nil}} = exchange.(pupil, "metadata", invitation)
     nil = TheatreStanding.current_turn(cards.(pupil))
 
+    pathway_invitation =
+      if lesson? do
+        requested = %{"purpose" => "situation-pathway", "pupil" => pupil.name, "acquired" => true}
+
+        {:ok, %{prepared: prepared}} =
+          Grounding.situation_pathway(
+            teacher.token,
+            holding,
+            expected.(teacher),
+            "preview",
+            requested
+          )
+
+        {:ok, %{invitation: pathway}} =
+          Grounding.situation_pathway(
+            teacher.token,
+            holding,
+            expected.(teacher),
+            "offer",
+            Map.put(requested, "prepared", prepared)
+          )
+
+        pathway
+      end
+
     %{
       teacher: teacher.name,
       pupil: pupil.name,
@@ -232,6 +260,7 @@ paired =
       supplier: source_side,
       original: Map.take(accepted, ~w(local point datum mark)),
       invitation: token,
+      pathway: pathway_invitation,
       outgoing: outgoing.reference
     }
   end

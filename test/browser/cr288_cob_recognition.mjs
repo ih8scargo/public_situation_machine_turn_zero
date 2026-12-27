@@ -6,8 +6,9 @@ const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const wobbling = process.env.PSM_CR289_WOBBLING === "1"
 const fiveStations = process.env.PSM_CR290_STATIONS === "1"
+const lessons = process.env.PSM_CR290_COB === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
-assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404|4406|4408)\/machine\/at-rest$/)
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404|4406|4408|4410|4412)\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
 const browser = await chromium.launch({
@@ -379,17 +380,74 @@ async function checkOwn(profile) {
     await crossReading.getByText(/Elected in Chart B.*Chart A comparison/).waitFor()
     const trialA = await human.snapshot()
     if (fiveStations) {
-      const ring = page.locator("#at-rest-ring-locality")
-      await human.reveal(ring, ring.locator("[data-ring-ledge='2']"))
-      const ledgeStatus = page.locator("#at-rest-ring-ledge-status")
-      for (const [offset, pattern] of [[2, /Ledge \+2 mm/], [-2, /Ledge -2 mm/], [0, /Ledge 0 mm/]]) {
-        await human.press(ring.locator(`[data-ring-ledge="${offset}"]`))
-        await ledgeStatus.getByText(pattern).waitFor()
-        const stayed = (await human.snapshot()).native
-        assert.equal(stayed.token, trialA.native.token)
-        assert.deepEqual(stayed.bar, trialA.native.bar)
-        assert.deepEqual(stayed.bar_cross, trialA.native.bar_cross)
+      const ledge = page.locator("#at-rest-groundward-ledge")
+      const button = name => ledge.locator(`[data-ledge-action="${name}"]`)
+      const status = ledge.locator("[data-ledge-status]")
+      const field = name => ledge.locator(`[name="ledge-${name}"]`)
+      const notes = key => ledge.locator(`[data-ledge-${key}]`)
+      const press = name => human.press(button(name))
+      await human.reveal(ledge, button("accept"))
+      await press("accept")
+      await status.getByText(/100 mm from the fixed Monitor and 100 mm/).waitFor()
+      await press("advance")
+      await status.getByText(/90 mm from the fixed Monitor and 90 mm/).waitFor()
+      await press("level")
+      await press("draw")
+      await status.getByText(/100 mm from the fixed Monitor and 90 mm/).waitFor()
+      await press("advance")
+      await status.getByText(/90 mm from the fixed Monitor and 80 mm/).waitFor()
+      await press("push")
+      await status.getByText(/90 mm from the fixed Monitor and 100 mm/).waitFor()
+      await press("zero")
+      await status.getByText(/90 mm from the fixed Monitor and 90 mm/).waitFor()
+
+      const cases = ledge.locator("details").filter({has:page.getByText("Aim and visibility checks",{exact:true})})
+      await human.reveal(cases, button("tip"))
+      await press("tip")
+      await notes("receiving").getByText(/Current aim \(0, 8.7489, 0\)/).waitFor()
+      await press("hidden-rise")
+      await notes("groundward").getByText(/center \(0, -30, 100\).*height \+40/).waitFor()
+      await notes("receiving").getByText(/Current aim \(0, 0, 0\)/).waitFor()
+      for (const [mode, phrase] of [
+        ["parallel", /Ray parallel/], ["backward", /behind the pointing ray/], ["miss", /misses the finite Monitor/]
+      ]) {
+        await press(mode)
+        await notes("receiving").getByText(phrase).waitFor()
+        await notes("receiving").getByText(/Current aim unavailable.*original ring \(0, 0, 0\)/).waitFor()
       }
+      await press("level")
+      await press("tip")
+      await field("across").fill("10")
+      await press("trial")
+      await notes("receiving").getByText(/Comparison copy \(10, 8.7489, 0\)/).waitFor()
+      await field("up").fill("6")
+      await field("out").fill("9")
+      await field("across").fill("14")
+      await press("draw")
+      for (const [lock, residual] of [["up", "(0, 6, 0)"], ["out", "(0, 0, 9)"], ["across", "(4, 0, 0)"]]) {
+        await notes("lock").selectOption(lock)
+        assert.ok((await notes("receiving").textContent()).includes(`response ${residual} mm`))
+        if (lock === "out") assert.ok((await status.textContent()).includes("drew the copy 0 mm"))
+      }
+      await notes("lock").selectOption("")
+      await press("record")
+      await notes("record-status").getByText(/Recorded synthetic observation 1 at Station 24/).waitFor()
+      const frozen = await notes("receiving").textContent()
+      await press("occlude")
+      await status.getByText(/occlusion.*point is still held.*Last synthetic reading/).waitFor()
+      assert.equal(await field("out").isDisabled(), true)
+      assert.equal(await notes("receiving").textContent(), frozen)
+      await press("resume")
+      await press("permission-loss")
+      await status.getByText(/loss of camera permission/).waitFor()
+      await press("resume")
+
+      const nextStation = page.locator("#at-rest-five-stations").getByRole("button", {name:"Next Station", exact:true})
+      await human.press(nextStation)
+      await notes("context").getByText(/Station 25.*Fold 0°/).waitFor()
+      assert.equal(await field("out").inputValue(), "9")
+      assert.equal(await field("slide").inputValue(), "10")
+      const ledgeBeforeFold = await notes("receiving").textContent()
       let fold = trialA.native.bar_cross.locality.fold
       for (const sense of [1, 0, -1, 0]) {
         await human.press(action("bar-fold").and(page.locator(`[data-fold-sense="${sense}"]`)))
@@ -400,9 +458,22 @@ async function checkOwn(profile) {
         assert.deepEqual(changed.bar_cross.held, trialA.native.bar_cross.held)
         assert.notDeepEqual(changed.bar_cross.locality.fold.image, changed.bar.wobbling.square.particular)
         assert.notDeepEqual(changed.bar_cross.locality.fold.image, fold.image)
+        await notes("context").getByText(/Station 25/).waitFor()
+        assert.equal(await field("out").inputValue(), "9")
+        if (sense === 0) assert.equal(await notes("receiving").textContent(), ledgeBeforeFold)
+        else assert.notEqual(await notes("receiving").textContent(), ledgeBeforeFold)
         fold = changed.bar_cross.locality.fold
       }
       assert.deepEqual(fold, trialA.native.bar_cross.locality.fold)
+      await press("end")
+      await status.getByText(/Observation ended.*Your chosen point is still held/).waitFor()
+      await press("return")
+      await status.getByText(/100 mm from the fixed Monitor and 100 mm/).waitFor()
+      const afterObservation = await human.snapshot()
+      assert.deepEqual(afterObservation.native.bar, trialA.native.bar)
+      assert.deepEqual(afterObservation.native.bar_cross, trialA.native.bar_cross)
+      assert.equal(afterObservation.native.token, trialA.native.token)
+      assert.equal(afterObservation.standing.turn,0)
     }
     assert.deepEqual(trialA.markers, [true, true])
     assert.equal(trialA.native.token, crossed.token)
@@ -499,7 +570,7 @@ async function checkOwn(profile) {
   }
   await human.ctx.close()
   return {door:first.door, charts:["A","B"], turn:0, explicitLock:true, distinctCross:true, exactReturn:true,
-    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling, commonSquare:wobbling, fiveStations}
+    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling, commonSquare:wobbling, fiveStations, threeSquares:fiveStations}
 }
 
 async function checkHailing(pair) {
@@ -535,7 +606,17 @@ async function checkHailing(pair) {
 
   const stage = chart => pupil.send({action:"stage-center", ...invite, chart,
     registration:receipt.registration, center:receipt.projected_hailing.charts[chart].own_two})
-  assert.ok((await stage(side)).stage)
+  const firstStage = await stage(side)
+  assert.ok(firstStage.stage, firstStage.refusal)
+  if (lessons) {
+    const read = fields => pupil.native("at-rest-incoming-five", {
+      action:"lesson-read", reference:firstStage.center_clip, chart:side, ...fields
+    })
+    assert.match((await read()).lesson_refusal ?? "", /retained matching pathway/)
+    assert.ok((await read({chart:side === "A" ? "B" : "A"})).refusal)
+    const received = await pupil.native("at-rest-situation-pathway", {action:"receive", invitation:pair.pathway})
+    assert.ok(received.received?.id, received.refusal)
+  }
   const conjoint = pupil.page.locator("#at-rest-conjoint")
   const wall = conjoint.locator("[data-seated-wall]")
   if (await conjoint.getAttribute("open") === null) await pupil.press(conjoint.locator(":scope > summary"))
@@ -571,9 +652,100 @@ async function checkHailing(pair) {
   const restored = await stage(other)
   assert.equal((await five("read-five",other,restored.center_clip)).ordinary_five?.receipt, selected)
   const teacher = await enter(pair.teacher,"pointer")
+  if (lessons) {
+    const outcome = () => teacher.send({action:"outcome", outgoing:pair.outgoing})
+    assert.equal((await outcome()).elected_lesson_result, null)
+    const fromPupil = pupil.part("ex-lesson")
+    const lessonStatus = pupil.part("ex-lesson-status")
+    const established = pupil.part("ex-lesson-private")
+    const click = action => pupil.press(established.locator(`[data-lesson-decision="${action}"]:enabled`))
+    const revealLesson = async chart => {
+      await pupil.part("harbor-chart").selectOption(chart)
+      await pupil.fill(pair.invitation)
+      await pupil.act("metadata", /Receipt of Hailing/)
+      await pupil.act("stage-center", /Staged toward my TWO CENTER/)
+      await pupil.reveal(fromPupil, pupil.part("ex-lesson-read"))
+      await pupil.press(pupil.part("ex-lesson-read"))
+      await established.waitFor()
+    }
+    await revealLesson(side)
+    await lessonStatus.getByText(/No encounter has been recorded/).waitFor()
+    await click("start")
+    await lessonStatus.getByText(/No comparison visit/).waitFor()
+    await click("continue")
+    await lessonStatus.getByText(/You reached ‘C follows B’/).waitFor()
+    await click("start")
+    await click("help")
+    await lessonStatus.getByText(/asked for the comparison/).waitFor()
+    await click("enter")
+    await click("resume")
+    await click("continue")
+    await lessonStatus.getByText(/came back to that mark.*You reached ‘C follows B’/).waitFor()
+    await click("start")
+    await click("help")
+    await click("decline")
+    await click("continue")
+    await lessonStatus.getByText(/You declined the comparison.*You reached ‘C follows B’/).waitFor()
+    await click("start")
+    await click("help")
+    await click("decline")
+    await lessonStatus.getByText(/You declined the comparison/).waitFor()
+    await click("help")
+    await click("enter")
+    await lessonStatus.getByText(/opened the comparison/).waitFor()
+    await click("resume")
+    await lessonStatus.getByText(/came back to that mark/).waitFor()
+    await click("continue")
+    await lessonStatus.getByText(/You reached ‘C follows B’/).waitFor()
+    const routes = await pupil.part("ex-lesson-routes").locator("li").allTextContents()
+    assert.deepEqual(routes, [
+      "A precedes B → C follows B",
+      "A precedes B → Requested comparison → Entered comparison → Returned to A precedes B → C follows B",
+      "A precedes B → Requested comparison → Declined comparison → C follows B",
+      "A precedes B → Requested comparison → Declined comparison → Requested comparison → Entered comparison → Returned to A precedes B → C follows B"
+    ])
+    assert.equal((await outcome()).elected_lesson_result, null)
+    await pupil.page.reload()
+    await pupil.open()
+    await revealLesson(other)
+    await lessonStatus.getByText(/came back to that mark/).waitFor()
+    assert.deepEqual(await pupil.part("ex-lesson-routes").locator("li").allTextContents(),routes)
+    assert.equal((await pupil.snapshot()).standing.turn,recipientBefore.standing.turn)
+    const currentStage = await stage(other)
+    const packet = {reference:currentStage.center_clip,chart:other}
+    const current = await pupil.native("at-rest-incoming-five", {action:"lesson-read", ...packet})
+    assert.ok(current.lesson, JSON.stringify(current))
+    assert.equal(current.lesson.receiving.five,selected)
+    assert.equal(current.lesson.receiving.turn,0)
+    const wrong = await pupil.native("at-rest-incoming-five", {action:"lesson-act", ...packet,
+      lesson:{decision:"start", revision:current.lesson.revision, condition:"substituted"} })
+    assert.equal(wrong.lesson_refusal,"stale_lesson_decision")
+    const stale = await pupil.native("at-rest-incoming-five", {action:"lesson-act", ...packet,
+      lesson:{decision:"start", revision:0, condition:current.lesson.condition} })
+    assert.equal(stale.lesson_refusal,"stale_lesson_decision")
+    assert.equal(stale.lesson.revision,current.lesson.revision)
+    const foreign = await teacher.native("at-rest-incoming-five", {action:"lesson-read", ...packet})
+    assert.ok(foreign.refusal)
+
+    await revealLesson(other)
+    await pupil.part("ex-lesson-answer").selectOption("I placed A before B.")
+    await pupil.press(pupil.part("ex-lesson-furnish"))
+    await lessonStatus.getByText(/You elected to furnish/).waitFor()
+    const furnished = await outcome()
+    assert.deepEqual(Object.keys(furnished.elected_lesson_result).sort(),["condition_revision","text"])
+    assert.equal(furnished.elected_lesson_result.text,"I placed A before B.")
+    const teacherPacket = JSON.stringify(furnished)
+    assert.doesNotMatch(teacherPacket,/Requested comparison|Declined comparison|mark_identity|resumed_at|courses/)
+    assert.equal(await pupil.part("ex-lesson-furnish").isDisabled(),true)
+  }
   assert.equal((await teacher.send({action:"withdraw", outgoing:pair.outgoing})).withdrawn, true)
   assert.ok((await five("read-five",other,restored.center_clip)).refusal)
   assert.ok((await stage(other)).refusal)
+  if (lessons) {
+    await pupil.press(pupil.part("ex-lesson-read"))
+    await pupil.part("ex-lesson-status").getByText(/Recover this owner's current grant/).waitFor()
+    await pupil.part("ex-lesson-private").waitFor({state:"hidden"})
+  }
   if (fiveStations) {
     const withdrawn = await pupil.snapshot()
     assert.equal(withdrawn.standing.turn, recipientBefore.standing.turn)
@@ -581,7 +753,7 @@ async function checkHailing(pair) {
   }
   await teacher.ctx.close()
   await pupil.ctx.close()
-  return {supplier:pair.supplier, charts, reloadedFirst:other, turn:0, sameReceipt:true, withdrawal:true}
+  return {supplier:pair.supplier, charts, reloadedFirst:other, turn:0, sameReceipt:true, withdrawal:true, privateLesson:lessons}
 }
 
 try {
