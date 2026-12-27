@@ -4,6 +4,11 @@
 
 **[CR-292 OPEN · Medium XXXVII fd9bbe09](#medium-xxxvii-fd9bbe09)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-292)
 
+## Medium ba39cd2a · RE-STANDING FROM 0f88d6fc
+
+December 27 Pacific · [Incoming Receiving · NO FLAG](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ba39cd2a5ae7c8d7f846116b3a0ea7b957cf07fd/docs/correspondencing/receiving-2026-12-27-medium-re-standing-from-0f88d6fc.md) · ALONGSIDE WITH the Human. XXVI successor Receiving and Gobbs ZEROETH recovered; Head A Handoff HELD. Other successor receipts unverified. CR-292 OPEN · AT REST YELLOW · TURN ZERO. Concurrent custody unchanged.
+
+
 December 27 Pacific · [Medium 0f88d6fc · Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ad7cc5e3dbe90dd6204c6a21a91afa119c9a3ef6/docs/correspondencing/standing-down-2026-12-27-medium-0f88d6fc.md) · NO FLAG. Only this renewed Standing closes upon verification. Concurrent custody unchanged.
 
 December 27 Pacific · [Eight individual RE-STANDING invitations](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed3cb6ecdca94d3006c339f787739aa99b36a6e3/docs/correspondencing/cr292-re-standing-eight-individual-invitations-2026-12-27.md) · Medium 0f88d6fc · NO FLAG · Human hand-delivery. Station 27 outgoing Handoff last reported HELD. Existing CR-292 and custody preserved.
