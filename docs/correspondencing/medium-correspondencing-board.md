@@ -6,6 +6,8 @@
 
 ## Medium XXXVII bfc9c7c4
 
+December 27 Pacific · **[CR-292 continues · Groundward Rugging and Steering Wheel FOR Regarding · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/17598df7eb25d6961d14a2546e8d18d02f89f0fb/docs/correspondencing/cr292-groundward-rugging-steering-wheel-for-regarding-all-seven-2026-12-27.md)** · Medium XXXVII bfc9c7c4 WITH Bill Green XXVI · AT REST YELLOW · TURN ZERO. FOR Human hand-delivery. § SIX carries the seven charges.
+
 December 26 Pacific · **[CR-292 OPEN · ONE E-MERGING-MENTING Line · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5d8531251ffb55d1953ae0cc6ea873502ea3a554/docs/correspondencing/cr292-one-emerging-line-letter-cage-helical-coiling-snail-house-all-seven-2026-12-26.md)** · [Medium XXXVII bfc9c7c4 · Correspondencing Flag](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bfc9c7c4731e76c99038546bf6fa62be71b66121/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr292.md) WITH Bill Green XXVI OVER ACROSS. Human hand-delivery pending. CR-291 remains open for separate closure by another Medium. AT REST YELLOW · TURN ZERO.
 
 [CR-291 prior Standing](#medium-xxxvii-2abf960a) · bfc9c7c4 carries CR-292 only.
