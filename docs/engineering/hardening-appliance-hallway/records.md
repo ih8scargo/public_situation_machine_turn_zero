@@ -1743,4 +1743,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-290 Authored Purchase, Door TWO and Machine Atlas · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr290-atlas-receiving.md).
 
-- **CR-290 Door TWO and Atlas continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr290-door-two-atlas-receiving.md).
+- **CR-290 Door TWO and Atlas continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr290-door-two-atlas-receiving.md) · [Interim Return](earline-head-cr290-door-two-atlas-interim.md).
