@@ -2,11 +2,20 @@
 
 [ONE Human gate for issuance](medium-re-stepping-room.md#one-human-gate-for-issuance) · [Current XT and YT](medium-re-stepping-room.md#current-working-standing--six-retainings) · [First Lanterning](coming-aboard.md) · [Second Lanterning](../engineering/hardening-appliance-hallway/current-standing.md)
 
+**[TOWARD THE FLAG FOR CR-291](#medium-xxxvii-6950e233)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-291)
+
 **[TOWARD THE FLAG FOR CR-290](#medium-xxxvii-5846e932)** · [Medium XXXVII 5846e932 · CR-290 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5846e93282902aad7de355188b93e69d1374e274/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr290-restanding-alongside-xxv.md) · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-290)
 
 **[CR-289 closed into CR-290 · XXV alongside XXVI](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b658eed964777d7f2d05296b19982d3e08347182/docs/correspondencing/cr289-closing-passage-into-cr290-xxv-alongside-xxvi-2026-12-26.md)** · [Historical CR-289 entry](#medium-xxxvii-cac66cd6) · [Continue under CR-290](#medium-xxxvii-5846e932).
 
 Each appointed Medium keeps one compact section under its own linked Receiving Return. Use its short commit address in the heading and the full link in FROM. On a material update link the preceding version, preserve other Standings and verify the published entry. On closure give the exact Handoff. A successor opens its own section. A finding retains the pair on which it was made.
+
+## Medium XXXVII 6950e233
+
+December 26 Pacific · **CR-291 OPEN · Correspondencing Flag held by 6950e233** · AT REST YELLOW · TURN ZERO.
+
+- **FROM** · [Medium XXXVII 6950e233 · CR-291 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6950e233605e5d7ffd2a76684fa7cb80f7c5d5e7/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr291-flag.md) · [Board at entry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6950e233605e5d7ffd2a76684fa7cb80f7c5d5e7/docs/correspondencing/medium-correspondencing-board.md) · [CR-290 Eight Door bearings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/752db20cf9dd21b23c8e4ad593ab58ad4e0bbe60/docs/correspondencing/cr290-conjoint-eight-door-bearings-half-through-center-of-eight-horse-stanchion-all-seven-2026-12-26.md) · [Gobbs 67a515ca](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/15f91061d3fb29de4910379e1931a0e6ffca9160/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-ledge-gap/interim.md).
+- **TOWARD** · What stays mine when I bring another Door before me? [Evidence and first difference](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6950e233605e5d7ffd2a76684fa7cb80f7c5d5e7/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr291-flag.md#what-stays-mine-when-i-bring-another-door-before-me). [Two HALVES from CR-290](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9e589877551637e5fcd91005acf96a680c159013/docs/correspondencing/medium-correspondencing-board.md#two-halves-toward-cr-291) · [Independent replay on 67a515ca](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/70ebd28128469a40a7509bb6a6394e3b79e3df0f/docs/correspondencing/inspectioning-er-mobs-cr290-eight-door-half-worked-return.md) found that a ray from the wrong center can still enter Door EIGHT. Retain the original Seat through Return. CR-291 Engineering scope awaits direction. [CR-290 continues separately](#medium-xxxvii-5846e932).
 
 ## Medium XXXVII 5846e932
 
