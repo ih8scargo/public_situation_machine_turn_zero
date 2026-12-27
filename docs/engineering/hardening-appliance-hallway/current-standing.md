@@ -1,5 +1,7 @@
 # Current Standing — compact second Lanterning
 
+December 26 Pacific · [Standing-Down Handoff · Medium f9541524](../../correspondencing/medium-standing-down-f9541524-cr290-2026-12-26.md) · CR-290 Medium Flag vacant pending Human appointment. Engineering continues under XXVI with XXV alongside. AT REST YELLOW · TURN ZERO.
+
 December 26 Pacific · [CR-290 conjoint recommissioning · Eight Door bearings and the HALF through the CENTER of EIGHT · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/752db20cf9dd21b23c8e4ad593ab58ad4e0bbe60/docs/correspondencing/cr290-conjoint-eight-door-bearings-half-through-center-of-eight-horse-stanchion-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Carry the working Camera into all eight Door comparisons. Invert each approach before judging the Post. Verify FOUR, FIVE and SIX shell order separately.
 
 December 26 Pacific · [CR-290 Camera addendum · PRETENDING ledge, GAP and UP OVER through both Regardings · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/502cacff566d730d0ffdef023b6cb1d88dd4c6aa/docs/correspondencing/cr290-camera-addendum-pretending-ledge-gap-up-over-both-regardings-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. XXVI assembles the conjoint Plating. Gobbs continues Camera integration. Independent checks sight, obstruction and actual clearance separately.
