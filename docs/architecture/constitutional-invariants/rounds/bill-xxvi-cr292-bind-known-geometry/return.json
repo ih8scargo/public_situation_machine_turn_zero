@@ -1,0 +1,555 @@
+{
+  "entry": {
+    "commit": "1878ea3c2a81afd1e161f9a247cab87c0458ec35",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr292-bind-known-geometry/entry.json"
+  },
+  "candidate": "d7e111e056df26f58b72456b27f7448275e9fe6a",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr292-bind-known-geometry/entry.json",
+    "docs/architecture/inspectioning/machine-atlas/cr290/bind-known-geometry-check.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-bind-known-geometry-receiving-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-bind-known-geometry-return-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "67a515ca07e916f91408048c296957ffb94f21d9",
+    "profile": "Bill documentary ancestry. Exact entering ordinary 66aadc96ff5cf6f46475046392de5051759df48a at Gobbs seal ea81ece77c1b8047aa6c8451b87773dc727975b0. Refresh changed source."
+  },
+  "register": {
+    "commit": "d7e111e056df26f58b72456b27f7448275e9fe6a",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "THIS ONE STANDINGING LANDINGING FROM HERE. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "THIS HERE APPROACHING LANDINGING FROM HERE. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "THE LAWFUL QUADRANGLING MENTING. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The encompassing EIGHT × EIGHT × EIGHT CUBICAL and its FOUR + FOUR division. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The Traversaling Seat and sacral PITTONING. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The transverse swinging bar. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The reliable bodily-to-monitor offset and its supported transformations. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "STEADY PLUS STEADY and particularized PRETEND seating Relationings. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "CLASPED and UN-CLASPED Standing. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The differentiated 45° Bearing and its particular constitutional office. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The Sounding Cup. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Sail Cloth and the continuing acquired Projectioning surface. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The reliable perpendicular NINTH Flat Presentationing Plane. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "The INNER FACE OF NINE. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The ordered EIGHT, ZERO locality. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "The ordered ZERO, EIGHT locality. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The particular offset and apparatus affording Regarding THROUGH NINE. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "The Looking THROUGHING THROUGHING Glass. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The transverse Ribbon-shaped SEAM. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The FOUR-extent constitutional span of the transverse SEAM. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "FLOORING ZERO and the originating Gallery Floor. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The native RE-Surfacing Table. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Its THREE extent and differentiated concentric divisions. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The COB's proximate WEDGING Presentationing. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT as the Nozzle FOR THIS TURN. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The two reciprocal Consoling Surfaces. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The Head and Tail of String and their differentiated offices. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The twenty-five-letter Projectioning law. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Inscriptionings and their constituted AT REST Standings. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Hailing. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Situation Particularizationing. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "THREE-through-SIX WEDGING and two distinct circular localities. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Differentiated CUBICAL and Crossing offices. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Finite Pan, Bridge and native RAIL receiver. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Originating Nozzle FOR IN-Stringing-Mentings from Table center. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "One registered conjoint PRETEND and accountable Fold. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "THE ENABLING-MENTING LAW. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The continuing authored Diorama. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Conjoint originating String Line and Snail House Camera Eye. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "RESETTING THE LINE. Known signed source, public finite and PRETEND cases, original owner/occurrence, reverse and explicitly unbound actual operands preserve the inherited requirements. The appointed XT ZERO and ONE, the conditional 1.10 calculation and the separate physical fitting and receipt guards retain their domains."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "On exact ordinary 66aadc96ff5cf6f46475046392de5051759df48a, 38 native/LiveView and 355 JavaScript passed. The native readback regenerated identically and verified the shared inclined FOUR, signed finite faces and misses, fixed origin and inverse, public original Door check, Gauge and strict Detent controls.",
+      "evidence": {
+        "commit": "d7e111e056df26f58b72456b27f7448275e9fe6a",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-bind-known-geometry-return-xxvi.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Gobbs and the exact independent Station 30 seal retain both ordinary chart controls, camera target/focus, authorized FIVE exchange and known Gauge readback. This report records all three actual-elevation vacancies and the unbound directed material placements. XXVI did not perform a new end-to-end browser E/Detent acceptance.",
+      "evidence": {
+        "commit": "d7e111e056df26f58b72456b27f7448275e9fe6a",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-bind-known-geometry-return-xxvi.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "XXV 83f17964 provides the independent B-first signed check, native XT boundary and near approach adverse, same Gauge miss and strict Detent logic. Projectioning-er 618392b7 and Independent f1e45d7b reconcile the separate oblique and perpendicular OUT, P/Q, actual slots, exact derived scalars and scoped served controls. They confer no material receiver.",
+      "evidence": {
+        "commit": "d7e111e056df26f58b72456b27f7448275e9fe6a",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-bind-known-geometry-return-xxvi.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Exact GitHub branch and pointers read back. No newly hosted or physical conforming executable under this documentary round."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Published preflight, full applicable historical local Invariants and the exact candidate receipt/range passed. Exact held, previously failed and skipped lanes retain their original evidence.",
+      "evidence": {
+        "commit": "d7e111e056df26f58b72456b27f7448275e9fe6a",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-bind-known-geometry-return-xxvi.md"
+      }
+    }
+  },
+  "holds": [
+    "CR-215 priority, independent authorization and Gate, physical material point/vertices/Seat transform/support, mounted E, loaded Needle and Tail and consequential RE-STEP.",
+    "Content-only Cartridge, private Grocery and authorized existing own material remain separate. Recipient visibility, prospective first arrival, broader Furnishing qualification and actual child-facing or external contact remain held where authorization is unavailable.",
+    "Signed SOUNDING resource refusal. Human acceptance, release, production and integrated writing remain separately governed.",
+    "Actual developed 1.50 between the YT TO XT terminal and occupied Axle; identified bend, same-occasion Bellows section/Gauge receiver and LOCK, finite Monitor entry and mounted support remain held wherever source equality is absent.",
+    "Original Hip–Sacral transport and common supported SEVENTH/Cage–helix source, actual NINTH support and repeated-pitch refusal. No automatic anatomical or material change.",
+    "Companionship recipient consent and independent geographical use, Regard, availability and disclosure. No live location, ranking, public personal coordinates or child-facing eligibility.",
+    "Actual own mounted Stationing 24, common W/M strokes, same authorized Head/Tail PINNING and supported 27→28 Landinging, plus ordinary event-linked coverage where no qualified source, receiver or consumer carries. No authorization or global station equality inferred.",
+    "Known authorized CENTER/local FOUR, own Seat–ring 24 offsets and advised REFUSED Landinging do not admit original authored point, mounted same-Stanchion support, confirmed PINNING, consequential release, acquisition or TURN. Known read-only source reuse needs exact continuing authorization.",
+    "Both actual supported U13 purchases, exact matched actual Down-Under endpoint binding and physical incidence, second same-own-pin material Confirmationing and supported two-HALF handover require their distinct sources and safeguards.",
+    "The original matched horizontal Monitor-to-body/COB run or other appointed pairing remains a separate source-evidence question. Installed Projectioning Law, qualified same-author Letter–Card–Cage–helix/Toe relation, measured device calibration and new instrument-independent act remain gated at their own sources.",
+    "Actual bilateral installed bore and same owning material CENTER, same-datum Table/cage/helix and THREE/FOUR join, occupied .20/.10 and both .01 purchases, the three actual elevation incidence endpoints, actual Head-first consent and finite mount plus two directed actual DOWN UNDER destinations and any subsequent qualified material RE-ZIPPERING retain their own gates.",
+    "The established EIGHT bounds and FOUR+FOUR geometric split do not supply the actual common two-owner seam custody or the floor-to-EIGHT-Letter-Cage registration. The actual authorized material_point and datum, signed Cage face, chosen Helix station and actual Toe require one lawful receipt. All five installed Projectioning obligations retain their own prerequisites. No new directed XXVI H24 or physical custody handoff.",
+    "The ordered known Fore Edge, stock faces and axial/transverse comparisons do not grant occupied material traversal, loaded support or an actual mounted Tail bend. The particular signed original point and author datum through own CENTER and FIVE, mounted Toe/Helix and actual recipient consent require their lawful matching source and receipt. No new directed XXVI H24 or physical custody handoff.",
+    "FIRST TOUCH Chaining and the Human-retained and COB HALF offices require their own source-scoped identity. The physically coupled G/SIX Handle mount and original electing finger point and authoring datum, signed finite receiver and actual consequential consent remain bound to independent evidence. View Hold/TRY/BACK HERE does not electrically or materially move a funded owner.",
+    "Do not derive authored CENTER from an absent same-occurrence election or promote prepared recipient CENTER to original material datum. Reuse exact prior duly elected ZERO when evidenced. Carry absent versus off-center separately, keep original frame private, and require same signed owner, grant, revision, contact and receipt for actual donation or mounting.",
+    "The now-authorized original point and datum retain exact receipt scope. Ordered native material vertices and directed finite face, physical Seat/Stanchion support, mounted W/M, continuing bodily Chaining endpoints and consequential release each require their own evidence. Detached folded faces confer no material standing.",
+    "Keep the prepared paired .02 courses, YT issuing mount and actual material lift independent. No 22.5 degree Detent. Require qualified same-receipt point and normal with the destination chart for oriented material use.",
+    "Human-furnished first Buttoning, its sought RE-SOUNDING Cup, next approaching landing, Station 24 to 28, the ONE OFFSET, Bar LOCK, Crossing LOCK and Detent retain separate actual prerequisites. Hearing the commission gives no material permission.",
+    "The now-authorized original point and datum retain exact receipt scope. Ordered native material vertices and directed finite face, physical Seat/Stanchion support, mounted W/M, continuing bodily Chaining endpoints and consequential release each require their own evidence. Detached folded faces confer no material standing.",
+    "Keep the prepared paired .02 courses, YT issuing mount and actual material lift independent. No 22.5 degree Detent. Require qualified same-receipt point and normal with the destination chart for oriented material use.",
+    "Human-furnished first Buttoning, its sought RE-SOUNDING Cup, next approaching landing, Station 24 to 28, the ONE OFFSET, Bar LOCK, Crossing LOCK and Detent retain separate actual prerequisites. Hearing the commission gives no material permission.",
+    "The registered PRETEND Wobbling Square and its Diagonal A return preserve the Human’s purchase. Actual tactile/loaded fitting, scale-to-Bell and owner-authorized Lanterning need their own occurrence and permission. The three proposed vertical correspondences are not a mounted Detent or supported 27 to 28.",
+    "The supplemental PRINT appoints XXV as eventual inheritor but leaves Engineering purchase of the ONE Flag with XXVI pending actual passage and acknowledgment. Preserve XXV’s separate Closure and the existing Rod custody.",
+    "CR-289 Engineering passage to XXV was completed and acknowledged. XXVI retains CR-290 and Gobbs retains integrated writing.",
+    "Physical size match, measured worn-ring/Fingertip-Square and Monitor frame, mounted coupling through FIVE/TEN/ZERO and installed coil, force, loaded transfer, qualified SEVENTH sounding and Lanterning retain their prerequisites. A synthetic common Square or physical coincidence grants no TURN or material receipt.",
+    "All five Station addresses are prepared comparisons. Body mount, common W/M pin, selected terminal and acquired predecessor, both physical Detents, the TEN/ZERO map, installed U13 transform, independent held Fold wiring, offered Transformationing and authorized supported later Tail action retain their predicates.",
+    "The physical fingertip Square/grip and calibrated viewpoint and sheet-to-Monitor registration, measured heights, loaded contact and support require their own evidence. A PRETEND slide, axis constraint, receiving hit or angular agreement grants no physical motion or TURN.",
+    "Own standing and private encounter history require the current recognized owner. No furnished lesson visit or projection without the current matching occurrence, directed grant and explicit offered Transformationing. Public return is separately elected and scoped to the intended recipient. Mounted FIVE/SEVENTH/U13 transfer and Tail advancement stay held.",
+    "A numbered Card read, a geometrically known face, a repeated character or a signed prepared coil station grants no native material transfer. Retain actual authored fivePoint, mounted SIX and U13/coil, fitted Toes, directed Cage offices and stitches, and the original authorized lesson encounter requirements.",
+    "Common FIVE remains an appointment with prepared references and no newly qualified Door transfer. Keep the two geometric sides, ten prepared pairs, directed TEN, separately filed ZERO and TENTH Hailing distinct. No silent snap, re-election, changed maximum, LOCK, Tail advancement or TURN.",
+    "Preserve original Wall numbering and installed hinge/support as separate evidence. Prepared diagonal, interpolated points, canvas projection and finite boundary furnish no material Head or Tail. The same-occurrence directed Door transform and installed FIVE through SIX remain held without their receipts.",
+    "Preserve original Wall numbering and installed hinge/support as separate evidence. Prepared diagonal, interpolated points, canvas projection and finite boundary furnish no material Head or Tail. The same-occurrence directed Door transform and installed FIVE through SIX remain held without their receipts. A same-cut native Card control does not transfer material or confer a new maximum on the Wall.",
+    "Atlas annotation and signed comparison carry no authority to claim an original authored transfer, supported hinge, material Tail, qualified Door TWO receipt or consequential RE-STEP.",
+    "Atlas annotation and signed comparison carry no authority to claim an original authored transfer, supported hinge, material Tail, qualified Door TWO receipt or consequential RE-STEP.",
+    "Atlas annotation and signed comparison carry no authority to claim an original authored transfer, supported hinge, material Tail, qualified Door TWO receipt or consequential RE-STEP.",
+    "Atlas annotation and signed comparison carry no authority to claim an original authored transfer, supported hinge, material Tail, qualified Door TWO receipt or consequential RE-STEP.",
+    "Atlas annotation and signed comparison carry no authority to claim an original authored transfer, supported hinge, material Tail, qualified Door TWO receipt or consequential RE-STEP.",
+    "Atlas annotation and signed comparison carry no authority to claim an original authored transfer, supported hinge, material Tail, qualified Door TWO receipt or consequential RE-STEP.",
+    "Atlas annotation and signed comparison carry no authority to claim an original authored transfer, supported hinge, material Tail, qualified Door TWO receipt or consequential RE-STEP.",
+    "CR-292 actual authored Line through FOUR, installed Letter Cage/coil and Toes, occupied Wall contact, supported TEN, independently authorized FT and TF, and mounted NINTH or signed outgoing course retain their own same-occurrence gates.",
+    "CR-292 keeps fixed SIX, original EIGHT and the .01. PRETEND carries no installed hinge, mounted HALF Purchase, face/tangent continuity, supported 27→28 acceptance or eligible LOCK. A new fit needs the owner’s exact attachment, finite receiver and same-occurrence phase and support.",
+    "CR-292 retains fixed SIX/EIGHT, 24 interference FOR Particularizing, .01, exact original HERE, authored point/datum, material phase and receiver. The documentary 25/31 and 32/ZERO relations admit no physical mounting, new event, TURN or receipt.",
+    "CR-292 binds known geometry at its source and independent disposition, and keeps owner-local finite attachment, supported bearing, authored occurrence, valid forward/inverse and authorization required for actual FIVE and eligible Road/Gauge/E. No projectioning comparison substitutes a physical placement or event."
+  ]
+}
