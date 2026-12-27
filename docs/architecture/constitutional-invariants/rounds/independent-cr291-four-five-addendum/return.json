@@ -3,18 +3,19 @@
     "commit": "710265fe2a5bc0339029fee507f2398e5e76772e",
     "path": "docs/architecture/constitutional-invariants/rounds/independent-cr291-four-five-addendum/entry.json"
   },
-  "candidate": "ebd377f9cc522795753e99cf53200cd92b6c8eab",
+  "candidate": "dd6491d8d7ee142c799b37fdae89af398b120ea4",
   "executable": {
     "commit": "16d6a3883343467437383e52b144c074da938e63",
     "profile": "independent-cr291-four-five-addendum"
   },
   "register": {
-    "commit": "ebd377f9cc522795753e99cf53200cd92b6c8eab",
+    "commit": "dd6491d8d7ee142c799b37fdae89af398b120ea4",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/independent-cr291-four-five-addendum/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/independent-cr291-four-five-addendum/return.json",
     "docs/correspondencing/inspectioning-er-mobs-cr291-four-five-addendum-worked-return.md"
   ],
   "dependencyClosure": [
@@ -227,7 +228,7 @@
       "result": "passed",
       "account": "Independently derived all eight Camera bearings, finite flat and folded Wall cuts with reciprocal parameters and ten isolated join-input cases on the exact seal.",
       "evidence": {
-        "commit": "ebd377f9cc522795753e99cf53200cd92b6c8eab",
+        "commit": "dd6491d8d7ee142c799b37fdae89af398b120ea4",
         "path": "docs/correspondencing/inspectioning-er-mobs-cr291-four-five-addendum-worked-return.md"
       }
     },
@@ -235,15 +236,15 @@
       "result": "passed",
       "account": "Targeted FOUR and FIVE, Eye and TABLE, signed chart and same-Standing Gallery replays passed pointer, touch and keyboard. Both existing Door ONE receipts reopened; fourteen refusals recur.",
       "evidence": {
-        "commit": "ebd377f9cc522795753e99cf53200cd92b6c8eab",
+        "commit": "dd6491d8d7ee142c799b37fdae89af398b120ea4",
         "path": "docs/correspondencing/inspectioning-er-mobs-cr291-four-five-addendum-worked-return.md"
       }
     },
     "independent": {
       "result": "passed",
-      "account": "Confirmed equal depth and distinct origins at TWO, false-origin hit at EIGHT, first prepared Wall cut and the misleading zero-residual material substitution. The changed Corner fix remains exact to the parent replay.",
+      "account": "Confirmed equal depth and distinct origins at TWO, false-origin hit at EIGHT, first prepared Wall cut and the misleading zero-residual material substitution. The changed Corner fix remains exact to the parent replay. Late K-04 public ledger reproduced byte-for-byte and its detached inverse, origin and finite limits were checked in the published Plating.",
       "evidence": {
-        "commit": "ebd377f9cc522795753e99cf53200cd92b6c8eab",
+        "commit": "dd6491d8d7ee142c799b37fdae89af398b120ea4",
         "path": "docs/correspondencing/inspectioning-er-mobs-cr291-four-five-addendum-worked-return.md"
       }
     },
@@ -255,7 +256,7 @@
       "result": "passed",
       "account": "Register, installed writer custody and private data scope held. All new contrary experiments were detached or isolated synthetic fixture reads.",
       "evidence": {
-        "commit": "ebd377f9cc522795753e99cf53200cd92b6c8eab",
+        "commit": "dd6491d8d7ee142c799b37fdae89af398b120ea4",
         "path": "docs/correspondencing/inspectioning-er-mobs-cr291-four-five-addendum-worked-return.md"
       }
     }
