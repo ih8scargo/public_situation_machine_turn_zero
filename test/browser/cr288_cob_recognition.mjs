@@ -158,6 +158,7 @@ async function checkOwn(profile) {
               await headStatus.getByText(new RegExp(`${spatial} EX-TENT, ${pixels} canvas px`)).waitFor()
             }
             const sample = await headStatus.textContent()
+            await control("head-details").getByText(/viewport.*552 × 212.*display scale/).waitFor()
             await control("head-view").selectOption("folded")
             await control("head-details").getByText(/inverse uses the registered depth/).waitFor()
             await control("head-view").selectOption("flat")

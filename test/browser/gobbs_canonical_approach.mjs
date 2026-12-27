@@ -134,38 +134,7 @@ try {
       await page.screenshot({path:process.env.FIRST_TURN_CAPTURES+"/canonical-short-swirl-mobile.png"})
     }
 
-    let secondPocketing
-    if (process.env.PSM_CR290_WALL === "1") {
-      assert.equal(confirmed.successor.door,"ROOMING/01")
-      assert.match(confirmed.successor.source,/\/02$/)
-      const first = confirmed.receipt
-      const wrong = await request({action:"successor", door:"ROOMING/02", source:confirmed.successor.source,
-        address:[0,0], placement:"from-within"})
-      assert.ok(wrong.refusal)
-      await use("successor")
-      await $("native-status").getByText(/Pocketing 2.*first Pocketing retained/).waitFor()
-      await use("lock")
-      await $("native-status").getByText(/Pocketing 2.*Cross locked/).waitFor()
-      await use("confirm")
-      await $("native-status").getByText(/Pocketing 2 confirmed FROM WITHIN/).waitFor()
-      const received = await read()
-      assert.deepEqual(received.receipt,first)
-      assert.equal(received.successorReceipt.door,"ROOMING/01")
-      assert.equal(received.successorReceipt.source,confirmed.successor.source)
-      assert.deepEqual(received.successorReceipt.predecessor,confirmed.successor.predecessor)
-      assert.equal(received.successorReceipt.materialReceipt,null)
-      assert.equal(received.turn,confirmed.turn)
-      await page.reload()
-      await page.waitForFunction(() => {
-        const node = document.querySelector("#at-rest-hook")
-        return Boolean(node && window.liveSocket?.owner(node)?.getHook(node)?.appliance?.native?.successor_receipt)
-      })
-      const reopened = await read()
-      assert.deepEqual(reopened.receipt,first)
-      assert.deepEqual(reopened.successorReceipt,received.successorReceipt)
-      assert.equal(reopened.turn,received.turn)
-      secondPocketing = {first:first.pocket, signed:received.successorReceipt.source, reopened:true}
-    }
+
     await swirl(1.75*Math.PI,false,layout==="touch"?270:30)
     await phase("within")
     const full=packets.at(-1)
@@ -290,6 +259,39 @@ try {
     if (layout==="touch" && process.env.FIRST_TURN_CAPTURES) {
       await panel.scrollIntoViewIfNeeded()
       await page.screenshot({path:process.env.FIRST_TURN_CAPTURES+"/canonical-approach-mobile.png"})
+    }
+
+    let secondPocketing
+    if (process.env.PSM_CR290_WALL === "1") {
+      assert.equal(confirmed.successor.door,"ROOMING/01")
+      assert.match(confirmed.successor.source,/\/02$/)
+      const first = confirmed.receipt
+      const wrong = await request({action:"successor", door:"ROOMING/02", source:confirmed.successor.source,
+        address:[0,0], placement:"from-within"})
+      assert.ok(wrong.refusal)
+      await use("successor")
+      await $("native-status").getByText(/Pocketing 2.*first Pocketing retained/).waitFor()
+      await use("lock")
+      await $("native-status").getByText(/Pocketing 2.*Cross locked/).waitFor()
+      await use("confirm")
+      await $("native-status").getByText(/Pocketing 2 confirmed FROM WITHIN/).waitFor()
+      const received = await read()
+      assert.deepEqual(received.receipt,first)
+      assert.equal(received.successorReceipt.door,"ROOMING/01")
+      assert.equal(received.successorReceipt.source,confirmed.successor.source)
+      assert.deepEqual(received.successorReceipt.predecessor,confirmed.successor.predecessor)
+      assert.equal(received.successorReceipt.materialReceipt,null)
+      assert.equal(received.turn,confirmed.turn)
+      await page.reload()
+      await page.waitForFunction(() => {
+        const node = document.querySelector("#at-rest-hook")
+        return Boolean(node && window.liveSocket?.owner(node)?.getHook(node)?.appliance?.native?.successor_receipt)
+      })
+      const reopened = await read()
+      assert.deepEqual(reopened.receipt,first)
+      assert.deepEqual(reopened.successorReceipt,received.successorReceipt)
+      assert.equal(reopened.turn,received.turn)
+      secondPocketing = {first:first.pocket, signed:received.successorReceipt.source, reopened:true}
     }
 
     cases.push({layout, phase:["rest",seated.phase,within.phase,locked.phase,confirmed.phase],

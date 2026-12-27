@@ -446,10 +446,15 @@ export class DirectedHarbor {
     const orientation = this.part("wall-origin").value
     const number = cell => wall.labels[cell][orientation]
     const [five, six, two] = wall.course
+    const distance = (a, b) => Math.hypot(...a.map((value, i) => value - b[i]))
+    const [from, center, toward] = wall.signed_course
+    const developed = distance(from, center) + distance(center, toward)
+    const chord = distance(from, toward)
     const account =
       `Prepared ${wall.course.map(number).join(" → ")} · ${wall.course.join(" → ")}. ` +
       `Crease CENTER ${number(six)} at ${point(wall.crease_center.local)} · direct reflection of ${number(five)} to ` +
       `${number(two)} crosses ${wall.direct_crossing.vertex} at ${point(wall.direct_crossing.local)}. ` +
+      `Through CENTER ${developed.toFixed(6)} EX-TENT · spatial chord ${chord.toFixed(6)} EX-TENT. ` +
       `Return ${wall.return.map(number).join(" → ")} recovers the same cells. ` +
       "The authored Wall numbering, same terminal, preceding Tail, signed receiving YT and installed support are still needed for passage."
     if (status.textContent !== account) status.textContent = account
@@ -481,6 +486,16 @@ export class DirectedHarbor {
     ink.strokeStyle = "#f9bc79"
     ink.lineWidth = 3
     ink.stroke()
+    const pathCenters = wall.course.map(id => hinge.cells.find(cell => cell.id === id).local_center)
+    path(pathCenters)
+    ink.strokeStyle = "#98e5d3"
+    ink.lineWidth = 2
+    ink.stroke()
+    path([pathCenters[0], wall.direct_crossing.local, pathCenters[2]])
+    ink.setLineDash([4, 4])
+    ink.strokeStyle = "#ffd18e"
+    ink.stroke()
+    ink.setLineDash([])
     ink.textAlign = "center"
     ink.textBaseline = "middle"
     ink.fillStyle = "#f4f4ed"

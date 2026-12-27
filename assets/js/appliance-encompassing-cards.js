@@ -41,6 +41,9 @@ export class EncompassingCards {
     for (const name of ["head-step", "head-view"]) {
       on(name, "change", () => this.showHeadTail(this.reading?.held_door?.head_tail))
     }
+    on("head-tail", "toggle", () => {
+      if (this.item("head-tail").open) this.showHeadTail(this.reading?.held_door?.head_tail)
+    })
     this.item("card").replaceChildren(...this.cards.map(card =>
       new Option(`${ordinals[card.ordinal]} · ${card.title}`, card.ordinal)))
     for (const line of ["actual","pretend"]) on(line, "click", () => {
@@ -832,6 +835,10 @@ export class EncompassingCards {
       [[0, 0], course.tail, sample.head].map(flatPoint)
     const between = ([a, b], [x, y]) => Math.hypot(x - a, y - b)
     const canvas = this.item("head-plot")
+    const localDepth = folded ? sample.folded_head[2] : 0
+    const v = ((folded ? 174 : 120) - head[1] - 140 * localDepth) / 27
+    const u = (head[0] - (folded ? 304 : 406) - 14 * v) / 37
+    const inverse = [u, v, localDepth]
     const pixelGap = between(tail, head)
     const ink = canvas.getContext("2d")
     if (ink) {
@@ -844,15 +851,19 @@ export class EncompassingCards {
       }
     }
     const clipped = [origin, tail, head].some(([x, y]) => x < 0 || y < 0 || x >= canvas.width || y >= canvas.height)
+    const viewport = canvas.ownerDocument.defaultView
+    const scale = canvas.clientWidth ? ` · display scale ${(canvas.clientWidth / canvas.width).toFixed(3)}` : ""
     const status = this.item("head-status")
     const account =
       `${["ZERO", "HALF", "ONE"][step]} · Tail held · P to Q ${extent(sample.separation)} EX-TENT, ` +
       `${pixelGap.toFixed(6)} canvas px · bisector ${sample.bisector.toFixed(6)}° · Across correction ${extent(sample.edge_correction)} EX-TENT.`
     if (status.textContent !== account) status.textContent = account
     this.item("head-details").textContent =
-      `P ${point(course.tail)} · Q ${point(sample.head)} · O to P ${between(origin, tail).toFixed(6)} canvas px. ` +
-      `${canvas.width} × ${canvas.height} canvas at intrinsic scale · ${clipped ? "point clipped" : "all points in view"}. ` +
-      (folded ? "The Fold inverse uses the registered depth. " : "The flat inverse recovers Across before Along. ") +
+      `P ${point(course.tail)} · Q ${point(sample.head)} · P − Q ${point(course.tail.map((n,i) => n - sample.head[i]))} EX-TENT. ` +
+      `O to P ${between(origin, tail).toFixed(6)} canvas px · viewport ${viewport.innerWidth} × ${viewport.innerHeight} CSS px · ` +
+      `${canvas.width} × ${canvas.height} intrinsic canvas px${scale} · ${clipped ? "point clipped" : "all points in view"}. ` +
+      (folded ? "The Fold inverse uses the registered depth" : "The flat inverse recovers Across before Along") +
+      ` · Q ${point(inverse)} in this image's local frame. ` +
       `Prepared face plane hit: ${course.finite_face.map(read => `${read.label} ${read.inside ? "admitted" : "outside finite face"}`).join(" · ")}. ` +
       "Physical Monitor calibration is held."
   }
