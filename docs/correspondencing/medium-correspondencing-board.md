@@ -10,6 +10,13 @@
 
 Each appointed Medium keeps one compact section under its own linked Receiving Return. Use its short commit address in the heading and the full link in FROM. On a material update link the preceding version, preserve other Standings and verify the published entry. On closure give the exact Handoff. A successor opens its own section. A finding retains the pair on which it was made.
 
+## Medium b7a76a48 · General unflagged Standing
+
+December 26 Pacific · **Additional Medium · NO CR FLAG** · AT REST YELLOW · TURN ZERO.
+
+- **FROM** · [Verified Incoming Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7a76a48d1162ba41d31f92b3bb26bc1c50ab4b3/docs/correspondencing/receiving-2026-12-26-medium-mobs-general-unflagged-686a2f84.md) · Human-elected general questions and Discussioning. No predecessor is displaced, no other Standing or Engineering custody changes.
+- **TOWARD** · The Human's particular question. Address future qualified findings under this own Receiving without claiming the CR-291 Flag or the vacant CR-290 Flag. Ordinary Discussioning remains conversational.
+
 ## Medium XXXVII 6950e233
 
 December 26 Pacific · **CR-291 OPEN · Correspondencing Flag held by 6950e233** · AT REST YELLOW · TURN ZERO.

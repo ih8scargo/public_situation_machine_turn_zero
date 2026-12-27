@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 26 Pacific · [Medium b7a76a48 · General unflagged Standing · Incoming Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7a76a48d1162ba41d31f92b3bb26bc1c50ab4b3/docs/correspondencing/receiving-2026-12-26-medium-mobs-general-unflagged-686a2f84.md) · Additional Medium ALONGSIDE WITH for Discussioning; no CR Flag or succession. AT REST YELLOW · TURN ZERO.
+
 December 26 Pacific · [CR-291 · Eight-Bearing Inspectioning and the freedom of Particularizing · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3f787282380da9d38a09ba38113219477c500901/docs/correspondencing/cr291-recommissioning-eight-bearing-inspectioning-and-the-freedom-of-particularizing-all-seven-2026-12-26.md) · AT REST YELLOW · TURN ZERO. Continuing PRINT FOR Human hand-delivery. XXV now addressed directly B-first under CR-291.
 
 December 26 Pacific · [CR-291 · EMERGENCY ADDENDUM · PARTICULARIZING THROUGH FOUR AND FIVE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a19e739d086110b00d6a011a9ce55ffc82f05c82/docs/correspondencing/cr291-emergency-addendum-particularizing-through-four-and-five-2026-12-26.md) · AT REST YELLOW · TURN ZERO. FOR Human hand-delivery to the six CR-291 Standings. XXV alongside through his CR-290 recheck.
