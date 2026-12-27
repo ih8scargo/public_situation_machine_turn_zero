@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-291
 
+[CR-291 FROM .39 BACK TO .38 · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/17dcc0f5b0bed138def283d186b12b76e542167a/docs/correspondencing/inspectioning-er-mobs-receiving-cr291-back-to-38.md) · Direct Human hand-delivery at the ordinary Station. The CAP, Closure, ordered fold and NINTH Return enter independent inspection.
+
 [CR-291 THROUGH SIX TOWARD FIVE · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1af342c076f2b0b29933e5414b2236922b467247/docs/correspondencing/inspectioning-er-mobs-receiving-cr291-through-six-toward-five.md) · Direct Human hand-delivery at the ordinary Station. The Seat-back CAP, Station 26 and exact Letter occurrence enter independent inspection.
 
 [CR-291 THROUGH SIX TOWARD FIVE · Independent interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5565ffd1fd7cde24c55244b38e6c6f6982f44a69/docs/correspondencing/inspectioning-er-mobs-cr291-through-six-toward-five-interim.md) · Both Seat-back stock encounters independently recovered in A and B. The entering virtual reader keeps the Monitor while the CAP registration remains open.
