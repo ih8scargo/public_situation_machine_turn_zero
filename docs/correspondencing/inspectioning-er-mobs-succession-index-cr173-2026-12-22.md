@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+[CR-292 fixed SIX and SEVENTH pivot · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/628c6b72c7041b7267b2a526d91608dd6af05a41/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-six-seventh-pivot-2026-12-27.md) · Direct Human hand-delivery. Original EIGHT and .01 remain held as source references. [Early measured findings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4be9de28b152b691af20f3fe585194cdbe450d93/docs/correspondencing/inspectioning-er-mobs-cr292-six-seventh-pivot-interim.md) · Scissors shorten within the scalar series. The tested radial preview has finite stock overlap and its .005 candidate misses the moving rim.
+
 [CR-292 ONE E-MERGING-MENTING Line · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/653f85ea345bcf67f1b2b826442ac3aa4481a6c3/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-one-emerging-line.md) · Direct Human hand-delivery at the ordinary Station. Four-I framing, TEN accommodation, native precision and the latest sealed ordinary replay enter Independent inspection.
 
 [CR-292 · Independent interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ae30c1bff6a4d30058dcab47df3c40ecb1ef99ac/docs/correspondencing/inspectioning-er-mobs-cr292-one-emerging-line-interim.md) · Four distinct I addresses fail the common-plane control. The measured opposing SIX controls leave a 1.6 EX-TENT deficit to TEN. Source comparisons and exact sealed ordinary replay continue.
