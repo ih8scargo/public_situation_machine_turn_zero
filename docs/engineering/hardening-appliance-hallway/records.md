@@ -1678,3 +1678,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## CR-292 · SIX fixed and SEVENTH toward EIGHT
 
 [Bill XXVI · A-first Worked Return](bill-xxii-janusite-atlas/cr292-six-seventh-eight-return-xxvi.md) · [Signed Plating](../../architecture/inspectioning/machine-atlas/cr290/six-seventh-eight.html) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-six-seventh-eight/return.json). The radial trial keeps the THREE fixed SIX references and both Station 28s. Stock cuts at the shared 24 and at EIGHT during the first six sampled degrees. The posed 28 separates by 1.30 EX-TENT at 90°. The .005 has its signed vector and misses the finite rim. Directed support, phase, same-occurrence receiving and eligible LOCK stay HELD.
+
+## CR-292 · Seven documentary Standing localities
+
+[Bill XXVI · Station 25 Receiving](bill-xxii-janusite-atlas/cr292-stationing-receiving-xxvi.md) carries the Human’s Standing FROM HERE TOWARD 24, appointed 25–31 Offices, independent native source phases and the single Return TOWARD 32.
