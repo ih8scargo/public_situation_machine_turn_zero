@@ -1788,3 +1788,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-291 Through SIX toward FIVE · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr291-through-six-receiving.md).
 
 - **CR-291 Through SIX toward FIVE · EARLINE FROM HERE, FROM HERE · Tail B.** [Interim reciprocal checkpoint](earline-tail-cr291-through-six-interim.md).
+
+- **CR-291 Through SIX toward FIVE · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal Worked Return](earline-tail-cr291-through-six-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr291-through-six/return.json).
