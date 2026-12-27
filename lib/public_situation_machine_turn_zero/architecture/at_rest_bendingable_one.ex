@@ -102,6 +102,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBendingableOne do
       vertices: Enum.map(@stations, &vertices[&1]),
       edges: edges,
       cells: cells,
+      numbered_wall: numbered_wall(cells, edges, vertices),
       diagonals: %{
         a: %{
           office: "XT TOWARD YT · BENDINGABLE",
@@ -478,6 +479,44 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBendingableOne do
     end)
   end
 
+  defp numbered_wall(cells, edges, vertices) do
+    by_station = Map.new(cells, &{{&1.column, &1.row}, &1})
+    course = Enum.map([{0, 2}, {1, 2}, {1, 3}], &Map.fetch!(by_station, &1))
+    [five, six, two] = course
+    crossing = Map.fetch!(vertices, {1, 3})
+
+    owners =
+      Enum.group_by(
+        for(cell <- cells, edge <- cell.edges, do: {edge, cell.id}),
+        &elem(&1, 0),
+        &elem(&1, 1)
+      )
+
+    %{
+      scope: :prepared_numbering,
+      labels:
+        Map.new(
+          cells,
+          &{&1.id,
+           %{upper_left: 4 * (3 - &1.row) + &1.column + 1, lower_left: 4 * &1.row + &1.column + 1}}
+        ),
+      course: Enum.map(course, & &1.id),
+      signed_course: Enum.map(course, & &1.center),
+      return: Enum.map(Enum.reverse(course), & &1.id),
+      flat_return: Enum.map(Enum.reverse(course), & &1.original_center),
+      direct_crossing: %{vertex: crossing.id, local: crossing.local, point: crossing.point},
+      crease_center: %{cell: six.id, local: six.local_center, point: six.center},
+      reflection: %{from: five.id, toward: two.id, crossing: crossing.id},
+      edge_owners: Map.new(edges, &{&1.id, Map.fetch!(owners, &1.id)}),
+      first_missing: :authored_wall_numbering,
+      passage: %{
+        standing: :held,
+        first_missing: :same_terminal_tail_and_signed_receiving_yt,
+        installed_support: nil
+      }
+    }
+  end
+
   defp cell(vertices, signed, column, row) do
     ll = {column, row}
     lr = {column + 1, row}
@@ -517,6 +556,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBendingableOne do
       vertices: Enum.map(order, &vertex_id/1),
       edges: [edge_id(ll, lr), edge_id(lr, ur), edge_id(ur, ul), edge_id(ul, ll)],
       center: center,
+      local_center: scale(add(vertices[lr].folded_local, vertices[ul].folded_local), 0.5),
       original_center: signed.([column + 0.5, row + 0.5, 0]),
       ordered_boundary: Enum.map(order, &vertices[&1].point),
       exact_return: Enum.map(order, &vertices[&1].before),

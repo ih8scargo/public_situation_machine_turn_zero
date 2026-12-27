@@ -252,6 +252,7 @@ export class DirectedHarbor {
       listen(this.part("five-"+action), "click", () => this.incomingFive(action))
     for (const action of ["read", "hold", "try", "back", "save", "reopen", "fold"])
       listen(this.part("handle-"+action), "click", () => this.handleTrial(action))
+    listen(this.part("wall-origin"), "change", () => this.drawHinge(this.handleTrialState?.hinge))
     listen(this.part("reference-read"), "click", () => this.referenceDatum("preview"))
     for (const phase of ["hold", "regard", "return"])
       listen(this.part("reference-"+phase), "click", () => this.referenceDatum(phase))
@@ -434,8 +435,24 @@ export class DirectedHarbor {
 
   drawHinge(hinge) {
     const canvas = this.part("hinge-view")
+    const status = this.part("wall-reading")
     canvas.hidden = !hinge
-    if (!hinge) return
+    this.part("wall-numbering").hidden = !hinge
+    if (!hinge) {
+      status.textContent = ""
+      return
+    }
+    const {numbered_wall: wall} = hinge
+    const orientation = this.part("wall-origin").value
+    const number = cell => wall.labels[cell][orientation]
+    const [five, six, two] = wall.course
+    const account =
+      `Prepared ${wall.course.map(number).join(" → ")} · ${wall.course.join(" → ")}. ` +
+      `Crease CENTER ${number(six)} at ${point(wall.crease_center.local)} · direct reflection of ${number(five)} to ` +
+      `${number(two)} crosses ${wall.direct_crossing.vertex} at ${point(wall.direct_crossing.local)}. ` +
+      `Return ${wall.return.map(number).join(" → ")} recovers the same cells. ` +
+      "The authored Wall numbering, same terminal, preceding Tail, signed receiving YT and installed support are still needed for passage."
+    if (status.textContent !== account) status.textContent = account
     const ink = canvas.getContext("2d")
     if (!ink) return
     const project = ([u, v, w]) => [canvas.width / 2 + 32 * (u - v), 172 - 13 * (u + v) - 35 * w]
@@ -464,6 +481,20 @@ export class DirectedHarbor {
     ink.strokeStyle = "#f9bc79"
     ink.lineWidth = 3
     ink.stroke()
+    ink.textAlign = "center"
+    ink.textBaseline = "middle"
+    ink.fillStyle = "#f4f4ed"
+    for (const cell of hinge.cells) {
+      const [x, y] = project(cell.local_center)
+      ink.fillText(number(cell.id), x, y)
+    }
+    const [x, y] = project(wall.direct_crossing.local)
+    ink.fillStyle = "#ffd18e"
+    ink.fillRect(x - 3, y - 3, 6, 6)
+    const [cx, cy] = project(wall.crease_center.local)
+    ink.strokeStyle = "#98e5d3"
+    ink.lineWidth = 1
+    ink.strokeRect(cx - 7, cy - 7, 14, 14)
   }
 
   clearHandleTrial() {
@@ -758,7 +789,7 @@ export class DirectedHarbor {
           held_door_cross: "Elect your current Door ONE Cross to compare this offering with it.",
           same_seat_occasion: "Recover the receiving FIVE and held Door ONE at the same authenticated Seat occasion.",
           authorized_material_point_and_datum: "Recover the authorized original material point and datum in this signed section.",
-          signed_door_receiving_transform: "The original mark and datum are authorized. Their signed receiving transform into this held Door ONE Cross is still needed."
+          signed_door_receiving_transform: "Your prepared Cross is held. I cannot yet verify the authored point for this Door. Its signed receiving transform is still needed."
         }
         drawFiveProfile(part("five-profile"), comparison)
         part("five-section").textContent = [

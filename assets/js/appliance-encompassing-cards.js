@@ -1,4 +1,4 @@
-import {showAcquiredRoad, showFileMark, showFileSurfacing, showLine, showRoadPosition, showSourceSection, showWinding} from "./continuity-production.js"
+import {foldedSquareCanvasPoint, showAcquiredRoad, showFileMark, showFileSurfacing, showLine, showRoadPosition, showSourceSection, showWinding} from "./continuity-production.js"
 import {showConjoint, showStation} from "./conjoint-regard.js"
 import {regard} from "./reciprocal-bearings.js"
 
@@ -38,6 +38,9 @@ export class EncompassingCards {
     this.comparisons = new Map()
     this.item = name => root.querySelector(`#ninth-course-${name}`)
     const on = (name, event, callback) => this.item(name).addEventListener(event, callback, {signal})
+    for (const name of ["head-step", "head-view"]) {
+      on(name, "change", () => this.showHeadTail(this.reading?.held_door?.head_tail))
+    }
     this.item("card").replaceChildren(...this.cards.map(card =>
       new Option(`${ordinals[card.ordinal]} · ${card.title}`, card.ordinal)))
     for (const line of ["actual","pretend"]) on(line, "click", () => {
@@ -792,8 +795,9 @@ export class EncompassingCards {
     const correction = !lines ? "" : across === 0 ?
       " The compared edge has zero Across correction." :
       ` Move ${Math.abs(across).toFixed(3)} EX-TENT toward ${across < 0 ? "negative" : "positive"} Across at this edge.`
+    this.showHeadTail(held?.head_tail)
     this.item("held-door-status").textContent = current ?
-      "Your gold Cross is still held on its original Door ONE Line." + correction :
+      held.first_missing + correction :
       held?.first_missing ?? ""
     const rows = current ? [
       `${held.source} · ${held.door} · ${held.pocket} · Seat occasion ${held.occasion}.`,
@@ -814,6 +818,43 @@ export class EncompassingCards {
       row.textContent = value
       return row
     }))
+  }
+
+  showHeadTail(course) {
+    this.item("head-tail").hidden = !course
+    if (!course) return
+    const step = Number(this.item("head-step").value)
+    const sample = course.samples[step]
+    const folded = this.item("head-view").value === "folded"
+    const flatPoint = ([u, v]) => [406 + 37 * u + 14 * v, 120 - 27 * v]
+    const [origin, tail, head] = folded ?
+      [[2, 2, 0], course.folded_tail, sample.folded_head].map(foldedSquareCanvasPoint) :
+      [[0, 0], course.tail, sample.head].map(flatPoint)
+    const between = ([a, b], [x, y]) => Math.hypot(x - a, y - b)
+    const canvas = this.item("head-plot")
+    const pixelGap = between(tail, head)
+    const ink = canvas.getContext("2d")
+    if (ink) {
+      ink.fillStyle = "#152930"
+      ink.fillRect(0, 0, canvas.width, canvas.height)
+      for (const [[x, y], color, label, dy] of [[tail,"#ffce83","Held Tail",-10], [head,"#98e5d3","Prepared Head",18]]) {
+        ink.fillStyle = color
+        ink.fillRect(x - 1, y - 1, 2, 2)
+        ink.fillText(label, x - 58, y + dy)
+      }
+    }
+    const clipped = [origin, tail, head].some(([x, y]) => x < 0 || y < 0 || x >= canvas.width || y >= canvas.height)
+    const status = this.item("head-status")
+    const account =
+      `${["ZERO", "HALF", "ONE"][step]} · Tail held · P to Q ${extent(sample.separation)} EX-TENT, ` +
+      `${pixelGap.toFixed(6)} canvas px · bisector ${sample.bisector.toFixed(6)}° · Across correction ${extent(sample.edge_correction)} EX-TENT.`
+    if (status.textContent !== account) status.textContent = account
+    this.item("head-details").textContent =
+      `P ${point(course.tail)} · Q ${point(sample.head)} · O to P ${between(origin, tail).toFixed(6)} canvas px. ` +
+      `${canvas.width} × ${canvas.height} canvas at intrinsic scale · ${clipped ? "point clipped" : "all points in view"}. ` +
+      (folded ? "The Fold inverse uses the registered depth. " : "The flat inverse recovers Across before Along. ") +
+      `Prepared face plane hit: ${course.finite_face.map(read => `${read.label} ${read.inside ? "admitted" : "outside finite face"}`).join(" · ")}. ` +
+      "Physical Monitor calibration is held."
   }
 
   showReferences(chart) {

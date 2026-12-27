@@ -30,6 +30,7 @@ try {
     const read = () => $("hook").evaluate(el => {
       const app = window.liveSocket.owner(el).getHook(el).appliance
       return {phase:app.native.phase, turn:app.context.standing.turn, receipt:app.native.receipt,
+        successor:app.native.successor, successorReceipt:app.native.successor_receipt,
         nativeReceiptPresent:app.native.receipt != null, cob:app.things.get("bodily-cob").origin,
         prepared:app.native.preparation, gallery:app.native.gallery, approach:app.native.approach, token:app.native.token, selected:app.selected,
         receiver:app.context.receiver_revision}
@@ -132,6 +133,39 @@ try {
       await $("native-status").scrollIntoViewIfNeeded()
       await page.screenshot({path:process.env.FIRST_TURN_CAPTURES+"/canonical-short-swirl-mobile.png"})
     }
+
+    let secondPocketing
+    if (process.env.PSM_CR290_WALL === "1") {
+      assert.equal(confirmed.successor.door,"ROOMING/01")
+      assert.match(confirmed.successor.source,/\/02$/)
+      const first = confirmed.receipt
+      const wrong = await request({action:"successor", door:"ROOMING/02", source:confirmed.successor.source,
+        address:[0,0], placement:"from-within"})
+      assert.ok(wrong.refusal)
+      await use("successor")
+      await $("native-status").getByText(/Pocketing 2.*first Pocketing retained/).waitFor()
+      await use("lock")
+      await $("native-status").getByText(/Pocketing 2.*Cross locked/).waitFor()
+      await use("confirm")
+      await $("native-status").getByText(/Pocketing 2 confirmed FROM WITHIN/).waitFor()
+      const received = await read()
+      assert.deepEqual(received.receipt,first)
+      assert.equal(received.successorReceipt.door,"ROOMING/01")
+      assert.equal(received.successorReceipt.source,confirmed.successor.source)
+      assert.deepEqual(received.successorReceipt.predecessor,confirmed.successor.predecessor)
+      assert.equal(received.successorReceipt.materialReceipt,null)
+      assert.equal(received.turn,confirmed.turn)
+      await page.reload()
+      await page.waitForFunction(() => {
+        const node = document.querySelector("#at-rest-hook")
+        return Boolean(node && window.liveSocket?.owner(node)?.getHook(node)?.appliance?.native?.successor_receipt)
+      })
+      const reopened = await read()
+      assert.deepEqual(reopened.receipt,first)
+      assert.deepEqual(reopened.successorReceipt,received.successorReceipt)
+      assert.equal(reopened.turn,received.turn)
+      secondPocketing = {first:first.pocket, signed:received.successorReceipt.source, reopened:true}
+    }
     await swirl(1.75*Math.PI,false,layout==="touch"?270:30)
     await phase("within")
     const full=packets.at(-1)
@@ -196,10 +230,13 @@ try {
       assert.deepEqual(await read(), galleryStanding)
       assert.deepEqual(galleryStanding.approach, within.approach)
       if (ordinal !== 1) {
-        const preparedReceiver = await request({
-          action:"door", door, receiver:compared.pockets[0].pretend.address
-        })
-        assert.match(preparedReceiver.refusal, /no directed receiver/)
+        compared.receiverChecks = []
+        for (const pocket of compared.pockets) {
+          const receiver = pocket.pretend.address
+          const trial = await request({action:"door", door, receiver})
+          assert.match(trial.refusal, /no directed receiver/)
+          compared.receiverChecks.push({receiver, refusal:trial.refusal})
+        }
         const foreign = await request({action:"door", door, receiver:"rooming:pretend/01/pocketing/01"})
         assert.match(foreign.refusal, /no directed receiver/)
         assert.deepEqual(await read(), galleryStanding)
@@ -261,7 +298,7 @@ try {
       innerRadiusRefused:innerRefusal!=null, staleRefused:true, wrongDoorRefused:true, outsideAddressRefused:true, missingLockRefused:true,
       usedLockRefused:true, materialSweepWithoutLockRefused:true, sameCOB:true,
       roundaboutReturned:true, surveyedDoorCount:seated.gallery.doors, farDoorRegardReturned:true,
-      galleryComparisons:comparisons,
+      galleryComparisons:comparisons, secondPocketing,
       reopenedSameTrace:true, terminalBearing:confirmed.approach.terminal, electedDoor:confirmed.approach.door, turn:confirmed.turn, locativeConfirmation:true, materialReceipt:null})
     console.log("Connected canonical Approach: " + layout)
     await page.close()

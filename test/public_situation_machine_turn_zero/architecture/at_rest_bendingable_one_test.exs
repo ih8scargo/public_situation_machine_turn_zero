@@ -22,6 +22,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBendingableOneTest d
       assert fold.exact_return == fold.before
       assert fold.mounted_hinge == nil
 
+      wall = fold.numbered_wall
+      assert Enum.map(wall.course, &wall.labels[&1].upper_left) == [5, 6, 2]
+      assert Enum.map(wall.course, &wall.labels[&1].lower_left) == [9, 10, 14]
+      assert wall.crease_center.local == [1.5, 2.5, 0.0]
+      assert wall.direct_crossing.local == [1, 3, 0]
+      assert wall.reflection.crossing == "vertex/1/3"
+      assert wall.return == Enum.reverse(wall.course)
+      assert Enum.frequencies_by(Map.values(wall.edge_owners), &length/1) == %{1 => 16, 2 => 24}
+      assert wall.passage.standing == :held
+      assert wall.passage.installed_support == nil
+
       for cell <- Enum.filter(fold.cells, &(&1.side == :split)) do
         assert [%{side: :fixed}, %{side: :moving}] = cell.faces
         assert Enum.all?(cell.faces, & &1.finite)

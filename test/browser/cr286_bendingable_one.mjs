@@ -204,6 +204,12 @@ async function checkPair(pair) {
     assert.equal(hinge.diagonals.b.control.standing, "shared_crease")
     assert.ok(hinge.inverse_residual < 1e-9)
     assert.deepEqual(hinge.exact_return, hinge.before)
+    const wall = hinge.numbered_wall
+    assert.deepEqual(wall.course.map(cell => wall.labels[cell].upper_left),[5,6,2])
+    assert.deepEqual(wall.crease_center,rigid.trial.hinge.numbered_wall.crease_center)
+    assert.deepEqual(wall.direct_crossing,rigid.trial.hinge.numbered_wall.direct_crossing)
+    assert.deepEqual(wall.return,[...wall.course].reverse())
+    assert.equal(wall.passage.standing,"held")
     assert.equal(folded.trial.references.valve_order.disposition, "refused_valve_before_rigid_cloth")
     assert.ok((await trialEvent("fold", {trial_stamp, angle:91})).refusal)
     assert.ok((await trialEvent("fold", {trial_stamp:"foreign-stamp", angle:30})).refusal)
@@ -261,6 +267,9 @@ async function checkPair(pair) {
   await pupil.press(pupil.page.locator("[data-en-ex-handle-fold]:enabled"))
   await pupil.part("ex-hinge-view").waitFor({state:"visible"})
   assert.match(await handle("values").textContent(), /16 Squares · 25 vertices · 40 unit edges/)
+  await pupil.part("ex-wall-reading").getByText(/5 → 6 → 2.*Crease CENTER 6.*vertex\/1\/3/).waitFor()
+  await pupil.part("ex-wall-origin").selectOption("lower_left")
+  await pupil.part("ex-wall-reading").getByText(/9 → 10 → 14.*Crease CENTER 10.*Return 14 → 10 → 9/).waitFor()
   await pupil.press(handle("back"))
   await pupil.part("ex-hinge-view").waitFor({state:"hidden"})
 
