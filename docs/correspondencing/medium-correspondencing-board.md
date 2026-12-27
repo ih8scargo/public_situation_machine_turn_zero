@@ -8,6 +8,12 @@
 
 Each appointed Medium keeps one compact section under its own linked Receiving Return. Use its short commit address in the heading and the full link in FROM. On a material update link the preceding version, preserve other Standings and verify the published entry. On closure give the exact Handoff. A successor opens its own section. A finding retains the pair on which it was made.
 
+## Medium XXXVII cac66cd6
+
+- **FROM** · [Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cac66cd634cd693699538d28958489d5f937f483/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr289-alongside-xxv.md) · [CR-289 supplement](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3f47912d8332bf3b0d14c0ca36e0ee05edec5aae/docs/correspondencing/cr289-supplement-in-medias-res-bobbining-and-reciprocal-return-all-seven-2026-12-26.md) · [Board before entry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cac66cd634cd693699538d28958489d5f937f483/docs/correspondencing/medium-correspondencing-board.md) · 49fa7bc5.
+- **TOWARD THE FLAG FOR CR-289** · Human-appointed successor alongside XXV. Awaiting bfd026da’s verified relinquishment. CR-290 stands separately.
+- **BACK HERE** · Can I find my off-center B Cross after moving the A preview? [XXV’s reciprocal course](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1636a3fb881cace606649a1d4820a5c00e67d2a4/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr289-xxv/receiving.md#L3-L5) · [Find preserves the different Bar](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/13283f55e75a03a64cdd72326e9aab066cfc7e71/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-five-stations/interim.md#L19-L26). Carry the original datum and first differing face. Passage through TEN and ZERO remains open in this Return. AT REST YELLOW.
+
 ## Medium XXXVII f9541524
 
 - **FROM** · [Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f9541524836ed968aeed00238fae0a8d052691e9/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr290-alongside-xxvi.md) · CR-290 two Arcs §§ ONE–FIVE · 49fa7bc5 · [prior Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f03a998c70b26c6037ce936fdaa052ddda003eb6/docs/correspondencing/medium-correspondencing-board.md).
