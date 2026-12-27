@@ -937,7 +937,9 @@ async function checkHailing(pair) {
           assert.equal(entry.door_received.seat_matches,true)
           assert.equal(entry.door_received.first_missing,"authorized_same_occurrence_door_receiving_mate")
           assert.equal(entry.door_received.fifth_point,null)
-          assert.deepEqual(entry.door_received.placement,join.placement)
+          // Card readback passes through a DOM JSON attribute. Its serializer
+          // represents signed zero as 0 without changing the ordered frame.
+          assert.deepEqual(entry.door_received.placement,JSON.parse(JSON.stringify(join.placement)))
           if (process.env.PSM_CR292_LINE === "1") {
             const original = entry.door_received.original
             assert.equal(original.term, reply.ordinary_five.purchase_section.engaging_menting.source.term)
