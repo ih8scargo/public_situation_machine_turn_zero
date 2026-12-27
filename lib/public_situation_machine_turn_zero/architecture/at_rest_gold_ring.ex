@@ -22,6 +22,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGoldRing do
   @monitor [[-120, -120, 0], [120, -120, 0], [120, 120, 0], [-120, 120, 0]]
   @eye [0, 0, 600]
   @epsilon 1.0e-8
+  @return_tolerance 1.0e-9
   @gauge_source "docs/architecture/constitutional-invariants/ninth-geometry-witness.json"
   @gauge_file Path.expand("../../../" <> @gauge_source, __DIR__)
   @external_resource @gauge_file
@@ -105,6 +106,85 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGoldRing do
       material_receipt: nil
     }
   end
+
+  @doc "Read the current owner-local Door purchase through an elected Motor Card."
+  def card_purchase(
+        %{
+          bar_cross: %{door: "ROOMING/01", locality: locality} = cross,
+          bar: bar,
+          first_touch: touch
+        },
+        chart
+      )
+      when chart in ["A", "B"] do
+    sign = &CardRelationings.point(&1, chart)
+    from_held_face = &CardRelationings.native_point(&1, cross.chart)
+    sign_point = &sign.(from_held_face.(&1))
+    point = sign.(cross.native_point)
+    center = sign_point.(cross.center)
+    offset = sub(point, center)
+    origin = sign_point.(locality.face.origin)
+    corners = Enum.map(locality.face.corners, sign_point)
+    %{u: u, v: v, normal: normal} = ProjectioningManifold.finite_basis(corners)
+    inverse = sub(point, offset)
+    native_inverse = CardRelationings.native_point(point, chart)
+
+    %{
+      state: :held,
+      source: "AtRestNativeIII.read/4 · current authentic Door ONE Cross",
+      door: cross.door,
+      pocket: cross.pocket,
+      occasion: cross.occasion,
+      datum: cross.datum,
+      address: cross.address,
+      halves: Enum.map(touch["halves"] || [], &Map.take(&1, ~w(id extent actualEndpoint))),
+      original_chart: cross.held.chart,
+      chart: chart,
+      units: locality.face.units,
+      point: point,
+      reference: center,
+      offset: offset,
+      inverse: inverse,
+      residual: max(norm(sub(inverse, center)), norm(sub(native_inverse, cross.native_point))),
+      tolerance: @return_tolerance,
+      line: Enum.map(locality.five.line, sign_point),
+      face: %{source: locality.face.source, origin: origin, basis: [u, v, normal], four: corners},
+      trial: card_trial(bar, cross, chart, point),
+      line_comparison: locality.line_comparison,
+      first_missing:
+        "The authorized authored occurrence and its signed receiving proof into this Door ONE Cross and Seat."
+    }
+  end
+
+  def card_purchase(%{bar_available: true}, _chart),
+    do: %{state: :open, first_missing: "Elect the current Door ONE Cross at your held Pocketing."}
+
+  def card_purchase(_, _chart),
+    do: %{
+      state: :unavailable,
+      first_missing: "Recover your own current Door ONE and FIRST TOUCH."
+    }
+
+  defp card_trial(%{door: door, pocket: pocket, occasion: occasion} = bar, cross, chart, held)
+       when door == cross.door and pocket == cross.pocket and occasion == cross.occasion do
+    point = CardRelationings.point(bar.native_point, chart)
+    returned = CardRelationings.native_point(point, chart)
+    difference = norm(sub(returned, cross.native_point))
+
+    %{
+      point: point,
+      address: bar.address,
+      datum: bar.datum.reference,
+      phase: bar.phase,
+      offset_from_held: sub(point, held),
+      toward_held: sub(held, point),
+      native_return: returned,
+      wrong_mate_residual: difference,
+      same_position: difference <= @return_tolerance
+    }
+  end
+
+  defp card_trial(_, _, _, _), do: nil
 
   defp held_image(ordinates, chart, point, corners, bar) do
     sense = get_in(bar || %{}, [:wobbling, :square, :sense]) || 0

@@ -10,11 +10,13 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestCenteredCourse,
     AtRestConjoint,
     AtRestConjointDiorama,
+    AtRestFiveAttachment,
     AtRestFivePocketing,
     AtRestFiniteRegistration,
     AtRestFurnishing,
     AtRestFramingRead,
     AtRestGlass,
+    AtRestGoldRing,
     SameMaterialCourse,
     SameMaterialGeometry,
     SameMaterialSource,
@@ -775,6 +777,17 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             receiver
           )
         )
+
+      reading =
+        if identity == :recognized and reading.ordinal in [2, 5] do
+          Map.put(
+            reading,
+            :held_door,
+            AtRestGoldRing.card_purchase(socket.assigns.context.native_iii, reading.chart)
+          )
+        else
+          reading
+        end
 
       reading =
         if params["bearings"],
@@ -2181,6 +2194,16 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         case {action, reply} do
           {"return-five", %{ordinary_five: five}} ->
             %{returned: five.retained_four, receipt: five.receipt, chart: five.chart}
+
+          {_, %{ordinary_five: five}} ->
+            %{
+              ordinary_five:
+                Map.put(
+                  five,
+                  :door_join,
+                  AtRestFiveAttachment.door_read(five, context.native_iii)
+                )
+            }
 
           _ ->
             reply

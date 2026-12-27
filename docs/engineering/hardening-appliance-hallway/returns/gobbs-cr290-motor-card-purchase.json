@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "58c5aeb4c334f86612a0ac0366b4c97b8cdb52dc",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr290-motor-card-purchase.json"
+  },
+  "candidate": "7f76d47d9dbe244e653fce5116ae72c3b78cbddc",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The current Cross and FIVE Cards recover the retained Door ONE purchase, signed inverse and distinct Bar. The authorized material point and datum reach the receiving FIVE across both charts. The same-occurrence Door receiving transform and mounted support remain unresolved."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The Card read and view return preserve the exact held Cross and signed datum. The separate trial mate refuses. The two authenticated ordinary lesson routes and current grant controls carry beside the new Door boundary."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "67 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The entering exact full native suite reported 914 tests, one inherited signed SOUNDING failure for assets/js/app.js and one skip. The first Card increment has its own exact focused and connected checks.",
+      "evidence": {
+        "commit": "1cca8f216191ab22b45b1a2a4adc84f89b19e419",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-motor-card-purchase/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact authenticated Chromium passed the own-Seat Motor Cross and FIVE Cards, numerical wrong mate and angle contrary in both chart orders, and both directed Harbor lessons. Both Students recovered the authorized original mark and datum beside a separately elected Cross at the same confirmed Seat. Confirmationing refused and no signed Door receiving transform was present. Retained FOUR, grant checks and withdrawal, and the separate elected result kept their respective boundaries. Acquisition was seeded only for the suppliers.",
+      "evidence": {
+        "commit": "1cca8f216191ab22b45b1a2a4adc84f89b19e419",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-motor-card-purchase/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr290-motor-card-purchase",
+      "served": "7f76d47d9dbe244e653fce5116ae72c3b78cbddc",
+      "check": "test/browser/cr288_cob_recognition.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}

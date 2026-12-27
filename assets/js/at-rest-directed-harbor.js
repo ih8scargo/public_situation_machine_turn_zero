@@ -744,6 +744,13 @@ export class DirectedHarbor {
         })
         const contacts = comparison.finite_pair?.contacts ?? []
         const point = vector => vector.map(n => n.toFixed(6)).join(", ")
+        const join = five.door_join
+        const missingDoor = {
+          held_door_cross: "Elect your current Door ONE Cross to compare this offering with it.",
+          same_seat_occasion: "Recover the receiving FIVE and held Door ONE at the same authenticated Seat occasion.",
+          authorized_material_point_and_datum: "Recover the authorized original material point and datum in this signed section.",
+          signed_door_receiving_transform: "The original mark and datum are authorized. Their signed receiving transform into this held Door ONE Cross is still needed."
+        }
         drawFiveProfile(part("five-profile"), comparison)
         part("five-section").textContent = [
           comparison.source + " · chart " + comparison.chart + " · ordered native Card profile",
@@ -752,6 +759,7 @@ export class DirectedHarbor {
           "Separation " + comparison.separation.toFixed(6) + " EX-TENT",
           ...contacts.map(contact => contact.face + " · " + point(contact.forward.point)),
           "Separate structural comparison · gap " + structural.magnitude.toFixed(12) + " EX-TENT",
+          ...(join ? [missingDoor[join.first_missing]] : []),
           ...materialCourse,
           ...(registration ? [
             "Known registered CENTER and own Seat occasion " + registration.scope.seat_occasion +
