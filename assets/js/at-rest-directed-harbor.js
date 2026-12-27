@@ -772,7 +772,7 @@ export class DirectedHarbor {
             "Common W/M mount and SEVENTH S-E-A-M held"
           ] : []),
           ...(engaging.authored_placement ? [engaging.material_point && engaging.material_datum ?
-            `Original authored mark ${engaging.authored_placement.authored_occurrence.address} · signed point (${engaging.material_point.map(value => value.toFixed(6)).join(", ")}) · datum ${engaging.material_datum.reference.slice(0, 12)} · prior ordered FOUR retained` :
+            `Original authored mark ${engaging.authored_placement.authored_occurrence.address} · signed point (${engaging.material_point.join(", ")}) · datum ${engaging.material_datum.reference} · TERM ${engaging.source.term} · section ${engaging.reference} · prior ordered FOUR retained` :
             "Original authored material point AND signed placement datum held · prior ordered FOUR retained"
           ] : []),
           ...(engaging.bunting_reference ? [

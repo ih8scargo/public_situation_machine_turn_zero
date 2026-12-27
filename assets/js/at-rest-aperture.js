@@ -4737,12 +4737,16 @@ class Aperture {
     const point = values => values.map(value => value.toFixed(9)).join(", ")
     const prepared = row?.charts[chart]
     const original = course.from.charts[chart].original
+    const landmarks = closure.landmarks
+    const body = landmarks.charts[chart]
     this.element("rooming-closure-return").disabled = !stage
     this.element("rooming-closure-cancel").disabled = !stage
     canvas.hidden = !row
     drawClosureScreen(canvas, closure.screen, row)
     output.textContent = [
       `View ${chart} · ${closure.door} · Pocketing ${pocket.ordinal} · target ${point(pocket.optics[chart].target)}.`,
+      `Groundward G ${point(body.ground)} · Seat S ${point(body.seat)} · Sacral P ${point(body.sacral)} · Eye ${point(body.eye)}.`,
+      `S → P ${point(body.seat_to_sacral)} · Pan depth ${landmarks.pan_depth.toFixed(3)} · front to P ${landmarks.front_to_sacral.toFixed(3)} · P to rear ${landmarks.sacral_to_rear.toFixed(3)} · CAP upper elevation ${landmarks.cap_height.toFixed(2)} EX-TENTS.`,
       Number.isInteger(seatOccasion) ? `Your Seat occasion ${seatOccasion}.` : "",
       held?.door === "ROOMING/01"
         ? `Your recorded Door ONE point ${point(held.held.point)} in chart ${held.held.chart} · datum ${held.datum.source} · reference ${held.datum.reference} · original TURN ${held.datum.turn}.`

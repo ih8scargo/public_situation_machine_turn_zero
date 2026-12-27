@@ -58,6 +58,13 @@ export class AtRestEnFurnishing {
     }
     appliance.listen(this.element("purchasing"), "toggle", () => this.renderOverlays())
     appliance.listen(this.element("purchasing-closure"), "toggle", () => this.renderOverlays())
+    appliance.listen(this.element("emerging-line"), "toggle", () => this.renderOverlays())
+    for (const name of ["emerging-letter", "emerging-divisions"]) {
+      appliance.listen(this.element(name), "change", () => this.renderOverlays())
+    }
+    for (const name of ["emerging-a", "emerging-b"]) {
+      appliance.listen(this.element(name), "input", () => this.emergingPrecision())
+    }
     const netting = this.element("netting")
     const hold = this.element("netting-hold")
     const endPress = () => {
@@ -1479,12 +1486,60 @@ export class AtRestEnFurnishing {
     }
   }
 
+  emergingPrecision() {
+    const a = this.element("emerging-a").value
+    const b = this.element("emerging-b").value
+    const left = Number(a)
+    const right = Number(b)
+    const difference = Math.abs(left - right)
+    const distance = Math.SQRT2 * difference
+    const result = this.element("emerging-precision")
+    result.textContent = a.trim() && b.trim() && Number.isFinite(distance) ?
+      `Trial (${a}, ${b}) → (${b}, ${a}) · midpoint ${left / 2 + right / 2} · scalar difference ${difference} · swapped distance ${distance} · ${56 * difference} px at 224 px per FOUR. Calculation uses binary64.` :
+      "Enter two finite decimal coordinates within the comparison range."
+  }
+
+  renderEmergingLine(chart) {
+    const source = this.reading.emerging_line
+    const panel = this.element("emerging-line")
+    panel.hidden = !source
+    if (!source || !panel.open) return
+    const reading = source.charts[chart]
+    const divisions = this.element("emerging-divisions").value
+    const ordinal = Number(this.element("emerging-letter").value)
+    const row = reading.rows[divisions].find(letter => letter.ordinal === ordinal)
+    const address = `${row.letter}${row.ordinal}`
+    const coordinate = values => `(${values.join(", ")})`
+    const status = this.element("emerging-status")
+    const account = `${address} · View ${chart} · ${divisions} subdivisions · point ${coordinate(row.point)}.`
+    if (status.textContent !== account) status.textContent = account
+    const four = reading.four_i
+    const ring = reading.ring
+    const u = reading.u13
+    this.element("emerging-reading").textContent = [
+      `${source.count} Letter positions · ${source.sit} once at 10–18 · source ${source.source}.`,
+      `${address} · normalized interval ${row.interval.join(" → ")} · address ${row.address} · developed ${row.developed_address} EX-TENTS.`,
+      `Basis tangent, across, normal ${row.basis.map(coordinate).join(" / ")} · inverse ${coordinate(row.inverse)} · residual ${row.residual} EX-TENT.`,
+      `Ordered face ${row.face.id} · ${row.face.ordered_four.map(coordinate).join(" → ")} · ${row.face.refusal ?? `normal ${coordinate(row.face.normal)}`}.`,
+      `Leading Toe ${coordinate(row.toes.leading.point)} at ${row.toes.leading.material_address} · Trailing Toe ${coordinate(row.toes.trailing.point)} at ${row.toes.trailing.material_address}.`,
+      `Placed coil ${reading.stations} chords · developed ${source.developed} EX-TENTS · radius ${reading.radius} · pitch ${coordinate(reading.pitch)}.`,
+      `Four I occurrences 8 → 11 → 16 → 23 · common-plane departure ${four.departure} EX-TENT · ${four.coplanar ? "plane comparison" : "common FOUR refused"}.`,
+      `U13 at ${u.purchase} · civic ${coordinate(u.original_civic.point)} · historic ${coordinate(u.historical_trial.point)} · placed ${coordinate(u.point)} · prepared sample ${u.prepared_next.dense_sample}.`,
+      `Ring ${ring.forward.map(station => station.address[1]).join(" → ")} / ${ring.reciprocal.map(station => station.address[1]).join(" → ")} · ${ring.interval_degrees}° per interval · common 26.`,
+      ...reading.cob.map(row => `COB OUT ${row.extent} EX-TENT · signed offset ${coordinate(row.delta)} · UP ${row.up} · TABLE top difference ${row.table_face.height} · ${row.table_face.finite ? "inside finite TABLE annulus" : "outside finite TABLE annulus"} · Return ${coordinate(row.returned)}.`),
+      `TEN trial 4 → 6 / 6 → 4 · shared extent ${source.shared_course.overlap_extent} · signed accommodation held. TENTH Letter center ${source.tenth.letter_ten_center} · normalized-to-EX-TENTS transform held.`,
+      "The authored material-to-coil and receiving transform remains held. The placed Letter reference and this local precision trial are available for Regarding."
+    ].join("\n")
+    this.emergingPrecision()
+  }
+
   renderPurchasing(desired) {
     const output = this.element("purchasing-reading")
     output.textContent = ""
     const purchase = this.reading.purchasing_surfacing
     if (!purchase || !this.element("purchasing").open) return
     const chart = this.element("purchasing-chart").value
+    this.renderEmergingLine(chart)
     const frame = purchase.charts[chart]
     const closure = this.reading.cap_closure_ninth
     const closurePanel = this.element("purchasing-closure")

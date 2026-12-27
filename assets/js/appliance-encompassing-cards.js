@@ -845,9 +845,10 @@ export class EncompassingCards {
         "Recover the current Door ONE Cross at this receiving Seat to compare it.")
     if (status.textContent !== account) status.textContent = account
     frame.textContent = original ?
-      `Authored point in View ${received.chart} ${point(original.point)} · signed normal ${point(original.normal)} · ` +
-      `datum ${original.datum.slice(0, 12)} · original frame ${point(original.inverse)} · ` +
-      `Return to the authorized ${received.source_chart} reading ${point(original.returned_point)} · ` +
+      (original.term ? `TERM ${original.term} · Road ${original.road} · section ${original.section} · extent ${original.source_extent?.join(" → ") ?? "held"}. ` : "") +
+      `Authored point in View ${received.chart} (${original.point.join(", ")}) · signed normal (${original.normal.join(", ")}) · ` +
+      `datum ${original.datum} · native original (${original.inverse.join(", ")}) · ` +
+      `Return to the authorized ${received.source_chart} reading (${original.returned_point.join(", ")}) · ` +
       `residual ${original.residual.toExponential(3)} EX-TENT.` +
       (placement ? ` The signed placement from this authorized section and datum into ${placement.receiver.door} ` +
         `(${placement.receiver.pocket}, ${placement.receiver.face}) and its inverse are missing.` : "") : ""

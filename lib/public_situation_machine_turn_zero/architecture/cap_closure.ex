@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CapClosure do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestAxleRegarding,
     CardRelationings,
+    ClaspedSections,
     Computatorium,
     EmbodiedRegarding,
     NinthPerch,
@@ -45,6 +46,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CapClosure do
       door: door,
       source: "source-world.json#/stock/cb:seat-back · AtRestAxleRegarding.foot_restinging/1",
       depth_origin: ground,
+      landmarks: landmarks(),
       fore_edge: %{
         points: [start, finish],
         direction: edge.axis,
@@ -65,6 +67,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.CapClosure do
   end
 
   def read(_, _, _, _), do: nil
+
+  defp landmarks do
+    world = Computatorium.native_world()
+    [_, ground, seat] = world["fixed"]["zero_one"]
+    body = EmbodiedRegarding.read(0, "monitorPlane", nil, "A")
+    sacral = body["sacral"]
+    [[_, _, rear], [_, _, front]] = world["stock"]["cb:seat"]["bounds"]
+    [_, [_, cap_height, _]] = world["stock"]["cb:seat-back"]["bounds"]
+    point = %{ground: ground, seat: seat, sacral: sacral, eye: body["eye"]["origin"]}
+
+    %{
+      charts:
+        Map.new(~w(A B), fn chart ->
+          signed =
+            Map.new(point, fn {key, value} -> {key, CardRelationings.point(value, chart)} end)
+
+          {chart,
+           Map.put(signed, :seat_to_sacral, ClaspedSections.vector(sub(sacral, seat), chart))}
+        end),
+      pan_depth: front - rear,
+      front_to_sacral: front - List.last(sacral),
+      sacral_to_rear: List.last(sacral) - rear,
+      cap_height: cap_height
+    }
+  end
 
   defp course(from, toward, frame) do
     %{

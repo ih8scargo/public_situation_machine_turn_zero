@@ -937,6 +937,13 @@ async function checkHailing(pair) {
           assert.equal(entry.door_received.first_missing,"signed_door_receiving_transform")
           assert.equal(entry.door_received.fifth_point,null)
           assert.deepEqual(entry.door_received.placement,join.placement)
+          if (process.env.PSM_CR292_LINE === "1") {
+            const original = entry.door_received.original
+            assert.equal(original.term, reply.ordinary_five.purchase_section.engaging_menting.source.term)
+            assert.ok(original.section)
+            assert.match(await card("door-received-frame").textContent(), new RegExp(original.datum))
+            assert.ok(original.residual < 1e-9)
+          }
           await pupil.press(card("reciprocal"))
           await pupil.page.waitForFunction(from => {
             const read = JSON.parse(document.getElementById("ninth-course").dataset.reading || "null")
@@ -975,6 +982,35 @@ async function checkHailing(pair) {
       assert.notEqual(await pupil.part("purchasing-closure-screen").getAttribute("data-point"), "null")
     }
     assert.match(await pupil.part("purchasing-reading").textContent(), /COB OUT 0[.]01 EX-TENT/)
+    if (process.env.PSM_CR292_LINE === "1") {
+      const line = pupil.part("emerging-line")
+      await line.waitFor()
+      await pupil.press(line.locator(":scope > summary"))
+      const read = pupil.part("emerging-reading")
+      const status = pupil.part("emerging-status")
+      await status.getByText(/I8 · View/).waitFor()
+      for (const chart of [side, side === "A" ? "B" : "A", side]) {
+        await pupil.part("purchasing-chart").selectOption(chart)
+        for (const ordinal of ["8", "11", "16", "23", "13", "18"]) {
+          await pupil.part("emerging-letter").selectOption(ordinal)
+          for (const divisions of ["2", "4", "8"]) {
+            await pupil.part("emerging-divisions").selectOption(divisions)
+            assert.match(await status.textContent(), new RegExp(`${ordinal} · View ${chart} · ${divisions} subdivisions`))
+            assert.match(await read.textContent(), /normalized interval.*developed.*EX-TENTS/)
+            assert.match(await read.textContent(), /Ordered face.*Leading Toe.*Trailing Toe/s)
+            assert.match(await read.textContent(), /common 26.*COB OUT 0[.]01.*COB OUT 0[.]02/s)
+          }
+        }
+      }
+      await pupil.part("emerging-a").fill("1.2300000000001")
+      await pupil.part("emerging-b").fill("1.2300000000001")
+      assert.match(await pupil.part("emerging-precision").textContent(),
+        /1[.]2300000000001.*swapped distance 0/)
+      await pupil.part("emerging-b").fill("1.2300000000002")
+      assert.match(await pupil.part("emerging-precision").textContent(),
+        /1[.]2300000000002.*swapped distance [0-9.]+e-13/)
+      await pupil.press(line.locator(":scope > summary"))
+    }
     const after = await pupil.snapshot()
     assert.deepEqual(after.standing, before.standing)
     assert.deepEqual(after.native, before.native)

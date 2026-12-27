@@ -206,7 +206,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveStations do
     baseline = Enum.at(path, 48)
 
     resolutions =
-      Map.new([4, 8], fn divisions ->
+      Map.new([2, 4, 8], fn divisions ->
         transported = InscriptionResolution.transport(path, developed, divisions)
         center = Enum.at(transported, letter.(fraction)["index"] - 1)
 
@@ -233,6 +233,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveStations do
         {divisions,
          %{
            n18_leading: n18.toes.leading,
+           n18_trailing: n18.toes.trailing,
            bracket: [a["address"], b["address"]],
            snapped_offset: norm(sub(snap, exact)),
            interpolated_offset: norm(sub(linear, exact)),

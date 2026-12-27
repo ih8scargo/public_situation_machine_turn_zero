@@ -300,6 +300,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
   @doc "Display the authorized original beside, and separate from, the held Door purchase."
   def door_card_read(%{chart: source_chart} = five, native, chart) do
     join = door_read(five, native)
+    course = five.purchase_section.engaging_menting
 
     source =
       if join.source do
@@ -320,6 +321,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
           point: signed,
           normal: ClaspedSections.vector(native_normal, chart),
           datum: datum.reference,
+          term: get_in(course, [:source, :term]),
+          road: get_in(course, [:source, :road]),
+          section: course[:reference],
+          source_extent: get_in(course, [:source, :extent]),
           inverse: inverse,
           returned_point: returned,
           residual: norm(sub(returned, point))
