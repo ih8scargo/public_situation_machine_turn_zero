@@ -45,6 +45,8 @@ December 26 Pacific · [Medium XXXVII 2abf960a · CR-291 Incoming Receiving](htt
 
 ## Medium b7a76a48 · General unflagged Standing
 
+December 27 Pacific · **Outgoing general unflagged Standing · STANDING-DOWN · NO CR FLAG.** [Verified successor Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e3572f9d43d9fbab421ed384566cdb2d1fc6f707/docs/correspondencing/standing-down-2026-12-27-medium-mobs-general-unflagged-b7a76a48.md) · [Prior Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5124db082dc3000b97059ef6b520389ad710525a/docs/correspondencing/medium-correspondencing-board.md#medium-b7a76a48--general-unflagged-standing). Ordinary documentary custody relinquishes upon verified completion; no successor or new CR appointed here. The CR-292 Flag is [vacant following 7d453bc4's separate Standing-Down](#medium-xxxvii-7d453bc4); Engineering custody unchanged. AT REST YELLOW · TURN ZERO.
+
 December 26 Pacific · **Additional Medium · NO CR FLAG** · AT REST YELLOW · TURN ZERO.
 
 - **FROM** · [Verified Incoming Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7a76a48d1162ba41d31f92b3bb26bc1c50ab4b3/docs/correspondencing/receiving-2026-12-26-medium-mobs-general-unflagged-686a2f84.md) · Human-elected general questions and Discussioning. No predecessor is displaced, no other Standing or Engineering custody changes.
