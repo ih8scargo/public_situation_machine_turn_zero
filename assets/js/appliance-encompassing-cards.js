@@ -44,6 +44,12 @@ export class EncompassingCards {
     on("head-tail", "toggle", () => {
       if (this.item("head-tail").open) this.showHeadTail(this.reading?.held_door?.head_tail)
     })
+    root.ownerDocument.defaultView.addEventListener("resize", () => {
+      const comparison = this.item("head-tail")
+      if (comparison.open && !comparison.hidden && comparison.getClientRects().length > 0) {
+        this.showHeadTail(this.reading?.held_door?.head_tail)
+      }
+    }, {signal})
     this.item("card").replaceChildren(...this.cards.map(card =>
       new Option(`${ordinals[card.ordinal]} · ${card.title}`, card.ordinal)))
     for (const line of ["actual","pretend"]) on(line, "click", () => {
@@ -380,6 +386,7 @@ export class EncompassingCards {
     this.item("stations").hidden = true
     this.item("reading").hidden = true
     this.showHeldDoor(null)
+    this.showDoorReceived(null)
     for (const name of ["shared-approval", "shared-turn", "shared-support", "shared-standing", "shared-course", "operative-roots"]) {
       this.item(name).replaceChildren()
     }
@@ -572,7 +579,8 @@ export class EncompassingCards {
       half?.length === 2 && "Card HALF · " + half.map(point).join(" → ") + ".",
       reading.purchase_reading].filter(Boolean).join(" ")
     this.item("identities").textContent = `Thing ${reading.thing} · Card ${reading.card} · ${reading.height_station} · Native return ${reading.native_return_to}`
-    this.showHeldDoor(reading.held_door)
+    this.showHeldDoor(reading.held_door, reading.door_received)
+    this.showDoorReceived(reading.door_received)
     const {from, toward, tangent} = reading.direction
     if (this.view) this.item("move").replaceChildren(...reading.motor.moves.map(move =>
       new Option(move.label)))
@@ -788,7 +796,7 @@ export class EncompassingCards {
     if (this.reading) this.measure(this.electedMeasure)
   }
 
-  showHeldDoor(held) {
+  showHeldDoor(held, received) {
     const section = this.item("held-door")
     section.hidden = !held
     const current = held?.state === "held"
@@ -799,9 +807,10 @@ export class EncompassingCards {
       " The compared edge has zero Across correction." :
       ` Move ${Math.abs(across).toFixed(3)} EX-TENT toward ${across < 0 ? "negative" : "positive"} Across at this edge.`
     this.showHeadTail(held?.head_tail)
-    this.item("held-door-status").textContent = current ?
-      held.first_missing + correction :
-      held?.first_missing ?? ""
+    const verified = received?.original ? `The receiving FIVE verified mark ${received.original.mark.address}. ` : ""
+    const status = this.item("held-door-status")
+    const account = verified + (current ? held.first_missing + correction : held?.first_missing ?? "")
+    if (status.textContent !== account) status.textContent = account
     const rows = current ? [
       `${held.source} · ${held.door} · ${held.pocket} · Seat occasion ${held.occasion}.`,
       `Elected in ${held.original_chart} at ${point(held.address)} · View ${held.chart} · point ${point(held.point)} · datum ${held.datum}.`,
@@ -821,6 +830,24 @@ export class EncompassingCards {
       row.textContent = value
       return row
     }))
+  }
+
+  showDoorReceived(received) {
+    this.item("door-received").hidden = !received
+    const status = this.item("door-received-status")
+    const frame = this.item("door-received-frame")
+    const original = received?.original
+    const account = !received ? "" : !original ?
+      "The receiving FIVE still needs the authorized original mark and placement datum." :
+      `The receiving FIVE verified mark ${original.mark.address}. ` + (received.seat_matches ?
+        "Your prepared Cross is held. I cannot yet verify the authored point for this Door. The signed receiving transform is still needed." :
+        "Recover the current Door ONE Cross at this receiving Seat to compare it.")
+    if (status.textContent !== account) status.textContent = account
+    frame.textContent = original ?
+      `Authored point in View ${received.chart} ${point(original.point)} · signed normal ${point(original.normal)} · ` +
+      `datum ${original.datum.slice(0, 12)} · original frame ${point(original.inverse)} · ` +
+      `Return to the authorized ${received.source_chart} reading ${point(original.returned_point)} · ` +
+      `residual ${original.residual.toExponential(3)} EX-TENT.` : ""
   }
 
   showHeadTail(course) {

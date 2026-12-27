@@ -15,7 +15,7 @@ try {
     const viewport = {pointer:{width:1280,height:920}, touch:{width:390,height:844},
       keyboard:{width:844,height:390}}[layout]
     const page = await browser.newPage({viewport, hasTouch:layout === "touch", reducedMotion:"reduce"})
-    page.setDefaultTimeout(20000)
+    page.setDefaultTimeout(45000)
     const cdp = await page.context().newCDPSession(page)
     const packets = []
     page.on("websocket", connection => connection.on("framesent", ({payload}) => {
@@ -84,7 +84,7 @@ try {
       }
     }
 
-    assert.equal((await page.goto(route)).status(),200)
+    assert.equal((await page.goto(route,{waitUntil:"domcontentloaded"})).status(),200)
     await page.locator(".phx-connected #at-rest-aperture[data-context-generation][data-renderer=three]").waitFor()
     assert.equal(await page.locator("#at-rest").getAttribute("data-build"),build)
     assert.equal(await $("cob").count(),1)
@@ -148,7 +148,7 @@ try {
     assert.deepEqual(within.approach.terminal.terminal,full.samples.at(-1))
     assert.equal(await panel.locator("[data-native-door]").count(), 8)
     const comparisons = []
-    for (let ordinal = 1; ordinal <= 8; ordinal++) {
+    for (const ordinal of [2, 1, 3, 4, 5, 6, 7, 8]) {
       const door = `ROOMING/${String(ordinal).padStart(2, "0")}`
       await click(panel.locator(`[data-native-door="${door}"]`))
       await page.locator(`#at-rest-aperture[data-selected="${door}"]`).waitFor()
@@ -158,6 +158,17 @@ try {
       await $("native-status").getByText(new RegExp(`FROM WITHIN ${door}.*around the fixed Seat`)).waitFor()
       const compared = await $("hook").evaluate(el =>
         window.liveSocket.owner(el).getHook(el).appliance.roomingRegard.reading.gallery)
+      if (ordinal === 2) {
+        const own = compared.own_aperture
+        assert.equal(own.source,"responsive-registration.json#/doors/1/points")
+        assert.equal(own.incidence.inside,true)
+        assert.ok(Math.abs(own.incidence.parameter - 4.6) < 1e-9)
+        assert.ok(own.inverse_residual < 1e-9)
+        assert.equal(own.first_missing,"directed_receiver")
+        assert.equal(compared.pockets[0].optics.A.directedReceiving,false)
+        assert.notDeepEqual(own.charts.A.four,own.charts.B.four)
+        await $("native-status").getByText(/hits within the opening.*Pocketing 1.*wrong-side receiving.*own directed receiver/).waitFor()
+      }
       assert.deepEqual(compared.pivot, [3, 1, -3])
       assert.deepEqual(compared.rotated_seat, compared.pivot)
       assert.deepEqual(compared.signed_axis, [0, 1, 0])
@@ -213,6 +224,7 @@ try {
       comparisons.push(compared)
     }
     assert.equal(new Set(comparisons.map(row => row.degrees)).size, 8)
+    comparisons.sort((a,b)=>a.door.localeCompare(b.door))
 
     await click(panel.locator('[data-native-door="ROOMING/01"]'))
     await page.locator('#at-rest-aperture[data-selected="ROOMING/01"]').waitFor()

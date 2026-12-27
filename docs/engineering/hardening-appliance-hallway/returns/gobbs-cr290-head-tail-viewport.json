@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "2fd7f983cf07ab922cc4a943b6a0c349c892b968",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr290-head-tail-viewport.json"
+  },
+  "candidate": "876644ca785da8d220c0a6281f2782dd175a656a",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The authorized authored source and held Door Cross retain their verified reads. A display resize supplies neither the original-to-Door placement nor physical calibration."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The Head and Tail comparison displays the current viewport and scale while preserving the current Step, selected View, held exact receipt and focus."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "8 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The carried full native baseline recorded 914 tests, one inherited signed SOUNDING failure involving `assets/js/app.js`, and one skip. This increment changes only the ordinary JavaScript reading and its browser check.",
+      "evidence": {
+        "commit": "1cd60bf8210724b647474cbab6b1c39722dd5fb1",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-head-tail-viewport/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "The connected ordinary replay held Door ONE and used the separately prepared Head at HALF in the Folded view. On TWO and FIVE, both signed views refreshed 1280 × 920 → 390 × 844 → 1280 × 920 and recovered the original display scale. Each trial retained the native held Cross, Card receipt, Step, View, keyboard focus and TURN ZERO. The three relevant live-status elements emitted zero text mutations.",
+      "evidence": {
+        "commit": "1cd60bf8210724b647474cbab6b1c39722dd5fb1",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-head-tail-viewport/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr290-head-tail-viewport",
+      "served": "876644ca785da8d220c0a6281f2782dd175a656a",
+      "check": "test/browser/cr288_cob_recognition.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}

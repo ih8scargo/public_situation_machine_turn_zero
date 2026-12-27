@@ -4365,6 +4365,9 @@ class Aperture {
       }
       const {pivot, pockets} = reading.gallery
       const drawing = new THREE.Group()
+      const own = reading.gallery.own_aperture.charts.A
+      drawing.add(stroke(own.four, 0xf9bc79, {closed:true}))
+      if (own.hit) drawing.add(stroke([own.eye, own.hit], accent), marker(own.hit, accent))
       drawing.add(marker(pivot, accent), stroke([pivot, ...pockets.map(row => row.center)], accent, {dashed: true}))
       for (const row of pockets) {
         const directed = row.shell_margin >= 0 && row.optics.A.directedReceiving
@@ -4515,20 +4518,35 @@ class Aperture {
         ? (native.token ? "Pocketing 2 · Cross locked for Confirmationing." : "Pocketing 2 · exact first Pocketing retained through the prospective Crossing.") +
           ` ${native.prospect.source} ${formatValue(native.prospect.address)}.`
         : null
+    const status = this.element("native-status")
     if (regarding) {
       const {room, gallery} = regarding.reading
+      const {own_aperture: own} = gallery
       const pockets = gallery.pockets.map(row => {
         const projected = row.pretend.inside_opening ? "within the projected Opening" : "outside the projected Opening"
         const optical = row.shell_margin < 0 ? "outside the finite EIGHT comparison" :
           row.optics.A.directedReceiving ? "directed comparison" : "wrong-side receiving"
         return `Pocketing ${row.ordinal} · PRETEND registration ${projected} · ${optical}`
       })
-      this.element("native-status").textContent =
-        `FROM WITHIN ${room.id} · ${gallery.regarding.carrier} · Gallery ${formatValue(gallery.degrees)}° around the fixed Seat. ` +
-        `${pockets.join(" · ")}. Signed PRETEND offset ${formatValue(gallery.pretend.offset[2])} u. Mounted passage held.`
+      const account =
+        `FROM WITHIN ${room.id} · ${formatValue(gallery.degrees)}° around the fixed Seat. ` +
+        `Its own threshold ray ${own.incidence?.inside && own.incidence.parameter > 0 ? "hits within the opening" : "misses the finite opening"}. ` +
+        `${pockets.join(" · ")}. ${own.first_missing ? "This Door needs its own directed receiver." : "Mounted passage held."} Back to Gallery returns the prior Regard.`
+      if (status.textContent !== account) status.textContent = account
+      this.element("rooming-signed").textContent = [
+        own.source,
+        ...Object.entries(own.charts).map(([side, row]) =>
+          `View ${side} · opening origin ${formatValue(row.origin)} · axes ${row.basis.map(axis => `[${formatValue(axis)}]`).join(" / ")} · ` +
+          `Eye ${formatValue(row.eye)} → ${row.hit ? formatValue(row.hit) : "no plane cut"} · Return ${row.return ? formatValue(row.return) : "held"}.`),
+        ...gallery.pockets.map(row => `Pocketing ${row.ordinal} · ${row.pretend.address} · ` +
+          `finite shell margin ${formatValue(row.shell_margin)} EX-TENT · exact inverse residual ${row.inverse_residual.toExponential(3)}.`)
+      ].join("\n")
     } else {
-      this.element("native-status").textContent = succession ?? notes[native.phase]
+      const account = succession ?? notes[native.phase]
+      if (status.textContent !== account) status.textContent = account
+      this.element("rooming-signed").textContent = ""
     }
+    this.element("rooming-details").hidden = !regarding
     this.renderSeatedWedging(restep?.wedging)
     const standing = this.element("restep-status")
     if (standing) {

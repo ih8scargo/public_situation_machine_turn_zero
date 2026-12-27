@@ -7,6 +7,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
     CardRelationings,
     Computatorium,
     EmbodiedRegarding,
+    InauguralComingAboard,
+    ProjectioningManifold,
     ResponsiveApproach
   }
 
@@ -93,6 +95,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
       [foot, top] = world["fixed"]["post"]
       normal = MaterialRibbon.unit(MaterialRibbon.sub(top, foot))
       [%{"signedRay" => from, "sourceEye" => eye} | _] = @source["pockets"]
+      own_aperture = gallery_own_aperture(door, eye, index)
       degrees = Bearingings.signed_angle(from, onward, normal)
       radians = degrees * :math.pi() / 180
       pivot = &turn_about(&1, seat, normal, radians)
@@ -142,6 +145,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
 
       %{
         door: id,
+        own_aperture: own_aperture,
         door_source: door["source"],
         regarding: %{
           carrier: "Human PIVOTING of Regarding",
@@ -174,6 +178,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
         mounted: nil
       }
     end
+  end
+
+  defp gallery_own_aperture(
+         %{"id" => id, "points" => points, "bearing" => bearing} = door,
+         eye,
+         index
+       ) do
+    own = gallery_opening(door)
+    cut = ProjectioningManifold.finite_incidence(points, eye, bearing)
+    returned = cut && MaterialRibbon.sub(cut.point, MaterialRibbon.scale(bearing, cut.parameter))
+
+    %{
+      source: "responsive-registration.json#/doors/#{index}/points",
+      charts:
+        Map.new(~w(A B), fn side ->
+          sign = &CardRelationings.point(&1, side)
+          vector = &MaterialRibbon.sub(sign.(&1), sign.([0, 0, 0]))
+
+          {side,
+           %{
+             four: Enum.map(points, sign),
+             origin: sign.(own.center),
+             basis: Enum.map(own.axes, vector),
+             eye: sign.(eye),
+             direction: vector.(bearing),
+             hit: cut && sign.(cut.point),
+             return: returned && sign.(returned)
+           }}
+        end),
+      incidence: cut && Map.take(cut, [:inside, :parameter, :uv]),
+      inverse_residual: returned && MaterialRibbon.norm(MaterialRibbon.sub(returned, eye)),
+      first_missing: if(InauguralComingAboard.pockets(id) == [], do: :directed_receiver)
+    }
   end
 
   defp gallery_opening(%{"points" => [low, across, high, _], "bearing" => forward}) do

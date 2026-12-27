@@ -5,13 +5,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
     AtRestGoldRing,
     AtRestStationRegistration,
     AtRestRibbonRegistration,
+    ClaspedSections,
     ProjectioningManifold,
     CardRelationings,
     DirectedHarbor,
     FirstXtLineage
   }
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
 
   @requirements [
     %{
@@ -278,6 +279,46 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
           first_missing: if(held.state == :held, do: :same_seat_occasion, else: :held_door_cross)
         }
     end
+  end
+
+  @doc "Display the authorized original beside, and separate from, the held Door purchase."
+  def door_card_read(%{chart: source_chart} = five, native, chart) do
+    join = door_read(five, native)
+
+    source =
+      if join.source do
+        %{point: point, datum: datum, mark: mark} = join.source
+        original = CardRelationings.native_point(point, source_chart)
+        signed = CardRelationings.point(original, chart)
+        inverse = CardRelationings.native_point(signed, chart)
+        returned = CardRelationings.point(inverse, source_chart)
+
+        native_normal =
+          sub(
+            CardRelationings.native_point(datum.normal, source_chart),
+            CardRelationings.native_point([0, 0, 0], source_chart)
+          )
+
+        %{
+          mark: mark,
+          point: signed,
+          normal: ClaspedSections.vector(native_normal, chart),
+          datum: datum.reference,
+          inverse: inverse,
+          returned_point: returned,
+          residual: norm(sub(returned, point))
+        }
+      end
+
+    %{
+      chart: chart,
+      source_chart: source_chart,
+      original: source,
+      receiving_five: five.receipt,
+      seat_matches: Map.has_key?(join, :seat_occasion),
+      fifth_point: join.fifth_point,
+      first_missing: join.first_missing
+    }
   end
 
   defp authored_placement(

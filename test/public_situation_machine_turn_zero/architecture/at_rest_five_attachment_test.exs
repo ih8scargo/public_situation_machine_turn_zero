@@ -1,7 +1,52 @@
 defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachmentTest do
   use ExUnit.Case, async: true
 
-  alias PublicSituationMachineTurnZero.Architecture.{AtRestFiveAttachment, CardMotor}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestFiveAttachment,
+    CardMotor,
+    CardThreshold
+  }
+
+  test "the Card preserves an authenticated real ZERO across charts without filling the Door joint" do
+    five = %{
+      chart: "A",
+      receipt: "elected-five",
+      purchase_section: %{
+        engaging_menting: %{
+          material_point: [0, 0, 0],
+          material_datum: %{reference: "signed-datum", normal: [0, 0, 1], chart: "A"},
+          authored_placement: %{scope: %{}, authored_occurrence: %{"address" => 7}}
+        },
+        zero_i: %{}
+      }
+    }
+
+    read = AtRestFiveAttachment.door_card_read(five, %{first_touch: nil}, "B")
+    assert [x, y, z] = read.original.point
+    assert_in_delta x, 3, 1.0e-9
+    assert_in_delta y, 5.02, 1.0e-9
+    assert_in_delta z, 0.4, 1.0e-9
+    for ordinate <- read.original.inverse, do: assert_in_delta(ordinate, 0, 1.0e-9)
+    assert [a, b, c] = read.original.normal
+    assert_in_delta a, 0, 1.0e-9
+    assert_in_delta b, 1, 1.0e-9
+    assert_in_delta c, 0, 1.0e-9
+    assert read.original.residual < 1.0e-9
+    assert read.original.datum == "signed-datum"
+    assert read.first_missing == :held_door_cross
+    assert read.fifth_point == nil
+  end
+
+  test "Door TWO's own opening accepts the threshold ray before the distinct Pocketing miss" do
+    read = CardThreshold.gallery_rotation("ROOMING/02")
+    assert read.own_aperture.source == "responsive-registration.json#/doors/1/points"
+    assert read.own_aperture.incidence.inside
+    assert_in_delta read.own_aperture.incidence.parameter, 4.6, 1.0e-9
+    assert read.own_aperture.inverse_residual < 1.0e-9
+    assert read.own_aperture.first_missing == :directed_receiver
+    [first, _second] = read.pockets
+    refute first.optics["A"]["directedReceiving"]
+  end
 
   test "the receipt agrees with the local course and distinguishes a missing Seat from material evidence" do
     surface = %{

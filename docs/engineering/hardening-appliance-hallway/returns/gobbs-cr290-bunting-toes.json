@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "e8a8a78faedac5689f3bae31d986bde62c626b60",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr290-bunting-toes.json"
+  },
+  "candidate": "5629ddbfa337cd0acc85a333948cbb6b70f6d736",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The authorized authored source and held Door Cross retain their verified reads. The new prepared carrier comparison does not supply the original-to-Door placement or an installed Bunting joint."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The existing Harbor Center regard and Return show the separately sourced signed Toe rows, their exact original keys and the first missing authorized attachment."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "7 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The carried full native baseline recorded 914 tests, one inherited signed SOUNDING failure involving `assets/js/app.js`, and one skip. This increment changes only the ordinary JavaScript reading and its browser check.",
+      "evidence": {
+        "commit": "cdc3c547cdf82b6270acb9bcd4257288471636f0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-bunting-toes/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Both authorized supplier directions opened the current Harbor paired-COB control. Each read the native curved civic, coil and Bunting carrier keys in A and B, recovered the same prepared center and .022277572 EX-TENT Toe separation, then returned to the same accepted CENTER. Source acquisition was seeded within the isolated fixture. The ordinary reading preserves the retained FIVE, original elected purchase and TURN.",
+      "evidence": {
+        "commit": "cdc3c547cdf82b6270acb9bcd4257288471636f0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-bunting-toes/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr290-bunting-toes",
+      "served": "5629ddbfa337cd0acc85a333948cbb6b70f6d736",
+      "check": "test/browser/cr288_cob_recognition.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}

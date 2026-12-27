@@ -3,6 +3,8 @@
 
 > [Current CR-290 engineering Platings · start at A0](cr290/index.html#pose-a) · [Text equivalents, source and print guide](cr290/README.md). The historical editions and source poses remain below.
 
+> [CR-290 Engineering plate · Purchase through FIVE and Door TWO](cr290-purchase-gallery.md) · [Printable plate](cr290-purchase-gallery.svg). Connects the whole-Machine overview to the current Cards and Gallery, with exact controls and first missing joints.
+
 > [Fourth Inspectioning · navigable Platings and held joints](fourth/index.html) · [Printable register](fourth/README.md).
 
 > [Second Inspectioning · FROM SIX INWARD AND FROM SIX OUTWARD](second/README.md) carries forward this Atlas. Its Human appointment of NINE's INNER FACE and conditional OUTER FACE supersedes the narrower readings in this historical return. The original geometry, measurements and two-TURN witness remain in custody.

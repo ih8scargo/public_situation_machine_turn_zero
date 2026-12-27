@@ -8,6 +8,8 @@ const wobbling = process.env.PSM_CR289_WOBBLING === "1"
 const fiveStations = process.env.PSM_CR290_STATIONS === "1"
 const lessons = process.env.PSM_CR290_COB === "1"
 const motorCards = process.env.PSM_CR290_MOTOR === "1"
+const toeReading = process.env.PSM_CR290_TOES === "1"
+const headViewport = process.env.PSM_CR290_HEAD_VIEWPORT === "1"
 const motorOffices = process.env.PSM_CR290_MOTOR_OFFICES === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
@@ -117,6 +119,52 @@ async function checkOwn(profile) {
   const {page} = human
   const controls = page.locator("#at-rest-native-iii")
   const action = name => controls.locator(`[data-native-iii="${name}"]:visible:enabled`)
+  const viewportReturns = []
+  const checkHeadViewport = async (course, control, read) => {
+    const step = control("head-step")
+    await step.selectOption("1")
+    await control("head-view").selectOption("folded")
+    await step.focus()
+    const details = control("head-details")
+    await details.getByText(/inverse uses the registered depth/).waitFor()
+    const watch = await course.evaluateHandle(root => {
+      const counts = {live: 0}
+      const observer = new MutationObserver(records => { counts.live += records.length })
+      for (const name of ["head-status", "held-door-status", "status"]) {
+        observer.observe(root.querySelector(`#ninth-course-${name}`), {childList: true, characterData: true, subtree: true})
+      }
+      return {counts, observer}
+    })
+    const retained = await course.getAttribute("data-reading")
+    const native = await human.snapshot()
+    const recordedScales = []
+    try {
+      for (const [width, height] of [[1280, 920], [390, 844], [1280, 920]]) {
+        await page.setViewportSize({width, height})
+        await details.getByText(new RegExp(`viewport ${width} × ${height} CSS px`)).waitFor({timeout: 8000})
+        const scale = await control("head-plot").evaluate(canvas => (canvas.clientWidth / canvas.width).toFixed(3))
+        assert.match(await details.textContent(), new RegExp(`display scale ${scale}`))
+        recordedScales.push(scale)
+        assert.equal(await step.inputValue(), "1")
+        assert.equal(await control("head-view").inputValue(), "folded")
+        assert.equal(await step.evaluate(node => node.ownerDocument.activeElement === node), true)
+        assert.equal(await course.getAttribute("data-reading"), retained)
+      }
+      assert.equal(recordedScales[0], recordedScales[2])
+      assert.ok(Number(recordedScales[1]) < Number(recordedScales[0]))
+      assert.equal(await watch.evaluate(({counts}) => counts.live), 0)
+      const after = await human.snapshot()
+      assert.equal(after.standing.turn, native.standing.turn)
+      assert.deepEqual(after.restep, native.restep)
+      assert.deepEqual(after.native.bar_cross, native.native.bar_cross)
+      viewportReturns.push({card: read.ordinal, chart: read.chart, scales: recordedScales, liveMutations: 0})
+    } finally {
+      await watch.evaluate(({observer}) => observer.disconnect())
+      await watch.dispose()
+      await control("head-step").selectOption("0")
+      await control("head-view").selectOption("flat")
+    }
+  }
   const readPurchaseCards = async (held, expected) => {
     const course = page.locator("[data-ninth-course]")
     const control = name => course.locator(`#ninth-course-${name}`)
@@ -164,6 +212,7 @@ async function checkOwn(profile) {
             await control("head-view").selectOption("flat")
             assert.equal(await headStatus.textContent(),sample)
             await control("held-door-status").getByText(/Your prepared Cross is held\. I cannot yet verify the authored point for this Door\./).waitFor()
+            if (headViewport) await checkHeadViewport(course, control, read)
           }
         }
         if (expected === "bisector") {
@@ -698,8 +747,9 @@ async function checkOwn(profile) {
     await crossReading.getByText(/Cross LOCK open/).waitFor()
   }
   await human.ctx.close()
+  if (headViewport) assert.equal(viewportReturns.length, 4)
   return {door:first.door, charts:["A","B"], turn:0, explicitLock:true, distinctCross:true, exactReturn:true,
-    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling, commonSquare:wobbling, fiveStations, threeSquares:fiveStations, motorCards, motorOffices}
+    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling, commonSquare:wobbling, fiveStations, threeSquares:fiveStations, motorCards, motorOffices, viewportReturns}
 }
 
 async function checkHailing(pair) {
@@ -758,6 +808,16 @@ async function checkHailing(pair) {
   await pupil.page.locator("#at-rest-conjoint:not([open])").waitFor()
 
   const five = (action, chart, reference) => pupil.native("at-rest-incoming-five", {action,chart,reference})
+  const authoredCards = process.env.PSM_CR290_AUTHORED === "1"
+  const card = name => pupil.page.locator(`#ninth-course-${name}`)
+  const readReceivedCard = async (ordinal, present) => {
+    await card("card").selectOption(String(ordinal))
+    await pupil.page.waitForFunction(({ordinal,present}) => {
+      const read = JSON.parse(document.getElementById("ninth-course").dataset.reading || "null")
+      return read?.ordinal === ordinal && Object.hasOwn(read,"door_received") && Boolean(read.door_received) === present
+    }, {ordinal,present})
+    return JSON.parse(await pupil.page.locator("[data-ninth-course]").getAttribute("data-reading"))
+  }
   const charts = [side, side === "A" ? "B" : "A", side]
   let selected
   for (const chart of charts) {
@@ -781,6 +841,38 @@ async function checkHailing(pair) {
     assert.deepEqual((await five("return-five",chart,signed.center_clip)).returned, course.retained_four)
   }
   const other = side === "A" ? "B" : "A"
+  if (toeReading) {
+    await pupil.open()
+    const beforeToe = await pupil.snapshot()
+    const signedKeys = []
+    for (const chart of [side, other, side]) {
+      await pupil.part("harbor-chart").selectOption(chart)
+      await pupil.fill(pair.invitation)
+      await pupil.act("metadata", /Receipt of Hailing/)
+      await pupil.act("stage-center", /Staged toward my TWO CENTER/)
+      await pupil.press(pupil.part("ex-center-regard"))
+      const reading = pupil.part("ex-center-reading")
+      await reading.getByText(/same placed CENTER difference 0\.000000000 EX-TENT/).waitFor()
+      const account = await reading.textContent()
+      const rows = account.split("\n").filter(line => line.startsWith("N18 carrier "))
+      assert.equal(rows.length,3)
+      assert.ok(rows.some(line => line.includes("curved_civic") && line.includes("curved civic source")))
+      assert.ok(rows.some(line => line.includes("transported_coil") && line.includes("4 subdivisions")))
+      assert.ok(rows.some(line => line.includes("transported_bunting_cage") && line.includes("8 subdivisions")))
+      assert.match(account,/separation 0\.022277572 EX-TENT/)
+      assert.match(account,/Authorized attachment held/)
+      signedKeys.push(rows.map(line => line.split(" · revision ")[0]))
+      await pupil.press(pupil.part("ex-center-return"))
+      await pupil.part("ex-center-status").getByText(/Returned to the same accepted CENTER/).waitFor()
+    }
+    assert.deepEqual(signedKeys[0],signedKeys[1])
+    assert.deepEqual(signedKeys[0],signedKeys[2])
+    const final = await pupil.snapshot()
+    assert.equal(final.standing.turn,beforeToe.standing.turn)
+    assert.deepEqual(final.restep?.acquired,beforeToe.restep?.acquired)
+    await pupil.ctx.close()
+    return {supplier:pair.supplier, charts, turn:0, toeGap:0.022277572, exactReturn:true, signedKeys}
+  }
   if (motorCards) {
     const door = pupil.page.locator('[id="at-rest-choice-ROOMING/01"]')
     await pupil.reveal(pupil.page.locator("#at-rest-things"), door)
@@ -812,12 +904,46 @@ async function checkHailing(pair) {
       assert.equal(join.source.mark.identity,pair.original.mark.identity)
       assert.equal(join.first_missing,"signed_door_receiving_transform")
       assert.equal(join.fifth_point,null)
+      if (authoredCards) {
+        await pupil.press(card("open"))
+        for (const ordinal of [2,5]) {
+          const entry = await readReceivedCard(ordinal,true)
+          assert.equal(entry.door_received.original.mark.identity,pair.original.mark.identity)
+          assert.equal(entry.door_received.original.datum,pair.original.datum)
+          assert.equal(entry.door_received.source_chart,chart)
+          assert.equal(entry.door_received.receiving_five,selected)
+          assert.equal(entry.door_received.seat_matches,true)
+          assert.equal(entry.door_received.first_missing,"signed_door_receiving_transform")
+          assert.equal(entry.door_received.fifth_point,null)
+          await pupil.press(card("reciprocal"))
+          await pupil.page.waitForFunction(from => {
+            const read = JSON.parse(document.getElementById("ninth-course").dataset.reading || "null")
+            return read?.door_received && read.chart !== from
+          }, entry.chart)
+          const reciprocal = JSON.parse(await pupil.page.locator("[data-ninth-course]").getAttribute("data-reading"))
+          assert.ok(Math.hypot(...reciprocal.door_received.original.inverse.map((coordinate,i) =>
+            coordinate - entry.door_received.original.inverse[i])) < 1e-9)
+          assert.ok(reciprocal.door_received.original.residual < 1e-9)
+          assert.equal(reciprocal.held_door.datum,held.datum)
+        }
+        const summary = card("door-received").locator(":scope > summary")
+        if (await card("door-received").getAttribute("open") === null) await pupil.press(summary)
+        await card("door-received-status").getByText(/verified mark.*cannot yet verify the authored point/).waitFor()
+        await pupil.press(card("return"))
+      }
     }
   }
   await pupil.page.reload()
   await pupil.open()
   const restored = await stage(other)
   assert.equal((await five("read-five",other,restored.center_clip)).ordinary_five?.receipt, selected)
+  if (authoredCards) {
+    await pupil.press(card("open"))
+    const reopened = await readReceivedCard(2,true)
+    assert.equal(reopened.door_received.first_missing,"held_door_cross")
+    assert.equal(reopened.door_received.original.datum,pair.original.datum)
+    await pupil.press(card("return"))
+  }
   const teacher = await enter(pair.teacher,"pointer")
   if (lessons) {
     const outcome = () => teacher.send({action:"outcome", outgoing:pair.outgoing})
@@ -920,6 +1046,12 @@ async function checkHailing(pair) {
     assert.equal(await pupil.part("ex-lesson-furnish").isDisabled(),true)
   }
   assert.equal((await teacher.send({action:"withdraw", outgoing:pair.outgoing})).withdrawn, true)
+  if (authoredCards) {
+    await pupil.press(card("open"))
+    assert.equal((await readReceivedCard(5,false)).door_received,null)
+    await card("door-received").waitFor({state:"hidden"})
+    await pupil.press(card("return"))
+  }
   assert.ok((await five("read-five",other,restored.center_clip)).refusal)
   assert.ok((await stage(other)).refusal)
   if (lessons) {
@@ -934,13 +1066,16 @@ async function checkHailing(pair) {
   }
   await teacher.ctx.close()
   await pupil.ctx.close()
-  return {supplier:pair.supplier, charts, reloadedFirst:other, turn:0, sameReceipt:true, withdrawal:true, privateLesson:lessons}
+  return {supplier:pair.supplier, charts, reloadedFirst:other, turn:0, sameReceipt:true, withdrawal:true,
+    privateLesson:lessons, authoredCards}
 }
 
 try {
-  const own = await checkOwn(JSON.parse(await readFile(process.env.PSM_CR288_OWN_FILE,"utf8")))
-  console.log(JSON.stringify({build,own}))
-  for (const pair of fixture) {
+  if (!toeReading) {
+    const own = await checkOwn(JSON.parse(await readFile(process.env.PSM_CR288_OWN_FILE,"utf8")))
+    console.log(JSON.stringify({build,own}))
+  }
+  for (const pair of headViewport ? [] : fixture) {
     const hailing = await checkHailing(pair)
     console.log(JSON.stringify({build,hailing}))
   }
