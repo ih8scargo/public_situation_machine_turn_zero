@@ -35,6 +35,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachmentTest d
     assert read.original.datum == "signed-datum"
     assert read.first_missing == :held_door_cross
     assert read.fifth_point == nil
+
+    substituted =
+      five
+      |> put_in([:purchase_section, :engaging_menting, :material_point], [0.125, 0, 0])
+      |> put_in(
+        [:purchase_section, :engaging_menting, :authored_placement, :authored_occurrence],
+        %{"address" => 8}
+      )
+      |> AtRestFiveAttachment.door_card_read(%{first_touch: nil}, "B")
+
+    assert substituted.original.residual < 1.0e-9
+    refute substituted.original.mark == read.original.mark
+    refute substituted.original.inverse == read.original.inverse
+    assert substituted.placement == nil
+    assert substituted.fifth_point == nil
   end
 
   test "Door TWO's own opening accepts the threshold ray before the distinct Pocketing miss" do

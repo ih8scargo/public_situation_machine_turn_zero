@@ -251,6 +251,20 @@ try {
         await $("gallery-regard-chart").selectOption("A")
         await waitForCamera(compared.regarding.eye, compared.regarding.direction)
       }
+      if (ordinal === 4 && layout === "pointer") {
+        const planReadout = $("rooming-plan-reading")
+        const opening = compared.selected_plan.opening
+        assert.deepEqual(opening.camera_door.origin, opening.camera_shell.origin)
+        assert.notDeepEqual(opening.camera_door.target, opening.camera_shell.target)
+        await $("rooming-ray").selectOption("camera_shell")
+        await $("native-status").getByText(/TABLE Camera to EIGHT boundary mark/).waitFor()
+        assert.match(await planReadout.textContent(), /TABLE Camera to EIGHT boundary mark.*A azimuth -95.194429°/)
+        await $("rooming-ray").selectOption("camera_door")
+        await $("native-status").getByText(/TABLE Camera to Door center/).waitFor()
+        assert.match(await planReadout.textContent(), /TABLE Camera to Door center.*A azimuth -90.746535°/)
+        await $("rooming-ray").selectOption("own")
+        assert.deepEqual(await read(), galleryStanding)
+      }
       assert.deepEqual(compared.pockets.map(row => row.ordinal), [1, 2])
       assert.equal(compared.pretend.opening.source, `responsive-registration.json#/doors/${ordinal - 1}/points`)
       assert.ok(Math.abs(compared.pretend.offset[2] - 1.728035085) < 1e-9)

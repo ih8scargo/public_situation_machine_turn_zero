@@ -122,6 +122,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryPlanTest do
     assert_in_delta eight.opening.moved_origin.jamb_margin, 0.057857016, 1.0e-9
   end
 
+  test "Camera from the structural TABLE keeps distinct Door center and boundary targets" do
+    %{plan: %{doors: doors}} = CardThreshold.gallery_rotation("ROOMING/04")
+    expected = [16.323, -24.673, -60.006, -90.747, -129.895, -167.198, 165.755, 110.257]
+
+    for {row, azimuth} <- Enum.zip(doors, expected) do
+      %{camera_door: door, camera_shell: shell} = row.opening
+      assert door.origin == shell.origin
+      assert door.origin == [6, 6, -2]
+      assert door.target == row.door_center
+      assert shell.target == row.cut.point
+      assert_in_delta door.azimuth, azimuth, 0.001
+      assert door.charts["A"].residual < 1.0e-9
+      assert door.charts["B"].residual < 1.0e-9
+    end
+
+    four = Enum.at(doors, 3).opening
+    assert_in_delta four.camera_door.azimuth, -90.746535, 1.0e-6
+    assert_in_delta four.camera_shell.azimuth, -95.194429, 1.0e-6
+    assert_in_delta four.camera_door.target_distance, 9.009461, 1.0e-6
+  end
+
   test "every transported even bearing hits its own two finite targets only" do
     doors = ResponsiveApproach.source()["doors"]
     even = ~w(ROOMING/02 ROOMING/04 ROOMING/06 ROOMING/08)

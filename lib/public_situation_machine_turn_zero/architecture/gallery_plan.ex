@@ -47,7 +47,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryPlan do
           opening: %{
             own: opening_read(corners, eye, bearing),
             moved_origin: opening_read(corners, center_on_plan, bearing),
-            centered_ray: opening_read(corners, center_on_plan, centered_bearing)
+            centered_ray: opening_read(corners, center_on_plan, centered_bearing),
+            camera_door: camera_read(corners, camera, center),
+            camera_shell: camera_read(corners, camera, cut.point)
           }
         }
       end)
@@ -131,6 +133,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryPlan do
         row
       end
     end)
+  end
+
+  defp camera_read(corners, origin, target) do
+    vector = sub(target, origin)
+    read = opening_read(corners, origin, unit(vector))
+
+    charts =
+      Map.new(read.charts, fn {chart, reading} ->
+        {chart, Map.put(reading, :target, CardRelationings.point(target, chart))}
+      end)
+
+    Map.merge(read, %{
+      charts: charts,
+      target: target,
+      target_distance: norm(vector),
+      obstruction: ProjectioningManifold.monitor_between(origin, target)
+    })
   end
 
   defp opening_read([a, b, _, _] = corners, origin, direction) do

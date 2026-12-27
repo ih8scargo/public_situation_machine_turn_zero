@@ -281,7 +281,9 @@ const openingRayLabels = {
   linear: "Linear HALF from the Seat",
   angular: "Angular HALF from the Seat",
   centered_ray: "From plan center to the same boundary mark",
-  moved_origin: "Moved origin, same filed bearing"
+  moved_origin: "Moved origin, same filed bearing",
+  camera_door: "TABLE Camera to Door center",
+  camera_shell: "TABLE Camera to EIGHT boundary mark"
 }
 
 function openingRayRead(row, trial) {
@@ -289,8 +291,10 @@ function openingRayRead(row, trial) {
 }
 
 function openingRayResult(read) {
+  if (read.obstruction) return "meets the opaque Monitor before the target"
   if (!read.incidence) return "parallel to the opening plane"
   if (read.incidence.parameter <= 0) return "the opening plane is behind the origin"
+  if (read.target && read.incidence.parameter > read.target_distance + 1e-9) return "reaches the chosen mark before the opening plane"
   return read.incidence.inside ? "hits the finite opening" : "misses the finite opening"
 }
 
@@ -301,7 +305,11 @@ function openingRayAccount(row, trial, chart) {
     ? `Plane cut ${formatValue(signed.point)} · t ${formatValue(read.incidence.parameter)} EX-TENT · UV ${formatValue(read.incidence.uv)} · signed incidence ${formatValue(read.incidence.signed)}. ` +
       `Jamb margin ${formatValue(read.jamb_margin)} EX-TENT · A Return ${formatValue(signed.returned)} · residual ${signed.residual.toExponential(3)} EX-TENT.`
     : "No finite plane cut."
-  return `${openingRayLabels[trial]} · ${openingRayResult(read)} · chart ${chart} from ${formatValue(signed.origin)} along ${formatValue(signed.direction)} · A azimuth ${formatValue(read.azimuth)}°. ${crossing}`
+  const target = read.target
+    ? `Target ${formatValue(signed.target)} · ${formatValue(read.target_distance)} EX-TENT. ` +
+      (read.obstruction ? `First Monitor cut at ${formatValue(read.obstruction.distance)} EX-TENT. ` : "")
+    : ""
+  return `${openingRayLabels[trial]} · ${openingRayResult(read)} · chart ${chart} from ${formatValue(signed.origin)} along ${formatValue(signed.direction)} · A azimuth ${formatValue(read.azimuth)}°. ${target}${crossing}`
 }
 
 class Aperture {
@@ -4520,9 +4528,10 @@ class Aperture {
     }
     const chosen = this.element("rooming-ray").value
     const ray = openingRayRead(reading.gallery.selected_plan, chosen)
-    if (chosen !== "own" && ray.incidence?.parameter > 0) {
-      const color = ray.incidence.inside ? 0x82cbbf : 0xf18c79
-      comparison.add(stroke([ray.origin, ray.incidence.point], color, {dashed: true}), marker(ray.incidence.point, color))
+    const endpoint = ray.obstruction?.point ?? ray.target ?? (ray.incidence?.parameter > 0 ? ray.incidence.point : null)
+    if (chosen !== "own" && endpoint) {
+      const color = !ray.obstruction && ray.incidence?.inside ? 0x82cbbf : 0xf18c79
+      comparison.add(stroke([ray.origin, endpoint], color, {dashed: true}), marker(endpoint, color))
     }
     this.invalidate()
     this.renderNative()
@@ -4714,7 +4723,7 @@ class Aperture {
       const signed = plan.charts[chart]
       const selected = gallery.selected_plan
       const trial = this.element("rooming-ray").value
-      const trials = selected.half ? [...new Set([trial, "linear", "angular"])] : [trial]
+      const trials = [...new Set([trial, "camera_door", "camera_shell", ...(selected.half ? ["linear", "angular"] : [])])]
       if (trial !== "own") {
         const reading = openingRayRead(selected, trial)
         account += ` ${openingRayLabels[trial]} ${openingRayResult(reading)}.`
