@@ -246,7 +246,7 @@ const substitution = {
 close(substitution.heldPointError,Math.hypot(.10,.12));
 
 // Verify the later sealed consumer with the published native pair, without issuing an ordinary election.
-const changed = "16d6a3883343467437383e52b144c074da938e63";
+const changed = "8bcf1b3e474f8ead2acf349864f8c96710e7d55b";
 const root = fileURLToPath(new URL("../../../../../", import.meta.url));
 const file = (sha,path)=>execFileSync("git",["show",sha+":"+path],{cwd:root,encoding:"utf8"});
 const source = file(changed,"lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex");

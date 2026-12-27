@@ -6,6 +6,7 @@ const defaults=["2","1","eye","A","forward","1"];
 const choices=Object.fromEntries(fields.map((id,i)=>[id,{element:get(id),default:defaults[i]}]));
 const labels={eye:"Seated Eye",camera:"TABLE Camera",light:"Aimed Light",transport:"Transported TWO bearing"};
 const sign=([x,y,z],c)=>c==="B"?[x+3,z+5.02,.4-y]:[x,y,z];
+const signedVector=([x,y,z],c)=>c==="B"?[x,z,-y]:[x,y,z];
 const num=n=>Math.abs(n)<1e-9?"0":n.toFixed(6);
 const signed=n=>(n>0?"+":"")+num(n);
 const point=values=>values?"("+values.map(num).join(", ")+")":"Unavailable";
@@ -69,15 +70,18 @@ function optical(door,pocket,mode){
   const start=mode==="camera"?data.fixed.camera:mode==="light"?data.fixed.light:data.fixed.eye;
   if(mode==="transport"){
     const dir=data.twoBearing;
-    const p=pocket.transport.t ? add(start,dir,pocket.transport.t) : null;
-    return {start,end:p||pocket.center,label:pocket.transport.hit?"Finite prepared target":"Finite transported sight misses"};
+    const t=pocket.transport.t;
+    const end=Number.isFinite(t)?add(start,dir,t):null;
+    const label=!end?"Parallel to this Pocketing plane":t<0?"Plane extension behind H":
+      t===0?"Plane at the origin":pocket.transport.hit?"Finite prepared target":"Forward ray misses the finite face";
+    return {start,end,dir,t,label};
   }
   if(mode==="light")return {start,end:pocket.center,label:"Light signed arrival "+signed(pocket.signedLight)+" EX-TENT"};
   if(mode==="camera")return {start,end:door.center,label:"Aimed TABLE Camera "+num(door.cameraRange)+" EX-TENT"};
   return {start,end:door.eyeHit,label:"Seated finite opening "+num(door.eyeRange)+" EX-TENT"};
 }
 
-function draw(door,pocket,mode,trip,zoom){
+function draw(door,pocket,ray,zoom){
   const svg=get("bearing-move");
   const make=(name,attrs,parent=svg)=>{
     const node=document.createElementNS("http://www.w3.org/2000/svg",name);
@@ -85,15 +89,20 @@ function draw(door,pocket,mode,trip,zoom){
   };
   svg.replaceChildren();
   const defs=make("defs",{});
-  const selected=trip[1];
-  const nameInfo=[["Native plan · XZ",182,[door.q[0],0,door.q[1]],p=>[p[0],p[2]],22],
-    ["Elevation along the selected ray",538,selected,p=>[0,p[1]],22]];
+  const dir=ray.dir||unit(sub(ray.end,ray.start));
+  const prospect=add(ray.start,dir,4.6);
+  const extent=ray.end?norm(sub(ray.end,ray.start)):0;
+  const scale=ray.t<0?Math.min(22,286/(extent+4.6)):22;
+  const planCenter=ray.t<0?add(ray.end,sub(prospect,ray.end),.5):[door.q[0],0,door.q[1]];
+  const sectionCenter=ray.t<0?[planCenter[0],ray.start[1],planCenter[2]]:ray.start;
+  const nameInfo=[["Native plan · XZ",182,planCenter,p=>[p[0],p[2]],scale],
+    ["Elevation along the entered bearing",538,sectionCenter,p=>[0,p[1]],scale]];
   nameInfo.forEach(([title,screenX,center,coordinates,ratio],i)=>{
     const clip=make("clipPath",{id:"g03-plot-"+i},defs);
     make("rect",{x:screenX-166,y:27,width:332,height:188},clip);
     const clipped=make("g",{"clip-path":"url(#g03-plot-"+i+")"});
     let direction=null;
-    if(i===1)direction=unit([trip[1][0]-trip[0][0],0,trip[1][2]-trip[0][2]]);
+    if(i===1)direction=unit([dir[0],0,dir[2]]);
     const local=p=>{
       const d=sub(p,center);
       const [a,b]=coordinates(d);
@@ -104,9 +113,10 @@ function draw(door,pocket,mode,trip,zoom){
       points:points.map(p=>local(p).join(",")).join(" "),fill:"none",stroke:color,
       "stroke-width":2,"stroke-dasharray":dash
     },clipped);
-    const mark=(p,color)=>{
+    const mark=(p,color,label)=>{
       const [cx,cy]=local(p);
       make("circle",{cx,cy,r:4,fill:color},clipped);
+      if(label)make("text",{x:cx+5,y:cy-6},clipped).textContent=label;
     };
     if(i===0){
       const [lo,hi]=data.shell;
@@ -117,7 +127,13 @@ function draw(door,pocket,mode,trip,zoom){
       for(const p of [data.fixed.seat,data.fixed.camera])mark(p,"#182d33");
     } else path(door.ordered.concat([door.ordered[0]]),"#6f8d84");
     path(pocket.ordered.concat([pocket.ordered[0]]),"#92550c","4 4");
-    path(trip,"#08736c");trip.forEach(p=>mark(p,"#08736c"));
+    if (ray.dir) path([ray.start,prospect],"#08736c");
+    if (ray.end) {
+      const color=ray.t<0?"#a13247":"#08736c";
+      path([ray.start,ray.end],color,ray.t<0?"5 4":"");
+      mark(ray.end,color,ray.t<0?"Behind H":"");
+    }
+    mark(ray.start,"#08736c",ray.dir?"H":"");
     make("text",{x:screenX,y:17,"text-anchor":"middle"}).textContent=title;
   });
   make("line",{x1:360,x2:360,y1:18,y2:212,stroke:"#9db4a8"});
@@ -137,24 +153,28 @@ function render(){
     "Pocketing ONE: Light arrives on the wrong side at finite CENTER.":
     "Pocketing TWO: prepared directed pair. The Eye first meets opaque Monitor.") :
     "Pocketing "+pocket.index+" · "+(pocket.directed?"prepared directed pair":"directed optical miss")+".";
-  const statement=status+" "+pocketText+(door.receipts?"":" Ordinary receiver absent.");
+  const directionText=mode==="transport"?" "+ray.label+".":"";
+  const statement=status+directionText+" "+pocketText+(door.receipts?"":" Ordinary receiver absent.");
   if(get("bearing-status").textContent!==statement)get("bearing-status").textContent=statement;
   const shell=door.delta<0?"EIGHT before the center by "+num(-door.delta):"Door center before EIGHT by "+num(door.delta);
-  const start=sign(trip[0],chart), end=sign(trip[1],chart);
+  const [start,end]=trip.map(p=>p?sign(p,chart):null);
+  const entered=ray.dir||unit(sub(ray.end,ray.start));
   const rows=[
     ["Held Seat and Post",point(sign(data.fixed.seat,chart))+" · "+point(sign(data.fixed.post[0],chart))+" → "+point(sign(data.fixed.post[1],chart))],
     ["Origin → target",point(start)+" → "+point(end)+" · "+ray.label],
-    ["Entered sight direction",point(unit(sub(end,start)))+" · "+num(norm(sub(end,start)))+" EX-TENT"],
+    ["Entered forward bearing",point(signedVector(entered,chart))],
+    ["Signed plane parameter",ray.dir?(Number.isFinite(ray.t)?signed(ray.t)+" EX-TENT · "+ray.label:ray.label):num(norm(sub(end,start)))+" EX-TENT"],
+    ["Readback displacement",start&&end?point(sub(end,start)):"No plane endpoint"],
     ["Native Q and shell",point(door.q)+" · "+door.faces.join(" and ")+" · "+shell+" EX-TENT"],
     ["Pocketing",point(sign(pocket.center,chart))+" · Gallery shell margin "+signed(pocket.shell)+" EX-TENT."],
     ["Source",door.source+" · known material scope "+(door.receipts?"two distinct Door ONE receipts":"receiving office unavailable")],
-    ["Inverse","Recover "+point(start)+" by subtracting the displacement. The fixed Seat, original authoring scope and elected Purchase remain held."]
+    ["Inverse",start&&end?"Recover "+point(start)+" by subtracting the displacement.":"The original "+point(sign(ray.start,chart))+" retains its entered bearing."]
   ];
   get("bearing-detail").replaceChildren(...rows.flatMap(([label,text])=>{
     const a=document.createElement("dt"),b=document.createElement("dd");
     a.textContent=label;b.textContent=text;return [a,b];
   }));
-  draw(door,pocket,mode,trip,Number(value("zoom")));
+  draw(door,pocket,ray,Number(value("zoom")));
 }
 fields.forEach(k=>choices[k].element.addEventListener("change",()=>{remember(k);render();}));
 for(const a of document.querySelectorAll(".camera-header a,.camera-nav a"))a.addEventListener("click",()=>remember(stored().focus));

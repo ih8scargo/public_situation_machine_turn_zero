@@ -9,3 +9,13 @@
 #eight-detail dt{font-weight:650}
 #eight-detail dd{margin:0;overflow-wrap:anywhere}
 #wall-case{border-left:.22rem solid #08736c;padding-left:.8rem;font-weight:600}
+
+#eight-pretend{margin:.75rem 0 0;border:1px solid #c7d4cf}
+#eight-pretend input{width:100%;box-sizing:border-box;font:inherit}
+#eight-drawing{max-height:290px}
+#eight-reset{background:#fff;color:#075951}
+
+@media print{
+  #common-eight > :not(figure){display:none}
+  #common-eight figure{break-after:auto;margin:0}
+}

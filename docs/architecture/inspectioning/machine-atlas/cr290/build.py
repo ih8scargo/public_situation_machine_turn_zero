@@ -825,6 +825,19 @@ whole += text(47,273,"Violet · C to Q4 and D4",12,"#896b9b",650)
 whole += text(47,418,"H→M = M→C",13,INK,650)
 whole += text(47,442,"√2.5 EX-TENT each",12,SOFT)
 whole += callout_rows(47,492,["EIGHT to ONE wraps.", "Every odd Q has its opposite."],19)
+whole += text(512,198,"Elevation A",12,INK,650)
+height_y=lambda y: 442-32*y
+whole += line([(531,height_y(0)),(531,height_y(6))],"#8b9b91",1)
+for height,label,color,label_y in [
+    (6,"Camera","#896b9b",250),(3,"TABLE","#896b9b",346),
+    (1.63,"Eye",TEAL,382),(1,"Seat",AMBER,414),(0,"Ground",SOFT,448)
+]:
+    y=height_y(height)
+    whole += dot((531,y),color,3)
+    whole += line([(533,y),(540,label_y-4)],color,1)
+    whole += text(543,label_y,label,11,color,650)
+whole += text(512,470,"+Y · EX-TENT",10,SOFT,500)
+
 
 whole += panel(625,113,469,216,"Each angular HALF reaches a different jamb address",
                "Linear u=.5 in all four cases · margins to nearer jamb, EX-TENT")
@@ -845,7 +858,7 @@ whole += text(650,484,"Face-only t=1 outward; t=0 at that face on Return.",12)
 whole += text(650,509,"Original Line, datum and ordered signed mate still required.",12,RED,650)
 write("common-eight","Both HALVES through the common EIGHT",
       "CR-291 · K-04 · same Horse Stanchion, opposite marks and the bounded Wall/FIVE inquiry",
-      whole,"Entering ordinary seal 67a515ca")
+      whole,"Verified successor 8bcf1b3e")
 
 common_path=ROOT/"common-eight.html"
 html=common_path.read_text()
@@ -853,5 +866,10 @@ half_doc["light"]=gn["fixed"]["light"]["origin"]
 payload=json.dumps(half_doc,ensure_ascii=False,separators=(",", ":")).replace("<","\\u003c")
 html,count=re.subn(r'(<script type="application/json" id="common-eight-evidence">).*?(</script>)',
     lambda match:match[1]+payload+match[2],html,flags=re.S)
+assert count==1
+inspection = json.loads((ROOT / "eight-bearing-inspection.json").read_text())
+inspection_payload = json.dumps(inspection, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+html,count=re.subn(r'(<script type="application/json" id="eight-bearing-inspection">).*?(</script>)',
+    lambda match:match[1]+inspection_payload+match[2],html,flags=re.S)
 assert count==1
 common_path.write_text(html)
