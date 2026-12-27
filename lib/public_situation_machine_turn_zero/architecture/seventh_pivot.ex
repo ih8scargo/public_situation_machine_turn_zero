@@ -10,11 +10,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhPivot do
     CardRelationings,
     Computatorium,
     NinthPerch,
-    ProjectioningManifold,
     RibbonSection
   }
 
-  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
+  alias PublicSituationMachineTurnZero.Workshop.{CoBuilding, CoBuildingGeometry, RoomRibbon}
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
@@ -31,6 +30,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhPivot do
   @tangent [0, 0, 1]
   @tube_radius 0.055
   @comparison_angles [0, 45, 90]
+  @stock_angles [0.01, 6.84, 6.85, 45, 90]
+  @pipe CoBuilding.selected(CoBuilding.model(CoBuilding.new()), "cb:yt-pipe")
+  @cells @pipe.source_geometry.cells
   @precision 48
 
   def reference do
@@ -42,7 +44,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhPivot do
     hinge = stations[24].point
     world = Computatorium.native_world()
     decimals = decimal_read()
-    faces = receiving_faces()
+    fixed_faces = receiving_faces(28..31)
+    moving_faces = receiving_faces(24..27)
+    stock_trials = collision_trials(hinge)
     root = NinthPerch.read().groundward
 
     %{
@@ -78,11 +82,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhPivot do
              table_camera: signed.(Computatorium.registration().optics.invariant_camera),
              frames:
                Enum.map(@comparison_angles, fn angle ->
-                 frame(moving, faces, hinge, angle, chart, decimals)
+                 frame(moving, hinge, angle, chart, decimals, fixed_faces, moving_faces)
                end)
            }}
         end),
       swept_stock: swept_stock(moving, hinge, world["stock"]),
+      ring_stock_trials: stock_trials,
       return_arc: "cb:tail-return · inherited source, stationary in this comparison",
       fifth_available: "0.01",
       native_face_lock: nil,
@@ -157,7 +162,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhPivot do
     }
   end
 
-  defp frame(moving, faces, hinge, angle, chart, decimals) do
+  defp frame(moving, hinge, angle, chart, decimals, fixed_faces, moving_faces) do
     rotate = &rotate(&1, hinge, @radial, angle)
     signed = &CardRelationings.point(&1, chart)
     signed_hinge = signed.(hinge)
@@ -194,7 +199,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhPivot do
     fixed_tangent = unit([z28 + 3, 0, 3 - x28])
     raised_tangent = RoomRibbon.rotate(fixed_tangent, @radial, radians(angle))
     direction = &sub(signed.(&1), signed.([0, 0, 0]))
-    nearest = faces |> Enum.map(&distance_to_face(moved_p, &1)) |> Enum.min_by(& &1.distance)
+    nearest = nearest_face(moved_p, fixed_faces, signed)
+    moving_nearest = nearest_face(p, moving_faces, &signed.(rotate.(&1)))
 
     %{
       angle: angle,
@@ -213,7 +219,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhPivot do
       sweep_28_arc_length: abs(radians(angle)) * norm(cross(@radial, sub(a28, hinge))),
       tangent_control_28: signed.(rotate(a28, hinge, @tangent, angle)),
       rise_26: native_rise(middle, chart),
-      first_fixed_face: Map.put(nearest, :point, signed.(nearest.point)),
+      fixed_slice: nearest,
+      moving_slice: moving_nearest,
       moving_end_native: b28,
       half: %{
         trial: p_signed,
@@ -237,28 +244,66 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhPivot do
     %{value: rise, remainder: 0.5 - rise}
   end
 
-  defp receiving_faces do
-    for sector <- 0..7 do
-      AtRestPipeFaces.occurrence("cb:yt-pipe/cell/28/#{sector}/face/2")
+  defp receiving_faces(stations) do
+    for station <- stations, sector <- 0..7, face <- 0..5 do
+      address = "cb:yt-pipe/cell/#{station}/#{sector}/face/#{face}"
+      AtRestPipeFaces.occurrence(address)
     end
   end
 
-  defp distance_to_face(p, %{id: id, corners: [a | _] = corners} = face) do
-    %{basis: [_, _, normal]} = AtRestPipeFaces.native_frame(face)
+  defp nearest_face(point, faces, signed) do
+    nearest = faces |> Enum.map(&distance_to_face(point, &1)) |> Enum.min_by(& &1.distance)
+    %{nearest | point: signed.(nearest.point)}
+  end
 
-    nearest =
-      case ProjectioningManifold.finite_incidence(corners, p, normal) do
-        %{inside: true, point: projection} ->
-          projection
+  defp distance_to_face(point, %{id: id, corners: [a, b, c, d]}) do
+    closest =
+      [closest_triangle(point, a, b, c), closest_triangle(point, a, c, d)]
+      |> Enum.min_by(&norm(sub(point, &1)))
 
-        _ ->
-          corners
-          |> Enum.zip(tl(corners) ++ [a])
-          |> Enum.map(fn {from, to} -> closest(p, from, to) end)
-          |> Enum.min_by(&norm(sub(p, &1)))
-      end
+    %{address: id, point: closest, distance: norm(sub(point, closest))}
+  end
 
-    %{address: id, point: nearest, distance: norm(sub(p, nearest))}
+  defp closest_triangle(point, a, b, c) do
+    normal = unit(cross(sub(b, a), sub(c, a)))
+    projected = sub(point, scale(normal, dot(sub(point, a), normal)))
+    edges = [{a, b}, {b, c}, {c, a}]
+
+    if Enum.all?(edges, fn {from, to} ->
+         dot(cross(sub(to, from), sub(projected, from)), normal) >= 0
+       end) do
+      projected
+    else
+      edges
+      |> Enum.map(fn {from, to} -> closest(point, from, to) end)
+      |> Enum.min_by(&norm(sub(point, &1)))
+    end
+  end
+
+  defp collision_trials(hinge) do
+    six = slice(20, 24)
+    seventh = slice(24, 28)
+    eight = slice(28, 32)
+
+    Enum.map(@stock_angles, fn angle ->
+      lifted = CoBuildingGeometry.transform(seventh, &rotate(&1, hinge, @radial, angle))
+
+      %{
+        angle: angle,
+        six_interference: CoBuildingGeometry.collision?(six, lifted),
+        eight_interference: CoBuildingGeometry.collision?(eight, lifted)
+      }
+    end)
+  end
+
+  defp slice(first, last) do
+    cells = Enum.slice(@cells, (first * 8)..(last * 8 - 1))
+
+    %{
+      vertices: Enum.flat_map(cells, & &1.vertices),
+      faces: Enum.flat_map(cells, & &1.faces),
+      cells: cells
+    }
   end
 
   defp closest(p, from, to) do

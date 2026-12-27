@@ -99,7 +99,8 @@ export class SeventhPivot {
     const frame = reading.frames[this.step]
     const positions = frame.stations
     const x28 = positions.at(-1)
-    write(this.field("status"), `Chart ${chart} · SEVENTH ${frame.angle}° · Station 28 separation ${frame.endpoint_28_separation} EX-TENTS. SIX and original EIGHT stay fixed. ${frame.receiver ? "" : "Mounted receiver held."}`)
+    const stock = this.reference.ring_stock_trials.find(row => row.angle === frame.angle)
+    write(this.field("status"), `Chart ${chart} · SEVENTH ${frame.angle}° · Station 28 separation ${frame.endpoint_28_separation} EX-TENTS. SIX and original EIGHT stay fixed. ${stock?.six_interference ? "Fixed SIX interferes at 24. " : ""}Mounted receiver held.`)
     write(this.field("stations"), [
       `Radial hinge ${coordinate(reading.hinge)}. Tangent ${coordinate(reading.axes.tangent)}. Native UP ${coordinate(reading.axes.up)}.`,
       `Fixed post ${reading.post.map(coordinate).join(" → ")}. Eye ${coordinate(reading.eye)}. Invariant TABLE Camera ${coordinate(reading.table_camera)}.`,
@@ -109,7 +110,8 @@ export class SeventhPivot {
       `Station 28 tangents · fixed ${coordinate(frame.tangent_28.fixed)}, raised ${coordinate(frame.tangent_28.raised)}. No common mounted face is evidenced.`,
       `Station 28 original ${coordinate(x28.original)}, raised ${coordinate(x28.raised)}, tangent-axis trial ${coordinate(frame.tangent_control_28)}, swept arc ${frame.sweep_28_arc_length} EX-TENTS.`,
       `P ${coordinate(frame.half.trial)}, Q ${coordinate(frame.half.reference)}, opposite HALF ${coordinate(frame.half.opposite)}. Signed P−Q ${coordinate(frame.half.vector)}, total separation ${frame.half.separation}. The authored .01 remains available separately.`,
-      `Closest tested stock face ${frame.first_fixed_face.address} at ${coordinate(frame.first_fixed_face.point)}, distance ${frame.first_fixed_face.distance} EX-TENTS. The fitted receiver and LOCK are held.`,
+      `Closest fixed EIGHT face ${frame.fixed_slice.address} at ${coordinate(frame.fixed_slice.point)}, distance ${frame.fixed_slice.distance} EX-TENTS. Moving SEVENTH ${frame.moving_slice.address}, distance ${frame.moving_slice.distance}. The fitted receiver and LOCK are held.`,
+      ...this.reference.ring_stock_trials.map(row => `${row.angle}° pipe stock · SIX ${row.six_interference ? "interferes" : "clear"} · EIGHT ${row.eight_interference ? "interferes" : "clear"}.`),
       ...this.reference.swept_stock.local_bounds.map(row => `${row.stock} · ${row.result} · swept envelope signed axis clearance ${row.signed_axis_clearance}`)
     ].join("\n"))
     const source = this.reference.remainders

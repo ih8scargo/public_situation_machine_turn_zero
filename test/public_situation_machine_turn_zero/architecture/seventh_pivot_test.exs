@@ -32,7 +32,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhPivotTest do
     assert_in_delta Enum.at(raised.half.vector, 2), 0.005, 1.0e-12
     assert_in_delta Enum.at(reciprocal.half.vector, 1), 0.005, 1.0e-12
     assert_in_delta raised.half.separation, 0.01, 1.0e-12
-    assert raised.first_fixed_face.distance > 3
+    assert_in_delta raised.fixed_slice.distance, 2.4231642536155085, 1.0e-9
+    assert_in_delta raised.moving_slice.distance, 4.10548544355367, 1.0e-9
+
+    assert [
+             {0.01, true, true},
+             {6.84, true, true},
+             {6.85, true, false},
+             {45, true, false},
+             {90, true, false}
+           ] ==
+             Enum.map(
+               read.ring_stock_trials,
+               &{&1.angle, &1.six_interference, &1.eight_interference}
+             )
+
     assert raised.half.inverse_residual < 1.0e-12
     assert Enum.all?(read.swept_stock.local_bounds, &(&1.result == :clear))
     assert read.swept_stock.occupied_passage == nil
@@ -58,6 +72,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhPivotTest do
     last = List.last(read.scissors)
     assert first.length == last.length
     assert center.from_here == center.from_across
+
     assert Decimal.lt?(
              Decimal.new(center.length, max_digits: read.precision),
              Decimal.new(first.length, max_digits: read.precision)
