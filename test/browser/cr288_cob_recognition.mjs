@@ -914,6 +914,11 @@ async function checkHailing(pair) {
       assert.equal(join.source.mark.identity,pair.original.mark.identity)
       assert.equal(join.first_missing,"signed_door_receiving_transform")
       assert.equal(join.fifth_point,null)
+      assert.equal(join.placement.source.datum,pair.original.datum)
+      assert.equal(join.placement.receiver.door,"ROOMING/01")
+      assert.equal(join.placement.receiver.datum,held.datum)
+      assert.equal(join.placement.forward,null)
+      assert.equal(join.placement.inverse,null)
       if (authoredCards) {
         await pupil.press(card("open"))
         for (const ordinal of [2,5]) {
@@ -925,6 +930,7 @@ async function checkHailing(pair) {
           assert.equal(entry.door_received.seat_matches,true)
           assert.equal(entry.door_received.first_missing,"signed_door_receiving_transform")
           assert.equal(entry.door_received.fifth_point,null)
+          assert.deepEqual(entry.door_received.placement,join.placement)
           await pupil.press(card("reciprocal"))
           await pupil.page.waitForFunction(from => {
             const read = JSON.parse(document.getElementById("ninth-course").dataset.reading || "null")
@@ -951,6 +957,7 @@ async function checkHailing(pair) {
     await pupil.press(card("open"))
     const reopened = await readReceivedCard(2,true)
     assert.equal(reopened.door_received.first_missing,"held_door_cross")
+    assert.equal(reopened.door_received.placement,null)
     assert.equal(reopened.door_received.original.datum,pair.original.datum)
     await pupil.press(card("return"))
   }

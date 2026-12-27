@@ -258,14 +258,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
          %{"occasion" => ^occasion, "holding" => holding} <- touch,
          %{receipt: ^receipt, recipient: %{holding: ^holding}, seat: %{occasion: ^occasion}} <-
            mounting do
+      placement =
+        if source && course[:section] do
+          %{
+            source: %{section: course[:reference], datum: source.datum.reference},
+            receiver: %{
+              door: held.door,
+              face: held.face.source,
+              pocket: pocket,
+              datum: held.datum
+            },
+            forward: nil,
+            inverse: nil
+          }
+        end
+
       %{
         held: Map.take(held, [:door, :point, :datum, :face, :line, :address, :original_chart]),
         source: source,
         pocket: pocket,
         seat_occasion: occasion,
+        placement: placement,
         fifth_point: nil,
         first_missing:
-          if(source && course[:section],
+          if(placement,
             do: :signed_door_receiving_transform,
             else: :authorized_material_point_and_datum
           )
@@ -316,6 +332,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
       original: source,
       receiving_five: five.receipt,
       seat_matches: Map.has_key?(join, :seat_occasion),
+      placement: join[:placement],
       fifth_point: join.fifth_point,
       first_missing: join.first_missing
     }

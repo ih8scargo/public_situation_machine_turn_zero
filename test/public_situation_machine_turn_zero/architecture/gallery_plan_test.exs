@@ -67,6 +67,77 @@ defmodule PublicSituationMachineTurnZero.Architecture.GalleryPlanTest do
     end
   end
 
+  test "the fixed Eye distinguishes linear and angular HALFs at the actual four jamb pairs" do
+    plan = CardThreshold.gallery_rotation("ROOMING/02").plan
+    even_doors = Enum.filter(plan.doors, &Map.has_key?(&1, :half))
+
+    expected = [
+      {10.827995, -0.231356, -0.194339, false},
+      {-86.758463, -0.276296, -0.232088, false},
+      {169.004435, 1.684297, -0.574809, false},
+      {86.590893, 0.670692, 0.276619, true}
+    ]
+
+    for {%{half: half}, {azimuth, u, margin, inside}} <- Enum.zip(even_doors, expected) do
+      assert half.linear.origin == half.angular.origin
+      assert half.linear.incidence.inside
+      assert_in_delta hd(half.linear.incidence.uv), 0.5, 1.0e-9
+      assert half.angular.incidence.inside == inside
+      assert_in_delta half.angular.azimuth, azimuth, 1.0e-6
+      assert_in_delta hd(half.angular.incidence.uv), u, 1.0e-6
+      assert_in_delta half.angular.jamb_margin, margin, 1.0e-6
+
+      for ray <- [half.linear, half.angular], chart <- ["A", "B"] do
+        assert ray.charts[chart].residual < 1.0e-9
+
+        assert ray.charts[chart].returned
+               |> Enum.zip_with(ray.origin, &(&1 - &2))
+               |> Enum.all?(&(abs(&1) < 1.0e-9))
+      end
+    end
+
+    [two | _] = even_doors
+    assert_in_delta two.half.separation, 7.606954304, 1.0e-9
+  end
+
+  test "opposite marks and centered contrary hits keep their separate frames" do
+    %{plan: %{doors: doors}} = CardThreshold.gallery_rotation("ROOMING/04")
+    [_, _, _, four, _, _, seven, eight] = doors
+
+    for row <- doors do
+      mate = Enum.find(doors, &(&1.door == row.opposite.door))
+      assert mate.opposite.door == row.door
+      assert row.opposite.cut_residual < 1.0e-9
+      assert row.opposite.center_residual > 1.0e-9
+      assert_in_delta mate.opposite.center_residual, row.opposite.center_residual, 1.0e-9
+      assert row.opposite.camera.origin == [6, 6, -2]
+    end
+
+    assert_in_delta four.opposite.center_residual, 2.946836, 1.0e-6
+    refute seven.opening.centered_ray.incidence.inside
+    assert_in_delta hd(seven.opening.centered_ray.incidence.uv), -0.007725504, 1.0e-9
+    assert_in_delta seven.opening.centered_ray.jamb_margin, -0.006489423, 1.0e-9
+    assert eight.opening.moved_origin.incidence.inside
+    assert_in_delta hd(eight.opening.moved_origin.incidence.uv), 0.068877400, 1.0e-9
+    assert_in_delta eight.opening.moved_origin.jamb_margin, 0.057857016, 1.0e-9
+  end
+
+  test "every transported even bearing hits its own two finite targets only" do
+    doors = ResponsiveApproach.source()["doors"]
+    even = ~w(ROOMING/02 ROOMING/04 ROOMING/06 ROOMING/08)
+
+    for %{"id" => door} <- doors, pocket <- CardThreshold.gallery_rotation(door).pockets do
+      assert map_size(pocket.transported_bearings) == 8
+
+      for even_door <- even do
+        read = pocket.transported_bearings[even_door]
+        assert read.finite_hit == (door == even_door)
+        assert read.receiver == nil
+        assert is_nil(read.return_residual) || read.return_residual < 1.0e-9
+      end
+    end
+  end
+
   test "the ordinary Door TWO keeps Seat, opaque limit and target eligibility separate" do
     gallery = CardThreshold.gallery_rotation("ROOMING/02")
     assert gallery.post_pivot_residual < 1.0e-9

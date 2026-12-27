@@ -89,7 +89,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
   def gallery_rotation(id) do
     doors = ResponsiveApproach.source()["doors"]
     [antecedent | _] = doors
-    %{"bearing" => two_bearing} = Enum.find(doors, &(&1["id"] == "ROOMING/02"))
+    bearings = Map.new(doors, &{&1["id"], &1["bearing"]})
 
     with {%{"bearing" => onward} = door, index} <-
            doors |> Enum.with_index() |> Enum.find(fn {door, _} -> door["id"] == id end) do
@@ -133,7 +133,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
             end)
 
           table_camera = table_camera_reads(stock, center, pocket["key"])
-          transported_two = ProjectioningManifold.finite_incidence(stock, eye, two_bearing)
+
+          transported =
+            Map.new(bearings, fn {room, direction} ->
+              {room, transported_read(stock, eye, direction)}
+            end)
 
           %{
             ordinal: pocket["ordinal"],
@@ -162,13 +166,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
               Map.new(~w(A B), fn chart ->
                 {chart, light_camera_contrary(optics[chart], table_camera[chart], onward)}
               end),
-            transported_two: %{
-              parameter: transported_two && transported_two.parameter,
-              finite_hit:
-                not is_nil(transported_two) and transported_two.inside and
-                  transported_two.parameter > 0,
-              receiver: nil
-            }
+            transported_two: transported["ROOMING/02"],
+            transported_bearings: transported
           }
         end)
 
@@ -220,6 +219,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
         mounted: nil
       }
     end
+  end
+
+  defp transported_read(stock, eye, direction) do
+    hit = ProjectioningManifold.finite_incidence(stock, eye, direction)
+
+    limit =
+      case hit do
+        nil -> :parallel
+        %{parameter: parameter} when parameter <= 0 -> :behind
+        %{inside: false} -> :outside
+        _ -> :finite_hit
+      end
+
+    %{
+      parameter: hit && hit.parameter,
+      finite_hit: limit == :finite_hit,
+      limit: limit,
+      uv: hit && hit.uv,
+      side: hit && hit.signed,
+      return_residual:
+        if(hit, do: MaterialRibbon.norm(MaterialRibbon.sub(step_back(hit, direction), eye))),
+      receiver: nil
+    }
+  end
+
+  defp step_back(hit, direction) do
+    MaterialRibbon.sub(hit.point, MaterialRibbon.scale(direction, hit.parameter))
   end
 
   defp light_camera_contrary(optics, camera, bearing) do

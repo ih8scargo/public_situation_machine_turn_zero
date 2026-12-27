@@ -837,6 +837,7 @@ export class EncompassingCards {
     const status = this.item("door-received-status")
     const frame = this.item("door-received-frame")
     const original = received?.original
+    const placement = received?.placement
     const account = !received ? "" : !original ?
       "The receiving FIVE still needs the authorized original mark and placement datum." :
       `The receiving FIVE verified mark ${original.mark.address}. ` + (received.seat_matches ?
@@ -847,7 +848,9 @@ export class EncompassingCards {
       `Authored point in View ${received.chart} ${point(original.point)} · signed normal ${point(original.normal)} · ` +
       `datum ${original.datum.slice(0, 12)} · original frame ${point(original.inverse)} · ` +
       `Return to the authorized ${received.source_chart} reading ${point(original.returned_point)} · ` +
-      `residual ${original.residual.toExponential(3)} EX-TENT.` : ""
+      `residual ${original.residual.toExponential(3)} EX-TENT.` +
+      (placement ? ` The signed placement from this authorized section and datum into ${placement.receiver.door} ` +
+        `(${placement.receiver.pocket}, ${placement.receiver.face}) and its inverse are missing.` : "") : ""
   }
 
   showHeadTail(course) {

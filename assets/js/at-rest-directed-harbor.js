@@ -816,6 +816,10 @@ export class DirectedHarbor {
           ...contacts.map(contact => contact.face + " · " + point(contact.forward.point)),
           "Separate structural comparison · gap " + structural.magnitude.toFixed(12) + " EX-TENT",
           ...(join ? [missingDoor[join.first_missing]] : []),
+          ...(join?.placement ? [
+            `The required placement runs from the authorized section and original datum to ${join.placement.receiver.door} ` +
+              `(${join.placement.receiver.pocket}, ${join.placement.receiver.face}) and back to the same original datum.`
+          ] : []),
           ...materialCourse,
           ...(registration ? [
             "Known registered CENTER and own Seat occasion " + registration.scope.seat_occasion +

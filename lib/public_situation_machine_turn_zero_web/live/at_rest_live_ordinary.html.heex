@@ -370,6 +370,16 @@
               </select>
             </label>
             <label>
+              Compare opening rays
+              <select id="at-rest-rooming-ray">
+                <option value="own">Filed Door bearing</option>
+                <option value="linear">Linear HALF from the Seat</option>
+                <option value="angular">Angular HALF from the Seat</option>
+                <option value="centered_ray">From plan center to the same boundary mark</option>
+                <option value="moved_origin">Move the origin, keep the filed bearing</option>
+              </select>
+            </label>
+            <label>
               Signed chart
               <select id="at-rest-gallery-regard-chart">
                 <option value="A">A</option>
@@ -608,6 +618,9 @@
         <details id="at-rest-rooming-plan" hidden>
           <summary>EIGHT plan and Horse Stanchion</summary>
           <pre id="at-rest-rooming-plan-reading" class="whitespace-pre-wrap"></pre>
+          <a href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/580f9280405638bd5a2df981536a984a9b69cf02/docs/architecture/inspectioning/machine-atlas/cr290/gallery-bearings.html">
+            K-03 Gallery Plating
+          </a>
         </details>
         <p id="at-rest-first-turn-offer" role="status" hidden></p>
         <output id="at-rest-approach-terminal" hidden></output>
