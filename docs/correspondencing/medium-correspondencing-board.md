@@ -10,6 +10,8 @@ December 27 Pacific · [Medium ALONGSIDE WITH the Human · CR-292 Door ONE · re
 
 ## Medium 447cdb1b · ALONGSIDE WITH the Human
 
+December 27 Pacific · [Medium 447cdb1b · Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/26821b4e4813acd6894066be34088145cc3403c4/docs/correspondencing/standing-down-2026-12-27-medium-unflagged-447cdb1b.md) · NO FLAG. Only this Standing closes upon verification. Concurrent custody unchanged.
+
 December 27 Pacific · [Medium 447cdb1b · Incoming Receiving · NO FLAG](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/447cdb1b0f843c379b5ee7e6c58f7175eb138606/docs/correspondencing/receiving-2026-12-27-medium-alongside-unflagged-5f57e647.md) · Additional ordinary Correspondencing Standing FROM HERE. CR-291 and CR-292 custody unchanged. AT REST YELLOW · TURN ZERO.
 
 ## Medium ecb012ef · General unflagged Standing
