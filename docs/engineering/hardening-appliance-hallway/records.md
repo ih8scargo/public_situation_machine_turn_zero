@@ -1656,3 +1656,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-292 fixed SIX and reversible SEVENTH · Worked Return](gobbs-groundward-standing/cr292-six-pivot/interim.md) · Fixed SIX and original EIGHT, radial Station 24 trial, exact Return and the finite .005 receiver miss.
 
 [Gobbs CR-292 documentary Stationing 28 · Receiving](gobbs-groundward-standing/cr292-stationing/receiving.md) · Exact prior pivot, separate reciprocal registers, and the original 24 interference.
+
+[Gobbs CR-292 Stationing 28 and the ordinary THROUGH-ALONG · Worked Return](gobbs-groundward-standing/cr292-stationing/interim.md) · Full native 0–32, separate reciprocal readings and exact ordinary Return with the fixed Station 24 interference.
