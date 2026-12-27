@@ -209,7 +209,7 @@ export class RuggingSteering {
       `View ${chart} · G ${xyz(frame.ground)} · ordered FOUR ${frame.four.map(xyz).join(" → ")} · UP ${xyz(frame.up)}.`,
       `Circle meets side middles at ${ground.radius} and corners in the extended trial at ${ground.corner_radius} EX-TENTS. FORE EDGE ${ground.fore_edge.map(xyz).join(" → ")} in A.`,
       `Upright comparison center ${xyz(upright.center)} · returned planar residual ${upright.inverse_residual} EX-TENT. Groundward-to-upright mounting held.`,
-      `Unrolling A ${[ground.unrolling.start, ground.unrolling.monitor_plane, ground.unrolling.floor_trial].map(xyz).join(" → ")}. The floor trial misses the finite opening. Rugging furnishes the prepared substration; the Road retains its own source and re-rolling.`,
+      `Unrolling A ${[ground.unrolling.start, ground.unrolling.monitor_plane, ground.unrolling.floor_trial].map(xyz).join(" → ")}. The Floor trial crosses the registered plane below the physical Monitor. Mounted passage through the opening remains held. Rugging furnishes the prepared substration; the Road retains its own source and re-rolling.`,
       `Seat ${xyz(frame.seat)} · eye ${xyz(frame.eye)} · sacral ${xyz(frame.sacral)}. PRETEND sacral orbit radius ${body.radius}, diameter ${body.diameter} EX-TENT. ${body.orbit.map(row => `Q${row.quarter} ${xyz(row.point)} · ${row.stock.join(", ") || "clear stock"}`).join(" / ")}.`,
       `COB UP BY ONE from TABLE ${xyz(body.table)} to ${xyz(body.table_up)} in A. The calibrated FIVE .01 OUT has its separate signed bearing.`,
       `Eye Bar trial ${bar.ordered_bar.map(xyz).join(" → ")} · Monitor offset ${xyz(bar.offset)} in A · signed Ribbon joint held.`,

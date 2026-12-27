@@ -150,8 +150,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteering do
       start: ground,
       monitor_plane: through_plane,
       floor_trial: endpoint,
-      through_opening:
+      registered_plane_hit:
         ProjectioningManifold.finite_incidence(monitor["corners"], ground, sub(endpoint, ground)),
+      opaque_monitor_hit: ProjectioningManifold.monitor_between(ground, endpoint),
       floor_supported: foot_inside?(endpoint, world["eight"]),
       source: "Rugging instruction · Groundward native Floor and reliable Monitor face",
       mounted_join: nil

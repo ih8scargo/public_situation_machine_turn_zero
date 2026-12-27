@@ -12,7 +12,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteeringTest do
     assert ground.midpoints == [[3, 0, -1], [5, 0, -3], [3, 0, -5], [1, 0, -3]]
     assert ground.fore_edge == [[2.94, 0, -2.94], [3.06, 0, -2.94]]
     assert ground.unrolling.floor_supported
-    refute ground.unrolling.through_opening.inside
+    assert ground.unrolling.registered_plane_hit.inside
+    assert ground.unrolling.opaque_monitor_hit == nil
+    assert ground.unrolling.mounted_join == nil
     assert ground.attachment == nil
     assert reading.upright.inverse_residual < 1.0e-9
     assert reading.upright.supported_mount == nil
