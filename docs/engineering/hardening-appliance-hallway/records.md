@@ -1722,3 +1722,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-290 intervening Standings supplement · EARLINE FROM HERE, FROM HERE · Tail B.** [Tail B Entering Return](earline-tail-cr290-intervening-entering.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr290-intervening-entering/return.json).
 
 - **CR-290 connected three-Square ledge · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal Worked Return](earline-tail-cr290-three-squares.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr290-three-squares/return.json).
+
+- **CR-290 Motor Cards and Caging continuation · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr290-motor-receiving.md).
