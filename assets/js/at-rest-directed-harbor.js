@@ -445,6 +445,7 @@ export class DirectedHarbor {
     const {numbered_wall: wall} = hinge
     const orientation = this.part("wall-origin").value
     const number = cell => wall.labels[cell][orientation]
+    const location = coordinates => `(${coordinates.join(", ")})`
     const [five, six, two] = wall.course
     const distance = (a, b) => Math.hypot(...a.map((value, i) => value - b[i]))
     const [from, center, toward] = wall.signed_course
@@ -452,8 +453,8 @@ export class DirectedHarbor {
     const chord = distance(from, toward)
     const account =
       `Prepared ${wall.course.map(number).join(" → ")} · ${wall.course.join(" → ")}. ` +
-      `Crease CENTER ${number(six)} at ${point(wall.crease_center.local)} · direct reflection of ${number(five)} to ` +
-      `${number(two)} crosses ${wall.direct_crossing.vertex} at ${point(wall.direct_crossing.local)}. ` +
+      `Crease CENTER ${number(six)} at ${location(wall.crease_center.local)} · direct reflection of ${number(five)} to ` +
+      `${number(two)} crosses ${wall.direct_crossing.vertex} at ${location(wall.direct_crossing.local)}. ` +
       `Through CENTER ${developed.toFixed(6)} EX-TENT · spatial chord ${chord.toFixed(6)} EX-TENT. ` +
       `Return ${wall.return.map(number).join(" → ")} recovers the same cells. ` +
       "The authored Wall numbering, same terminal, preceding Tail, signed receiving YT and installed support are still needed for passage."
