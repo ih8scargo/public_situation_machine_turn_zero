@@ -332,8 +332,22 @@ try {
         })
         assert.match(await planReadout.textContent(), /PRETENDING.*offset 0 · 0 · -0.1 EX-TENT/)
         assert.deepEqual(await read(), galleryStanding)
+        const virtualLimit = () => $("hook").evaluate(el =>
+          window.liveSocket.owner(el).getHook(el).appliance.roomingRegard.virtual.first_limit)
+        let verdict
+        for (const offset of ["0.125000011", "0.125000021"]) {
+          await $("rooming-offset-x").fill(offset)
+          await $("rooming-virtual-preview").press("Enter")
+          await $("native-status").getByText(new RegExp(`native offset ${offset.replace(".", "[.]")}`)).waitFor()
+          const limit = await virtualLimit()
+          if (verdict) assert.equal(limit, verdict)
+          verdict = limit
+        }
+        await $("rooming-pocketing").selectOption("1")
+        await $("native-status").getByText(/PRETEND viewpoint in chart B.*Pocketing 1/).waitFor()
         await $("rooming-virtual-return").press("Enter")
         await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === view, registered)
+        assert.equal(await $("rooming-pocketing").inputValue(), "0")
         assert.equal(await $("rooming-virtual-preview").evaluate(el => document.activeElement === el), true)
         await $("gallery-regard-chart").selectOption("A")
         await $("rooming-ray").selectOption("own")

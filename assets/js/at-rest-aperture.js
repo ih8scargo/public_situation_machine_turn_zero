@@ -353,7 +353,7 @@ class Aperture {
     const scoop = this.element("scoop")
     if (scoop) mountScoop(scoop, this.abort.signal)
     this.listen(this.element("rooming-pocketing"), "change", () => {
-      if (this.roomingRegard?.virtual) this.inspectRoomingRay()
+      if (this.roomingRegard?.virtual || this.roomingRegard?.inspectionRequest) this.inspectRoomingRay()
       else this.updateRoomingView()
     })
     this.listen(this.element("rooming-virtual-preview"), "click", () => this.inspectRoomingRay())
@@ -4553,6 +4553,7 @@ class Aperture {
     const regard = this.roomingRegard
     if (!regard) return
     const target = Number(this.element("rooming-pocketing").value)
+    regard.registeredPocketing = String(target)
     const {eye, toward, gallery} = regard.reading
     const pocket = gallery.pockets[target - 1]
     for (const [index, drawing] of regard.cameraDrawings.entries()) {
@@ -4670,6 +4671,7 @@ class Aperture {
     regard.inspectionRequest = null
     if (!regard.registeredView) return
     this.model.view = regard.registeredView
+    this.element("rooming-pocketing").value = regard.registeredPocketing
     regard.registeredView = regard.virtual = null
     regard.capDrawing.visible = true
     for (const part of [...regard.virtualDrawing.children]) {
@@ -4948,7 +4950,7 @@ class Aperture {
       if (virtual) {
         account = `You are still seated at the Horse Stanchion. PRETEND viewpoint in chart ${chart}, ${room.id} ${virtual.target}. ` +
           galleryLimits[virtual.first_limit] +
-          ` Origin ${formatValue(virtual.charts[chart].origin)} · heading ${formatValue(virtual.yaw)}° · elevation ${formatValue(virtual.pitch)}°. Return to the registered view or Back to Gallery.`
+          ` Origin ${virtual.charts[chart].origin.join(" · ")} · native offset ${virtual.offset.join(" · ")} · heading ${virtual.yaw}° · elevation ${virtual.pitch}°. Return to the registered view or Back to Gallery.`
       }
       const cap = virtual ? virtual.cap : regarding.tableCamera
         ? (pocket ? pocket.camera_cap : selected.opening.camera_door.cap)

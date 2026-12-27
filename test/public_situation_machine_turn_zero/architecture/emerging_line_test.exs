@@ -55,7 +55,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmergingLineTest do
     for chart <- ["A", "B"] do
       frame = charts[chart]
       assert Enum.map(frame.ring.forward, &List.last(&1.address)) == Enum.to_list(20..26)
-      assert Enum.map(frame.ring.reciprocal, &List.last(&1.address)) == Enum.to_list(32..26)
+      assert Enum.map(frame.ring.reciprocal, &List.last(&1.address)) == Enum.to_list(32..26//-1)
       assert List.last(frame.ring.forward) == List.last(frame.ring.reciprocal)
       assert frame.ring.interval_degrees == 11.25
       assert frame.u13.purchase == 0.5
