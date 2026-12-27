@@ -1768,3 +1768,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-291 Common EIGHT continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr291-common-eight-receiving.md) · [Interim Return](earline-head-cr291-common-eight-interim.md) · [Worked Return](earline-head-cr291-common-eight-entering-worked.md).
 
 - **CR-291 PARTICULARIZING THROUGH THE COMMON EIGHT FROM THIS ONE HERE · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr291-receiving.md).
+
+- **CR-291 Particularizing through the Common Eight from this One HERE · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal Entering Worked Return](earline-tail-cr291-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr291-entering/return.json).
