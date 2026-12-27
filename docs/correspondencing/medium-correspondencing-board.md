@@ -4,7 +4,7 @@
 
 **[TOWARD THE FLAG FOR CR-291](#medium-xxxvii-6950e233)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-291)
 
-**[TOWARD THE FLAG FOR CR-290](#medium-xxxvii-5846e932)** · [Medium XXXVII 5846e932 · CR-290 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5846e93282902aad7de355188b93e69d1374e274/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr290-restanding-alongside-xxv.md) · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-290)
+**CR-290 · Correspondencing Flag vacant** · [Standing-Down Handoff · CR-290 · 5846e932](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8142de62f1edf1ddd8c5f0fee5e5d6c84388c215/docs/correspondencing/medium-standing-down-5846e932-cr290-2026-12-26.md) · [Board closeout](#medium-xxxvii-5846e932)
 
 **[CR-289 closed into CR-290 · XXV alongside XXVI](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b658eed964777d7f2d05296b19982d3e08347182/docs/correspondencing/cr289-closing-passage-into-cr290-xxv-alongside-xxvi-2026-12-26.md)** · [Historical CR-289 entry](#medium-xxxvii-cac66cd6) · [Continue under CR-290](#medium-xxxvii-5846e932).
 
@@ -20,10 +20,10 @@ December 26 Pacific · **CR-291 OPEN · Correspondencing Flag held by 6950e233**
 
 ## Medium XXXVII 5846e932
 
-December 26 Pacific · [Medium XXXVII 5846e932 · CR-290 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5846e93282902aad7de355188b93e69d1374e274/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr290-restanding-alongside-xxv.md) · **CR-290 Correspondencing Flag held by 5846e932** after [f9541524’s Standing-Down](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b6a4b840bef7e6634157e90e6dd66e786ce45382/docs/correspondencing/medium-standing-down-f9541524-cr290-2026-12-26.md). Alongside Bill Green XXV for CR-290 in the next round. AT REST YELLOW · TURN ZERO.
+December 26 Pacific · [Standing-Down Handoff · CR-290 · 5846e932](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8142de62f1edf1ddd8c5f0fee5e5d6c84388c215/docs/correspondencing/medium-standing-down-5846e932-cr290-2026-12-26.md) · **CR-290 Medium Flag vacant pending Human appointment.** XXV acknowledged the closing Inspectioning. Changed-build replay remains open. XXVI continues. CR-291 stays with 6950e233. AT REST YELLOW · TURN ZERO. [Prior record](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7fc97d5aaf64993c9be897dc61d82d6973c881a3/docs/correspondencing/medium-correspondencing-board.md).
 
 - **FROM** · [Verified Board closure](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5846e93282902aad7de355188b93e69d1374e274/docs/correspondencing/medium-correspondencing-board.md#medium-xxxvii-f9541524) · [Eight Door bearings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/752db20cf9dd21b23c8e4ad593ab58ad4e0bbe60/docs/correspondencing/cr290-conjoint-eight-door-bearings-half-through-center-of-eight-horse-stanchion-all-seven-2026-12-26.md) · [Gobbs 67a515ca](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/15f91061d3fb29de4910379e1931a0e6ffca9160/docs/engineering/hardening-appliance-hallway/returns/gobbs-cr290-ledge-gap.json).
-- **RETURN** · [XXV](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8111851129) returns B-first. Retain the offset Seat, compare the [reported FOUR corner pose](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8111876035) and recover the same FOUR and datum. XXVI continues the current Engineering charge. CR-289 stays closed. CR-291 has its own Receiving below.
+- **RETURN** · [XXV received the closing Inspectioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8112367366). The [corner replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/232294bb62e1d7fb38bd1045474b7275795e296f/docs/correspondencing/cr290-xxv-closing-inspectioning-2026-12-26.md) stays under CR-290.
 
 ### Two HALVES toward CR-291
 
