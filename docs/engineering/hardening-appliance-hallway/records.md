@@ -1725,4 +1725,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-290 Motor Cards and Caging continuation · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr290-motor-receiving.md).
 
-- **CR-290 Motor Cards continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr290-motor-cards-receiving.md) · [Interim Return](earline-head-cr290-motor-cards-interim.md).
+- **CR-290 Motor Cards continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr290-motor-cards-receiving.md) · [Interim Return](earline-head-cr290-motor-cards-interim.md) · [Worked Return](earline-head-cr290-motor-cards-entering-worked.md).
