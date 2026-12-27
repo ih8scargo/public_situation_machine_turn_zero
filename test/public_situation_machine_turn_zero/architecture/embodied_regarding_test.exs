@@ -74,6 +74,38 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegardingTest do
     assert %{refusal: _} = AtRestEmbodiedCob.seated_eye_offset("C")
   end
 
+  test "the source Eye Bar stands through bodily pivoting and Return in both charts" do
+    for chart <- ~w(A B) do
+      read = &EmbodiedRegarding.read(&1, "monitorPlane", nil, chart)
+      resting = read.(0)
+      bar = resting["eyeBar"]
+      direction = if chart == "A", do: [0, 0, 1], else: [0, 1, 0]
+
+      assert bar["origin"] == CardRelationings.point([3, 1.63, -3], chart)
+      assert bar["tip"] == CardRelationings.point([3, 1.63, -1.7], chart)
+      assert bar["origin"] == resting["eye"]["origin"]
+      assert bar["direction"] == direction
+      assert_in_delta bar["length"], 1.30, 1.0e-12
+      assert bar["independentMotion"] == "HELD"
+
+      for {degrees, expected_drift} <- [
+            {45, 0.133939201},
+            {-45, 0.133939201},
+            {90, 0.247487373},
+            {-90, 0.247487373}
+          ] do
+        moved = read.(degrees)
+        offset = moved["eyeBar"]["poseOffset"]
+        assert_in_delta :math.sqrt(Enum.sum(Enum.map(offset, &(&1 * &1)))), expected_drift, 1.0e-9
+        assert Map.delete(moved["eyeBar"], "poseOffset") == Map.delete(bar, "poseOffset")
+        refute moved["eye"]["direction"] == direction
+        assert moved["light"] == resting["light"]
+        assert moved["camera"] == resting["camera"]
+        assert read.(0) == resting
+      end
+    end
+  end
+
   test "Station 24 refuses on the intact Pan and reads the detached aperture independently" do
     a = ConjointZero.seat_pan("A")
     b = ConjointZero.seat_pan("B")

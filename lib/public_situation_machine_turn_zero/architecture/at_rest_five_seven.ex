@@ -189,7 +189,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
     read = fn degrees ->
       degrees
       |> EmbodiedRegarding.read("nearPlane", nil, chart)
-      |> Map.take(~w(degrees axis seat sacral eye light))
+      |> Map.take(~w(degrees axis seat sacral eye eyeBar light camera))
     end
 
     neutral = read.(0)

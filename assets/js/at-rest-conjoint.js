@@ -809,12 +809,14 @@ export class AtRestConjoint {
     const format = vector => vector.map(value => value.toFixed(6)).join(", ")
     const travelFrom = (from, to) => Math.hypot(...to.map((v, i) => v - from[i])).toFixed(6)
     const travel = eye => travelFrom(starting.eye, eye)
+    const bar = sacral.neutral.eyeBar
     this.yawReading.textContent = [
       `View ${this.chart}. Signed yaw axis ${format(signed(yawAxis, [0, 0, 0]))}. Signed elevation axis ${format(signed(elevationAxis, [0, 0, 0]))}.`,
       ...[["Current camera", starting], ["Orbit about fixed target", orbit], ["Look from fixed Eye", fixedEye]].map(([label, pose]) =>
         `${label} · Eye ${format(signed(pose.eye, origin))} · Eye travel ${travel(pose.eye)} · target ${format(signed(pose.target, origin))} · direction ${format(signed(pose.direction, [0, 0, 0]))} · yaw ${pose.yaw.toFixed(6)} rad · elevation ${pose.elevation.toFixed(6)} rad · range ${pose.range.toFixed(6)} · zoom ${pose.zoom.toFixed(6)}.`),
       `Orbital OAG PRETENDING · signed reference ${format(oag.origin)} · East / North / UP ${oag.axes.map(format).join(" / ")} · target ${format(oag.here.toward)}. Invariant ${oag.here.invariant.toFixed(2)} · apparent ${oag.here.trials.map(row => row.apparent.toFixed(2)).join(" / ")} EX-TENTS. Displaced reference ${format(oag.displaced_control.displaced)} · reference travel ${travelFrom(oag.origin, oag.displaced_control.displaced)} · fixed-origin inverse residual ${oag.displaced_control.wrong_fixed_origin_residual.toFixed(6)}.`,
-      `Embodied Sacral PRETENDING · pivot ${format(sacral.turned.sacral)} · signed axis ${format(sacral.turned.axis)} · Eye ${format(sacral.neutral.eye.origin)} toward ${format(sacral.turned.eye.origin)} · direction after rotation ${format(sacral.turned.eye.direction)} · Eye travel ${sacral.eye_travel.toFixed(9)}. Seat ${format(sacral.turned.seat)} and Light ${format(sacral.turned.light.origin)} stay fixed at ${sacral.turned.degrees}°. ${sacral.source}.`
+      `EYE BAR FOR REGARDING · reliable seated Eye ${format(bar.origin)} · source tip ${format(bar.tip)} · direction ${format(bar.direction)} · length ${bar.length.toFixed(2)} ${bar.units}. Independent bar motion ${bar.independentMotion} · needs an appointed axis, signed travel and finite support. ${bar.source}.`,
+      `Embodied Sacral PRETENDING · pivot ${format(sacral.turned.sacral)} · signed axis ${format(sacral.turned.axis)} · Eye ${format(sacral.neutral.eye.origin)} toward ${format(sacral.turned.eye.origin)} · direction after rotation ${format(sacral.turned.eye.direction)} · Eye travel ${sacral.eye_travel.toFixed(9)}. Seat ${format(sacral.turned.seat)}, Main Projectioning Light ${format(sacral.turned.light.origin)} and TABLE Camera ${format(sacral.turned.camera)} stay fixed at ${sacral.turned.degrees}°. ${sacral.source}.`
     ].join("\n")
     this.yawReading.hidden = false
     this.yawStatus.textContent = "Signed comparison ready. The seated locality and live view stand."

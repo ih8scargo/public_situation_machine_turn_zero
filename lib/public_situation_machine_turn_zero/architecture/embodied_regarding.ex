@@ -199,10 +199,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding do
     fittings = medium["machinePiece"]["fittings"]
     hips = hip_sections(medium, swing)
     cup = medium["soundCup"]
-    [[eye, eye_tip] | _] = fittings["human-bearing"]
+    [[seated_eye, eye_tip] | _] = fittings["human-bearing"]
     [[light, light_tip]] = fittings["main-projection"]
 
-    eye = ray(swing.(eye), rotate.(sub(eye_tip, eye)))
+    bar = sub(eye_tip, seated_eye)
+    eye = ray(swing.(seated_eye), rotate.(bar))
     sacral = ray(pivot, rotate.(medium["wedging"]["sacralToCenter"]))
     light = ray(light, sub(light_tip, light))
 
@@ -254,6 +255,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding do
         "reClasping" => [chart.(swing.(cup)), chart.(pivot), chart.(medium["seat"])]
       },
       "eye" => ray_chart.(eye),
+      "eyeBar" => %{
+        "source" => "TraversalingPurchase.medium/0#/machinePiece/fittings/human-bearing/0",
+        "units" => "EX-TENT",
+        "origin" => chart.(seated_eye),
+        "tip" => chart.(eye_tip),
+        "direction" => direction.(unit(bar)),
+        "length" => norm(bar),
+        "poseOffset" => direction.(sub(eye.origin, seated_eye)),
+        "independentMotion" => "HELD"
+      },
       "sacralRay" => ray_chart.(sacral),
       "light" => ray_chart.(light),
       "rayParameters" => parameters,
