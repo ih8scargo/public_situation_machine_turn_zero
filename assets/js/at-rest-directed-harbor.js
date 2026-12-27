@@ -602,6 +602,10 @@ export class DirectedHarbor {
       return
     }
     if (this.lessonRequest || (decision && !this.lesson?.actions.includes(decision))) return
+    const nextDecision = {help:"enter", cancel:"help"}[decision]
+    const active = this.panel.ownerDocument.activeElement
+    const returnFocus = nextDecision && active?.dataset.lessonDecision === decision &&
+      part("lesson-actions").contains(active)
     const request = this.lessonRequest = Symbol()
     this.lessonControls()
     host.appliance.sendPreference("at-rest-incoming-five", {
@@ -619,6 +623,11 @@ export class DirectedHarbor {
         return
       }
       this.renderLesson(reply.lesson, reply.lesson_refusal)
+      if (returnFocus && this.panel.ownerDocument.activeElement === this.panel.ownerDocument.body) {
+        const next = reply.lesson.actions.includes(decision) ? decision : nextDecision
+        part("lesson-actions").querySelector(`[data-lesson-decision="${next}"]:enabled`)
+          ?.focus({preventScroll:true})
+      }
     })
   }
 

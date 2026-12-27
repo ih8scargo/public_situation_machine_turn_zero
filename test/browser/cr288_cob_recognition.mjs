@@ -8,8 +8,9 @@ const wobbling = process.env.PSM_CR289_WOBBLING === "1"
 const fiveStations = process.env.PSM_CR290_STATIONS === "1"
 const lessons = process.env.PSM_CR290_COB === "1"
 const motorCards = process.env.PSM_CR290_MOTOR === "1"
+const motorOffices = process.env.PSM_CR290_MOTOR_OFFICES === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
-assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404|4406|4408|4410|4412|4414)\/machine\/at-rest$/)
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404|4406|4408|4410|4412|4414|4416)\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
 const browser = await chromium.launch({
@@ -150,6 +151,26 @@ async function checkOwn(profile) {
         }
         if (expected === "past") {
           assert.ok(Math.abs(current.line_comparison.held - current.line_comparison.preview - 0.01) < 1e-9)
+        }
+        if (motorOffices && ordinal === 5) {
+          const bilateral = read.door_bilateral
+          assert.equal(bilateral.targets.length,5)
+          assert.equal(bilateral.sides.length,2)
+          assert.ok(bilateral.sides.every(side => side.arms.length === 5))
+          assert.deepEqual(bilateral.four,current.face.four)
+          assert.deepEqual(bilateral.held,current.point)
+          assert.ok(Math.abs(bilateral.door_limit.maximum - 0.17) < 1e-9)
+          assert.ok(Math.abs(bilateral.door_limit.available - 0.1275) < 1e-9)
+          assert.equal(bilateral.door_limit.authorized_wall_maximum,null)
+          assert.equal(bilateral.filed_zero_receiving,null)
+          const controls = control("bilateral-five")
+          if (await controls.getAttribute("open") === null) await human.press(controls.locator(":scope > summary"))
+          await control("bilateral-side").selectOption("within_voice")
+          await control("bilateral-target").selectOption("center")
+          await control("bilateral-status").getByText(/WITHIN.*center/).waitFor()
+          await control("bilateral-side").selectOption("across_cage")
+          await control("bilateral-status").getByText(/OVER ACROSS.*center/).waitFor()
+          assert.equal(await control("bilateral-target").inputValue(),"center")
         }
         if (prior) assert.equal(read.native_return_to, prior.card)
         prior = {chart:read.chart,card:read.card}
@@ -580,6 +601,15 @@ async function checkOwn(profile) {
     assert.deepEqual(opened.markers, [true, false])
     assert.deepEqual(opened.native.bar.native_point, crossed.bar.native_point)
     assert.deepEqual(opened.native.first_touch, seated.native.first_touch)
+    if (motorOffices) {
+      const card = name => page.locator(`#ninth-course-${name}`)
+      await human.press(card("open"))
+      await card("card").selectOption("2")
+      await card("held-door-status").getByText(/You released the Door ONE Cross/).waitFor()
+      await human.press(card("return"))
+      await card("sign").waitFor({state:"hidden"})
+      assert.equal((await human.snapshot()).native.token,null)
+    }
 
     // Elect A-first and recover the same Cross in B.
     const previousTicket = opened.native.bar.ticket
@@ -648,7 +678,7 @@ async function checkOwn(profile) {
   }
   await human.ctx.close()
   return {door:first.door, charts:["A","B"], turn:0, explicitLock:true, distinctCross:true, exactReturn:true,
-    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling, commonSquare:wobbling, fiveStations, threeSquares:fiveStations, motorCards}
+    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling, commonSquare:wobbling, fiveStations, threeSquares:fiveStations, motorCards, motorOffices}
 }
 
 async function checkHailing(pair) {
@@ -775,6 +805,8 @@ async function checkHailing(pair) {
     const lessonStatus = pupil.part("ex-lesson-status")
     const established = pupil.part("ex-lesson-private")
     const click = action => pupil.press(established.locator(`[data-lesson-decision="${action}"]:enabled`))
+    const focused = action => pupil.page.waitForFunction(action =>
+      document.activeElement.dataset.lessonDecision === action, action)
     const revealLesson = async chart => {
       await pupil.part("harbor-chart").selectOption(chart)
       await pupil.fill(pair.invitation)
@@ -793,6 +825,7 @@ async function checkHailing(pair) {
     await click("start")
     await click("help")
     await lessonStatus.getByText(/asked for the comparison/).waitFor()
+    if (motorOffices) await focused("enter")
     await click("enter")
     await click("resume")
     await click("continue")
@@ -813,18 +846,29 @@ async function checkHailing(pair) {
     await lessonStatus.getByText(/came back to that mark/).waitFor()
     await click("continue")
     await lessonStatus.getByText(/You reached ‘C follows B’/).waitFor()
-    const routes = await pupil.part("ex-lesson-routes").locator("li").allTextContents()
-    assert.deepEqual(routes, [
+    const expected = [
       "A precedes B → C follows B",
       "A precedes B → Requested comparison → Entered comparison → Returned to A precedes B → C follows B",
       "A precedes B → Requested comparison → Declined comparison → C follows B",
       "A precedes B → Requested comparison → Declined comparison → Requested comparison → Entered comparison → Returned to A precedes B → C follows B"
-    ])
+    ]
+    if (motorOffices) {
+      await click("start")
+      await click("help")
+      await focused("enter")
+      await click("cancel")
+      await focused("help")
+      await click("continue")
+      expected.push("A precedes B → Requested comparison → Cancelled help → C follows B")
+      await lessonStatus.getByText(/You reached ‘C follows B’/).waitFor()
+    }
+    const routes = await pupil.part("ex-lesson-routes").locator("li").allTextContents()
+    assert.deepEqual(routes, expected)
     assert.equal((await outcome()).elected_lesson_result, null)
     await pupil.page.reload()
     await pupil.open()
     await revealLesson(other)
-    await lessonStatus.getByText(/came back to that mark/).waitFor()
+    await lessonStatus.getByText(motorOffices ? /You reached ‘C follows B’/ : /came back to that mark/).waitFor()
     assert.deepEqual(await pupil.part("ex-lesson-routes").locator("li").allTextContents(),routes)
     assert.equal((await pupil.snapshot()).standing.turn,recipientBefore.standing.turn)
     const currentStage = await stage(other)

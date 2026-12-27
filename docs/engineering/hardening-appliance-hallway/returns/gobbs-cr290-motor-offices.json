@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "1a355daafb1cbc7b1cc064bd0b57095e5bd1ec72",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr290-motor-offices.json"
+  },
+  "candidate": "d0ab0ca0d88cd533e1054bbab64b46621cdf235f",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The authenticated Cross retains its own FOUR through both prepared approaches and ten side/target reads. Current signed datum, independent Bar and prepared Door ONE maximum remain recoverable. The authorized receiving transform, Wall/PITON maximum and mounted support remain unresolved."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Forty native Card faces retain their own subjects and Return. Signed EIGHT reciprocal and exterior, prepared Station 26 and winding wrap are separately exercisable. The Student retains private histories, exact resumption and Help/Cancel focus under the current grant."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "67 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The full native suite recorded 914 tests, 1 failure, 1 skipped. The sole failure reproduced the inherited signed SOUNDING assertion for the unavailable sensory resource `assets/js/app.js`.",
+      "evidence": {
+        "commit": "e6a71177060234faa7798fe049cc8db8ec3c64b6",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-motor-offices/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Connected Chromium exercised the canonical held Cross through both Card chart orders, both prepared bilateral approaches, ten signed target comparisons, the Door-local bound, explicit release and exact Return. Two authenticated Card owners recovered forty native faces, reciprocal and exterior EIGHT, prepared Station 26 and the winding wrap. Both authenticated Harbor directions recovered the original mark and receiving Seat, preserved the first missing Door transform, verified the private lesson routes, Help and Cancel, and withdrew the prior grant. Supplier acquisition was seeded.",
+      "evidence": {
+        "commit": "e6a71177060234faa7798fe049cc8db8ec3c64b6",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-motor-offices/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr290-motor-offices",
+      "served": "d0ab0ca0d88cd533e1054bbab64b46621cdf235f",
+      "check": "test/browser/cr288_cob_recognition.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}

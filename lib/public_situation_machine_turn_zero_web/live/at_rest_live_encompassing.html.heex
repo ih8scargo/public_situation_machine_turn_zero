@@ -55,6 +55,67 @@
           <ul id="ninth-course-held-door-values"></ul>
         </details>
       </section>
+      <button id="ninth-course-local-reading" type="button" hidden>Find the ordinary control</button>
+      <details id="ninth-course-bilateral-five" hidden>
+        <summary>Both approaches through FIVE</summary>
+        <label for="ninth-course-bilateral-side">Approach</label>
+        <select id="ninth-course-bilateral-side">
+          <option value="within_voice">WITHIN · Voice and Slate</option>
+          <option value="across_cage">OVER ACROSS · Cage opening</option>
+        </select>
+        <label for="ninth-course-bilateral-target">FIVE target</label>
+        <select id="ninth-course-bilateral-target"></select>
+        <p id="ninth-course-bilateral-status" role="status"></p>
+        <details>
+          <summary>Signed side, target and FOUR Return</summary>
+          <ul id="ninth-course-bilateral-values"></ul>
+        </details>
+      </details>
+      <details id="ninth-course-cage-face" hidden>
+        <summary>EIGHT · signed Cage face</summary>
+        <label for="ninth-course-cage-cell">Native cell address</label>
+        <input id="ninth-course-cage-cell" type="text" value="EIGHT/3/3/3" />
+        <label for="ninth-course-cage-normal">Face axis and sign</label>
+        <select id="ninth-course-cage-normal">
+          <option :for={face <- ~w(X/-1 X/1 Y/-1 Y/1 Z/-1 Z/1)} value={face} selected={face == "Y/1"}>
+            {face}
+          </option>
+        </select>
+        <button id="ninth-course-cage-read" type="button">Regard selected face</button>
+        <button id="ninth-course-cage-opposite" type="button" disabled>Regard opposite face</button>
+        <p id="ninth-course-cage-status" role="status"></p>
+        <details>
+          <summary>Ordered face and reciprocal source</summary>
+          <ul id="ninth-course-cage-values"></ul>
+        </details>
+      </details>
+      <details id="ninth-course-signed-winding" hidden>
+        <summary>Prepared winding and inverse</summary>
+        <button id="ninth-course-winding-start" type="button">Regard winding origin</button>
+        <button id="ninth-course-winding-back" type="button" disabled>Previous winding station</button>
+        <button id="ninth-course-winding-next" type="button" disabled>Next winding station</button>
+        <p id="ninth-course-winding-status" role="status"></p>
+        <details>
+          <summary>Signed axis, sample and phase</summary>
+          <ul id="ninth-course-winding-values"></ul>
+        </details>
+      </details>
+      <details id="ninth-course-prepared-stations" hidden>
+        <summary>Prepared Station and Hip regard</summary>
+        <label for="ninth-course-prepared-station">Signed Station</label>
+        <select id="ninth-course-prepared-station"></select>
+        <label for="ninth-course-hip-pitch">Hip pitch around sacral S</label>
+        <select id="ninth-course-hip-pitch">
+          <option value="0">Neutral</option>
+          <option value="45">Up 45°</option>
+          <option value="-45">Down 45°</option>
+        </select>
+        <p id="ninth-course-prepared-station-status" role="status"></p>
+        <details>
+          <summary>Signed Station source and inverse</summary>
+          <ul id="ninth-course-prepared-station-values"></ul>
+        </details>
+      </details>
       <details id="ninth-course-shared-seat">
         <summary>Approved shared Traversaling Seat</summary>
         <p>

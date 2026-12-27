@@ -156,6 +156,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGoldRing do
     }
   end
 
+  def card_purchase(%{cross_released: true}, _chart),
+    do: %{
+      state: :released,
+      first_missing: "You released the Door ONE Cross. You can elect a new point."
+    }
+
   def card_purchase(%{bar_available: true}, _chart),
     do: %{state: :open, first_missing: "Elect the current Door ONE Cross at your held Pocketing."}
 

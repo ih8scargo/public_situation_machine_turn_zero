@@ -83,6 +83,38 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBilateralPurchasing 
     }
   end
 
+  @doc "Bound a prepared Door ray by its own signed FOUR, with no Wall admission."
+  def door_limit([a, b, _, d], center, held, [u, v, 0]) do
+    axes = [u, v]
+    extent = norm(sub(held, center))
+
+    limits =
+      [norm(sub(b, a)) / 2, norm(sub(d, a)) / 2]
+      |> Enum.zip(axes)
+      |> Enum.flat_map(fn {half, ordinate} ->
+        if abs(ordinate) > @epsilon, do: [half / abs(ordinate)], else: []
+      end)
+
+    with true <- extent > @epsilon and limits != [],
+         scale_limit when scale_limit >= 1 <- Enum.min(limits) do
+      maximum = extent * scale_limit
+      remaining = maximum - extent
+
+      %{
+        scope: :prepared_door_one,
+        maximum: maximum,
+        appointed: extent,
+        available: remaining,
+        appointed_share: extent / maximum,
+        available_share: remaining / maximum,
+        boundary: add(center, scale(sub(held, center), scale_limit)),
+        authorized_wall_maximum: nil
+      }
+    end
+  end
+
+  def door_limit(_, _, _, _), do: nil
+
   defp arm(side, %{id: id, point: point}, scope, chart) do
     scope = Map.merge(scope, %{side: side.id, target: id, side_face: side.face.source})
 
