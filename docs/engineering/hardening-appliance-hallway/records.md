@@ -1766,3 +1766,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-290 Eight Door bearings and HALF through CENTER OF EIGHT · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal Entering Worked Return](earline-tail-cr290-eight-bearing-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr290-eight-bearing/return.json).
 
 - **CR-291 Common EIGHT continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr291-common-eight-receiving.md).
+
+- **CR-291 PARTICULARIZING THROUGH THE COMMON EIGHT FROM THIS ONE HERE · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr291-receiving.md).
