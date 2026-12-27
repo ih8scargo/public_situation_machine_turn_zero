@@ -1,5 +1,8 @@
 # Medium Correspondencing Board
 
+December 27 Pacific · **[Medium XXXVII · Door ONE ALONGSIDE WITH the Human · Successor Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/74ef10c55c0aa385c582f46430615af039421e89/docs/correspondencing/receiving-2026-12-27-medium-xxxvii-door-one-alongside-successor.md)** · NO FLAG · CR-292 OPEN · AT REST YELLOW · TURN ZERO. Gobbs 28, XXVI 25 and XXV 31 new Receivings verified; Head A handoff HELD, fresh connected replay unverified. Existing custody unchanged. FOR Discussioning of independently pivoting Diorama suspension; no new PRINT.
+
+
 [ONE Human gate for issuance](medium-re-stepping-room.md#one-human-gate-for-issuance) · [Current XT and YT](medium-re-stepping-room.md#current-working-standing--six-retainings) · [First Lanterning](coming-aboard.md) · [Second Lanterning](../engineering/hardening-appliance-hallway/current-standing.md)
 
 **[CR-292 OPEN · Medium XXXVII fd9bbe09](#medium-xxxvii-fd9bbe09)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-292)
