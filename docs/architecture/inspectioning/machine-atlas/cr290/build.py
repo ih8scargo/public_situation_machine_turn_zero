@@ -348,7 +348,7 @@ names = [
     ("bunting", "Bunting · Curvature and receiving section", "The full 25-Letter order, N18/M19, U13, sample 72 and the Workshop return carry as prepared readings."),
 ]
 source_base = f'https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/{D["executable"]}/'
-atlas_url = "http://127.0.0.1:4001/machine/at-rest"
+standing_appliance = "../../../../development.md#standing-appliance"
 prior_links = {"opening": "../fourth/plates/c.html", "bunting": "../fourth/plates/f.html"}
 page = ['<!doctype html><html lang="en"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -365,7 +365,7 @@ page = ['<!doctype html><html lang="en"><head><meta charset="utf-8">'
 for key,title,_ in names:
     page.append(f'<a href="#pose-a">{key.upper()}</a>' if key == "a"
                 else f'<a href="#plate-{key}">{escape(title.split(" · ")[0])}</a>')
-page.append('<a href="camera.html">Camera THREE UP</a></nav><main>')
+page.append('<a href="camera.html">Camera THREE UP</a><a href="ledge-gap.html">Ledge and GAP</a></nav><main>')
 for key,title,caption in names:
     section = "pose-a" if key == "a" else "plate-"+key
     prior = prior_links.get(key, f"../fourth/plates/{key}.html")
@@ -384,7 +384,8 @@ for key,title,caption in names:
         for row in joint_rows:
             j=row["id"]
             page.append(f'<a id="overview-{j}" href="#joint-{j}"><strong>{j}</strong> {escape(row["title"])}</a>')
-        page.append('<a id="overview-K-01" href="camera.html"><strong>K-01</strong> Camera THREE UP and Door TWO</a></div>')
+        page.append('<a id="overview-K-01" href="camera.html"><strong>K-01</strong> Camera THREE UP and Door TWO</a>'
+                    '<a id="overview-K-02" href="ledge-gap.html"><strong>K-02</strong> PRETENDING ledge, GAP and UP OVER</a></div>')
     else:
         for row in (r for r in joint_rows if r["plate"] == key):
             j=row["id"]
@@ -394,7 +395,7 @@ for key,title,caption in names:
                         f'<p class="ends">{escape(endpoints)}</p><p>{escape(row["boundary"])}</p>'
                         f'<p><strong>Next evidence</strong> {escape(row["next"])}</p>'
                         f'<div class="links"><a href="{source_base}{row["source"]}">Exact source</a>'
-                        f'<a href="{atlas_url}">Ordinary appliance · local</a>'
+                        f'<a href="{standing_appliance}">Standing Appliance access</a>'
                         f'<a href="#overview-{j}">Return to A · {j}</a></div></section>')
         if key == "c":
             page.append('<details open><summary>Sixteen surveyed Pocketings</summary>'
@@ -415,6 +416,8 @@ for key,title,caption in names:
             page.append("</tbody></table></details>")
         if key in {"b", "c", "e", "opening", "bunting"}:
             page.append('<div class="links"><a href="camera.html">K-01 · Camera origin, reach and signed Return</a></div>')
+        if key in {"b", "c", "e"}:
+            page.append('<div class="links"><a href="ledge-gap.html">K-02 · Both Regardings of the ledge and GAP</a></div>')
         if key == "bunting":
             page.append('<div class="links"><a href="#joint-C-01">Both approaches and their finite optics</a>'
                         '<a href="#joint-F-01">Letter-bearing winding and successor order</a>'
@@ -538,3 +541,127 @@ html, count = re.subn(r'(<script type="application/json" id="camera-evidence">).
     lambda m: m[1] + payload + m[2], html, flags=re.S)
 assert count == 1
 camera_html.write_text(html)
+
+# K-02: the same frozen passive body in two equal-scale projections, plus section and plan.
+gap_file = ROOT / "ledge-gap-evidence.json"
+gap = json.loads(gap_file.read_text())
+throat = gap["throat"]
+frozen = (3, throat, -3)
+gap_left = gap["pointIds"]["Wall L inner"]
+gap_right = gap["pointIds"]["Wall R inner"]
+
+
+def minus(a, b):
+    return tuple(x-y for x, y in zip(a,b))
+
+
+def scalar(a, b):
+    return sum(x*y for x, y in zip(a,b))
+
+
+def vector_cross(a,b):
+    return (a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0])
+
+
+def normalized(a):
+    size = scalar(a,a)**.5
+    return tuple(x/size for x in a)
+
+
+def same_scale(origin, at, scale):
+    forward = normalized(minus(frozen,origin))
+    across = normalized(vector_cross(forward,(0,1,0)))
+    up = vector_cross(across,forward)
+    return lambda p:(at[0]+scale*scalar(minus(p,frozen),across),
+                     at[1]-scale*scalar(minus(p,frozen),up))
+
+
+def trace_view(x, title, key):
+    y=113
+    picture=panel(x,y,522,198,title,"Same held center · 210 plot units per EX-TENT")
+    at=(x+252,222)
+    project_view=same_scale(gap["views"][key]["origin"],at,210)
+    picture += f'<defs><clipPath id="{key}-frame"><rect x="{x+15}" y="162" width="492" height="112"/></clipPath></defs><g clip-path="url(#{key}-frame)">'
+    for face in gap["wallSkin"]:
+        picture+=polygon([project_view(p) for p in face],"#9db4a8","#e7eee4",.65)
+    for i,face in enumerate(gap["cuts"]):
+        picture+=polygon([project_view(p) for p in face["corners"]],TEAL,"#d5e8dd",1.6)
+    picture+=circle(*at,210*gap["radius"],AMBER,"5 4")
+    for label,value in zip(("L","R"),(gap_left,gap_right)):
+        end=project_view(value)
+        picture+=dot(end,RED,4)
+        picture+=text(end[0]+(-15 if label=="L" else 8),end[1]-7,label,11,RED,700)
+    picture+=dot(at,TEAL,5)
+    picture+=line([project_view([3,gap["contact"][0],-3]),project_view([3,gap["contact"][1],-3])],RED,2,"3 4")
+    picture+='</g>'
+    picture+=text(x+18,279,"COB .38 diameter · red marks are the two inner edges",12,SOFT)
+    reading = ("Along sweep: center hidden at y 2.673145–2.891738."
+               if key=="ledge" else "Along sweep: center sight remains clear of retained Footing.")
+    picture+=text(x+18,299,reading,12,RED if key=="ledge" else TEAL,650)
+    return picture
+
+
+sheet=trace_view(26,"FROM the PRETENDING ledge","ledge")
+sheet+=trace_view(572,"FROM DOWN UNDER","under")
+
+sheet+=panel(26,326,370,205,"Shared plan · X and Z","Regard moves. Walls, Seat and datum stay.")
+floor_plan=lambda p:(138+105*(p[0]-3),437+45*(p[2]+3))
+for name,side in [("ledge","Ledge view"),("under","Down-under view")]:
+    origin=floor_plan(gap["views"][name]["origin"])
+    sheet+=line([origin,floor_plan(frozen)],AMBER,1.5,"5 4",True)
+    sheet+=dot(origin,AMBER,4)
+    label=(55,421) if name=="ledge" else (154,392)
+    leader=(label[0]+16,label[1]+5) if name=="ledge" else (label[0]-4,label[1]+5)
+    sheet+=line([origin,leader],AMBER,1)
+    sheet+=text(*label,side,12,AMBER,650)
+for i,face in enumerate(gap["cuts"]):
+    sheet+=polygon([floor_plan(p) for p in face["corners"]],TEAL,"#d5e8dd")
+    sheet+=dot(floor_plan(face["origin"]),TEAL,4)
+sheet+=dot(floor_plan(frozen),RED,5)
+sheet+=text(165,451,"Post / Seat / GAP",11,RED,650)
+sheet+=box(275,396,100,73,"#edf4e9")
+sheet+=line([(283,454),(366,454)],TEAL,2)
+sheet+=polygon([(302,417),(333,417),(347,439),(316,439)],TEAL,"#d5e8dd")
+sheet+=dot((324,428),AMBER,3)
+sheet+=text(284,414,"mm scale",10,SOFT,650)
+sheet+=text(284,465,"Lip",10,TEAL,650)
+sheet+=text(341,429,"FOUR",9,TEAL,650)
+sheet+=text(44,470,"Historical divisions 1 / 31 · 22.5° between",12,SOFT)
+sheet+=text(44,494,"Separate PRETEND mm ledge · y = −30",12,TEAL,650)
+sheet+=text(44,513,"20 mm FOUR, lip at depth 10 mm · support unbound",11,SOFT)
+
+sheet+=panel(409,326,335,205,"Enlarged throat · X / UP","At z = −3 · 275 plot units per EX-TENT")
+cross_section=lambda p:(570+275*(p[0]-3),431-275*(p[1]-throat))
+for inner in (gap_left,gap_right):
+    side=1 if inner[0]>3 else -1
+    end=tuple(a+b for a,b in zip(inner,(.070*side,.070,0)))
+    sheet+=line([cross_section(inner),cross_section(end)],TEAL,5)
+    sheet+=dot(cross_section(inner),RED,5)
+sheet+=circle(*cross_section(frozen),275*gap["radius"],AMBER,"4 3")
+sheet+=line([cross_section(gap_left),cross_section(gap_right)],RED,1)
+sheet+=dot(cross_section(frozen),TEAL,5)
+sheet+=text(425,493,"Inside span .281803713  /  body .380000000",12,SOFT)
+sheet+=text(425,515,"Bilateral margin −.049098144 EX-TENT",13,RED,650)
+
+sheet+=panel(757,326,337,205,"UP OVER the Traversaling Seat","Separate detached quarter-sweep · Z / UP")
+seat_view=lambda p:(884+124*(p[2]+3),446-43*(p[1]-1))
+for name,bounds in gap["stock"].items():
+    a,b=bounds
+    shape=[(3,a[1],a[2]),(3,a[1],b[2]),(3,b[1],b[2]),(3,b[1],a[2])]
+    sheet+=polygon([seat_view(p) for p in shape],TEAL,"#d5e8dd")
+sheet+=line([seat_view(p) for p in gap["seat"]["path"]],AMBER,2,"5 4",True)
+sheet+=dot(seat_view(gap["pointIds"]["Seat"]),TEAL,4,"Pan",7,-5)
+sheet+=dot(seat_view(gap["pointIds"]["UP OVER exit"]),AMBER,4,"Passive center",8,-5)
+sheet+=text(778,500,"Bare Pan min +.023995413",12,TEAL,650)
+sheet+=text(778,521,"No measured join from Seat finish to GAP",12,RED,650)
+write("ledge-gap","PRETENDING ledge · GAP · UP OVER",
+      "K-02 · two Regardings, a shared plan and the measured historical throat",
+      sheet,"Exact source 876644ca + historical 1/31")
+
+ledge_html=ROOT/"ledge-gap.html"
+source_html=ledge_html.read_text()
+payload=json.dumps(gap,ensure_ascii=False,separators=(",",":")).replace("<","\\u003c")
+source_html,count=re.subn(r'(<script type="application/json" id="ledge-gap-evidence">).*?(</script>)',
+    lambda m:m[1]+payload+m[2],source_html,flags=re.S)
+assert count==1
+ledge_html.write_text(source_html)
