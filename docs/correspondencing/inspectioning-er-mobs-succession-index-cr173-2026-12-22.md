@@ -6,6 +6,10 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-291
 
+[CR-291 Eight-Bearing recommissioning · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9c77244e38f54ef4ad7dd768f0bd348417dcf3f0/docs/correspondencing/inspectioning-er-mobs-receiving-cr291-eight-bearing-inspection.md) · Direct Human hand-delivery at the ordinary Station.
+
+[CR-291 Eight-Bearing recommissioning · Independent interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2dbcff10334f79c6934e8c192062ebf13a705584/docs/correspondencing/inspectioning-er-mobs-cr291-eight-bearing-inspection-interim.md) · K-03 backward extension and K-04 shell/plane split reproduced. Current round entered on Gobbs’s sealed Both HALFs.
+
 [CR-291 emergency FOUR and FIVE · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/34771eb594c2d9d953b560d8bc2799b0d3257e7a/docs/correspondencing/inspectioning-er-mobs-receiving-cr291-four-five-addendum.md) · Direct Human hand-delivery under the continuing CR-291 charge.
 
 [CR-291 emergency FOUR and FIVE · Independent Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ab33b7560e47f231695ccad4742ad739333f9003/docs/correspondencing/inspectioning-er-mobs-cr291-four-five-addendum-worked-return.md) · On `16d6a388`, FOUR’s Camera Q and D bearings, both prepared Wall cuts, the two owner-local directions and the zero-residual wrong-point contrary were checked. K-04 independently reproduced. Authored placement remains held at the same-occurrence receiving transform. [Invariants Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ab33b7560e47f231695ccad4742ad739333f9003/docs/architecture/constitutional-invariants/rounds/independent-cr291-four-five-addendum/return.json).
