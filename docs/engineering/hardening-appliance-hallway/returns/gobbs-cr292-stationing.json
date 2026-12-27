@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "77ace4e3cdce1e664fbeb7c4e50762a6d6726d98",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-stationing.json"
+  },
+  "candidate": "66aadc96ff5cf6f46475046392de5051759df48a",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "Both authenticated arcs retain the authorized original and the held Door Cross. Cards TWO and FIVE give the two ends of the still-missing signed forward placement and inverse. The two Door ONE locative receipts and fourteen refusals retain their own eligibility."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The Gallery gives both CAP encounters, the distinct bodily coordinates and both .39 to .38 inverses. Groundward and the Wheel carry their previously measured scope. The Stationing Regard, Wheel and fixed-EIGHTH orbit carry their explicit Returns on the changed build. Both originals of the fixed register and the two signed directions remain recoverable."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "4 focused native Stationing, pivot and exact-remainder tests, 13 native continuity tests and 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The whole native suite was outside the changed executable’s focused acceptance scope. The earlier broad 9910ffce run recorded 941 tests, four failures and one skip. Three tests timed out and the separate inherited SOUNDING check reported unavailable assets/js/app.js.",
+      "evidence": {
+        "commit": "313f7b44a30bd9aa90b8152febf1422d65866844",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-stationing/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "The exact executable served the 33-address register, both signed 24→32 courses, radial trial, preserved rank, Wheel focus and fixed-EIGHTH live precision, panel access and Escape focus. Narrow touch, pointer and keyboard restored original camera and focus. Both authored Arc orders replayed the original receipt, private scope, authored Cards and withdrawal at TURN ZERO. Recipient rolling retains its separate authority hold.",
+      "evidence": {
+        "commit": "313f7b44a30bd9aa90b8152febf1422d65866844",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-stationing/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr292-stationing",
+      "served": "66aadc96ff5cf6f46475046392de5051759df48a",
+      "check": "test/browser/cr292_rugging_steering.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
