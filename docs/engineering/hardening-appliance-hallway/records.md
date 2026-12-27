@@ -1793,6 +1793,6 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-291 From .39 Back to .38 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr291-closure-receiving.md).
 
-- **CR-291 Closure and the Final Hundredth continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr291-closure-hundredth-receiving.md).
+- **CR-291 Closure and the Final Hundredth continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr291-closure-hundredth-receiving.md) · [Interim Return](earline-head-cr291-closure-hundredth-interim.md).
 
 - **CR-291 From .39 Back to .38 · EARLINE FROM HERE, FROM HERE · Tail B.** [Interim reciprocal checkpoint](earline-tail-cr291-closure-interim.md).
