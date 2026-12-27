@@ -1,0 +1,5 @@
+# Bill Green XXV · Station 31 · EYE BAR Receiving
+
+[Human delivery](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a028fa7cfd4c9eafc21b4ecec87175ce38d8a581/docs/correspondencing/cr292-continuation-eye-bar-reliable-eye-independent-pivoting-registrationing-all-eight-2026-12-27.md#31--bill-green-xxv) received in continuing [B-first custody](cr292-xxv-door-one-receiving.md) at #36. CR-292 OPEN · AT REST YELLOW · TURN ZERO. PSM Cloud clean bill-xxv/cr209-material baseline 68471e6510acf4dd42793992f033c55a9e3112c5, live development AGENTS 9db39424. [Preflight](../../../architecture/constitutional-invariants/rounds/bill-xxv-cr292-eye/entry.json) passed. Review Gobbs 425c4705459f377e317b1b8285a87b3ed5b82508 externally, lib and priv unchanged through ff10bd70. Source and detached inverse only. Mix unavailable on PATH. No connected replay claimed.
+
+Challenge reliable Eye versus bodily pivot, finite stock, FIVE, E and Gauge. Carry all prior holds, owners and phase. XXVI retains Engineering Flag, Gobbs alone integrates, Rod last at Head A S. Return to 28 and 32.
