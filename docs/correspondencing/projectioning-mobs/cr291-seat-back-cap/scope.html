@@ -1,0 +1,237 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Through SIX toward FIVE • Station 26</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:24px 3%;max-width:1490px;background:#f5f3eb;color:#123742;font:16px/1.4 system-ui,sans-serif}
+header,.row,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:2px solid;padding-bottom:12px}
+small,label,th{font:bold 12px/1.45 system-ui;letter-spacing:1.1px;color:#03685e;text-transform:uppercase}
+h1,h2{font:normal clamp(30px,4vw,54px)/1.04 Georgia;margin:5px 0}h2{font-size:29px}p{margin:6px 0}mark{background:#f5dc92;color:#123742;font-weight:bold;padding:3px 9px}
+nav,.row{margin:12px 0}button,select{font:600 15px system-ui;color:#123742;border:1px solid #94a9a9;background:#fffefa;border-radius:6px;padding:8px 12px;min-height:42px;cursor:pointer}select{display:block;max-width:100%}button[aria-pressed=true],#back{background:#123742;color:white}button:hover{border-color:#008268}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c34e19;outline-offset:2px}
+#status{padding:11px 14px;background:#dcece4;border-left:5px solid #087967;min-height:47px;font-weight:600;margin:14px 0}
+.grid,.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+.facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+article,.facts>div{border:1px solid #c0cfca;background:#fffefa;border-radius:7px;padding:14px;min-width:0}
+article p,.facts p,footer,details{font-size:14px}
+b.value{font:bold 22px/1.3 ui-monospace,monospace;display:block;margin:6px 0;color:#123742;overflow-wrap:anywhere}
+footer{margin-top:12px;padding:11px 0;border-top:1px solid}details{margin:12px 0;overflow:auto}summary{cursor:pointer;font-weight:bold;padding:9px 0}
+svg{width:100%;display:block;font:15px system-ui}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:left;font-size:14px}
+td,th{padding:7px 9px;border-bottom:1px solid #c0cfca;white-space:nowrap}tr.pick{background:#f8e7b3}
+[hidden]{display:none!important}.scroll{overflow:auto}.note{color:#41626a;font-size:14px}
+@media screen and (max-width:840px){.grid{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}body{padding:12px 3%}article{padding:10px}svg{font-size:17px}}
+@media screen and (max-width:450px){.facts{grid-template-columns:1fr}header{align-items:start}b.value{font-size:19px}}
+@page{size:A3 landscape;margin:12mm}
+@media print{nav,.row,details{display:none!important}.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.facts{grid-template-columns:repeat(4,minmax(0,1fr))!important}#status{margin:9px 0;padding:9px}body{padding:0;max-width:none;print-color-adjust:exact;zoom:.91}h1{font-size:42px}svg{max-height:386px}article p,.facts p,footer,.note{font-size:16px}td,th{padding:4px 8px}.grid,.facts{margin:10px 0}}
+</style>
+<header><div><small>Projectioning-er MOBS &nbsp;/&nbsp; Station 26 &nbsp;/&nbsp; CR-291</small><h1>Through SIX toward FIVE</h1></div><div><mark>AT REST YELLOW · TURN ZERO</mark><p class="note">07930e86 &nbsp; / &nbsp; 7eb2a580 &nbsp; / &nbsp; EX-TENTS</p></div></header>
+<nav id="tabs" aria-label="Views of one comparison"></nav>
+<div class="row" id="controls"></div>
+<div class="row"><button id="keep">Keep this view</button><button id="back">Back to Gallery</button><button id="reset">Reset FIVE</button><button id="withdraw">Withdraw trial</button><button id="reverse" aria-pressed="false">Reverse course</button></div>
+<h2 id="head"></h2><div role="status" aria-atomic="true" id="status"></div>
+<main id="main"></main>
+<footer id="foot"></footer>
+<details><summary>Reading the sheet and limits of Return</summary>
+<p>This is a local comparison of public geometry and an isolated Cross. No command reaches the Machine. The drawing stays in native A. B expresses the same points as (X+3, Z+5.02, .4−Y). The first sheet shows the actual course to the selected plane. Green gives the entered course. Rust marks a stock interval or an adverse difference. Gold locates the prepared Particular. A point at the edge carries no permission.</p>
+<p>Choose a Door and prepared depth. UP translates a horizontal line. Re-aim tilts from the raised observer to the same original center. Withdraw restores Seated. Reverse reads the same segment from its endpoint. A saved view includes the chart, all selections and direction. Back restores the kept control focus. Reset restores defaults, leaving the saved view intact. This tab can retain the view across reload if storage is available. Print the current sheet in landscape.</p>
+<p>Only Seat, Seat-back, axle, Glass and Monitor boxes are tested. The TABLE bounding box would fill its bore and is excluded. An entry gives geometry only. The ordinary Monitor has a separate opaque test. Neither U13 nor the held Door ONE Cross supplies a mounted Line into the coil.</p></details>
+<script>
+const D=/*DATA*/, $=id=>document.getElementById(id)
+const teal='#007765',navy='#163947',red='#ba4321',gold='#efae33',blue='#375bae',muted='#59737a',pale='#e0e8e4',paper='#fffefa',ochre='#8b5d00'
+const add=(a,b)=>a.map((x,i)=>x+b[i]),sub=(a,b)=>a.map((x,i)=>x-b[i]),mul=(a,s)=>a.map(x=>x*s),at=(a,v,t)=>add(a,mul(v,t)),dot=(a,b)=>a.reduce((t,x,i)=>t+x*b[i],0),norm=a=>Math.hypot(...a),unit=a=>mul(a,1/norm(a)),mean=a=>mul(a.reduce(add),1/a.length)
+const fmt=(x,d=6)=>Number(x).toFixed(d).replace(/^-/,'−'),vec=(a,d=5)=>a.map(x=>fmt(x,d)).join(', '),point=a=>v.chart?[a[0]+3,a[2]+5.02,.4-a[1]]:a,coord=(a,d)=>vec(point(a),d)
+const line=(a,b,c=navy,w=2,d='')=>'<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="'+c+'" stroke-width="'+w+'" stroke-dasharray="'+d+'"/>'
+const poly=(a,c=navy,w=2,b='none',dash='')=>'<polyline points="'+a.join(' ')+'" fill="'+b+'" stroke="'+c+'" stroke-width="'+w+'" stroke-dasharray="'+dash+'"/>'
+const rect=(a,b,fill=pale,c=muted)=>'<rect x="'+Math.min(a[0],b[0])+'" y="'+Math.min(a[1],b[1])+'" width="'+Math.abs(a[0]-b[0])+'" height="'+Math.abs(a[1]-b[1])+'" fill="'+fill+'" stroke="'+c+'"/>'
+const txt=(a,s,c=navy,anchor='middle',size=15)=>'<text x="'+a[0]+'" y="'+a[1]+'" fill="'+c+'" text-anchor="'+anchor+'" font-size="'+size+'" font-weight="600" stroke="'+paper+'" stroke-width="4" paint-order="stroke">'+s+'</text>'
+const dotAt=(p,c=navy,r=5)=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+r+'" fill="'+c+'" stroke="'+paper+'" stroke-width="1.6"/>'
+function arrow(a,b,c=teal,w=2.5){
+ let d=unit(sub(b,a)),n=[d[1],-d[0]],q=at(b,d,-12)
+ return line(a,b,c,w)+poly([at(q,n,5),b,at(q,n,-5)],c,1,c)
+}
+const seq=n=>Array.from({length:n},(_,i)=>i)
+const arc=(p,r,a,b)=>seq(81).map(i=>{let z=(a+(b-a)*i/80)*Math.PI/180;return at(p,[Math.cos(z),-Math.sin(z)],r)})
+const graph=(title,a,desc)=>'<article><small>'+title+'</small><svg role="img" aria-label="'+title+'" viewBox="0 0 610 362">'+a+'</svg><p>'+desc+'</p></article>'
+const pair=(l,r)=>'<div class="grid">'+l+r+'</div>'
+const facts=rows=>'<div class="facts">'+rows.map(([h,t,d])=>'<div><small>'+h+'</small><b class="value">'+t+'</b><p>'+d+'</p></div>').join('')+'</div>'
+const table=(heads,rows,pick=-1)=>'<div class="scroll"><table><thead><tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map((row,i)=>'<tr class="'+(pick===i?'pick':'')+'">'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+const names=['ONE','TWO','THREE','FOUR','FIVE','SIX','SEVEN','EIGHT'],modes=['Seated Eye','UP +.10','UP +.13','Re-aim +.13','Re-aim +.20','Light','TABLE Camera'],pages=['01   Seat-back','02   Transverse U','03   Five Stations','04   Original point','05   Letter Toes','06   Bearing']
+const defaults={page:0,door:4,pocket:0,trial:0,chart:0,rim:0,station:2,letter:17,res:1,rev:false,phase:0},copy=x=>({...x})
+let v=copy(defaults),held=copy(v),lastControl='door',prior='door',result,db='station26.cap.2'
+const choices={door:['Door',names],pocket:['Target',['Pocketing 1','Pocketing 2']],trial:['Viewpoint and aim',modes],chart:['Coordinates',['A','B']],station:['Station',['24','25','26','27','28']],letter:['Occurrence',D.bands[8].map(x=>x.id)],res:['Subdivisions',['4','8']],rim:['Rim',['Leading','Trailing']],phase:['Emphasis',['Before RE-STEPPING','After RE-STEPPING']]}
+$('tabs').innerHTML=pages.map((t,i)=>'<button id="tab'+i+'">'+t+'</button>').join('')
+$('controls').innerHTML=Object.entries(choices).map(([k,[title,l]])=>'<label>'+title+'<select id="'+k+'">'+l.map(x=>'<option>'+x+'</option>').join('')+'</select></label>').join('')
+function cut(o,p,box){
+ const L=norm(sub(p,o)),dir=unit(sub(p,o));let a=0,b=L
+ for(let k=0;k<3;k++){
+ let x=box[0][k]-o[k],y=box[1][k]-o[k],d=dir[k]
+ if(Math.abs(d)<1e-12){if(x>1e-9||y< -1e-9)return null;continue}
+ a=Math.max(a,Math.min(x/d,y/d));b=Math.min(b,Math.max(x/d,y/d))}
+ return a>b+1e-9?null:[a,b]
+}
+function course(){
+ const i=v.door,j=v.pocket,m=v.trial,g=D.gallery[i],target=mean(g.p[j]),dy=[0,.1,.13,.13,.20,0,0][m]
+ const start=m==5?D.light:m==6?D.C:add(D.H,[0,dy,0]),end=m==1||m==2?add(target,[0,dy,0]):target
+ const [o,p]=v.rev?[end,start]:[start,end],L=norm(sub(p,o)),u=unit(sub(p,o))
+ const hits=Object.entries(D.stock).map(([k,box])=>({k,t:cut(o,p,box)})).filter(z=>z.t).sort((x,y)=>x.t[0]-y.t[0])
+ return {o,p,L,u,start,end,hits,target,dy,g,meta:D.pockets[2*i+j]}
+}
+function cap(){
+ const {o,p,L,u,start,end,hits,target,dy,g,meta}=course(),i=v.door,j=v.pocket,m=v.trial
+ const z=hits[0],h=hits.find(x=>x.k=='seat-back'),has=!!h,chart=v.chart?'B':'A',first=z?z.k:'No listed cut',side=m==1?'Edge':m==2?'Outside':'Center'
+ const close=m<5&&[4,5].includes(i)
+ let a='',b='',box=D.stock['seat-back'],pr=q=>[304+(q[0]-3)*600,74-(q[2]+3)*600]
+ if(close){
+ for(let k=-4;k<5;k++)a+=line([304+60*k,32],[304+60*k,320],pale,1)
+ for(let k=0;k<5;k++)a+=line([56,74+60*k],[552,74+60*k],pale,1)
+ a+=rect(pr(box[0]),pr(box[1]),'#e4ddd0')+line([94,314],[514,314],navy,4)
+ a+=txt([303,20],'Native XZ   /   +Z ↑   ·   +X →',muted)
+ for(let k of [4,5]){
+ let d=D.gallery[k].d,atZ=z=>pr(at(D.H,d,-z/d[2])),e=atZ(.34),r=atZ(.4),active=i==k
+ let m1=atZ(.45),m2=pr(D.H),color=active?teal:muted
+ a+=arrow(...(active&&v.rev?[m1,m2]:[m2,m1]),color,active?3:1.3)
+ a+=txt(add(atZ(.22),[k==4?-40:32,0]),names[k],color)
+ if(!active||has)a+=line(e,r,active?red:muted,6)+dotAt(e,active?red:muted)+dotAt(r,active?navy:muted)
+ else a+=dotAt(e,paper,4)+dotAt(r,paper,4)
+ }
+ a+=dotAt(pr(D.H))+txt([305,57],'Eye')+txt([303,269],'E   ·   bounds  −3.34',red)+txt([303,339],'R   ·   rear  −3.40')
+ a+=line([52,87],[112,87],navy,2)+txt([82,74],'.10')
+ }else{
+ pr=q=>[290+(q[0]-4.5)*37,175-(q[2]+2.5)*37]
+ a+=rect([142,27],[438,323],paper,blue)
+ D.gallery.forEach((r,k)=>{let q=pr(r.q);a+=line(pr(D.H),q,pale,2)+txt(add(q,[q[0]>300?16:-16,4]),k+1,blue)})
+ for(let k of ['seat-back','monitor']){let box=D.stock[k];a+=rect(pr(box[0]),pr(box[1]),'#e7d3b1',navy)}
+ a+=arrow(pr(o),pr(p))+dotAt(pr(o))+dotAt(pr(p),red)+txt([18,26],'Plan  +Z ↑',navy,'start')+txt([18,49],'+X →',navy,'start')
+ a+=line([480,316],[554,316],navy,2)+txt([517,302],'2 units')
+ }
+ const steps=norm([end[0]-start[0],end[2]-start[2]]),low=m<5?1.03:1,high=m<5?1.98:Math.max(start[1]+.35,2)
+ const sec=(x,y)=>[55+495*x/steps,310-270*(y-low)/(high-low)]
+ const project=q=>sec(norm([q[0]-start[0],q[2]-start[2]]),q[1])
+ const ticks=m<5?[1.1,1.63,1.75]:[1.1,1.63,3,5].filter(y=>y<high)
+ for(let y of ticks)b+=line(sec(0,y),sec(steps,y),pale,1)+txt(add(sec(0,y),[-7,5]),fmt(y,2),muted,'end',13)
+ if(close){
+ let x=-.34/g.d[2],y=-.40/g.d[2]
+ b+=rect(sec(x,1.1),sec(y,1.75),'#eddcc4',ochre)+line(sec(y,1.1),sec(y,1.75),navy,3)
+ b+=line(sec(0,1.75),sec(steps,1.75),muted,1,'4 5')
+ b+=txt(add(sec(x,1.75),[-7,-18]),'E',red)+txt(add(sec(y,1.75),[7,-18]),'R')
+ }
+ b+=line(sec(steps,1.53),sec(steps,1.73),navy,7)+line(sec(0,1.63),sec(steps,1.63),muted,1.6,'5 5')
+ b+=arrow(project(o),project(p),teal,3)
+ for(let hit of hits){
+ const [e,r]=hit.t.map(t=>project(at(o,u,t)))
+ b+=line(e,r,red,6)+dotAt(e,red,4)+dotAt(r,navy,4)}
+ b+=dotAt(project(start),teal)+dotAt(project(target),gold,6)+txt([56,24],'Observer',teal,'start')+txt([554,24],'P'+(j+1)+'  ·  '+side,navy,'end')
+ b+=line([55,314],[550,314],muted,1)+txt([55,338],'0')+txt([300,338],'Horizontal range',muted)+txt([550,338],fmt(steps,4))
+ if(has)b+=txt([342,257],'Seat-back interval',red)
+ const stop=z?z.t.map(t=>at(o,u,t)):[]
+ let heading=names[i]+'  /  Pocketing '+(j+1)+'  /  '+modes[m]+'  /  '+chart
+ let note=names[i]+' P'+(j+1)+' · '+modes[m]+' · '+chart+'. '+(has?'The course meets Seat-back stock. Its optical effect is HELD.':z?'The course meets '+z.k+'.':close?'The course clears the Seat-back.':'No listed box intervenes.')+' '+(m==2?'The horizontal line misses above the target.':m==1?'The line meets the upper edge.':m==3||m==4?'The original center stays fixed.':'The aim is the prepared center.')+' The Seat stays here.'
+ let view=pair(graph(close?'01   Plan   /   Seat-back detail':'01   Plan   /   EIGHT',a,close?'Green shows the selected course. Gray retains the seated comparison. The near cut E and registered rear R are separate.':'The observer and endpoint project into native XZ. The blue square is the EIGHT reference.'),graph('02   Elevation   /   native Y × horizontal range',b,'Vertical scale enlarged. The gold point is the original center. The dark bar is the finite face. The dashed datum is Eye height.'))
+ view+=facts([['First listed stock',first,z?'At '+fmt(z.t[0],9)+' along the arrow.':'Only five stock boxes tested.'],['Inside interval',z?fmt(z.t[1]-z.t[0],9):'—',z?'Until '+fmt(z.t[1],9):'No occupied interval.'],['Face at aim',side,'u .50000  ·  v '+fmt(m==1?1:m==2?1.15:.5,3)],['Own shell margin',fmt(meta.margin,6),meta.margin<0?'Center beyond the shell.':'Seated center to shell.']])
+ let rows=[['Start',0,o],...hits.flatMap(t=>t.t.map(q=>{let x=at(o,u,q);return [t.k=='seat-back'?(x[2]<-3.39?'R · rear':'E · bounds'):t.k,q,x]})),['End',L,p]]
+ view+=table(['Entered order','Travel','Point in '+chart,'Reverse travel'],rows.sort((a,b)=>a[1]-b[1]).map(([k,t,x])=>[k,fmt(t,9),coord(x,8),fmt(L-t,9)]))
+ view+='<p class="note">'+(meta.clear?'Fixed center tangency at +'+fmt(meta.clear,9)+' UP. More lift clears this box. ':'')+(i==1&&j==0?'Light reaches this center from the wrong side. ':'')+'Travel starts at the arrow tail. Reverse retains both endpoints. A cut issues no receipt.</p>'
+ return {heading,note,view,signature:[first,side,has,L,z?.t]}
+}
+function phases(){
+ let view=''
+ for(let k=0;k<2;k++){
+ let o=[300,246],p=at(o,unit([-1,-1]),175),l=[86,246],r=[514,246]
+ let a=poly(arc(o,195,0,180),muted,1,'none','5 4')+poly(arc(o,170,0,135),k==v.phase?teal:muted,10)+poly(arc(o,170,135,180),gold,10)+line(l,r,navy,2)+line(o,[300,34],muted,1.5,'4 4')
+ a+=line([352,298],[149,95],navy,2,'4 4')+arrow(...(v.rev?[p,o]:[o,p]),red,3)+dotAt(o)+dotAt(p,red)
+ a+=txt([300,20],'+plane ↑')+txt([520,269],'+across')+txt([78,269],'−across')+txt([385,155],'135°',teal,'middle',21)+txt([112,163],'45°',ochre,'middle',19)+txt([76,92],'Return Line',red)+txt([228,291],'Middle U')+txt([300,334],k?'Seat-back   /   Sounding Cup':'Valve Collar',k===v.phase?teal:muted,'middle',21)
+ view+=graph((k?'After':'Before')+' RE-STEPPING   /   '+(k==v.phase?'selected phase':'comparison'),a,k?'Seat-back and Cup have separate contacts. The rear is the rail locality. Rail fitting and the supported Crossing remain open.':'The angular reference stands before any Valve fit. The unmounted U and Collar keep their measured separation.')
+ }
+ let q=D.frame
+ return {heading:'The returning Line  /  '+(v.phase?'after':'before')+' RE-STEPPING',note:'The 135° Return lies in the transverse plane. Gold retains 45° for PRETENDING. Both phases keep the same direction. No installed endpoints are assigned.',view:'<div class="grid">'+view+'</div>'+facts([['Outer U trial','2 × 2.40','Two ordered tines. Their signed placement is reversible.'],['Workshop cut','.60 ↔ .40','Same aperture center at UV (.5, .5).'],['U / Collar gap','3.860836','Earlier directed tangent difference 151.688535°.'],['Eye toward Cup','.413387','Rear cut before the Cup center at .713092. Separate comparison.']])+table(['Ordered reference','From','Toward'],q.tines.map((t,i)=>{let p=t.segment.endpoints;return ['Outer tine '+(i+1),coord(p[+v.rev]),coord(p[+!v.rev])]}).concat([['Valve Collar axis',coord(D.collar[0][+v.rev]),coord(D.collar[0][+!v.rev])],['Eye to Cup trial',coord(v.rev?D.cup:D.H),coord(v.rev?D.H:D.cup)]]))+'<p class="note">Local angular diagrams, without a common mount. The within-U straight carrier, curved middle U and outer supporting U keep separate offices. No constitutional HERE-to-FIVE transform.</p>'}
+}
+function sector(){
+ const rows=D.stations,k=v.station,r=rows[k],ax=[540,308],sx=p=>[540+(p[0]-3)*300,308-(p[2]+3)*240]
+ let a='',b='',x=j=>62+120*j,y=h=>287-h*1860
+ const rz=(u,g)=>at(ax,[-Math.cos(u*Math.PI/180),-Math.sin(u*Math.PI/180)],g*240)
+ for(let g of [1.3,1.5])a+=poly(seq(41).map(i=>rz(i*45/40,g)),g==1.3?blue:teal,3)
+ for(let j=0;j<5;j++){
+ let p=rows[j],h=rz(p.angle,1.5),f=rz(p.angle,1.3)
+ a+=line(ax,h,j==k?gold:pale,j==k?3:1.5)+dotAt(f,blue,5)+dotAt(h,j==k?gold:teal,6)+txt(rz(p.angle,1.68),p.station,j==k?ochre:navy)
+ b+=line([x(j),38],[x(j),287],pale,1)+txt([x(j),316],p.station,j==k?ochre:navy)
+ }
+ a+=dotAt(ax)+txt([542,333],'Post')+txt([87,34],'Sample arc  1.50',teal,'start')+txt([87,60],'Station arc  1.30',blue,'start')+txt([302,337],'Common radius direction',muted)
+ for(let j=0;j<5;j++)b+=line([62,y(j/32)],[542,y(j/32)],pale,1)+txt([53,y(j/32)+5],fmt(j/32,3),muted,'end',12)
+ for(let [key,c] of [['up',teal],['trial',blue]]){
+ let path=rows.map((r,j)=>[x(j),y(r[key])])
+ b+=poly(path,c,3)+path.map((p,j)=>dotAt(p,j==k?gold:c,j==k?7:4)).join('')
+ }
+ b+=txt([196,47],'Helical UP',teal)+txt([385,274],'Trial UP',blue)+txt([308,344],v.rev?'28 → 24    /    returning':'24 → 28    /    descending samples')
+ return {heading:'Station '+r.station+'  →  sample '+r.sample+'  →  '+r.id,note:'The projected directions agree. The Station radius remains .20 inside the Gauge. The trial returns to zero at 28 while the winding continues UP.',view:pair(graph('Plan   /   radial alignment at the Post',a,'The two arcs are concentric only in this alignment. Each interval spans 11.25°. One sector gives a Little ROUNDING Footing. Two give quarter-turn Framing.'),graph('Elevation   /   UP from Station 24',b,'Vertical scale enlarged. Each 96 dense intervals carries one winding and one UP. ZERO, EIGHT and SIXTEEN share phase at Y = −1, 0 and 1.'))+table(['Station','A04','Sample','Bearing','Helical UP','Trial UP','Address','Letter'],(v.rev?[...rows].reverse():rows).map(t=>[t.station,t.division,t.sample,fmt(t.angle,2)+'°',fmt(t.up,5),fmt(t.trial,5),t.sample+'/144',t.id]),v.rev?4-k:k)+'<p>Original placed point in '+(v.chart?'B':'A')+' &nbsp; <b>'+coord(r.point,9)+'</b>. &nbsp; The trial and the helical heights differ by '+fmt(r.up-r.trial,5)+' EX-TENT.</p><p class="note">The 17 station occurrences span two windings. Letters use a distinct 144-chord placed path. The common direction supplies no transport from Station 27 to 28.</p>'}
+}
+function original(){
+ const path=D.placed,r=D.bands[8][7],p=path[42],l=r.sample[2],q=r.sample[3],blend=at(l,sub(q,l),1/3),dir=unit(sub(q,l)),delta=unit(sub(p,blend))
+ const up=unit(sub(delta,mul(dir,dot(dir,delta))))
+ function pos(z){let d=sub(z,l);return [80+450*dot(d,dir)/norm(sub(q,l)),255-138000*dot(d,up)]}
+ let a=line(pos(l),pos(q),red,2,'6 4')+poly([pos(l),pos(p),pos(q)],teal,3)+line(pos(p),pos(blend),ochre,2,'3 3')
+ a+=dotAt(pos(l),red)+dotAt(pos(q),teal)+dotAt(pos(blend),red)+dotAt(pos(p),gold,7)+txt([80,283],'.290')+txt([530,283],'.295')+txt([230,283],'1/3',red)+txt([231,77],'42  /  7⁄24',ochre,'middle',22)+txt([305,317],'Straight Letter interpolation',red)
+ let b='',x=t=>50+(1/3-t)*5650
+ for(let [idx,l,h,c] of [[8,1/3,.32,blue],[7,.32,.28,teal],[6,.28,.24,navy]]){
+ b+=rect([x(l),133],[x(h),191],c,c)+txt([(x(h)+x(l))/2,169],D.bands[8][idx].id,navy,'middle',19)}
+ for(let z of [.32,.28])b+=line([x(z),113],[x(z),250],muted,2,'4 4')+txt([x(z),273],fmt(z,2))
+ for(let i of [48,45,42,39,36]){
+ let z=x(i/144)
+ b+=line([z,88],[z,137],muted,1)+dotAt([z,133],i==42?gold:navy,5)+txt([z,77],i)}
+ b+=arrow(...(v.rev?[[560,310],[53,310]]:[[53,310],[560,310]]))+txt([299,34],'Placed samples')+txt([303,345],v.rev?'Increasing address':'Decreasing address')
+ return {heading:'Which point inside I8 comes back?',note:'Station 25 and Station 26 both fall inside I8. The original address selects the vertex at sample 42. A straight shortcut between Letter samples bypasses it.',view:pair(graph('Detail   /   42 on the original placed chords',a,'Local coordinates. Perpendicular deviation exaggerated about 22×. Teal changes direction at the original point. The dotted red chord skips it.'),graph('Seam order   /   C9, I8 and L7',b,'On the descending course, C9 leads into I8’s trailing end at .32. I8 leads into L7’s trailing end at .28. Preserve both face keys at each seam.'))+facts([['Nearest .290',fmt(D.snap,9),'Miss from sample 42.'],['Straight shortcut',fmt(D.blend,9),'One third from .290 to .295.'],['45 ↔ 42',fmt(norm(sub(path[45],p)),9),'Different I8 points.'],['Placed path','144 chords','145 vertices. No remeshing.']])+table(['Retained sample','Address','Point in '+(v.chart?'B':'A')],(v.rev?[42,45]:[45,42]).map(k=>[k,k+'/144',coord(path[k],9)]))+'<p class="note">Read the original cumulative length first and then locate the Letter. Reversing travel preserves its identity. Neither interpolation nor snapping authorizes a new point.</p>'}
+}
+function toes(){
+ let i=v.letter,k=v.res?8:4,r=D.bands[k][i],q=D.bands[k==4?8:4][i],z=v.rim,p=r.toes[z],x=r.sample[z?r.sample.length-1:0]
+ let a='',b='',gap=norm(sub(p,q.toes[z])),near=D.bands[k][i+(z?1:-1)]
+ for(let j=0;j<2;j++){
+ const o=[302,184],verts=[[184,302],[420,302],[420,66],[184,66]],order=j?[0,3,2,1]:[0,1,2,3],edge=j?[420,184]:[302,66],toe=[302,66]
+ let t=rect(verts[0],verts[2],'#eef2eb',muted)+line(verts[order[2]],verts[order[3]],teal,7)
+ t+=arrow(o,[302,83],navy,2)+arrow(o,[397,184],navy,2)+txt([316,132],'N',navy,'start')+txt([354,209],'Across',navy)
+ t+=line(toe,edge,red,2,'4 4')+dotAt(o)+dotAt(edge,teal,7)+dotAt(toe,gold,6)
+ t+=txt([302,43],j?'Toe':'Toe and edge midpoint',ochre)+txt([302,334],j?'Trailing  ·  source 1, 4, 3, 2':'Leading  ·  1, 2, 3, 4')
+ if(j)t+=txt([431,189],'Midpoint',teal,'start')
+ order.forEach((h,m)=>{t+=txt(add(verts[h],[verts[h][0]>300?19:-19,5]),m+1)})
+ if(j)b=t;else a=t
+ }
+ return {heading:r.id+'   /   '+k+' subdivisions   /   '+(z?'trailing':'leading')+' rim',note:r.id+' · '+k+' subdivisions · '+(z?'trailing':'leading')+' rim. In the local rim frame, the gold Toe stays +.5 along the ribbon normal N. The last two ordered corners select a different edge when the end winding reverses.',view:pair(graph('From   /   leading face',a,'Teal marks the last two ordered rim vertices and their edge. On this end its midpoint equals the Toe.'),graph('Toward   /   trailing face',b,'The stored midpoint stands +.5 across. The positive-normal edge uses the second and third ordered vertices at this end.'))+facts([['Selected address',fmt(r.a[z],3),'Keep occurrence '+r.id+' and the ordered face.'],['4 vs 8 · same end',fmt(gap,9),'Difference between the two Toes.'],['Adjacent Toe',near?fmt(norm(sub(p,near.toes[1-z])),9):'End',near?'Distance to '+near.id+' at this same seam.':'No adjacent Letter here.'],['Edge vs Toe',fmt(z?Math.SQRT1_2:0,9),'At the selected rim.']])+table(['Placed carrier','Center','Signed Toe'],[4,8].map(n=>{let r=D.bands[n][i];return [n+' subdivisions',coord(x,7),coord(r.toes[z],7)]}),v.res)+'<p class="note">Local frames shown face-on. Numerals mark the stored order. This tests a midpoint substitution. No ordinary misuse or new attachment is inferred.</p>'}
+}
+function bearing(){
+ const rows=D.comparison
+ let o=[305,184],a=rect([165,44],[445,324],paper,blue),b=''
+ D.gallery.forEach((r,i)=>{let p=[305+(r.q[0]-4.5)*35,184-(r.q[2]+2.5)*35];a+=line(o,p,muted,1)+dotAt(p,blue)+txt(at(o,sub(p,o),1.15),names[i],navy)})
+ a+=dotAt(o)+txt([315,171],'M')+dotAt([252.5,201.5],teal)+txt([236,221],'H')
+ let x=u=>60+490*u
+ b+=line([60,200],[550,200],navy,6)
+ for(let [i,r] of rows.entries()){
+ if(r.u<0||r.u>1)continue
+ let z=x(r.u),label=i==0?[398,102]:i==1?[223,279]:[105,117]
+ b+=line([z,200],label,i==1?red:teal,1.6)+dotAt([z,200],i==1?red:teal,4)+txt(label,['Own','At 25','','M to Q'][i],i==1?red:teal)}
+ b+=txt([305,46],'FOUR   /   ordered width .84')+txt([62,227],'0')+txt([550,227],'1')
+ return {heading:'One opening  /  change origin or aim',note:'At the Horse Stanchion the Station 25 direction differs from the actual FOUR bearing by .059932°. Both reach the opening. Their points are .004811689 EX-TENT apart.',view:pair(graph('Centered shell   /   equal angle references',a,'EIGHT → SEVEN → SIX → FIVE → FOUR → THREE → TWO → ONE → EIGHT. M is the center at Eye level. H is the seated Eye.'),graph('FOUR   /   horizontal position on the finite face',b,'The two central markers nearly coincide at this scale. Outside results are tabulated below. M to Q reaches the face near its left jamb.'))+table(['Origin and aim','A azimuth','Horizontal u','Offset from center','Result'],rows.map((r,i)=>[['H → FOUR','H ∥ Station 25','H ∥ centered FOUR','M → Q','M ∥ own FOUR'][i],fmt(r.az,6)+'°',fmt(r.u,9),fmt(r.gap,9),r.u>0&&r.u<1?'Interior':'Outside']))}
+}
+function persist(){
+ try{sessionStorage.setItem(db,JSON.stringify({v,held,lastControl,prior,focus:document.activeElement.id}))}catch{}
+}
+function draw(msg=''){
+ let c=[['door','pocket','trial'],['phase'],['station'],[],['letter','res','rim'],[]][v.page].concat(v.page==5?[]:['chart'])
+ for(let k in choices){$(k).parentElement.hidden=!c.includes(k);$(k).selectedIndex=v[k]}
+ pages.forEach((p,i)=>$('tab'+i).setAttribute('aria-pressed',i==v.page))
+ $('withdraw').hidden=v.page!=0||!v.trial
+ $('reverse').hidden=v.page>=4
+ $('reverse').setAttribute('aria-pressed',v.rev)
+ result=[cap,phases,sector,original,toes,bearing][v.page]()
+ $('head').textContent=result.heading
+ $('main').innerHTML=result.view
+ $('foot').innerHTML='<b>Held ONE · P1 &nbsp; / &nbsp; '+(v.chart?'B':'A')+' ('+coord(D.held.point,7)+')</b> &nbsp; · &nbsp; Line .625 &nbsp; · &nbsp; The signed original-to-Door placement remains open. No receipt or TURN.'
+ let note=msg+(v.page>0&&v.page<5?(v.chart?'B · ':'A · '):'')+(v.rev&&v.page<4?'Reverse. ':'')+result.note
+ if($('status').textContent!==note)$('status').textContent=note
+ persist()
+}
+pages.forEach((_,i)=>$('tab'+i).onclick=()=>{v.page=i;lastControl='tab'+i;draw()})
+for(let k in choices)$(k).onchange=()=>{v[k]=$(k).selectedIndex;lastControl=k;draw()}
+$('reverse').onclick=()=>{v.rev=!v.rev;lastControl='reverse';draw()}
+$('keep').onclick=()=>{held=copy(v);prior=lastControl;draw('View kept. ')}
+$('back').onclick=()=>{v=copy(held);lastControl=prior;draw('Kept view restored. ');$(prior).focus();persist()}
+$('reset').onclick=()=>{v=copy(defaults);lastControl='door';draw('Defaults restored. ')}
+$('withdraw').onclick=()=>{v.trial=0;lastControl='trial';$('trial').focus();draw('Viewpoint withdrawn. ')}
+let saved
+try{saved=JSON.parse(sessionStorage.getItem(db))}catch{}
+if(saved){({v,held,lastControl,prior}=saved);draw();$(saved.focus)?.focus()}else draw()
+</script></html>
