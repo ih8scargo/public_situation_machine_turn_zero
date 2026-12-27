@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "a4517363037b739c985913973fcfde68ca53f085",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-original-purchase.json"
+  },
+  "candidate": "425c4705459f377e317b1b8285a87b3ed5b82508",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "Signed Door coordinates return the original. Same-occurrence mounted mate, actual Fifth point and onward acquisition stay held."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The native fixed XT ZERO and its Return are visible. Card TWO clears on the existing event. The signed locative E receipt and finite Gauge comparison each retain their own scopes."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Exact compile and assets, 15 focused native tests, 355 JS checks, changed-file formatting and the local Invariants gate passed. Repository-wide formatter reports inherited differences in the ordinary and encompassing HEEx templates. Full native suite: 949 tests, one inherited signed SOUNDING consumer failure and one skip.",
+      "evidence": {
+        "commit": "073c2acd1291d361ca1ccb9cad0c8005a7baeae5",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/original-purchase-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Both authorized supplier orders cleared still-open Card TWO, preserving the own reading, and fresh FIVE refused. Browser-authored E reached one locative PRETEND Detent per test owner in a separate ordinary replay. Both signed CENTER readings and Returns passed. The same-occurrence mounted mate and the full connected E journey remain open.",
+      "evidence": {
+        "commit": "073c2acd1291d361ca1ccb9cad0c8005a7baeae5",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/original-purchase-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr292-original-purchase",
+      "served": "425c4705459f377e317b1b8285a87b3ed5b82508",
+      "check": "test/browser/cr288_cob_recognition.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
