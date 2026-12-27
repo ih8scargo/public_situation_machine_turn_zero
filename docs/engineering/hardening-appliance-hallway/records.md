@@ -1786,3 +1786,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-291 Seat-back CAP continuation · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr291-seat-back-cap-receiving.md) · [Interim Return](earline-head-cr291-seat-back-cap-interim.md).
 
 - **CR-291 Through SIX toward FIVE · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr291-through-six-receiving.md).
+
+- **CR-291 Through SIX toward FIVE · EARLINE FROM HERE, FROM HERE · Tail B.** [Interim reciprocal checkpoint](earline-tail-cr291-through-six-interim.md).
