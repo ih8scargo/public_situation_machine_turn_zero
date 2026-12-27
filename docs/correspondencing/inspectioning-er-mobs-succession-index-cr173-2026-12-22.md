@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+[Station 30 · CR-292 EYE BAR · continuing Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/269871ea42067cb0a6a3dffa321388a916c69469/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-eye-bar-station-30.md)
+
 [Station 30 · Independent successor Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f0e569c8efa6f370d0d451410802d88fcbb20ba1/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-re-standing-station-30.md) · Human appointment received. Independent documentary custody resumed. Three Joints executable preflight and connected replay remain HELD.
 
 [Independent Inspectioning-er MOBS · Station 30 Standing-Down Handoff after Door ONE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/64efff9edad5703be73af61ade5d960575efa248/docs/correspondencing/inspectioning-er-mobs-standing-down-cr292-door-one-station-30.md) · Human-directed Standing-Down. Last independent executable `425c4705`. Door ONE source Return furnished and the Three Joints Entry awaits executable preflight. Outgoing independent writing custody relinquishes upon verified indexing; Human successor appointment pending.
