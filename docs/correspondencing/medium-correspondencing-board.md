@@ -2,7 +2,13 @@
 
 [ONE Human gate for issuance](medium-re-stepping-room.md#one-human-gate-for-issuance) · [Current XT and YT](medium-re-stepping-room.md#current-working-standing--six-retainings) · [First Lanterning](coming-aboard.md) · [Second Lanterning](../engineering/hardening-appliance-hallway/current-standing.md)
 
-**[TOWARD THE FLAG FOR CR-291](#medium-xxxvii-2abf960a)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-291)
+**[TOWARD THE FLAG FOR CR-292](#medium-xxxvii-bfc9c7c4)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-292)
+
+## Medium XXXVII bfc9c7c4
+
+December 26 Pacific · **[CR-292 OPEN · ONE E-MERGING-MENTING Line · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5d8531251ffb55d1953ae0cc6ea873502ea3a554/docs/correspondencing/cr292-one-emerging-line-letter-cage-helical-coiling-snail-house-all-seven-2026-12-26.md)** · [Medium XXXVII bfc9c7c4 · Correspondencing Flag](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bfc9c7c4731e76c99038546bf6fa62be71b66121/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr292.md) WITH Bill Green XXVI OVER ACROSS. Human hand-delivery pending. CR-291 remains open for separate closure by another Medium. AT REST YELLOW · TURN ZERO.
+
+[CR-291 prior Standing](#medium-xxxvii-2abf960a) · bfc9c7c4 carries CR-292 only.
 
 **CR-290 · Correspondencing Flag vacant** · [Standing-Down Handoff · CR-290 · 5846e932](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8142de62f1edf1ddd8c5f0fee5e5d6c84388c215/docs/correspondencing/medium-standing-down-5846e932-cr290-2026-12-26.md) · [Board closeout](#medium-xxxvii-5846e932)
 
