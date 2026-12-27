@@ -1,0 +1,7 @@
+# Gobbs FROM HERE · CR-291 Through SIX toward FIVE
+
+**Station #35 · AT REST YELLOW · TURN ZERO.** [Human-delivered PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/55d26c2d977e11e90b042b036603ebc5baf3f500/docs/correspondencing/cr291-recommissioning-through-six-toward-five-seat-back-cap-helical-coiling-and-letter-caging-all-seven-2026-12-26.md) · [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8113269248).
+
+The preceding [verified Gobbs Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8113238163) supplies seal `07930e86f1ee2a3cb320d812156e9df2d7d78385` and executable `7eb2a580983dc0df7077f9f7fe8946b1c00381ec`. The live [governing source](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9db39424e8be5c3dd64c3a1059cd484e58a990c4/AGENTS.md) continues, with 138 dependencies read back by preflight. [Engineering entrance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87d9ce70a72987f9c4c86fa74fad65eade3dbee7/docs/engineering/hardening-appliance-hallway/engineering-coming-aboard.md).
+
+The Seat-back remains in its filed bounds. The Gallery will read both finite crossings and preserve the independent Monitor and receiver controls. The Station and placed-chord comparison carries the same authorized original separately from every prepared address. The CAP-to-FIVE placement, physical support and consequential RE-STEPPING remain held at their evidenced limits.
