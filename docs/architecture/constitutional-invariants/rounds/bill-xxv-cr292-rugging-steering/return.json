@@ -1,0 +1,394 @@
+{
+  "entry": {
+    "commit": "e797bc0c473bbca2100063a67eab8f416d6a54d7",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr292-rugging-steering/entry.json"
+  },
+  "candidate": "be0fad2f2cab5c6627ace6f6d96f20b3392cd84f",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr292-rugging-steering/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-reciprocal-return.md"
+  ],
+  "executable": {
+    "commit": "1bbf1039d6cfd1dbc65618e806abd4683e2f5396",
+    "profile": "Read-only XXV review. Gobbs seal 593961fa5a4d75f85604e657ebb01d4a4751e513 serves 67f9d3e75a43572a151ff26c9389d3db45102619. Rugging Receiving 8b3dce3d has documentary scope. Later sealed executables are assessed at their exact scope."
+  },
+  "register": {
+    "commit": "be0fad2f2cab5c6627ace6f6d96f20b3392cd84f",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "held",
+      "account": "One Groundward Square and one pivot carry. Radius-2 side contacts and the ground-to-upright comparison are reversible. Physical footing and mounted Rugging are open."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The original supporting FOUR retains its own registration. The four I centers fail the common plane control."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Groundward, fixed Seat and Eye, moving comparison P and invariant Camera have distinct signed source positions."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The CR-255 transverse phase comparison and the separate 45 degree plan reference retain their own axes."
+    },
+    "CI-023": {
+      "standing": "held",
+      "account": "Existing Cup-to-Collar and four Sailcloth purchase references retain their inverse. Valve matched attachment remains unset."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The upright disk clips only the NINTH parent in this fit. The readable Flat remains separately available under its existing election."
+    },
+    "CI-027": {
+      "standing": "held",
+      "account": "The radius-2 crown is .44 below the readable Flat. Physical NINTH receiving and the proposed mounted Wheel need actual finite qualification."
+    },
+    "CI-031": {
+      "standing": "held",
+      "account": "Snail House axis and ceiling Camera retain their named localities. Installed reciprocal coupling remains open."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Both THROUGH apertures are independent of the lower-edge trial and retain the documented bounds."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "Saved target, chart-specific view, camera pose and focus were recovered after the changed target in the ordinary Gallery on 67f9d3e75."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Invariant TABLE Camera keeps its structural parent and THREE UP, with separate finite rays to the sixteen centers."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The exact Gallery distinguishes two same-verdict offsets in the status while the Camera, eye-level candidate Bar and Light retain separate sources."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Both Gallery pose controls and the historical Steering rehearsal return their own entering targets and geometry at their respective executable scopes."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "The active native 16 courses preserve target identity, reverse face order and the established independent Monitor control."
+    },
+    "CI-069": {
+      "standing": "held",
+      "account": "The same prepared COB translates exactly one UP from structural TABLE. Closed Pan contact on the trial .175 orbit does not certify a freely moving fitted Seat."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Ring 26, U13 and coil 42 retain separate exact addresses. A second pitch moves the recovered point by one EX-TENT."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Human Furnishing and RE-SOUNDING remain suspended pending UN-BUTTONING."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The Human's .38 Closure Conditioning preserves the final .01 and the held piece of Time at TURN ZERO."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "The fixed-X and held-bearing endpoints independently invert to .39. Same-occurrence authority and the original Bar Cross persist."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "Invariant Camera and both TABLE aims carry from the exact seal. An actual new maker or mount has separate support."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Two, four and eight cage resolutions preserve the N18/M19 center while leaving measured Toe gaps. Installed aperture and coupling remain open."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "A normalized fraction can correspond with the signed native source after a particular support and transform. The composed material fit remains held."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "Exact signed original returns under both authorized owner orders. The Door placement and fifth_point remain unset."
+    },
+    "CI-145": {
+      "standing": "held",
+      "account": "The ordinary CAP comparison restores TURN ZERO and the final .01. Withdrawal, new material election and operative TURN retain separate gates."
+    },
+    "CI-041": {
+      "standing": "held",
+      "account": "Same .90 by .90 Wall point takes reciprocal U and normal, keeps V and rejects the wrong origin and direction as a forward finite hit. Actual mating remains open."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "Filed helix, quarter arcs and ordinary Snail House references retain distinct axes. A mounted coupled twist retains its hold."
+    },
+    "CI-066": {
+      "standing": "held",
+      "account": "The native ring and prepared helical sectors carry. A supported shaft/contact/ratio for the proposed gear remains open."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "Independent .02 Needle face comparison retains source, thickness and ordered inverse. Same-occurrence attachment is held."
+    },
+    "CI-081": {
+      "standing": "held",
+      "account": "Opposed sixes give overlap 3.60 and union 8.40 with their own inverse endpoints. The native TEN accommodation is unset."
+    },
+    "CI-084": {
+      "standing": "held",
+      "account": "Illustrative R Head and M Tail are distinct from cage Toes. The proposed numeral overlays and mounted original Head need their ordered attachment."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Twenty-five filed occurrences, SITUATION 10-18 once and I at 8, 11, 16, 23 are measured in both charts."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Original owner, TERM, File, Road and scope retain independent authority and exact source identity."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Literal E positions, epsilon appointment and the proposed numeral overlay retain separate source identities."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Four revisits of SITUATION preserve one occurrence. Centerline, directed seams and the independent two, four and eight subdivisions each return at their own address."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Desk controls and same-source virtual turns preserve TURN ZERO and distinguish a fore-edge extension from a finite stock fit."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Eye-level Bar trial setback is two EX-TENTS and the Head remains off the line; Camera keeps its own origin."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "Opposite normals and the 180 degree frame return preserve signed vertices. A qualified common physical face remains held."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "The EYE BAR trial and filed Head have distinct finite points. The checked four readings retain one U13, with the signed mount and keyboard_source unset."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "The trial Groundward purpose, entering route and two chart ordinates retain their own locality."
+    },
+    "CI-003": {
+      "standing": "held",
+      "account": "NEXT for Regarding can recover an earlier target in the exercised Gallery. The Cylinder-to-NINTH recipient same-scope join awaits its support."
+    },
+    "CI-010": {
+      "standing": "held",
+      "account": "Native boundary and two distinct floor halves retain exact returns. The prepared common seam and 180 degree approach await installation."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The legacy Rugging rehearsal retains one authored FROM, one opening inherited pivot and signed return within its own units."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Consequential COB push-off follows a qualified RE-STEP. The four .02 joint fields and measured Wall reversals are prepared comparisons."
+    },
+    "CI-124": {
+      "standing": "held",
+      "account": "The historical nine-view Wheel passed. The contemporary Cylinder reference and bore are known with no installed Wheel-to-NINTH transform."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "The same Landinging reference is carried into NINTH under a reversible comparison. Actual material FOR Resolutioning needs the adjoining supported face."
+    }
+  },
+  "holds": [
+    "Preserve CR-290 closure evidence and current Standing. No change of Engineering or Correspondencing Flag and no implicit closing decision.",
+    "Preserve authority, private records, authored point/datum, directed Door receiver and installed support including Camera, Wall, ledge, loaded GAP and 27→28.",
+    "Installed Gauge and Law, Hailing, U13, TEN, separate ZERO, Tail, permission and Human acceptance remain subject to their existing holds. Human Furnishing and RE-SOUNDING are suspended pending UN-BUTTONING.",
+    "Hold operative CAP to FIVE, seat-back optical determination, named physical support and placement through winding or Letter Cage until separately witnessed.",
+    "The .38 Closure Conditioning preserves the final .01 and TURN ZERO. Keep proposed stock sections, axis extension, NINTH presentation and physical support at their evidenced scope.",
+    "Retain CR-291’s distinct Standing and prior evidence. Preserve both owners, TERM and exact authored identity, mounted_e, common FOUR, W/M, TEN, motor fit, Gauge, U13 and 27→28 pending supported exact joins.",
+    "Groundward tracking, physically mounted Rugging, Wheel-to-NINTH and EYE BAR joint, installed TENTH seam and consequential Wall push-off require separate evidence."
+  ],
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "42 scoped native tests at 67f9d3e75 passed with zero failures or skips on the completed run. Tests covered pivot, circle contacts, signed orbit, TENTH, reciprocal Wall, Eye Bar, U13 and N18, and both authored-adverse chart starts.",
+      "evidence": {
+        "commit": "be0fad2f2cab5c6627ace6f6d96f20b3392cd84f",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-reciprocal-return.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Four exact B/A Gallery precision and registered target Returns passed with settled camera pose and focus. Both authenticated owner orders passed with exact authored Cards, signed NINTH and withdrawal. Separately the legacy Rugging and Wheel rehearsals passed at a8e686ff. The installed native Wheel route remains unavailable.",
+      "evidence": {
+        "commit": "be0fad2f2cab5c6627ace6f6d96f20b3392cd84f",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-reciprocal-return.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Cross-read the separate exact Independent sealed Line replay and XXVI Human EYE BAR correction. Twelve Pocketing and same-pixel cases corroborate the two refreshed Gallery controls; independent Rugging entry has its own scope.",
+      "evidence": {
+        "commit": "be0fad2f2cab5c6627ace6f6d96f20b3392cd84f",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-reciprocal-return.md"
+      }
+    },
+    "hosted": {
+      "result": "passed",
+      "account": "Commit-pinned Worked Return and existing Hallway index read back on GitHub with Station #36 interim. The browser profiles are isolated local Cloud checks.",
+      "evidence": {
+        "commit": "be0fad2f2cab5c6627ace6f6d96f20b3392cd84f",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-reciprocal-return.md"
+      }
+    },
+    "protected-archive": {
+      "result": "failed",
+      "account": "New scoped 139-dependency preflight passed at the declared entry. A broader 45-test run reproduced one inherited signed SOUNDING mismatch on assets/js/app.js. Operative Sounding remains held.",
+      "evidence": {
+        "commit": "be0fad2f2cab5c6627ace6f6d96f20b3392cd84f",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-reciprocal-return.md"
+      }
+    }
+  }
+}
