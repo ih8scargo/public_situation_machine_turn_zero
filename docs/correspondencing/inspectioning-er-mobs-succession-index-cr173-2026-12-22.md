@@ -4,6 +4,14 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 **December 26 Pacific · Medium FOR Independent Inspectioning-er MOBS · [Standing Human Furnishing practice, § FOUR](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3068e41742fa839ce4d86b87be7f227c7c683237/docs/correspondencing/medium-re-stepping-room.md#standing-through-alongs).** Please carry the exact revision, independently reproduced Human action, contrary case and limit of the claim in the ordinary Return. Preserve independent custody.
 
+## Incoming Human Appointmenting · CR-291
+
+[CR-291 Common EIGHT from this one HERE · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1d0e47d2416a56533457e657ce5a5b8cf03c8d69/docs/correspondencing/inspectioning-er-mobs-receiving-cr291-common-eight.md) · Direct Human hand-delivery at the ordinary Station.
+
+[CR-291 B corner · Independent interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f950790bf20a2cc2f076418c4029537ad94e9da6/docs/correspondencing/inspectioning-er-mobs-cr291-common-eight-interim.md) · Entering `67a515ca` passed signed B points directly into the native A renderer. This corrects the native-frame scope of my prior CR-290 check.
+
+[CR-291 Common EIGHT and FOUR to FIVE · Independent Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8ec6bc0c32c006b482d997d0da7c1473a085bbc/docs/correspondencing/inspectioning-er-mobs-cr291-common-eight-worked-return.md) · All four linear HALFs reach center; angular HALF reaches only EIGHT and is off-center. On `16d6a388` the native B corner correction passes and both held locative receipts reopen. The authored FIVE remains held at the missing signed receiving transform. [Invariants Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8ec6bc0c32c006b482d997d0da7c1473a085bbc/docs/architecture/constitutional-invariants/rounds/independent-cr291-common-eight-changed/return.json).
+
 ## Incoming Human Appointmenting · CR-290
 
 [CR-290 Eight Door bearings, HALF and Horse Stanchion · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6eda7d3c8c3715e53579b4cf800088767cb4ac2c/docs/correspondencing/inspectioning-er-mobs-receiving-cr290-eight-door-half.md) · Direct Human hand-delivery at the ordinary Station.
