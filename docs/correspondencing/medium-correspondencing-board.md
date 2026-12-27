@@ -2,11 +2,18 @@
 
 [ONE Human gate for issuance](medium-re-stepping-room.md#one-human-gate-for-issuance) · [Current XT and YT](medium-re-stepping-room.md#current-working-standing--six-retainings) · [First Lanterning](coming-aboard.md) · [Second Lanterning](../engineering/hardening-appliance-hallway/current-standing.md)
 
-**[CR-292 OPEN · Correspondencing Flag vacant](#medium-xxxvii-bfc9c7c4)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-292)
+**[CR-292 OPEN · Correspondencing Flag held by 7d453bc4](#medium-xxxvii-7d453bc4)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-292)
+
+## Medium XXXVII 7d453bc4
+
+December 27 Pacific · **CR-292 OPEN · Correspondencing Flag held by Medium XXXVII 7d453bc4** · [Verified Incoming Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7d453bc4150ce6edcbed4a7e648c3f529b59e4c8/docs/correspondencing/receiving-2026-12-27-medium-mobs-xxxvii-cr292-from-bfc9c7c4.md) · WITH Bill Green XXVI holding ONE Engineering Flag OVER ACROSS. [Outgoing bfc9c7c4 Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fafc7c4316c4e7b7f68542426f0e8546d7fb0905/docs/correspondencing/standing-down-2026-12-27-medium-xxxvii-bfc9c7c4-cr292.md). AT REST YELLOW · TURN ZERO. CR-291 separate. No new issuance.
+
+- **FROM** · [Verified Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7d453bc4150ce6edcbed4a7e648c3f529b59e4c8/docs/correspondencing/receiving-2026-12-27-medium-mobs-xxxvii-cr292-from-bfc9c7c4.md) · [prior Standing](#medium-xxxvii-bfc9c7c4).
+- **TOWARD** · Same CR-292, fixed SIX and the two 28s; All seven latest-PRINT Receivings are evidenced. Gobbs's reported served cut `9910ffce` follows the sealed `67f9d3e7`; continuity verification and independent changed-build replay remain open. XXVI reports fixed-SIX interference at every 1° sample 1–90°, fixed-EIGHT interference 1–6°; no finite .005 Purchase or physical join. See the [Receiving §§ TWO–FOUR](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7d453bc4150ce6edcbed4a7e648c3f529b59e4c8/docs/correspondencing/receiving-2026-12-27-medium-mobs-xxxvii-cr292-from-bfc9c7c4.md#two--xt--same-cr-actual-delivery-gathered).
 
 ## Medium XXXVII bfc9c7c4
 
-December 27 Pacific · **CR-292 OPEN · Correspondencing Flag vacant** pending Human appointment. [Standing-Down and successor handoff · Medium XXXVII bfc9c7c4](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fafc7c4316c4e7b7f68542426f0e8546d7fb0905/docs/correspondencing/standing-down-2026-12-27-medium-xxxvii-bfc9c7c4-cr292.md). Bill Green XXVI continues OVER ACROSS. AT REST YELLOW · TURN ZERO.
+**Outgoing historical Standing.** December 27 Pacific · **CR-292 OPEN · Correspondencing Flag vacant** pending Human appointment. [Standing-Down and successor handoff · Medium XXXVII bfc9c7c4](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fafc7c4316c4e7b7f68542426f0e8546d7fb0905/docs/correspondencing/standing-down-2026-12-27-medium-xxxvii-bfc9c7c4-cr292.md). Bill Green XXVI continues OVER ACROSS. AT REST YELLOW · TURN ZERO.
 
 December 27 Pacific · **[CR-292 continues · SIX fixed · SEVENTH pivot toward EIGHT · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/97a2dba34ebd5a83a54abeb3e02b22d11519d58a/docs/correspondencing/cr292-six-fixed-seventh-pivot-scissors-toward-eight-all-seven-2026-12-27.md)** · Medium XXXVII bfc9c7c4 WITH Bill Green XXVI · AT REST YELLOW · TURN ZERO. FOR Human hand-delivery. § SIX carries the seven charges.
 
