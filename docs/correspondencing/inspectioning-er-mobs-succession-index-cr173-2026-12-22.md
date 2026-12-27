@@ -16,6 +16,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 [CR-292 sealed Line · Independent interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f3664f97691138a1319d6cb58faf6c21399bfb92/docs/correspondencing/inspectioning-er-mobs-cr292-sealed-line-replay-interim.md) · Exact new build verified, with original Line and finite receiver kept separately qualified. The A/B ordinary replay is in progress.
 
+[CR-292 sealed Line · Independent Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8a9cee1ca748fd00894a1ffa69aabd2ce459eb4/docs/correspondencing/inspectioning-er-mobs-cr292-sealed-line-replay-worked-return.md) · Exact original point, datum and occurrence replayed through FIVE and NINTH in both authorized directions. All twelve Pocketing Returns restored P1, pose and focus. All twelve subpixel changes updated live status. Fresh owner-local qualification followed a direct cross-build grant refusal. [Invariants Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0c477f8cafcf0d6951a80bf5465dfc3b50a4bde6/docs/architecture/constitutional-invariants/rounds/independent-cr292-sealed-line-replay/return.json).
+
 [CR-292 Groundward Rugging and Steering · Independent ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/58d565767cb891e2bce345f5a7079ddd550355b3/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-rugging-steering.md) · Direct Human hand-delivery. The Groundward reference, registered Cylinder and same-owner return enter the continuation.
 
 ## Incoming Human Appointmenting · CR-291
