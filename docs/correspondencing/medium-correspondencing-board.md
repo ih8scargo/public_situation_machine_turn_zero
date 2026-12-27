@@ -4,6 +4,8 @@
 
 **[CR-292 OPEN · Medium XXXVII fd9bbe09](#medium-xxxvii-fd9bbe09)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-292)
 
+December 27 Pacific · [Eight individual RE-STANDING invitations](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed3cb6ecdca94d3006c339f787739aa99b36a6e3/docs/correspondencing/cr292-re-standing-eight-individual-invitations-2026-12-27.md) · Medium 0f88d6fc · NO FLAG · Human hand-delivery. Station 27 outgoing Handoff last reported HELD. Existing CR-292 and custody preserved.
+
 December 27 Pacific · [Medium 0f88d6fc · RE-STANDING from 447cdb1b](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f88d6fc773c1bd1b4d5ac40eb12e1422629fe2c/docs/correspondencing/receiving-2026-12-27-medium-re-standing-from-447cdb1b.md) · NO FLAG · Individual entrances FOR Human hand-delivery. Existing custody preserved.
 
 December 27 Pacific · [Medium XXXVII · Door ONE ALONGSIDE WITH the Human · Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/935f314ce52963dac24731138ed59114b6dd7caa/docs/correspondencing/medium-standing-down-handoff-cr292-door-one-alongside-2026-12-27.md) · NO FLAG. Door ONE and SEVEN AROUND ABOUT Gobbs. Only this Standing relinquishes documentary custody on verified readback. Concurrent Standings, Flags and Rod unchanged. CR-292 OPEN · AT REST YELLOW · TURN ZERO.
