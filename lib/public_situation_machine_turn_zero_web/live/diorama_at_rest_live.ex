@@ -220,6 +220,13 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
             <p data-cage-seat></p>
             <details data-cage-detail hidden>
               <summary>Groundward source and registration</summary>
+              <p>
+                <a href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9910ffced5644fe7c517187286181fb9440d2f43/docs/architecture/constitutional-operationings/seventh-constitutional-succession.md#L32">
+                  Filed EIGHTH / NINTH Inscriptioning
+                </a>
+                relates the inspected geometry and the Flat readback of the same source.
+                The signed attachment to this selected underside face remains held.
+              </p>
               <p data-cage-source></p>
               <p data-cage-signed></p>
               <p data-cage-post></p>
@@ -750,6 +757,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
           <button type="button" data-eighth-reciprocal>Regard reciprocal Bearing</button>
           <button type="button" data-eighth-return>Return from PIVOTING</button>
         </div>
+        <p data-eighth-status role="status"></p>
         <pre data-eighth-reading style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
       </details>
       <details :if={@ninth} class="dimensional-contact-proof" data-zero-i-panel>

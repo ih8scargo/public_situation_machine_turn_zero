@@ -28,14 +28,44 @@ export class SeventhPivot {
     this.reference = JSON.parse(element.dataset.reference)
     this.step = 0
     this.chart = this.field("chart")
+    this.route = this.field("route")
+    this.register = this.reference.stationing
+    this.route.replaceChildren(...this.register.charts.A.map(row =>
+      new Option(row.index === 0 ? "ZERO · origin" : row.index === 32 ? "32 · Return endpoint" : String(row.index), String(row.index))))
+    this.route.value = "24"
+    const {documentary, spans, relations, tail} = this.register
+    write(this.field("documentary"), [
+      ...documentary.map(row => `${row.id} · ${row.role} · ${row.relation}${row.reciprocal ? ` · reciprocal ${row.reciprocal}` : ""}.`),
+      "",
+      ...spans.map(span => `${span.from} → ${span.toward} · ${span.intervals} intervals · ${span.degrees}° · ideal arc ${span.ideal_arc} · native chord chain ${span.native_chord} · signed residual ${span.chord_residual} EX-TENT.`),
+      `Separate inherited Return · ${tail.source} · approach ${tail.approach.map(coordinate).join(" → ")} · exit ${tail.exit.map(coordinate).join(" → ")}.`,
+      `${relations.computatorium.source}. The vertical rail retains ${relations.computatorium.rail.length} independent addresses.`,
+      `Appointed Cage ${relations.cage.elected_grid.join(" × ")} · ${relations.cage.cells} cells from ${relations.cage.endpoints.join(" through ")}. Its correspondence to the ring requires a signed mapping.`,
+      `TEN Motor Cards carry ${relations.cards.length} registered cards, with separate A/B facings. The Wheel Cylinder and NINTH Flat keep their respective sources. NINE Facetings need a signed crosswalk.`,
+      `FIFTH ${relations.fifth.available} EX-TENT and the original mark retain their existing authority. The same-occurrence Door receiver and recipient rolling stay held.`
+    ].join("\n"))
     this.selectFocus = null
 
     appliance.listen(element, "toggle", () => { if (element.open) this.render() })
     appliance.listen(this.chart, "change", () => this.render())
+    appliance.listen(this.route, "change", () => this.showRoute())
+    appliance.listen(element, "keydown", event => {
+      if (event.key !== "Escape" || !(this.entering || this.step)) return
+      event.preventDefault()
+      event.stopPropagation()
+      this.cancel()
+    })
     appliance.listen(this.field("decimal"), "input", () => this.readDecimal())
     appliance.listen(element, "click", event => {
-      const action = event.target.closest("[data-sp-action]")?.dataset.spAction
-      if (action === "six") return this.regardSix()
+      const control = event.target.closest("[data-sp-action]")
+      const action = control?.dataset.spAction
+      if (action === "six") {
+        this.selectFocus ??= control
+        return this.regardSix()
+      }
+      if (action === "route-regard" || action === "route-next" || action === "route-previous") {
+        return this.regardRoute(action, control)
+      }
       if (action === "cancel") return this.cancel()
       if (action === "advance" || action === "reverse") {
         const increment = action === "advance" ? 1 : -1
@@ -63,14 +93,58 @@ export class SeventhPivot {
     return c && JSON.stringify([c.scope, c.geometry_revision, c.receiver_revision])
   }
 
-  regardSix() {
-    if (this.appliance.roomingRegard || !this.source()) return
+  startRegard(control) {
+    const source = this.source()
+    if (this.appliance.roomingRegard || !source) return false
+    if (this.entering && this.entering.source !== source) {
+      write(this.field("status"), "Cancel and recover the original owner and source before starting another Regard.")
+      return false
+    }
     const view = this.appliance.model.view
-    this.entering ??= {source: this.source(), view: {...view, center: view.center.clone()}}
-    const source = this.reference.charts.A
-    this.appliance.viewFrom(source.eye, source.six[2].point)
+    this.entering ??= {source, view: {...view, center: view.center.clone()},
+      route: this.route.value, chart: this.chart.value}
+    this.selectFocus ??= control
+    return true
+  }
+
+  viewAt(point) {
+    this.appliance.viewFrom(this.reference.charts.A.eye, point)
     this.appliance.invalidate()
+  }
+
+  regardSix() {
+    if (!this.startRegard()) return
+    this.viewAt(this.reference.charts.A.six[2].point)
     write(this.field("status"), "Regarding the fixed SIX. Cancel returns to the entering camera.")
+  }
+
+  regardRoute(action, control) {
+    if (!this.startRegard(control)) return
+    const index = Number(this.route.value)
+    const next = action === "route-regard" ? index
+      : Math.min(32, Math.max(24, index + (action === "route-next" ? 1 : -1)))
+    this.route.value = String(next)
+    this.viewAt(this.register.charts.A[next].point)
+    this.showRoute()
+  }
+
+  showRoute() {
+    const chart = this.chart.value
+    const index = Number(this.route.value)
+    const row = this.register.charts[chart][index]
+    const q = row.quarter === null ? "outside the working quarter" : `${index} → ${row.quarter} → ${index}`
+    const s = row.scissors === null ? "outside the scalar scissors" : `${index} → ${row.scissors} → ${index}`
+    const scope = index === 24 ? "Fixed SIX interferes at the tested positive angles. The original .01 remains available for Particularizing."
+      : index === 32 ? "Original Return endpoint 32. ZERO has a separate source occurrence."
+      : "An addressed source for Regarding. The fitted receiver remains held."
+    this.field("route-next").disabled = index < 24 || index >= 32
+    this.field("route-previous").disabled = index <= 24
+    write(this.field("route-status"), `${row.id} · chart ${chart} · unwrapped ${row.degrees}° · ${row.phase} · ${scope}`)
+    write(this.field("route-detail"), [
+      `Signed point ${coordinate(row.point)} · native ${coordinate(row.native)}`,
+      `Ideal ${coordinate(row.ideal)} · native residual ${row.native_residual} EX-TENT · chart inverse residual ${row.inverse_residual} EX-TENT.`,
+      `Scissors correspondence ${s} · working quarter correspondence ${q}. These are address comparisons.`
+    ].join("\n"))
   }
 
   cancel() {
@@ -81,6 +155,8 @@ export class SeventhPivot {
       const {center, ...camera} = entering.view
       view.center.copy(center)
       Object.assign(view, camera)
+      this.chart.value = entering.chart
+      this.route.value = entering.route
       this.appliance.invalidate()
     }
     this.entering = null
@@ -89,11 +165,12 @@ export class SeventhPivot {
     write(this.field("status"), eligible
       ? "Trial canceled. SEVENTH returned to 0°. SIX, EIGHT and the entering Regard are retained."
       : "Trial canceled. Recover the originating owner and source before returning the camera.")
-    if (this.selectFocus?.isConnected) this.selectFocus.focus()
+    if (this.selectFocus?.isConnected) this.selectFocus.focus({preventScroll:true})
     this.selectFocus = null
   }
 
   render() {
+    this.showRoute()
     const chart = this.chart.value
     const reading = this.reference.charts[chart]
     const frame = reading.frames[this.step]

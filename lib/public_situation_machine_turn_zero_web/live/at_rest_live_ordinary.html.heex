@@ -193,6 +193,7 @@
         <button
           :if={is_nil(@ninth_diorama)}
           id="regard-ninth-diorama"
+          class="relative z-20"
           type="button"
           phx-click="regard-ninth-diorama"
           phx-value-source={@context.selected.source}
@@ -1748,6 +1749,21 @@
             <button type="button" data-sp-action="cancel">Cancel trial and Return</button>
           </div>
           <p data-sp-status role="status"></p>
+          <fieldset class="at-rest-theatre-controls">
+            <legend>THROUGH-ALONG · native ring</legend>
+            <label>Address
+              <select data-sp-route></select>
+            </label>
+            <button type="button" data-sp-action="route-regard">Regard this address</button>
+            <button type="button" data-sp-action="route-previous" data-sp-route-previous>Previous in 24–32</button>
+            <button type="button" data-sp-action="route-next" data-sp-route-next>Next in 24–32</button>
+          </fieldset>
+          <p data-sp-route-status role="status"></p>
+          <pre data-sp-route-detail class="whitespace-pre-wrap"></pre>
+          <details>
+            <summary>Documentary Stationings and source references</summary>
+            <pre data-sp-documentary class="whitespace-pre-wrap"></pre>
+          </details>
           <canvas data-sp-view width="440" height="200" class="max-w-full h-auto"
             role="img" aria-label="Fixed SIX and EIGHT with moving SEVENTH and the original and trial Station 28"></canvas>
           <details>

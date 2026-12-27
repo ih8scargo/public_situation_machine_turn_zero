@@ -63,6 +63,9 @@ export function mountDimensional(host, request) {
   let compareFrame = false
   const openingPivot = {angle:0, bearing:0, distance:3, section:false}
   let pivot = openingPivot
+  let pivotLexeme = {angle:"0", bearing:"0"}
+  let pivotFocus = null
+  const write = (node, text) => { if (node.textContent !== text) node.textContent = text }
   let facetLocked = false
   let pivotRequest = 0
   const eighth = data.eighth?.facets.find(facet => facet.id === data.eighth.reference)
@@ -387,7 +390,7 @@ export function mountDimensional(host, request) {
       affine(data.chart,chart,origin).signed)) + ")"
     const restored = turnAbout(elected, origin, eighth.frame.u, -pivot.angle * Math.PI / 180)
     const restoredAim = turnAbout(directedAim, [0,0,0], eighth.frame.v, -pivot.bearing * Math.PI / 180)
-    get("eighth-reading").textContent = [
+    write(get("eighth-reading"), [
       eighth.id + " · " + eighth.material + " · revision " + eighth.revision,
       data.eighth.facets.length + " outer facets · stations " + eighth.stations.join(" → ") +
         " · sectors " + eighth.sectors.join(" → ") + " · chart " + chart,
@@ -396,16 +399,17 @@ export function mountDimensional(host, request) {
         " · outward " + vector(eighth.frame.normal),
       "Original Eye " + signed(original) + " · detached orbit Eye " + signed(elected) +
         " · apparent approach " + format(pivot.distance),
-      "Orbit " + format(pivot.angle) + "° · reciprocal " + format(-pivot.angle) +
+      "Orbit " + pivotLexeme.angle + "° · reciprocal " + (-pivot.angle) +
         "° · inverse residual " + Math.hypot(...subtract(original,restored)).toExponential(2),
       "Fixed-Eye Bearing " + vector(orbitalAim) + " → " + vector(directedAim) +
         " · axis " + vector(eighth.frame.v),
-      "Bearing turn " + format(pivot.bearing) + "° · reciprocal " + format(-pivot.bearing) +
+      "Bearing turn " + pivotLexeme.bearing + "° · reciprocal " + (-pivot.bearing) +
         "° · inverse residual " + Math.hypot(...subtract(orbitalAim,restoredAim)).toExponential(2),
       pivot.section ? "Section · visual cut; stock and authority retained." : "Open · opaque stock retained.",
       "Fixed Seat " + signed(datums.get("seat").point),
       data.eighth.refusal
-    ].join("\n")
+    ].join("\n"))
+    write(get("eighth-status"), `EIGHTH ${eighth.id} · chart ${chart} · orbit ${pivotLexeme.angle}° · bearing ${pivotLexeme.bearing}° · apparent approach ${pivot.distance} · ${pivot.section ? "section" : "open"}`)
   }
 
   function showPaired() {
@@ -596,6 +600,7 @@ export function mountDimensional(host, request) {
         if (layer === "eighth") leave("eighth")
         else sceneReturns.delete("eighth")
         pivot = openingPivot
+        pivotLexeme = {angle:"0", bearing:"0"}
         facetLocked = false
         angle.value = bearing.value = "0"
         section.setAttribute("aria-pressed","false")
@@ -604,7 +609,7 @@ export function mountDimensional(host, request) {
       }
       const authorizePivot = (action, settings, admitted) => {
         if (![settings.angle,settings.bearing].every(value => Number.isFinite(value) && Math.abs(value) <= 90)) {
-          output.textContent = "Enter a signed view angle between −90° and 90°. " + data.eighth.refusal
+          write(get("eighth-status"), "Enter a signed view angle between −90° and 90°.")
           return
         }
         const serial = ++pivotRequest
@@ -614,36 +619,53 @@ export function mountDimensional(host, request) {
           if (result?.admitted) admitted()
           else {
             clear()
-            output.textContent = "EIGHTH reference unavailable in the current owner scope."
+            write(get("eighth-status"), "EIGHTH reference unavailable in the current owner scope.")
+            if (pivotFocus?.isConnected) pivotFocus.focus({preventScroll:true})
+            pivotFocus = null
           }
         })
       }
-      const showPivot = settings => {
+      const showPivot = (settings, raw) => {
         remember("eighth")
         pivot = settings
-        angle.value = String(pivot.angle)
-        bearing.value = String(pivot.bearing)
+        pivotLexeme = raw
+        angle.value = raw.angle
+        bearing.value = raw.bearing
         section.setAttribute("aria-pressed",String(pivot.section))
         section.textContent = pivot.section ? "Open" : "Section"
         layer = "eighth"
         view = "overview"
         paint()
       }
-      const regard = settings => authorizePivot("eighth-regard",settings,() => showPivot(settings))
-      on(get("eighth-lock"), "click", () => authorizePivot("eighth-lock",openingPivot,() => {
-        facetLocked = true
-        setControls()
-        showPivot(openingPivot)
-      }))
-      on(get("eighth-regard"), "click", () => regard({...pivot,angle:angle.valueAsNumber,bearing:bearing.valueAsNumber}))
+      const regard = (settings, raw = pivotLexeme) =>
+        authorizePivot("eighth-regard",settings,() => showPivot(settings, raw))
+      on(get("eighth-lock"), "click", event => {
+        pivotFocus = event.currentTarget
+        authorizePivot("eighth-lock",openingPivot,() => {
+          facetLocked = true
+          setControls()
+          showPivot(openingPivot, {angle:"0", bearing:"0"})
+          get("eighth-regard").focus({preventScroll:true})
+        })
+      })
+      on(get("eighth-regard"), "click", () => regard(
+        {...pivot,angle:angle.valueAsNumber,bearing:bearing.valueAsNumber},
+        {angle:angle.value,bearing:bearing.value}
+      ))
       on(get("eighth-near"), "click", () => regard({...pivot,distance:Math.max(2,pivot.distance-.25)}))
       on(get("eighth-far"), "click", () => regard({...pivot,distance:Math.min(4,pivot.distance+.25)}))
       on(section, "click", () => regard({...pivot,section:!pivot.section}))
-      on(get("eighth-reciprocal"), "click", () => regard({...pivot,angle:-pivot.angle,bearing:-pivot.bearing}))
+      on(get("eighth-reciprocal"), "click", () => regard({...pivot,angle:-pivot.angle,bearing:-pivot.bearing}, {
+        angle:pivotLexeme.angle.startsWith("-") ? pivotLexeme.angle.slice(1) : "-" + pivotLexeme.angle.replace(/^\+/, ""),
+        bearing:pivotLexeme.bearing.startsWith("-") ? pivotLexeme.bearing.slice(1) : "-" + pivotLexeme.bearing.replace(/^\+/, "")
+      }))
       const returnPivot = () => {
         if (facetLocked) authorizePivot("eighth-return",pivot,() => {
           clear()
-          output.textContent = data.eighth.refusal
+          write(output, data.eighth.refusal)
+          write(get("eighth-status"), "Returned to the entering Regard. The EIGHTH facet and original Eye remain in place.")
+          if (pivotFocus?.isConnected) pivotFocus.focus({preventScroll:true})
+          pivotFocus = null
         })
       }
       on(get("eighth-return"), "click", returnPivot)

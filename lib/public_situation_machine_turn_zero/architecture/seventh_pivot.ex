@@ -10,7 +10,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhPivot do
     CardRelationings,
     Computatorium,
     NinthPerch,
-    RibbonSection
+    RibbonSection,
+    StationingRegister
   }
 
   alias PublicSituationMachineTurnZero.Workshop.{CoBuilding, CoBuildingGeometry, RoomRibbon}
@@ -61,6 +62,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhPivot do
         separate_28: "√2 × 1.30 × sin(45°)"
       },
       remainders: decimals,
+      stationing: StationingRegister.read(),
       charts:
         Map.new(["A", "B"], fn chart ->
           signed = &CardRelationings.point(&1, chart)

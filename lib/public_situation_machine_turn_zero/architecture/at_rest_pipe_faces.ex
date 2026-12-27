@@ -7,7 +7,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPipeFaces do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [cross: 2, dot: 2, norm: 1, sub: 2, unit: 1]
 
-  @pipe CoBuilding.selected(CoBuilding.model(CoBuilding.new()), "cb:yt-pipe")
+  @model CoBuilding.model(CoBuilding.new())
+  @pipe CoBuilding.selected(@model, "cb:yt-pipe")
+  @tail CoBuilding.selected(@model, "cb:tail-return")
   @outer Diorama.outer_facets(@pipe, 20..31)
   @mesh @pipe.source_geometry
   @exposed MapSet.new(@mesh.faces, &Enum.sort/1)
@@ -29,7 +31,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPipeFaces do
   @by_outer Map.new(Enum.filter(@occurrences, & &1.outer_id), &{&1.outer_id, &1})
   @additional Enum.filter(@occurrences, &(&1.boundary && is_nil(&1.outer_id)))
 
-  def points, do: Enum.slice(@pipe.points, 20..32)
+  def ring_points, do: @pipe.points
+  def points, do: Enum.slice(ring_points(), 20..32)
+  def tail_comparison, do: @tail.historical_v7_points
   def revision, do: @pipe.source_hash
   def outer, do: @outer
   def additional_boundary_ids, do: Enum.map(@additional, & &1.id)

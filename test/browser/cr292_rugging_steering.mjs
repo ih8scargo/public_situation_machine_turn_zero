@@ -85,7 +85,7 @@ try {
       }
     }
     assert.deepEqual(await state(), nativeBefore)
-    await press(pivot.locator('details > summary'))
+    await press(pivot.locator('details').filter({hasText: 'Signed stations, exact remainders and receiving'}).locator(':scope > summary'))
     const decimal = pivot.locator('[data-sp-decimal]')
     await decimal.fill("1.275000000000000001")
     await pivot.locator('[data-sp-remainder]').filter({hasText: /0.000000000000000001/}).waitFor()
@@ -101,6 +101,39 @@ try {
     assert.equal(await cardsEntry.evaluate(node => node === document.activeElement), true)
     console.log(JSON.stringify({build, fixedSix: true, twoCharts: true, reverse: true,
       exactDecimal: true, cancel: true, focus: true, turn: 0}))
+  }
+  if (process.env.PSM_CR292_STATIONING) {
+    const pivot = page.locator("#at-rest-seventh-pivot")
+    const dial = pivot.locator("[data-sp-route]")
+    const read = pivot.locator("[data-sp-route-status]")
+    const detail = pivot.locator("[data-sp-route-detail]")
+    const motion = action => pivot.locator(`[data-sp-action="${action}"]`)
+    assert.equal(await dial.locator("option").count(), 33)
+    const original = await state()
+    for (const chart of ["A", "B"]) {
+      await pivot.locator("[data-sp-chart]").selectOption(chart)
+      await dial.selectOption("0")
+      await read.filter({hasText: /station\/0.*unwrapped 0°/}).waitFor()
+      await dial.selectOption("26")
+      await detail.filter({hasText: /26 → 26 → 26.*26 → 30 → 26/}).waitFor()
+      await dial.selectOption("24")
+      await read.filter({hasText: /interferes.*original .01/}).waitFor()
+      await press(motion("route-regard"))
+      const armed = await state()
+      assert.deepEqual(armed.standing, original.standing)
+      assert.deepEqual(armed.native, original.native)
+      for (const n of [25, 26, 27, 28, 29, 30, 31, 32]) {
+        await motion("route-next").click()
+        await read.filter({hasText: new RegExp(`station/${n} · chart ${chart}`)}).waitFor()
+      }
+      assert.equal(await motion("route-next").isDisabled(), true)
+      await press(motion("route-previous"))
+      await read.filter({hasText: /station\/31/}).waitFor()
+      await press(motion("cancel"))
+      assert.deepEqual(await state(), original)
+      assert.equal(await motion("route-regard").evaluate(node => node === document.activeElement), true)
+    }
+    console.log("33 addresses, both signed 24–32 Regard and exact Return passed")
   }
   const initial = await state()
   const groundStatus = rug.locator("[data-rs-ground-status]")
@@ -145,6 +178,7 @@ try {
   const rotorStatus = wheel.locator("[data-rs-wheel-status]")
   const incoming = await state()
   assert.equal(await wheel.locator("[data-rs-target] option").count(), 9)
+  await wheel.locator("[data-rs-target]").focus()
   await wheel.locator("[data-rs-target]").selectOption("table")
   await rotorStatus.filter({hasText: /TABLE · bearing/}).waitFor()
   await wheel.locator('[data-rs-steer="previous"]').click()
@@ -160,9 +194,40 @@ try {
   assert.equal(await rotorStatus.textContent(), wheelAccount)
   await press(wheel.locator('[data-rs-action="return"]'))
   assert.deepEqual((await state()).view, incoming.view)
+  if (process.env.PSM_CR292_STATIONING)
+    assert.equal(await wheel.locator("[data-rs-target]").evaluate(node => node === document.activeElement), true)
   assert.equal(await wheel.locator("[data-rs-target]").inputValue(), "ground")
   await press(wheel.locator('[data-rs-action="recall"]'))
   await rotorStatus.filter({hasText: /different owner, source or occasion/}).waitFor()
+  if (process.env.PSM_CR292_STATIONING) {
+    const come = page.locator("#at-rest-native-iii")
+    if (await come.getAttribute("open") === null) await come.locator(":scope > summary").click()
+    await page.locator("#regard-ninth-diorama").click()
+    const orbit = page.locator("[data-eighth-panel]")
+    await orbit.locator(":scope > summary").click()
+    const lock = orbit.locator("[data-eighth-lock]")
+    await lock.click()
+    const status = orbit.locator("[data-eighth-status]")
+    await status.filter({hasText: /orbit 0°/}).waitFor()
+    const changes = await status.evaluateHandle(el => {
+      const entries = []
+      const observer = new MutationObserver(() => entries.push(el.textContent))
+      observer.observe(el, {childList:true})
+      return {entries, stop: () => observer.disconnect()}
+    })
+    for (const angle of ["45.000000011", "45.000000021"]) {
+      await orbit.locator("[data-eighth-angle]").fill(angle)
+      await orbit.locator("[data-eighth-regard]").click()
+      await status.filter({hasText: angle}).waitFor()
+    }
+    await page.setViewportSize({width: 390, height: 844})
+    await status.filter({hasText: "45.000000021"}).waitFor()
+    assert.equal(await changes.evaluate(state => {state.stop(); return state.entries.length}), 2)
+    await orbit.locator("[data-eighth-regard]").press("Escape")
+    await status.filter({hasText: /Returned to the entering Regard/}).waitFor()
+    assert.equal(await lock.evaluate(node => node === document.activeElement), true)
+    console.log("Wheel focus and fixed EIGHTH precision, panel and Escape focus passed")
+  }
   await person.context.close()
 
   const other = await enter(pairs[0].pupil, true)
@@ -177,6 +242,8 @@ try {
   await otherWheel.locator("[data-rs-wheel-status]").filter({hasText: /Seat · bearing/}).waitFor()
   await other.press(otherWheel.locator('[data-rs-action="return"]'))
   assert.deepEqual((await other.state()).view, beforeTouch.view)
+  if (process.env.PSM_CR292_STATIONING)
+    assert.equal(await otherWheel.locator('[data-rs-steer="next"]').evaluate(node => node === document.activeElement), true)
   if (process.env.PSM_CR292_SEVENTH) {
     const pivot = other.page.locator("#at-rest-seventh-pivot")
     await other.press(pivot.locator(":scope > summary"))

@@ -23,7 +23,7 @@ export class RuggingSteering {
     this.entering = new Map()
     const target = this.field(wheel, "target")
     target.replaceChildren(...this.reference.targets.map(row => new Option(row.label, row.id)))
-    appliance.listen(target, "change", () => this.steer(target.value))
+    appliance.listen(target, "change", () => this.steer(target.value, target))
     appliance.listen(this.field(ground, "chart"), "change", () => this.render())
     appliance.listen(this.wheelChart, "change", () => this.render())
     for (const name of ["quarter", "counter"]) {
@@ -32,9 +32,10 @@ export class RuggingSteering {
     for (const region of [ground, wheel]) {
       appliance.listen(region, "toggle", () => this.render())
       appliance.listen(region, "click", event => {
-        const {rsPose, rsSteer, rsAction} = event.target.closest("button")?.dataset ?? {}
+        const control = event.target.closest("button")
+        const {rsPose, rsSteer, rsAction} = control?.dataset ?? {}
         if (rsPose) this.regardPose(rsPose)
-        if (rsSteer) this.step(rsSteer === "next" ? 1 : -1)
+        if (rsSteer) this.step(rsSteer === "next" ? 1 : -1, control)
         if (rsAction) this.operate(rsAction, region)
       })
     }
@@ -61,11 +62,11 @@ export class RuggingSteering {
       counter: this.field(this.ground, "counter").checked}
   }
 
-  begin(region) {
+  begin(region, focus = null) {
     const binding = this.binding()
     if (!binding) return false
     if (this.entering.get(region)?.binding !== binding)
-      this.entering.set(region, {binding, view: this.snapshot()})
+      this.entering.set(region, {binding, view: this.snapshot(), focus})
     return true
   }
 
@@ -114,9 +115,9 @@ export class RuggingSteering {
     this.render()
   }
 
-  steer(id) {
+  steer(id, focus) {
     const row = this.reference.targets.find(row => row.id === id)
-    if (!row || this.appliance.roomingRegard || !this.begin(this.wheel)) return
+    if (!row || this.appliance.roomingRegard || !this.begin(this.wheel, focus)) return
     this.pose = null
     this.target = id
     this.field(this.wheel, "target").value = id
@@ -125,10 +126,10 @@ export class RuggingSteering {
     this.render()
   }
 
-  step(offset) {
+  step(offset, focus) {
     const targets = this.reference.targets
     const index = targets.findIndex(row => row.id === this.target)
-    this.steer(targets[(index + offset + targets.length) % targets.length].id)
+    this.steer(targets[(index + offset + targets.length) % targets.length].id, focus)
   }
 
   operate(action, region) {
@@ -137,6 +138,7 @@ export class RuggingSteering {
     if (action === "return" && this.match(entering, region)) {
       this.apply(entering.view)
       this.entering.delete(region)
+      if (entering.focus?.isConnected) entering.focus.focus({preventScroll:true})
       if (region === this.ground) this.away = null
       this.note(region, "The entering target and camera are recovered.")
     } else if (action === "away" && this.match(entering, region)) {
