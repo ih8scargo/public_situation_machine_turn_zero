@@ -1,0 +1,5 @@
+# Gobbs FROM HERE · YT axle upon XT ZERO · Addendum Receiving
+
+**Documentary Stationing 28 · AT REST YELLOW · TURN ZERO.** Received the [exact Human-delivered additive PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d19ae9cdd8ae48c7d04f614bf8b5ab7dd21a56b1/docs/correspondencing/cr292-addendum-yt-axle-xt-zero-one-maximum-three-actual-elevations-2026-12-27.md) within the already declared CR-292 binding round. [ZEROETH at #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8117266129).
+
+Read back the fixed XT ZERO office, YT axle appointment, normalized ONE, filed unit FOOT direction and reciprocal signed UP/OUT components. Preserve the .90 FOOT, the distinct sacral pivot and Station 24 hinge, and the separately conditional .3221825406947978 reference. The exact native axle location, compatible metric scale, eligible interpolation law and the three mounted/actual receivers need their own source evidence. Carry the earlier binding charges and every existing material hold.
