@@ -36,6 +36,7 @@ import {AtRestSounding} from "./at-rest-sounding"
 import {bindLocalRegard} from "./at-rest-local-regard"
 import {bindGroundwardLedge} from "./at-rest-groundward-ledge"
 import {RuggingSteering} from "./at-rest-rugging-steering.js"
+import {SeventhPivot} from "./at-rest-seventh-pivot.js"
 import {bindGoldRingCalibration} from "./at-rest-gold-ring"
 import {fountainGaugeGeometry} from "../../docs/architecture/inspectioning/one-working-machine/fountain-geometry.mjs"
 
@@ -418,6 +419,8 @@ class Aperture {
     this.groundwardLedge = bindGroundwardLedge(this.element("groundward-ledge"), this.abort.signal)
     if (this.element("rugging") && this.element("regarding-wheel"))
       this.ruggingSteering = new RuggingSteering(this, this.element("rugging"), this.element("regarding-wheel"))
+    if (this.element("seventh-pivot"))
+      new SeventhPivot(this, this.element("seventh-pivot"), this.root.ownerDocument.getElementById("ninth-course-seventh-pivot"))
     this.listen(this.element("reopen-retained"), "click", () => this.toggleRetained())
     this.listen(this.element("out-bearing"), "click", () => this.toggleBearing(this.selected))
     this.listen(this.element("ninth-measure"), "click", () => this.inspectPerch())

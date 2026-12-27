@@ -66,6 +66,42 @@ try {
   const person = await enter(profile)
   await person.openRug()
   const {page, rug, state, press} = person
+  if (process.env.PSM_CR292_SEVENTH) {
+    const pivot = page.locator("#at-rest-seventh-pivot")
+    const status = pivot.locator("[data-sp-status]")
+    const card = page.locator("#ninth-course-open")
+    await press(card)
+    const cardsEntry = page.locator("#ninth-course-seventh-pivot")
+    await press(cardsEntry)
+    await status.filter({hasText: /SEVENTH 0°/}).waitFor()
+    const nativeBefore = await state()
+    for (const chart of ["A", "B"]) {
+      await pivot.locator("[data-sp-chart]").selectOption(chart)
+      for (const [action, angle] of [["advance", 45], ["advance", 90], ["reverse", 45], ["reverse", 0]]) {
+        const control = pivot.locator(`[data-sp-action="${action}"]`)
+        if (chart === "B" && action === "reverse") await control.click()
+        else await press(control)
+        await status.filter({hasText: new RegExp(`Chart ${chart} · SEVENTH ${angle}°`)}).waitFor()
+      }
+    }
+    assert.deepEqual(await state(), nativeBefore)
+    await press(pivot.locator('details > summary'))
+    const decimal = pivot.locator('[data-sp-decimal]')
+    await decimal.fill("1.275000000000000001")
+    await pivot.locator('[data-sp-remainder]').filter({hasText: /0.000000000000000001/}).waitFor()
+    const live = await status.textContent()
+    await page.setViewportSize({width: 390, height: 844})
+    assert.equal(await status.textContent(), live)
+    await page.setViewportSize({width: 1280, height: 920})
+    await press(pivot.locator('[data-sp-action="six"]'))
+    assert.notDeepEqual((await state()).view, nativeBefore.view)
+    await press(pivot.locator('[data-sp-action="advance"]'))
+    await press(pivot.locator('[data-sp-action="cancel"]'))
+    assert.deepEqual(await state(), nativeBefore)
+    assert.equal(await cardsEntry.evaluate(node => node === document.activeElement), true)
+    console.log(JSON.stringify({build, fixedSix: true, twoCharts: true, reverse: true,
+      exactDecimal: true, cancel: true, focus: true, turn: 0}))
+  }
   const initial = await state()
   const groundStatus = rug.locator("[data-rs-ground-status]")
   const groundRead = rug.locator("[data-rs-ground-reading]")
@@ -141,6 +177,16 @@ try {
   await otherWheel.locator("[data-rs-wheel-status]").filter({hasText: /Seat · bearing/}).waitFor()
   await other.press(otherWheel.locator('[data-rs-action="return"]'))
   assert.deepEqual((await other.state()).view, beforeTouch.view)
+  if (process.env.PSM_CR292_SEVENTH) {
+    const pivot = other.page.locator("#at-rest-seventh-pivot")
+    await other.press(pivot.locator(":scope > summary"))
+    const before = await other.state()
+    await other.press(pivot.locator('[data-sp-action="advance"]'))
+    await pivot.locator("[data-sp-status]").filter({hasText: /SEVENTH 45°/}).waitFor()
+    await other.press(pivot.locator('[data-sp-action="cancel"]'))
+    assert.deepEqual(await other.state(), before)
+    console.log("Touch pivot and cancel passed")
+  }
   await other.context.close()
   assert.deepEqual(errors, [])
   console.log(JSON.stringify({build, seating: true, awayAndResume: true, reload: true,

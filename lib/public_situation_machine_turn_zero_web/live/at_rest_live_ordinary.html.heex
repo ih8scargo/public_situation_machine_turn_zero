@@ -1734,6 +1734,32 @@
           <button type="button" data-understage="return">Return from Understage</button>
           <span id="at-rest-understage-return-status" role="status"></span>
         </div>
+        <details :if={@succession} id="at-rest-seventh-pivot" data-reference={@seventh_pivot_reference}>
+          <summary>Fixed SIX · Pivot SEVENTH toward EIGHT</summary>
+          <div class="at-rest-theatre-controls">
+            <label>Signed chart
+              <select data-sp-chart>
+                <option>A</option><option>B</option>
+              </select>
+            </label>
+            <button type="button" data-sp-action="six">Regard fixed SIX</button>
+            <button type="button" data-sp-action="reverse">Reverse 45°</button>
+            <button type="button" data-sp-action="advance">Pivot 45°</button>
+            <button type="button" data-sp-action="cancel">Cancel trial and Return</button>
+          </div>
+          <p data-sp-status role="status"></p>
+          <canvas data-sp-view width="440" height="200" class="max-w-full h-auto"
+            role="img" aria-label="Fixed SIX and EIGHT with moving SEVENTH and the original and trial Station 28"></canvas>
+          <details>
+            <summary>Signed stations, exact remainders and receiving</summary>
+            <pre data-sp-stations class="whitespace-pre-wrap"></pre>
+            <label>Authored decimal FOR comparison
+              <input type="text" inputmode="decimal" maxlength="64" data-sp-decimal />
+            </label>
+            <output data-sp-remainder></output>
+            <pre data-sp-ledger class="whitespace-pre-wrap"></pre>
+          </details>
+        </details>
         <details :if={@succession} id="at-rest-rugging" data-reference={@rugging_steering_reference}>
           <summary>Groundward HERE HERE · Rugging</summary>
           <p>Here is the ground beneath your feet. This Square keeps your place when you turn to Regard.</p>
@@ -3001,6 +3027,7 @@
         cards={@encompassing_cards}
         reference={@encompassing_reference}
         geometry={@scene.geometry_revision}
+        seventh_pivot={@succession}
         mode="thing"
       />
       <output id="at-rest-draft-regarding" hidden aria-live="polite"></output>
