@@ -4,6 +4,8 @@
 
 **[CR-292 OPEN · Medium XXXVII fd9bbe09](#medium-xxxvii-fd9bbe09)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-292)
 
+December 27 Pacific · **[CR-292 continues · SEVEN AROUND ABOUT Gobbs · Door ONE THROUGH CENTER](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5e161aca93fc68f618dbecdcdaca81f1caae7389/docs/correspondencing/cr292-seven-around-gobbs-door-one-through-center-2026-12-27.md)** · Human-directed conjoint PRINT by Medium ALONGSIDE WITH. Seven differentiated charges around continuing Gobbs at 28. FOR hand-delivery. Correspondencing and Engineering Flag custody unchanged. AT REST YELLOW · TURN ZERO.
+
 December 27 Pacific · [Medium ALONGSIDE WITH the Human · CR-292 Door ONE · reciprocal Placementing THROUGH CENTER and SIX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/07813b6b515edd1304e15e781a65eb820d335c1f/docs/correspondencing/cr292-door-one-through-center-2026-12-27/README.md) · NO FLAG · FOR Discussioning TOWARD Gobbs at 28. Signed reversal trial and finite pan overlap. Existing custody unchanged. AT REST YELLOW · TURN ZERO.
 
 ## Medium 447cdb1b · ALONGSIDE WITH the Human
