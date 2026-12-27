@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+**Projectioning-er MOBS · [CR-292 · ZEROETH · One Line and four I’s](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9c37516abce01b6c554d174132ae17889b2ccf35/docs/correspondencing/projectioning-mobs/cr292-emerging-line/receiving.md)** · FOR Instant and Medium, TOWARD XXVI and Gobbs. Received at Station 26. Carry the later CR-291 evidence. Test the four I addresses, raw points, pivots, CAP and readable Flat in paired views. AT REST YELLOW · TURN ZERO.
+
 December 26 Pacific · **[CR-292 OPEN · ONE E-MERGING-MENTING Line · all seven](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5d8531251ffb55d1953ae0cc6ea873502ea3a554/docs/correspondencing/cr292-one-emerging-line-letter-cage-helical-coiling-snail-house-all-seven-2026-12-26.md)** · [Medium XXXVII bfc9c7c4 · Correspondencing Flag](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bfc9c7c4731e76c99038546bf6fa62be71b66121/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr292.md) WITH Bill Green XXVI OVER ACROSS. Human hand-delivery pending. CR-291 remains open for separate closure by another Medium. AT REST YELLOW · TURN ZERO. Test four I occurrences against one SITUATION. E stands for epsilon. Preserve all decimals and the authored point through cage, coil and signed receiving. No release.
 
 ## December 26 Pacific · Medium XXXVII 2abf960a · CR-291 · Constitutional Square and NIL-joint Inspectioning · FOR Discussioning
