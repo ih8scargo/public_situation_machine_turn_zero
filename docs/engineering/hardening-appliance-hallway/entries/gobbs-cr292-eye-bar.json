@@ -1,0 +1,46 @@
+{
+  "office": "Gobbs FROM HERE \u00b7 CR-292 EYE BAR",
+  "authority": {
+    "commit": "a028fa7cfd4c9eafc21b4ecec87175ce38d8a581",
+    "path": "docs/correspondencing/cr292-continuation-eye-bar-reliable-eye-independent-pivoting-registrationing-all-eight-2026-12-27.md",
+    "section": "28 \u00b7 Gobbs FROM HERE \u00b7 sole integrated Constructioning",
+    "sha256": "196b1616d19eae10966094c69aac5937653dc729a14ece357eaa3b7ede8f0cb3"
+  },
+  "antecedent": "66283d15c37862fb5571f7798fb0c8cf26fa731f",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "gobbs-cr292-eye-bar"
+  },
+  "holds": [
+    "Independent EYE BAR motion requires an elected axis, allowable travel and finite support. Preserve the historical corporeal pivot and independent camera and light.",
+    "Carry the exact original, Card TWO withdrawal, both FIVE refusals, E Detent, Stage/Road and signed Gauge witnesses at their own scope.",
+    "Actual mount, physical support, acquisition, consequential RE-STEP/TURN, LOCK, signed SOUNDING and release retain their holds."
+  ],
+  "fitments": [
+    {
+      "id": "AC-23",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_five_seven.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Show the fixed seated datum and the separate bodily Eye in the ordinary Conjoint pivot comparison.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-28",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_five_seven.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Expose the source bar, Light and Camera separately and name the unavailable independent motion.",
+      "plan": "carry"
+    }
+  ]
+}
