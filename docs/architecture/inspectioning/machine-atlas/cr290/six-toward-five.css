@@ -1,0 +1,17 @@
+#cap-sheet figure img{display:block;width:100%;height:auto}
+.cap-actions{display:flex;gap:.55rem;flex-wrap:wrap;margin:.9rem 0}
+.cap-actions button{font:inherit;border:1px solid #08736c;border-radius:.25rem;background:#08736c;color:#fff;padding:.35rem .6rem}
+#cap-reset{background:#fff;color:#075951}
+#cap-drawing{display:block;width:100%;max-height:310px;background:#eef5ee;border:1px solid #c7d4cf}
+#cap-drawing text{font:650 12px system-ui,sans-serif;fill:#182d33}
+#cap-detail{display:grid;grid-template-columns:minmax(7rem,1fr) minmax(0,4fr);gap:.35rem .8rem}
+#cap-detail dt,#cap-status{font-weight:700}
+#cap-detail dd{margin:0;overflow-wrap:anywhere}
+#cap-sheet .camera-fields label{min-width:0}
+#cap-sheet select{max-width:100%}
+@media print{
+  #cap-sheet > :not(figure){display:none}
+  #cap-sheet figure{break-after:auto;margin:0}
+  #cap-sheet figure img{height:177mm}
+}
+@page{size:A4 landscape;margin:9mm}

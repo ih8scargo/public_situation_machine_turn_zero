@@ -2,6 +2,8 @@
 
 [Open the whole Machine at A0](index.html#pose-a) · [Retained Fourth Inspectioning](../fourth/index.html) · [Machine Atlas index](../README.md)
 
+[K-05 · THROUGH SIX TOWARD FIVE](six-toward-five.html) carries both clipped Seat-back encounters, the transverse Return phases and exact Station/Letter addresses. [Printable plan and section](plates/six-toward-five.svg) · [Signed evidence](six-toward-five-evidence.json).
+
 [K-04 · CR-291 Both HALVES from the same HERE](common-eight.html) follows the fixed Horse Stanchion through both HALVES and charts, the three origin bearings, the actual openings and both sides of the bounded Wall inquiry. [Printable sheet](plates/common-eight.svg) · [Signed measurements](common-eight-evidence.json) · [Reproduce](common-eight-evidence.mjs).
 
 The recommissioned K-04 keeps freely aimed PRETEND apart from the registered Seat and separates the forward shell from the selected Door plane. K-03 labels all eight backward Transported TWO extensions. [Seven present consumers and 64 signed sightlines](eight-bearing-inspection.json) · [Reproduce at Gobbs’s exact checkout](eight-bearing-inspection.mjs).
