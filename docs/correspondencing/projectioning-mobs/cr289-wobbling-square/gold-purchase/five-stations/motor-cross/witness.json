@@ -1,0 +1,3639 @@
+{
+  "blue": [
+    4.113443114535687,
+    1.605,
+    -1.9920965171738567
+  ],
+  "cards": [
+    {
+      "card": {
+        "id": "eighteenth:configuration/here/2",
+        "object": "cross",
+        "ordinal": 2,
+        "returnTo": "eighteenth:configuration/across/2",
+        "source": {
+          "entry": "rail-line/2",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "title": "Opening to the Projectioning Cross"
+      },
+      "chart": "A",
+      "counterpart": "eighteenth:configuration/across/2",
+      "observations": [
+        {
+          "label": "Originating Eye",
+          "limit": null,
+          "points": [
+            [
+              3.0,
+              1.63,
+              -3.0
+            ]
+          ],
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing"
+        },
+        {
+          "label": "Civic X",
+          "limit": null,
+          "points": [
+            [
+              3,
+              2.4,
+              -1
+            ]
+          ],
+          "source": "priv/grounding/eighteenth/civic-registration.json#/cross"
+        },
+        {
+          "label": "FOUR Projectioning Crossing",
+          "limit": null,
+          "points": [
+            [
+              3,
+              1.75,
+              -2.0875
+            ]
+          ],
+          "source": "CardThreshold.source/0 · historical HERE frame"
+        }
+      ],
+      "owner": "first",
+      "previous": "eighteenth:configuration/here/1",
+      "seat": {
+        "approval": {
+          "beholding": "COB stands FOR the Human’s BE-holding. The Human elects Regarding.",
+          "cob": "The existing COB stands AS the CH Machine Piece alongside the Human.",
+          "commit": "6ac218cfef41ada75d329c795e3e79c47adce151",
+          "locality": "each independently constituted owner locality",
+          "office": "Stewardly Co-Occupancyingship",
+          "perch": "The Human occupies the Perch in embodied PRETEND."
+        },
+        "from": [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ],
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "material_delta": 0,
+        "next": {
+          "endpoint_gap": 0.0,
+          "id": "eighteenth:configuration/here/3",
+          "point": [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ],
+          "title": "SEAM TOWARD Fashioning"
+        },
+        "perch": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "previous": {
+          "endpoint_gap": 0.0,
+          "id": "eighteenth:configuration/here/1",
+          "point": [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ],
+          "title": "Seated locality"
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "signed_up": [
+          0,
+          1,
+          0
+        ],
+        "supported_join": null,
+        "table": [
+          6,
+          3.02,
+          -2
+        ],
+        "toward": [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ],
+        "turn": 0
+      }
+    },
+    {
+      "card": {
+        "id": "eighteenth:configuration/across/2",
+        "object": "cross",
+        "ordinal": 2,
+        "returnTo": "eighteenth:configuration/here/2",
+        "source": {
+          "entry": "rail-line/2",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "title": "Projectioning Cross"
+      },
+      "chart": "B",
+      "counterpart": "eighteenth:configuration/here/2",
+      "observations": [
+        {
+          "label": "Originating Eye",
+          "limit": null,
+          "points": [
+            [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ]
+          ],
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing"
+        },
+        {
+          "label": "Civic X",
+          "limit": null,
+          "points": [
+            [
+              6.0,
+              4.02,
+              -2.0
+            ]
+          ],
+          "source": "priv/grounding/eighteenth/civic-registration.json#/cross"
+        },
+        {
+          "label": "FOUR Projectioning Crossing",
+          "limit": null,
+          "points": [
+            [
+              6.0,
+              2.9324999999999997,
+              -1.35
+            ]
+          ],
+          "source": "CardThreshold.source/0 · historical HERE frame"
+        }
+      ],
+      "owner": "first",
+      "previous": "eighteenth:configuration/across/1",
+      "seat": {
+        "approval": {
+          "beholding": "COB stands FOR the Human’s BE-holding. The Human elects Regarding.",
+          "cob": "The existing COB stands AS the CH Machine Piece alongside the Human.",
+          "commit": "6ac218cfef41ada75d329c795e3e79c47adce151",
+          "locality": "each independently constituted owner locality",
+          "office": "Stewardly Co-Occupancyingship",
+          "perch": "The Human occupies the Perch in embodied PRETEND."
+        },
+        "from": [
+          6.760786444601744,
+          2.4674616364923367,
+          -1.388291723621255
+        ],
+        "hips": {
+          "left": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "right": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "material_delta": 0,
+        "next": {
+          "endpoint_gap": 0.0,
+          "id": "eighteenth:configuration/across/3",
+          "point": [
+            7.141179666902617,
+            2.7786924547385055,
+            -1.732437585431883
+          ],
+          "title": "Particular Table readback"
+        },
+        "perch": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ],
+        "previous": {
+          "endpoint_gap": 0.0,
+          "id": "eighteenth:configuration/across/1",
+          "point": [
+            6.760786444601744,
+            2.4674616364923367,
+            -1.388291723621255
+          ],
+          "title": "Seated bearing"
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "signed_up": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "supported_join": null,
+        "table": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "toward": [
+          7.141179666902617,
+          2.7786924547385055,
+          -1.732437585431883
+        ],
+        "turn": 0
+      }
+    },
+    {
+      "card": {
+        "id": "eighteenth:configuration/here/2",
+        "object": "cross",
+        "ordinal": 2,
+        "returnTo": "eighteenth:configuration/across/2",
+        "source": {
+          "entry": "rail-line/2",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "title": "Opening to the Projectioning Cross"
+      },
+      "chart": "A",
+      "counterpart": "eighteenth:configuration/across/2",
+      "observations": [
+        {
+          "label": "Originating Eye",
+          "limit": null,
+          "points": [
+            [
+              3.0,
+              1.63,
+              -3.0
+            ]
+          ],
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing"
+        },
+        {
+          "label": "Civic X",
+          "limit": null,
+          "points": [
+            [
+              3,
+              2.4,
+              -1
+            ]
+          ],
+          "source": "priv/grounding/eighteenth/civic-registration.json#/cross"
+        },
+        {
+          "label": "FOUR Projectioning Crossing",
+          "limit": null,
+          "points": [
+            [
+              3,
+              1.75,
+              -2.0875
+            ]
+          ],
+          "source": "CardThreshold.source/0 · historical HERE frame"
+        }
+      ],
+      "owner": "second",
+      "previous": "eighteenth:configuration/here/1",
+      "seat": {
+        "approval": {
+          "beholding": "COB stands FOR the Human’s BE-holding. The Human elects Regarding.",
+          "cob": "The existing COB stands AS the CH Machine Piece alongside the Human.",
+          "commit": "6ac218cfef41ada75d329c795e3e79c47adce151",
+          "locality": "each independently constituted owner locality",
+          "office": "Stewardly Co-Occupancyingship",
+          "perch": "The Human occupies the Perch in embodied PRETEND."
+        },
+        "from": [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ],
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "material_delta": 0,
+        "next": {
+          "endpoint_gap": 0.0,
+          "id": "eighteenth:configuration/here/3",
+          "point": [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ],
+          "title": "SEAM TOWARD Fashioning"
+        },
+        "perch": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "previous": {
+          "endpoint_gap": 0.0,
+          "id": "eighteenth:configuration/here/1",
+          "point": [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ],
+          "title": "Seated locality"
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "signed_up": [
+          0,
+          1,
+          0
+        ],
+        "supported_join": null,
+        "table": [
+          6,
+          3.02,
+          -2
+        ],
+        "toward": [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ],
+        "turn": 0
+      }
+    },
+    {
+      "card": {
+        "id": "eighteenth:configuration/across/2",
+        "object": "cross",
+        "ordinal": 2,
+        "returnTo": "eighteenth:configuration/here/2",
+        "source": {
+          "entry": "rail-line/2",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "title": "Projectioning Cross"
+      },
+      "chart": "B",
+      "counterpart": "eighteenth:configuration/here/2",
+      "observations": [
+        {
+          "label": "Originating Eye",
+          "limit": null,
+          "points": [
+            [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ]
+          ],
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing"
+        },
+        {
+          "label": "Civic X",
+          "limit": null,
+          "points": [
+            [
+              6.0,
+              4.02,
+              -2.0
+            ]
+          ],
+          "source": "priv/grounding/eighteenth/civic-registration.json#/cross"
+        },
+        {
+          "label": "FOUR Projectioning Crossing",
+          "limit": null,
+          "points": [
+            [
+              6.0,
+              2.9324999999999997,
+              -1.35
+            ]
+          ],
+          "source": "CardThreshold.source/0 · historical HERE frame"
+        }
+      ],
+      "owner": "second",
+      "previous": "eighteenth:configuration/across/1",
+      "seat": {
+        "approval": {
+          "beholding": "COB stands FOR the Human’s BE-holding. The Human elects Regarding.",
+          "cob": "The existing COB stands AS the CH Machine Piece alongside the Human.",
+          "commit": "6ac218cfef41ada75d329c795e3e79c47adce151",
+          "locality": "each independently constituted owner locality",
+          "office": "Stewardly Co-Occupancyingship",
+          "perch": "The Human occupies the Perch in embodied PRETEND."
+        },
+        "from": [
+          6.760786444601744,
+          2.4674616364923367,
+          -1.388291723621255
+        ],
+        "hips": {
+          "left": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "right": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "material_delta": 0,
+        "next": {
+          "endpoint_gap": 0.0,
+          "id": "eighteenth:configuration/across/3",
+          "point": [
+            7.141179666902617,
+            2.7786924547385055,
+            -1.732437585431883
+          ],
+          "title": "Particular Table readback"
+        },
+        "perch": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ],
+        "previous": {
+          "endpoint_gap": 0.0,
+          "id": "eighteenth:configuration/across/1",
+          "point": [
+            6.760786444601744,
+            2.4674616364923367,
+            -1.388291723621255
+          ],
+          "title": "Seated bearing"
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "signed_up": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "supported_join": null,
+        "table": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "toward": [
+          7.141179666902617,
+          2.7786924547385055,
+          -1.732437585431883
+        ],
+        "turn": 0
+      }
+    }
+  ],
+  "charts": {
+    "A": {
+      "pipe": [
+        {
+          "address": [
+            "cb:yt-pipe",
+            20
+          ],
+          "azimuth": 225.0,
+          "id": "cb:yt-pipe/station/20",
+          "point": [
+            2.0807611844574883,
+            3.6,
+            -3.9192388155425117
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            21
+          ],
+          "azimuth": 236.25,
+          "id": "cb:yt-pipe/station/21",
+          "point": [
+            1.919089504006691,
+            3.6,
+            -3.722241302925483
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            22
+          ],
+          "azimuth": 247.5,
+          "id": "cb:yt-pipe/station/22",
+          "point": [
+            1.7989566077353274,
+            3.6,
+            -3.4974884620746174
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            23
+          ],
+          "azimuth": 258.75,
+          "id": "cb:yt-pipe/station/23",
+          "point": [
+            1.7249791354758006,
+            3.6,
+            -3.2536174186209674
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            24
+          ],
+          "azimuth": 270.0,
+          "id": "cb:yt-pipe/station/24",
+          "point": [
+            1.7,
+            3.6,
+            -3.0000000000000004
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            25
+          ],
+          "azimuth": 281.25,
+          "id": "cb:yt-pipe/station/25",
+          "point": [
+            1.7249791354758004,
+            3.6,
+            -2.746382581379033
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            26
+          ],
+          "azimuth": 292.5,
+          "id": "cb:yt-pipe/station/26",
+          "point": [
+            1.7989566077353274,
+            3.6,
+            -2.502511537925383
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            27
+          ],
+          "azimuth": 303.75,
+          "id": "cb:yt-pipe/station/27",
+          "point": [
+            1.9190895040066909,
+            3.6,
+            -2.2777586970745176
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            28
+          ],
+          "azimuth": 315.0,
+          "id": "cb:yt-pipe/station/28",
+          "point": [
+            2.0807611844574883,
+            3.6,
+            -2.0807611844574883
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            29
+          ],
+          "azimuth": 326.25,
+          "id": "cb:yt-pipe/station/29",
+          "point": [
+            2.277758697074517,
+            3.6,
+            -1.919089504006691
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            30
+          ],
+          "azimuth": 337.5,
+          "id": "cb:yt-pipe/station/30",
+          "point": [
+            2.5025115379253826,
+            3.6,
+            -1.7989566077353274
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            31
+          ],
+          "azimuth": 348.75,
+          "id": "cb:yt-pipe/station/31",
+          "point": [
+            2.7463825813790326,
+            3.6,
+            -1.7249791354758006
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            32
+          ],
+          "azimuth": 360.0,
+          "id": "cb:yt-pipe/station/32",
+          "point": [
+            2.9999999999999996,
+            3.6,
+            -1.7
+          ]
+        }
+      ],
+      "pitch": [
+        0.0,
+        1,
+        4.440892098500626e-16
+      ],
+      "stations": [
+        {
+          "degrees": 0,
+          "index": 0,
+          "ordinal": 0,
+          "point": {
+            "a": [
+              4.5,
+              -1,
+              -3.0000000000000004
+            ],
+            "inverse": [
+              4.5,
+              -1,
+              -3.0000000000000004
+            ],
+            "regarded": [
+              4.5,
+              -1,
+              -3.0000000000000004
+            ]
+          },
+          "sample": 96
+        },
+        {
+          "degrees": 45,
+          "index": 1,
+          "ordinal": 1,
+          "point": {
+            "a": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ],
+            "inverse": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ],
+            "regarded": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ]
+          },
+          "sample": 84
+        },
+        {
+          "degrees": 90,
+          "index": 2,
+          "ordinal": 2,
+          "point": {
+            "a": [
+              2.9999999999999996,
+              -0.75,
+              -4.5
+            ],
+            "inverse": [
+              2.9999999999999996,
+              -0.75,
+              -4.5
+            ],
+            "regarded": [
+              2.9999999999999996,
+              -0.75,
+              -4.5
+            ]
+          },
+          "sample": 72
+        },
+        {
+          "degrees": 135,
+          "index": 3,
+          "ordinal": 3,
+          "point": {
+            "a": [
+              1.9393398282201784,
+              -0.625,
+              -4.060660171779821
+            ],
+            "inverse": [
+              1.9393398282201784,
+              -0.625,
+              -4.060660171779821
+            ],
+            "regarded": [
+              1.9393398282201784,
+              -0.625,
+              -4.060660171779821
+            ]
+          },
+          "sample": 60
+        },
+        {
+          "degrees": 180,
+          "index": 4,
+          "ordinal": 4,
+          "point": {
+            "a": [
+              1.5,
+              -0.5,
+              -3.0
+            ],
+            "inverse": [
+              1.5,
+              -0.5,
+              -3.0
+            ],
+            "regarded": [
+              1.5,
+              -0.5,
+              -3.0
+            ]
+          },
+          "sample": 48
+        },
+        {
+          "degrees": 225,
+          "index": 5,
+          "ordinal": 5,
+          "point": {
+            "a": [
+              1.9393398282201788,
+              -0.375,
+              -1.9393398282201786
+            ],
+            "inverse": [
+              1.9393398282201788,
+              -0.375,
+              -1.9393398282201786
+            ],
+            "regarded": [
+              1.9393398282201788,
+              -0.375,
+              -1.9393398282201786
+            ]
+          },
+          "sample": 36
+        },
+        {
+          "degrees": 270,
+          "index": 6,
+          "ordinal": 6,
+          "point": {
+            "a": [
+              3.0,
+              -0.25,
+              -1.5
+            ],
+            "inverse": [
+              3.0,
+              -0.25,
+              -1.5
+            ],
+            "regarded": [
+              3.0,
+              -0.25,
+              -1.5
+            ]
+          },
+          "sample": 24
+        },
+        {
+          "degrees": 315,
+          "index": 7,
+          "ordinal": 7,
+          "point": {
+            "a": [
+              4.060660171779821,
+              -0.125,
+              -1.9393398282201788
+            ],
+            "inverse": [
+              4.060660171779821,
+              -0.125,
+              -1.9393398282201788
+            ],
+            "regarded": [
+              4.060660171779821,
+              -0.125,
+              -1.9393398282201788
+            ]
+          },
+          "sample": 12
+        },
+        {
+          "degrees": 360,
+          "index": 8,
+          "ordinal": 0,
+          "point": {
+            "a": [
+              4.5,
+              0,
+              -3.0
+            ],
+            "inverse": [
+              4.5,
+              0,
+              -3.0
+            ],
+            "regarded": [
+              4.5,
+              0,
+              -3.0
+            ]
+          },
+          "sample": 96
+        },
+        {
+          "degrees": 405,
+          "index": 9,
+          "ordinal": 1,
+          "point": {
+            "a": [
+              4.060660171779821,
+              0.125,
+              -4.060660171779821
+            ],
+            "inverse": [
+              4.060660171779821,
+              0.125,
+              -4.060660171779821
+            ],
+            "regarded": [
+              4.060660171779821,
+              0.125,
+              -4.060660171779821
+            ]
+          },
+          "sample": 84
+        },
+        {
+          "degrees": 450,
+          "index": 10,
+          "ordinal": 2,
+          "point": {
+            "a": [
+              2.9999999999999996,
+              0.25,
+              -4.5
+            ],
+            "inverse": [
+              2.9999999999999996,
+              0.25,
+              -4.5
+            ],
+            "regarded": [
+              2.9999999999999996,
+              0.25,
+              -4.5
+            ]
+          },
+          "sample": 72
+        },
+        {
+          "degrees": 495,
+          "index": 11,
+          "ordinal": 3,
+          "point": {
+            "a": [
+              1.9393398282201784,
+              0.375,
+              -4.060660171779821
+            ],
+            "inverse": [
+              1.9393398282201784,
+              0.375,
+              -4.060660171779821
+            ],
+            "regarded": [
+              1.9393398282201784,
+              0.375,
+              -4.060660171779821
+            ]
+          },
+          "sample": 60
+        },
+        {
+          "degrees": 540,
+          "index": 12,
+          "ordinal": 4,
+          "point": {
+            "a": [
+              1.5,
+              0.5,
+              -2.9999999999999996
+            ],
+            "inverse": [
+              1.5,
+              0.5,
+              -2.9999999999999996
+            ],
+            "regarded": [
+              1.5,
+              0.5,
+              -2.9999999999999996
+            ]
+          },
+          "sample": 48
+        },
+        {
+          "degrees": 585,
+          "index": 13,
+          "ordinal": 5,
+          "point": {
+            "a": [
+              1.9393398282201788,
+              0.625,
+              -1.9393398282201781
+            ],
+            "inverse": [
+              1.9393398282201788,
+              0.625,
+              -1.9393398282201781
+            ],
+            "regarded": [
+              1.9393398282201788,
+              0.625,
+              -1.9393398282201781
+            ]
+          },
+          "sample": 36
+        },
+        {
+          "degrees": 630,
+          "index": 14,
+          "ordinal": 6,
+          "point": {
+            "a": [
+              3.0,
+              0.75,
+              -1.4999999999999996
+            ],
+            "inverse": [
+              3.0,
+              0.75,
+              -1.4999999999999996
+            ],
+            "regarded": [
+              3.0,
+              0.75,
+              -1.4999999999999996
+            ]
+          },
+          "sample": 24
+        },
+        {
+          "degrees": 675,
+          "index": 15,
+          "ordinal": 7,
+          "point": {
+            "a": [
+              4.060660171779821,
+              0.875,
+              -1.9393398282201784
+            ],
+            "inverse": [
+              4.060660171779821,
+              0.875,
+              -1.9393398282201784
+            ],
+            "regarded": [
+              4.060660171779821,
+              0.875,
+              -1.9393398282201784
+            ]
+          },
+          "sample": 12
+        },
+        {
+          "degrees": 720,
+          "index": 16,
+          "ordinal": 0,
+          "point": {
+            "a": [
+              4.5,
+              1,
+              -2.9999999999999996
+            ],
+            "inverse": [
+              4.5,
+              1,
+              -2.9999999999999996
+            ],
+            "regarded": [
+              4.5,
+              1,
+              -2.9999999999999996
+            ]
+          },
+          "sample": 96
+        }
+      ]
+    },
+    "B": {
+      "pipe": [
+        {
+          "address": [
+            "cb:yt-pipe",
+            20
+          ],
+          "azimuth": 225.0,
+          "id": "cb:yt-pipe/station/20",
+          "point": [
+            5.080761184457488,
+            1.1007611844574878,
+            -3.2
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            21
+          ],
+          "azimuth": 236.25,
+          "id": "cb:yt-pipe/station/21",
+          "point": [
+            4.919089504006691,
+            1.2977586970745167,
+            -3.2
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            22
+          ],
+          "azimuth": 247.5,
+          "id": "cb:yt-pipe/station/22",
+          "point": [
+            4.798956607735327,
+            1.5225115379253822,
+            -3.2
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            23
+          ],
+          "azimuth": 258.75,
+          "id": "cb:yt-pipe/station/23",
+          "point": [
+            4.724979135475801,
+            1.7663825813790321,
+            -3.2
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            24
+          ],
+          "azimuth": 270.0,
+          "id": "cb:yt-pipe/station/24",
+          "point": [
+            4.7,
+            2.019999999999999,
+            -3.2
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            25
+          ],
+          "azimuth": 281.25,
+          "id": "cb:yt-pipe/station/25",
+          "point": [
+            4.724979135475801,
+            2.2736174186209666,
+            -3.2
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            26
+          ],
+          "azimuth": 292.5,
+          "id": "cb:yt-pipe/station/26",
+          "point": [
+            4.798956607735327,
+            2.5174884620746165,
+            -3.2
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            27
+          ],
+          "azimuth": 303.75,
+          "id": "cb:yt-pipe/station/27",
+          "point": [
+            4.919089504006691,
+            2.742241302925482,
+            -3.2
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            28
+          ],
+          "azimuth": 315.0,
+          "id": "cb:yt-pipe/station/28",
+          "point": [
+            5.080761184457488,
+            2.9392388155425113,
+            -3.2
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            29
+          ],
+          "azimuth": 326.25,
+          "id": "cb:yt-pipe/station/29",
+          "point": [
+            5.277758697074518,
+            3.1009104959933085,
+            -3.2
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            30
+          ],
+          "azimuth": 337.5,
+          "id": "cb:yt-pipe/station/30",
+          "point": [
+            5.502511537925383,
+            3.221043392264672,
+            -3.2
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            31
+          ],
+          "azimuth": 348.75,
+          "id": "cb:yt-pipe/station/31",
+          "point": [
+            5.746382581379033,
+            3.295020864524199,
+            -3.2
+          ]
+        },
+        {
+          "address": [
+            "cb:yt-pipe",
+            32
+          ],
+          "azimuth": 360.0,
+          "id": "cb:yt-pipe/station/32",
+          "point": [
+            6.0,
+            3.3199999999999994,
+            -3.2
+          ]
+        }
+      ],
+      "pitch": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "stations": [
+        {
+          "degrees": 0,
+          "index": 0,
+          "ordinal": 0,
+          "point": {
+            "a": [
+              4.5,
+              -1,
+              -3.0000000000000004
+            ],
+            "inverse": [
+              4.5,
+              -1.0,
+              -3.0000000000000004
+            ],
+            "regarded": [
+              7.5,
+              2.019999999999999,
+              1.4
+            ]
+          },
+          "sample": 96
+        },
+        {
+          "degrees": 45,
+          "index": 1,
+          "ordinal": 1,
+          "point": {
+            "a": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ],
+            "inverse": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ],
+            "regarded": [
+              7.060660171779821,
+              0.9593398282201777,
+              1.275
+            ]
+          },
+          "sample": 84
+        },
+        {
+          "degrees": 90,
+          "index": 2,
+          "ordinal": 2,
+          "point": {
+            "a": [
+              2.9999999999999996,
+              -0.75,
+              -4.5
+            ],
+            "inverse": [
+              3.0,
+              -0.75,
+              -4.5
+            ],
+            "regarded": [
+              6.0,
+              0.5199999999999996,
+              1.15
+            ]
+          },
+          "sample": 72
+        },
+        {
+          "degrees": 135,
+          "index": 3,
+          "ordinal": 3,
+          "point": {
+            "a": [
+              1.9393398282201784,
+              -0.625,
+              -4.060660171779821
+            ],
+            "inverse": [
+              1.9393398282201781,
+              -0.625,
+              -4.060660171779821
+            ],
+            "regarded": [
+              4.939339828220178,
+              0.9593398282201786,
+              1.025
+            ]
+          },
+          "sample": 60
+        },
+        {
+          "degrees": 180,
+          "index": 4,
+          "ordinal": 4,
+          "point": {
+            "a": [
+              1.5,
+              -0.5,
+              -3.0
+            ],
+            "inverse": [
+              1.5,
+              -0.5,
+              -3.0
+            ],
+            "regarded": [
+              4.5,
+              2.0199999999999996,
+              0.8999999999999999
+            ]
+          },
+          "sample": 48
+        },
+        {
+          "degrees": 225,
+          "index": 5,
+          "ordinal": 5,
+          "point": {
+            "a": [
+              1.9393398282201788,
+              -0.375,
+              -1.9393398282201786
+            ],
+            "inverse": [
+              1.939339828220179,
+              -0.375,
+              -1.9393398282201786
+            ],
+            "regarded": [
+              4.939339828220179,
+              3.080660171779821,
+              0.7749999999999999
+            ]
+          },
+          "sample": 36
+        },
+        {
+          "degrees": 270,
+          "index": 6,
+          "ordinal": 6,
+          "point": {
+            "a": [
+              3.0,
+              -0.25,
+              -1.5
+            ],
+            "inverse": [
+              3.0,
+              -0.25,
+              -1.5
+            ],
+            "regarded": [
+              6.0,
+              3.5199999999999996,
+              0.6499999999999999
+            ]
+          },
+          "sample": 24
+        },
+        {
+          "degrees": 315,
+          "index": 7,
+          "ordinal": 7,
+          "point": {
+            "a": [
+              4.060660171779821,
+              -0.125,
+              -1.9393398282201788
+            ],
+            "inverse": [
+              4.060660171779821,
+              -0.125,
+              -1.939339828220179
+            ],
+            "regarded": [
+              7.060660171779821,
+              3.0806601717798205,
+              0.5249999999999999
+            ]
+          },
+          "sample": 12
+        },
+        {
+          "degrees": 360,
+          "index": 8,
+          "ordinal": 0,
+          "point": {
+            "a": [
+              4.5,
+              0,
+              -3.0
+            ],
+            "inverse": [
+              4.5,
+              0.0,
+              -3.0
+            ],
+            "regarded": [
+              7.5,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          },
+          "sample": 96
+        },
+        {
+          "degrees": 405,
+          "index": 9,
+          "ordinal": 1,
+          "point": {
+            "a": [
+              4.060660171779821,
+              0.125,
+              -4.060660171779821
+            ],
+            "inverse": [
+              4.060660171779821,
+              0.125,
+              -4.060660171779821
+            ],
+            "regarded": [
+              7.060660171779821,
+              0.9593398282201786,
+              0.2749999999999999
+            ]
+          },
+          "sample": 84
+        },
+        {
+          "degrees": 450,
+          "index": 10,
+          "ordinal": 2,
+          "point": {
+            "a": [
+              2.9999999999999996,
+              0.25,
+              -4.5
+            ],
+            "inverse": [
+              3.0,
+              0.25,
+              -4.5
+            ],
+            "regarded": [
+              6.0,
+              0.5199999999999996,
+              0.1499999999999999
+            ]
+          },
+          "sample": 72
+        },
+        {
+          "degrees": 495,
+          "index": 11,
+          "ordinal": 3,
+          "point": {
+            "a": [
+              1.9393398282201784,
+              0.375,
+              -4.060660171779821
+            ],
+            "inverse": [
+              1.9393398282201781,
+              0.375,
+              -4.060660171779821
+            ],
+            "regarded": [
+              4.939339828220178,
+              0.9593398282201786,
+              0.02499999999999991
+            ]
+          },
+          "sample": 60
+        },
+        {
+          "degrees": 540,
+          "index": 12,
+          "ordinal": 4,
+          "point": {
+            "a": [
+              1.5,
+              0.5,
+              -2.9999999999999996
+            ],
+            "inverse": [
+              1.5,
+              0.5,
+              -2.9999999999999996
+            ],
+            "regarded": [
+              4.5,
+              2.02,
+              -0.10000000000000009
+            ]
+          },
+          "sample": 48
+        },
+        {
+          "degrees": 585,
+          "index": 13,
+          "ordinal": 5,
+          "point": {
+            "a": [
+              1.9393398282201788,
+              0.625,
+              -1.9393398282201781
+            ],
+            "inverse": [
+              1.939339828220179,
+              0.625,
+              -1.9393398282201781
+            ],
+            "regarded": [
+              4.939339828220179,
+              3.0806601717798214,
+              -0.2250000000000001
+            ]
+          },
+          "sample": 36
+        },
+        {
+          "degrees": 630,
+          "index": 14,
+          "ordinal": 6,
+          "point": {
+            "a": [
+              3.0,
+              0.75,
+              -1.4999999999999996
+            ],
+            "inverse": [
+              3.0,
+              0.75,
+              -1.4999999999999996
+            ],
+            "regarded": [
+              6.0,
+              3.52,
+              -0.3500000000000001
+            ]
+          },
+          "sample": 24
+        },
+        {
+          "degrees": 675,
+          "index": 15,
+          "ordinal": 7,
+          "point": {
+            "a": [
+              4.060660171779821,
+              0.875,
+              -1.9393398282201784
+            ],
+            "inverse": [
+              4.060660171779821,
+              0.875,
+              -1.9393398282201781
+            ],
+            "regarded": [
+              7.060660171779821,
+              3.0806601717798214,
+              -0.4750000000000001
+            ]
+          },
+          "sample": 12
+        },
+        {
+          "degrees": 720,
+          "index": 16,
+          "ordinal": 0,
+          "point": {
+            "a": [
+              4.5,
+              1,
+              -2.9999999999999996
+            ],
+            "inverse": [
+              4.5,
+              1.0,
+              -2.9999999999999996
+            ],
+            "regarded": [
+              7.5,
+              2.02,
+              -0.6000000000000001
+            ]
+          },
+          "sample": 96
+        }
+      ]
+    }
+  },
+  "civic": [
+    [
+      [
+        2,
+        1.4,
+        -1
+      ],
+      [
+        4,
+        1.4,
+        -1
+      ],
+      [
+        4,
+        3.4,
+        -1
+      ],
+      [
+        2,
+        3.4,
+        -1
+      ],
+      [
+        2,
+        1.4,
+        -1
+      ]
+    ],
+    [
+      [
+        1,
+        2.4,
+        -1
+      ],
+      [
+        5,
+        2.4,
+        -1
+      ]
+    ],
+    [
+      [
+        3,
+        0.4,
+        -1
+      ],
+      [
+        3,
+        4.4,
+        -1
+      ]
+    ]
+  ],
+  "counts": {
+    "addresses": 512,
+    "boundaryFaces": 384,
+    "interiorInterfaces": 1344,
+    "localFaces": 3072
+  },
+  "crossing": {
+    "basis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0.5130441023431512,
+        0.8583622481510413
+      ],
+      [
+        0,
+        -0.8583622481510413,
+        0.5130441023431512
+      ]
+    ],
+    "corners": [
+      [
+        1.0,
+        0.7239117953136975,
+        -3.8042244963020826
+      ],
+      [
+        5.0,
+        0.7239117953136975,
+        -3.8042244963020826
+      ],
+      [
+        5.0,
+        2.7760882046863022,
+        -0.37077550369791723
+      ],
+      [
+        1.0,
+        2.7760882046863022,
+        -0.37077550369791723
+      ]
+    ],
+    "extent": 4
+  },
+  "faces": {
+    "EIGHT/0/0/0/face/X/-1": {
+      "basis": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "basisB": [
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "corners": [
+        [
+          0.5,
+          0.0,
+          -5.5
+        ],
+        [
+          0.5,
+          1.0,
+          -5.5
+        ],
+        [
+          0.5,
+          1.0,
+          -6.5
+        ],
+        [
+          0.5,
+          0.0,
+          -6.5
+        ]
+      ],
+      "forward": null,
+      "id": "EIGHT/0/0/0/face/X/-1",
+      "interface": "EIGHT/face/X/0/0/0",
+      "inverse": null,
+      "neighbor": null,
+      "office": null,
+      "opposite": null,
+      "origin": [
+        0.5,
+        0.5,
+        -6.0
+      ],
+      "originB": [
+        3.5,
+        -0.9800000000000004,
+        -0.10000000000000009
+      ],
+      "seam": null,
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "stitch": null
+    },
+    "EIGHT/3/1/4/face/Y/1": {
+      "basis": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "basisB": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "corners": [
+        [
+          3.5,
+          2.0,
+          -2.5
+        ],
+        [
+          3.5,
+          2.0,
+          -1.5
+        ],
+        [
+          4.5,
+          2.0,
+          -1.5
+        ],
+        [
+          4.5,
+          2.0,
+          -2.5
+        ]
+      ],
+      "forward": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "id": "EIGHT/3/1/4/face/Y/1",
+      "interface": "EIGHT/face/Y/2/3/4",
+      "inverse": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "neighbor": "EIGHT/3/2/4",
+      "office": null,
+      "opposite": "EIGHT/3/2/4/face/Y/-1",
+      "origin": [
+        4.0,
+        2.0,
+        -2.0
+      ],
+      "originB": [
+        7.0,
+        3.0199999999999996,
+        -1.6
+      ],
+      "seam": null,
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "stitch": null
+    },
+    "EIGHT/3/2/4/face/Y/-1": {
+      "basis": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "basisB": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "corners": [
+        [
+          4.5,
+          2.0,
+          -2.5
+        ],
+        [
+          4.5,
+          2.0,
+          -1.5
+        ],
+        [
+          3.5,
+          2.0,
+          -1.5
+        ],
+        [
+          3.5,
+          2.0,
+          -2.5
+        ]
+      ],
+      "forward": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "id": "EIGHT/3/2/4/face/Y/-1",
+      "interface": "EIGHT/face/Y/2/3/4",
+      "inverse": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "neighbor": "EIGHT/3/1/4",
+      "office": null,
+      "opposite": "EIGHT/3/1/4/face/Y/1",
+      "origin": [
+        4.0,
+        2.0,
+        -2.0
+      ],
+      "originB": [
+        7.0,
+        3.0199999999999996,
+        -1.6
+      ],
+      "seam": null,
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "stitch": null
+    },
+    "EIGHT/3/3/3/face/Y/1": {
+      "basis": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "basisB": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -0.9999999999999996
+        ]
+      ],
+      "corners": [
+        [
+          3.5,
+          4.0,
+          -3.5
+        ],
+        [
+          3.5,
+          4.0,
+          -2.5
+        ],
+        [
+          4.5,
+          4.0,
+          -2.5
+        ],
+        [
+          4.5,
+          4.0,
+          -3.5
+        ]
+      ],
+      "forward": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "id": "EIGHT/3/3/3/face/Y/1",
+      "interface": "EIGHT/face/Y/4/3/3",
+      "inverse": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "neighbor": "EIGHT/3/4/3",
+      "office": null,
+      "opposite": "EIGHT/3/4/3/face/Y/-1",
+      "origin": [
+        4.0,
+        4.0,
+        -3.0
+      ],
+      "originB": [
+        7.0,
+        2.0199999999999996,
+        -3.6
+      ],
+      "seam": null,
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "stitch": null
+    },
+    "EIGHT/3/4/3/face/Y/-1": {
+      "basis": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "basisB": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "corners": [
+        [
+          4.5,
+          4.0,
+          -3.5
+        ],
+        [
+          4.5,
+          4.0,
+          -2.5
+        ],
+        [
+          3.5,
+          4.0,
+          -2.5
+        ],
+        [
+          3.5,
+          4.0,
+          -3.5
+        ]
+      ],
+      "forward": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "id": "EIGHT/3/4/3/face/Y/-1",
+      "interface": "EIGHT/face/Y/4/3/3",
+      "inverse": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "neighbor": "EIGHT/3/3/3",
+      "office": null,
+      "opposite": "EIGHT/3/3/3/face/Y/1",
+      "origin": [
+        4.0,
+        4.0,
+        -3.0
+      ],
+      "originB": [
+        7.0,
+        2.0199999999999996,
+        -3.6
+      ],
+      "seam": null,
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "stitch": null
+    }
+  },
+  "five": {
+    "maximum": 26,
+    "rows": [
+      {
+        "a04_address": 0,
+        "delta": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "from_left": {
+          "inverse": [
+            1.7,
+            3.5999999999999996,
+            -3.0000000000000004
+          ],
+          "offset": [
+            -1.4871014518788253,
+            2.42,
+            0.12167977208567438
+          ]
+        },
+        "from_right": {
+          "inverse": [
+            1.7,
+            3.5999999999999996,
+            -3.0000000000000004
+          ],
+          "offset": [
+            -1.142418738324553,
+            2.42,
+            0.060902909902249114
+          ]
+        },
+        "from_sacral": [
+          -1.3,
+          2.5,
+          0.17499999999999938
+        ],
+        "from_seat": [
+          -1.3,
+          2.6,
+          -4.440892098500626e-16
+        ],
+        "id": "cb:yt-pipe/station/24",
+        "magnitude": 0.0,
+        "native": [
+          1.7,
+          3.6,
+          -3.0000000000000004
+        ],
+        "native_inverse": [
+          1.7,
+          3.6,
+          -3.0000000000000004
+        ],
+        "reference": [
+          1.7,
+          3.6,
+          -3.0000000000000004
+        ],
+        "relative_degrees": 0.0,
+        "signed_up": 0.0,
+        "station": 24,
+        "trial": [
+          1.7,
+          3.6,
+          -3.0000000000000004
+        ]
+      },
+      {
+        "a04_address": 3,
+        "delta": [
+          0.0,
+          0.03750000000000009,
+          0.0
+        ],
+        "from_left": {
+          "inverse": [
+            1.7249791354758004,
+            3.5999999999999996,
+            -2.746382581379033
+          ],
+          "offset": [
+            -1.4621223164030248,
+            2.42,
+            0.3752971907066418
+          ]
+        },
+        "from_right": {
+          "inverse": [
+            1.7249791354758004,
+            3.5999999999999996,
+            -2.746382581379033
+          ],
+          "offset": [
+            -1.1174396028487525,
+            2.42,
+            0.31452032852321654
+          ]
+        },
+        "from_sacral": [
+          -1.2750208645241996,
+          2.5,
+          0.4286174186209668
+        ],
+        "from_seat": [
+          -1.2750208645241996,
+          2.6,
+          0.253617418620967
+        ],
+        "id": "cb:yt-pipe/station/25",
+        "magnitude": 0.03750000000000009,
+        "native": [
+          1.7249791354758004,
+          3.6,
+          -2.746382581379033
+        ],
+        "native_inverse": [
+          1.7249791354758004,
+          3.6,
+          -2.746382581379033
+        ],
+        "reference": [
+          1.7249791354758004,
+          3.6,
+          -2.746382581379033
+        ],
+        "relative_degrees": 11.25,
+        "signed_up": 0.03750000000000009,
+        "station": 25,
+        "trial": [
+          1.7249791354758004,
+          3.6375,
+          -2.746382581379033
+        ]
+      },
+      {
+        "a04_address": 6,
+        "delta": [
+          0.0,
+          0.04999999999999982,
+          0.0
+        ],
+        "from_left": {
+          "inverse": [
+            1.7989566077353274,
+            3.5999999999999996,
+            -2.502511537925383
+          ],
+          "offset": [
+            -1.3881448441434978,
+            2.42,
+            0.6191682341602918
+          ]
+        },
+        "from_right": {
+          "inverse": [
+            1.7989566077353274,
+            3.5999999999999996,
+            -2.502511537925383
+          ],
+          "offset": [
+            -1.0434621305892255,
+            2.42,
+            0.5583913719768665
+          ]
+        },
+        "from_sacral": [
+          -1.2010433922646726,
+          2.5,
+          0.6724884620746168
+        ],
+        "from_seat": [
+          -1.2010433922646726,
+          2.6,
+          0.49748846207461694
+        ],
+        "id": "cb:yt-pipe/station/26",
+        "magnitude": 0.04999999999999982,
+        "native": [
+          1.7989566077353274,
+          3.6,
+          -2.502511537925383
+        ],
+        "native_inverse": [
+          1.7989566077353274,
+          3.6,
+          -2.502511537925383
+        ],
+        "reference": [
+          1.7989566077353274,
+          3.6,
+          -2.502511537925383
+        ],
+        "relative_degrees": 22.5,
+        "signed_up": 0.04999999999999982,
+        "station": 26,
+        "trial": [
+          1.7989566077353274,
+          3.65,
+          -2.502511537925383
+        ]
+      },
+      {
+        "a04_address": 9,
+        "delta": [
+          0.0,
+          0.03750000000000009,
+          0.0
+        ],
+        "from_left": {
+          "inverse": [
+            1.9190895040066909,
+            3.5999999999999996,
+            -2.2777586970745176
+          ],
+          "offset": [
+            -1.2680119478721343,
+            2.42,
+            0.8439210750111572
+          ]
+        },
+        "from_right": {
+          "inverse": [
+            1.9190895040066909,
+            3.5999999999999996,
+            -2.2777586970745176
+          ],
+          "offset": [
+            -0.9233292343178621,
+            2.42,
+            0.783144212827732
+          ]
+        },
+        "from_sacral": [
+          -1.0809104959933091,
+          2.5,
+          0.8972413029254822
+        ],
+        "from_seat": [
+          -1.0809104959933091,
+          2.6,
+          0.7222413029254824
+        ],
+        "id": "cb:yt-pipe/station/27",
+        "magnitude": 0.03750000000000009,
+        "native": [
+          1.9190895040066909,
+          3.6,
+          -2.2777586970745176
+        ],
+        "native_inverse": [
+          1.9190895040066909,
+          3.6,
+          -2.2777586970745176
+        ],
+        "reference": [
+          1.9190895040066909,
+          3.6,
+          -2.2777586970745176
+        ],
+        "relative_degrees": 33.75,
+        "signed_up": 0.03750000000000009,
+        "station": 27,
+        "trial": [
+          1.9190895040066909,
+          3.6375,
+          -2.2777586970745176
+        ]
+      },
+      {
+        "a04_address": 12,
+        "delta": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "from_left": {
+          "inverse": [
+            2.0807611844574883,
+            3.5999999999999996,
+            -2.0807611844574883
+          ],
+          "offset": [
+            -1.106340267421337,
+            2.42,
+            1.0409185876281866
+          ]
+        },
+        "from_right": {
+          "inverse": [
+            2.0807611844574883,
+            3.5999999999999996,
+            -2.0807611844574883
+          ],
+          "offset": [
+            -0.7616575538670647,
+            2.42,
+            0.9801417254447613
+          ]
+        },
+        "from_sacral": [
+          -0.9192388155425117,
+          2.5,
+          1.0942388155425116
+        ],
+        "from_seat": [
+          -0.9192388155425117,
+          2.6,
+          0.9192388155425117
+        ],
+        "id": "cb:yt-pipe/station/28",
+        "magnitude": 0.0,
+        "native": [
+          2.0807611844574883,
+          3.6,
+          -2.0807611844574883
+        ],
+        "native_inverse": [
+          2.0807611844574883,
+          3.6,
+          -2.0807611844574883
+        ],
+        "reference": [
+          2.0807611844574883,
+          3.6,
+          -2.0807611844574883
+        ],
+        "relative_degrees": 45.0,
+        "signed_up": 0.0,
+        "station": 28,
+        "trial": [
+          2.0807611844574883,
+          3.6,
+          -2.0807611844574883
+        ]
+      }
+    ],
+    "source_revision": "812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2"
+  },
+  "fiveB": {
+    "maximum": 26,
+    "rows": [
+      {
+        "a04_address": 0,
+        "delta": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "from_left": {
+          "inverse": [
+            4.7,
+            2.019999999999999,
+            -3.2
+          ],
+          "offset": [
+            -1.487101451878825,
+            0.12167977208567438,
+            -2.42
+          ]
+        },
+        "from_right": {
+          "inverse": [
+            4.7,
+            2.019999999999999,
+            -3.2
+          ],
+          "offset": [
+            -1.1424187383245528,
+            0.060902909902249114,
+            -2.42
+          ]
+        },
+        "from_sacral": [
+          -1.2999999999999998,
+          0.17499999999999938,
+          -2.5
+        ],
+        "from_seat": [
+          -1.2999999999999998,
+          -4.440892098500626e-16,
+          -2.6
+        ],
+        "id": "cb:yt-pipe/station/24",
+        "magnitude": 0.0,
+        "native": [
+          1.7,
+          3.6,
+          -3.0000000000000004
+        ],
+        "native_inverse": [
+          1.7000000000000002,
+          3.6,
+          -3.0000000000000004
+        ],
+        "reference": [
+          4.7,
+          2.019999999999999,
+          -3.2
+        ],
+        "relative_degrees": 0.0,
+        "signed_up": 0.0,
+        "station": 24,
+        "trial": [
+          4.7,
+          2.019999999999999,
+          -3.2
+        ]
+      },
+      {
+        "a04_address": 3,
+        "delta": [
+          0.0,
+          0.0,
+          -0.03750000000000009
+        ],
+        "from_left": {
+          "inverse": [
+            4.724979135475801,
+            2.2736174186209666,
+            -3.2
+          ],
+          "offset": [
+            -1.4621223164030246,
+            0.3752971907066418,
+            -2.42
+          ]
+        },
+        "from_right": {
+          "inverse": [
+            4.724979135475801,
+            2.2736174186209666,
+            -3.2
+          ],
+          "offset": [
+            -1.1174396028487523,
+            0.31452032852321654,
+            -2.42
+          ]
+        },
+        "from_sacral": [
+          -1.2750208645241994,
+          0.4286174186209668,
+          -2.5
+        ],
+        "from_seat": [
+          -1.2750208645241994,
+          0.253617418620967,
+          -2.6
+        ],
+        "id": "cb:yt-pipe/station/25",
+        "magnitude": 0.03750000000000009,
+        "native": [
+          1.7249791354758004,
+          3.6,
+          -2.746382581379033
+        ],
+        "native_inverse": [
+          1.7249791354758006,
+          3.6,
+          -2.746382581379033
+        ],
+        "reference": [
+          4.724979135475801,
+          2.2736174186209666,
+          -3.2
+        ],
+        "relative_degrees": 11.25,
+        "signed_up": 0.03750000000000009,
+        "station": 25,
+        "trial": [
+          4.724979135475801,
+          2.2736174186209666,
+          -3.2375000000000003
+        ]
+      },
+      {
+        "a04_address": 6,
+        "delta": [
+          0.0,
+          0.0,
+          -0.04999999999999982
+        ],
+        "from_left": {
+          "inverse": [
+            4.798956607735327,
+            2.5174884620746165,
+            -3.2
+          ],
+          "offset": [
+            -1.3881448441434978,
+            0.6191682341602918,
+            -2.42
+          ]
+        },
+        "from_right": {
+          "inverse": [
+            4.798956607735327,
+            2.5174884620746165,
+            -3.2
+          ],
+          "offset": [
+            -1.0434621305892255,
+            0.5583913719768665,
+            -2.42
+          ]
+        },
+        "from_sacral": [
+          -1.2010433922646726,
+          0.6724884620746168,
+          -2.5
+        ],
+        "from_seat": [
+          -1.2010433922646726,
+          0.49748846207461694,
+          -2.6
+        ],
+        "id": "cb:yt-pipe/station/26",
+        "magnitude": 0.04999999999999982,
+        "native": [
+          1.7989566077353274,
+          3.6,
+          -2.502511537925383
+        ],
+        "native_inverse": [
+          1.7989566077353274,
+          3.6,
+          -2.502511537925383
+        ],
+        "reference": [
+          4.798956607735327,
+          2.5174884620746165,
+          -3.2
+        ],
+        "relative_degrees": 22.5,
+        "signed_up": 0.04999999999999982,
+        "station": 26,
+        "trial": [
+          4.798956607735327,
+          2.5174884620746165,
+          -3.25
+        ]
+      },
+      {
+        "a04_address": 9,
+        "delta": [
+          0.0,
+          0.0,
+          -0.03750000000000009
+        ],
+        "from_left": {
+          "inverse": [
+            4.919089504006691,
+            2.742241302925482,
+            -3.2
+          ],
+          "offset": [
+            -1.2680119478721341,
+            0.8439210750111572,
+            -2.42
+          ]
+        },
+        "from_right": {
+          "inverse": [
+            4.919089504006691,
+            2.742241302925482,
+            -3.2
+          ],
+          "offset": [
+            -0.9233292343178618,
+            0.783144212827732,
+            -2.42
+          ]
+        },
+        "from_sacral": [
+          -1.080910495993309,
+          0.8972413029254822,
+          -2.5
+        ],
+        "from_seat": [
+          -1.080910495993309,
+          0.7222413029254824,
+          -2.6
+        ],
+        "id": "cb:yt-pipe/station/27",
+        "magnitude": 0.03750000000000009,
+        "native": [
+          1.9190895040066909,
+          3.6,
+          -2.2777586970745176
+        ],
+        "native_inverse": [
+          1.919089504006691,
+          3.6,
+          -2.2777586970745176
+        ],
+        "reference": [
+          4.919089504006691,
+          2.742241302925482,
+          -3.2
+        ],
+        "relative_degrees": 33.75,
+        "signed_up": 0.03750000000000009,
+        "station": 27,
+        "trial": [
+          4.919089504006691,
+          2.742241302925482,
+          -3.2375000000000003
+        ]
+      },
+      {
+        "a04_address": 12,
+        "delta": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "from_left": {
+          "inverse": [
+            5.080761184457488,
+            2.9392388155425113,
+            -3.2
+          ],
+          "offset": [
+            -1.106340267421337,
+            1.0409185876281866,
+            -2.42
+          ]
+        },
+        "from_right": {
+          "inverse": [
+            5.080761184457488,
+            2.9392388155425113,
+            -3.2
+          ],
+          "offset": [
+            -0.7616575538670647,
+            0.9801417254447613,
+            -2.42
+          ]
+        },
+        "from_sacral": [
+          -0.9192388155425117,
+          1.0942388155425116,
+          -2.5
+        ],
+        "from_seat": [
+          -0.9192388155425117,
+          0.9192388155425117,
+          -2.6
+        ],
+        "id": "cb:yt-pipe/station/28",
+        "magnitude": 0.0,
+        "native": [
+          2.0807611844574883,
+          3.6,
+          -2.0807611844574883
+        ],
+        "native_inverse": [
+          2.0807611844574883,
+          3.6,
+          -2.0807611844574883
+        ],
+        "reference": [
+          5.080761184457488,
+          2.9392388155425113,
+          -3.2
+        ],
+        "relative_degrees": 45.0,
+        "signed_up": 0.0,
+        "station": 28,
+        "trial": [
+          5.080761184457488,
+          2.9392388155425113,
+          -3.2
+        ]
+      }
+    ],
+    "source_revision": "812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2"
+  },
+  "four": [
+    [
+      4.255921617343571,
+      1.5299999999999998,
+      -2.1662369094946037
+    ],
+    [
+      4.065950280266392,
+      1.5299999999999998,
+      -1.9340497197336075
+    ],
+    [
+      4.065950280266392,
+      1.73,
+      -1.9340497197336075
+    ],
+    [
+      4.255921617343571,
+      1.73,
+      -2.1662369094946037
+    ]
+  ],
+  "gauge": {
+    "A": {
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "comparisons": [
+        {
+          "address": 3,
+          "aligned_reference": [
+            7.275020864524199,
+            3.02,
+            -2.253617418620967
+          ],
+          "bearing_residual": 3.2487068343022356e-16,
+          "inverse": [
+            7.275020864524199,
+            3.02,
+            -2.253617418620967
+          ],
+          "radial_gap": 0.20000000000000084,
+          "raised_gauge": [
+            7.4711779206048465,
+            3.3126354830241924,
+            -2.0
+          ],
+          "raised_traversal": [
+            7.275020864524199,
+            3.273617418620967,
+            -2.0
+          ],
+          "station": 25
+        },
+        {
+          "address": 6,
+          "aligned_reference": [
+            7.201043392264673,
+            3.02,
+            -2.497488462074617
+          ],
+          "bearing_residual": 4.041272810440265e-16,
+          "inverse": [
+            7.201043392264673,
+            3.02,
+            -2.497488462074617
+          ],
+          "radial_gap": 0.19999999999999996,
+          "raised_gauge": [
+            7.38581929876693,
+            3.5940251485476344,
+            -2.0
+          ],
+          "raised_traversal": [
+            7.201043392264673,
+            3.517488462074617,
+            -2.0
+          ],
+          "station": 26
+        },
+        {
+          "address": 9,
+          "aligned_reference": [
+            7.080910495993309,
+            3.02,
+            -2.7222413029254824
+          ],
+          "bearing_residual": 1.5700924586837752e-16,
+          "inverse": [
+            7.080910495993309,
+            3.02,
+            -2.7222413029254824
+          ],
+          "radial_gap": 0.2000000000000004,
+          "raised_gauge": [
+            7.247204418453818,
+            3.8533553495294033,
+            -2.0
+          ],
+          "raised_traversal": [
+            7.080910495993309,
+            3.7422413029254824,
+            -2.0
+          ],
+          "station": 27
+        }
+      ],
+      "first_missing": "Same-occurrence signed transfer through installed coil axis, pitch, phase and supported Gauge.",
+      "sample_42": {
+        "bearing_residual": 3.562163544666937e-16,
+        "point": [
+          1.61418070123307,
+          -0.4375,
+          -2.425974851452365
+        ]
+      },
+      "u13": {
+        "degrees": 90,
+        "dense_sample": 72,
+        "index": 2,
+        "point": [
+          2.9999999999999996,
+          -0.75,
+          -4.5
+        ]
+      }
+    },
+    "B": {
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "comparisons": [
+        {
+          "address": 3,
+          "aligned_reference": [
+            10.2750208645242,
+            2.7663825813790326,
+            -2.62
+          ],
+          "bearing_residual": 3.2487068343022356e-16,
+          "inverse": [
+            10.2750208645242,
+            2.7663825813790326,
+            -2.62
+          ],
+          "radial_gap": 0.20000000000000084,
+          "raised_gauge": [
+            10.471177920604847,
+            3.0199999999999996,
+            -2.9126354830241925
+          ],
+          "raised_traversal": [
+            10.2750208645242,
+            3.0199999999999996,
+            -2.873617418620967
+          ],
+          "station": 25
+        },
+        {
+          "address": 6,
+          "aligned_reference": [
+            10.201043392264673,
+            2.5225115379253826,
+            -2.62
+          ],
+          "bearing_residual": 4.041272810440265e-16,
+          "inverse": [
+            10.201043392264673,
+            2.5225115379253826,
+            -2.62
+          ],
+          "radial_gap": 0.19999999999999996,
+          "raised_gauge": [
+            10.385819298766929,
+            3.0199999999999996,
+            -3.1940251485476345
+          ],
+          "raised_traversal": [
+            10.201043392264673,
+            3.0199999999999996,
+            -3.117488462074617
+          ],
+          "station": 26
+        },
+        {
+          "address": 9,
+          "aligned_reference": [
+            10.080910495993308,
+            2.297758697074517,
+            -2.62
+          ],
+          "bearing_residual": 1.5700924586837752e-16,
+          "inverse": [
+            10.080910495993308,
+            2.297758697074517,
+            -2.62
+          ],
+          "radial_gap": 0.2000000000000004,
+          "raised_gauge": [
+            10.24720441845382,
+            3.0199999999999996,
+            -3.4533553495294034
+          ],
+          "raised_traversal": [
+            10.080910495993308,
+            3.0199999999999996,
+            -3.3422413029254825
+          ],
+          "station": 27
+        }
+      ],
+      "first_missing": "Same-occurrence signed transfer through installed coil axis, pitch, phase and supported Gauge.",
+      "sample_42": {
+        "bearing_residual": 2.9893669801409083e-16,
+        "point": [
+          4.61418070123307,
+          2.5940251485476344,
+          0.8374999999999999
+        ]
+      },
+      "u13": {
+        "degrees": 90,
+        "dense_sample": 72,
+        "index": 2,
+        "point": [
+          6.0,
+          0.5199999999999996,
+          1.15
+        ]
+      }
+    }
+  },
+  "gold": [
+    4.137189531670334,
+    1.6099999999999999,
+    -2.021119915893981
+  ],
+  "helix": {
+    "gauge_station_binding": null,
+    "mounted_wheel": null,
+    "next_pitch": [
+      0.0,
+      1,
+      4.440892098500626e-16
+    ],
+    "radius": 1.5,
+    "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+    "station_step": {
+      "degrees": 45,
+      "up": [
+        0.0,
+        0.125,
+        5.551115123125783e-17
+      ]
+    }
+  },
+  "law": [
+    "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+    "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+    "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+    "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+    "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+  ],
+  "looks": [
+    {
+      "angle": 0.0,
+      "blue": [
+        3.075,
+        1.7371738974414213,
+        -2.108959056203776
+      ],
+      "blueInverse": [
+        3.075,
+        1.7371738974414213,
+        -2.108959056203776
+      ],
+      "blueLocal": [
+        2.075,
+        1.975,
+        0.0
+      ],
+      "gold": [
+        3.0375,
+        1.739739117953137,
+        -2.1046672449630206
+      ],
+      "goldInverse": [
+        3.0375,
+        1.739739117953137,
+        -2.1046672449630206
+      ],
+      "goldLocal": [
+        2.0375,
+        1.98,
+        0.0
+      ],
+      "sense": 0
+    },
+    {
+      "angle": 0.4385271927410902,
+      "blue": [
+        3.0749992677562297,
+        1.736941250617467,
+        -2.1088208560004897
+      ],
+      "blueInverse": [
+        3.0750000000000006,
+        1.737173897441421,
+        -2.1089590562037763
+      ],
+      "blueLocal": [
+        2.0749992677562297,
+        1.9749992677562291,
+        0.0002705980500730996
+      ],
+      "gold": [
+        3.0374997437146805,
+        1.7396576915647533,
+        -2.1046188748918704
+      ],
+      "goldInverse": [
+        3.0375,
+        1.739739117953137,
+        -2.1046672449630206
+      ],
+      "goldLocal": [
+        2.0374997437146805,
+        1.9799997437146803,
+        9.47093175255853e-05
+      ],
+      "sense": 1
+    },
+    {
+      "angle": 0.0,
+      "blue": [
+        3.075,
+        1.7371738974414213,
+        -2.108959056203776
+      ],
+      "blueInverse": [
+        3.075,
+        1.7371738974414213,
+        -2.108959056203776
+      ],
+      "blueLocal": [
+        2.075,
+        1.975,
+        0.0
+      ],
+      "gold": [
+        3.0375,
+        1.739739117953137,
+        -2.1046672449630206
+      ],
+      "goldInverse": [
+        3.0375,
+        1.739739117953137,
+        -2.1046672449630206
+      ],
+      "goldLocal": [
+        2.0375,
+        1.98,
+        0.0
+      ],
+      "sense": 0
+    },
+    {
+      "angle": -0.4385271927410902,
+      "blue": [
+        3.0749992677562297,
+        1.737405792918679,
+        -2.109098513467881
+      ],
+      "blueInverse": [
+        3.0750000000000006,
+        1.737173897441421,
+        -2.1089590562037763
+      ],
+      "blueLocal": [
+        2.0749992677562297,
+        1.9749992677562291,
+        -0.0002705980500730996
+      ],
+      "gold": [
+        3.0374997437146805,
+        1.7398202813701773,
+        -2.104716055005457
+      ],
+      "goldInverse": [
+        3.0375,
+        1.739739117953137,
+        -2.1046672449630206
+      ],
+      "goldLocal": [
+        2.0374997437146805,
+        1.9799997437146803,
+        -9.47093175255853e-05
+      ],
+      "sense": -1
+    },
+    {
+      "angle": 0.0,
+      "blue": [
+        3.075,
+        1.7371738974414213,
+        -2.108959056203776
+      ],
+      "blueInverse": [
+        3.075,
+        1.7371738974414213,
+        -2.108959056203776
+      ],
+      "blueLocal": [
+        2.075,
+        1.975,
+        0.0
+      ],
+      "gold": [
+        3.0375,
+        1.739739117953137,
+        -2.1046672449630206
+      ],
+      "goldInverse": [
+        3.0375,
+        1.739739117953137,
+        -2.1046672449630206
+      ],
+      "goldLocal": [
+        2.0375,
+        1.98,
+        0.0
+      ],
+      "sense": 0
+    }
+  ],
+  "paths": {
+    "decline": [
+      {
+        "course": 1,
+        "decision": "start",
+        "mark": "first",
+        "mark_identity": "fixture-mark-14",
+        "order": 1,
+        "predecessor": null,
+        "resumed_at": null,
+        "visit": true
+      },
+      {
+        "course": 1,
+        "decision": "help",
+        "mark": "first",
+        "mark_identity": "fixture-mark-14",
+        "order": 2,
+        "predecessor": 1,
+        "resumed_at": null,
+        "visit": false
+      },
+      {
+        "course": 1,
+        "decision": "decline",
+        "mark": "first",
+        "mark_identity": "fixture-mark-14",
+        "order": 3,
+        "predecessor": 2,
+        "resumed_at": null,
+        "visit": false
+      },
+      {
+        "course": 1,
+        "decision": "continue",
+        "mark": "second",
+        "mark_identity": "fixture-mark-28",
+        "order": 4,
+        "predecessor": 3,
+        "resumed_at": null,
+        "visit": true
+      }
+    ],
+    "direct": [
+      {
+        "course": 1,
+        "decision": "start",
+        "mark": "first",
+        "mark_identity": "fixture-mark-14",
+        "order": 1,
+        "predecessor": null,
+        "resumed_at": null,
+        "visit": true
+      },
+      {
+        "course": 1,
+        "decision": "continue",
+        "mark": "second",
+        "mark_identity": "fixture-mark-28",
+        "order": 2,
+        "predecessor": 1,
+        "resumed_at": null,
+        "visit": true
+      }
+    ],
+    "enter": [
+      {
+        "course": 1,
+        "decision": "start",
+        "mark": "first",
+        "mark_identity": "fixture-mark-14",
+        "order": 1,
+        "predecessor": null,
+        "resumed_at": null,
+        "visit": true
+      },
+      {
+        "course": 1,
+        "decision": "help",
+        "mark": "first",
+        "mark_identity": "fixture-mark-14",
+        "order": 2,
+        "predecessor": 1,
+        "resumed_at": null,
+        "visit": false
+      },
+      {
+        "course": 1,
+        "decision": "enter",
+        "mark": "comparison",
+        "mark_identity": "fixture-mark-14",
+        "order": 3,
+        "predecessor": 2,
+        "resumed_at": null,
+        "visit": true
+      },
+      {
+        "course": 1,
+        "decision": "resume",
+        "mark": "first",
+        "mark_identity": "fixture-mark-14",
+        "order": 4,
+        "predecessor": 3,
+        "resumed_at": "fixture-mark-14",
+        "visit": true
+      },
+      {
+        "course": 1,
+        "decision": "continue",
+        "mark": "second",
+        "mark_identity": "fixture-mark-28",
+        "order": 5,
+        "predecessor": 4,
+        "resumed_at": null,
+        "visit": true
+      }
+    ],
+    "revisit": [
+      {
+        "course": 1,
+        "decision": "start",
+        "mark": "first",
+        "mark_identity": "fixture-mark-14",
+        "order": 1,
+        "predecessor": null,
+        "resumed_at": null,
+        "visit": true
+      },
+      {
+        "course": 1,
+        "decision": "help",
+        "mark": "first",
+        "mark_identity": "fixture-mark-14",
+        "order": 2,
+        "predecessor": 1,
+        "resumed_at": null,
+        "visit": false
+      },
+      {
+        "course": 1,
+        "decision": "decline",
+        "mark": "first",
+        "mark_identity": "fixture-mark-14",
+        "order": 3,
+        "predecessor": 2,
+        "resumed_at": null,
+        "visit": false
+      },
+      {
+        "course": 1,
+        "decision": "help",
+        "mark": "first",
+        "mark_identity": "fixture-mark-14",
+        "order": 4,
+        "predecessor": 3,
+        "resumed_at": null,
+        "visit": false
+      },
+      {
+        "course": 1,
+        "decision": "enter",
+        "mark": "comparison",
+        "mark_identity": "fixture-mark-14",
+        "order": 5,
+        "predecessor": 4,
+        "resumed_at": null,
+        "visit": true
+      },
+      {
+        "course": 1,
+        "decision": "resume",
+        "mark": "first",
+        "mark_identity": "fixture-mark-14",
+        "order": 6,
+        "predecessor": 5,
+        "resumed_at": "fixture-mark-14",
+        "visit": true
+      },
+      {
+        "course": 1,
+        "decision": "continue",
+        "mark": "second",
+        "mark_identity": "fixture-mark-28",
+        "order": 7,
+        "predecessor": 6,
+        "resumed_at": null,
+        "visit": true
+      }
+    ]
+  },
+  "pipe": {
+    "added_ordinary_boundary_addresses": 104,
+    "carried_outer_addresses": 96,
+    "directed_occurrences": 576,
+    "emitted_boundary_occurrences": 200,
+    "native_cells": 96,
+    "native_internal_occurrences": 376,
+    "revision": "812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2"
+  },
+  "revision": "812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2"
+}
