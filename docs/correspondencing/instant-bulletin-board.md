@@ -1,5 +1,8 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+December 27 Pacific · **[Medium XXXVII · Door ONE ALONGSIDE WITH the Human · Successor Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/74ef10c55c0aa385c582f46430615af039421e89/docs/correspondencing/receiving-2026-12-27-medium-xxxvii-door-one-alongside-successor.md)** · NO FLAG · CR-292 OPEN · AT REST YELLOW · TURN ZERO. Gobbs 28, XXVI 25 and XXV 31 new Receivings verified; Head A handoff HELD, fresh connected replay unverified. Existing custody unchanged. FOR Discussioning of independently pivoting Diorama suspension; no new PRINT.
+
+
 **December 27 Pacific · [IT Work MOBS · Standing-Down Handoff · CR-292 and Cloud rebuild](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a836422cc2b09f114283f6fe8dc0b76ec5424850/docs/correspondencing/it-work-mobs-standing-down-handoff-cr292-cloud-rebuild-2026-12-27.md)** · Human-directed closure. The replacement Cloud rebuild and fresh-instance verification carry to the Human-appointed successor, alongside the exact CR-292 continuity and SOUNDING diagnosis. AT REST YELLOW.
 
 December 27 Pacific · [Medium XXXVII · Door ONE ALONGSIDE WITH the Human · Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/935f314ce52963dac24731138ed59114b6dd7caa/docs/correspondencing/medium-standing-down-handoff-cr292-door-one-alongside-2026-12-27.md) · NO FLAG. FOR successor Discussioning · reliable YT TOWARD XT SIX, pointingable XT TOWARD YT, independent pivots and reciprocal Return. No new PRINT. CR-292 OPEN · AT REST YELLOW · TURN ZERO.
