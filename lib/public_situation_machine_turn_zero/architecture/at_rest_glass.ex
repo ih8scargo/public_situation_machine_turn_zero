@@ -4,6 +4,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestFitment,
     AtRestRibbon,
+    AtRestRegarding,
+    CivicInstrument,
     AtRestTableGauge,
     HelicalNext,
     Bearingings,
@@ -426,6 +428,69 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
       mounted_e3_transform: nil,
       mounted_independent_receiver: nil
     }
+  end
+
+  @doc "The seated Eye-to-Cross and fixed horizontal controls, signed in the elected chart."
+  def screen_incidence(chart) when chart in ~w(A B) do
+    stock = Computatorium.native_world()["stock"]
+    glass = stock["cb:glass"]["bounds"]
+    monitor = stock["cb:monitor"]["bounds"]
+    [_, [_, _, glass_far]] = glass
+    [[_, _, glass_near], _] = glass
+    [_, [_, _, monitor_far]] = monitor
+
+    eye = CivicInstrument.source()["registration"]["eye"]
+    cross = CivicInstrument.source()["cross"]["point"]
+    sign = &CardRelationings.point(&1, chart)
+    from = sign.(eye)
+    toward = sign.(cross)
+    ray = sub(toward, from)
+    [x, _, z] = cross
+    fixed = sub(sign.([x, Enum.at(eye, 1), z]), from)
+    slate = Enum.find(AtRestRegarding.standings(chart), &(&1.id == "flat"))
+
+    faces = [
+      {"Near Glass", "source-world.json#/stock/cb:glass",
+       Enum.map(face_at(glass, glass_near), sign)},
+      {"Far Glass", "source-world.json#/stock/cb:glass",
+       Enum.map(face_at(glass, glass_far), sign)},
+      {"Far Monitor", "source-world.json#/stock/cb:monitor",
+       Enum.map(face_at(monitor, monitor_far), sign)},
+      {"NINTH Flat", slate.source, slate.signed}
+    ]
+
+    %{
+      source: "CivicInstrument.source/0 · filed Seat, Eye and Cross",
+      from: from,
+      toward: toward,
+      faces:
+        for {name, source, corners} <- faces do
+          aimed = screen_hit(corners, from, ray)
+          center = scale(Enum.reduce(corners, &add/2), 0.25)
+
+          %{
+            name: name,
+            source: source,
+            center: center,
+            basis: ProjectioningManifold.finite_basis(corners),
+            aimed: aimed,
+            offset: if(aimed, do: sub(aimed.point, center)),
+            horizontal: screen_hit(corners, from, fixed),
+            reverse: screen_hit(corners, toward, scale(ray, -1)),
+            physical_clearance: nil
+          }
+        end
+    }
+  end
+
+  defp screen_hit(corners, origin, direction) do
+    case ProjectioningManifold.finite_incidence(corners, origin, direction) do
+      %{inside: inside, parameter: t} = hit ->
+        Map.put(hit, :on_segment, inside and t > 0 and t < 1)
+
+      nil ->
+        nil
+    end
   end
 
   defp historical_glass do

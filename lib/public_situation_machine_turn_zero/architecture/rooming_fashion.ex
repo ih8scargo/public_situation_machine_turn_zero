@@ -3,19 +3,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AcquiredTail,
+    AtRestGlass,
     AtRestNativeIII,
     AtRestRestep,
     Bearingings,
     CardRelationings,
     CardThreshold,
     ClaspedSections,
+    Computatorium,
     ConjointZero,
     FurnishingSurface,
     InauguralComingAboard,
+    NeedleMixingRegarding,
+    NinthPerch,
     ProjectioningManifold,
     ResponsiveApproach,
     RibbonSection,
-    TheatreStanding
+    TheatreStanding,
+    TransverseCircuit
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
@@ -228,14 +233,113 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
   def interpolation_read(frame, cards, %{"frame" => identity, "digest" => digest} = request) do
     text = FurnishingSurface.read(cards)["text"]
 
-    if identity == frame["identity"] and digest == FurnishingSurface.digest(text) do
-      AtRestRestep.interpolation_read(cards, frame["holding"], request["index"], frame)
+    with true <- identity == frame["identity"] and digest == FurnishingSurface.digest(text),
+         {:ok, setting} <- measuring_setting(request) do
+      AtRestRestep.interpolation_read(cards, frame["holding"], setting, frame)
     else
-      {:error, "Recover the current ROOMING Framing and signed String before measuring."}
+      {:error, refusal} -> {:error, refusal}
+      _ -> {:error, "Recover the current ROOMING Framing and signed String before measuring."}
     end
   end
 
   def interpolation_read(_, _, _), do: {:error, "Elect the current signed ROOMING and String."}
+
+  defp measuring_setting(%{"gallery_extent" => extent}) when is_binary(extent) do
+    case Float.parse(String.trim(extent)) do
+      {value, ""} when value >= 0 -> {:ok, {:gallery, value}}
+      _ -> {:error, "Enter a finite nonnegative EX-TENT."}
+    end
+  end
+
+  defp measuring_setting(%{"gallery_extent" => _}),
+    do: {:error, "Enter a finite nonnegative EX-TENT."}
+
+  defp measuring_setting(request), do: {:ok, request["index"]}
+
+  @doc "Return a disposable Gallery appointment and its output in the existing signed ROOMING."
+  def gallery_read(appointment, frame, plan, road, preceding) do
+    stations = Map.new(Computatorium.stations(Computatorium.reference()), &{&1.id, &1})
+    wall = TransverseCircuit.longhouse_wall()
+    ninth = Computatorium.ninth_join()
+    downward = NinthPerch.reciprocal_regard()
+    [first | _] = path = road["path"]
+    last = List.last(path)
+    projection = road["projection"]["seven"]
+
+    Map.merge(appointment, %{
+      room: frame["room"]["id"],
+      floor_source: frame["room"]["floorSource"],
+      threshold_source: frame["room"]["thresholdSource"],
+      frame: frame["identity"],
+      pocket: plan["pocket"],
+      address: plan["address"],
+      source: Map.take(plan["authoringFrame"], ~w(revision region)),
+      phase: :prospective,
+      turn: plan["from"],
+      bearing: plan["bearing"],
+      preceding_purchase: if(preceding, do: Map.take(preceding, ~w(index aperture address))),
+      road_source: road["source"],
+      receiving: road["receivingAddress"],
+      output: %{
+        particular: projection["particular"],
+        projected: projection["three"]["projected"],
+        return: projection["four"]["return"],
+        remaining: projection["remaining"],
+        inverse_residual: projection["reciprocalResidual"]
+      },
+      mounted: nil,
+      material_effect: :none,
+      charts:
+        Map.new(~w(A B), fn chart ->
+          sign = &CardRelationings.point(&1, chart)
+          vector = &ClaspedSections.vector(&1, chart)
+          corners = Enum.map(wall.face["corners"], sign)
+          offices = ~w(stage flat-ninth cob-consoling gallery table)
+
+          reading = %{
+            stations: for(id <- offices, do: signed_station(stations[id], sign)),
+            human: signed_station(stations["human-consoling"], sign),
+            route: Enum.map([first, last], sign),
+            return: Enum.map([last, first], sign),
+            ninth: %{
+              source: ninth.reference,
+              forward: Enum.map(ninth.down_for_regarding, sign),
+              reverse: Enum.map(ninth.reciprocal, sign),
+              downward: %{
+                source: downward.source,
+                origin: sign.(downward.from),
+                direction: vector.(downward.direction),
+                toward: sign.(downward.toward)
+              }
+            },
+            wall: %{
+              source: wall.source,
+              basis: Enum.map(wall.face["basis"], vector),
+              corners: corners,
+              contact:
+                ProjectioningManifold.finite_incidence(
+                  corners,
+                  sign.(first),
+                  vector.(sub(last, first))
+                )
+            },
+            optics: AtRestGlass.screen_incidence(chart),
+            terminal: NeedleMixingRegarding.terminal_orientation(chart)
+          }
+
+          {chart, reading}
+        end)
+    })
+  end
+
+  defp signed_station(station, sign) do
+    %{
+      id: station.id,
+      source: station.source,
+      point: sign.(station.point),
+      origin: sign.(station.origin)
+    }
+  end
 
   def change(frame, saved, cards, %{"action" => action} = params, resolve) do
     text = FurnishingSurface.read(cards)["text"]

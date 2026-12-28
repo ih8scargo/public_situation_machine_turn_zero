@@ -608,6 +608,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     }
   end
 
+  @doc "Preview an EX-TENT on the current authored Road using its native projectioning capacity."
+  def gallery_extent(%{"authoringFrame" => %{} = frame, "control" => control} = proposal, extent)
+      when is_number(extent) and extent >= 0 do
+    road = road_registration(proposal)
+    available = get_in(road, ~w(projection seven available))
+
+    if is_number(available) && available >= extent && available > 0 do
+      fraction = extent / available
+
+      viewed =
+        proposal
+        |> Map.put("control", Map.put(control, "interpolation", fraction))
+        |> Map.put("ordinaryInterpolation", %{
+          "turn" => proposal["from"],
+          "revision" => proposal["draftDigest"],
+          "frame" => frame,
+          "fraction" => fraction
+        })
+
+      {:ok, viewed,
+       %{extent: extent, available: available, originating_road: road["registration"]}}
+    else
+      {:error, "The EX-TENT must be within the available signed Road projectioning extent."}
+    end
+  end
+
+  def gallery_extent(_, _),
+    do: {:error, "Enter a finite nonnegative EX-TENT for the current authored Road."}
+
   def road_registration(proposal) do
     interval = road_interval(proposal)
     departure = hd(proposal["wedgings"])

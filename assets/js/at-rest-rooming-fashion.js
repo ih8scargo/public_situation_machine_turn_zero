@@ -247,6 +247,8 @@ export class AtRestRoomingFashion {
     this.measureChart = panel.querySelector("[data-rooming-measure-chart]")
     this.measureExtent = panel.querySelector("[data-rooming-measure-extent]")
     this.measureSetting = panel.querySelector("[data-rooming-measure-setting]")
+    this.galleryExtent = panel.querySelector("[data-rooming-gallery-extent]")
+    this.galleryDirection = panel.querySelector("[data-rooming-gallery-direction]")
     this.locality = "one"
     this.status = panel.querySelector("[data-rooming-fashion-status]")
     this.saved = panel.querySelector("[data-rooming-fashion-saved]")
@@ -278,6 +280,16 @@ export class AtRestRoomingFashion {
       else this.clearMeasure()
     })
     appliance.listen(this.measureSetting, "change", () => this.requestMeasure())
+    if (this.galleryExtent) {
+      const preview = () => this.requestMeasure(this.galleryExtent.value)
+      appliance.listen(panel.querySelector("[data-rooming-gallery-preview]"), "click", preview)
+      appliance.listen(this.galleryExtent, "keydown", event => {
+        if (event.key !== "Enter") return
+        event.preventDefault()
+        preview()
+      })
+      appliance.listen(this.galleryDirection, "change", () => this.renderMeasure())
+    }
     appliance.listen(this.measureChart, "change", () => this.renderMeasure())
     appliance.listen(this.measureExtent, "change", () => this.drawMeasure())
     const escape = event => {
@@ -424,7 +436,7 @@ export class AtRestRoomingFashion {
     }
   }
 
-  requestMeasure() {
+  requestMeasure(galleryExtent = null) {
     if (!this.panel.open || !this.measurePanel.open || !this.reading) return
     this.clearMeasure()
     const {frame, stringRevision} = this.reading
@@ -438,6 +450,7 @@ export class AtRestRoomingFashion {
       frame: frame.identity,
       digest: stringRevision,
       index: setting === "" ? null : Number(setting),
+      ...(galleryExtent === null ? {} : {gallery_extent: galleryExtent}),
       holding: context.selected.groundward?.folder?.id,
       source: context.selected.source
     }, ({reading, refusal}) => {
@@ -450,6 +463,44 @@ export class AtRestRoomingFashion {
       this.measuring = reading
       this.renderMeasure()
     })
+  }
+
+  galleryRows(gallery, chart) {
+    if (!gallery) return []
+    const signed = gallery.charts[chart]
+    const direction = this.galleryDirection?.value ?? "forward"
+    const [staging, flat, cob, room, surface] = signed.stations
+    const hit = read => read ? `t=${extent(read.parameter)} · UV ${point(read.uv)} · ` +
+      (read.on_segment ? `finite hit ${point(read.point)}` : "outside the finite directed segment") : "parallel or unbound"
+    const frame = place => `${place.source} · ${point(place.point)}`
+    const ninth = signed.ninth
+    const bearing = direction === "downward"
+      ? `${point(ninth.downward.origin)} · signed direction ${point(ninth.downward.direction)} · ${ninth.downward.source}`
+      : `${pair(ninth[direction])} · ${ninth.source}`
+    const wall = signed.wall.contact
+    const wallReading = wall
+      ? `t=${extent(wall.parameter)} · UV ${point(wall.uv)} · ${wall.inside && wall.parameter > 0 && wall.parameter < 1 ? "finite segment comparison" : "outside the finite segment"}`
+      : "parallel or unbound"
+    return [
+      ["ONE · Situationing STAGING", frame(staging)],
+      ["TWO · YT TOWARD YT Return",
+        `${frame(flat)} · ${bearing} · Road Return ${pair(signed.return)}.`],
+      ["THREE · COB OUT-Reading-Menting",
+        `${frame(cob)} · ${extent(gallery.output.projected)} projected EX-TENTS · ` +
+        `reciprocal ${extent(gallery.output.return)} · residual ${extent(gallery.output.inverse_residual)}.`],
+      ["FOUR · Human Consoling for LONGHOUSE Gallery",
+        `${frame(room)} · ${frame(signed.human)} · ${gallery.room} · ${gallery.pocket} ${point(gallery.address)} · ` +
+        `${gallery.threshold_source} · ${signed.wall.source} · ${wallReading}. Finite mounted receiver HELD.`],
+      ["FIVE · Human Surfacing",
+        `${frame(surface)} · ${extent(gallery.extent)} of ${extent(gallery.available)} EX-TENTS appointed · ` +
+        `${gallery.road_source} · signed bearing ${extent(gallery.bearing)}° · ${pair(signed.route)} · ` +
+        `${extent(gallery.output.remaining)} remaining · ${gallery.phase} · TERM ${gallery.source.revision}.`],
+      ...signed.optics.faces.map(face => [face.name,
+        `${face.source} · normal ${point(face.basis?.normal)} · signed offset ${point(face.offset)} · ` +
+        `aimed ${hit(face.aimed)} · horizontal ${hit(face.horizontal)} · inverse ${hit(face.reverse)}. Physical clearance HELD.`]),
+      ["Reciprocal orientation", `Projection bearing ${signed.terminal.over_across.degrees}° · ` +
+        `native roll ${signed.terminal.roll.degrees}°. The two proposed 45° steps need an ordered same-frame composition.`]
+    ]
   }
 
   renderMeasure() {
@@ -488,6 +539,7 @@ export class AtRestRoomingFashion {
       `${point(course.from)} → ${point(course.toward)} · ACROSS / UP BY / OUT BY ${point(course.components)} · ` +
       `Return ${point(course.return_from)} → ${point(course.return_toward)} ${point(course.return_components)} · physical length ${extent(course.length)}`
     const rows = [
+      ...this.galleryRows(reading.gallery, chart),
       ["FROM STANDING · Road spatial chord", `${extent(reading.road.chord)} source extents · ${pair(places.road)}`],
       ["Developed String", `${extent(reading.road.developed)} sampled source extents · ${reading.road.source} · ${reading.road.registration}`],
       ["Projected incidence", `${reading.projection.incidence ?? "YELLOW"} · ${point(places.incidence)} · parameter ${extent(reading.projection.parameter)} · ${reading.road.receivingAddress?.join(" · ") ?? reading.pocket}`],
@@ -673,6 +725,8 @@ export class AtRestRoomingFashion {
     this.clearMeasure()
     this.measurePanel.open = false
     for (const control of [this.measureChart, this.measureExtent, this.measureSetting]) control.selectedIndex = 0
+    if (this.galleryExtent) this.galleryExtent.value = ""
+    if (this.galleryDirection) this.galleryDirection.selectedIndex = 0
     this.reading = this.inFlight = this.packet = this.entry = null
     this.locality = "one"
     this.saved.replaceChildren()

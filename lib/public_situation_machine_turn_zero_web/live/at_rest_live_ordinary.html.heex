@@ -2282,6 +2282,24 @@
               </option>
             </select>
           </div>
+          <div :if={@identity == :recognized} class="at-rest-draft-actions">
+            <label for="at-rest-gallery-extent">EX-TENTS for LONGHOUSE Gallery</label>
+            <input
+              id="at-rest-gallery-extent"
+              data-rooming-gallery-extent
+              type="number"
+              min="0"
+              step="any"
+              inputmode="decimal"
+            />
+            <button type="button" data-rooming-gallery-preview>Preview Gallery extent</button>
+            <label for="at-rest-gallery-direction">NINTH reading direction</label>
+            <select id="at-rest-gallery-direction" data-rooming-gallery-direction>
+              <option value="forward">FROM UP UPON NINTH</option>
+              <option value="reverse">Reciprocal Return</option>
+              <option value="downward">Downward Regarding from NINTH</option>
+            </select>
+          </div>
           <p data-rooming-measure-status role="status"></p>
           <dl data-rooming-measure-values></dl>
         </details>

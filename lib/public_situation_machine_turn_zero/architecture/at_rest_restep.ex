@@ -25,6 +25,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     ProjectioningManifold,
     ResponsiveApproach,
     RetainedFifth,
+    RoomingFashion,
     SeventhStaging,
     TerminalBearinging,
     TwoZeroLocalities,
@@ -396,8 +397,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   def interpolation_read(cards, holding, index, frame \\ nil) do
     turn = TheatreStanding.current_turn(cards)
 
-    with {:ok, viewed} <- interpolation_view(cards, index),
-         {:ok, plan} <- eligibility(viewed, holding) do
+    setting = if match?({:gallery, _}, index), do: nil, else: index
+
+    with {:ok, viewed} <- interpolation_view(cards, setting),
+         {:ok, original} <- eligibility(viewed, holding),
+         {:ok, plan, gallery} <- interpolation_appointment(original, index, frame) do
       road = FurnishingSurface.road_registration(plan)
       string = HeadTailRegistration.read(plan, road, turn)
       [first | _] = road["path"]
@@ -513,7 +517,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
            parameter: get_in(finite, ["contact", :parameter])
          },
          acquired: interpolation_acquired(turn),
-         formation: index,
+         formation: setting,
+         gallery: if(gallery, do: RoomingFashion.gallery_read(gallery, frame, plan, road, turn)),
          fitted_room: nil
        }}
     else
@@ -987,6 +992,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       inverse_residual: norm(sub(restored, sub(last, first)))
     }
   end
+
+  defp interpolation_appointment(plan, {:gallery, extent}, %{"identity" => _}),
+    do: FurnishingSurface.gallery_extent(plan, extent)
+
+  defp interpolation_appointment(_, {:gallery, _}, _),
+    do: {:error, "Recover the current signed ROOMING before appointing a Gallery EX-TENT."}
+
+  defp interpolation_appointment(plan, _, _), do: {:ok, plan, nil}
 
   defp interpolation_view(cards, nil), do: {:ok, cards}
 

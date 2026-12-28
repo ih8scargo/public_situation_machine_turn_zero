@@ -1305,8 +1305,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           action when action in ~w(read poof rooming pocketing) ->
             Grounding.rooming_fashion(owner, holding, action, expected)
 
+          "measure"
+          when is_map_key(params, "gallery_extent") and socket.assigns.identity != :recognized ->
+            {:error, "Recover the recognized owner before appointing a Gallery EX-TENT."}
+
           "measure" ->
-            request = Map.take(params, ~w(frame digest index))
+            request = Map.take(params, ~w(frame digest index gallery_extent))
             Grounding.rooming_fashion(owner, holding, {:interpolation_read, request}, expected)
 
           "appoint-agent" ->

@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDioramaTest 
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestConjointDiorama,
+    AtRestGlass,
     AtRestQuadrangling,
     AtRestScene,
     AtRestStanchion,
@@ -10,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDioramaTest 
     CardRelationings,
     CardThreshold,
     CollarRegistration,
+    FurnishingSurface,
     InauguralComingAboard,
     ProjectioningManifold
   }
@@ -44,6 +46,48 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDioramaTest 
         assert is_nil(ship.purchasing)
       end
     end
+  end
+
+  test "the Gallery extent is bounded by its authored Road and uses its existing projection" do
+    original = FurnishingSurface.ordinary_proposal(CardMotor.initial())
+    assert {:error, _} = FurnishingSurface.gallery_extent(original, 0.0)
+    proposal = Map.put(original, "authoringFrame", %{"revision" => original["draftDigest"]})
+
+    available =
+      get_in(FurnishingSurface.road_registration(proposal), ~w(projection seven available))
+
+    amount = available / 3
+
+    assert {:ok, viewed, appointment} = FurnishingSurface.gallery_extent(proposal, amount)
+    assert viewed["authoringFrame"] == proposal["authoringFrame"]
+    assert viewed["pocket"] == proposal["pocket"]
+    assert viewed["address"] == proposal["address"]
+    assert appointment.extent == amount
+    output = get_in(FurnishingSurface.road_registration(viewed), ~w(projection seven))
+    assert_in_delta output["particular"], amount, 1.0e-10
+    assert_in_delta output["three"]["projected"], output["four"]["return"], 1.0e-10
+
+    assert {:ok, _, _} = FurnishingSurface.gallery_extent(proposal, available)
+    assert {:error, _} = FurnishingSurface.gallery_extent(proposal, available + 0.00001)
+    assert {:error, _} = FurnishingSurface.gallery_extent(proposal, -0.01)
+  end
+
+  test "the signed finite optical controls distinguish Far Glass and Far Monitor" do
+    [a, b] = for chart <- ~w(A B), do: AtRestGlass.screen_incidence(chart)
+    [_, far_a, monitor_a, _] = a.faces
+    [_, far_b, monitor_b, _] = b.faces
+
+    assert far_a.aimed.on_segment and far_b.aimed.on_segment
+    refute far_a.horizontal.on_segment
+    refute far_b.horizontal.on_segment
+    refute monitor_a.aimed.on_segment
+    refute monitor_b.aimed.on_segment
+    assert far_a.reverse.on_segment and far_b.reverse.on_segment
+    assert_in_delta Enum.at(far_a.offset, 1), -0.009625, 1.0e-12
+    assert_in_delta Enum.at(far_b.offset, 2), 0.009625, 1.0e-12
+    assert norm(sub(far_b.aimed.point, CardRelationings.point(far_a.aimed.point, "B"))) < 1.0e-12
+    assert_in_delta far_a.reverse.parameter + far_a.aimed.parameter, 1.0, 1.0e-12
+    assert far_a.physical_clearance == nil
   end
 
   test "the signed Card Rail retains all nine joints and the separate downward NINTH sightline" do
