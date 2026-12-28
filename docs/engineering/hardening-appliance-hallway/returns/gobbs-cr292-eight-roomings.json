@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "bf216e5be1ea7ac01cd13483bad7de22391e2ea3",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-eight-roomings.json"
+  },
+  "candidate": "ce71f06ba6bffe545345e290ab23e7511635d4bc",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Ordinary signed ROOMING Regards and Exact Camera Return at TURN ZERO."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Existing Gallery offices read a distinct surveyed Door and native opening (or its unset receiver), with shared prepare and finite geometry at their sources."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Preserve FIRST and separately read the two native /01 prepared receivers, signed parent and local displacement, and reverse reference."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "ROOMING-specific repinning through J and mounted HERE support remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "16 focused native tests, 355 JavaScript tests, warnings-checked compile, asset build, signed Atlas validation and local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "4a371dc55072d34846b373ed28d133b01429c732",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/eight-roomings-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact audited ordinary candidate surveyed all eight Doors at desktop A-first, phone touch B-first and square B-first. Each survey toggled charts, recovered the Camera and retained the entering Standing. Only ROOMING/01 accepted POOF to its own signed opening. Stale geometry, foreign source and wrong-room receiver refused. Seven missing initializers stayed unregistered; no lock or material receipt.",
+      "evidence": {
+        "commit": "4a371dc55072d34846b373ed28d133b01429c732",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/eight-roomings-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr292-eight-roomings",
+      "served": "ce71f06ba6bffe545345e290ab23e7511635d4bc",
+      "check": "test/browser/cr292_eight_roomings.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
