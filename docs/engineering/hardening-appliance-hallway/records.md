@@ -1854,3 +1854,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-294 YT TOWARD YT and common U13 .010 · Bill Green XXVI · Station 25
 
 [Receiving](bill-xxii-janusite-atlas/cr294-yt-u13-receiving-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr294-yt-u13/entry.json) · [Station 26 special report](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/58166568b424d644e7218b9105f00308e2cfbfad/docs/correspondencing/projectioning-mobs/cr294-bellows-gold-ring-26/special-report.md). Carry the common .010 and the two folding regions together with the held I, EYE and gold-ring controls. The actual same-occurrence HEAD, ordered TAIL and finite cylinder receipt remain open.
+
+## Station 25 · Bill Green XXVI · CR-294 Standing-Down
+
+[Successor Handoff and continuing Disclosureing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/444d9f5af8805fa99ffd9b1dbfe0114c14cf7f61/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-standing-down-handoff-xxvi.md). Engineering Flag and outgoing writing custody relinquished upon verified publication. Successor awaits Human appointment. AT REST YELLOW · TURN ZERO.
