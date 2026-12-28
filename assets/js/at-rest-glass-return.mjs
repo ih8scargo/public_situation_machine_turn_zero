@@ -202,7 +202,7 @@ export function showGlassCourse(container, data) {
       for (const [name, trace] of [["Detached mirror", result.mirror], ["Appointed uninterrupted direction", result.appointed]]) {
         report.push(`${name} · ${point(trace.direction)}`)
         for (const receiver of trace.receivers)
-          report.push(`${receiver.name}: depth ${measure(receiver.depth)} · signed miss (${point(receiver.signed_miss)}) · magnitude ${measure(receiver.miss)} · finite cut ${point(receiver.finite?.point)} · obstruction ${receiver.obstruction?.distance == null ? "NIL" : measure(receiver.obstruction.distance)}.`)
+          report.push(`${receiver.name}: depth ${measure(receiver.depth)} · signed miss (${point(receiver.signed_miss)}) · magnitude ${measure(receiver.miss)} · finite cut ${point(receiver.finite?.point)} · obstruction ${receiver.obstruction ? receiver.obstruction.id + " at " + measure(receiver.obstruction.depth) : "NIL"}.`)
       }
     }
     report.push(
@@ -326,8 +326,8 @@ export function showPittoning(container, data) {
         const map = fit(e.points.concat(points), plane, [18 + index * 210, 24, 174, 76])
         return `<polyline points="${e.points.map(map).map(coord).join(" ")}" fill="none" stroke="#80b8ae" stroke-width="2"/><polyline points="${points.map(map).map(coord).join(" ")}" fill="none" stroke="#e6b65f" stroke-width="2" stroke-dasharray="4 3"/>`
       }).join("")
-      raw.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 125" role="img" aria-label="E-MERGING-MENTING line original and detached appearance at ${angle} degrees in plan and elevation"><rect width="420" height="125" fill="#142a2a"/><g font-size="11" fill="#def1ea">${label([14, 16], "Plan")}${label([222, 16], "Perpendicular elevation")}</g>${views}</svg>`
+      raw.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 125" role="img" aria-label="Filed E original and detached appearance at ${angle} degrees in plan and elevation"><rect width="420" height="125" fill="#142a2a"/><g font-size="11" fill="#def1ea">${label([14, 16], "Plan")}${label([222, 16], "Perpendicular elevation")}</g>${views}</svg>`
     } else raw.replaceChildren()
-    raw.append(node("p", `E occurrence ${e?.occurrence.id ?? "NIL"} · original ordered source samples and ${angle}° detached appearance across the perpendicular viewing planes. Suspended J occurrence ${j?.occurrence.id ?? "NIL · requires a signed ordered stroke source"}. File and TERM retained.`))
+    raw.append(node("p", `E occurrence ${e?.occurrence.id ?? "NIL"} · original ordered source samples and ${angle}° detached appearance across the perpendicular viewing planes. Prepared E-MERGING-MENTING position ${point(e?.emerging_line?.point)} · source interval ${point(e?.emerging_line?.interval)}. Suspended J occurrence ${j?.occurrence.id ?? "NIL · requires a signed ordered stroke source"}. File and TERM retained.`))
   }
 }

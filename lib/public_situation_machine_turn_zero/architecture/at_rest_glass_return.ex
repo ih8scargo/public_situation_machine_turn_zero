@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlassReturn do
     ClaspedSections,
     Computatorium,
     EmbodiedRegarding,
+    EmergingLine,
     InscriptionResolution,
     ProjectioningManifold,
     ResponsiveApproach
@@ -307,6 +308,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlassReturn do
   end
 
   defp return_trace(origin, direction, receivers, chart) do
+    # Glass needs its own optical witness. A contact at the issuing Monitor
+    # face is the origin of this trial, rather than a new positive-depth cut.
+    opaque = Map.drop(Computatorium.native_world()["stock"], ["cb:glass", "cb:monitor"])
+
     %{
       direction: ClaspedSections.vector(direction, chart),
       receivers:
@@ -315,13 +320,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlassReturn do
           closest = add(origin, scale(direction, max(0, t)))
           delta = sub(center, closest)
 
+          monitor = ProjectioningManifold.monitor_between(origin, closest)
+
+          monitor =
+            monitor &&
+              %{
+                id: "cb:monitor",
+                depth: monitor.distance,
+                point: CardRelationings.point(monitor.point, chart)
+              }
+
+          solid = first_solid(opaque, origin, direction, max(t, 0), chart)
+
+          obstruction =
+            Enum.reject([monitor, solid], &is_nil/1) |> Enum.min_by(& &1.depth, fn -> nil end)
+
           %{
             name: name,
             depth: t,
             signed_miss: ClaspedSections.vector(delta, chart),
             miss: norm(delta),
             finite: signed_hit(positive_hit(face, origin, direction), chart),
-            obstruction: signed_hit(ProjectioningManifold.monitor_between(origin, closest), chart)
+            obstruction: obstruction
           }
         end)
     }
@@ -344,9 +364,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlassReturn do
 
   defp crisp(chart) do
     rows = InscriptionResolution.letters()
+    emerging = EmergingLine.reference().charts[chart].rows[8]
 
     Map.new(~w(J E), fn glyph ->
       letter = Enum.find(rows, &(&1["letter"] == glyph))
+      placed = letter && Enum.find(emerging, &(&1.id == letter["id"]))
 
       {glyph,
        if(letter,
@@ -354,6 +376,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlassReturn do
            occurrence: Map.take(letter, ~w(id letter word index)),
            points: Enum.map(letter["samples"], &CardRelationings.point(&1["point"], chart)),
            source: "InscriptionResolution.letters/0 · ordered filed letter samples",
+           emerging_line: placed && Map.take(placed, [:id, :point, :basis, :interval, :inverse]),
            mounted: nil
          }
        )}

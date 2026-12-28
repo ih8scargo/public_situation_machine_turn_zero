@@ -22,6 +22,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlassReturnTest do
     assert fixed.result.angular_difference > 0
     assert_in_delta fixed.result.mirror_inverse_residual, 0, 1.0e-12
     assert fixed.result.actual_returning_light == nil
+    assert List.last(fixed.result.appointed.receivers).obstruction.id == "cb:seat"
+    assert a.crisp["E"].emerging_line.id == a.crisp["E"].occurrence["id"]
     assert a.wedges.actual_finger == nil
     assert_in_delta a.wedges.chord, :math.sqrt(0.5), 1.0e-12
     assert hd(b.courses).monitor.point == CardRelationings.point(fixed.monitor.point, "B")

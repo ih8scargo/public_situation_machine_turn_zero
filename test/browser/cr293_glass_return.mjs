@@ -212,6 +212,7 @@ try {
     const request = fields => send("file", fields, "at-rest-groundward")
     assert.match((await request({id, revision:"stale"})).refusal, /exact source revision/)
     assert.match((await request({id, revision, step:"stale"})).refusal, /File election has changed/)
+    assert.match((await request({id, revision, step:null})).refusal, /File election has changed/)
     assert.match((await request({id, revision, scope:"foreign"})).refusal, /signed Agar File/)
     assert.match((await request({id, revision, holding:"foreign"})).refusal, /exact signed Groundward Holding/)
     await press(file)

@@ -88,7 +88,7 @@ export class AtRestDocenting {
           Math.hypot(event.clientX - contact.x, event.clientY - contact.y) > 10) return
       const {button} = contact
       this.touchHandled = button
-      if (button.dataset.docent.startsWith("furnishing-"))
+      if (button.dataset.docent.startsWith("furnishing-") || button.dataset.docent === "glass-return-close")
         this.furnishingTouch = {x: event.clientX, y: event.clientY}
       event.preventDefault()
       button.focus({preventScroll: true})
