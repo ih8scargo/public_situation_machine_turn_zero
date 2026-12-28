@@ -1865,3 +1865,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **Station 29 · CR-292 · Tail B** · [PUFFINGs, POOFING and protected sweep Worked Return](earline-tail-cr292-puffings-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-puffings/return.json)
 
 - **Station 29 · CR-292 · Tail B** · [NAV-STEPPING Receiving](earline-tail-cr292-nav-nine-receiving.md)
+- **Station 29 · CR-292 · Tail B** · [NAV-STEPPING Worked Return](earline-tail-cr292-nav-nine-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-nav-nine/return.json)
