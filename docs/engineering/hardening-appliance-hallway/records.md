@@ -1684,3 +1684,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-292 · Station 28 · FIVE Relationings Worked Return](gobbs-groundward-standing/cr292-bindings/five-relationings-return.md) · Signed ordinary readback and Return, both open Card TWO withdrawal orders and explicit finite and material holds.
 
 [Gobbs CR-292 · Station 28 · TWO PUFFINGS, POOFING and SIXTEEN Relationings Receiving](gobbs-groundward-standing/cr292-bindings/sixteen-relationings-receiving.md) · Continuing signed Card and Diorama scope with guarded Approach and material HOLDS.
+
+[Gobbs CR-292 · Station 28 · TWO PUFFINGS, POOFING and SIXTEEN Relationings Worked Return](gobbs-groundward-standing/cr292-bindings/sixteen-relationings-return.md) · Both signed Card orders, sixteen directed square comparisons and continuing guarded material HOLDS.
