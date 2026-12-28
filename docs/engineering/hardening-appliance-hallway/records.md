@@ -1861,6 +1861,8 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-292 U13 CENTER and Globular Purchase · EARLINE FROM HERE · Head A · Station 27.** [Worked Return](earline-head-cr292-u13-center-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-u13-center-worked/return.json).
 
+- **CR-292 Eight ROOMINGS and J Footings · EARLINE FROM HERE · Head A · Station 27.** [Worked Return](earline-head-cr292-eight-roomings-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-eight-roomings-worked/return.json).
+
 - **CR-292 Eight ROOMINGS and J Footings · EARLINE FROM HERE · Head A · Station 27.** [Receiving](earline-head-cr292-eight-roomings-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-eight-roomings-receiving/return.json).
 
 - **CR-292 U13 CENTER and Globular Purchase · EARLINE FROM HERE · Head A · Station 27.** [Receiving](earline-head-cr292-u13-center-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-u13-center-receiving/return.json).
