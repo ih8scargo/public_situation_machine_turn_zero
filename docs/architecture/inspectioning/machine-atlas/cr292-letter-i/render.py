@@ -431,6 +431,48 @@ seated_routes = table(("FROM", "TOWARD", "Parent turn", "Signed A local offset",
      e(num(row["charts"]["A"]["ordered"]["inverse_residual"])))
     for row in standing["seated_rooming_routes"]
 ])
+def flooring_plate(floor, chart):
+    depth, up = (2, 1) if chart == "A" else (1, 2)
+    eight = floor["computatorium"]
+
+    def outline(points, axes, dx, dy):
+        return " ".join(f"{dx + 15 * point[axes[0]]:.2f},{dy + 15 * point[axes[1]]:.2f}" for point in points)
+
+    plan = [f'<polygon points="{outline(eight["floor"], (0, depth), 30, 150)}" stroke="#155952" fill="#e2eadc"/>']
+    for trial, color in [(floor["here"], "#ad501b"), (floor["over_across_trial"], "#8e621b")]:
+        plan.append(f'<polygon points="{outline(trial, (0, depth), 30, 150)}" stroke="{color}" fill="none" stroke-width="2"/>')
+    lo, hi = floor["enclosing_six"]
+    walls = [lo, [lo[0], lo[1], hi[2]], hi, [hi[0], hi[1], lo[2]]]
+    if chart == "B":
+        walls = [lo, [lo[0], hi[1], lo[2]], hi, [hi[0], lo[1], hi[2]]]
+    plan.append(f'<polygon points="{outline(walls, (0, depth), 30, 150)}" stroke="#656880" fill="none" stroke-dasharray="6 4"/>')
+    plan.append(f'<polyline points="{outline(eight["seam"], (0, depth), 30, 150)}" stroke="#155952" stroke-dasharray="4 3" fill="none"/>')
+
+    post = standing["charts"][chart]["closing_register"]["post"]["forward"]
+    level = standing["charts"][chart]["closing_register"]["ceiling"]["proposed_fifth_point"]
+    dx, dy = (365, 185) if chart == "A" else (290, 63)
+    def section(points):
+        return " ".join(f"{dx + 15 * p[depth]:.2f},{dy - 15 * p[up]:.2f}" for p in points)
+
+    section_lines = []
+    for points, color in [(eight["floor"][:2], "#155952"), (eight["ceiling"][1:3], "#155952"), (post, "#60467e")]:
+        if points[0][depth] == points[-1][depth] and points is not post:
+            end = eight["ceiling"][-1] if points[0] in eight["ceiling"] else eight["floor"][-1]
+            points = [points[0], end]
+        section_lines.append(f'<polyline points="{section(points)}" stroke="{color}" stroke-width="2" fill="none"/>')
+    px, py = section([level]).split(",")
+    section_lines.append(f'<circle cx="{px}" cy="{py}" r="4" fill="#ad501b"/>')
+    return f"""<svg viewBox="0 0 570 285" role="img" aria-label="Chart {chart} floor plan and longitudinal section">
+    <rect width="570" height="285" rx="8" fill="#f5f3e9"/>
+    <text x="18" y="23" fill="#155952">Chart {chart} · signed plan</text>
+    {''.join(plan)}
+    <text x="245" y="23" fill="#155952">Signed section · floor, ceiling and Post</text>
+    {''.join(section_lines)}
+    <text x="245" y="226" fill="#155952">Violet · native Post. Ochre point · trial 1.750.</text>
+    <text x="18" y="263" fill="#155952">Green · native EIGHT and split. Dashed violet · fixed SIX. Ochre · local FOUR outlines.</text>
+    </svg>"""
+
+flooring_plates = "".join(flooring_plate(standing["charts"][chart]["rooming_floor_trials"], chart) for chart in ("A", "B"))
 source_joins = table(("Sheet", "Join", "Prepared witness", "First missing"), [
     (e(row["sheet"]), e(row["id"]), e(row["witness"]), e(row["first_missing"]))
     for row in standing["charts"]["A"]["rooming_joins"]["rows"]
@@ -512,6 +554,7 @@ details.cells {{display:none}}}} </style></head><body id="top">
 <p>From WITHIN, choose a Door and use <strong>Regard ROOMING FROM WITHIN</strong>. Previous, Next and Opposite move through the surveyed read from the fixed Seat, Eye Bar, Sacral and Camera references. Withhold retains the proposed geometry for comparison. BACK recovers the entering selection and view. Select an eligible Door separately for Pocketing.</p>
 {seated_routes}
 <p>The Computatorium signed EIGHT provides an 8 × 8 floor and ceiling with two 4 × 8 trial halves. The Groundward FOUR overlaps the fixed native SIX in 14 of 16 square EX-TENTS. The opposite working FOUR starts 0.50 beyond that face. Independent reciprocal support and installed RE-STEPPING faces remain unset.</p>
+{flooring_plates}
 {source_joins}
 <p>The ordinary Gallery keeps the signed depth plan and the selected Pocketing label visible through ONE → TWO → ONE → Door. Camera clipping is displayed separately from the unchanged world coordinates.</p>
 <p>The <a href="standing-geometry.json">signed ledger</a> retains both chart readings, ordered rotation and displacement, the fixed references, finite Door, proposed mark, wrong-order inverse and missing physical YT offset. The ordinary Card shows the paired Hip .04 rises and separate civic displacement, paired Flooring candidates, and letter I, numeral 1, letter O, numeral 0, + and E in their registered offices. The physical Ribbon pin and the supported returning Light remain open.</p></section>
