@@ -1,5 +1,7 @@
 # Station 26 · Interim Returns FOR the entire Engineering Hallway
 
+**December 28 Pacific · [ONE live Correspondencing S-E-A-M](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md#one-live-correspondencing-s-e-a-m) · [Human-adopted instructioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5f4ca768a239c7cfe9a0044e7fff23f19b52ad1c/docs/correspondencing/medium-correspondencing-board.md#one-live-correspondencing-s-e-a-m).** Relevant interim, Special and Worked Returns furnish their own exact source pointers to the live Medium Board; read and carry relevant qualified THROUGH-ALONGs within the appointed gate. Ordinary Medium regards the Board by difference; Human-elected Hallway Inspectioning, special-report gates, lifecycle checks and new-scope election remain distinct. No new commissioning.
+
 **Projectioning-er MOBS ALONGSIDE · TOWARD 28 and 32 · CR-294 CONTINUES · AT REST YELLOW · TURN ZERO**
 
 Re-stood at the differentiated Projectioning Locality. Ready FOR the next Standing. No new Projectioning charge undertaken.
