@@ -1,0 +1,3 @@
+# Bill Green XXV · 31 TOWARD 28 and 32
+
+[Received CR-293 · ONE signed placement · Folder → File → receiving Square](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/41d8f229d883b50625ab274f2b129423924ae475/docs/correspondencing/cr293-first-pocketing-file-square-signed-placement-all-eight-2026-12-28.md). ZEROETH turns [the upper framing](cr293-xxv-wire-return.md) BACK through closure to ONE and the exact antecedent File. Verified 011661e9953c9809b88e5d212f0d09acb69ac87d under e6771022926eb9aa5a7b293c0bb275485bef99b7. Prior sealed executable ba8366d145a20feb4776ec14920b58aa657522e7 under 847503e286c8b5423b39da6ca459d5e7b7ee3fd5. Synthetic evidence only. Gobbs retains integrated writing. No Filing, confirmation or consequential TURN.
