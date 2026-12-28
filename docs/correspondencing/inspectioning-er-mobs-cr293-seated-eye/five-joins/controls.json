@@ -1,0 +1,10254 @@
+{
+ "actuarial": {
+  "blob": "9a992fef9efee628ae7dd4d948cd3d1f5055fd07",
+  "refs": [
+   "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/54afa481a6b149b140632a47db18a5ed8d7311e4/docs/architecture/inspectioning/machine-atlas/cr290/general-geometry/actuarial.json",
+   "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1986db3e4ae3e9ee8c4c467ac47e55f06168c7ba/docs/architecture/inspectioning/machine-atlas/cr290/general-geometry/actuarial.json"
+  ],
+  "rows": [
+   {
+    "id": "WORLD",
+    "sheet": "A",
+    "registered": true,
+    "standing": "BANKED",
+    "rawNull": false
+   },
+   {
+    "id": "OWNERS",
+    "sheet": "A",
+    "registered": true,
+    "standing": "AWAITING APPOINTMENTING / INHERITANCE",
+    "rawNull": true
+   },
+   {
+    "id": "GROUND",
+    "sheet": "B",
+    "registered": true,
+    "standing": "BANKED",
+    "rawNull": false
+   },
+   {
+    "id": "ALCOVE",
+    "sheet": "B",
+    "registered": false,
+    "standing": "AWAITING APPOINTMENTING / INHERITANCE",
+    "rawNull": true,
+    "rawValue": null,
+    "trigger": "Human adoption, ordered finite frame, fitted support"
+   },
+   {
+    "id": "COB-UP",
+    "sheet": "C",
+    "registered": true,
+    "standing": "BANKED",
+    "rawNull": false
+   },
+   {
+    "id": "EYE-BAR",
+    "sheet": "D",
+    "registered": true,
+    "standing": "BANKED",
+    "rawNull": false
+   },
+   {
+    "id": "LIGHT",
+    "sheet": "D",
+    "registered": true,
+    "standing": "BANKED",
+    "rawNull": true
+   },
+   {
+    "id": "GLASS",
+    "sheet": "E",
+    "registered": false,
+    "standing": "UNREGISTERED",
+    "rawNull": true,
+    "rawValue": null,
+    "trigger": "Common signed front/rear frame and participating owner/course required"
+   },
+   {
+    "id": "INCIDENCE",
+    "sheet": "E",
+    "registered": true,
+    "standing": "BANKED",
+    "rawNull": false
+   },
+   {
+    "id": "HELD",
+    "sheet": "F",
+    "registered": true,
+    "standing": "BANKED",
+    "rawNull": true
+   },
+   {
+    "id": "POINTING-BAR",
+    "sheet": "F",
+    "registered": false,
+    "standing": "UNREGISTERED",
+    "rawNull": true,
+    "rawValue": null,
+    "trigger": "Common signed shared endpoint, direction and retention"
+   },
+   {
+    "id": "VALVE",
+    "sheet": "G",
+    "registered": true,
+    "standing": "UNMOUNTED",
+    "rawNull": true
+   },
+   {
+    "id": "SIX",
+    "sheet": "H",
+    "registered": true,
+    "standing": "BANKED",
+    "rawNull": true
+   },
+   {
+    "id": "STEP",
+    "sheet": "H",
+    "registered": true,
+    "standing": "WITHHELD / REFUSED",
+    "rawNull": true
+   },
+   {
+    "id": "LETTER-I",
+    "sheet": "I",
+    "registered": true,
+    "standing": "BANKED",
+    "rawNull": false
+   },
+   {
+    "id": "JOINED-I",
+    "sheet": "I",
+    "registered": false,
+    "standing": "UNREGISTERED",
+    "rawNull": true,
+    "rawValue": null,
+    "trigger": "Same-owner same-TERM section, post-PINCH measured issuer, qualified receiver and supported U13/Needle/Table continuation"
+   },
+   {
+    "id": "CAGE",
+    "sheet": "J",
+    "registered": true,
+    "standing": "BANKED",
+    "rawNull": false
+   },
+   {
+    "id": "UPPER-SEAM",
+    "sheet": "J",
+    "registered": true,
+    "standing": "UNMOUNTED",
+    "rawNull": true
+   },
+   {
+    "id": "ROAD",
+    "sheet": "K",
+    "registered": true,
+    "standing": "UNACCOUNTED FOR",
+    "rawNull": true,
+    "rawValue": null,
+    "trigger": "Current owner, authored File/TERM, admitted successor and expected exact String check"
+   },
+   {
+    "id": "TABLE",
+    "sheet": "L",
+    "registered": true,
+    "standing": "UNMOUNTED",
+    "rawNull": true
+   },
+   {
+    "id": "ROOMING",
+    "sheet": "M",
+    "registered": true,
+    "standing": "WITHHELD / REFUSED",
+    "rawNull": false
+   },
+   {
+    "id": "SQUARES",
+    "sheet": "M",
+    "registered": true,
+    "standing": "BANKED",
+    "rawNull": false
+   },
+   {
+    "id": "CARD-RAIL",
+    "sheet": "N",
+    "registered": true,
+    "standing": "BANKED",
+    "rawNull": false
+   },
+   {
+    "id": "COB-RAIL",
+    "sheet": "N",
+    "registered": false,
+    "standing": "UNREGISTERED",
+    "rawNull": true,
+    "rawValue": null,
+    "trigger": "One eligible common source, ordered endpoints and actual receiver"
+   },
+   {
+    "id": "TENTH",
+    "sheet": "O",
+    "registered": true,
+    "standing": "BANKED",
+    "rawNull": true
+   },
+   {
+    "id": "TURN",
+    "sheet": "P",
+    "registered": true,
+    "standing": "AWAITING APPOINTMENTING / INHERITANCE",
+    "rawNull": true
+   },
+   {
+    "id": "GALLERY",
+    "sheet": "Q",
+    "registered": true,
+    "standing": "BANKED",
+    "rawNull": false
+   },
+   {
+    "id": "RETURNS",
+    "sheet": "R",
+    "registered": true,
+    "standing": "BANKED",
+    "rawNull": true
+   },
+   {
+    "id": "SOUNDING",
+    "sheet": "R",
+    "registered": true,
+    "standing": "WITHHELD / REFUSED",
+    "rawNull": true
+   }
+  ]
+ },
+ "faces": [
+  {
+   "label": "Grounding Flooring FROM HERE",
+   "a": {
+    "normal": [
+     0,
+     1,
+     0
+    ],
+    "center": [
+     3,
+     0,
+     -2
+    ],
+    "corners": [
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      6.0,
+      0.0,
+      1.0
+     ],
+     [
+      6.0,
+      0.0,
+      -5.0
+     ],
+     [
+      0.0,
+      0.0,
+      -5.0
+     ]
+    ]
+   },
+   "b": {
+    "normal": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "center": [
+     6.0,
+     3.0199999999999996,
+     0.3999999999999999
+    ],
+    "corners": [
+     [
+      3.0,
+      6.02,
+      0.3999999999999999
+     ],
+     [
+      9.0,
+      6.02,
+      0.3999999999999999
+     ],
+     [
+      9.0,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     [
+      3.0,
+      0.019999999999999574,
+      0.3999999999999999
+     ]
+    ]
+   },
+   "key": "floor",
+   "source": "ConjointDiorama.framing/2"
+  },
+  {
+   "label": "Ceiling Closure FROM HERE",
+   "a": {
+    "normal": [
+     0,
+     -1,
+     0
+    ],
+    "center": [
+     3,
+     6,
+     -2
+    ],
+    "corners": [
+     [
+      0.0,
+      6.0,
+      -5.0
+     ],
+     [
+      6.0,
+      6.0,
+      -5.0
+     ],
+     [
+      6.0,
+      6.0,
+      1.0
+     ],
+     [
+      0.0,
+      6.0,
+      1.0
+     ]
+    ]
+   },
+   "b": {
+    "normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "center": [
+     6.0,
+     3.0199999999999996,
+     -5.6
+    ],
+    "corners": [
+     [
+      3.0,
+      0.019999999999999574,
+      -5.6
+     ],
+     [
+      9.0,
+      0.019999999999999574,
+      -5.6
+     ],
+     [
+      9.0,
+      6.02,
+      -5.6
+     ],
+     [
+      3.0,
+      6.02,
+      -5.6
+     ]
+    ]
+   },
+   "key": "acquiredCeiling",
+   "source": "ConjointDiorama.framing/2"
+  },
+  {
+   "label": "Approaching Flooring FROM HERE",
+   "a": {
+    "normal": [
+     0,
+     1,
+     0
+    ],
+    "center": [
+     3,
+     6,
+     -2
+    ],
+    "corners": [
+     [
+      0.0,
+      6.0,
+      1.0
+     ],
+     [
+      6.0,
+      6.0,
+      1.0
+     ],
+     [
+      6.0,
+      6.0,
+      -5.0
+     ],
+     [
+      0.0,
+      6.0,
+      -5.0
+     ]
+    ]
+   },
+   "b": {
+    "normal": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "center": [
+     6.0,
+     3.0199999999999996,
+     -5.6
+    ],
+    "corners": [
+     [
+      3.0,
+      6.02,
+      -5.6
+     ],
+     [
+      9.0,
+      6.02,
+      -5.6
+     ],
+     [
+      9.0,
+      0.019999999999999574,
+      -5.6
+     ],
+     [
+      3.0,
+      0.019999999999999574,
+      -5.6
+     ]
+    ]
+   },
+   "key": "approachingFloor",
+   "source": "ConjointDiorama.framing/2"
+  },
+  {
+   "label": "THIS NEXT APPROACHING CEILING FROM HERE",
+   "a": {
+    "normal": [
+     0,
+     -1,
+     0
+    ],
+    "center": [
+     3,
+     12,
+     -2
+    ],
+    "corners": [
+     [
+      0.0,
+      12.0,
+      -5.0
+     ],
+     [
+      6.0,
+      12.0,
+      -5.0
+     ],
+     [
+      6.0,
+      12.0,
+      1.0
+     ],
+     [
+      0.0,
+      12.0,
+      1.0
+     ]
+    ]
+   },
+   "b": {
+    "normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "center": [
+     6.0,
+     3.0199999999999996,
+     -11.6
+    ],
+    "corners": [
+     [
+      3.0,
+      0.019999999999999574,
+      -11.6
+     ],
+     [
+      9.0,
+      0.019999999999999574,
+      -11.6
+     ],
+     [
+      9.0,
+      6.02,
+      -11.6
+     ],
+     [
+      3.0,
+      6.02,
+      -11.6
+     ]
+    ]
+   },
+   "key": "nextApproachingCeiling",
+   "source": "ConjointDiorama.framing/2"
+  }
+ ],
+ "scope": {
+  "opening": {
+   "normal": [
+    0,
+    1,
+    0
+   ],
+   "a": [
+    3,
+    6,
+    -2
+   ],
+   "b": [
+    6.0,
+    3.0199999999999996,
+    -5.6
+   ],
+   "mounted_entry": null,
+   "eligible_native": false,
+   "next_approaching_ceiling": [
+    3,
+    12,
+    -2
+   ]
+  },
+  "pockets": [
+   {
+    "key": "rooming:pretend/01/pocketing/01",
+    "center": [
+     4.1609359488049815,
+     1.63,
+     -2.0501433146141057
+    ],
+    "ordinal": 1,
+    "material": [],
+    "native_receipt": true
+   },
+   {
+    "key": "rooming:pretend/01/pocketing/02",
+    "center": [
+     5.498361316135508,
+     1.63,
+     -0.9558861958891294
+    ],
+    "ordinal": 2,
+    "material": [],
+    "native_receipt": false
+   }
+  ],
+  "ceiling": {
+   "normal": [
+    0,
+    -1,
+    0
+   ],
+   "a": [
+    3,
+    6,
+    -2
+   ],
+   "b": [
+    6.0,
+    3.0199999999999996,
+    -5.6
+   ],
+   "qualification": {
+    "refusal": "At the occupied Table, finish two authored occasions in one tunnel before inspecting the whole PRETEND ceiling.",
+    "qualified": false
+   }
+  },
+  "receipt_present": true
+ },
+ "nav": [
+  {
+   "path": [
+    [
+     3,
+     1.0999999999999999,
+     -3.175
+    ],
+    [
+     3.380393222300872,
+     1.4441458618106275,
+     -2.863769181753831
+    ]
+   ],
+   "interval": [
+    0,
+    0.6
+   ],
+   "card": "eighteenth:configuration/here/0",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     3.380393222300872,
+     1.4441458618106275,
+     -2.863769181753831
+    ],
+    [
+     3.7607864446017443,
+     1.788291723621255,
+     -2.552538363507663
+    ]
+   ],
+   "interval": [
+    0.6,
+    1.2
+   ],
+   "card": "eighteenth:configuration/here/1",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     3.7607864446017443,
+     1.788291723621255,
+     -2.552538363507663
+    ],
+    [
+     4.141179666902617,
+     2.132437585431883,
+     -2.241307545261494
+    ]
+   ],
+   "interval": [
+    1.2,
+    1.8
+   ],
+   "card": "eighteenth:configuration/here/2",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     4.141179666902617,
+     2.132437585431883,
+     -2.241307545261494
+    ],
+    [
+     4.5215728892034885,
+     2.4765834472425103,
+     -1.9300767270153258
+    ]
+   ],
+   "interval": [
+    1.8,
+    2.4
+   ],
+   "card": "eighteenth:configuration/here/3",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     4.5215728892034885,
+     2.4765834472425103,
+     -1.9300767270153258
+    ],
+    [
+     4.901966111504361,
+     2.820729309053138,
+     -1.6188459087691571
+    ]
+   ],
+   "interval": [
+    2.4,
+    3
+   ],
+   "card": "eighteenth:configuration/here/4",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     4.901966111504361,
+     2.820729309053138,
+     -1.6188459087691571
+    ],
+    [
+     5.282359333805234,
+     3.164875170863766,
+     -1.3076150905229886
+    ]
+   ],
+   "interval": [
+    3,
+    3.6
+   ],
+   "card": "eighteenth:configuration/here/5",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     5.282359333805234,
+     3.164875170863766,
+     -1.3076150905229886
+    ],
+    [
+     5.662752556106106,
+     3.5090210326743936,
+     -0.9963842722768201
+    ]
+   ],
+   "interval": [
+    3.6,
+    4.2
+   ],
+   "card": "eighteenth:configuration/here/6",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     5.662752556106106,
+     3.5090210326743936,
+     -0.9963842722768201
+    ],
+    [
+     6.043145778406978,
+     3.853166894485021,
+     -0.6851534540306519
+    ]
+   ],
+   "interval": [
+    4.2,
+    4.8
+   ],
+   "card": "eighteenth:configuration/here/7",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     6.043145778406978,
+     3.853166894485021,
+     -0.6851534540306519
+    ],
+    [
+     6.4235390007078506,
+     4.1973127562956485,
+     -0.37392263578448315
+    ]
+   ],
+   "interval": [
+    4.8,
+    5.4
+   ],
+   "card": "eighteenth:configuration/here/8",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     6.4235390007078506,
+     4.1973127562956485,
+     -0.37392263578448315
+    ],
+    [
+     6.803932223008722,
+     4.541458618106276,
+     -0.06269181753831443
+    ]
+   ],
+   "interval": [
+    5.4,
+    6
+   ],
+   "card": "eighteenth:configuration/here/9",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     6.0,
+     1.8449999999999998,
+     -0.7
+    ],
+    [
+     6.380393222300873,
+     2.1562308182461685,
+     -1.0441458618106276
+    ]
+   ],
+   "interval": [
+    0,
+    0.6
+   ],
+   "card": "eighteenth:configuration/across/0",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     6.380393222300873,
+     2.1562308182461685,
+     -1.0441458618106276
+    ],
+    [
+     6.760786444601744,
+     2.4674616364923367,
+     -1.388291723621255
+    ]
+   ],
+   "interval": [
+    0.6,
+    1.2
+   ],
+   "card": "eighteenth:configuration/across/1",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     6.760786444601744,
+     2.4674616364923367,
+     -1.388291723621255
+    ],
+    [
+     7.141179666902617,
+     2.7786924547385055,
+     -1.732437585431883
+    ]
+   ],
+   "interval": [
+    1.2,
+    1.8
+   ],
+   "card": "eighteenth:configuration/across/2",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     7.141179666902617,
+     2.7786924547385055,
+     -1.732437585431883
+    ],
+    [
+     7.5215728892034885,
+     3.0899232729846737,
+     -2.0765834472425104
+    ]
+   ],
+   "interval": [
+    1.8,
+    2.4
+   ],
+   "card": "eighteenth:configuration/across/3",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     7.5215728892034885,
+     3.0899232729846737,
+     -2.0765834472425104
+    ],
+    [
+     7.901966111504361,
+     3.4011540912308424,
+     -2.420729309053138
+    ]
+   ],
+   "interval": [
+    2.4,
+    3
+   ],
+   "card": "eighteenth:configuration/across/4",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     7.901966111504361,
+     3.4011540912308424,
+     -2.420729309053138
+    ],
+    [
+     8.282359333805234,
+     3.712384909477011,
+     -2.764875170863766
+    ]
+   ],
+   "interval": [
+    3,
+    3.6
+   ],
+   "card": "eighteenth:configuration/across/5",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     8.282359333805234,
+     3.712384909477011,
+     -2.764875170863766
+    ],
+    [
+     8.662752556106106,
+     4.023615727723179,
+     -3.1090210326743937
+    ]
+   ],
+   "interval": [
+    3.6,
+    4.2
+   ],
+   "card": "eighteenth:configuration/across/6",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     8.662752556106106,
+     4.023615727723179,
+     -3.1090210326743937
+    ],
+    [
+     9.043145778406977,
+     4.334846545969348,
+     -3.453166894485021
+    ]
+   ],
+   "interval": [
+    4.2,
+    4.8
+   ],
+   "card": "eighteenth:configuration/across/7",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     9.043145778406977,
+     4.334846545969348,
+     -3.453166894485021
+    ],
+    [
+     9.423539000707851,
+     4.646077364215516,
+     -3.7973127562956486
+    ]
+   ],
+   "interval": [
+    4.8,
+    5.4
+   ],
+   "card": "eighteenth:configuration/across/8",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  },
+  {
+   "path": [
+    [
+     9.423539000707851,
+     4.646077364215516,
+     -3.7973127562956486
+    ],
+    [
+     9.803932223008722,
+     4.957308182461685,
+     -4.141458618106276
+    ]
+   ],
+   "interval": [
+    5.4,
+    6
+   ],
+   "card": "eighteenth:configuration/across/9",
+   "cob_course": null,
+   "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+  }
+ ],
+ "guards": 2,
+ "gallery": [
+  {
+   "session": {
+    "build": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+    "input": "pointer",
+    "first": "A",
+    "width": 1440,
+    "rooms": [
+     "ROOMING/04",
+     "ROOMING/08",
+     "ROOMING/07",
+     "ROOMING/03",
+     "ROOMING/02",
+     "ROOMING/06",
+     "ROOMING/05",
+     "ROOMING/01"
+    ],
+    "opening": "rooming:pretend/01/pocketing/01",
+    "unsupportedDoors": 7,
+    "wrongRoomRefused": true,
+    "staleRefused": true,
+    "foreignRefused": true,
+    "exactViewReturn": true,
+    "receipt": null
+   },
+   "visits": [
+    {
+     "door": "ROOMING/04",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BODY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3.0000000000000004
+       ],
+       "matrix": [
+        -0.19611613513818393,
+        0,
+        -0.98058067569092,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.98058067569092,
+        0,
+        -0.19611613513818393,
+        0,
+        3,
+        1.63,
+        -3.0000000000000004,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          1.5291289864636197,
+          1.63,
+          -2.705825797292724
+         ],
+         "css": [
+          120,
+          120.00000000000006
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          -0.16534882482273883,
+          1.63,
+          -2.3669302350354524
+         ],
+         "css": [
+          119.99999999999996,
+          120.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket1",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.19611613513818393,
+        0,
+        -0.9805806756909202,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.9805806756909202,
+        0,
+        -0.19611613513818393,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          1.5291289864636197,
+          1.63,
+          -2.705825797292724
+         ],
+         "css": [
+          120,
+          120.00000000000006
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          -0.16534882482273883,
+          1.63,
+          -2.3669302350354524
+         ],
+         "css": [
+          119.99999999999996,
+          120.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket2",
+       "camera": [
+        3,
+        1.63,
+        -2.9999999999999996
+       ],
+       "matrix": [
+        -0.19611613513818393,
+        0,
+        -0.9805806756909202,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.9805806756909202,
+        0,
+        -0.19611613513818393,
+        0,
+        3,
+        1.63,
+        -2.9999999999999996,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          1.5291289864636197,
+          1.63,
+          -2.705825797292724
+         ],
+         "css": [
+          120.00000000000018,
+          120.00000000000006
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          -0.16534882482273883,
+          1.63,
+          -2.3669302350354524
+         ],
+         "css": [
+          120.00000000000006,
+          120.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket1",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.19611613513818393,
+        0,
+        -0.9805806756909202,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.9805806756909202,
+        0,
+        -0.19611613513818393,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          1.5291289864636197,
+          1.63,
+          -2.705825797292724
+         ],
+         "css": [
+          120,
+          120.00000000000006
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          -0.16534882482273883,
+          1.63,
+          -2.3669302350354524
+         ],
+         "css": [
+          119.99999999999996,
+          120.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket0",
+       "camera": [
+        3,
+        1.63,
+        -3.0000000000000004
+       ],
+       "matrix": [
+        -0.19611613513818393,
+        0,
+        -0.98058067569092,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.98058067569092,
+        0,
+        -0.19611613513818393,
+        0,
+        3,
+        1.63,
+        -3.0000000000000004,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          1.5291289864636197,
+          1.63,
+          -2.705825797292724
+         ],
+         "css": [
+          120,
+          120.00000000000006
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          -0.16534882482273883,
+          1.63,
+          -2.3669302350354524
+         ],
+         "css": [
+          119.99999999999996,
+          120.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        6,
+        5.999999999999998,
+        -2
+       ],
+       "matrix": [
+        0.013029124807671155,
+        5.551115123125783e-17,
+        -0.999915117350841,
+        0,
+        -0.5521504383813025,
+        0.8337134582338032,
+        -0.007194647675034804,
+        0,
+        0.8336426904268289,
+        0.5521973103518638,
+        0.010862556701163317,
+        0,
+        6,
+        5.999999999999998,
+        -2,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          1.5291289864636197,
+          1.63,
+          -2.705825797292724
+         ],
+         "css": [
+          151.2820947411183,
+          176.50731578726175
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          -0.16534882482273883,
+          1.63,
+          -2.3669302350354524
+         ],
+         "css": [
+          131.2632901568551,
+          129.29487056235592
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/08",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.09053574604251846,
+        0,
+        0.995893206467704,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.995893206467704,
+        0,
+        -0.09053574604251846,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+         ],
+         "css": [
+          120,
+          119.99999999999996
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          6.214778211410643,
+          1.63,
+          -2.707747435326305
+         ],
+         "css": [
+          120,
+          119.99999999999997
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket1",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.09053574604251913,
+        0,
+        0.9958932064677039,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.9958932064677039,
+        0,
+        -0.09053574604251913,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+         ],
+         "css": [
+          119.9999999999999,
+          120.00000000000006
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          6.214778211410643,
+          1.63,
+          -2.707747435326305
+         ],
+         "css": [
+          119.99999999999984,
+          120.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket2",
+       "camera": [
+        2.9999999999999996,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.0905357460425189,
+        0,
+        0.995893206467704,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.995893206467704,
+        0,
+        -0.0905357460425189,
+        0,
+        2.9999999999999996,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+         ],
+         "css": [
+          119.9999999999999,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          6.214778211410643,
+          1.63,
+          -2.707747435326305
+         ],
+         "css": [
+          119.99999999999989,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket1",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.09053574604251913,
+        0,
+        0.9958932064677039,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.9958932064677039,
+        0,
+        -0.09053574604251913,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+         ],
+         "css": [
+          119.9999999999999,
+          120.00000000000006
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          6.214778211410643,
+          1.63,
+          -2.707747435326305
+         ],
+         "css": [
+          119.99999999999984,
+          120.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket0",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.09053574604251846,
+        0,
+        0.995893206467704,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.995893206467704,
+        0,
+        -0.09053574604251846,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+         ],
+         "css": [
+          120,
+          119.99999999999996
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          6.214778211410643,
+          1.63,
+          -2.707747435326305
+         ],
+         "css": [
+          120,
+          119.99999999999997
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        5.999999999999999,
+        6,
+        -2
+       ],
+       "matrix": [
+        0.3462391364053876,
+        5.551115123125783e-17,
+        0.9381462894566346,
+        0,
+        0.8885453250314939,
+        0.32085374504814557,
+        -0.32793304141738544,
+        0,
+        -0.3010077503751829,
+        0.947128752751483,
+        0.1110921235979041,
+        0,
+        5.999999999999999,
+        6,
+        -2,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+         ],
+         "css": [
+          15.364853185675976,
+          312.97736978958164
+         ],
+         "clip": false
+        },
+        {
+         "p": [
+          6.214778211410643,
+          1.63,
+          -2.707747435326305
+         ],
+         "css": [
+          79.10560090361051,
+          187.91597974361466
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/07",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.5368754921931593,
+        0,
+        0.8436614877321076,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.8436614877321076,
+        0,
+        0.5368754921931593,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+         ],
+         "css": [
+          119.99999999999996,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          5.723368882279267,
+          1.63,
+          -4.733052925086806
+         ],
+         "css": [
+          120.00000000000003,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket1",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.5368754921931593,
+        0,
+        0.8436614877321076,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.8436614877321076,
+        0,
+        0.5368754921931593,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+         ],
+         "css": [
+          119.99999999999996,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          5.723368882279267,
+          1.63,
+          -4.733052925086806
+         ],
+         "css": [
+          120.00000000000003,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket2",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.5368754921931592,
+        0,
+        0.8436614877321076,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.8436614877321076,
+        0,
+        0.5368754921931592,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+         ],
+         "css": [
+          119.9999999999999,
+          120.00000000000006
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          5.723368882279267,
+          1.63,
+          -4.733052925086806
+         ],
+         "css": [
+          120,
+          120.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket1",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.5368754921931593,
+        0,
+        0.8436614877321076,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.8436614877321076,
+        0,
+        0.5368754921931593,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+         ],
+         "css": [
+          119.99999999999996,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          5.723368882279267,
+          1.63,
+          -4.733052925086806
+         ],
+         "css": [
+          120.00000000000003,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket0",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.5368754921931593,
+        0,
+        0.8436614877321076,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.8436614877321076,
+        0,
+        0.5368754921931593,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+         ],
+         "css": [
+          119.99999999999996,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          5.723368882279267,
+          1.63,
+          -4.733052925086806
+         ],
+         "css": [
+          120.00000000000003,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        6,
+        6,
+        -2
+       ],
+       "matrix": [
+        0.9692529147948066,
+        0,
+        0.24606663154879682,
+        0,
+        0.19973544380585692,
+        0.5840567342267834,
+        -0.7867550341065649,
+        0,
+        -0.14371687322457544,
+        0.8117128378954866,
+        0.5660986920548454,
+        0,
+        6,
+        6,
+        -2,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+         ],
+         "css": [
+          -26.13029198433299,
+          221.6482494328985
+         ],
+         "clip": false
+        },
+        {
+         "p": [
+          5.723368882279267,
+          1.63,
+          -4.733052925086806
+         ],
+         "css": [
+          64.72774565508792,
+          146.87332960551566
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/03",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.8741572761215382,
+        0,
+        -0.4856429311786321,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.4856429311786321,
+        0,
+        -0.8741572761215382,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.2715356032320515,
+          1.63,
+          -1.6887640858176935
+         ],
+         "css": [
+          120.00000000000009,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.4323275793635057,
+          1.63,
+          -0.17818964285431171
+         ],
+         "css": [
+          120.00000000000013,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket1",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.8741572761215377,
+        0,
+        -0.4856429311786324,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.4856429311786324,
+        0,
+        -0.8741572761215377,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.2715356032320515,
+          1.63,
+          -1.6887640858176935
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.4323275793635057,
+          1.63,
+          -0.17818964285431171
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket2",
+       "camera": [
+        2.9999999999999996,
+        1.63,
+        -3.0000000000000004
+       ],
+       "matrix": [
+        -0.8741572761215382,
+        0,
+        -0.4856429311786321,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.4856429311786321,
+        0,
+        -0.8741572761215382,
+        0,
+        2.9999999999999996,
+        1.63,
+        -3.0000000000000004,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.2715356032320515,
+          1.63,
+          -1.6887640858176935
+         ],
+         "css": [
+          120.00000000000009,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.4323275793635057,
+          1.63,
+          -0.17818964285431171
+         ],
+         "css": [
+          120.00000000000013,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket1",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.8741572761215377,
+        0,
+        -0.4856429311786324,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.4856429311786324,
+        0,
+        -0.8741572761215377,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.2715356032320515,
+          1.63,
+          -1.6887640858176935
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.4323275793635057,
+          1.63,
+          -0.17818964285431171
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket0",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.8741572761215382,
+        0,
+        -0.4856429311786321,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.4856429311786321,
+        0,
+        -0.8741572761215382,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.2715356032320515,
+          1.63,
+          -1.6887640858176935
+         ],
+         "css": [
+          120.00000000000009,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.4323275793635057,
+          1.63,
+          -0.17818964285431171
+         ],
+         "css": [
+          120.00000000000013,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        6,
+        6,
+        -1.9999999999999991
+       ],
+       "matrix": [
+        -0.4999127158927026,
+        0,
+        -0.8660757914228882,
+        0,
+        -0.5504495492322885,
+        0.7720453775375615,
+        0.3177282309975846,
+        0,
+        0.668649811365226,
+        0.6355674118635127,
+        -0.38595530147720947,
+        0,
+        6,
+        6,
+        -1.9999999999999991,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.2715356032320515,
+          1.63,
+          -1.6887640858176935
+         ],
+         "css": [
+          207.84556817961118,
+          187.36375779700256
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.4323275793635057,
+          1.63,
+          -0.17818964285431171
+         ],
+         "css": [
+          152.07075022642357,
+          132.75920647454518
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/02",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.9486832980505138,
+        0,
+        0.31622776601683805,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.31622776601683805,
+        0,
+        -0.9486832980505138,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+         ],
+         "css": [
+          120.00000000000009,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          4.020794323559794,
+          1.63,
+          0.06238297067938037
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket1",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.9486832980505138,
+        0,
+        0.31622776601683766,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.31622776601683766,
+        0,
+        -0.9486832980505138,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+         ],
+         "css": [
+          120,
+          120.00000000000006
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          4.020794323559794,
+          1.63,
+          0.06238297067938037
+         ],
+         "css": [
+          119.99999999999991,
+          120.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket2",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.9486832980505138,
+        0,
+        0.316227766016838,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.316227766016838,
+        0,
+        -0.9486832980505138,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+         ],
+         "css": [
+          120.00000000000009,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          4.020794323559794,
+          1.63,
+          0.06238297067938037
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket1",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.9486832980505138,
+        0,
+        0.31622776601683766,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.31622776601683766,
+        0,
+        -0.9486832980505138,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+         ],
+         "css": [
+          120,
+          120.00000000000006
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          4.020794323559794,
+          1.63,
+          0.06238297067938037
+         ],
+         "css": [
+          119.99999999999991,
+          120.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket0",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.9486832980505138,
+        0,
+        0.31622776601683805,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.31622776601683805,
+        0,
+        -0.9486832980505138,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+         ],
+         "css": [
+          120.00000000000009,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          4.020794323559794,
+          1.63,
+          0.06238297067938037
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        5.999999999999999,
+        6,
+        -1.9999999999999987
+       ],
+       "matrix": [
+        -0.9087017690192811,
+        0,
+        -0.41744591863046066,
+        0,
+        -0.33490199181215285,
+        0.5969688951874429,
+        0.7290190628913188,
+        0,
+        0.24920222884533327,
+        0.802264381721315,
+        -0.5424666911063152,
+        0,
+        5.999999999999999,
+        6,
+        -1.9999999999999987,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+         ],
+         "css": [
+          264.1566006021743,
+          218.97549416847994
+         ],
+         "clip": false
+        },
+        {
+         "p": [
+          4.020794323559794,
+          1.63,
+          0.06238297067938037
+         ],
+         "css": [
+          174.41094868385125,
+          145.67399144464446
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/06",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -2.9999999999999996
+       ],
+       "matrix": [
+        0.9191450300180579,
+        0,
+        0.3939192985791677,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.3939192985791677,
+        0,
+        0.9191450300180579,
+        0,
+        3,
+        1.63,
+        -2.9999999999999996,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.590878947868752,
+          1.63,
+          -4.3787175450270865
+         ],
+         "css": [
+          119.99999999999996,
+          120.00000000000006
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          4.271585316479955,
+          1.63,
+          -5.967032405119893
+         ],
+         "css": [
+          120.00000000000003,
+          120.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket1",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.9191450300180577,
+        0,
+        0.393919298579168,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.393919298579168,
+        0,
+        0.9191450300180577,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.590878947868752,
+          1.63,
+          -4.3787175450270865
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          4.271585316479955,
+          1.63,
+          -5.967032405119893
+         ],
+         "css": [
+          119.99999999999991,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket2",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.9191450300180577,
+        0,
+        0.39391929857916796,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.39391929857916796,
+        0,
+        0.9191450300180577,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.590878947868752,
+          1.63,
+          -4.3787175450270865
+         ],
+         "css": [
+          119.9999999999999,
+          120.00000000000006
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          4.271585316479955,
+          1.63,
+          -5.967032405119893
+         ],
+         "css": [
+          119.99999999999991,
+          120.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket1",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.9191450300180577,
+        0,
+        0.393919298579168,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.393919298579168,
+        0,
+        0.9191450300180577,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.590878947868752,
+          1.63,
+          -4.3787175450270865
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          4.271585316479955,
+          1.63,
+          -5.967032405119893
+         ],
+         "css": [
+          119.99999999999991,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket0",
+       "camera": [
+        3,
+        1.63,
+        -2.9999999999999996
+       ],
+       "matrix": [
+        0.9191450300180579,
+        0,
+        0.3939192985791677,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.3939192985791677,
+        0,
+        0.9191450300180579,
+        0,
+        3,
+        1.63,
+        -2.9999999999999996,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.590878947868752,
+          1.63,
+          -4.3787175450270865
+         ],
+         "css": [
+          119.99999999999996,
+          120.00000000000006
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          4.271585316479955,
+          1.63,
+          -5.967032405119893
+         ],
+         "css": [
+          120.00000000000003,
+          120.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        6,
+        6,
+        -2.000000000000001
+       ],
+       "matrix": [
+        0.9751419587594351,
+        -1.3877787807814457e-17,
+        -0.2215810467228915,
+        0,
+        -0.15071996225526024,
+        0.7330243378014057,
+        -0.6632939116022275,
+        0,
+        0.1624243000433899,
+        0.6802024111915589,
+        0.7148027885820006,
+        0,
+        6,
+        6,
+        -2.000000000000001,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.590878947868752,
+          1.63,
+          -4.3787175450270865
+         ],
+         "css": [
+          13.130152150420603,
+          194.04148180679678
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          4.271585316479955,
+          1.63,
+          -5.967032405119893
+         ],
+         "css": [
+          80.66291753157067,
+          135.19480384560228
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/05",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.813733471206735,
+        0,
+        -0.5812381937190965,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.5812381937190965,
+        0,
+        0.813733471206735,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.128142709421355,
+          1.63,
+          -4.2206002068101025
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.1237427179212052,
+          1.63,
+          -5.626760194910311
+         ],
+         "css": [
+          119.99999999999991,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket1",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.8137334712067348,
+        0,
+        -0.5812381937190967,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.5812381937190967,
+        0,
+        0.8137334712067348,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.128142709421355,
+          1.63,
+          -4.2206002068101025
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.1237427179212052,
+          1.63,
+          -5.626760194910311
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket2",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.8137334712067348,
+        0,
+        -0.5812381937190967,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.5812381937190967,
+        0,
+        0.8137334712067348,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.128142709421355,
+          1.63,
+          -4.2206002068101025
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.1237427179212052,
+          1.63,
+          -5.626760194910311
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket1",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.8137334712067348,
+        0,
+        -0.5812381937190967,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.5812381937190967,
+        0,
+        0.8137334712067348,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.128142709421355,
+          1.63,
+          -4.2206002068101025
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.1237427179212052,
+          1.63,
+          -5.626760194910311
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket0",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.813733471206735,
+        0,
+        -0.5812381937190965,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.5812381937190965,
+        0,
+        0.813733471206735,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.128142709421355,
+          1.63,
+          -4.2206002068101025
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.1237427179212052,
+          1.63,
+          -5.626760194910311
+         ],
+         "css": [
+          119.99999999999991,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        5.999999999999999,
+        6,
+        -2
+       ],
+       "matrix": [
+        0.6413881919522724,
+        -2.7755575615628914e-17,
+        -0.7672165191288538,
+        0,
+        -0.4282464228138386,
+        0.8297185643374358,
+        -0.35801132012965065,
+        0,
+        0.6365737887875575,
+        0.5581819631570195,
+        0.5321716898096233,
+        0,
+        5.999999999999999,
+        6,
+        -2,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.128142709421355,
+          1.63,
+          -4.2206002068101025
+         ],
+         "css": [
+          81.94799501532525,
+          177.23601208832687
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.1237427179212052,
+          1.63,
+          -5.626760194910311
+         ],
+         "css": [
+          106.28638958603878,
+          129.50671820869582
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/01",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.6332377902572628,
+        0,
+        0.773957299203321,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.773957299203321,
+        0,
+        -0.6332377902572628,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket1",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.6332377902572628,
+        0,
+        0.7739572992033209,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.7739572992033209,
+        0,
+        -0.6332377902572628,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+         ],
+         "css": [
+          120,
+          120.00000000000006
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+         ],
+         "css": [
+          120,
+          120.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket2",
+       "camera": [
+        2.9999999999999996,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.6332377902572628,
+        0,
+        0.7739572992033211,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.7739572992033211,
+        0,
+        -0.6332377902572628,
+        0,
+        2.9999999999999996,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket1",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.6332377902572628,
+        0,
+        0.7739572992033209,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.7739572992033209,
+        0,
+        -0.6332377902572628,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+         ],
+         "css": [
+          120,
+          120.00000000000006
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+         ],
+         "css": [
+          120,
+          120.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "pocket0",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.6332377902572628,
+        0,
+        0.773957299203321,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.773957299203321,
+        0,
+        -0.6332377902572628,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+         ],
+         "css": [
+          120,
+          120
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        6,
+        6,
+        -2.000000000000001
+       ],
+       "matrix": [
+        -0.9596924626966366,
+        0,
+        0.28105226745796724,
+        0,
+        0.2608919167008227,
+        0.3719111754376694,
+        0.8908521119606453,
+        0,
+        -0.10452647914971484,
+        0.9282683219762328,
+        -0.3569203518601778,
+        0,
+        6,
+        6,
+        -2.000000000000001,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+         ],
+         "css": [
+          255.19603119919876,
+          285.9963128547729
+         ],
+         "clip": false
+        },
+        {
+         "p": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+         ],
+         "css": [
+          172.58321409184938,
+          176.05123129844586
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "session": {
+    "build": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+    "input": "touch",
+    "first": "B",
+    "width": 390,
+    "rooms": [
+     "ROOMING/05",
+     "ROOMING/01",
+     "ROOMING/05",
+     "ROOMING/06",
+     "ROOMING/02",
+     "ROOMING/06",
+     "ROOMING/07",
+     "ROOMING/03",
+     "ROOMING/07",
+     "ROOMING/08",
+     "ROOMING/04",
+     "ROOMING/08"
+    ],
+    "opening": "rooming:pretend/01/pocketing/01",
+    "unsupportedDoors": 7,
+    "wrongRoomRefused": true,
+    "staleRefused": true,
+    "foreignRefused": true,
+    "exactViewReturn": true,
+    "receipt": null
+   },
+   "visits": [
+    {
+     "door": "ROOMING/05",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BODY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.813733471206735,
+        0,
+        -0.5812381937190965,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.5812381937190965,
+        0,
+        0.813733471206735,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.128142709421355,
+          1.63,
+          -4.2206002068101025
+         ],
+         "css": [
+          183,
+          183
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.1237427179212052,
+          1.63,
+          -5.626760194910311
+         ],
+         "css": [
+          182.9999999999999,
+          183
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        5.999999999999999,
+        6,
+        -2
+       ],
+       "matrix": [
+        0.6413881919522724,
+        -2.7755575615628914e-17,
+        -0.7672165191288538,
+        0,
+        -0.4282464228138386,
+        0.8297185643374358,
+        -0.35801132012965065,
+        0,
+        0.6365737887875575,
+        0.5581819631570195,
+        0.5321716898096233,
+        0,
+        5.999999999999999,
+        6,
+        -2,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.128142709421355,
+          1.63,
+          -4.2206002068101025
+         ],
+         "css": [
+          124.970692398371,
+          270.2849184346985
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.1237427179212052,
+          1.63,
+          -5.626760194910311
+         ],
+         "css": [
+          162.08674411870913,
+          197.4977452682611
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      },
+      {
+       "stage": "preview",
+       "camera": [
+        -5.540962598281145,
+        9.7243986041515,
+        8.902871118244493
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -5.540962598281145,
+        9.7243986041515,
+        8.902871118244493,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BODY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "push",
+       "camera": [
+        -5.540962598281145,
+        9.7243986041515,
+        8.902871118244493
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -5.540962598281145,
+        9.7243986041515,
+        8.902871118244493,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        null,
+        "push"
+       ]
+      },
+      {
+       "stage": "inverse",
+       "camera": [
+        -5.540962598281145,
+        9.7243986041515,
+        8.902871118244493
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -5.540962598281145,
+        9.7243986041515,
+        8.902871118244493,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        null,
+        "inverse"
+       ]
+      },
+      {
+       "stage": "withhold",
+       "camera": [
+        -5.540962598281145,
+        9.7243986041515,
+        8.902871118244493
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -5.540962598281145,
+        9.7243986041515,
+        8.902871118244493,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        null,
+        "withhold"
+       ]
+      },
+      {
+       "stage": "pretendBack",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        null,
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/01",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.6332377902572628,
+        0,
+        0.773957299203321,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.773957299203321,
+        0,
+        -0.6332377902572628,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+         ],
+         "css": [
+          183,
+          183
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+         ],
+         "css": [
+          183,
+          183
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        6,
+        6,
+        -2.000000000000001
+       ],
+       "matrix": [
+        -0.9596924626966366,
+        0,
+        0.28105226745796724,
+        0,
+        0.2608919167008227,
+        0.3719111754376694,
+        0.8908521119606453,
+        0,
+        -0.10452647914971484,
+        0.9282683219762328,
+        -0.3569203518601778,
+        0,
+        6,
+        6,
+        -2.000000000000001,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+         ],
+         "css": [
+          389.1739475787781,
+          436.14437710352865
+         ],
+         "clip": false
+        },
+        {
+         "p": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+         ],
+         "css": [
+          263.1894014900703,
+          268.4781277301299
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/05",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.813733471206735,
+        0,
+        -0.5812381937190965,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.5812381937190965,
+        0,
+        0.813733471206735,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.128142709421355,
+          1.63,
+          -4.2206002068101025
+         ],
+         "css": [
+          183,
+          183
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.1237427179212052,
+          1.63,
+          -5.626760194910311
+         ],
+         "css": [
+          182.9999999999999,
+          183
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        5.999999999999999,
+        6,
+        -2
+       ],
+       "matrix": [
+        0.6413881919522724,
+        -2.7755575615628914e-17,
+        -0.7672165191288538,
+        0,
+        -0.4282464228138386,
+        0.8297185643374358,
+        -0.35801132012965065,
+        0,
+        0.6365737887875575,
+        0.5581819631570195,
+        0.5321716898096233,
+        0,
+        5.999999999999999,
+        6,
+        -2,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.128142709421355,
+          1.63,
+          -4.2206002068101025
+         ],
+         "css": [
+          124.970692398371,
+          270.2849184346985
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.1237427179212052,
+          1.63,
+          -5.626760194910311
+         ],
+         "css": [
+          162.08674411870913,
+          197.4977452682611
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/06",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -2.9999999999999996
+       ],
+       "matrix": [
+        0.9191450300180579,
+        0,
+        0.3939192985791677,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.3939192985791677,
+        0,
+        0.9191450300180579,
+        0,
+        3,
+        1.63,
+        -2.9999999999999996,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.590878947868752,
+          1.63,
+          -4.3787175450270865
+         ],
+         "css": [
+          182.99999999999994,
+          183.00000000000009
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          4.271585316479955,
+          1.63,
+          -5.967032405119893
+         ],
+         "css": [
+          183.00000000000003,
+          183.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        6,
+        6,
+        -2.000000000000001
+       ],
+       "matrix": [
+        0.9751419587594351,
+        -1.3877787807814457e-17,
+        -0.2215810467228915,
+        0,
+        -0.15071996225526024,
+        0.7330243378014057,
+        -0.6632939116022275,
+        0,
+        0.1624243000433899,
+        0.6802024111915589,
+        0.7148027885820006,
+        0,
+        6,
+        6,
+        -2.000000000000001,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.590878947868752,
+          1.63,
+          -4.3787175450270865
+         ],
+         "css": [
+          20.023482029391417,
+          295.9132597553651
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          4.271585316479955,
+          1.63,
+          -5.967032405119893
+         ],
+         "css": [
+          123.01094923564527,
+          206.1720758645435
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/02",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.9486832980505138,
+        0,
+        0.31622776601683805,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.31622776601683805,
+        0,
+        -0.9486832980505138,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+         ],
+         "css": [
+          183.0000000000001,
+          183
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          4.020794323559794,
+          1.63,
+          0.06238297067938037
+         ],
+         "css": [
+          183,
+          183
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        5.999999999999999,
+        6,
+        -1.9999999999999987
+       ],
+       "matrix": [
+        -0.9087017690192811,
+        0,
+        -0.41744591863046066,
+        0,
+        -0.33490199181215285,
+        0.5969688951874429,
+        0.7290190628913188,
+        0,
+        0.24920222884533327,
+        0.802264381721315,
+        -0.5424666911063152,
+        0,
+        5.999999999999999,
+        6,
+        -1.9999999999999987,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+         ],
+         "css": [
+          402.83881591831585,
+          333.9376286069319
+         ],
+         "clip": false
+        },
+        {
+         "p": [
+          4.020794323559794,
+          1.63,
+          0.06238297067938037
+         ],
+         "css": [
+          265.9766967428732,
+          222.1528369530828
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/06",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -2.9999999999999996
+       ],
+       "matrix": [
+        0.9191450300180579,
+        0,
+        0.3939192985791677,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.3939192985791677,
+        0,
+        0.9191450300180579,
+        0,
+        3,
+        1.63,
+        -2.9999999999999996,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.590878947868752,
+          1.63,
+          -4.3787175450270865
+         ],
+         "css": [
+          182.99999999999994,
+          183.00000000000009
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          4.271585316479955,
+          1.63,
+          -5.967032405119893
+         ],
+         "css": [
+          183.00000000000003,
+          183.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        6,
+        6,
+        -2.000000000000001
+       ],
+       "matrix": [
+        0.9751419587594351,
+        -1.3877787807814457e-17,
+        -0.2215810467228915,
+        0,
+        -0.15071996225526024,
+        0.7330243378014057,
+        -0.6632939116022275,
+        0,
+        0.1624243000433899,
+        0.6802024111915589,
+        0.7148027885820006,
+        0,
+        6,
+        6,
+        -2.000000000000001,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          3.590878947868752,
+          1.63,
+          -4.3787175450270865
+         ],
+         "css": [
+          20.023482029391417,
+          295.9132597553651
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          4.271585316479955,
+          1.63,
+          -5.967032405119893
+         ],
+         "css": [
+          123.01094923564527,
+          206.1720758645435
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/07",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.5368754921931593,
+        0,
+        0.8436614877321076,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.8436614877321076,
+        0,
+        0.5368754921931593,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+         ],
+         "css": [
+          182.99999999999994,
+          183
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          5.723368882279267,
+          1.63,
+          -4.733052925086806
+         ],
+         "css": [
+          183.00000000000003,
+          183
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        6,
+        6,
+        -2
+       ],
+       "matrix": [
+        0.9692529147948066,
+        0,
+        0.24606663154879682,
+        0,
+        0.19973544380585692,
+        0.5840567342267834,
+        -0.7867550341065649,
+        0,
+        -0.14371687322457544,
+        0.8117128378954866,
+        0.5660986920548454,
+        0,
+        6,
+        6,
+        -2,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+         ],
+         "css": [
+          -39.84869527610781,
+          338.0135803851702
+         ],
+         "clip": false
+        },
+        {
+         "p": [
+          5.723368882279267,
+          1.63,
+          -4.733052925086806
+         ],
+         "css": [
+          98.70981212400908,
+          223.98182764841138
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/03",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.8741572761215382,
+        0,
+        -0.4856429311786321,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.4856429311786321,
+        0,
+        -0.8741572761215382,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.2715356032320515,
+          1.63,
+          -1.6887640858176935
+         ],
+         "css": [
+          183.0000000000001,
+          183
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.4323275793635057,
+          1.63,
+          -0.17818964285431171
+         ],
+         "css": [
+          183.0000000000002,
+          183
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        6,
+        6,
+        -1.9999999999999991
+       ],
+       "matrix": [
+        -0.4999127158927026,
+        0,
+        -0.8660757914228882,
+        0,
+        -0.5504495492322885,
+        0.7720453775375615,
+        0.3177282309975846,
+        0,
+        0.668649811365226,
+        0.6355674118635127,
+        -0.38595530147720947,
+        0,
+        6,
+        6,
+        -1.9999999999999991,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          2.2715356032320515,
+          1.63,
+          -1.6887640858176935
+         ],
+         "css": [
+          316.96449147390706,
+          285.7297306404289
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          1.4323275793635057,
+          1.63,
+          -0.17818964285431171
+         ],
+         "css": [
+          231.90789409529594,
+          202.45778987368143
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/07",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        0.5368754921931593,
+        0,
+        0.8436614877321076,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.8436614877321076,
+        0,
+        0.5368754921931593,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+         ],
+         "css": [
+          182.99999999999994,
+          183
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          5.723368882279267,
+          1.63,
+          -4.733052925086806
+         ],
+         "css": [
+          183.00000000000003,
+          183
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        6,
+        6,
+        -2
+       ],
+       "matrix": [
+        0.9692529147948066,
+        0,
+        0.24606663154879682,
+        0,
+        0.19973544380585692,
+        0.5840567342267834,
+        -0.7867550341065649,
+        0,
+        -0.14371687322457544,
+        0.8117128378954866,
+        0.5660986920548454,
+        0,
+        6,
+        6,
+        -2,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+         ],
+         "css": [
+          -39.84869527610781,
+          338.0135803851702
+         ],
+         "clip": false
+        },
+        {
+         "p": [
+          5.723368882279267,
+          1.63,
+          -4.733052925086806
+         ],
+         "css": [
+          98.70981212400908,
+          223.98182764841138
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/08",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.09053574604251846,
+        0,
+        0.995893206467704,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.995893206467704,
+        0,
+        -0.09053574604251846,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+         ],
+         "css": [
+          183,
+          182.99999999999994
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          6.214778211410643,
+          1.63,
+          -2.707747435326305
+         ],
+         "css": [
+          183,
+          182.99999999999997
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        5.999999999999999,
+        6,
+        -2
+       ],
+       "matrix": [
+        0.3462391364053876,
+        5.551115123125783e-17,
+        0.9381462894566346,
+        0,
+        0.8885453250314939,
+        0.32085374504814557,
+        -0.32793304141738544,
+        0,
+        -0.3010077503751829,
+        0.947128752751483,
+        0.1110921235979041,
+        0,
+        5.999999999999999,
+        6,
+        -2,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+         ],
+         "css": [
+          23.43140110815586,
+          477.29048892911203
+         ],
+         "clip": false
+        },
+        {
+         "p": [
+          6.214778211410643,
+          1.63,
+          -2.707747435326305
+         ],
+         "css": [
+          120.63604137800601,
+          286.57186910901237
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/04",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3.0000000000000004
+       ],
+       "matrix": [
+        -0.19611613513818393,
+        0,
+        -0.98058067569092,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.98058067569092,
+        0,
+        -0.19611613513818393,
+        0,
+        3,
+        1.63,
+        -3.0000000000000004,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          1.5291289864636197,
+          1.63,
+          -2.705825797292724
+         ],
+         "css": [
+          183,
+          183.00000000000009
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          -0.16534882482273883,
+          1.63,
+          -2.3669302350354524
+         ],
+         "css": [
+          182.99999999999994,
+          183.00000000000003
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        6,
+        5.999999999999998,
+        -2
+       ],
+       "matrix": [
+        0.013029124807671155,
+        5.551115123125783e-17,
+        -0.999915117350841,
+        0,
+        -0.5521504383813025,
+        0.8337134582338032,
+        -0.007194647675034804,
+        0,
+        0.8336426904268289,
+        0.5521973103518638,
+        0.010862556701163317,
+        0,
+        6,
+        5.999999999999998,
+        -2,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          1.5291289864636197,
+          1.63,
+          -2.705825797292724
+         ],
+         "css": [
+          230.7051944802054,
+          269.1736565755741
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          -0.16534882482273883,
+          1.63,
+          -2.3669302350354524
+         ],
+         "css": [
+          200.17651748920403,
+          197.17467760759277
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "door": "ROOMING/08",
+     "states": [
+      {
+       "stage": "before",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "door",
+        null
+       ]
+      },
+      {
+       "stage": "selected",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "SUMMARY",
+        "",
+        null,
+        null
+       ]
+      },
+      {
+       "stage": "regard",
+       "camera": [
+        3,
+        1.63,
+        -3
+       ],
+       "matrix": [
+        -0.09053574604251846,
+        0,
+        0.995893206467704,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.995893206467704,
+        0,
+        -0.09053574604251846,
+        0,
+        3,
+        1.63,
+        -3,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+         ],
+         "css": [
+          183,
+          182.99999999999994
+         ],
+         "clip": true
+        },
+        {
+         "p": [
+          6.214778211410643,
+          1.63,
+          -2.707747435326305
+         ],
+         "css": [
+          183,
+          182.99999999999997
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "back-gallery",
+        null
+       ]
+      },
+      {
+       "stage": "table",
+       "camera": [
+        5.999999999999999,
+        6,
+        -2
+       ],
+       "matrix": [
+        0.3462391364053876,
+        5.551115123125783e-17,
+        0.9381462894566346,
+        0,
+        0.8885453250314939,
+        0.32085374504814557,
+        -0.32793304141738544,
+        0,
+        -0.3010077503751829,
+        0.947128752751483,
+        0.1110921235979041,
+        0,
+        5.999999999999999,
+        6,
+        -2,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": [
+        {
+         "p": [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+         ],
+         "css": [
+          23.43140110815586,
+          477.29048892911203
+         ],
+         "clip": false
+        },
+        {
+         "p": [
+          6.214778211410643,
+          1.63,
+          -2.707747435326305
+         ],
+         "css": [
+          120.63604137800601,
+          286.57186910901237
+         ],
+         "clip": true
+        }
+       ],
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "rooming-camera",
+        null
+       ]
+      },
+      {
+       "stage": "back",
+       "camera": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+       ],
+       "matrix": [
+        0.9363291775690445,
+        0,
+        0.3511234415883917,
+        0,
+        0.16214149336997558,
+        0.8869949227792842,
+        -0.4323773156532682,
+        0,
+        -0.311444709957692,
+        0.46177917554148296,
+        0.8305192265538452,
+        0,
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473,
+        1,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        2.475086853416296,
+        0,
+        0,
+        0,
+        0,
+        -1.0003609090341585,
+        -1,
+        0,
+        0,
+        -0.05000902272585397,
+        0
+       ],
+       "receipt": false,
+       "pockets": null,
+       "turn": 0,
+       "focus": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "turns": [
+  {
+   "build": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+   "phase": "confirmed",
+   "first": true,
+   "pending": false,
+   "second": false,
+   "turn": 0
+  },
+  {
+   "build": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+   "ordinaryOwnSuccessor": true,
+   "firstReceiptRetained": true,
+   "turn": 0
+  }
+ ],
+ "firstProfiles": [
+  {
+   "cards": [
+    "eighteenth:configuration/here/0",
+    "eighteenth:configuration/here/1",
+    "eighteenth:configuration/here/2",
+    "eighteenth:configuration/here/3",
+    "eighteenth:configuration/here/4",
+    "eighteenth:configuration/here/5",
+    "eighteenth:configuration/here/6",
+    "eighteenth:configuration/here/7",
+    "eighteenth:configuration/here/8",
+    "eighteenth:configuration/here/9",
+    "eighteenth:configuration/across/9",
+    "eighteenth:configuration/across/8",
+    "eighteenth:configuration/across/7",
+    "eighteenth:configuration/across/6",
+    "eighteenth:configuration/across/5",
+    "eighteenth:configuration/across/4",
+    "eighteenth:configuration/across/3",
+    "eighteenth:configuration/across/2",
+    "eighteenth:configuration/across/1",
+    "eighteenth:configuration/across/0"
+   ],
+   "checks": [
+    "released confirmed true",
+    "{\"build\":\"a010b4bb70c6eff0a57090b5d9be7e40f13acf9a\",\"phase\":\"confirmed\",\"first\":true,\"pending\":false,\"second\":false,\"turn\":0}",
+    "FOCUS [ 'BODY', '' ]",
+    "{\"build\":\"a010b4bb70c6eff0a57090b5d9be7e40f13acf9a\",\"ordinaryOwnSuccessor\":true,\"firstReceiptRetained\":true,\"turn\":0}"
+   ]
+  },
+  {
+   "cards": [
+    {
+     "ordinal": 0,
+     "chart": "A",
+     "card": "eighteenth:configuration/here/0",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [],
+     "firstEqual": true
+    },
+    {
+     "ordinal": 1,
+     "chart": "A",
+     "card": "eighteenth:configuration/here/1",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [],
+     "firstEqual": true
+    },
+    {
+     "ordinal": 2,
+     "chart": "A",
+     "card": "eighteenth:configuration/here/2",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [
+      "floor",
+      "post",
+      "authority",
+      "measures",
+      "ceiling"
+     ],
+     "patch": null,
+     "installed": null,
+     "fifth": null,
+     "firstEqual": true
+    },
+    {
+     "ordinal": 3,
+     "chart": "A",
+     "card": "eighteenth:configuration/here/3",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [],
+     "firstEqual": true
+    },
+    {
+     "ordinal": 4,
+     "chart": "A",
+     "card": "eighteenth:configuration/here/4",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [],
+     "firstEqual": true
+    },
+    {
+     "ordinal": 5,
+     "chart": "A",
+     "card": "eighteenth:configuration/here/5",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [
+      "floor",
+      "post",
+      "authority",
+      "measures",
+      "ceiling"
+     ],
+     "patch": null,
+     "installed": null,
+     "fifth": null,
+     "firstEqual": true
+    },
+    {
+     "ordinal": 6,
+     "chart": "A",
+     "card": "eighteenth:configuration/here/6",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [],
+     "firstEqual": true
+    },
+    {
+     "ordinal": 7,
+     "chart": "A",
+     "card": "eighteenth:configuration/here/7",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [],
+     "firstEqual": true
+    },
+    {
+     "ordinal": 8,
+     "chart": "A",
+     "card": "eighteenth:configuration/here/8",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [],
+     "firstEqual": true
+    },
+    {
+     "ordinal": 9,
+     "chart": "A",
+     "card": "eighteenth:configuration/here/9",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [
+      "floor",
+      "post",
+      "authority",
+      "measures",
+      "ceiling"
+     ],
+     "patch": null,
+     "installed": null,
+     "fifth": null,
+     "firstEqual": true
+    },
+    {
+     "ordinal": 9,
+     "chart": "B",
+     "card": "eighteenth:configuration/across/9",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [
+      "floor",
+      "post",
+      "authority",
+      "measures",
+      "ceiling"
+     ],
+     "patch": null,
+     "installed": null,
+     "fifth": null,
+     "firstEqual": true
+    },
+    {
+     "ordinal": 8,
+     "chart": "B",
+     "card": "eighteenth:configuration/across/8",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [],
+     "firstEqual": true
+    },
+    {
+     "ordinal": 7,
+     "chart": "B",
+     "card": "eighteenth:configuration/across/7",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [],
+     "firstEqual": true
+    },
+    {
+     "ordinal": 6,
+     "chart": "B",
+     "card": "eighteenth:configuration/across/6",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [],
+     "firstEqual": true
+    },
+    {
+     "ordinal": 5,
+     "chart": "B",
+     "card": "eighteenth:configuration/across/5",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [
+      "floor",
+      "post",
+      "authority",
+      "measures",
+      "ceiling"
+     ],
+     "patch": null,
+     "installed": null,
+     "fifth": null,
+     "firstEqual": true
+    },
+    {
+     "ordinal": 4,
+     "chart": "B",
+     "card": "eighteenth:configuration/across/4",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [],
+     "firstEqual": true
+    },
+    {
+     "ordinal": 3,
+     "chart": "B",
+     "card": "eighteenth:configuration/across/3",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [],
+     "firstEqual": true
+    },
+    {
+     "ordinal": 2,
+     "chart": "B",
+     "card": "eighteenth:configuration/across/2",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [
+      "floor",
+      "post",
+      "authority",
+      "measures",
+      "ceiling"
+     ],
+     "patch": null,
+     "installed": null,
+     "fifth": null,
+     "firstEqual": true
+    },
+    {
+     "ordinal": 1,
+     "chart": "B",
+     "card": "eighteenth:configuration/across/1",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [],
+     "firstEqual": true
+    },
+    {
+     "ordinal": 0,
+     "chart": "B",
+     "card": "eighteenth:configuration/across/0",
+     "cob_course": null,
+     "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+     "closing": [],
+     "firstEqual": true
+    }
+   ],
+   "checks": [
+    "released confirmed true",
+    "{\"build\":\"a010b4bb70c6eff0a57090b5d9be7e40f13acf9a\",\"phase\":\"confirmed\",\"first\":true,\"pending\":false,\"second\":false,\"turn\":0}",
+    "FOCUS [ 'BODY', '' ]",
+    "{\"build\":\"a010b4bb70c6eff0a57090b5d9be7e40f13acf9a\",\"ordinaryOwnSuccessor\":true,\"firstReceiptRetained\":true,\"turn\":0}"
+   ]
+  }
+ ]
+}
