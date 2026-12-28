@@ -23,7 +23,7 @@ export function drawbridgeCourse() {
   const station = select("Drawbridge Station", [24, 25, 26, 27, 28].map(n => [n, `Station ${n}`]), () => {
     request(packet?.preview ? "preview" : "read")
   })
-  const slice = select("Bellows slice", [["0", "XT · 0°"], ["1", "HERE · 12°"], ["2", "ACROSS · 24°"], ["3", "YT · 36°"]], renderSlice)
+  const slice = select("Bellows slice", [["0", "Bellows 0 · 0°"], ["1", "Bellows 1 · 12°"], ["2", "Bellows 2 · 24°"], ["3", "YT · 36°"]], renderSlice)
   const elevation = node("input")
   elevation.type = "number"
   elevation.step = "any"
@@ -38,6 +38,7 @@ export function drawbridgeCourse() {
   row.dataset.drawbridgeStation = ""
   const marks = node("p")
   marks.dataset.drawbridgeMarks = ""
+  const table = node("p")
   const halves = node("p")
   const filed = node("p")
   const glass = node("div")
@@ -56,7 +57,7 @@ export function drawbridgeCourse() {
 
   host.append(summary, station.label,
     node("p", "1.17 through 1.32 · SIXTH 1.23 · Collar midpoint 1.275 · SEVENTH 1.32."),
-    row, position, direction.label, ...controls, status, marks,
+    row, table, position, direction.label, ...controls, status, marks,
     node("h4", "HALF and prepared ONE"), halves,
     node("h4", "Bellows Camera through finite Glass"), slice.label, filed, glass)
 
@@ -106,8 +107,9 @@ export function drawbridgeCourse() {
 
   function render() {
     const {station: s, camera, halves: h, signed_delta: d} = packet
-    row.textContent = `Station ${s.station} · FIRST TOUCH ${packet.occasion} · ${packet.session} · ${packet.chart} ${packet.door} Eye ${point(camera.eye)} → ${point(camera.toward)}. Seat ${point(packet.seat)} · Bar at I/TWO ${point(packet.bar)} · authored I ${packet.authored_i ?? "NIL"} · civic ${s.letter}, cage sample ${s.sample} · Detent NIL. Filed plan bearing ${s.plan_bearing}° · helical UP ${number(s.helical_up)} · PRETEND UP ${number(s.signed_up)}.`
+    row.textContent = `Station ${s.station} · FIRST TOUCH ${packet.occasion} · ${packet.session} · ${packet.chart} ${packet.door} Eye ${point(camera.eye)} → ${point(camera.toward)}. Seat ${point(packet.seat)} · Bar at I/TWO ${point(packet.bar)} · authored I ${packet.authored_i ?? "NIL"} · civic ${s.letter}, cage sample ${s.sample} · Detent NIL. Filed plan bearing ${s.plan_bearing}° · helical UP ${number(s.helical_up)} · PRETEND UP ${number(s.signed_up)}. Station ${point(s.reference)} → trial ${point(s.trial)}.`
     row.textContent += " Camera Glass comparison · " + camera.glass.map(cut => `${cut.face} ${point(cut.incidence?.point)} ${cut.incidence?.inside ? "inside" : "outside or no cut"}`).join(" · ") + "."
+    table.textContent = `Filed Table diameter · ${packet.table.marks.map(mark => `${mark.label} ${point(mark.point)}`).join(" · ")}. Three extents ${packet.table.spans.map(number).join(" + ")}. Connection to the excursion remains open.`
     marks.dataset.elevation = packet.choice?.elevation ?? ""
     marks.textContent = `Original ${packet.actual ? "signed COB mark" : "prepared COB reference"} ${point(packet.reference)} · actual ${point(packet.actual)} · prospective ${point(packet.preview)}. ` +
       (d ? `Apparent miss comparison. Signed difference ${number(d.directed)} EX-TENT ${packet.choice.direction === "here" ? "TOWARD HERE" : "OVER ACROSS"} · UP displacement ${number(d.up)} · vector ${point(d.vector)}.` : "No prospective displacement.")
@@ -133,7 +135,7 @@ export function drawbridgeCourse() {
     pending = packet = savedView = null
     latest?.commands.paintDrawbridge(null)
     status.textContent = row.textContent = marks.textContent = ""
-    halves.textContent = filed.textContent = glass.textContent = ""
+    table.textContent = halves.textContent = filed.textContent = glass.textContent = ""
     host.open = false
   }
 

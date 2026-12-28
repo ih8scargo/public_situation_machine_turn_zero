@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDrawbridge do
     AtRestInauguralHolding,
     AtRestRoundaboutGallery,
     AtRestStagePlate,
+    AtRestTableGauge,
     CardRelationings,
     CardThreshold,
     ClaspedSections,
@@ -13,7 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDrawbridge do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @lower 1.17
   @upper 1.32
@@ -49,6 +50,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDrawbridge do
          seat: get_in(touch, ["inauguralRegistrations", "pair", Access.at(0), "seat", chart]),
          bar: get_in(bar, ["two", chart]),
          camera: camera(gallery, chart),
+         table: table(chart),
          actual: if(mark.pointer_elected, do: sign.(mark.tip)),
          reference: sign.(mark.tip),
          source: mark.source,
@@ -123,6 +125,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDrawbridge do
     }
   end
 
+  defp table(chart) do
+    marks = Enum.take(AtRestTableGauge.table_marks(), 5)
+
+    %{
+      marks:
+        Enum.map(marks, &Map.update!(&1, :point, fn p -> CardRelationings.point(p, chart) end)),
+      spans:
+        marks
+        |> tl()
+        |> Enum.chunk_every(2, 1, :discard)
+        |> Enum.map(fn [from, toward] -> norm(sub(toward.point, from.point)) end)
+    }
+  end
+
   defp curved_comparison do
     rows = CardThreshold.source()["bellows"]
     paths = Enum.map(rows, &List.last(&1["sight"]))
@@ -164,31 +180,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDrawbridge do
     vector = &ClaspedSections.vector(&1, chart)
     faces = glass_faces()
 
-    Enum.zip_with(CardThreshold.source()["bellows"], ~w(XT HERE ACROSS YT), fn row, office ->
-      [from, toward] = row["sight"]
-      sight = unit(sub(toward, from))
-      original = Enum.map(faces, &cut(&1, from, sight, sign, vector))
-      tilted = unit(sub(add(toward, [0, offset, 0]), from))
+    Enum.zip_with(
+      CardThreshold.source()["bellows"],
+      ["Bellows 0", "Bellows 1", "Bellows 2", "YT"],
+      fn row, office ->
+        [from, toward] = row["sight"]
+        sight = unit(sub(toward, from))
+        original = Enum.map(faces, &cut(&1, from, sight, sign, vector))
+        tilted = unit(sub(add(toward, [0, offset, 0]), from))
 
-      %{
-        office: office,
-        index: row["index"],
-        degrees: row["angle"],
-        source: "CardThreshold.source/0 · bellows[#{row["index"]}]",
-        from: sign.(from),
-        filed_elevation: Enum.at(toward, 1),
-        section: Enum.map(Enum.take(row["section"], 4), sign),
-        opening: Enum.map(Enum.take(row["opening"], 4), sign),
-        direction: vector.(sight),
-        original: original,
-        preview:
-          if(office == "YT" and preview?,
-            do: Enum.map(faces, &cut(&1, from, tilted, sign, vector))
-          ),
-        returned: original,
-        actual_yield: nil
-      }
-    end)
+        %{
+          office: office,
+          index: row["index"],
+          degrees: row["angle"],
+          source: "CardThreshold.source/0 · bellows[#{row["index"]}]",
+          from: sign.(from),
+          filed_elevation: Enum.at(toward, 1),
+          section: Enum.map(Enum.take(row["section"], 4), sign),
+          opening: Enum.map(Enum.take(row["opening"], 4), sign),
+          direction: vector.(sight),
+          original: original,
+          preview:
+            if(office == "YT" and preview?,
+              do: Enum.map(faces, &cut(&1, from, tilted, sign, vector))
+            ),
+          returned: original,
+          actual_yield: nil
+        }
+      end
+    )
   end
 
   defp cut({name, corners, normal}, from, direction, sign, vector) do
@@ -200,7 +220,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDrawbridge do
       normal: vector.(normal),
       direction: vector.(direction),
       boundary: Enum.map(corners, sign),
-      incidence: hit && %{hit | point: sign.(hit.point)},
+      incidence: hit && %{hit | point: sign.(hit.point), signed: dot(normal, direction)},
       return: hit && sign.(sub(hit.point, scale(direction, hit.parameter)))
     }
   end

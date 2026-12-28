@@ -42,6 +42,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDrawbridgeTest do
     assert a.station.sample == 42
     assert a.station.plan_bearing == -67.5
     assert a.station.detent == nil
+    assert a.table.spans == [1, 1, 1]
     assert {:ok, reversed} = read(c, %{"direction" => "here"})
     assert reversed.signed_delta.directed == -a.signed_delta.directed
     assert {:ok, b} = read(c, %{"chart" => "B"})
@@ -72,6 +73,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDrawbridgeTest do
     [xt, here, across, yt] = comparison.bellows
     assert Enum.all?([xt, here, across], &is_nil(&1.preview))
     assert yt.preview != yt.original
+    assert [near, rear] = yt.preview
+    assert near.incidence.signed < 0
+    assert rear.incidence.signed > 0
     assert Enum.all?(comparison.bellows, &(&1.original == &1.returned))
 
     assert [
