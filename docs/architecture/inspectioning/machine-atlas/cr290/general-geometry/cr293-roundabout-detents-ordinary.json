@@ -1,0 +1,1874 @@
+{
+  "browser": [
+    {
+      "build": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+      "chart": "A",
+      "exactReturn": true,
+      "focus": true,
+      "from": "ROOMING/01",
+      "input": "pointer",
+      "order": [
+        "/03",
+        "/04",
+        "/05",
+        "/06",
+        "/07",
+        "/08",
+        "/01",
+        "/02"
+      ],
+      "turn": 0,
+      "widthHeld": true
+    },
+    {
+      "build": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+      "chart": "B",
+      "exactReturn": true,
+      "focus": true,
+      "from": "ROOMING/05",
+      "input": "touch",
+      "order": [
+        "/03",
+        "/04",
+        "/05",
+        "/06",
+        "/07",
+        "/08",
+        "/01",
+        "/02"
+      ],
+      "turn": 0,
+      "widthHeld": true
+    },
+    {
+      "build": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+      "chart": "B",
+      "exactReturn": true,
+      "focus": true,
+      "from": "ROOMING/03",
+      "input": "keyboard",
+      "order": [
+        "/03",
+        "/04",
+        "/05",
+        "/06",
+        "/07",
+        "/08",
+        "/01",
+        "/02"
+      ],
+      "turn": 0,
+      "widthHeld": true
+    }
+  ],
+  "browser_harness": "test/browser/cr293_gallery_course.mjs",
+  "build": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+  "immediate_backout": "f32688f4592302d77ee802eb10aa3a259cfbeff4",
+  "native_executable_read": {
+    "rows": [
+      {
+        "source": "ROOMING/01",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "pockets": [
+          {
+            "key": "rooming:pretend/01/pocketing/01",
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "camera": {
+              "origin": [
+                6,
+                6,
+                -2
+              ],
+              "target": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ]
+            },
+            "finite_camera_hit": {
+              "signed": 0.3068897650374541,
+              "parameter": 4.741473498438889,
+              "inside": true,
+              "uv": [
+                0.4999999999999997,
+                0.5
+              ]
+            },
+            "camera_first_stock": null,
+            "seated_first_stock": {
+              "datum": "monitorPlane",
+              "eyeBetween": false,
+              "eyeSignedDepth": 2.0,
+              "geometricThrough": false,
+              "office": "Appointed obstruction",
+              "projectionBetween": false,
+              "projectionSignedDepth": 0.0,
+              "separatedOrigins": true,
+              "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+              "throughAvailable": false,
+              "verified": true
+            }
+          },
+          {
+            "key": "rooming:pretend/01/pocketing/02",
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "camera": {
+              "origin": [
+                6,
+                6,
+                -2
+              ],
+              "target": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "finite_camera_hit": {
+              "signed": -0.06036944134994933,
+              "parameter": 4.520919707878492,
+              "inside": true,
+              "uv": [
+                0.49999999999999856,
+                0.5000000000000133
+              ]
+            },
+            "camera_first_stock": null,
+            "seated_first_stock": {
+              "datum": "monitorPlane",
+              "eyeBetween": false,
+              "eyeSignedDepth": 2.0,
+              "geometricThrough": false,
+              "office": "Appointed obstruction",
+              "projectionBetween": false,
+              "projectionSignedDepth": 0.0,
+              "separatedOrigins": true,
+              "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+              "throughAvailable": false,
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "source": "ROOMING/02",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "pockets": [
+          {
+            "key": "rooming:pretend/01/pocketing/01",
+            "point": [
+              3.4743416490252566,
+              1.63,
+              -1.576975052924229
+            ],
+            "camera": {
+              "origin": [
+                6,
+                6,
+                -2
+              ],
+              "target": [
+                3.4743416490252566,
+                1.63,
+                -1.576975052924229
+              ]
+            },
+            "finite_camera_hit": {
+              "signed": 0.07845254518378067,
+              "parameter": 5.065056782672522,
+              "inside": true,
+              "uv": [
+                0.4999999999999992,
+                0.5
+              ]
+            },
+            "camera_first_stock": null,
+            "seated_first_stock": {
+              "datum": "monitorPlane",
+              "eyeBetween": false,
+              "eyeSignedDepth": 2.0,
+              "geometricThrough": false,
+              "office": "Appointed obstruction",
+              "projectionBetween": false,
+              "projectionSignedDepth": 0.0,
+              "separatedOrigins": true,
+              "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+              "throughAvailable": false,
+              "verified": true
+            }
+          },
+          {
+            "key": "rooming:pretend/01/pocketing/02",
+            "point": [
+              4.020794323559794,
+              1.63,
+              0.06238297067938037
+            ],
+            "camera": {
+              "origin": [
+                6,
+                6,
+                -2
+              ],
+              "target": [
+                4.020794323559794,
+                1.63,
+                0.06238297067938037
+              ]
+            },
+            "finite_camera_hit": {
+              "signed": -0.25482767133142464,
+              "parameter": 5.221836710143419,
+              "inside": true,
+              "uv": [
+                0.4999999999999986,
+                0.5
+              ]
+            },
+            "camera_first_stock": null,
+            "seated_first_stock": {
+              "datum": "monitorPlane",
+              "eyeBetween": true,
+              "eyeSignedDepth": 2.0,
+              "geometricThrough": false,
+              "office": "Appointed obstruction",
+              "projectionBetween": false,
+              "projectionSignedDepth": 0.0,
+              "separatedOrigins": true,
+              "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+              "throughAvailable": false,
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "source": "ROOMING/03",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "pockets": [
+          {
+            "key": "rooming:pretend/01/pocketing/01",
+            "point": [
+              2.2715356032320515,
+              1.63,
+              -1.6887640858176935
+            ],
+            "camera": {
+              "origin": [
+                6,
+                6,
+                -2
+              ],
+              "target": [
+                2.2715356032320515,
+                1.63,
+                -1.6887640858176935
+              ]
+            },
+            "finite_camera_hit": {
+              "signed": -0.3620420617727322,
+              "parameter": 5.752844040319803,
+              "inside": true,
+              "uv": [
+                0.4999999999999997,
+                0.5
+              ]
+            },
+            "camera_first_stock": null,
+            "seated_first_stock": {
+              "datum": "monitorPlane",
+              "eyeBetween": false,
+              "eyeSignedDepth": 2.0,
+              "geometricThrough": false,
+              "office": "Appointed obstruction",
+              "projectionBetween": false,
+              "projectionSignedDepth": 0.0,
+              "separatedOrigins": true,
+              "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+              "throughAvailable": false,
+              "verified": true
+            }
+          },
+          {
+            "key": "rooming:pretend/01/pocketing/02",
+            "point": [
+              1.4323275793635057,
+              1.63,
+              -0.17818964285431171
+            ],
+            "camera": {
+              "origin": [
+                6,
+                6,
+                -2
+              ],
+              "target": [
+                1.4323275793635057,
+                1.63,
+                -0.17818964285431171
+              ]
+            },
+            "finite_camera_hit": {
+              "signed": -0.5792628405052578,
+              "parameter": 6.578717528488857,
+              "inside": true,
+              "uv": [
+                0.4999999999999989,
+                0.5000000000000043
+              ]
+            },
+            "camera_first_stock": null,
+            "seated_first_stock": {
+              "datum": "monitorPlane",
+              "eyeBetween": true,
+              "eyeSignedDepth": 2.0,
+              "geometricThrough": false,
+              "office": "Appointed obstruction",
+              "projectionBetween": false,
+              "projectionSignedDepth": 0.0,
+              "separatedOrigins": true,
+              "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+              "throughAvailable": false,
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "source": "ROOMING/04",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "pockets": [
+          {
+            "key": "rooming:pretend/01/pocketing/01",
+            "point": [
+              1.5291289864636197,
+              1.63,
+              -2.705825797292724
+            ],
+            "camera": {
+              "origin": [
+                6,
+                6,
+                -2
+              ],
+              "target": [
+                1.5291289864636197,
+                1.63,
+                -2.705825797292724
+              ]
+            },
+            "finite_camera_hit": {
+              "signed": -0.6748124768421858,
+              "parameter": 6.2915640087186375,
+              "inside": true,
+              "uv": [
+                0.5000000000000001,
+                0.5000000000000001
+              ]
+            },
+            "camera_first_stock": null,
+            "seated_first_stock": {
+              "datum": "monitorPlane",
+              "eyeBetween": false,
+              "eyeSignedDepth": 2.0,
+              "geometricThrough": false,
+              "office": "Appointed obstruction",
+              "projectionBetween": false,
+              "projectionSignedDepth": 0.0,
+              "separatedOrigins": true,
+              "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+              "throughAvailable": false,
+              "verified": true
+            }
+          },
+          {
+            "key": "rooming:pretend/01/pocketing/02",
+            "point": [
+              -0.16534882482273883,
+              1.63,
+              -2.3669302350354524
+            ],
+            "camera": {
+              "origin": [
+                6,
+                6,
+                -2
+              ],
+              "target": [
+                -0.16534882482273883,
+                1.63,
+                -2.3669302350354524
+              ]
+            },
+            "finite_camera_hit": {
+              "signed": -0.7895490872708013,
+              "parameter": 7.565914612862499,
+              "inside": true,
+              "uv": [
+                0.4999999999999996,
+                0.49999999999999994
+              ]
+            },
+            "camera_first_stock": null,
+            "seated_first_stock": {
+              "datum": "monitorPlane",
+              "eyeBetween": false,
+              "eyeSignedDepth": 2.0,
+              "geometricThrough": false,
+              "office": "Appointed obstruction",
+              "projectionBetween": false,
+              "projectionSignedDepth": 0.0,
+              "separatedOrigins": true,
+              "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+              "throughAvailable": false,
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "source": "ROOMING/05",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "pockets": [
+          {
+            "key": "rooming:pretend/01/pocketing/01",
+            "point": [
+              2.128142709421355,
+              1.63,
+              -4.2206002068101025
+            ],
+            "camera": {
+              "origin": [
+                6,
+                6,
+                -2
+              ],
+              "target": [
+                2.128142709421355,
+                1.63,
+                -4.2206002068101025
+              ]
+            },
+            "finite_camera_hit": {
+              "signed": -0.6495514282453996,
+              "parameter": 6.246538574049796,
+              "inside": true,
+              "uv": [
+                0.5000000000000024,
+                0.5000000000000089
+              ]
+            },
+            "camera_first_stock": null,
+            "seated_first_stock": {
+              "datum": "monitorPlane",
+              "eyeBetween": false,
+              "eyeSignedDepth": 2.0,
+              "geometricThrough": false,
+              "office": "Appointed obstruction",
+              "projectionBetween": false,
+              "projectionSignedDepth": 0.0,
+              "separatedOrigins": true,
+              "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+              "throughAvailable": false,
+              "verified": true
+            }
+          },
+          {
+            "key": "rooming:pretend/01/pocketing/02",
+            "point": [
+              1.1237427179212052,
+              1.63,
+              -5.626760194910311
+            ],
+            "camera": {
+              "origin": [
+                6,
+                6,
+                -2
+              ],
+              "target": [
+                1.1237427179212052,
+                1.63,
+                -5.626760194910311
+              ]
+            },
+            "finite_camera_hit": {
+              "signed": -0.7729232929270874,
+              "parameter": 7.485197030968013,
+              "inside": true,
+              "uv": [
+                0.5000000000000001,
+                0.4999999999999956
+              ]
+            },
+            "camera_first_stock": null,
+            "seated_first_stock": {
+              "datum": "monitorPlane",
+              "eyeBetween": false,
+              "eyeSignedDepth": 2.0,
+              "geometricThrough": false,
+              "office": "Appointed obstruction",
+              "projectionBetween": false,
+              "projectionSignedDepth": 0.0,
+              "separatedOrigins": true,
+              "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+              "throughAvailable": false,
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "source": "ROOMING/06",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "pockets": [
+          {
+            "key": "rooming:pretend/01/pocketing/01",
+            "point": [
+              3.590878947868752,
+              1.63,
+              -4.3787175450270865
+            ],
+            "camera": {
+              "origin": [
+                6,
+                6,
+                -2
+              ],
+              "target": [
+                3.590878947868752,
+                1.63,
+                -4.3787175450270865
+              ]
+            },
+            "finite_camera_hit": {
+              "signed": -0.2238389142577763,
+              "parameter": 5.528025090648709,
+              "inside": true,
+              "uv": [
+                0.4999999999999992,
+                0.5
+              ]
+            },
+            "camera_first_stock": null,
+            "seated_first_stock": {
+              "datum": "monitorPlane",
+              "eyeBetween": false,
+              "eyeSignedDepth": 2.0,
+              "geometricThrough": false,
+              "office": "Appointed obstruction",
+              "projectionBetween": false,
+              "projectionSignedDepth": 0.0,
+              "separatedOrigins": true,
+              "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+              "throughAvailable": false,
+              "verified": true
+            }
+          },
+          {
+            "key": "rooming:pretend/01/pocketing/02",
+            "point": [
+              4.271585316479955,
+              1.63,
+              -5.967032405119893
+            ],
+            "camera": {
+              "origin": [
+                6,
+                6,
+                -2
+              ],
+              "target": [
+                4.271585316479955,
+                1.63,
+                -5.967032405119893
+              ]
+            },
+            "finite_camera_hit": {
+              "signed": -0.4821878073578954,
+              "parameter": 6.149931985109998,
+              "inside": true,
+              "uv": [
+                0.5000000000000059,
+                0.5000000000000089
+              ]
+            },
+            "camera_first_stock": null,
+            "seated_first_stock": {
+              "datum": "monitorPlane",
+              "eyeBetween": false,
+              "eyeSignedDepth": 2.0,
+              "geometricThrough": false,
+              "office": "Appointed obstruction",
+              "projectionBetween": false,
+              "projectionSignedDepth": 0.0,
+              "separatedOrigins": true,
+              "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+              "throughAvailable": false,
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "source": "ROOMING/07",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "pockets": [
+          {
+            "key": "rooming:pretend/01/pocketing/01",
+            "point": [
+              4.265492231598161,
+              1.63,
+              -3.805313238289739
+            ],
+            "camera": {
+              "origin": [
+                6,
+                6,
+                -2
+              ],
+              "target": [
+                4.265492231598161,
+                1.63,
+                -3.805313238289739
+              ]
+            },
+            "finite_camera_hit": {
+              "signed": 0.09810902515627268,
+              "parameter": 5.036325355553439,
+              "inside": true,
+              "uv": [
+                0.5000000000000026,
+                0.5000000000000178
+              ]
+            },
+            "camera_first_stock": null,
+            "seated_first_stock": {
+              "datum": "monitorPlane",
+              "eyeBetween": false,
+              "eyeSignedDepth": 2.0,
+              "geometricThrough": false,
+              "office": "Appointed obstruction",
+              "projectionBetween": false,
+              "projectionSignedDepth": 0.0,
+              "separatedOrigins": true,
+              "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+              "throughAvailable": false,
+              "verified": true
+            }
+          },
+          {
+            "key": "rooming:pretend/01/pocketing/02",
+            "point": [
+              5.723368882279267,
+              1.63,
+              -4.733052925086806
+            ],
+            "camera": {
+              "origin": [
+                6,
+                6,
+                -2
+              ],
+              "target": [
+                5.723368882279267,
+                1.63,
+                -4.733052925086806
+              ]
+            },
+            "finite_camera_hit": {
+              "signed": -0.23905485488925352,
+              "parameter": 5.161686068196805,
+              "inside": true,
+              "uv": [
+                0.499999999999996,
+                0.4999999999999912
+              ]
+            },
+            "camera_first_stock": null,
+            "seated_first_stock": {
+              "datum": "monitorPlane",
+              "eyeBetween": false,
+              "eyeSignedDepth": 2.0,
+              "geometricThrough": false,
+              "office": "Appointed obstruction",
+              "projectionBetween": false,
+              "projectionSignedDepth": 0.0,
+              "separatedOrigins": true,
+              "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+              "throughAvailable": false,
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "source": "ROOMING/08",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "pockets": [
+          {
+            "key": "rooming:pretend/01/pocketing/01",
+            "point": [
+              4.493839809701556,
+              1.63,
+              -2.864196380936222
+            ],
+            "camera": {
+              "origin": [
+                6,
+                6,
+                -2
+              ],
+              "target": [
+                4.493839809701556,
+                1.63,
+                -2.864196380936222
+              ]
+            },
+            "finite_camera_hit": {
+              "signed": 0.335621489973141,
+              "parameter": 4.702366840609428,
+              "inside": true,
+              "uv": [
+                0.5000000000000007,
+                0.5000000000000089
+              ]
+            },
+            "camera_first_stock": null,
+            "seated_first_stock": {
+              "datum": "monitorPlane",
+              "eyeBetween": false,
+              "eyeSignedDepth": 2.0,
+              "geometricThrough": false,
+              "office": "Appointed obstruction",
+              "projectionBetween": false,
+              "projectionSignedDepth": 0.0,
+              "separatedOrigins": true,
+              "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+              "throughAvailable": false,
+              "verified": true
+            }
+          },
+          {
+            "key": "rooming:pretend/01/pocketing/02",
+            "point": [
+              6.214778211410643,
+              1.63,
+              -2.707747435326305
+            ],
+            "camera": {
+              "origin": [
+                6,
+                6,
+                -2
+              ],
+              "target": [
+                6.214778211410643,
+                1.63,
+                -2.707747435326305
+              ]
+            },
+            "finite_camera_hit": {
+              "signed": -0.03380295936447504,
+              "parameter": 4.432148024638585,
+              "inside": true,
+              "uv": [
+                0.5000000000000007,
+                0.5000000000000044
+              ]
+            },
+            "camera_first_stock": null,
+            "seated_first_stock": {
+              "datum": "monitorPlane",
+              "eyeBetween": false,
+              "eyeSignedDepth": 2.0,
+              "geometricThrough": false,
+              "office": "Appointed obstruction",
+              "projectionBetween": false,
+              "projectionSignedDepth": 0.0,
+              "separatedOrigins": true,
+              "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+              "throughAvailable": false,
+              "verified": true
+            }
+          }
+        ]
+      }
+    ],
+    "route": [
+      "ROOMING/02",
+      "ROOMING/03",
+      "ROOMING/04",
+      "ROOMING/05",
+      "ROOMING/06",
+      "ROOMING/07",
+      "ROOMING/08",
+      "ROOMING/01",
+      "ROOMING/02"
+    ],
+    "valve": {
+      "path": {
+        "origin": [
+          3.18,
+          0.9199999999999999,
+          -3.02
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "toward": [
+          3.18,
+          1.47,
+          -3.02
+        ],
+        "addresses": [
+          "/route/ribbon/15",
+          "/route/ribbon/16",
+          "/route/ribbon/17"
+        ],
+        "closure_rail": [
+          [
+            3.18,
+            0.9199999999999999,
+            -3.02
+          ],
+          [
+            3.18,
+            1.19,
+            -3.02
+          ]
+        ]
+      },
+      "section": [
+        3.18,
+        1.04,
+        -3.02
+      ],
+      "flap": [
+        3.18,
+        1.19,
+        -3.02
+      ],
+      "stock_refusal": -0.1499999999999999,
+      "installed_actuation": null
+    },
+    "return_two": {
+      "A": {
+        "source": "ROOMING/02",
+        "angular_residual": 3.180554681463517E-15,
+        "beginning": [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+        ],
+        "ending": [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+        ],
+        "position_residual": 0.0
+      },
+      "B": {
+        "source": "ROOMING/02",
+        "angular_residual": 3.180554681463517E-15,
+        "beginning": [
+          6.4743416490252566,
+          3.4430249470757706,
+          -1.23
+        ],
+        "ending": [
+          6.4743416490252566,
+          3.4430249470757706,
+          -1.23
+        ],
+        "position_residual": 0.0
+      }
+    },
+    "cage_census": {
+      "addresses": 512,
+      "boundaryFaces": 384,
+      "bounds": [
+        [
+          0.5,
+          0,
+          -6.5
+        ],
+        [
+          8.5,
+          8,
+          1.5
+        ]
+      ],
+      "curvedInscriptionPositions": 25,
+      "geometrySource": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "interiorInterfaces": 1344,
+      "localFaces": 3072,
+      "missing": [
+        "signedFaceOfficeAssignment",
+        "interfaceSeamAndStitchRegistration"
+      ],
+      "officeAppointments": [
+        {
+          "office": "First Projectioning · FROM HERE",
+          "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+        },
+        {
+          "office": "Second Projectioning · THROUGH Regarding",
+          "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+        },
+        {
+          "office": "Third Projectioning · THROUGH Appointmenting TOWARD the LONGHOUSE Gallery Road",
+          "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+        },
+        {
+          "office": "HOLDING THE LINE",
+          "source": "twenty-sixth-seven-re-referencing.md#final-pre-issuance-appointmenting--at-rest-three-four-and-512-cages"
+        },
+        {
+          "office": "PURCHASING SURFACE · Reciprocal Bearing",
+          "source": "twenty-eighth-re-standing.md#six-cubical-offices"
+        },
+        {
+          "office": "RESONANCING THROUGH THE RETURN · STANDINGING LANDINGING",
+          "source": "twenty-eighth-re-standing.md#six-cubical-offices"
+        }
+      ],
+      "sourceDigest": "db6c62b86e1edc9701266157e04351c0c20f45aa4b7846a77a7b4496a99ec369"
+    },
+    "ring_regions": [
+      {
+        "source": "cb:EIGHT-region-6",
+        "office": "SIX",
+        "stations": [
+          20,
+          24
+        ]
+      },
+      {
+        "source": "cb:EIGHT-region-7",
+        "office": "SEVEN",
+        "stations": [
+          24,
+          28
+        ]
+      },
+      {
+        "source": "cb:EIGHT-region-8",
+        "office": "EIGHT",
+        "stations": [
+          28,
+          32
+        ]
+      }
+    ],
+    "cloth": {
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source": "/piece/fittings/sail/0/0–3",
+      "mounted_screen": null,
+      "purchases": [
+        [
+          2.52,
+          1.81,
+          -3.49
+        ],
+        [
+          3.48,
+          1.81,
+          -3.49
+        ],
+        [
+          3.48,
+          2.03,
+          -3.49
+        ],
+        [
+          2.52,
+          2.03,
+          -3.49
+        ]
+      ]
+    },
+    "emerging": {
+      "A": {
+        "u13": {
+          "id": "inscription-letter-13",
+          "native": [
+            3.0000000000000044,
+            -0.7500000000000006,
+            -4.5
+          ],
+          "interval": [
+            0.48,
+            0.52
+          ],
+          "point": [
+            3.0000000000000044,
+            -0.7500000000000006,
+            -4.5
+          ],
+          "purchase": 0.5,
+          "developed_address": 7.1070063099632526,
+          "mounted": null,
+          "native_return": [
+            3.0000000000000044,
+            -0.7500000000000006,
+            -4.5
+          ],
+          "dense_segment": [
+            72,
+            73
+          ],
+          "segment_parameter": 4.980750899278196E-14,
+          "centerline_residual": 4.9164205652118054E-15,
+          "historical_trial": {
+            "source": "inscription-resolution-v1",
+            "point": [
+              1.6,
+              0.2893567291376131,
+              2.517722298161674
+            ]
+          },
+          "letters_after": 12,
+          "letters_before": 12,
+          "original_civic": {
+            "source": "civic-registration.json#/registration/inscription/letters",
+            "point": [
+              1.6,
+              0.2893567291376131,
+              2.517722298161674
+            ]
+          },
+          "prepared_next": {
+            "index": 2,
+            "degrees": 90,
+            "point": [
+              2.9999999999999996,
+              -0.75,
+              -4.5
+            ],
+            "dense_sample": 72
+          }
+        },
+        "first_missing": "signed_material_to_coil_and_receiving_transform",
+        "four_i": {
+          "coplanar": false,
+          "departure": 0.8713408778475684,
+          "order": [
+            "inscription-letter-8",
+            "inscription-letter-11",
+            "inscription-letter-16",
+            "inscription-letter-23"
+          ],
+          "repeated_visit": null,
+          "tolerance": 1.0E-9
+        }
+      },
+      "B": {
+        "u13": {
+          "id": "inscription-letter-13",
+          "native": [
+            3.0000000000000044,
+            -0.7500000000000006,
+            -4.5
+          ],
+          "interval": [
+            0.48,
+            0.52
+          ],
+          "point": [
+            6.000000000000004,
+            0.5199999999999996,
+            1.1500000000000004
+          ],
+          "purchase": 0.5,
+          "developed_address": 7.1070063099632526,
+          "mounted": null,
+          "native_return": [
+            3.0000000000000044,
+            -0.7500000000000004,
+            -4.5
+          ],
+          "dense_segment": [
+            72,
+            73
+          ],
+          "segment_parameter": 4.980750899278196E-14,
+          "centerline_residual": 4.463041323674983E-15,
+          "historical_trial": {
+            "source": "inscription-resolution-v1",
+            "point": [
+              4.6,
+              7.537722298161674,
+              0.11064327086238679
+            ]
+          },
+          "letters_after": 12,
+          "letters_before": 12,
+          "original_civic": {
+            "source": "civic-registration.json#/registration/inscription/letters",
+            "point": [
+              4.6,
+              7.537722298161674,
+              0.11064327086238679
+            ]
+          },
+          "prepared_next": {
+            "index": 2,
+            "degrees": 90,
+            "point": [
+              6.0,
+              0.5199999999999996,
+              1.15
+            ],
+            "dense_sample": 72
+          }
+        },
+        "first_missing": "signed_material_to_coil_and_receiving_transform",
+        "four_i": {
+          "coplanar": false,
+          "departure": 0.8713408778475685,
+          "order": [
+            "inscription-letter-8",
+            "inscription-letter-11",
+            "inscription-letter-16",
+            "inscription-letter-23"
+          ],
+          "repeated_visit": null,
+          "tolerance": 1.0E-9
+        }
+      }
+    }
+  },
+  "native_focused_tests": {
+    "failed": 0,
+    "passed": 18
+  },
+  "native_maximum_pocket_coordinate_difference": 1.2560739669470201E-15,
+  "route": "/machine/at-rest",
+  "scope": "Isolated ordinary loopback course and separate native source reads; no hosted witness.",
+  "seal": "c730cc7d51b34e32c637abeb2fab35001adc82e3",
+  "successor": {
+    "build": "0f060a2fe4777e528f7a036c986ec5180991afe2",
+    "seal": "1a5fa45cc615029a5013615e4c091954829fb37b",
+    "immediate_backout": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+    "route": "/machine/at-rest",
+    "browser_harness": "test/browser/cr293_roundabout_gallery.mjs",
+    "browser": [
+      {
+        "build": "0f060a2fe4777e528f7a036c986ec5180991afe2",
+        "input": "pointer",
+        "chart": "A",
+        "rooms": 8,
+        "pretendRestored": true,
+        "fold": true,
+        "station": true,
+        "detentHeld": true,
+        "holdingRetained": true,
+        "cameraReturned": true,
+        "turn": 0
+      },
+      {
+        "build": "0f060a2fe4777e528f7a036c986ec5180991afe2",
+        "input": "touch",
+        "chart": "B",
+        "rooms": 8,
+        "pretendRestored": true,
+        "fold": true,
+        "station": true,
+        "detentHeld": true,
+        "holdingRetained": true,
+        "cameraReturned": true,
+        "turn": 0
+      },
+      {
+        "build": "0f060a2fe4777e528f7a036c986ec5180991afe2",
+        "input": "keyboard",
+        "chart": "B",
+        "rooms": 8,
+        "pretendRestored": true,
+        "fold": true,
+        "station": true,
+        "detentHeld": true,
+        "holdingRetained": true,
+        "cameraReturned": true,
+        "turn": 0
+      }
+    ],
+    "native_signed_read": {
+      "A": {
+        "fold": {
+          "width": 2.399999999999999,
+          "lower": 1.17,
+          "original": [
+            [
+              1.5,
+              1.63,
+              -2.7
+            ],
+            [
+              1.5,
+              1.63,
+              -5.1
+            ],
+            [
+              4.071428571428571,
+              1.63,
+              -5.5
+            ]
+          ],
+          "interval": 0.15000000000000013,
+          "returned": [
+            [
+              1.5,
+              1.63,
+              -2.6999999999999993
+            ],
+            [
+              1.5,
+              1.63,
+              -5.099999999999998
+            ],
+            [
+              4.071428571428569,
+              1.63,
+              -5.5
+            ]
+          ],
+          "adverse_depth": -0.13257450735341217,
+          "seventh": 1.32,
+          "centered_split": 1.1999999999999995,
+          "division": [
+            1.1700000000000004,
+            1.2299999999999986
+          ],
+          "eight_course_depths": [
+            0.15662684065355698,
+            0.0,
+            -0.06065894984848741
+          ],
+          "eight_division": [
+            1.729999999999999,
+            0.6699999999999999
+          ],
+          "eight_pockets_x": 1.7209384017090867,
+          "eight_transverse": [
+            3.13,
+            0,
+            -4.429999999999999
+          ],
+          "eight_transverse_depth": -1.4358969322343427,
+          "folded": [
+            [
+              3.13,
+              9.980871413050927E-17,
+              -2.6999999999999997
+            ],
+            [
+              3.13,
+              9.980871413050927E-17,
+              -5.099999999999999
+            ],
+            [
+              4.07142857142857,
+              9.980871413050927E-17,
+              -3.87
+            ]
+          ],
+          "hinges": [
+            [
+              [
+                1.5,
+                0,
+                0
+              ],
+              [
+                1.5,
+                0,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                -5.5
+              ],
+              [
+                1,
+                0,
+                -5.5
+              ]
+            ]
+          ],
+          "joined_wall": null,
+          "rise_trial": 0.1299999999999999,
+          "six_transverse": [
+            3.13,
+            0,
+            -3.87
+          ],
+          "sixth": 1.23,
+          "two_depth": 0.41109609582188894,
+          "two_extended": [
+            3.13,
+            0,
+            -2.6100000000000003
+          ],
+          "two_gap": 0.08999999999999941
+        },
+        "letters": [
+          "inscription-letter-1",
+          "inscription-letter-2",
+          "inscription-letter-3",
+          "inscription-letter-4",
+          "inscription-letter-5",
+          "inscription-letter-6",
+          "inscription-letter-7",
+          "inscription-letter-8",
+          "inscription-letter-9",
+          "inscription-letter-10",
+          "inscription-letter-11",
+          "inscription-letter-12",
+          "inscription-letter-13",
+          "inscription-letter-14",
+          "inscription-letter-15",
+          "inscription-letter-16",
+          "inscription-letter-17",
+          "inscription-letter-18",
+          "inscription-letter-19",
+          "inscription-letter-20",
+          "inscription-letter-21",
+          "inscription-letter-22",
+          "inscription-letter-23",
+          "inscription-letter-24",
+          "inscription-letter-25"
+        ],
+        "collar": {
+          "source": {
+            "source": "rooming:pretend/01/pocketing/01",
+            "sourceAddress": [
+              0,
+              0
+            ],
+            "sourceTurn": 0
+          },
+          "length_shortfall": 1.1525520860334149,
+          "exit_rise": 0.1499999999999999,
+          "arithmetic_midpoint": 1.275,
+          "midpoint_residual": 0.0,
+          "inverse_residual": 0.0,
+          "station_24_pan_margin": -0.1499999999999999
+        },
+        "stations": [
+          {
+            "letter": "C9",
+            "bearing": 0,
+            "sample": 48,
+            "detent": null,
+            "station": 24,
+            "helical_up": 0
+          },
+          {
+            "letter": "I8",
+            "bearing": 11.25,
+            "sample": 45,
+            "detent": null,
+            "station": 25,
+            "helical_up": 0.03125
+          },
+          {
+            "letter": "I8",
+            "bearing": 22.5,
+            "sample": 42,
+            "detent": null,
+            "station": 26,
+            "helical_up": 0.0625
+          },
+          {
+            "letter": "L7",
+            "bearing": 33.75,
+            "sample": 39,
+            "detent": null,
+            "station": 27,
+            "helical_up": 0.09375
+          },
+          {
+            "letter": "L7",
+            "bearing": 45,
+            "sample": 36,
+            "detent": null,
+            "station": 28,
+            "helical_up": 0.125
+          }
+        ],
+        "visible_counts": {
+          "ROOMING/01": [
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "ROOMING/02": [
+            [
+              5,
+              5
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "ROOMING/03": [
+            [
+              5,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "ROOMING/04": [
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "ROOMING/05": [
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "ROOMING/06": [
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "ROOMING/07": [
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "ROOMING/08": [
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        "eight_seated_cloth_depths": [
+          0.17745006224333648,
+          -0.06246966476933778,
+          -0.6043261048338112,
+          -0.7077760881221776,
+          -0.16963233269107036,
+          -0.16963233269107036,
+          -0.7077760881221776
+        ],
+        "absent_material_detent": true,
+        "returned_two": {
+          "source": "ROOMING/02",
+          "angular_residual": 3.180554681463517E-15,
+          "beginning": [
+            3.4743416490252566,
+            1.63,
+            -1.576975052924229
+          ],
+          "ending": [
+            3.4743416490252566,
+            1.63,
+            -1.576975052924229
+          ],
+          "position_residual": 0.0
+        }
+      },
+      "B": {
+        "fold": {
+          "width": 2.399999999999999,
+          "lower": 1.17,
+          "original": [
+            [
+              4.5,
+              2.3199999999999994,
+              -1.23
+            ],
+            [
+              4.5,
+              -0.08000000000000007,
+              -1.23
+            ],
+            [
+              7.071428571428571,
+              -0.4800000000000004,
+              -1.23
+            ]
+          ],
+          "interval": 0.15000000000000013,
+          "returned": [
+            [
+              4.5,
+              2.3200000000000003,
+              -1.23
+            ],
+            [
+              4.5,
+              -0.0799999999999983,
+              -1.23
+            ],
+            [
+              7.071428571428569,
+              -0.4800000000000004,
+              -1.23
+            ]
+          ],
+          "adverse_depth": -0.13257450735341217,
+          "seventh": 1.32,
+          "centered_split": 1.1999999999999995,
+          "division": [
+            1.1700000000000004,
+            1.2299999999999986
+          ],
+          "eight_course_depths": [
+            0.15662684065355698,
+            0.0,
+            -0.06065894984848741
+          ],
+          "eight_division": [
+            1.729999999999999,
+            0.6699999999999999
+          ],
+          "eight_pockets_x": 1.7209384017090867,
+          "eight_transverse": [
+            6.13,
+            0.5900000000000007,
+            0.3999999999999999
+          ],
+          "eight_transverse_depth": -1.4358969322343427,
+          "folded": [
+            [
+              6.13,
+              2.32,
+              0.3999999999999999
+            ],
+            [
+              6.13,
+              -0.07999999999999918,
+              0.3999999999999999
+            ],
+            [
+              7.07142857142857,
+              1.1499999999999995,
+              0.3999999999999999
+            ]
+          ],
+          "hinges": [
+            [
+              [
+                4.5,
+                5.02,
+                0.3999999999999999
+              ],
+              [
+                4.5,
+                6.02,
+                0.3999999999999999
+              ]
+            ],
+            [
+              [
+                3.0,
+                -0.4800000000000004,
+                0.3999999999999999
+              ],
+              [
+                4.0,
+                -0.4800000000000004,
+                0.3999999999999999
+              ]
+            ]
+          ],
+          "joined_wall": null,
+          "rise_trial": 0.1299999999999999,
+          "six_transverse": [
+            6.13,
+            1.1499999999999995,
+            0.3999999999999999
+          ],
+          "sixth": 1.23,
+          "two_depth": 0.41109609582188894,
+          "two_extended": [
+            6.13,
+            2.4099999999999993,
+            0.3999999999999999
+          ],
+          "two_gap": 0.08999999999999941
+        },
+        "letters": [
+          "inscription-letter-1",
+          "inscription-letter-2",
+          "inscription-letter-3",
+          "inscription-letter-4",
+          "inscription-letter-5",
+          "inscription-letter-6",
+          "inscription-letter-7",
+          "inscription-letter-8",
+          "inscription-letter-9",
+          "inscription-letter-10",
+          "inscription-letter-11",
+          "inscription-letter-12",
+          "inscription-letter-13",
+          "inscription-letter-14",
+          "inscription-letter-15",
+          "inscription-letter-16",
+          "inscription-letter-17",
+          "inscription-letter-18",
+          "inscription-letter-19",
+          "inscription-letter-20",
+          "inscription-letter-21",
+          "inscription-letter-22",
+          "inscription-letter-23",
+          "inscription-letter-24",
+          "inscription-letter-25"
+        ],
+        "collar": {
+          "source": {
+            "source": "rooming:pretend/01/pocketing/01",
+            "sourceAddress": [
+              0,
+              0
+            ],
+            "sourceTurn": 0
+          },
+          "length_shortfall": 1.1525520860334149,
+          "exit_rise": 0.1499999999999999,
+          "arithmetic_midpoint": 1.275,
+          "midpoint_residual": 0.0,
+          "inverse_residual": 0.0,
+          "station_24_pan_margin": -0.1499999999999999
+        },
+        "stations": [
+          {
+            "letter": "C9",
+            "bearing": 0,
+            "sample": 48,
+            "detent": null,
+            "station": 24,
+            "helical_up": 0
+          },
+          {
+            "letter": "I8",
+            "bearing": 11.25,
+            "sample": 45,
+            "detent": null,
+            "station": 25,
+            "helical_up": 0.03125
+          },
+          {
+            "letter": "I8",
+            "bearing": 22.5,
+            "sample": 42,
+            "detent": null,
+            "station": 26,
+            "helical_up": 0.0625
+          },
+          {
+            "letter": "L7",
+            "bearing": 33.75,
+            "sample": 39,
+            "detent": null,
+            "station": 27,
+            "helical_up": 0.09375
+          },
+          {
+            "letter": "L7",
+            "bearing": 45,
+            "sample": 36,
+            "detent": null,
+            "station": 28,
+            "helical_up": 0.125
+          }
+        ],
+        "visible_counts": {
+          "ROOMING/01": [
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "ROOMING/02": [
+            [
+              5,
+              5
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "ROOMING/03": [
+            [
+              5,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "ROOMING/04": [
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "ROOMING/05": [
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "ROOMING/06": [
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "ROOMING/07": [
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "ROOMING/08": [
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        "eight_seated_cloth_depths": [
+          0.17745006224333604,
+          -0.06246966476933778,
+          -0.6043261048338111,
+          -0.7077760881221781,
+          -0.1696323326910708,
+          -0.1696323326910708,
+          -0.7077760881221781
+        ],
+        "absent_material_detent": true,
+        "returned_two": {
+          "source": "ROOMING/02",
+          "angular_residual": 3.180554681463517E-15,
+          "beginning": [
+            6.4743416490252566,
+            3.4430249470757706,
+            -1.23
+          ],
+          "ending": [
+            6.4743416490252566,
+            3.4430249470757706,
+            -1.23
+          ],
+          "position_residual": 0.0
+        }
+      }
+    }
+  }
+}

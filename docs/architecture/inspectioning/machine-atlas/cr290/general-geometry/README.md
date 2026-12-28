@@ -68,3 +68,7 @@ On detached exact `87f1b64ca8c815d47a05ee96cc87a687d4852159` with the repository
 ### CR-293 · Inaugural Holding and FIRST TOUCH
 
 [Signed Human section, Glass and pixel limits, ONE UP OVER and diagonal bearings](cr293-inaugural-holding.md) · [Exact numerical ledger](cr293-inaugural-holding.json) · [Ordinary FIRST TOUCH replay](cr293-inaugural-holding-ordinary.json). The native Seat-back distance gives .75 from the front edge. One captured seated occurrence retains both prepared HALFs. The same-owner Regarding Bar at authored I and actual succeeding Purchase remain held.
+
+### CR-293 · ROUNDABOUT Gallery, Valve–Collar and Detents
+
+[Signed Camera courses, Wall folds, finite Cloth and Detent register](cr293-roundabout-detents.md) · [Signed operands and inverses](cr293-roundabout-detents.json) · [Ordinary replay](cr293-roundabout-detents-ordinary.json). The surveyed course returns to exact /02. Fold comparisons recover 1.17/1.23 at SIX and 1.73/.67 at EIGHT. The finite Valve–Collar receive and the material Station-to-ROOMING join remain open.

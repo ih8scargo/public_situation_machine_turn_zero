@@ -1817,4 +1817,4 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 
 ### CR-293 ROUNDABOUT Gallery, Valve–Collar and Detents · Bill Green XXVI · Station 25
 
-[Receiving](bill-xxii-janusite-atlas/cr293-roundabout-detents-receiving-xxvi.md).
+[Receiving](bill-xxii-janusite-atlas/cr293-roundabout-detents-receiving-xxvi.md) · [Signed Return](bill-xxii-janusite-atlas/cr293-roundabout-detents-return-xxvi.md) · [Camera, Valve–Collar and Detent register](../../architecture/inspectioning/machine-atlas/cr290/general-geometry/cr293-roundabout-detents.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr293-roundabout-detents/return.json). The exact Gallery returns at TURN ZERO. The finite Valve–Collar receive, Wall hinge and owner-local Detent joins remain open.
