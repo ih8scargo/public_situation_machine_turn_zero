@@ -1,0 +1,3 @@
+# Bill Green XXV · 31 TOWARD 28 and 32 · December 28, 2026 Pacific
+
+[Received CR-293 Closure TOWARD HERE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4bb4f152784c76fd4ccb8e325202173f1b1895e1/docs/correspondencing/cr293-closeout-xxv-to-cr294-2026-12-28.md). ZEROETH turns BACK from the succeeding framing through both returns at /01. Compare f8f98c559404683a9b16f92224eba146066e17d5 under 23c92e7cd19117e67e6777f26dcbe4c368c10e82 with [the witnessed backout](cr293-xxv-firstfile-return.md) 011661e9953c9809b88e5d212f0d09acb69ac87d under e6771022926eb9aa5a7b293c0bb275485bef99b7. Independent addendum only. Richard closed CR-293. Preserve the appointed CR-294 opening, Gobbs sole integration and TURN ZERO.
