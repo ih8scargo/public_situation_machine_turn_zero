@@ -58,4 +58,70 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestYtPinningTest do
 
     assert AtRestYtPinning.bellows(18, "A") == nil
   end
+
+  alias PublicSituationMachineTurnZero.Architecture.{AtRestHeadTrial, AtRestGalleryNav}
+
+  test "signed HEAD retains independent origins, rearward UP, inverse and finite controls" do
+    for chart <- ~w(A B) do
+      h = AtRestHeadTrial.read(chart)
+      assert is_nil(h.registration)
+
+      for {signed, a} <- [
+            {h.head, [3, 1.75, -3.12]},
+            {h.eye, [3, 1.63, -3]},
+            {h.archived, [3, 1.6, -3.045]},
+            {Enum.zip_with(h.head, h.back, &+/2), [3, 1.63, -3]}
+          ] do
+        Enum.zip(CardRelationings.native_point(signed, chart), a)
+        |> Enum.each(fn {x, y} -> assert_in_delta x, y, 1.0e-9 end)
+      end
+
+      for {r, y, angle} <- Enum.zip([h.rays, [1.63, 1.75], [21.1532, 17.1218]]) do
+        assert r.up.status == "backward"
+        assert r.up.t == -y
+        assert r.down.t == y
+        assert r.parallel.status == "parallel"
+        assert r.projection.point != r.down.point
+
+        assert_in_delta List.last(CardRelationings.native_point(r.down.point, chart)),
+                        -1.37,
+                        1.0e-9
+
+        assert r.glass.first < r.glass.last and r.glass.last < r.monitor.first
+        assert_in_delta r.center_elevation, angle, 0.0001
+      end
+    end
+
+    assert AtRestHeadTrial.ground([3, 1, 0], [0, -1, 1], "A").status == "outside HERE"
+  end
+
+  test "both knees distinguish Pan contact, HERE, body interception and outside" do
+    h = AtRestHeadTrial.read("A")
+    [_, below, low, mid, high, above, _] = h.samples
+    assert_in_delta h.width, 0.126846458, 1.0e-9
+
+    for i <- 0..1 do
+      assert Enum.at(below.knees, i).stock["cb:seat"]
+      pan = Enum.at(low.knees, i).stock["cb:seat"]
+      assert_in_delta pan.first, pan.last, 1.0e-9
+      k = Enum.at(mid.knees, i)
+      assert k.stock == %{}
+      assert_in_delta k.here.t, 0.061013636, 1.0e-9
+      assert_in_delta k.here.t + k.here.back, 1, 1.0e-9
+      assert_in_delta hd(k.body).t, 0.923196935, 2.0e-9
+      assert_in_delta Enum.at(high.knees, i).here.t, 0, 1.0e-9
+      refute Enum.at(above.knees, i).here
+    end
+  end
+
+  test "visits preserve repeated vertices without assigning authored marks" do
+    for chart <- ~w(A B) do
+      path = [[3, 1, -3], [3, 1, -3.5], [3, 1, -3]]
+      road = AtRestGalleryNav.road_visits(path, chart, "control")
+      assert Enum.map(Enum.reverse(road.visits), & &1.visit) == [3, 2, 1]
+      assert hd(road.visits).point == List.last(road.visits).point
+      assert Enum.all?(road.visits, &(&1.inverse_error < 1.0e-9))
+      assert is_nil(road.positions)
+    end
+  end
 end

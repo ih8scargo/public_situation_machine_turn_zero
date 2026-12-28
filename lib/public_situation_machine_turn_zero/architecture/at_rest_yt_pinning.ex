@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestYtPinning do
   @moduledoc "Signed address and fixed-point comparisons for ordinary U13 Netting."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestHeadTrial,
     AtRestRoundaboutGallery,
     CardRelationings,
     CardThreshold,
@@ -68,6 +69,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestYtPinning do
       {:ok,
        %{
          ledger: ledger(),
+         head_trial: AtRestHeadTrial.read(frame.chart),
          netting: netting,
          window: window,
          u13: signed_u13,

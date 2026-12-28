@@ -40,6 +40,7 @@ export function ytPinning({tag, button, select, labeled, point}) {
   frame.append(ring, displaced)
   const preview = button("Preview Netting", () => previewAt())
   const hold = button("Withhold Netting", () => {
+    resetSection()
     address.value = "1.260"
     windowPick.value = "0"
     approach.value = "here"
@@ -76,13 +77,107 @@ export function ytPinning({tag, button, select, labeled, point}) {
     reference = "originating reference"
     renderMeasure()
   })
+  const section = tag("details")
+  section.dataset.head45 = ""
+  const title = tag("summary", "ZEROETH HEAD 45° · Bar and both knees")
+  const sample = select(["Origin", ".550", "Pan contact", ".650", "HERE boundary", ".750", "1.300"].map((s,i)=>[String(i),s]))
+  sample.value = "3"
+  const ray = select([["0","Seated EYE"],["1","PRETEND HEAD"]])
+  const regard = select([["up","UP behind"],["down","DOWN forward"],["parallel","Horizontal"],["projection","Separate vertical projection"]])
+  regard.setAttribute("aria-label", "Regard")
+  ray.setAttribute("aria-label", "Ray origin")
+  sample.setAttribute("aria-label", "Bar distance")
+  const opaque = tag("input")
+  opaque.type = "checkbox"
+  const purchase = tag("p")
+  const sight = tag("p")
+  const wedge = tag("p")
+  const bearings = tag("p")
+  const scope = select([["near","Bar and knees"],["six","SIX · full Rail and Table"]])
+  const rail = tag("input")
+  Object.assign(rail,{type:"range",min:"0",step:"1",value:"0"})
+  rail.setAttribute("aria-label","Rail visit")
+  rail.oninput = () => drawSection()
+  const sweep = tag("p")
+  const plate = tag("canvas")
+  plate.width = 900
+  plate.height = 490
+  plate.style.width = "100%"
+  plate.setAttribute("aria-label","Native A plan and elevation of the Bar, both knees, HEAD, inclined HERE and Monitor")
+  const resetSection = () => {
+    sample.value = "3"
+    ray.value = "0"
+    regard.value = "up"
+    opaque.checked = false
+    rail.value = "0"
+    scope.value = "near"
+    drawSection()
+  }
+  section.append(title,purchase,labeled("Ray origin",ray),labeled("Regard",regard),sight,
+    labeled("Bar distance",sample),labeled("Treat HERE as opaque",opaque),labeled("Plate extent",scope),labeled("Rail visit",rail),plate,sweep,wedge,bearings,
+    button("Withhold HEAD trial",resetSection),button("BACK to receiving Square",()=>{
+      resetSection()
+      section.open = false
+      title.focus()
+    }))
+  for (const input of [sample,ray,regard,opaque,scope]) input.onchange = drawSection
+
+  function drawSection() {
+    const h = result?.head_trial
+    if (!h || !current) return
+    section.hidden = false
+    const r = h.rays[Number(ray.value)]
+    const g = r[regard.value]
+    const s = h.samples[Number(sample.value)]
+    const f = n => n.toFixed(9)
+    const corners = current.native_receiver.map(point).join(" → ")
+    purchase.textContent = `FIRST ${current.occasion} · ${h.chart} receiving FOUR ${corners}. ONE ${point(current.first.center)} · Purchasing FIVE and flat authored I registration NIL. EYE ${point(h.eye)} → PRETEND HEAD ${point(h.head)} · BACK vector ${point(h.back)}. Archived HEAD ${point(h.archived)}. 1.600 + .150 = 1.750 · local rise and rear depth each ${h.rise.toFixed(3)}. The archived .045 depth is separate.`
+    sight.textContent = `${r.id} Ground · ${g.status} ${g.point ? "t " + f(g.t) + " at " + point(g.point) : "· no intercept"}. UP requires a bend or separate projection. To Monitor front center ${r.center_elevation.toFixed(5)}°. Toward fixed Bar target ${r.elevation.toFixed(5)}° · Glass ${point(r.glass.point)} → ${point(r.glass.exit)} · Monitor ${point(r.monitor.point)}. No mounted HEAD receipt.`
+    const lines = s.knees.map(k=>{
+      const hits = [...Object.entries(k.stock).map(([name,b])=>({name,t:b.first})),...k.body]
+      if (opaque.checked && k.here) hits.push({name:"HERE",t:k.here.t})
+      hits.sort((a,b)=>a.t-b.t)
+      const first = hits[0]
+      const cross = k.here ? `${point(k.here.point)} at ${f(k.here.t)} · inverse ${f(k.here.back)}` : "MISS"
+      return `${k.id} ${point(k.point)} · HERE ${cross}. Stock ${Object.keys(k.stock).join(", ") || "clear"}. First contact ${first?.name ?? "none"} · visible ${(100*(first?.t ?? 1)).toFixed(3)}% by length. Body ${k.body.map(b=>b.name+" "+f(b.t)).join(", ") || "clear"}.`
+    })
+    wedge.textContent = `Bar ${f(s.distance)} at ${point(s.bar)} · open interval ${h.limits.map(f).join(" … ")} · width ${f(h.width)} · short of .130 by ${f(.13-h.width)}. ${lines.join(" ")}`
+    bearings.textContent = "From Bar · " + Object.entries(s.bearings).map(([k,v])=>k+" "+point(v)).join(" · ") + ". Cup, independent arm registration, ear-to-Sailcloth and loaded passage NIL."
+    rail.max = String(h.rail.length-1)
+    const visit = h.rail[Number(rail.value)]
+    sweep.textContent = `Signed Rail ${Number(rail.value)+1}/${h.rail.length} · ${point(visit.point)} · distance ${f(visit.distance)}. Square Axle opposite corners ${h.axle.map(point).join(" → ")}. FOUR and ONE remain fixed during this comparison. COB-to-Doll physical joint, Handle and visual Detent NIL.`
+    drawPlate(plate,h,s.distance,Number(ray.value),regard.value,scope.value==="six",visit.native)
+  }
+
+  const road = tag("details")
+  const roadTitle = tag("summary","Road · Unscrolling and RE-Rolling")
+  const roadRead = tag("p")
+  roadRead.setAttribute("role","status")
+  let visit = -1
+  let roadKey
+  function traverse(step) {
+    const marks = current?.file?.marks
+    const path = marks?.road?.visits
+    const saved = measures.get(key)
+    if (!path || !saved || saved.chart !== current.chart) {
+      visit = -1
+      roadRead.textContent = "Withheld · recover the authorized ordered File, proposed Road and appointed measure in the original chart. Road–Gauge MISS. Mark positions NIL."
+      return
+    }
+    visit = Math.min(path.length-1,Math.max(-1,visit+step))
+    const v = path[visit]
+    roadRead.textContent = (v ? `Visit ${v.visit}/${path.length} · ${point(v.point)} · inverse residual ${v.inverse_error.toExponential(3)}` : "BACK at ONE") +
+      ` · FIRST ${current.occasion} · TURN ${current.nav.material_turn} · TERM ${marks.term} · ${saved.amount} ${saved.units} at ${point(saved.pointer)}. Proposed path only. Mark positions, fitted YT Axle and debit NIL.`
+  }
+  road.append(roadTitle,button("Unscroll one visit",()=>traverse(1)),button("RE-Roll one visit",()=>traverse(-1)),
+    button("BACK to original ONE",()=>{visit=-1;traverse(0)}),roadRead)
   host.append(summary,
     labeled("Groundward address", address), labeled("Netting approach", approach), preview, hold, back,
     status, ledger, direction, geometry, mark,
     labeled("Bellows window for held point", windowPick), labeled("Show .045 Monitor-plane trial", trial),
     frame, reading,
     tag("p", "How far away is this Line FROM HERE FOR you?"),
-    labeled("Measure origin", originPick), labeled("Appointed measure", measure), labeled("Measure unit", unit), retain, reReference, returnMeasure, answer)
+    labeled("Measure origin", originPick), labeled("Appointed measure", measure), labeled("Measure unit", unit), retain, reReference, returnMeasure, answer, section, road)
 
   let current
   let commands
@@ -129,6 +224,7 @@ export function ytPinning({tag, button, select, labeled, point}) {
 
   function render() {
     if (!result) return
+    drawSection()
     const l = result.ledger
     const p = result.netting
     const w = result.window
@@ -146,11 +242,12 @@ export function ytPinning({tag, button, select, labeled, point}) {
     if (!trial.checked) displaced.style.display = "none"
     reading.textContent = `${w.angle}° · held point ${point(w.held.point)} · ${describe(w.held)} · margin ${margin(w.held.margin)} · left/right/lower/upper ${point(w.held.edges)}. ` +
       (trial.checked ? `.045 Monitor-plane trial ${describe(w.lowered)} · margin ${margin(w.lowered.margin)}. ` : "") +
-      `Native Glass NEAR/REAR ${w.native_depths.map(d => `t ${margin(d.parameter)} ${d.finite ? "inside segment" : "beyond segment"}`).join(" / ")}. Current Regard disk, physical rim calibration, silhouette and fold passage NIL in this comparison.`
+      `Native Glass NEAR/REAR ${w.native_depths.map(d => `t ${margin(d.parameter)} ${d.finite ? "inside segment" : "beyond segment"}`).join(" / ")}. Trial .010 rim margin ${margin(w.lowered.margin - .010)}. Current Regard disk, physical rim calibration, silhouette and fold passage NIL in this comparison.`
     renderMeasure()
   }
 
   function renderMeasure() {
+    traverse(0)
     const saved = measures.get(key)
     answer.textContent = saved
       ? `${saved.amount} ${saved.units} · ${reference} · source ${saved.originName === "table" ? "TABLE" : "Seat"} ${saved.chart} ${point(saved.origin)} · bearing ${saved.bearing}° · retained ONE pointer ${point(saved.pointer)}.`
@@ -179,7 +276,72 @@ export function ytPinning({tag, button, select, labeled, point}) {
         if (reopen) queueMicrotask(() => { if (!result && host.open) previewAt() })
       }
       current = packet
+      const nextRoad = JSON.stringify([key,packet.chart,packet.file?.marks?.binding])
+      if (nextRoad !== roadKey) {
+        visit = -1
+        roadKey = nextRoad
+        traverse(0)
+      }
+      section.hidden = !packet.yt && !result
+      drawSection()
       commands = request
     }
   }
+}
+
+// Both views use equal World scales and the same native operands.
+function drawPlate(canvas,h,d,origin,mode,wide,visit) {
+  const c = canvas.getContext("2d")
+  const p = h.section
+  const bar = [3,1.63,-3+d]
+  c.fillStyle = "#112434"
+  c.fillRect(0,0,900,490)
+  c.font = "19px sans-serif"
+  for (const plan of [true,false]) {
+    const left = plan ? 0 : 450
+    const xy = ([x,y,z])=>wide
+      ? [left+25+((plan ? x : z)-(plan ? h.six[0][0] : h.six[0][2]))*64,438-((plan ? z : y)-(plan ? h.six[0][2] : h.six[0][1]))*64]
+      : [left+225+(plan ? x-3 : z+2.3)*132,438-(plan ? z+3.8 : y)*132]
+    function line(points,color,width=3) {
+      c.strokeStyle=color
+      c.lineWidth=width
+      c.beginPath()
+      points.forEach((q,i)=>i ? c.lineTo(...xy(q)) : c.moveTo(...xy(q)))
+      c.stroke()
+    }
+    c.save()
+    c.beginPath()
+    c.rect(left+6,42,438,435)
+    c.clip()
+    for (const k of Object.keys(h.stock)) {
+      const [a,b] = h.stock[k].map(xy)
+      c.strokeStyle = "#92acbe"
+      c.lineWidth = 2
+      c.strokeRect(...a,b[0]-a[0],b[1]-a[1])
+    }
+    line(h.rail.map(v=>v.native),"#a798ff",2)
+    c.fillStyle="#a798ff"
+    c.beginPath()
+    c.arc(...xy(visit),6,0,Math.PI*2)
+    c.fill()
+    line([...h.square,h.square[0]],"#4a9aab",2)
+    line([p.Lknee,bar,p.Rknee],"#ffbd5b",4)
+    line([p.Leye,p.Reye],"#fff",5)
+    line([p.eye,p.trial],"#f68eb8",5)
+    const a = origin ? p.trial : p.eye
+    const v = {up:[0,1,-1],down:[0,-1,1],parallel:[0,0,1],projection:[0,-1,0]}[mode]
+    line([a,a.map((n,i)=>n+v[i]*(v[1]<0?a[1]:2))],"#a5eca2")
+    line([a,[3,2.4,-1]],"#eee",2)
+    for (const q of [bar,p.Lknee,p.Rknee,p.head,p.trial,p.eye]) {
+      c.fillStyle = q===p.head ? "#f68eb8" : "#fff"
+      c.beginPath()
+      c.arc(...xy(q),4,0,Math.PI*2)
+      c.fill()
+    }
+    c.restore()
+    c.fillStyle="#fff"
+    c.fillText(plan?"A · PLAN   +Z ↑":"A · ELEVATION   +Y ↑   +Z →",left+16,28)
+  }
+  c.fillStyle="#fff"
+  c.fillText("Gold · knees      Blue · HERE      Green · Regard      Pink · HEAD",18,478)
 }

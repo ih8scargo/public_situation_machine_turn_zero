@@ -85,6 +85,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryNav do
          %{} = record <- ordered_marks(cards, source, region) do
       %{
         record: record,
+        road: proposed_road(cards, holding, region, record.term, frame.chart),
         first: touch,
         door: frame.door,
         source: source,
@@ -100,10 +101,44 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryNav do
   end
 
   def recover_marks(%{record: record} = current, retained) when current === retained do
-    Map.merge(record, %{back: Enum.reverse(record.forward), positions: nil})
+    Map.merge(record, %{
+      back: Enum.reverse(record.forward),
+      positions: nil,
+      road: current.road,
+      binding: FurnishingSurface.digest(:erlang.term_to_binary(current, [:deterministic]))
+    })
   end
 
   def recover_marks(_, _), do: nil
+
+  defp proposed_road(cards, holding, region, term, chart) do
+    with true <-
+           PublicSituationMachineTurnZero.Architecture.AtRestStringing.authorized?(cards, holding),
+         %{"draftDigest" => ^term, "from" => turn, "pocket" => pocket} = proposal <-
+           FurnishingSurface.ordinary_proposal(cards),
+         true <- turn == region["turn"] and pocket == region["pocket"],
+         %{"registration" => id, "path" => path} <- FurnishingSurface.road_registration(proposal) do
+      road_visits(path, chart, id)
+    else
+      _ -> nil
+    end
+  end
+
+  def road_visits([_, _ | _] = path, chart, id) when is_binary(id) and chart in ~w(A B) do
+    visits =
+      Enum.with_index(path, 1)
+      |> Enum.map(fn {p, index} ->
+        signed = CardRelationings.point(p, chart)
+
+        %{
+          visit: index,
+          point: signed,
+          inverse_error: norm(sub(CardRelationings.native_point(signed, chart), p))
+        }
+      end)
+
+    %{registration: id, visits: visits, positions: nil}
+  end
 
   defp ordered_marks(cards, exact, region) do
     draft = FurnishingSurface.read(cards)
