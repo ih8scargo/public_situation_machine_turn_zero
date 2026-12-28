@@ -4,6 +4,7 @@ import {readPanel, describe as describeWall} from "./at-rest-wall"
 import {GroundwardLocalFile} from "./groundward-local-file.mjs"
 import {AtRestScore, OperatorClock} from "./at-rest-score"
 import {clearWaterAgar, showWaterAgar} from "./at-rest-water-table.mjs"
+import {resetGalleryCourse, showGalleryCourse} from "./at-rest-gallery-course.mjs"
 import {showDeflectioning} from "./at-rest-deflectioning.mjs"
 import {showFoldedSquare} from "./at-rest-folded-square.mjs"
 import {showAgar} from "./at-rest-agar.js"
@@ -4598,6 +4599,33 @@ class Aperture {
     const panel = this.element("rooming-agar")
     this.element("rooming-agar-file").disabled = !reading.agar_holding
     showWaterAgar(panel.querySelector("[data-water-agar]"), reading.water[chart])
+    showGalleryCourse(panel.querySelector("[data-gallery-course]"), reading.room.id, chart, {
+      binding: this.roomingRegard.binding,
+      request: reply => this.sendPreference("at-rest-gallery-course", {
+        rooming: reading.room.id, source: this.context?.selected?.source
+      }, reply),
+      navigate: (door, focus) => this.readRooming(door, focus),
+      pending: () => Boolean(this.roomingRequest),
+      capture: () => {
+        const view = this.model.view
+        return {view: {...view, center: view.center.clone()},
+          table: this.roomingRegard.tableCamera, pocket: this.element("rooming-pocketing").value}
+      },
+      restore: saved => {
+        this.element("rooming-pocketing").value = saved.pocket
+        this.roomingRegard.tableCamera = saved.table
+        this.updateRoomingView()
+        this.model.view = {...saved.view, center: saved.view.center.clone()}
+        this.invalidate()
+      },
+      camera: () => ({
+        position: this.camera.position.toArray(),
+        forward: this.camera.getWorldDirection(new THREE.Vector3()).toArray(),
+        up: new THREE.Vector3(0, 1, 0).applyQuaternion(this.camera.quaternion).toArray(),
+        target: this.model.view.center.toArray(),
+        table: this.roomingRegard.tableCamera, pocket: this.element("rooming-pocketing").value
+      })
+    })
     showDeflectioning(panel.querySelector("[data-deflectioning]"), reading.deflectioning, this.camera)
     showFoldedSquare(panel.querySelector("[data-folded-square]"), this.roomingRegard, (degrees, reply) =>
       this.sendPreference("at-rest-folded-square", {
@@ -4615,6 +4643,9 @@ class Aperture {
     const previous = this.roomingRegard
     clearWaterAgar(this.element("rooming-agar").querySelector("[data-water-agar]"))
     this.roomingRegard = null
+    const course = this.element("rooming-agar").querySelector("[data-gallery-course]")
+    course.open = false
+    resetGalleryCourse(course)
     this.setRoomingRequest()
     if (!previous) return
     previous.drawing.removeFromParent()

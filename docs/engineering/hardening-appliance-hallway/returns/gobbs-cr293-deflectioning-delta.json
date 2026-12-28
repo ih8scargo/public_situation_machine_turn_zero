@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "c7b695ab0a9dc0d3cd212ff01bac6291ce608418",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr293-deflectioning-delta.json"
+  },
+  "candidate": "be6262bed421d8a053da81f67c51111daea8c4bc",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Read the same authorized File from the ordinary Gallery with exact Back."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Signed forward and reciprocal fixed-view comparison, THREE marks, two SIX alternatives and exact inverse."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "B-first /05 remains a defined refusal and owned /01 retains its lawful successor."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Physical gap, second calibrated Camera, eligible NEAR reverse pin, fitted tip and finite clearance remain unqualified."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "18 focused native and 362 JavaScript tests, assets build and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "35afb568c5851ce96e3182f91c253eccba69f36a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-deflectioning-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Ordinary Agar paired fixed view selection, reciprocal Screen marks, zero-gap, pause, resize, exact Back and separate native SECOND focus replay.",
+      "evidence": {
+        "commit": "35afb568c5851ce96e3182f91c253eccba69f36a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-deflectioning-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr293-deflectioning-delta",
+      "served": "be6262bed421d8a053da81f67c51111daea8c4bc",
+      "check": "test/browser/cr293_deflectioning.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
