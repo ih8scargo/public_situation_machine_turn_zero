@@ -1,0 +1,90 @@
+{
+  "office": "Gobbs FROM HERE · CR-292 Horse Stanchion",
+  "authority": {
+    "commit": "1a663d10aa097611f9febe31f87c60d29e5ad4cc",
+    "path": "docs/correspondencing/cr292-recommissioning-horse-stanchion-detents-01-letter-caging-table-regarding-all-eight-2026-12-27.md",
+    "section": "SEVEN · All eight differentiated charges · FOR Human hand-delivery",
+    "sha256": "bd4f41b7f2146781f7ce044ff34cec9a5793d6213b3d602644bca35cbf1dc860"
+  },
+  "antecedent": "2f8f832a99b81b3da0e45089e9eefda88c8b3a5f",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "gobbs-cr292-horse-stanchion"
+  },
+  "holds": [
+    "Preserve original .01 FOR Particularizing and the signed original P and authorized E. Differentiate .010 trial and face offsets.",
+    "Conditional orthogonal arithmetic and the archived Collar miss do not furnish physical fit. Keep Stanchion mounting, Cage carrier and Gauge receiver held.",
+    "Retain earlier signed Card and receiver guards, exact Return, protected Approach and POOFING, separate finite last-edge and equator qualification, and prior material HOLDS."
+  ],
+  "fitments": [
+    {
+      "id": "AC-01",
+      "affordmenting": "Keep the same ordinary signed context and exact Return.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_wobbling_square.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_five_stations.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "affordmenting": "Preserve native signed references and the authored original.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_wobbling_square.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_five_stations.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-31",
+      "affordmenting": "Read directed E, folded trial, Cage and Table in their separate frames.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_wobbling_square.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_five_stations.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "affordmenting": "Keep finite receivers and supported material operations held.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_wobbling_square.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_five_stations.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    }
+  ]
+}
