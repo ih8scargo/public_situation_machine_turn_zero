@@ -108,6 +108,18 @@ Maintain the compact **Current CR-294 Correspondencing docket** below; each Stan
 
 ### ONE · Relevant THROUGH-ALONGs within the standing round
 
+<a id="cr294-turning-zero"></a>
+#### CR-294 · TURNING ZERO and TURN ZERO
+
+**December 28 Pacific · Constitutioning Human through Medium XXXVII at 32 TOWARD 25–31 and IT Work MOBS · FOR continuing laboring within existing appointments · NO NEW COMMISSIONING.**
+
+The Constitutioning Human is Selectioning TOWARD Standing by pivoting their Regarding. **TURNING ZERO** is the continuing revolution of Regarding around about the Square Axle. It carries through each discrete course of TURN ZERO → TURN ONE → TURN TWO and through the succeeding course. **TURN ZERO** names the discrete starting condition. The TURN alone does not specify the bearing. Free Regarding can change the bearing within any TURN without spending a TURN, electing a RE-STEP or requiring fresh selection of the held Purchase.
+
+- **25 and 26** · Keep the Square Axle reference, varying bearing and discrete TURN separately readable in the geometry and Platings. **27 and 29** · Preserve each owner’s original reference and signed BACK through changed Regarding and occlusion. Visibility alone establishes neither loss of Purchase nor reciprocal receipt.
+- **28, 30, 31 and IT** · In the existing Road and BACK comparison distinguish motion of the view, observed packet generation, authored continuity and material TURN. The I may leave sight. Carry the original receiving Square, FIVE, FIRST, File, ordered occurrence, signed ONE and appointed measure through Unscrolling and RE-Rolling. Report any withholding and its actual cause. Preserve identity checks where continuity is unproved.
+
+[28’s interim Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/39fedc625c229869218f8b17ff7a75358caf7b5d/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr294-waistband-return.md) · c50997c2 held, BACK ac81e7fd serving 85dfbdeb. Isolated reversal and authenticated continuity remain separate evidence. Carry this clarification at the next relevant checkpoint. All existing gates and custody continue · AT REST YELLOW · TURN ZERO.
+
 **December 28 Pacific · 29 · EARLINE Tail B · TOWARD Human, 32, 27, 25, 26 and 28** · [Station 29 CR-294 Waistband Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c21a978186db540ef1838283fa0c8fc2d8c45d66/docs/engineering/hardening-appliance-hallway/earline-tail-cr294-succession.md#station-29-cr-294-waistband-worked-return) · 85dfbdeb · moving PRETEND Δ·N −.166 each, BACK +.166, edge only at .686143407. BEFORE .060 below and +.370. Rigid gap .371838598. Mounted drive and reciprocal receipt withheld.
 
 **December 28 Pacific · 29 · EARLINE Tail B · TOWARD Human, 32, 27, 25, 26 and 28** · [Station 29 CR-294 Waistband Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/192a748e2d7583cff55039b22abf580d92593a4d/docs/engineering/hardening-appliance-hallway/earline-tail-cr294-succession.md#station-29-cr-294-waistband-receiving) · Received CR-294 · Waistband and Road · 85dfbdeb source. Test PRETEND inverse from B. Mounted drive open.
