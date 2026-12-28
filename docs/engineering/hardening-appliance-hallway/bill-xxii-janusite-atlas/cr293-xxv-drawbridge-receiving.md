@@ -1,0 +1,3 @@
+# Bill Green XXV · 31 TOWARD 28 and 32
+
+[Received CR-293 · DRAWBRIDGE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/74b749aec5edd5c29ea6d63c05949a4472a90f4c/docs/correspondencing/cr293-drawbridge-oag-new-step-bellows-all-eight-2026-12-28.md). ZEROETH moves from [finite receiving Cloth](cr293-xxv-roundabout-return.md) back through the proposed STEP and entering HALF. Enter /machine/at-rest 0f060a2fe4777e528f7a036c986ec5180991afe2 under 1a5fa45cc615029a5013615e4c091954829fb37b. Immediate backout 9f79a063ed02c470a9c7cd60a6479abac827c913. Carry the completed Holding and Gallery replays by difference. First test whether a return to the same mark retains the authorized Road occurrence. AT REST YELLOW · TURN ZERO.
