@@ -81,11 +81,13 @@ async function enter(profile, method, viewport) {
 
 const ids = Array.from({length:8}, (_, index) => `ROOMING/0${index + 1}`)
 try {
-  for (const [key, input, chart, axis, viewport] of [
+  const replays = [
     ["a", "pointer", "A", 0, {width:1440,height:900}],
     ["b", "touch", "B", 1, {width:390,height:844}],
     ["c", "keyboard", "B", 2, {width:900,height:900}]
-  ]) {
+  ]
+  for (const [key, input, chart, axis, viewport] of replays.filter(([key]) =>
+    !process.env.PSM_293_REPLAY || key === process.env.PSM_293_REPLAY)) {
     const {ctx, page, press, reveal, read, send} = await enter(fixture[key], input, viewport)
     const native = page.locator("#at-rest-native-iii")
     const action = id => native.locator(`button[data-native-iii="${id}"]`)

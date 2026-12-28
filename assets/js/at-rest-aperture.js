@@ -4536,9 +4536,15 @@ class Aperture {
     })
   }
 
+  setRoomingRequest(request = null) {
+    this.roomingRequest = request
+    this.element("rooming-route").disabled = Boolean(request)
+  }
+
   backToGallery() {
     const previous = this.roomingRegard
-    this.roomingRegard = this.roomingRequest = null
+    this.roomingRegard = null
+    this.setRoomingRequest()
     if (!previous) return
     previous.drawing.removeFromParent()
     discard(previous.drawing)
@@ -4558,18 +4564,21 @@ class Aperture {
       focus: prior?.focus ?? this.element("native-iii").querySelector('[data-native-iii="regard-rooming"]')
     }
     const previousDoor = prior?.reading.room.id ?? context.selected.id
-    this.roomingRequest = request
     request.binding = JSON.stringify([context.scope, context.geometry_revision, context.receiver_revision])
+    this.setRoomingRequest(request)
 
     this.sendPreference("at-rest-native-iii", {
       action: "regard-rooming", source: context.selected.source, ...(target ? {rooming: target, prior_rooming: previousDoor} : {})
     }, ({rooming_regard: reading, refusal}) => {
       if (this.roomingRequest !== request) return
-      this.roomingRequest = null
+      this.setRoomingRequest()
       if (context !== this.context) return
       if (!reading) {
         this.element("native-status").textContent = refusal
-        if (prior) this.element("rooming-route-door").value = prior.reading.room.id
+        if (prior) {
+          this.element("rooming-route-door").value = prior.reading.room.id
+          control?.focus({preventScroll: true})
+        }
         return
       }
       if (prior) {
@@ -4977,7 +4986,8 @@ class Aperture {
     if (regarding && regarding.binding !== JSON.stringify([
       this.context.scope, this.context.geometry_revision, this.context.receiver_revision
     ])) {
-      this.roomingRegard = this.roomingRequest = null
+      this.roomingRegard = null
+      this.setRoomingRequest()
       regarding.drawing.removeFromParent()
       discard(regarding.drawing)
       this.model.view = regarding.view
