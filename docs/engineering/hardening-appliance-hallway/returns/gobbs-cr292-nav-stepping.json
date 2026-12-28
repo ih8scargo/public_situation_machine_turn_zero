@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "2f293fef5d1f1e47dad7fdebb5a456fbfa8d3fed",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-nav-stepping.json"
+  },
+  "candidate": "67655c21fcbde38c6eb39a59c536e2ec3118b738",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Existing controls traverse both signed Card orders and Return."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "The existing sixteen signed comparisons continue through the ordinary Card read."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The separate NINTH signed glance and filed six-extent Rail are visible with the prepared Framing read."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Crossing shape is strict. Actual mounted finite receiving and consequential acquisition remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "failed",
+      "evidence": {
+        "commit": "ada1b7c45402486117617f04afaf591742b49822",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/nav-stepping-return.md"
+      },
+      "account": "The full native run completed 954 tests with one inherited failure and one skip. The signed SOUNDING Return still reported `assets/js/app.js` as unavailable to its resource inventory. The nine focused native controls passed, including both signed native rail and Collar checks and the sweep boundary controls. All 355 JS tests and the exact-entry and local Invariants check passed."
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "evidence": {
+        "commit": "ada1b7c45402486117617f04afaf591742b49822",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/nav-stepping-return.md"
+      },
+      "account": "Exact candidate served on /machine/at-rest. Authenticated pointer and touch exercised all twenty signed facings in both orders, 9→0→9 and SHAKING OFF. Mobile Rooming Fashion measured the neutral and elected signed Valve and Collar comparisons, refused the midpoint and short contact, and withheld consequential crossing with no acquisition.",
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr292-nav-stepping",
+      "served": "67655c21fcbde38c6eb39a59c536e2ec3118b738",
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
