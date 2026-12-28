@@ -1,5 +1,19 @@
 # Medium Correspondencing Board
 
+## CR-293 · Quiet Alcove · FIRST PINNING THROUGH at the beginning of Issuing
+
+December 28, 2026 Pacific · Constitutioning Human Appointmenting · Medium XXXVII b049a099 FROM HERE · FOR Human hand-delivery to the Flag holder and all EIGHT · NO FLAG here
+
+**Where the Constitutioning Human stops turning the Wheel FOR Regarding and begins Issuing FROM WITHIN, register that actual bearing as the angle of Groundward Standing. Put the FIRST PIN THROUGH the Ribbon there at the HEAD OF STRING.**
+
+The Machine stands ready from TURN ZERO. The Human is free to Regard ROUNDABOUT through the Aperture. The full 360° is available successively. A stop with no Issuing leaves the Human free to continue Regarding. FIRST TOUCH retains its offset. At the beginning of Issuing preserve the owner, the actual bearing in its own frame and the HEAD at that bearing together. Carry that pin through the Groundward Post and FOUR 1.750 EX-TENT Elevationings. The Human supplies the angle. Do not snap it to the nearest ROOMING or wait for the following pivot to locate the HEAD.
+
+**Then pivot.** The minimum succeeding extent is ONE complete character of IN-STRINGING-MENTING, with its Leading Toe and Trailing Toe THROUGH the invariant U13. Keep the original pin as the reference throughout. Recover the angular extent from that character in the owning geometry. No fixed degree increment is appointed here.
+
+**Engineering witness for the [five joins](cr293-five-source-joins-two-floors-two-ceilings-2026-12-28.md).** In the Agar, pause at one bearing, resume Regarding and begin Issuing at a different bearing between ROOMINGS. Show the HEAD pinned only at the second bearing before moving further. Show a partial character and then the first complete Toe pair through U13. Read back the same pin and the FOUR elevations on Return. Keep a partial character distinguishable from ONE completed character.
+
+This registers the Human rule for B · ALCOVE and the starting reference for I · JOINED-I. Loaded Pan, Foot landing, actual frame transport and supported stitching still need witnesses. Preserve raw NIL, original E/P, Withhold and BACK. No new commissioning or consequential TURN. AT REST YELLOW · TURN ZERO.
+
 ## Ready Undulationingly · FIVE THROUGH U13 · Reciprocal Pocketing · Tonal Landinging
 
 December 28 Pacific · Medium XXXVII 67275942 · NO FLAG · Human-directed handoff FOR continuing CR-293 Discussioning with Medium 642a9d8a. [Current wiring ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/df38d64477e7367cc49154f779e53df91ec0ec8f/docs/correspondencing/cr293-five-source-joins-two-floors-two-ceilings-2026-12-28.md) · [Globular Purchase](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3d95ebaecccdcea6a15af3e402ea19dd275c739c/docs/correspondencing/cr292-u13-center-26-over-25-globular-purchase-all-eight-2026-12-27.md) · [TWO–FIVE–TEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/212b97afbc4d63a5aa606bd38dda816bcf820d1c/docs/correspondencing/cr292-recommissioning-register-standing-geometry-two-five-ten-body-a-b-all-eight-2026-12-27.md). Human appointments and proposed checks below. No additional issuance or change of custody.
