@@ -38,7 +38,7 @@ Groundward→Seat is A (3, 0, -3)→(3, 1, -3), B (6, 2.02, 0.4)→(6, 2.02, -0.
 
 Both tangents are perpendicular to their corresponding candidate face normals. The outgoing tangent runs in the fixed plane, so the crease supplies no directed finite entry, elected UV or mounted supporting face. Keep the two tangents, the half-depth, FIVE and SEVENTH at their own addresses.
 
-**Scale and precision.** (k=1−1/√2=0.292893218813453). E uses scale 2; the independent XT ZERO/YT 45° comparison uses compatible scale 1.10, giving equal UP/OUT components .777817459305202 and remaining (r=1.10k), with (r/(2k)=.55). The A UP vector (0,r,0) / B (0,0,−r) is perpendicular to the transported Collar normal A (.773957299203,0,.633237790257) / B (.773957299203,.633237790257,0). The archived Valve leaves parallel to the Collar. Its signed plane gap is (g=-0.490233987201245). The comparison (mathrm{hypot}(|g|,r)) uses a conditional common origin; neither a shared mount nor that common occurrence is evidenced.
+**Scale and precision.** (k=1−1/√2=0.292893218813453). E uses scale 2; the independent XT ZERO/YT 45° comparison uses compatible scale 1.10, giving equal UP/OUT components .777817459305202 and remaining (r=1.10k), with (r/(2k)=.55). The A UP vector (0,r,0) / B (0,0,−r) is perpendicular to the transported Collar normal A (.773957299203,0,.633237790257) / B (.773957299203,.633237790257,0). The archived Valve leaves parallel to the Collar. Its signed plane gap is (g=-0.490233987201245). The comparison (mathrm{hypot}(abs(g),r)) uses a conditional common origin; neither a shared mount nor that common occurrence is evidenced.
 
 | Comparison | EX-TENT | Source scope |
 | --- | ---: | --- |
@@ -48,10 +48,10 @@ Both tangents are perpendicular to their corresponding candidate face normals. T
 | Conditional (h) using PRINT-rounded gap | 0.586626756582472 | Reproduces quoted precision |
 | Conditional (h) using source precision | 0.586626756750649 | Full signed source used for magnitude |
 | Full-precision (h−2k) | +0.000840319123744 | 0.143451% of E, 8.403191% of .01 |
-| (.50−|g|) | 0.009766012798755 | Distinct arithmetic remainder |
-| (.01−(.50−|g|)) | 0.000233987201245 | Whole .01 remains available |
+| (.50−abs(g)) | 0.009766012798755 | Distinct arithmetic remainder |
+| (.01−(.50−abs(g))) | 0.000233987201245 | Whole .01 remains available |
 | Horizontal magnitude for exact E at fixed r | 0.489228127747235 | Inverse diagnostic |
-| Difference from supplied (|g|) | 0.001005859454010 | No geometry adjustment elected |
+| Difference from supplied (abs(g)) | 0.001005859454010 | No geometry adjustment elected |
 | Closest finite Valve segment to Collar | 1.430028139303101 | Separate finite refusal |
 
 The full and rounded inputs shift (h) by about 1.68177e−10 EX-TENT. The Valve cut t=.270 and UV (.5,.5) stands separately from the Collar. Reversing travel keeps (g) under the same normal. Orthogonally projecting the segment removes normal gap, but the projected line is parallel and remains +1.343373037 beyond finite u. No directed interior hit or physical clearance follows. The computed differences supply no correction to E, .01, .005 or the independently filed .000283834. Original P stays A (4.113443115, 1.605, -1.992096517) / B (7.113443115, 3.027903483, -1.205). [ONE maximum](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d19ae9cdd8ae48c7d04f614bf8b5ab7dd21a56b1/docs/correspondencing/cr292-addendum-yt-axle-xt-zero-one-maximum-three-actual-elevations-2026-12-27.md) · [Finite Valve–Collar proof and inverse](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cb3fd24f3d1e38ce12a4e1c12905df568868dffd/docs/correspondencing/projectioning-mobs/cr292-nav-stepping-valve-collar-26/return.md#three--real-line-along-through-pretending-line--exact-negative-controls).
