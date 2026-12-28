@@ -4220,6 +4220,235 @@
       },
       "rooming_floor_trials": {
         "appointed_internal_level": 1.75,
+        "centered_six_inner_margins": [
+          1,
+          1
+        ],
+        "computatorium": {
+          "address_count_trial": 512,
+          "ceiling": [
+            [
+              8.5,
+              8,
+              -6.5
+            ],
+            [
+              8.5,
+              8,
+              1.5
+            ],
+            [
+              0.5,
+              8,
+              1.5
+            ],
+            [
+              0.5,
+              8,
+              -6.5
+            ]
+          ],
+          "ceiling_normal": [
+            0,
+            -1,
+            0
+          ],
+          "chart_inverse": {
+            "ceiling": [
+              [
+                8.5,
+                8,
+                -6.5
+              ],
+              [
+                8.5,
+                8,
+                1.5
+              ],
+              [
+                0.5,
+                8,
+                1.5
+              ],
+              [
+                0.5,
+                8,
+                -6.5
+              ]
+            ],
+            "floor": [
+              [
+                0.5,
+                0,
+                -6.5
+              ],
+              [
+                0.5,
+                0,
+                1.5
+              ],
+              [
+                8.5,
+                0,
+                1.5
+              ],
+              [
+                8.5,
+                0,
+                -6.5
+              ]
+            ]
+          },
+          "dimensions": [
+            8.0,
+            8,
+            8.0
+          ],
+          "directed_owner_join": null,
+          "floor": [
+            [
+              0.5,
+              0,
+              -6.5
+            ],
+            [
+              0.5,
+              0,
+              1.5
+            ],
+            [
+              8.5,
+              0,
+              1.5
+            ],
+            [
+              8.5,
+              0,
+              -6.5
+            ]
+          ],
+          "floor_normal": [
+            0,
+            1,
+            0
+          ],
+          "halves": [
+            {
+              "ceiling": [
+                [
+                  8.5,
+                  8,
+                  -6.5
+                ],
+                [
+                  8.5,
+                  8,
+                  -2.5
+                ],
+                [
+                  0.5,
+                  8,
+                  -2.5
+                ],
+                [
+                  0.5,
+                  8,
+                  -6.5
+                ]
+              ],
+              "floor": [
+                [
+                  0.5,
+                  0,
+                  -6.5
+                ],
+                [
+                  0.5,
+                  0,
+                  -2.5
+                ],
+                [
+                  8.5,
+                  0,
+                  -2.5
+                ],
+                [
+                  8.5,
+                  0,
+                  -6.5
+                ]
+              ],
+              "owner": null
+            },
+            {
+              "ceiling": [
+                [
+                  8.5,
+                  8,
+                  -2.5
+                ],
+                [
+                  8.5,
+                  8,
+                  1.5
+                ],
+                [
+                  0.5,
+                  8,
+                  1.5
+                ],
+                [
+                  0.5,
+                  8,
+                  -2.5
+                ]
+              ],
+              "floor": [
+                [
+                  0.5,
+                  0,
+                  -2.5
+                ],
+                [
+                  0.5,
+                  0,
+                  1.5
+                ],
+                [
+                  8.5,
+                  0,
+                  1.5
+                ],
+                [
+                  8.5,
+                  0,
+                  -2.5
+                ]
+              ],
+              "owner": null
+            }
+          ],
+          "installed_restepping_faces": null,
+          "reciprocal_floor_ceiling_support": null,
+          "seam": [
+            [
+              0.5,
+              0,
+              -2.5
+            ],
+            [
+              8.5,
+              0,
+              -2.5
+            ]
+          ],
+          "source": "source-world.json#/eight · CR-282 § TWO · EIGHT × EIGHT floor and ceiling",
+          "unit_pitch_trial": [
+            1,
+            1,
+            1
+          ]
+        },
         "enclosing_six": [
           [
             1.5,
@@ -4232,6 +4461,7 @@
             0.5
           ]
         ],
+        "fixed_six_overlap_area": 14.0,
         "here": [
           [
             1,
@@ -4255,10 +4485,6 @@
           ]
         ],
         "independently_supported_b": null,
-        "inner_margins": [
-          1,
-          1
-        ],
         "inverse": [
           [
             1,
@@ -4281,6 +4507,7 @@
             5.0
           ]
         ],
+        "opposite_trial_beyond_fixed_six": 0.5,
         "over_across_trial": [
           [
             1,
@@ -4311,6 +4538,73 @@
           0.0
         ],
         "source": "source-world.json#/groundward/references, /six, /eight, /fixed · lawful-relationings.json#/squares"
+      },
+      "rooming_joins": {
+        "denominator": 29,
+        "eye_lift_control": {
+          "fitted_through_course": null,
+          "fixed_slope_comparison": 0.04,
+          "lifted_eye": [
+            3,
+            1.67,
+            -3
+          ],
+          "remaining_glass_gaps": [
+            0.00136,
+            0.0010000000000000009
+          ],
+          "rise": 0.04
+        },
+        "registered_count": 24,
+        "rows": [
+          {
+            "disposition": "awaiting_appointment_or_inheritance",
+            "first_missing": "Human adoption, an ordered finite frame, Pan and Foot support in this Holding",
+            "id": "ALCOVE",
+            "raw_value": null,
+            "registered": false,
+            "sheet": "B",
+            "witness": "Quiet Alcove ZERO and CUBICAL Sitting-In"
+          },
+          {
+            "disposition": "unregistered",
+            "first_missing": "Common front/rear frame and the same owner’s directed course through the actual receiver",
+            "id": "GLASS",
+            "raw_value": null,
+            "registered": false,
+            "sheet": "E",
+            "witness": "Both native Glass faces and measured misses"
+          },
+          {
+            "disposition": "unregistered",
+            "first_missing": "Shared signed endpoint, direction, retained ends and loaded Hand support",
+            "id": "POINTING-BAR",
+            "raw_value": null,
+            "registered": false,
+            "sheet": "F",
+            "witness": "Appointed 1.50; perpendicular HALF + HALF chord 0.707106781"
+          },
+          {
+            "disposition": "unregistered",
+            "first_missing": "Same owner and TERM with measured post-PINCH issuer, qualified receiver and supported U13/Needle/Table",
+            "id": "JOINED-I",
+            "raw_value": null,
+            "registered": false,
+            "sheet": "I",
+            "witness": "Tail I, U13, Table UP ONE and carrying edge"
+          },
+          {
+            "disposition": "unregistered",
+            "first_missing": "One eligible source with ordered COB endpoints, its finite receiving face, receipt and inverse",
+            "id": "COB-RAIL",
+            "raw_value": null,
+            "registered": false,
+            "sheet": "N",
+            "witness": "Native rail and alternate SIX; twenty face reads leave one course unset"
+          }
+        ],
+        "selection": "registered = false",
+        "source": "54afa481a6b149b140632a47db18a5ed8d7311e4:docs/architecture/inspectioning/machine-atlas/cr290/general-geometry/actuarial.json"
       },
       "rooming_marks": {
         "catalogue_e": [
@@ -12195,6 +12489,235 @@
       },
       "rooming_floor_trials": {
         "appointed_internal_level": 1.75,
+        "centered_six_inner_margins": [
+          1,
+          1
+        ],
+        "computatorium": {
+          "address_count_trial": 512,
+          "ceiling": [
+            [
+              11.5,
+              -1.4800000000000004,
+              -7.6
+            ],
+            [
+              11.5,
+              6.52,
+              -7.6
+            ],
+            [
+              3.5,
+              6.52,
+              -7.6
+            ],
+            [
+              3.5,
+              -1.4800000000000004,
+              -7.6
+            ]
+          ],
+          "ceiling_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "chart_inverse": {
+            "ceiling": [
+              [
+                8.5,
+                8.0,
+                -6.5
+              ],
+              [
+                8.5,
+                8.0,
+                1.5
+              ],
+              [
+                0.5,
+                8.0,
+                1.5
+              ],
+              [
+                0.5,
+                8.0,
+                -6.5
+              ]
+            ],
+            "floor": [
+              [
+                0.5,
+                0.0,
+                -6.5
+              ],
+              [
+                0.5,
+                0.0,
+                1.5
+              ],
+              [
+                8.5,
+                0.0,
+                1.5
+              ],
+              [
+                8.5,
+                0.0,
+                -6.5
+              ]
+            ]
+          },
+          "dimensions": [
+            8.0,
+            8,
+            8.0
+          ],
+          "directed_owner_join": null,
+          "floor": [
+            [
+              3.5,
+              -1.4800000000000004,
+              0.3999999999999999
+            ],
+            [
+              3.5,
+              6.52,
+              0.3999999999999999
+            ],
+            [
+              11.5,
+              6.52,
+              0.3999999999999999
+            ],
+            [
+              11.5,
+              -1.4800000000000004,
+              0.3999999999999999
+            ]
+          ],
+          "floor_normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "halves": [
+            {
+              "ceiling": [
+                [
+                  11.5,
+                  -1.4800000000000004,
+                  -7.6
+                ],
+                [
+                  11.5,
+                  2.5199999999999996,
+                  -7.6
+                ],
+                [
+                  3.5,
+                  2.5199999999999996,
+                  -7.6
+                ],
+                [
+                  3.5,
+                  -1.4800000000000004,
+                  -7.6
+                ]
+              ],
+              "floor": [
+                [
+                  3.5,
+                  -1.4800000000000004,
+                  0.3999999999999999
+                ],
+                [
+                  3.5,
+                  2.5199999999999996,
+                  0.3999999999999999
+                ],
+                [
+                  11.5,
+                  2.5199999999999996,
+                  0.3999999999999999
+                ],
+                [
+                  11.5,
+                  -1.4800000000000004,
+                  0.3999999999999999
+                ]
+              ],
+              "owner": null
+            },
+            {
+              "ceiling": [
+                [
+                  11.5,
+                  2.5199999999999996,
+                  -7.6
+                ],
+                [
+                  11.5,
+                  6.52,
+                  -7.6
+                ],
+                [
+                  3.5,
+                  6.52,
+                  -7.6
+                ],
+                [
+                  3.5,
+                  2.5199999999999996,
+                  -7.6
+                ]
+              ],
+              "floor": [
+                [
+                  3.5,
+                  2.5199999999999996,
+                  0.3999999999999999
+                ],
+                [
+                  3.5,
+                  6.52,
+                  0.3999999999999999
+                ],
+                [
+                  11.5,
+                  6.52,
+                  0.3999999999999999
+                ],
+                [
+                  11.5,
+                  2.5199999999999996,
+                  0.3999999999999999
+                ]
+              ],
+              "owner": null
+            }
+          ],
+          "installed_restepping_faces": null,
+          "reciprocal_floor_ceiling_support": null,
+          "seam": [
+            [
+              3.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            [
+              11.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          "source": "source-world.json#/eight · CR-282 § TWO · EIGHT × EIGHT floor and ceiling",
+          "unit_pitch_trial": [
+            1,
+            1,
+            1
+          ]
+        },
         "enclosing_six": [
           [
             4.5,
@@ -12207,6 +12730,7 @@
             -5.6
           ]
         ],
+        "fixed_six_overlap_area": 14.0,
         "here": [
           [
             4.0,
@@ -12230,10 +12754,6 @@
           ]
         ],
         "independently_supported_b": null,
-        "inner_margins": [
-          1,
-          1
-        ],
         "inverse": [
           [
             4.0,
@@ -12256,6 +12776,7 @@
             0.3999999999999999
           ]
         ],
+        "opposite_trial_beyond_fixed_six": 0.5,
         "over_across_trial": [
           [
             4.0,
@@ -12286,6 +12807,73 @@
           0.3999999999999999
         ],
         "source": "source-world.json#/groundward/references, /six, /eight, /fixed · lawful-relationings.json#/squares"
+      },
+      "rooming_joins": {
+        "denominator": 29,
+        "eye_lift_control": {
+          "fitted_through_course": null,
+          "fixed_slope_comparison": 0.04,
+          "lifted_eye": [
+            3,
+            1.67,
+            -3
+          ],
+          "remaining_glass_gaps": [
+            0.00136,
+            0.0010000000000000009
+          ],
+          "rise": 0.04
+        },
+        "registered_count": 24,
+        "rows": [
+          {
+            "disposition": "awaiting_appointment_or_inheritance",
+            "first_missing": "Human adoption, an ordered finite frame, Pan and Foot support in this Holding",
+            "id": "ALCOVE",
+            "raw_value": null,
+            "registered": false,
+            "sheet": "B",
+            "witness": "Quiet Alcove ZERO and CUBICAL Sitting-In"
+          },
+          {
+            "disposition": "unregistered",
+            "first_missing": "Common front/rear frame and the same owner’s directed course through the actual receiver",
+            "id": "GLASS",
+            "raw_value": null,
+            "registered": false,
+            "sheet": "E",
+            "witness": "Both native Glass faces and measured misses"
+          },
+          {
+            "disposition": "unregistered",
+            "first_missing": "Shared signed endpoint, direction, retained ends and loaded Hand support",
+            "id": "POINTING-BAR",
+            "raw_value": null,
+            "registered": false,
+            "sheet": "F",
+            "witness": "Appointed 1.50; perpendicular HALF + HALF chord 0.707106781"
+          },
+          {
+            "disposition": "unregistered",
+            "first_missing": "Same owner and TERM with measured post-PINCH issuer, qualified receiver and supported U13/Needle/Table",
+            "id": "JOINED-I",
+            "raw_value": null,
+            "registered": false,
+            "sheet": "I",
+            "witness": "Tail I, U13, Table UP ONE and carrying edge"
+          },
+          {
+            "disposition": "unregistered",
+            "first_missing": "One eligible source with ordered COB endpoints, its finite receiving face, receipt and inverse",
+            "id": "COB-RAIL",
+            "raw_value": null,
+            "registered": false,
+            "sheet": "N",
+            "witness": "Native rail and alternate SIX; twenty face reads leave one course unset"
+          }
+        ],
+        "selection": "registered = false",
+        "source": "54afa481a6b149b140632a47db18a5ed8d7311e4:docs/architecture/inspectioning/machine-atlas/cr290/general-geometry/actuarial.json"
       },
       "rooming_marks": {
         "catalogue_e": [

@@ -63,6 +63,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStandingGeometry do
       chart: chart,
       groundward_reciprocal: reciprocal,
       rooming_floor_trials: AtRestRoomingSequence.floor_trials(chart, reciprocal),
+      rooming_joins: AtRestRoomingSequence.source_joins(),
       rooming_marks: AtRestRoomingSequence.marks(chart),
       closing_register: AtRestClosingRegister.read(chart, reciprocal),
       seat_contact: AtRestSeatContact.read(chart, readings, reciprocal, tenth),

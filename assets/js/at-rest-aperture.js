@@ -393,7 +393,10 @@ class Aperture {
       })
     }
     this.listen(this.element("rooming-ray"), "change", () => this.updateRoomingRay())
-    this.listen(this.element("gallery-regard-chart"), "change", () => this.renderNative())
+    this.listen(this.element("gallery-regard-chart"), "change", () => {
+      this.renderNative()
+      this.invalidate()
+    })
     this.contacts = new Map()
     this.offsets = new Map()
     this.placements = new Map()
@@ -1092,6 +1095,7 @@ class Aperture {
       if (label.textContent!==status) label.textContent=status
     }
     this.renderer.render(this.scene, this.camera)
+    if (this.roomingRegard) this.renderRoomingDepth()
     this.renderCrossBearing()
     this.readStoryScreen?.()
     this.placeLabels()
@@ -4597,6 +4601,7 @@ class Aperture {
       drawing.add(comparison, virtualDrawing, capDrawing)
       this.scene.add(drawing)
       this.roomingRegard = {...request, reading, drawing, cameraDrawings, comparison, virtualDrawing, capDrawing, previousDoor, tableCamera: false}
+      this.element("rooming-source-join-values").replaceChildren()
       this.element("rooming-virtual").open = false
       this.element("rooming-closure").open = false
       this.element("rooming-closure-mode").value = "bearing"
@@ -4645,6 +4650,82 @@ class Aperture {
       : (pocket ? pocket.eye_cap : gallery.opening_cap))
     this.invalidate()
     this.renderNative()
+  }
+
+  renderRoomingDepth() {
+    const read = this.roomingRegard.reading
+    const chart = this.element("gallery-regard-chart").value
+    const selected = Number(this.element("rooming-pocketing").value)
+    const {gallery} = read
+    const [first, second] = gallery.pockets.map(row => row.center)
+    const eyes = gallery.plan.charts[chart].eye
+    const signed = read.route.charts[chart]
+    const sign = value => chart === "A" ? value : [value[0] + 3, value[2] + 5.02, .4 - value[1]]
+    const surveyedDoor = gallery.selected_plan.door_center
+    const points = [eyes, sign(surveyedDoor), sign(first), sign(second)]
+    const labels = ["Eye", "Door", "ONE", "TWO"]
+    const active = selected + 1
+    const plane = chart === "A" ? 2 : 1
+    const canvas = this.element("rooming-depth-plan")
+    const ctx = canvas.getContext("2d")
+    const extent = axis => {
+      const values = [...points, ...signed.finite_door].map(point => point[axis])
+      return [Math.min(...values), Math.max(...values)]
+    }
+    const [minX, maxX] = extent(0)
+    const [minZ, maxZ] = extent(plane)
+    const gap = 42
+    const scale = Math.min((canvas.width - gap * 2) / Math.max(.5, maxX - minX),
+      (canvas.height - gap * 2) / Math.max(.5, maxZ - minZ))
+    const position = point => [canvas.width / 2 + (point[0] - (minX + maxX) / 2) * scale,
+      canvas.height / 2 + (point[plane] - (minZ + maxZ) / 2) * scale]
+
+    ctx.fillStyle = "#142620"
+    ctx.fillRect(0, 0, canvas.width, canvas.height)
+    ctx.font = "13px system-ui"
+    ctx.fillStyle = "#d8eee7"
+    ctx.fillText(`Signed ${chart} plan · ${chart === "A" ? "X / Z" : "X′ / Y′"} · selected ${labels[active]}`, 13, 20)
+    const line = (vertices, color, width = 1) => {
+      ctx.beginPath()
+      vertices.forEach((point, index) => ctx[index ? "lineTo" : "moveTo"](...position(point)))
+      ctx.strokeStyle = color
+      ctx.lineWidth = width
+      ctx.stroke()
+    }
+    line(signed.finite_door, "#e7b075", 2)
+    line([points[0], points[3]], "#a9cebe")
+    points.forEach((point, index) => {
+      const [x, y] = position(point)
+      ctx.beginPath()
+      ctx.arc(x, y, index === active ? 5 : 3, 0, 2 * Math.PI)
+      ctx.fillStyle = index === active ? "#ffce75" : "#dce9e4"
+      ctx.fill()
+      ctx.fillText(labels[index], x + 7, y + (index % 2 ? 14 : -7))
+    })
+
+    const distance = vector(first).distanceTo(vector(second))
+    const eyeDepth = vector(selected ? [first, second][selected - 1] : surveyedDoor)
+      .distanceTo(vector(gallery.plan.charts.A.eye))
+    const clipped = (p, camera) => {
+      const ndc = vector(p).project(camera)
+      return Math.max(Math.abs(ndc.x), Math.abs(ndc.y), Math.abs(ndc.z)) > 1
+    }
+    const table = this.camera.clone()
+    table.position.copy(vector(gallery.plan.charts.A.camera))
+    table.lookAt(vector(surveyedDoor))
+    table.updateMatrixWorld()
+    const frames = points.slice(2).map((_, index) => {
+      const p = [first, second][index]
+      return `${labels[index + 2]} ${clipped(p, this.camera) ? "clipped" : "in frame"}`
+    })
+    const label = [
+      `Selected ${labels[active]} · ${eyeDepth.toFixed(9)} EX-TENTS from the seated Eye · signed ${chart} ${formatValue(points[active])}.`,
+      `ONE to TWO in world space · ${distance.toFixed(9)} EX-TENTS. Current view: ${frames.join(" · ")}.`,
+      `Invariant TABLE Camera aimed at Door: ONE ${clipped(first, table) ? "clipped" : "in frame"} · TWO ${clipped(second, table) ? "clipped" : "in frame"}.`
+    ].join("\n")
+    const output = this.element("rooming-depth")
+    if (output.textContent !== label) output.textContent = label
+    canvas.setAttribute("aria-label", label.replaceAll("\n", " "))
   }
 
   drawRoomingCap(cap) {
@@ -5027,6 +5108,14 @@ class Aperture {
       this.element("rooming-route").hidden = !jumpAllowed
       const electDoor = this.element("rooming-route-elect")
       electDoor.hidden = native.phase !== "within" || !route.available.opening || Boolean(native.token)
+      const sourceRows = this.element("rooming-source-join-values")
+      if (!sourceRows.children.length) {
+        sourceRows.replaceChildren(...regarding.reading.joins.rows.map(row => {
+          const item = document.createElement("li")
+          item.textContent = `${row.sheet} · ${row.id} · ${row.witness}. First missing: ${row.first_missing}.`
+          return item
+        }))
+      }
       this.element("rooming-route-reading").textContent = [
         `FROM ${regarding.previousDoor} · TOWARD ${room.id} · entering selected Thing ${route.from}.`,
         incoming && `Prior Door comparison ${incoming.degrees.toFixed(6)}° · first ${formatValue(incoming.from_first)} → turned first ${formatValue(incoming.turned_to_first)} → local second ${formatValue(incoming.toward_second)} · inverse ${formatValue(incoming.origin_recovered)}.`,

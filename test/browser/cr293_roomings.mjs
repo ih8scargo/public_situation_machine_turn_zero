@@ -136,8 +136,27 @@ try {
       assert.ok(arrival.residual < 1e-12)
       integrated.add(id)
     }
+    const labels = page.locator("#at-rest-rooming-depth")
+    const depth = page.locator("#at-rest-rooming-pocketing")
+    const camera = () => page.locator("#at-rest-hook").evaluate(node => {
+      const app = window.liveSocket.owner(node).getHook(node).appliance
+      return app.camera.matrixWorld.toArray()
+    })
     for (let i = 0; i < 8; i++) {
       await confirm(ids[(axis + i) % 8])
+      await depth.selectOption("1")
+      await labels.getByText(/Selected ONE/).waitFor()
+      const one = await camera()
+      await depth.selectOption("2")
+      await labels.getByText(/Selected TWO/).waitFor()
+      const two = await camera()
+      assert.ok(Math.max(...one.map((value, index) => Math.abs(value - two[index]))) < 1e-12)
+      assert.match(await labels.textContent(), /1\.728035085/)
+      await depth.selectOption("1")
+      await labels.getByText(/Selected ONE/).waitFor()
+      assert.deepEqual(await camera(), one)
+      await depth.selectOption("0")
+      await labels.getByText(/Selected Door/).waitFor()
       await press(route("next"))
     }
     for (let i = 0; i < 8; i++) {
@@ -195,11 +214,17 @@ try {
     await card("rooming-glyphs").getByText(/U\+004F/).waitFor()
     await card("rooming-glyphs").getByText(/U\+0030/).waitFor()
     await card("rooming-glyphs").getByText(/U\+0045/).waitFor()
+    await press(card("closing-register").locator(":scope > summary"))
+    await card("closing-values").getByText(/Computatorium EIGHT × EIGHT floor/).waitFor()
+    const joins = card("source-join-values")
+    await press(card("closing-register").getByText("Five missing source joins", {exact:true}))
+    assert.equal(await joins.locator("li").count(), 5)
+    await joins.getByText(/COB-RAIL/).waitFor()
     if (captures) await page.screenshot({path:`${captures}/${key}-rooming-witnesses.png`})
     await press(card("return"))
     assert.equal(await page.evaluate(() => document.activeElement.id), "ninth-course-open")
     console.log(JSON.stringify({build, input, chart, start:starting, routes:[...integrated], reciprocalJumps:4,
-      exactReturn:true, withheldFive:true, staleAndForeignRefused:true, glyphAndHipWitnesses:true}))
+      exactReturn:true, withheldFive:true, staleAndForeignRefused:true, glyphAndHipWitnesses:true,depthSequenceAllEight:true,greenSourceJoins:0}))
     await ctx.close()
   }
   assert.deepEqual(errors, [])

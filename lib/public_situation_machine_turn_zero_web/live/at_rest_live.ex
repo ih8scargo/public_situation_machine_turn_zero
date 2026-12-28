@@ -1165,6 +1165,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         gallery: gallery,
         survey: survey,
         route: route,
+        joins: AtRestRoomingSequence.source_joins(),
         marks: marks,
         identity: identity,
         phase: context.native_iii.phase,

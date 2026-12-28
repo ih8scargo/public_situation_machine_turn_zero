@@ -75,6 +75,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoomingSequenceTest 
     assert a.rooming_marks.situation.rooming_occurrences == nil
   end
 
+  test "full EIGHT floor and ceiling are separate from the local FOUR and the five NIL joins" do
+    {a, b} = {AtRestStandingGeometry.read("A", nil), AtRestStandingGeometry.read("B", nil)}
+    floor = a.rooming_floor_trials
+    assert floor.fixed_six_overlap_area == 14
+    assert floor.opposite_trial_beyond_fixed_six == 0.5
+    assert floor.computatorium.dimensions == [8, 8, 8]
+    assert floor.computatorium.address_count_trial == 512
+    assert Enum.all?(floor.computatorium.halves, &is_nil(&1.owner))
+    assert floor.computatorium.floor_normal == [0, 1, 0]
+    assert b.rooming_floor_trials.computatorium.ceiling_normal == [0, 0, 1]
+    assert floor.computatorium.reciprocal_floor_ceiling_support == nil
+    assert a.rooming_joins.denominator == 29
+    assert a.rooming_joins.registered_count == 24
+
+    assert Enum.map(a.rooming_joins.rows, & &1.id) ==
+             ~w(ALCOVE GLASS POINTING-BAR JOINED-I COB-RAIL)
+
+    assert Enum.all?(a.rooming_joins.rows, &(!&1.registered and is_nil(&1.raw_value)))
+    assert_close(a.rooming_joins.eye_lift_control.remaining_glass_gaps, [0.00136, 0.001])
+
+    for index <- 0..9, chart <- ~w(A B) do
+      assert PublicSituationMachineTurnZero.Architecture.CardMotor.nav_regard(index, chart).cob_course ==
+               nil
+    end
+  end
+
   defp assert_close(actual, expected) do
     assert length(actual) == length(expected)
     for {a, b} <- Enum.zip(actual, expected), do: assert_in_delta(a, b, 1.0e-12)

@@ -615,7 +615,7 @@ export class EncompassingCards {
       `left/right Hip offsets ${point(row.from_left_hip)} / ${point(row.from_right_hip)} · native inverse ${point(row.inverse)}.`
     ))
     this.showSeatContact(read.seat_contact)
-    this.showClosingRegister(read.closing_register)
+    this.showClosingRegister(read.closing_register, read.rooming_floor_trials, read.rooming_joins)
     this.showRoomingWitness(read.rooming_floor_trials, read.rooming_marks, read.seat_contact.hip_halves)
     this.localityValues("geometry-route", [
       `TWO · Eye to Cross ${course(two.forward)} · Return ${course(two.inverse)} · signed direction ${point(two.direction)}.`,
@@ -661,9 +661,16 @@ export class EncompassingCards {
     this.item("rooming-glyphs").replaceChildren(...fields)
   }
 
-  showClosingRegister({floor, post, ceiling, measures}) {
+  showClosingRegister({floor, post, ceiling, measures}, floors, joins) {
     const course = values => values.map(point).join(" → ")
+    const eight = floors.computatorium
+    this.localityValues("source-join-values", joins.rows.map(row =>
+      `${row.sheet} · ${row.id} · ${row.witness}. First missing: ${row.first_missing}.`))
     this.localityValues("closing-values", [
+      `Computatorium EIGHT × EIGHT floor ${course(eight.floor)} · ceiling ${course(eight.ceiling)} · signed normals ${point(eight.floor_normal)} / ${point(eight.ceiling_normal)}.`,
+      `Two 4 × 8 floor halves ${eight.halves.map(half => course(half.floor)).join(" / ")} · common S-E-A-M ${course(eight.seam)}. Owner-bound support and receiving faces unset.`,
+      `Local HERE FOUR overlaps the fixed native SIX by ${extent(floors.fixed_six_overlap_area)} square EX-TENTS; the opposite trial starts ${extent(floors.opposite_trial_beyond_fixed_six)} beyond that face.`,
+      `Detached .040 Eye lift · Glass still falls short by ${point(joins.eye_lift_control.remaining_glass_gaps)} EX-TENTS.`,
       `Two candidate SIX CUBICAL frames · shared section ${course(floor.shared_face)} · length ${floor.length}. ` +
         `Four THREE intervals ${course(floor.threes)}. Eight 1.50 intervals ${course(floor.one_and_a_halves)}.`,
       `Fixed native SIX ${course(floor.fixed_six)} · the two reference ONEs ${course(floor.reference_ones.forward)}.`,

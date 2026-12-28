@@ -431,6 +431,10 @@ seated_routes = table(("FROM", "TOWARD", "Parent turn", "Signed A local offset",
      e(num(row["charts"]["A"]["ordered"]["inverse_residual"])))
     for row in standing["seated_rooming_routes"]
 ])
+source_joins = table(("Sheet", "Join", "Prepared witness", "First missing"), [
+    (e(row["sheet"]), e(row["id"]), e(row["witness"]), e(row["first_missing"]))
+    for row in standing["charts"]["A"]["rooming_joins"]["rows"]
+])
 closing_glass = table(("Native Glass Z", "Signed A cut", "Signed B cut", "Vertical shortfall"), [
     (e(num(a["native_z"])), e(signed(a["cut"]["point"])), e(signed(b["cut"]["point"])), e(num(a["shortfall"])))
     for a, b in zip(closing_a["ceiling"]["glass"], closing_b["ceiling"]["glass"])
@@ -507,6 +511,9 @@ details.cells {{display:none}}}} </style></head><body id="top">
 <section id="seated-rooming-paths"><h2>CR-293 · Eight ROOMINGS from the seated Eye</h2>
 <p>From WITHIN, choose a Door and use <strong>Regard ROOMING FROM WITHIN</strong>. Previous, Next and Opposite move through the surveyed read from the fixed Seat, Eye Bar, Sacral and Camera references. Withhold retains the proposed geometry for comparison. BACK recovers the entering selection and view. Select an eligible Door separately for Pocketing.</p>
 {seated_routes}
+<p>The Computatorium signed EIGHT provides an 8 × 8 floor and ceiling with two 4 × 8 trial halves. The Groundward FOUR overlaps the fixed native SIX in 14 of 16 square EX-TENTS. The opposite working FOUR starts 0.50 beyond that face. Independent reciprocal support and installed RE-STEPPING faces remain unset.</p>
+{source_joins}
+<p>The ordinary Gallery keeps the signed depth plan and the selected Pocketing label visible through ONE → TWO → ONE → Door. Camera clipping is displayed separately from the unchanged world coordinates.</p>
 <p>The <a href="standing-geometry.json">signed ledger</a> retains both chart readings, ordered rotation and displacement, the fixed references, finite Door, proposed mark, wrong-order inverse and missing physical YT offset. The ordinary Card shows the paired Hip .04 rises and separate civic displacement, paired Flooring candidates, and letter I, numeral 1, letter O, numeral 0, + and E in their registered offices. The physical Ribbon pin and the supported returning Light remain open.</p></section>
 <section id="closing-register"><h2>CR-292 Closing Register · two CUBICAL frames</h2>
 <p>The two candidate SIX frames share the ordered face at Z=0. The geometric ledger distinguishes its four candidate edges from the native Post foot and roof and the fixed native SIX envelope. The upper candidate center is (3,1.750,0). The direct Eye line misses both finite Glass faces; reversing its coordinates only recovers the reference line. Actual returning Light needs its own measured, supported receiver and origin. <a href="standing-geometry.json">Signed exact coordinates and inverse</a> · <a href="#plate-C">Groundward and Seat</a> · <a href="#plate-E">Glass</a> · <a href="#plate-M">Gallery</a> · <a href="#plate-N">Motor Cards</a></p>
