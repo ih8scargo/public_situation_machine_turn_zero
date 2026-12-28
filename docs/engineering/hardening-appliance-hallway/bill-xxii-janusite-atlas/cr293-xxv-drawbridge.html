@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Station 31 • Drawbridge</title>
+<style>
+body{margin:0 auto;padding:24px;max-width:875px;background:#fbfaf6;color:#183248;font:17px/1.45 system-ui}h1,h2{font-weight:550;letter-spacing:-.035em;margin:.3em 0}h2{font-size:22px}header,b{color:#006757}header{font:bold 14px monospace;letter-spacing:1px}section{border-top:1px solid #95b9ae;padding:16px 0}button,select{font:inherit;color:inherit;background:white;border:1px solid #98abae;border-radius:6px;padding:8px;margin:3px 1px}button:enabled{cursor:pointer}button:hover:enabled,button[aria-pressed=true]{background:#006757;color:white}button:disabled{opacity:.45}input{accent-color:#006757;width:100%}output{display:block;font-variant-numeric:tabular-nums;margin-top:10px}small{color:#536575}svg{display:block;width:100%;font:16px system-ui}#warning{color:#a63817;min-height:1.5em}p{margin:.5em 0}label{display:block}footer{position:sticky;bottom:0;padding:9px 0;background:#fbfaf6;border-top:1px solid #95b9ae} @media(max-width:530px){body{padding:14px;font-size:15px}svg{font-size:20px}}
+</style>
+<header>31 / CR-293 · DETACHED PRETEND · TURN ZERO</header>
+<h1>Drawbridge and HALF passage</h1>
+<p>Inspect a proposed STEP. The prepared COB tip stays at (3, .52, −2.5) in A. Actual mark and Road receipt remain NIL.</p>
+<section><h2>1 &nbsp; Move the prospective mark</h2>
+<small>Local test line at X 3.18, Z −3.02. The STEP interval is closed at both ends. Heights in EX-TENT.</small>
+<svg viewBox="0 0 600 102" role="img" aria-label="STEP interval from 1.17 to 1.32 with a movable prospective mark">
+<path d="M50 55H550" stroke="#006757" stroke-width="5"/>
+<g id="ticks"></g><g id="mark"><path d="M-8 27H8L0 43Z" fill="#b63c19"/><circle cy="55" r="7" fill="#b63c19"/></g></svg>
+<label>Trial height <input id="height" type="range" min="1169" max="1321" value="1170"></label>
+<div id="choices"></div><output id="reading"></output><div id="warning" role="status"></div>
+</section>
+<section><h2>2 &nbsp; Follow the five prepared Stations</h2>
+<small>Independent of the STEP slider. Select a sample in either direction.</small>
+<div id="stations"></div><output id="station"></output></section>
+<section><h2>3 &nbsp; Challenge finite receipt</h2>
+<label>Test course <select id="course">
+<option>Archived UP</option><option>HALF along normal</option><option>Opposite sign</option><option>Interior control</option><option>Swapped face</option><option>Duplicate first HALF</option></select></label>
+<output id="result"></output>
+<p><small>The interior control begins .500 from the face center. It tests direction only. No Valve relocation or authority follows. The two prepared HALVES develop 1.000 with a .707107 chord.</small></p>
+</section>
+<footer><button id="hold">Withhold</button> <button id="clasp">Re-clasp</button> <button id="back">BACK</button> <b id="state"></b></footer>
+<script>
+const el=id=>document.getElementById(id),h=el('height'),c=el('course'),f=x=>x.toFixed(3)
+let y=1170,i=0,held=true
+const x=n=>50+(n-1170)/.3
+for(const n of [1169,1170,1230,1245,1275,1320,1321]){
+ let b=document.createElement('button');b.textContent=f(n/1000);b.onclick=()=>move(n);el('choices').append(b)
+ if([1170,1230,1275,1320].includes(n))el('ticks').innerHTML+='<path stroke="#183248" d="M'+x(n)+' 47v16"/><text text-anchor="middle" y="88" x="'+x(n)+'">'+f(n/1000)+'</text>'
+}
+for(let n=0;n<5;n++){let b=document.createElement('button');b.textContent=24+n;b.onclick=()=>{i=n;draw()};el('stations').append(b)}
+function move(n){if(n<1170||n>1320){h.value=y;el('warning').textContent=f(n/1000)+' outside · previous mark retained';return}y=n;draw()}
+function draw(){
+ h.value=y;el('warning').textContent='';el('mark').setAttribute('transform','translate('+x(y)+',0)')
+ el('reading').textContent='A Y '+f(y/1000)+'   ·   B Z′ '+f(.4-y/1000)+'   ·   ΔY from Valve exit '+(y>=1190?'+':'')+f((y-1190)/1000)+'   ·   signed plane gap −.490234'
+ let rise=[0,.0375,.05,.0375,0][i]
+ el('station').textContent='Sample '+(48-3*i)+' · '+['C9','I8','I8','L7','L7'][i]+' · trial UP '+rise.toFixed(5)+' · B ΔZ′ '+(-rise).toFixed(5)+' · helical UP '+(i/32).toFixed(5)+' · detent NIL'
+ el('result').textContent=['Parallel. The .280 course ends short of finite Cloth.','Plane at +.490234. Outside by 1.343373 laterally and .085 below.','Plane at −.490234 behind the exit.','Inside at +.500. Incidence +1. Geometric control only.','Inside at +.500. Incidence −1. Wrong side for the positive control.','Developed sum 1.000. Wrong ordered source and endpoint error .707107.'][c.selectedIndex]
+ for(let b of document.querySelectorAll('section button,input,select'))b.disabled=!held
+ ;[...el('stations').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i))
+ el('hold').disabled=!held;el('clasp').disabled=held;el('state').textContent=held?'Preview only':'Withheld'
+}
+function reset(active){held=active;y=1170;i=0;c.selectedIndex=0;draw()}
+h.oninput=()=>move(+h.value);c.onchange=draw;el('hold').onclick=()=>reset(false);el('clasp').onclick=()=>reset(true);el('back').onclick=()=>{reset(true);h.focus()};draw()
+</script></html>
