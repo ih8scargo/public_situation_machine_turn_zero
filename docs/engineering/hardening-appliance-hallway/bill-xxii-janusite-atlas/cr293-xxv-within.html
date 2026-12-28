@@ -1,0 +1,46 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>31 · One Purchase</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f4eb;color:#163740;font:17px/1.5 system-ui;margin:5vh auto;padding:0 5%;max-width:940px}
+h1{font:clamp(34px,6vw,62px) Georgia;margin:.3em 0}header,small{font: bold 13px monospace;letter-spacing:.06em}
+button{padding:11px 14px;margin:3px 0;background:transparent;color:inherit;border:1px solid;border-radius:6px;font:inherit;cursor:pointer}button[aria-pressed=true]{background:#163740;color:white}
+article{border-block:1px solid #a8b1aa;margin:24px 0;padding:20px 0}#rail{display:flex;height:62px;align-items:stretch;margin:20px 0 10px;justify-content:center;background:#deded5}
+i{background:#145e65;color:white;display:grid;place-items:center;font:16px monospace;border-right:1px solid #fff}i.gold{background:#e79932}i.open{background:#adbbb7;color:#163740}output{display:block;font:15px/1.6 monospace;margin:12px 0}input{width:100%;accent-color:#145e65}strong{color:#8d4500}
+</style>
+<header>31 / CR–293　•　DETACHED PRETEND</header>
+<h1>One Purchase, two offices</h1>
+<p>FT B · /05 · 27 YT · occasion 1　/　Actual standing stays TURN ZERO.</p>
+<nav><button>ZERO</button> <button>ONE · WITHIN</button> <button>TWO · ALONG WITH</button></nav>
+<article aria-live=polite>
+<small>HERE　→　OVER ACROSS　 /　 AXIAL DETAIL .450–.550</small>
+<div id=rail></div><output id=marks></output>
+<div id=note></div>
+<p><strong>Gold</strong> holds the same −.005 to +.005 about P. Gray shows available stock. The full ONE stays P ± .500d.</p>
+<small>SQUARE NORMAL　 /　 n·d = −.688646457</small>
+<p>.010 through the Square takes .014521239 along d. The .010312777 excess falls short by .004208463. Neutral bodily δ stays +.002476858445.</p>
+<label for=y>Elevation · 1.170 — 1.320</label>
+<input type=range id=y min=1170 max=1320 value=1275 step=5>
+<output id=pin></output></article>
+<button id=step>RE-STEP</button> <button id=hold>Withhold</button> <button id=dry>Dry RE-CLASP</button> <button id=back>BACK HERE</button>
+<output id=statusText></output>
+<script>
+const get=id=>document.getElementById(id), buttons=[...document.querySelectorAll('nav button')]
+let turn=0,under=false
+function draw(action='Regarding'){
+buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===turn))
+const w=[45,40,45][turn],flank='<i class="'+(turn?'':'open')+'" style="width:'+w+'%">.0'+w+'</i>'
+get('rail').innerHTML=flank+'<i class=gold style="width:5%"></i>'.repeat(2)+flank
+get('marks').textContent=(turn===1?'.455':'.450')+'　 .495　 P .500　 .505　 '+(turn===1?'.545':'.550')
+get('note').textContent=['Both halves available. No debit.','Two .040 shoulders include the central .010 in a total of .090.','Two .045 shoulders exclude the central .010. Count it once to reach .100.'][turn]
+const y=get('y').value/1000,t=(1.5465197123293954-y)/.688646456533651
+get('pin').textContent='Y '+y.toFixed(3)+' · DOWN '+(1.75-y).toFixed(3)+' · vertical available · line +'+t.toFixed(9)+(t>.5?' OUTSIDE':' inside')+' · COB mark NIL'
+get('statusText').textContent=action+' · '+(under?'FROM DOWN UNDER':'UP FOR PRETENDING')+' · post Δ 0 / 0° · no receipt'
+}
+buttons.forEach((b,i)=>b.onclick=()=>{turn=i;draw()})
+get('step').onclick=()=>{under=!under;draw('Same line')}
+get('hold').onclick=()=>draw('Withheld')
+get('dry').onclick=()=>draw('Dry only')
+get('back').onclick=()=>{turn=0;under=false;get('y').value=1275;draw()}
+get('y').oninput=()=>draw()
+draw()
+</script></html>
