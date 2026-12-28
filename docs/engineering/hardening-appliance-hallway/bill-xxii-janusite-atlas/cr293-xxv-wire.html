@@ -1,0 +1,79 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Station 31 · Return from above</title>
+<style>
+*{box-sizing:border-box}body{max-width:920px;margin:4vh auto;background:#f6f4ed;color:#173c42;font:16px/1.5 system-ui;padding:0 4%}
+h1{font:clamp(30px,6vw,52px) Georgia;margin:.3em 0}small,output{font:14px/1.5 monospace}output{display:block;white-space:pre-line;margin:12px 0}
+button,select,input{background:white;border:1px solid #36575a;border-radius:6px;font:inherit;color:inherit;padding:9px 10px;margin:3px 0}
+button{cursor:pointer}button[aria-pressed=true]{background:#15464d;color:white}
+article{border-block:1px solid #96aaa8;padding:14px 0;margin:18px 0}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(134px,1fr));gap:8px}input{width:100%}
+svg{background:#123840;width:100%;border-radius:8px}b{color:#97451e}label{display:block}#parent{border-left:6px solid #d7922a;padding-left:12px}
+</style>
+<small>31 / CR–293　 •　 DETACHED PRETEND　 •　 NO WRITE</small>
+<h1>Return from above</h1>
+<label>Surveyed Door <select id=door></select></label>
+<output id=source></output>
+<nav><button>ZERO</button> <button>ONE · WITHIN</button> <button>TWO · ALONG WITH</button></nav>
+<output id=parent></output>
+<article>
+<label>Trial placement <select id=mode><option>WITHIN</option><option>ALONGSIDE WITH</option></select></label>
+<p>Local elevation view. The trial translates both rectangles into one Door plane. Each dot is a proposed Footing at the upper edge midpoint. Dashed gold shows the succeeding opening.</p>
+<svg viewBox="0 0 600 265" role=img aria-label="Two trial rectangles, ceiling and opening"></svg>
+<section>
+<label>Footing 1<input type=number id=a step=.001 value=1.270></label>
+<label>Footing 2<input type=number id=b step=.001 value=1.280></label>
+<label>Ceiling<input type=number id=c step=.001 value=1.275></label>
+<label>Opening<input type=number id=o step=.001 value=1.280></label>
+<label>Shift TWO<input type=number id=x step=.01 value=0></label>
+</section>
+<button id=equal>Both at ceiling</button> <button id=swap>Swap heights</button> <button id=flip>Invert face</button> <button id=outside>Beyond rim</button>
+<output id=readings aria-live=polite></output>
+<button id=elect>Elect trial closure</button> <button id=setOpen>Set trial opening</button> <button id=office>RE-STEP</button>
+<button id=withhold>Withhold</button> <button id=dry>Dry RE-CLASP</button> <button id=undo>Reverse edit</button> <button id=back>BACK HERE</button>
+<output id=state></output>
+</article>
+<p><b>Original COB retained · actual mark NIL.</b> A dot at the ceiling is a displayed trial only. The original prepared tip stays at (3,.52,−2.5). The 1.750 invariant stays fixed. STEP is separate and bounded to 1.17–1.32.</p>
+<script>
+const data=[[50.71059313749964, [4.1609359488049815, 1.63, -2.0501433146141057], [5.498361316135508, 1.63, -0.9558861958891294]], [18.43494882292201, [3.4743416490252566, 1.63, -1.576975052924229], [4.020794323559794, 1.63, 0.06238297067938037]], [-29.054604099077146, [2.2715356032320515, 1.63, -1.6887640858176935], [1.4323275793635057, 1.63, -0.17818964285431171]], [-78.69006752597979, [1.5291289864636197, 1.63, -2.705825797292724], [-0.16534882482273883, 1.63, -2.3669302350354524]], [-144.46232220802563, [2.128142709421355, 1.63, -4.2206002068101025], [1.1237427179212052, 1.63, -5.626760194910311]], [156.80140948635182, [3.590878947868752, 1.63, -4.3787175450270865], [4.271585316479955, 1.63, -5.967032405119893]], [122.47119229084849, [4.265492231598161, 1.63, -3.805313238289739], [5.723368882279267, 1.63, -4.733052925086806]], [84.8055710922652, [4.493839809701556, 1.63, -2.864196380936222], [6.214778211410643, 1.63, -2.707747435326305]]]
+const $=id=>document.getElementById(id), buttons=[...document.querySelectorAll('nav button')]
+data.forEach((r,i)=>$('door').add(new Option('/0'+(i+1),i)))
+const ids=['door','mode','a','b','c','o','x'],defaults={turn:0,flip:false,elect:false,open:false,under:false,action:'Held'}
+let s={...defaults},historyStack=[]
+const saved=()=>({...s,values:ids.map(id=>$(id).value)})
+const origin=saved()
+function restore({values,...v}){s=v;ids.forEach((id,i)=>$(id).value=values[i]);draw()}
+let last=origin
+function change(fn){historyStack.push(last);fn();draw()}
+function reset(){s.elect=false;s.action='Held'}
+ids.forEach(id=>$(id).oninput=()=>change(()=>{if(id==='o')s.open=false;else reset();if(id==='door')s.open=false}))
+buttons.forEach((el,i)=>el.onclick=()=>change(()=>s.turn=i))
+$('swap').onclick=()=>change(()=>{let a=$('a').value;$('a').value=$('b').value;$('b').value=a;reset()})
+$('equal').onclick=()=>change(()=>{$('a').value=$('b').value=$('c').value;reset()})
+$('flip').onclick=()=>change(()=>{s.flip=!s.flip;reset()})
+$('outside').onclick=()=>change(()=>{$('x').value=.6;reset()})
+$('office').onclick=()=>change(()=>s.under=!s.under)
+$('setOpen').onclick=()=>change(()=>s.open=true)
+$('elect').onclick=()=>change(()=>s.elect=true)
+for(const id of ['withhold','dry'])$(id).onclick=()=>change(()=>{s.open=s.elect=false;s.action=$(id).textContent})
+$('undo').onclick=()=>{if(historyStack.length)restore(historyStack.pop())}
+$('back').onclick=()=>{historyStack=[];restore(origin)}
+function draw(){
+last=saved()
+const i=+$('door').value,[bearing,one,two]=data[i],side=$('mode').selectedIndex
+$('source').textContent='Native A · '+bearing.toFixed(6)+'° · ONE '+one.map(v=>v.toFixed(4)).join(' ')+' · TWO '+two.map(v=>v.toFixed(4)).join(' ')+'\n'+(i?'No directed opening receiver':'Opening ONE [0,0] only before confirmation')
+buttons.forEach((el,j)=>el.setAttribute('aria-pressed',j===s.turn))
+$('parent').textContent='FIRST 1 · .495–.505 fixed · '+['both HALVES available','.455–.545 includes the .010','.450–.495 plus .505–.550 excludes the .010'][s.turn]+'\n'+(s.under?'FROM DOWN UNDER':'UP FOR PRETENDING')+' · same P ± .500d · post Δ 0 / 0°'
+const [a,b,c,o,x]=ids.slice(2).map(k=>$(k).valueAsNumber)
+const ok=[a,b,c,o,x].every(Number.isFinite),u=side?-.15:0,v=(side?.15:0)+x
+const rim=.42-Math.abs(v)-.15,da=c-a,db=c-b
+const joint=ok&&!s.flip&&rim>=-1e-12&&a===c&&b===c
+$('elect').disabled=!joint;$('setOpen').disabled=!ok
+const X=q=>300+q*500,Y=q=>72-(q-1.275)*800
+const rect=(q,y,color)=>'<rect x="'+(X(q)-75)+'" y="'+Y(y)+'" width="150" height="160" stroke="'+color+'" fill="'+color+'" fill-opacity=".16" stroke-width="2"/><circle cx="'+X(q)+'" cy="'+Y(y)+'" r="6" fill="'+color+'"/>'
+document.querySelector('svg').innerHTML=ok?'<path d="M90 28V245 M510 28V245" stroke="#8babad"/>'+rect(u,a,'#76d6c5')+rect(v,b,'#f19e79')+'<path d="M90 '+Y(c)+'h420" stroke="white" stroke-width="2"/><path d="M90 '+Y(o)+'h420" stroke="#ffce6c" stroke-width="3" stroke-dasharray="9 5"/>':''
+const fmt=q=>(q>=0?'+':'')+q.toFixed(6)
+$('readings').textContent=ok?'C−F1 '+fmt(da)+' · C−F2 '+fmt(db)+' · '+(a===b?'level':a>b?'ONE higher':'TWO higher')+'\nFace '+(s.flip?'inverted · refused':'downward')+' · TWO stock margin '+fmt(rim)+' · lateral gap '+fmt(Math.abs(v-u)-.3)+'\nBoth at or past '+(a>=c&&b>=c)+' · exact finite pair '+joint+' · opening − ceiling '+fmt(o-c):'Enter all five numbers'
+$('state').textContent=s.action+' · closure '+(s.elect?'elected in trial':'unset')+' · opening '+(s.open?'set in trial':'unset')+' · TURN ZERO'
+}
+draw()
+</script></html>
