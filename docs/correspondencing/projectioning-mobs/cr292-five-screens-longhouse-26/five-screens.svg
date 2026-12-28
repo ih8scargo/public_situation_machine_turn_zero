@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1050" viewBox="0 0 1280 1050" role="img" aria-labelledby="title desc">
+<title id="title">Station 26 · Five Presentationing screens and LONGHOUSE Gallery</title>
+<desc id="desc">Source-plotted A section and roundabout plan. The same geometry is signed into B. Five office lanes identify native readers and the unbound owner-draft to Gallery output and NINTH Return.</desc>
+<style>
+text{font-family:system-ui,sans-serif;fill:#dce6ef}.title{font-size:29px;font-weight:680}.head{font-size:18px;font-weight:670}.label{font-size:14px}.small{font-size:12px}.mono{font-family:monospace;font-size:13px}.muted{font-size:13px;fill:#a0b2c3}.panel{fill:#132130;stroke:#34495c}.lane{fill:#182a3b;stroke:#3a5265}.cyan{fill:#75e3e2}.amber{fill:#ffd58e}.grid,.native,.aim,.hold,.wall,.stock,.gallery,.return{fill:none;stroke-linejoin:round}.grid{stroke:#435365;stroke-width:1}.native{stroke:#8ea5b9;stroke-width:1.5}.aim{stroke:#75e3e2;stroke-width:2.4}.hold{stroke:#ffbc83;stroke-width:2;stroke-dasharray:6 5}.wall{stroke:#f8d78d;stroke-width:3}.stock{stroke:#a994e2;stroke-width:2}.gallery{stroke:#8dccac;stroke-width:2}.return{stroke:#95b7ff;stroke-width:1.8;stroke-dasharray:4 4}
+</style>
+<defs><marker id="forward" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6z" fill="#75e3e2"/></marker><marker id="back" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6z" fill="#95b7ff"/></marker></defs>
+<rect width="1280" height="1050" fill="#0b1520"/>
+<text x="32" y="45" class="title">Five Presentationing screens · Station 26</text>
+<text x="34" y="72" class="muted">CR-292 · source geometry and ordinary producer / consumer crosswalk · AT REST YELLOW · TURN ZERO</text>
+<rect x="30" y="93" width="590" height="500" rx="12" class="panel"/>
+<rect x="641" y="93" width="609" height="500" rx="12" class="panel"/>
+<text x="50" y="124" class="head">A cross-section · OUT +Z, UP +Y</text>
+<text x="664" y="124" class="head">A roundabout plan · +X, +Z</text>
+<text x="50" y="147" class="muted">Orthographic projection across X. The Table and perch are off the Eye centerline.</text>
+<text x="664" y="147" class="muted">Gallery approach, Rooming doors, native faces and Cabinet envelope.</text>
+<polyline class="grid" points="49.90,533.00 465.70,533.00"/>
+<text x="45" y="537" class="small">Y 0</text>
+<polyline class="grid" points="49.90,439.00 465.70,439.00"/>
+<text x="45" y="443" class="small">Y 2</text>
+<polyline class="grid" points="49.90,345.00 465.70,345.00"/>
+<text x="45" y="349" class="small">Y 4</text>
+<polyline class="grid" points="49.90,251.00 465.70,251.00"/>
+<text x="45" y="255" class="small">Y 6</text>
+<polyline class="grid" points="49.90,157.00 465.70,157.00"/>
+<text x="45" y="161" class="small">Y 8</text>
+<text x="58" y="556" class="small">Z -3</text>
+<text x="135" y="556" class="small">Z -2</text>
+<text x="212" y="556" class="small">Z -1</text>
+<text x="289" y="556" class="small">Z 0</text>
+<text x="366" y="556" class="small">Z 1</text>
+<text x="443" y="556" class="small">Z 2</text>
+<polyline class="native" points="227.00,420.20 227.00,377.90"/>
+<polyline class="wall" points="227.00,377.90 276.00,347.99"/>
+<polyline class="gallery" points="276.00,347.99 345.30,347.99"/>
+<polyline class="stock" points="225.07,450.75 225.07,389.65"/>
+<polyline class="native" points="227.77,462.50 227.77,377.90"/>
+<polyline class="stock" points="227.00,366.62 227.00,331.84"/>
+<polyline class="aim" points="73.00,456.39 227.00,420.20" marker-end="url(#forward)"/>
+<polyline class="hold" points="73.00,456.39 227.77,456.39"/>
+<polyline class="aim" points="304.00,157.00 419.50,227.50" marker-end="url(#forward)"/>
+<polyline class="return" points="417.19,229.38 301.69,158.88" marker-end="url(#back)"/>
+<polyline class="return" points="150.00,392.00 258.89,325.53"/>
+<circle cx="73.00" cy="456.39" r="3.8" class="cyan"/><text x="54" y="443.39" class="small">EYE</text>
+<circle cx="73.00" cy="486.00" r="3.8" class="cyan"/><text x="59" y="502" class="small">fixed Seat</text>
+<circle cx="227.00" cy="420.20" r="3.8" class="cyan"/><text x="240" y="427.2" class="small">TWO Cross</text>
+<circle cx="227.00" cy="349.23" r="3.8" class="cyan"/><text x="101" y="335.23" class="small">NINTH readable Flat</text>
+<circle cx="304.00" cy="157.00" r="3.8" class="cyan"/><text x="182" y="172" class="small">NINTH trial perch</text>
+<circle cx="419.50" cy="227.50" r="3.8" class="cyan"/><text x="429.5" y="215.5" class="small">EIGHTH opening</text>
+<circle cx="419.50" cy="244.89" r="3.8" class="cyan"/><text x="432.5" y="248.89" class="small">COB</text>
+<circle cx="150.00" cy="392.00" r="3.8" class="cyan"/><text x="115" y="381" class="small">Table</text>
+<circle cx="258.89" cy="325.53" r="3.8" class="cyan"/><text x="273.8944443027283" y="313.53196256846456" class="small">Purchasing FIVE</text>
+<circle cx="251.50" cy="362.94" r="3.8" class="cyan"/><text x="267.5012499681139" y="368.9446915779045" class="small">LONGHOUSE</text>
+<text x="50" y="577" class="muted">A +Z face normal → B +Y′. Cyan is aimed. Amber dashes are the horizontal control.</text>
+<g transform="translate(123 -70.377778) scale(.9 .82222222)"><polyline class="gallery" points="1087.48,343.56 890.17,295.83 665.20,386.54 603.17,611.65 883.83,757.15 1112.32,686.08 1211.84,572.57 1195.11,439.05 1087.48,343.56"/>
+<polyline class="return" points="956.14,511.55 1087.48,343.56 890.17,295.83 956.14,511.55 956.14,511.55"/>
+<polyline class="native" points="1012.00,543.50 1198.00,543.50 1198.00,408.50 1012.00,408.50 1012.00,543.50"/>
+<polyline class="native" points="844.60,431.45 993.40,431.45 993.40,430.55 844.60,430.55 844.60,431.45"/>
+<polyline class="stock" points="869.40,432.53 968.60,432.53 968.60,432.13 869.40,432.13 869.40,432.53"/>
+<polyline class="wall" points="891.10,431.00 946.90,431.00 946.90,402.36 891.10,402.36 891.10,431.00"/>
+<polyline class="gallery" points="891.10,402.36 946.90,402.36 946.90,361.86 891.10,361.86 891.10,402.36"/>
+<polyline class="aim" points="919.00,521.00 919.00,431.00"/>
+<polyline class="wall" points="1123.24,375.29 1156.22,404.55 1156.22,404.55 1123.24,375.29 1123.24,375.29"/>
+<circle cx="1139.73" cy="389.92" r="3.8" class="amber"/><text x="1144.732621732787" y="383.9197774167466" class="small">/01</text>
+<polyline class="wall" points="984.48,318.65 1033.89,330.60 1033.89,330.60 984.48,318.65 984.48,318.65"/>
+<circle cx="1009.19" cy="324.62" r="3.8" class="amber"/><text x="1014.1881588680021" y="318.62255730354366" class="small">/02</text>
+<polyline class="wall" points="757.73,349.23 803.26,330.87 803.26,330.87 757.73,349.23 757.73,349.23"/>
+<circle cx="780.49" cy="340.05" r="3.8" class="amber"/><text x="785.4946360278541" y="334.0494438428417" class="small">/03</text>
+<polyline class="wall" points="634.23,498.94 644.45,461.87 644.45,461.87 634.23,498.94 634.23,498.94"/>
+<circle cx="639.34" cy="480.40" r="3.8" class="amber"/><text x="644.3383912929496" y="474.4039600263959" class="small">/04</text>
+<polyline class="wall" points="774.42,700.43 732.04,678.46 732.04,678.46 774.42,700.43 774.42,700.43"/>
+<circle cx="753.23" cy="689.44" r="3.8" class="amber"/><text x="758.2308671513138" y="683.4428285397942" class="small">/05</text>
+<polyline class="wall" points="1055.28,703.82 1007.41,718.71 1007.41,718.71 1055.28,703.82 1055.28,703.82"/>
+<circle cx="1031.35" cy="711.26" r="3.8" class="amber"/><text x="1036.3457839547787" y="705.2630212137379" class="small">/06</text>
+<polyline class="wall" points="1173.59,616.19 1145.63,648.08 1145.63,648.08 1173.59,616.19 1173.59,616.19"/>
+<circle cx="1159.61" cy="632.13" r="3.8" class="amber"/><text x="1164.612256301197" y="626.133226883984" class="small">/07</text>
+<polyline class="wall" points="1200.67,483.44 1205.39,521.08 1205.39,521.08 1200.67,483.44 1200.67,483.44"/>
+<circle cx="1203.03" cy="502.26" r="3.8" class="amber"/><text x="1208.0287424845892" y="496.25910056919867" class="small">/08</text>
+<circle cx="919.00" cy="521.00" r="3.8" class="cyan"/><text x="871" y="536" class="small">Seat / Eye</text>
+<circle cx="919.00" cy="431.00" r="3.8" class="cyan"/><text x="828" y="424" class="small">TWO / Glass</text>
+<circle cx="919.00" cy="318.50" r="3.8" class="cyan"/><text x="884" y="319.5" class="small">COB</text>
+<circle cx="1105.00" cy="476.00" r="3.8" class="cyan"/><text x="1112" y="466" class="small">Table</text>
+<circle cx="1229.00" cy="412.36" r="3.8" class="cyan"/><text x="1235" y="416.3603896932107" class="small">FIVE</text>
+<circle cx="1105.00" cy="543.50" r="3.8" class="cyan"/><text x="1125" y="559.5" class="small">Cabinet</text>
+<circle cx="919.00" cy="361.86" r="3.8" class="cyan"/><text x="841" y="351.8621753605" class="small">ROUNDABOUT</text>
+</g><text x="664" y="577" class="muted">Rooming doors are plan addresses. The dashed triangle marks ROOMING/01.</text>
+<rect x="30" y="610" width="1220" height="126" rx="12" class="panel"/>
+<text x="50" y="638" class="head">Signed geometry and finite controls</text>
+<text x="50" y="663" class="mono">B(x,y,z) = (x+3, z+5.02, .40−y)   ·   B⁻¹(X′,Y′,Z′) = (X′−3, .40−Z′, Y′−5.02)</text>
+<text x="50" y="686" class="mono">Far Glass  t=.9875 / return .0125   ·   A ΔY=−.009625   ·   B ΔZ′=+.009625   ·   .01 reserved</text>
+<text x="50" y="709" class="muted">LONGHOUSE extension hits the plane at t=.268293, UV (.5, −2.299534), outside the square. Carried FOUR center t=1, outside U=1.0625.</text>
+<rect x="30" y="750" width="1220" height="267" rx="12" class="panel"/>
+<text x="50" y="778" class="head">Five functional offices · proposed conjoint reading</text>
+<text x="53" y="802" class="muted">OFFICE</text>
+<text x="397" y="802" class="muted">NATIVE PRODUCER / ADDRESS</text>
+<text x="823" y="802" class="muted">CONSUMER / RETURN</text>
+<rect x="48" y="814" width="1182" height="31" rx="12" class="lane"/>
+<text x="61" y="835" class="label">ONE  Situationing STAGING</text>
+<text x="397" y="835" class="small">HERE / Waistband / stage · elected Gallery plan</text>
+<text x="823" y="835" class="small">Finite staging read and source-labelled locality</text>
+<rect x="48" y="850" width="1182" height="31" rx="12" class="lane"/>
+<text x="61" y="871" class="label">TWO  YT TOWARD YT Return</text>
+<text x="397" y="871" class="small">Signed native frame, receiving plane and bearing</text>
+<text x="823" y="871" class="small">Reciprocal address / bearing or exact withholding</text>
+<rect x="48" y="886" width="1182" height="31" rx="12" class="lane"/>
+<text x="61" y="907" class="label">THREE  COB OUT-Reading-Menting</text>
+<text x="397" y="907" class="small">COB Consoling · prospective Diorama / Cabinet read</text>
+<text x="823" y="907" class="small">Same-result out-read for beholding, NINTH return</text>
+<rect x="48" y="922" width="1182" height="31" rx="12" class="lane"/>
+<text x="61" y="943" class="label">FOUR  LONGHOUSE / Human Consoling</text>
+<text x="397" y="943" class="small">Human draft → ROOMING / Pocketing · .90 Wall</text>
+<text x="823" y="943" class="small">Source-bound appointment FOR Gallery</text>
+<rect x="48" y="958" width="1182" height="31" rx="12" class="lane"/>
+<text x="61" y="979" class="label">FIVE  Human Surfacing</text>
+<text x="397" y="979" class="small">Bounded owner extent · Table · TWO and FIVE</text>
+<text x="823" y="979" class="small">Prospective projection, elected bearing and inverse</text>
+<text x="33" y="1038" class="muted">Pinned sources and paired tests are in return.md. Geometry independently recalculated. Gallery-to-COB same-occurrence wiring and fitted mount await qualification.</text>
+</svg>
