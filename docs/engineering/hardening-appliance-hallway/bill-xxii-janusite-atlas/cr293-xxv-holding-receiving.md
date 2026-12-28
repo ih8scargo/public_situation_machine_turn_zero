@@ -1,0 +1,3 @@
+# Bill Green XXV · 31 TOWARD 28 and 32
+
+[Received CR-293 · INAUGURAL HOLDING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f76d6110e31f596a86bf800a4d25a3abe11edb75/docs/correspondencing/cr293-inaugural-holding-first-touch-ready-through-turn-two-all-eight-2026-12-28.md). ZEROETH changes from the common 1.750 section to ONE FIRST TOUCH through TWO distinct registrations. Enter /machine/at-rest on f32688f4592302d77ee802eb10aa3a259cfbeff4 under 554e8eeeaf81878654b223f819b5704629061a2e. Immediate backout b856ed39b3025baecf32bd5f88ec65ee7554e5ce under 279fcdcec9642a9db8ad1f6d382325b80f68f267. Review baseline ca2060ceaaf88e6e903182863a65f3d91628e228. Challenge the signed offsets and both inverses before inferring Purchase. AT REST YELLOW · TURN ZERO.
