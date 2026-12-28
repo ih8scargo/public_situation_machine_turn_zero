@@ -1694,3 +1694,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Bill Green XXV · [ROUNDABOUT Return](bill-xxii-janusite-atlas/cr293-xxv-roundabout-return.md).
 - Bill Green XXV · [DRAWBRIDGE Receiving](bill-xxii-janusite-atlas/cr293-xxv-drawbridge-receiving.md).
 - Bill Green XXV · [Drawbridge and HALF Return](bill-xxii-janusite-atlas/cr293-xxv-drawbridge-return.md).
+- Bill Green XXV · [HALF and ONE FROM THERE Receiving](bill-xxii-janusite-atlas/cr293-xxv-there-receiving.md).
