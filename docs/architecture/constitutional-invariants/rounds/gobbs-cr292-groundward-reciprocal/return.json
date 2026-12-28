@@ -1,0 +1,264 @@
+{
+  "entry": {
+    "commit": "d8210a8e5bb5adebf3c25e9cb7f8a68aa4fd6ac6",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr292-groundward-reciprocal/entry.json"
+  },
+  "candidate": "c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5",
+  "executable": {
+    "commit": "c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5",
+    "profile": "gobbs-cr292-groundward-reciprocal"
+  },
+  "register": {
+    "commit": "c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/appliance-encompassing-cards.js",
+    "assets/js/at-rest-aperture.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr292-groundward-reciprocal/entry.json",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/README.md",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/groundward-reciprocal.svg",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/index.html",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/render.py",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/standing-geometry.exs",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/standing-geometry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-groundward-reciprocal.json",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_groundward_reciprocal.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+    "test/browser/cr292_groundward_reciprocal.mjs",
+    "test/public_situation_machine_turn_zero/architecture/at_rest_groundward_reciprocal_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "holds": [
+    "Keep the exact originating first receipt, FILE, TERM, TURN, original E and P, .01, Seat, Eye and earlier independent returns.",
+    "Keep recorded Wall and optical measurements as comparisons. Gallery input has no named Wall prerequisite or fixed count of screen views.",
+    "Preserve same-occurrence supported receiving mate, physical UPSTAGING, alternate Pocketing, general POOFING, finite last-edge and protected screen sweep, operative SOUNDING, material LOCK and acquisition as separate holds.",
+    "Preserve proposed Letter I language as proposal and preserve protection for all operative conditions.",
+    "Treat equal-unit 26/25 placement, maximum prospective amount, 360-degree dial and Grip as read-only comparisons until their distinct source, receiving support and execution qualify.",
+    "Retain the original P and occurrence; hold J repinning, physical second Pocketing support, fitted Footings and Class Bell SOUNDING until their signed witnesses qualify.",
+    "Keep the historical TWENTY-NINE count and fitted TENTH corner open independently while registering existing signed readback.",
+    "Four ordered CAP candidates and opposite envelope marks remain separate from appointed same-occurrence 1.750 pairs and fitted ROOMING/05 support."
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "First receipt, original E and P, and the .01 reserve remain in their source custody."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "First ordinal and same-owner successor protections retained and exercised."
+    },
+    "CI-010": {
+      "standing": "integrated",
+      "account": "Four signed CAP rises, stock boundaries, Groundward candidates and historical Body are separately addressed."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Native TWO, FIVE and TENTH readbacks retain distinct sources and fitment gates."
+    },
+    "CI-018": {
+      "standing": "integrated",
+      "account": "Signed historic Seat yaw, frame conversion, independent fixed camera and plan turn are measured separately."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Existing finite Glass and the admitted same-occurrence receiving rule stay in their existing sources."
+    },
+    "CI-041": {
+      "standing": "integrated",
+      "account": "Current recognized ordinary signed Cards and elected Gallery Doors consume the comparison."
+    },
+    "CI-044": {
+      "standing": "integrated",
+      "account": "Motor Cards restores focus to the invoking control and recovers entering view, selection and Standing."
+    },
+    "CI-105": {
+      "standing": "integrated",
+      "account": "Connected wide pointer, phone touch and square keyboard exercised ordinary read and view Return."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Unregistered ROOMINGS, wrong opening ordinal, stale geometry and foreign ownership retain refusal."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Appointed extent mates, independent B, mounted receiving and fitted TENTH, J and /05 remain unset."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Verify the hosted branch gate against the exact committed seal."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent Station 30 sealed the entering executable with comparative geometry and earlier confirmation and successor controls. Independent replay of the changed executable remains due."
+    },
+    "local": {
+      "result": "passed",
+      "account": "26 focused native and 355 JavaScript tests passed. Inherited local Invariants gates through Eighteenth passed.",
+      "evidence": {
+        "commit": "5bc3ada2d3f5d3986a37a59d493077de3124ce80",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/groundward-reciprocal-return.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact connected ordinary pointer, touch and keyboard verify signed Card and Gallery readbacks, Motor Cards opener after Return, and retained entering view and Standing. All eight Door regressions and own successor with retained first passed. U13 controls passed.",
+      "evidence": {
+        "commit": "5bc3ada2d3f5d3986a37a59d493077de3124ce80",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/groundward-reciprocal-return.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Inherited preflight, exact protected sources and local gate through Eighteenth passed.",
+      "evidence": {
+        "commit": "5bc3ada2d3f5d3986a37a59d493077de3124ce80",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/groundward-reciprocal-return.md"
+      }
+    }
+  },
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr292-groundward-reciprocal.json"
+}
