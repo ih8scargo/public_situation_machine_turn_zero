@@ -1691,3 +1691,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Bill Green XXV · [Inaugural Holding Receiving](bill-xxii-janusite-atlas/cr293-xxv-holding-receiving.md).
 - Bill Green XXV · [Inaugural Holding Return](bill-xxii-janusite-atlas/cr293-xxv-holding-return.md).
 - Bill Green XXV · [ROUNDABOUT Receiving](bill-xxii-janusite-atlas/cr293-xxv-roundabout-receiving.md).
+- Bill Green XXV · [ROUNDABOUT Return](bill-xxii-janusite-atlas/cr293-xxv-roundabout-return.md).
