@@ -1,0 +1,78 @@
+{
+  "office": "Gobbs FROM HERE · CR-292 Register What Stands",
+  "authority": {
+    "commit": "212b97afbc4d63a5aa606bd38dda816bcf820d1c",
+    "path": "docs/correspondencing/cr292-recommissioning-register-standing-geometry-two-five-ten-body-a-b-all-eight-2026-12-27.md",
+    "section": "28 — Gobbs · sole integrated Constructioning",
+    "sha256": "dcb0c166cac1c814df792ef92fb5b7aed0f74c9b98b79282079e8fb68cf491cc"
+  },
+  "antecedent": "2b08a652cf5a53da461e419a83e7b052caa91fe2",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "gobbs-cr292-register-standing"
+  },
+  "holds": [
+    "Keep the exact originating first receipt, FILE, TERM, TURN, original E and P, .01, Seat, Eye and earlier independent returns.",
+    "Keep recorded Wall and optical measurements as comparisons. Gallery input has no named Wall prerequisite or fixed count of screen views.",
+    "Preserve same-occurrence supported receiving mate, physical UPSTAGING, alternate Pocketing, general POOFING, finite last-edge and protected screen sweep, operative SOUNDING, material LOCK and acquisition as separate holds.",
+    "Preserve proposed Letter I language as proposal and preserve protection for all operative conditions.",
+    "Treat equal-unit 26/25 placement, maximum prospective amount, 360-degree dial and Grip as read-only comparisons until their distinct source, receiving support and execution qualify.",
+    "Retain the original P and occurrence; hold J repinning, physical second Pocketing support, fitted Footings and Class Bell SOUNDING until their signed witnesses qualify.",
+    "Keep the historical TWENTY-NINE count and fitted TENTH corner open independently while registering existing signed readback."
+  ],
+  "fitments": [
+    {
+      "id": "AC-01",
+      "affordmenting": "Carry the exact native first opening, signed A/B source and ordinary Return.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "affordmenting": "Carry the exact native first opening, signed A/B source and ordinary Return.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-31",
+      "affordmenting": "Carry the exact native first opening, signed A/B source and ordinary Return.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "affordmenting": "Carry the exact native first opening, signed A/B source and ordinary Return.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    }
+  ]
+}
