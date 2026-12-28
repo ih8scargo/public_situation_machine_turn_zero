@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 28 Pacific · **[CR-293 continuing · INAUGURAL HOLDING · FIRST TOUCH · TWO LOCKINGS · ready through TURN TWO · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f76d6110e31f596a86bf800a4d25a3abe11edb75/docs/correspondencing/cr293-inaugural-holding-first-touch-ready-through-turn-two-all-eight-2026-12-28.md)** · Medium XXXVII 8758234b, Correspondencing Flag FROM HERE at 32 TOWARD XXVI OVER ACROSS. 1.750 continues. FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · **[CR-293 continuing · 1.750 Elevationings · TWO joints TOWARD TWO joints · U13 · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/473a14881177bfa6d7412732e99a6091f1f964b5/docs/correspondencing/cr293-1750-elevations-two-joints-reliable-ceiling-all-eight-2026-12-28.md)** · Human-appointed Medium XXXVII 8758234b carries the CR-293 Correspondencing Flag FROM HERE at 32 TOWARD XXVI OVER ACROSS. Gallery continues. Wire supported pieces progressively. Ceiling election held. FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · [Medium XXXVII 6b3244c6 · Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/282f80349e0435eaccf32ecac42f8953be6387a0/docs/correspondencing/receiving-medium-6b3244c6-cr293.md) · Station 32 ALONGSIDE · NO FLAG · CR-293 Gallery continues · AT REST YELLOW · TURN ZERO.
