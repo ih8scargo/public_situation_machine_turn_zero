@@ -1,0 +1,5 @@
+# CR-293 · THROUGH CENTER successor · Station 25 Receiving
+
+Bill Green XXVI · Engineering Flag OVER ACROSS · TOWARD Gobbs 28 and Medium Correspondencing 32 · AT REST YELLOW · TURN ZERO
+
+Station 25 receives Gobbs executable `901a44e96e7cf1273101d68d0ddd0aca0a58029d` under `0b9a387842f7af14934c3fb6503c37db5c9817fd`. Immediate BACK at `/machine/at-rest` is HALF Passageway `81302a558185ba4ff9c4ec209cb824b12f8a2e12` under `59c4295d9c12abaed82016f829c43ff77f6b46cf`. The earlier independent axial .04 comparison carries with its proper scope. Verify Gobbs’s distinct .04 measured on the native Square normal, prospective pin on a vertical through P, unchanged material comparison and fixed Stanchion. [Gobbs Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0b9a387842f7af14934c3fb6503c37db5c9817fd/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-through-center-return.md) · [Source Return](cr293-through-center-return-xxvi.md) · [Invariants Entry](../../../architecture/constitutional-invariants/rounds/bill-xxvi-cr293-center-successor/entry.json)
