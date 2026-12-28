@@ -1,9 +1,9 @@
-"""Run in the compiled d70200bb checkout with MIX_ENV=test and NumPy."""
+"""Run in the compiled 67655c21 checkout with MIX_ENV=test and NumPy."""
 import json
 import subprocess
 import numpy as np
 
-cut = 'd70200bbf47d9508ab47de98093b9839abf921f8'
+cut = '67655c21fcbde38c6eb39a59c536e2ec3118b738'
 assert subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip() == cut
 probe = r"""
 alias PublicSituationMachineTurnZero.Architecture.{CardMotor,CardRelationings,
@@ -34,7 +34,7 @@ for {_face,role} <- [{"B",:tf},{"A",:ft}] do
     true = t["ordinal"] == i and t["traversaling_purchase"] == initial["traversaling_purchase"]
   end
 end
-for {y,v,want} <- [{60,92,true},{60,300,true},{60,320,true},{60,0,false},{320,60,false}] do
+for {y,v,want} <- [{60,92,false},{60,300,false},{60,320,true},{60,0,false},{320,60,false}] do
   ^want = AtRestRestep.upper_sweep?([300,y],[300,v])
 end
 for owner <- ~w(first second), i <- 9..0//-1 do
@@ -51,6 +51,11 @@ for owner <- ~w(first second), i <- 9..0//-1 do
       {:error,^why} = EncompassingCards.read(Map.put(req,k,v),c,things)
     end
     {:ok,t} = EncompassingCards.read(req,c,things)
+    nav = t.nav_regard
+    true = nav.card == t.card and nav.total == 6 and is_nil(nav.cob_course)
+    true = is_nil(nav.permanent_stock_length) and is_nil(nav.anchored_turn_index)
+    true = Enum.zip(nav.interval,[i*0.6,(i+1)*0.6]) |> Enum.all?(fn {a,b} -> abs(a-b)<1.0e-12 end)
+    true = nav.path == [t.direction.from,t.direction.toward]
     binding = t.square_office_binding
     true = t.shared_seat.material_delta == 0 and binding.material_effect == :none and is_nil(binding.mounting)
     true = length(binding.relations) == 16
@@ -124,6 +129,16 @@ for data in (b,a):
     close(np.cross(v,-v),0)
     close(v@(-v),-1)
     assert f['standing']=='parallel-miss' and f['parameter'] is None and f['support'] is None
+    line = f['lineReturn']
+    assert line['real'] is None
+    close(line['pretending']['points'],[lead,exit,end])
+    close(line['pretending']['return'],[end,exit,lead])
+    close(line['reverseDirectionGap'],g)
+    close(line['oppositeNormalGap'],-g)
+    close(line['projectedControl']['planeGap'],0)
+    close(line['projectedControl']['signedIncidence'],0)
+    close(f['valveEntry']['point'],exit)
+    close(f['valveEntry']['uv'],[.5,.5])
     z = f['finiteParallel']
     close(np.hypot(g,z['signedLateralExcess']),z['segmentDistance'])
     print('gap',g,'finite',z['segmentDistance'],'projected lateral',z['signedLateralExcess'])
@@ -168,7 +183,7 @@ if '--desktop' in sys.argv:
      page.wait_for_timeout(3000)
      q=lambda x:page.locator('#ninth-course-'+x)
      root=page.locator('#at-rest')
-     assert root.get_attribute('data-build')=='d70200bbf47d9508ab47de98093b9839abf921f8'
+     assert root.get_attribute('data-build')=='67655c21fcbde38c6eb39a59c536e2ec3118b738'
      def state():
       return [root.get_attribute('data-'+n) for n in ['standing','encompassing-context']]+[page.locator('#at-rest-aperture').get_attribute('data-view')]
      before=state()
@@ -179,6 +194,10 @@ if '--desktop' in sys.argv:
      assert q('back').is_disabled()
      q('card').select_option('9')
      at(9,'A')
+     q('nav').locator('summary').click()
+     assert q('nav-interval').is_visible() and q('nav-bearing').is_visible()
+     assert '6.00 → 5.40' in q('nav-interval').inner_text()
+     print('direct',q('nav-interval').inner_text(),q('nav-bearing').inner_text())
      assert q('next').is_disabled()
      q('square-relationing').locator('summary').click()
      ids=q('square-from').locator('option').all_text_contents()
@@ -210,7 +229,7 @@ if '--desktop' in sys.argv:
         at(i,s)
        for j in range(4):
         for k in range(4):pair(j,k)
-       print(i,s,'16')
+       print(i,s,'16',q('nav-interval').inner_text()[:55])
       q('reciprocal').click()
       at(i,'B')
      for i in range(1,10):
@@ -233,7 +252,7 @@ if '--touch' in sys.argv:
      page.wait_for_timeout(3000)
      q=lambda x:page.locator('#ninth-course-'+x)
      root=page.locator('#at-rest')
-     assert root.get_attribute('data-build')=='d70200bbf47d9508ab47de98093b9839abf921f8'
+     assert root.get_attribute('data-build')=='67655c21fcbde38c6eb39a59c536e2ec3118b738'
      def state():
       return [root.get_attribute('data-'+n) for n in ['standing','encompassing-context']]+[page.locator('#at-rest-aperture').get_attribute('data-view')]
      before=state()
@@ -244,6 +263,10 @@ if '--touch' in sys.argv:
      assert q('back').is_disabled()
      q('card').select_option('9')
      at(9,'A')
+     q('nav').locator('summary').click()
+     assert q('nav-interval').is_visible() and q('nav-bearing').is_visible()
+     assert '6.00 → 5.40' in q('nav-interval').inner_text()
+     print('direct',q('nav-interval').inner_text(),q('nav-bearing').inner_text())
      assert q('next').is_disabled()
      q('square-relationing').locator('summary').tap()
      ids=q('square-from').locator('option').all_text_contents()
@@ -268,6 +291,8 @@ if '--touch' in sys.argv:
      print("present", [x is not None for x in before])
      q('back').tap()
      at(8,'B')
+     assert 'DOWN THROUGH' in q('nav-interval').inner_text() and '5.40 → 4.80' in q('nav-interval').inner_text()
+     print('back',q('nav-interval').inner_text())
      q('next').tap()
      at(9,'B')
      q('return').tap()

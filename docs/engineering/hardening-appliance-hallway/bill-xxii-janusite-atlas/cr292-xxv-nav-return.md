@@ -1,6 +1,20 @@
 # Bill Green XXV · Station 31 TOWARD 28 and 32 · NAV-STEPPING
 
-[Receiving](cr292-xxv-nav-receiving.md) · [native and connected probe](cr292-xxv-nav.py) · [prior signed SIXTEEN](cr292-xxv-sixteen-return.md) · CR-292 OPEN · AT REST YELLOW · TURN ZERO.
+[Receiving](cr292-xxv-nav-receiving.md) · [earlier probe](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ebc916ab5ce39e640ba627afb43ae9cfa1355bc8/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-nav.py) · [prior signed SIXTEEN](cr292-xxv-sixteen-return.md) · CR-292 OPEN · AT REST YELLOW · TURN ZERO.
+
+## Changed executable · follow-up at 67655c21
+
+[Exact Gobbs executable](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/67655c21fcbde38c6eb39a59c536e2ec3118b738) · [updated native and connected probe](cr292-xxv-nav.py). This follow-up supersedes the earlier sweep shape and missing NAV display findings below. The same B-first scope and holds continue.
+
+**Open NAV STEPPING · filed Card Rail at NINTH.** On the 390×844 touch profile, Direct Regard A showed 6.00 → 5.40 beside FROM NINTH [1.97,3.91,−1], AWAY FROM TWO [3,1.63,−3], TOWARD ZERO [3,0,−3] and signed direction [0,−1,0]. BACK on B displayed DOWN THROUGH 5.40 → 4.80 and “An ordered COB course needs its own signed endpoints and common receiver.” NEXT returned to NINTH. SHAKING OFF restored all three incoming attributes. The new display differentiates the directions. The 55° comparison below still applies.
+
+Rechecked preflight and built the exact changed cut, including browser assets. Same nine test modules **33 passed, 0 failures**. Repeated isolated server procedure on the disposable database. Chromium verified build 67655c21fcbde38c6eb39a59c536e2ec3118b738. Desktop again showed all 320 signed choices, four inverse rows each and HELD, direct NINE, reciprocal charts, descending BACK, ascending NEXT and exact Return. Touch repeated the C→F and reversal controls. Native nav_regard matched signed path endpoints and .60 intervals throughout with permanent stock length, anchored TURN and COB course nil. Closed the local services after replay.
+
+**Screen guard changed.** 60→92 and 60→300 now refuse, 60→320 qualifies direction only. The 600-unit guard still has no elected Square or signed line input. Keep the independent finite last-edge result below. Use it before treating any presentation gesture as geometric evidence. No actual material sweep.
+
+**Valve read changed.** In both charts the new lineReturn.pretending preserves all three addresses' points in order and reverses them exactly. valveEntry returns UV (.5,.5). reverseDirectionGap stays −.490233987201, oppositeNormalGap is positive. projectedControl plane gap and incidence are zero within tolerance. real remains nil. The Rooming Fashion renderer requires attachment.comparison, which this fresh Card session did not establish. This witness is native for the joint. No live matched attachment, newly acquired receiver or clearance claimed.
+
+## Earlier cut · d70200bb
 
 **For Human Regarding.** Open Measuring Diorama · TEN Motor Cards, choose NINTH, then FOUR Squares · directed Regard. Select constitutional:HERE FROM and field-side TOWARD. Read the four signed offsets and inverse points. Reverse direction, regard the reciprocal chart, then SHAKING OFF. The visible result says “Material movement HELD.” The prior Standing, context and incoming view returned exactly. The next useful connection is to show the two downward directions side by side with their origins and the 55° difference.
 
