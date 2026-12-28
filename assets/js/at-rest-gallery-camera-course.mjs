@@ -98,7 +98,7 @@ export function galleryCameraCourse({tag, button, select, labeled, point, number
     if (!visited.length) visited.push(current.door)
     station.textContent = `${current.door} · stop ${index + 1} of ${path().length} · PRETEND · history ${visited.join(" → ")}`
     const b = current.bearings
-    bearing.textContent = `CENTER→Q ${number(b.middle)}° · EYE→Door ${number(b.seated)}° · Door→TABLE ${number(b.door_table)}° · TABLE→Door ${number(b.table_door)}° · TABLE→TWO raw ${number(b.raw)}° · turned LEFT ${number(b.offset)}°. M ${point(current.middle)} · Q ${point(current.shell.point)} · shell ${current.shell.faces.join(" + ")}.`
+    bearing.textContent = `Native A plan · CENTER→Q ${number(b.middle)}° · EYE→Door ${number(b.seated)}° · Door→TABLE ${number(b.door_table)}° · TABLE→Door ${number(b.table_door)}° · TABLE→TWO raw ${number(b.raw)}° · turned LEFT ${number(b.offset)}°. M ${point(current.middle)} · Q ${point(current.shell.point)} · shell ${current.shell.faces.join(" + ")}.`
     aim.textContent = `${camera.id} · ${camera.source} · origin ${point(camera.origin)} · target ${point(camera.target)} · forward ${point(camera.forward)} · RIGHT / UP / back ${camera.axes.map(point).join(" / ")} · pitch ${number(camera.pitch)}° · hand ${number(camera.handedness)} · finite depth ${number(camera.depth)} · ${camera.state} · first stock ${point(camera.obstruction)}.`
     if (camera.structural_table) aim.textContent += ` Structural TABLE ${point(camera.structural_table)} · finished TABLE ${point(camera.finished_table)} · return residual ${number(camera.mount_inverse)}.`
     transfer.textContent = (d
@@ -108,7 +108,7 @@ export function galleryCameraCourse({tag, button, select, labeled, point, number
     lily.textContent = `Lily Pads ${course.lily.order.join(" → ")} OVER ACROSS ${course.lily.order.join(" → ")} · signed filed intervals ${course.lily.endpoints.map(pair => pair.map(point).join(" → ")).join(" / ")}. M schedule assignment and mounted next LANDINGING NIL.`
     bellows.textContent = `${slice.office} · ${number(slice.filed_elevation)} · origin ${point(slice.from)} · direction ${point(slice.direction)} · ${cuts(slice.original)}.` +
       (slice.preview ? ` YT +.005 PRETEND · ${cuts(slice.preview)}.` : "") +
-      (current.door === "ROOMING/05" ? ` /05 original EYE boundary depths ${point(course.fifth_controls.eye.ordered.map(mark => mark.camera_depth))} · TABLE clipped interval ${number(course.fifth_controls.table.clipped_span)}.` : "")
+      (current.door === "ROOMING/05" ? ` Inherited EYE deflection depths ${point(course.fifth_controls.eye.ordered.map(mark => mark.camera_depth))} · /05 TABLE clipped interval ${number(course.fifth_controls.table.clipped_span)}.` : "")
     const e = framing?.editable_camera
     editable.textContent = e ? `Editable TWO at retained ${e.door} · target ${point(e.target)} · signed dot ${number(e.pivot.test)} · LEFT ${point(e.pivot.offset)}. Original FIRST and File held in this ROOMING.` : ""
     ahead.disabled = index === path().length - 1
