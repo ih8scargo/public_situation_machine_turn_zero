@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestFoldedSquare,
     AtRestDeflectioning,
     AtRestGalleryCourse,
+    AtRestElevationings,
     AtRestPreReference,
     AtRestArrangement,
     AtRestBoundedFurnishing,
@@ -1139,6 +1140,18 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
        context: socket.assigns.context,
        arrangements: AtRestArrangement.read(socket.assigns.owner)
      }, socket}
+  end
+
+  def handle_event("at-rest-elevationings", %{"chart" => chart, "mode" => mode, "degrees" => degrees} = params, socket) do
+    socket = refresh_context(socket)
+
+    with :recognized <- socket.assigns.identity,
+         %{} <- seated_rooming(socket, params),
+         %{} = elevationings <- AtRestElevationings.read(chart, mode, degrees) do
+      {:reply, %{elevationings: elevationings}, socket}
+    else
+      _ -> {:reply, %{refusal: "Recover the signed ROOMING and a bounded PRETEND hinge address."}, socket}
+    end
   end
 
   def handle_event("at-rest-gallery-course", params, socket) do
