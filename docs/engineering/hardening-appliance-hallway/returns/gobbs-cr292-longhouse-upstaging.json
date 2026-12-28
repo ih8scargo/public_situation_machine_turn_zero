@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "edca87d3ee1a158bcc795f6904a57a4aed57cffa",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-longhouse-upstaging.json"
+  },
+  "candidate": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The current recognized Gallery choice and exact view Return worked in both signed profile orders."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "The Gallery reads existing source offices and preserves signed all-Square selection without imposing named Walls."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "FIRST receipt and proper signed SIX persisted as prospective FIVE and its exact inverse were read on both eligible Pocketings."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Physical mounted FIVE, UPSTAGING, E receiver and consequential material authority remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "61 focused native tests and 355 JavaScript tests passed on the exact executable. Warnings-checked compile, Rails and signed geometry checks, 137-dependency preflight and Eighteenth local Invariants passed. The broad earlier NAV run still recorded the inherited SOUNDING asset refusal. The reciprocal SIX number-format error from the initial candidate was corrected at the identical native coordinate and tested again in both chart orders.",
+      "evidence": {
+        "commit": "a16449610ee042cc0292daabd19ab1b437b0b3d3",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/longhouse-upstaging-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact served desktop A-first exercised Pocketing 01 at [0,0], appointing .0555855604 EX-TENT. Portrait and landscape touch B-first independently authenticated the prepared successor Pocketing 02 at [0.12,−0.08], appointing .1095347733 EX-TENT while retaining the original Pocketing 01 receipt. Both signed orders read the Voice/Cage source, native Seat-to-SIX with zero inverse residual, prospective FIVE with zero readback residual, COB result and downward/reciprocal NINTH. The Gallery choice left the historical locality TWO action disabled in the successor fixture. A wrong locality, foreign Holding, stale frame and over-limit amount refused. Exact Return recovered the entering Standing and view at TURN ZERO. Both fixture scopes lacked a current original E receipt. The read kept E held in those cases, and the separate earlier acquired-receipt witness retains its scope.",
+      "evidence": {
+        "commit": "a16449610ee042cc0292daabd19ab1b437b0b3d3",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/longhouse-upstaging-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr292-longhouse-upstaging",
+      "served": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}

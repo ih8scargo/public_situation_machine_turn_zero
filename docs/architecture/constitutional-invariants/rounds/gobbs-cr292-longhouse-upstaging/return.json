@@ -1,0 +1,252 @@
+{
+  "entry": {
+    "commit": "edca87d3ee1a158bcc795f6904a57a4aed57cffa",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr292-longhouse-upstaging/entry.json"
+  },
+  "candidate": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+  "executable": {
+    "commit": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+    "profile": "gobbs-cr292-longhouse-upstaging"
+  },
+  "register": {
+    "commit": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-rooming-fashion.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr292-longhouse-upstaging/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-longhouse-upstaging.json",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+    "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "test/public_situation_machine_turn_zero/architecture/at_rest_conjoint_diorama_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "The exact originating authority and first receipt, P, E and whole .01 retain separate scopes."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The current signed receiver, frame and eligible Pocketing are checked by the existing owner-local route."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Earlier Framing, native ring, Bump and independent Table basis carry."
+    },
+    "CI-011": {
+      "standing": "integrated",
+      "account": "SIX derives from the exact Seat and ordered native SEAM. The prospective FIVE frame and finite control are read separately."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Native Station Framing and signed prospective ordinates retain separate source references."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Seat, Eye, EYE BAR, Camera and Voicing references stay independent."
+    },
+    "CI-041": {
+      "standing": "integrated",
+      "account": "The structured signed proposal is authorized at the current Gallery Pocketing."
+    },
+    "CI-044": {
+      "standing": "integrated",
+      "account": "Both signed orders showed SIX, FIVE and exact local inverse and recovered the entering Regard."
+    },
+    "CI-105": {
+      "standing": "integrated",
+      "account": "Authenticated keyboard and both touch viewports exercised the existing Gallery and Return."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate withdrawal, original source and current grant guards are retained."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Same-occurrence supported receiver, loaded UPSTAGING and Fifth material transform await evidence."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Read back the sealed GitHub range after publication."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent Bills and Station 30 supplied native and ordinary evidence on the entering cut, including its authorized successor Pocketing. The exact changed served witness is this round's connected replay."
+    },
+    "local": {
+      "result": "passed",
+      "account": "61 focused native tests and 355 JavaScript tests passed on the exact executable. Warnings-checked compile, Rails and signed geometry checks, 137-dependency preflight and Eighteenth local Invariants passed. The broad earlier NAV run still recorded the inherited SOUNDING asset refusal. The reciprocal SIX number-format error from the initial candidate was corrected at the identical native coordinate and tested again in both chart orders.",
+      "evidence": {
+        "commit": "a16449610ee042cc0292daabd19ab1b437b0b3d3",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/longhouse-upstaging-return.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact served desktop A-first exercised Pocketing 01 at [0,0], appointing .0555855604 EX-TENT. Portrait and landscape touch B-first independently authenticated the prepared successor Pocketing 02 at [0.12,−0.08], appointing .1095347733 EX-TENT while retaining the original Pocketing 01 receipt. Both signed orders read the Voice/Cage source, native Seat-to-SIX with zero inverse residual, prospective FIVE with zero readback residual, COB result and downward/reciprocal NINTH. The Gallery choice left the historical locality TWO action disabled in the successor fixture. A wrong locality, foreign Holding, stale frame and over-limit amount refused. Exact Return recovered the entering Standing and view at TURN ZERO. Both fixture scopes lacked a current original E receipt. The read kept E held in those cases, and the separate earlier acquired-receipt witness retains its scope.",
+      "evidence": {
+        "commit": "a16449610ee042cc0292daabd19ab1b437b0b3d3",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/longhouse-upstaging-return.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact dependency closure and Eighteenth local Invariants passed.",
+      "evidence": {
+        "commit": "a16449610ee042cc0292daabd19ab1b437b0b3d3",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/longhouse-upstaging-return.md"
+      }
+    }
+  },
+  "holds": [
+    "Keep the exact originating first receipt, FILE, TERM, TURN, original E and P, .01, Seat, Eye and earlier independent returns.",
+    "Keep recorded Wall and optical measurements as comparisons. Gallery input has no named Wall prerequisite or fixed count of screen views.",
+    "Preserve same-occurrence supported receiving mate, physical UPSTAGING, alternate Pocketing, general POOFING, finite last-edge and protected screen sweep, operative SOUNDING, material LOCK and acquisition as separate holds."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr292-longhouse-upstaging.json"
+}
