@@ -1,0 +1,260 @@
+[
+  {
+    "route": "Motor Cards",
+    "input": "wide",
+    "invoker": "atlas-focus/cards",
+    "returned": [
+      "BODY",
+      "",
+      null,
+      null,
+      null,
+      ""
+    ],
+    "next": [
+      "BUTTON",
+      "",
+      "framing-corner",
+      "3",
+      null,
+      "Upper-left WEDGING"
+    ]
+  },
+  {
+    "route": "Motor Cards",
+    "input": "phone",
+    "invoker": "atlas-focus/cards",
+    "returned": [
+      "BODY",
+      "",
+      null,
+      null,
+      null,
+      ""
+    ],
+    "next": [
+      "BUTTON",
+      "",
+      "framing-corner",
+      "3",
+      null,
+      "Upper-left WEDGING"
+    ]
+  },
+  {
+    "route": "Motor Cards",
+    "input": "square",
+    "invoker": "atlas-focus/cards",
+    "returned": [
+      "BODY",
+      "",
+      null,
+      null,
+      null,
+      ""
+    ],
+    "next": [
+      "BUTTON",
+      "",
+      "framing-corner",
+      "3",
+      null,
+      "Upper-left WEDGING"
+    ]
+  },
+  {
+    "route": "Measuring",
+    "input": "pointer",
+    "invoker": "ninth-course-open",
+    "returned": [
+      "BUTTON",
+      "ninth-course-open",
+      null,
+      null,
+      null,
+      "Measuring Diorama \u00b7 TEN Motor Cards"
+    ],
+    "next": [
+      "BUTTON",
+      "at-rest-regard-bar--1",
+      null,
+      null,
+      null,
+      "Regard one station left"
+    ]
+  },
+  {
+    "route": "Measuring",
+    "input": "pointer",
+    "invoker": "ninth-course-open",
+    "returned": [
+      "BUTTON",
+      "ninth-course-open",
+      null,
+      null,
+      null,
+      "Measuring Diorama \u00b7 TEN Motor Cards"
+    ],
+    "next": [
+      "BUTTON",
+      "at-rest-regard-bar--1",
+      null,
+      null,
+      null,
+      "Regard one station left"
+    ]
+  },
+  {
+    "build": "df435de849e13ad25c157e3036e46a9eb4acf018",
+    "input": "pointer",
+    "chart": "A",
+    "options": 10,
+    "seatContacts": 2,
+    "archivedSegments": 15,
+    "preparedMaximum": 2,
+    "focus": "ninth-course-open",
+    "exactReturn": true
+  },
+  {
+    "route": "Measuring",
+    "input": "touch",
+    "invoker": "ninth-course-open",
+    "returned": [
+      "BUTTON",
+      "ninth-course-open",
+      null,
+      null,
+      null,
+      "Measuring Diorama \u00b7 TEN Motor Cards"
+    ],
+    "next": [
+      "BUTTON",
+      "at-rest-regard-bar--1",
+      null,
+      null,
+      null,
+      "Regard one station left"
+    ]
+  },
+  {
+    "route": "Measuring",
+    "input": "touch",
+    "invoker": "ninth-course-open",
+    "returned": [
+      "BUTTON",
+      "ninth-course-open",
+      null,
+      null,
+      null,
+      "Measuring Diorama \u00b7 TEN Motor Cards"
+    ],
+    "next": [
+      "BUTTON",
+      "at-rest-regard-bar--1",
+      null,
+      null,
+      null,
+      "Regard one station left"
+    ]
+  },
+  {
+    "build": "df435de849e13ad25c157e3036e46a9eb4acf018",
+    "input": "touch",
+    "chart": "B",
+    "options": 10,
+    "seatContacts": 2,
+    "archivedSegments": 15,
+    "preparedMaximum": 2,
+    "focus": "ninth-course-open",
+    "exactReturn": true
+  },
+  {
+    "route": "Measuring",
+    "input": "keyboard",
+    "invoker": "ninth-course-open",
+    "returned": [
+      "BUTTON",
+      "ninth-course-open",
+      null,
+      null,
+      null,
+      "Measuring Diorama \u00b7 TEN Motor Cards"
+    ],
+    "next": [
+      "BUTTON",
+      "at-rest-regard-bar--1",
+      null,
+      null,
+      null,
+      "Regard one station left"
+    ]
+  },
+  {
+    "route": "Measuring",
+    "input": "keyboard",
+    "invoker": "ninth-course-open",
+    "returned": [
+      "BUTTON",
+      "ninth-course-open",
+      null,
+      null,
+      null,
+      "Measuring Diorama \u00b7 TEN Motor Cards"
+    ],
+    "next": [
+      "BUTTON",
+      "at-rest-regard-bar--1",
+      null,
+      null,
+      null,
+      "Regard one station left"
+    ]
+  },
+  {
+    "build": "df435de849e13ad25c157e3036e46a9eb4acf018",
+    "input": "keyboard",
+    "chart": "B",
+    "options": 10,
+    "seatContacts": 2,
+    "archivedSegments": 15,
+    "preparedMaximum": 2,
+    "focus": "ninth-course-open",
+    "exactReturn": true
+  },
+  {
+    "build": "df435de849e13ad25c157e3036e46a9eb4acf018",
+    "input": "pointer",
+    "chart": "A",
+    "reciprocalRoomings": [
+      "ROOMING/01",
+      "ROOMING/05"
+    ],
+    "exactReturn": true
+  },
+  {
+    "build": "df435de849e13ad25c157e3036e46a9eb4acf018",
+    "input": "touch",
+    "chart": "B",
+    "reciprocalRoomings": [
+      "ROOMING/01",
+      "ROOMING/05"
+    ],
+    "exactReturn": true
+  },
+  {
+    "build": "df435de849e13ad25c157e3036e46a9eb4acf018",
+    "input": "keyboard",
+    "chart": "B",
+    "reciprocalRoomings": [
+      "ROOMING/01",
+      "ROOMING/05"
+    ],
+    "exactReturn": true
+  },
+  {
+    "build": "df435de849e13ad25c157e3036e46a9eb4acf018",
+    "ordinaryOwnSuccessor": true,
+    "firstReceiptRetained": true,
+    "turn": 0
+  }
+]
