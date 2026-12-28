@@ -29,6 +29,8 @@
 
 [CR-293 Agar, the Horse and the next File](cr293-agar-horse.md) adds independent replay of the changed ROOMING cut, signed perpendiculars, the held XT center and separate YT issue, Diagonal A and the reversible File comparison.
 
+[CR-293 PRE-REFERENCING through FIVE](cr293-pre-referencing.md) carries the exact 6bfeb02a replay, discrete source versus display limit, signed pivot order and prepared Pocket placement with its independent antecedent.
+
 ## Reading the census
 
 The native lattice is 10 Cards × 16 ordered Square comparisons × 2 signed charts. It references 320 distinct **comparison cells**, with 16 distinct native Relationing IDs, four identity and twelve nonidentity. Each native ID carries both ordered source frames and its explicit reverse. The 320 native response cells are corroborated by Station 28's independently produced exact Atlas. The current native check covered all 320 prepared reference cells. The exhaustive ordinary occurrence history of each cell remains unassessed. The earlier 320 connected NAV comparison set retains its own cut and field scope.
