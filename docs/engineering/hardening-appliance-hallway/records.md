@@ -1768,3 +1768,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-293 · Station 28 · First Pocketing](gobbs-groundward-standing/cr293-first-pocketing-file-return.md) · Exact authorized Folder and File, signed finite PRETEND address, independent TWO, both BACK levels and held material reception.
 
 [Gobbs CR-294 · Station 28 · NAV-STEPPING](gobbs-groundward-standing/cr294-nav-stepping-return.md) · Exact File and finite outline, ceiling-to-Floor inverse, two prepared HALVES, reversible NAV-STEP and held ONWARD.
+
+[Gobbs CR-294 · Station 28 · Bellows Camera and Lily Pads](gobbs-groundward-standing/cr294-camera-courses-return.md) · Two reversible Camera courses, raw and swung bearings, finite Bellows cuts, retained FILE and held receiving mount.

@@ -279,6 +279,7 @@ try {
         await press(browse)
         await pickFile("garden")
         await pickFile("plans")
+        await groundwardEntries.locator('[data-id="garden-log"]').waitFor({state:"visible"})
         const wrong = await send("file", {id:"garden-log", revision:"wrong-revision"}, "at-rest-groundward")
         assert.match(wrong.refusal, /exact source revision/)
         await pickFile("garden-log")
