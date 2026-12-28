@@ -2,6 +2,7 @@ import {Box3, Vector3} from "three"
 import {AtRestEnFurnishing} from "./at-rest-en-furnishing"
 import {GroundwardPlate} from "./at-rest-groundward-plate"
 import {discard, stroke} from "./at-rest-architecture"
+import {showCameraRead} from "./at-rest-glass-return.mjs"
 
 const localities = [
   {id: "groundward-cylinder", title: "Groundward within HERE",
@@ -87,7 +88,7 @@ export class AtRestDocenting {
           Math.hypot(event.clientX - contact.x, event.clientY - contact.y) > 10) return
       const {button} = contact
       this.touchHandled = button
-      if (button.dataset.docent.startsWith("furnishing-"))
+      if (button.dataset.docent.startsWith("furnishing-") || button.dataset.docent === "glass-return-close")
         this.furnishingTouch = {x: event.clientX, y: event.clientY}
       event.preventDefault()
       button.focus({preventScroll: true})
@@ -103,6 +104,11 @@ export class AtRestDocenting {
       if (button) this.operate(button.dataset.docent, button)
     })
     appliance.listen(appliance.root, "keydown", event => {
+      if (event.key === "Escape" && this.glassPlanOpener && this.element("glass-return-panel").contains(event.target)) {
+        event.preventDefault()
+        this.closeGlassPlan()
+        return
+      }
       if (event.key !== "Escape" || !(this.standEntering || this.entering) || !panel.contains(event.target)) return
       event.preventDefault()
       event.stopPropagation()
@@ -123,6 +129,8 @@ export class AtRestDocenting {
   }
 
   operate(action, button) {
+    if (action === "glass-return-plan") return this.openGlassPlan(button)
+    if (action === "glass-return-close") return this.closeGlassPlan()
     if (this.busy) return
     if (action.startsWith("furnishing-")) return this.furnishing.operate(action.slice("furnishing-".length))
     if (action === "return") this.appliance.pulse?.stop()
@@ -184,6 +192,33 @@ export class AtRestDocenting {
       this.element("subject").focus({preventScroll: true})
       this.render()
     })
+  }
+
+  openGlassPlan(button) {
+    this.glassPlanOpener = button
+    button.setAttribute("aria-expanded", "true")
+    this.element("glass-return-panel").hidden = false
+    this.panel.querySelector('[data-docent="glass-return-close"]').focus({preventScroll:true})
+    this.readGlassPlan(this.appliance.reciprocalNinth ? "B" : "A")
+  }
+
+  readGlassPlan(chart) {
+    const request = this.glassPlanRequest = {}
+    const status = this.panel.querySelector("[data-glass-status]")
+    status.textContent = "Reading the eight signed bearings."
+    this.appliance.sendPreference("at-rest-glass-return", {chart}, reply => {
+      if (this.glassPlanRequest !== request) return
+      status.textContent = reply.refusal ?? ""
+      if (reply.plan) showCameraRead(this.panel.querySelector("[data-glass-content]"), reply, next => this.readGlassPlan(next))
+    })
+  }
+
+  closeGlassPlan() {
+    const opener = this.glassPlanOpener
+    this.glassPlanOpener = this.glassPlanRequest = null
+    this.element("glass-return-panel").hidden = true
+    opener?.setAttribute("aria-expanded", "false")
+    opener?.focus({preventScroll:true})
   }
 
   selectThing(id, frame, complete = () => {}) {

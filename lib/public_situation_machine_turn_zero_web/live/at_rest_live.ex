@@ -18,6 +18,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestFurnishing,
     AtRestFramingRead,
     AtRestGlass,
+    AtRestGlassReturn,
     AtRestGoldRing,
     SameMaterialCourse,
     SameMaterialGeometry,
@@ -1517,6 +1518,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                 agar_trace: trace,
                 agar_rooming: rooming,
                 agar_chart: chart,
+                pittoning: trace && pittoning_read(socket, path, folder, resource, trace, chart),
                 pre_reference:
                   trace &&
                     AtRestPreReference.read(socket.assigns.cards, trace, rooming, holding, chart)
@@ -1552,6 +1554,18 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                context: socket.assigns.context
              }, socket}
         end
+    end
+  end
+
+  def handle_event("at-rest-glass-return", %{"chart" => chart} = params, socket)
+      when chart in ~w(A B) do
+    socket = refresh_context(socket)
+
+    if current_packet?(socket, params) do
+      {:reply, %{plan: AtRestGlassReturn.plan(chart), glass: AtRestGlassReturn.read(chart)},
+       socket}
+    else
+      {:reply, %{refusal: "Return to the current signed COB Docenting read."}, socket}
     end
   end
 
@@ -4837,6 +4851,38 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   defp groundward_pocketing(socket, _reading, _params),
     do: {:reply, %{refusal: "Elect the exact antecedent File File first."}, socket}
+
+  defp pittoning_read(socket, path, folder, resource, trace, chart) do
+    %{owner: owner, holding: holding, context: context} = socket.assigns
+    expected = Enum.take(context.receiver_revision, 3)
+
+    filing =
+      case Grounding.pocketing_offer(
+             owner,
+             holding,
+             path,
+             Map.delete(resource, "preview"),
+             expected
+           ) do
+        {:ok, _offer} ->
+          %{eligible: true, folder_office: "new Folder with inaugural File File"}
+
+        {:error, reason} ->
+          %{eligible: false, first_missing: reason}
+      end
+
+    %{
+      appointment: AtRestGlassReturn.appointment(),
+      file: trace.file,
+      pointer: trace.pointer,
+      owner: trace.owner_scope,
+      term: trace.term,
+      actual_parent: Map.take(folder, ~w(id label parent)),
+      ancestors: Enum.uniq([folder["id"] | path]),
+      actual_folder_office: filing,
+      glass: AtRestGlassReturn.read(chart)
+    }
+  end
 
   defp groundward_action(%{"action" => "open"}, nil), do: {:ok, [], nil, []}
 
