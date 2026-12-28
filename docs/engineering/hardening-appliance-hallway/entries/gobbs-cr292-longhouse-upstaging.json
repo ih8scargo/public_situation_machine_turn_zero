@@ -1,0 +1,82 @@
+{
+  "office": "Gobbs FROM HERE · CR-292 LONGHOUSE UPSTAGING",
+  "authority": {
+    "commit": "176d670e739d2b035ce735cd060767e56f5a7281",
+    "path": "docs/correspondencing/cr292-recommissioning-six-framing-five-purchasing-two-purchases-longhouse-upstaging-all-eight-2026-12-27.md",
+    "section": "SIX — Eight differentiated charges FOR Human hand-delivery",
+    "sha256": "c8862ee9209e4451ce9dbad5a73675951807098c8f0ac29aacf40fd886b4a217"
+  },
+  "antecedent": "5a4ee649cb29179733d96f77aa00e335ee0e4592",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "gobbs-cr292-longhouse-upstaging"
+  },
+  "holds": [
+    "Keep the exact originating first receipt, FILE, TERM, TURN, original E and P, .01, Seat, Eye and earlier independent returns.",
+    "Keep recorded Wall and optical measurements as comparisons. Gallery input has no named Wall prerequisite or fixed count of screen views.",
+    "Preserve same-occurrence supported receiving mate, physical UPSTAGING, alternate Pocketing, general POOFING, finite last-edge and protected screen sweep, operative SOUNDING, material LOCK and acquisition as separate holds."
+  ],
+  "fitments": [
+    {
+      "id": "AC-01",
+      "affordmenting": "Keep current authorized NINTH and exact entrance and Return.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "affordmenting": "Read the native sources of SIX, FIVE and existing voices without fixed screens.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-31",
+      "affordmenting": "Carry ordered signed receiver geometry and FIRST purchase within the existing owner-local proposal.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "affordmenting": "Keep installed same-occurrence receiving and consequence held.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "plan": "carry"
+    }
+  ]
+}
