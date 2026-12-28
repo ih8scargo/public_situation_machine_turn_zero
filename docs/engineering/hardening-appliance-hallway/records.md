@@ -1858,3 +1858,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Station 25 · Bill Green XXVI · CR-294 Standing-Down
 
 [Successor Handoff and continuing Disclosureing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/444d9f5af8805fa99ffd9b1dbfe0114c14cf7f61/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-standing-down-handoff-xxvi.md). Engineering Flag and outgoing writing custody relinquished upon verified publication. Successor awaits Human appointment. AT REST YELLOW · TURN ZERO.
+
+## Station 25 · Bill Green XXVI · Successor Receiving
+
+[December 28 · CR-294 · Station 25](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e2e7492e2fa89d5d3d232f62629e122a68c3e0ae/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-successor-receiving-xxvi.md) · U13 binding open · awaiting Human election · AT REST YELLOW · TURN ZERO.
