@@ -1,0 +1,78 @@
+{
+  "entry": {
+    "commit": "34c2a53f84815bdb11da3b9bd84857c23528382a",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-horse-stanchion.json"
+  },
+  "candidate": "8bf5a917248d15c53cb36d05e7cbca656c98f660",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Ordinary authenticated Stanchion and exact Return passed in both signed profile orders."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Existing signed source geometry and C→F and reverse carry. Fixed and prospective E remain separate."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Directed E, its separate folded tangents and inverse, Cage and Table references remain separately sourced in the existing ordinary reader."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "A currently elected same-occurrence locative receipt, finite recipient, mounted support and transfer stand held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "The exact changed build passed the 52 focused native tests and all 355 JavaScript tests. Its warning-checked build, 137-dependency preflight and Eighteenth local Invariants conformity passed. The full 954-test NAV run on the earlier cut had one inherited SOUNDING failure for unavailable `assets/js/app.js` and one skip. The Horse cut used the focused native groups.",
+      "evidence": {
+        "commit": "fd8e0606c78a4f85c1cc0c005e2b34bd517eaa1c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/horse-stanchion-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "The exact served candidate was exercised with two authenticated read-ready profiles. Pointer A-first and touch B-first both opened the ordinary Stanchion on NINE, checked the signed fold tangents and inverse, selected a different filed letter, carried it through the reciprocal chart and EIGHT, read the Table at FIVE, and used C→F, Reverse and SHAKING OFF. Both refused a foreign owner and stale geometry revision. The .01 remained .01 and no material changed. Neither profile had a current locative E receipt. The mounted Caging and Table receivers remain held. The scoped Stanchion browser probe reused the exact connected Card recognition harness.",
+      "evidence": {
+        "commit": "fd8e0606c78a4f85c1cc0c005e2b34bd517eaa1c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/horse-stanchion-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr292-horse-stanchion",
+      "served": "8bf5a917248d15c53cb36d05e7cbca656c98f660",
+      "check": "test/browser/cr288_cob_recognition.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "A separate 390×844 guarded browser replay on the exact Horse build again rendered the finite Valve contact and both signed Collar comparisons, refused short and midpoint sweep endpoints and withheld the below-equator consequential request. Its prepared comparison returned exactly at TURN ZERO.",
+      "evidence": {
+        "commit": "fd8e0606c78a4f85c1cc0c005e2b34bd517eaa1c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/horse-stanchion-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr292-horse-stanchion",
+      "served": "8bf5a917248d15c53cb36d05e7cbca656c98f660",
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "covers": [
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
