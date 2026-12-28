@@ -1,0 +1,840 @@
+{
+  "Bellows": {
+    "fourth_YT": "PRETEND only. The native comparison at 1.32 returns to the same 36-degree filed slice.",
+    "prepared_Glass_parameters": [
+      {
+        "HERE": 1.0005089058524173,
+        "THERE": 1.005089058524173,
+        "degrees": 0
+      },
+      {
+        "HERE": 0.9135176121150262,
+        "THERE": 0.9176995340423078,
+        "degrees": 12
+      },
+      {
+        "HERE": 0.8433920567169202,
+        "THERE": 0.8472529562644545,
+        "degrees": 24
+      },
+      {
+        "HERE": 0.7882897743082791,
+        "THERE": 0.791898425360555,
+        "degrees": 36
+      }
+    ],
+    "three_actual_offices": [
+      {
+        "actual": null,
+        "missing": "same owner actual Near approach and finite aperture incidence",
+        "name": "Near Approach"
+      },
+      {
+        "actual": null,
+        "missing": "same owner origin-to-face elevation and incidence",
+        "name": "original Down Under"
+      },
+      {
+        "actual": null,
+        "missing": "mounted Upstanding receiver and measured incidence",
+        "name": "Down Under Upstanding"
+      }
+    ]
+  },
+  "actual": {
+    "ONE_origin": null,
+    "hinge_endpoints": null,
+    "loaded_sweep": null,
+    "received_point": null,
+    "road_receiver": null,
+    "stitching_purchase": null,
+    "supported_entering_HALF": null
+  },
+  "detached_PRETEND": {
+    "HERE_HALF": {
+      "chord": 0.5,
+      "developed": 0.5,
+      "tangent_A": [
+        0,
+        0,
+        -1
+      ],
+      "tangent_B": [
+        0,
+        -1,
+        0
+      ]
+    },
+    "ONE_from_THERE": {
+      "contact": [
+        4.5,
+        1.0,
+        -3.5
+      ],
+      "face_uv": [
+        0.0,
+        0.0
+      ],
+      "incidence": 1.0,
+      "status": "detached contact",
+      "travel": 1.0
+    },
+    "actual_ORIGIN_OR_SUPPORT": null,
+    "allowed_side_signed_distance": -0.5,
+    "back_A": [
+      [
+        4.5,
+        1.0,
+        -3.5
+      ],
+      [
+        3.5,
+        1.0,
+        -3.5
+      ],
+      [
+        3.0,
+        1.0,
+        -3.5
+      ],
+      [
+        3,
+        1,
+        -3
+      ]
+    ],
+    "back_B": [
+      [
+        7.5,
+        1.5199999999999996,
+        -0.6
+      ],
+      [
+        6.5,
+        1.5199999999999996,
+        -0.6
+      ],
+      [
+        6.0,
+        1.5199999999999996,
+        -0.6
+      ],
+      [
+        6,
+        2.0199999999999996,
+        -0.6
+      ]
+    ],
+    "depth_refusal": {
+      "contact": [
+        3.51,
+        1.0,
+        -3.5
+      ],
+      "face_uv": [
+        0.0,
+        0.0
+      ],
+      "incidence": 1.0,
+      "status": "outside directed travel",
+      "travel": 0.5099999999999998
+    },
+    "entering_ACROSS_HALF": {
+      "chord": 0.5,
+      "developed": 0.5,
+      "tangent_A": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "tangent_B": [
+        1.0,
+        0.0,
+        -0.0
+      ]
+    },
+    "fixed_origin_refusal": {
+      "contact": [
+        4.5,
+        1.0,
+        -3.0
+      ],
+      "face_uv": [
+        0.0,
+        0.5
+      ],
+      "incidence": 1.0,
+      "status": "outside finite face",
+      "travel": 1.5
+    },
+    "frame_basis_A": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "frame_basis_B": [
+      [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "inward_normal_A": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "inward_normal_B": [
+      1.0,
+      0.0,
+      -0.0
+    ],
+    "path_A": [
+      [
+        3,
+        1,
+        -3
+      ],
+      [
+        3.0,
+        1.0,
+        -3.5
+      ],
+      [
+        3.5,
+        1.0,
+        -3.5
+      ],
+      [
+        4.5,
+        1.0,
+        -3.5
+      ]
+    ],
+    "path_B": [
+      [
+        6,
+        2.0199999999999996,
+        -0.6
+      ],
+      [
+        6.0,
+        1.5199999999999996,
+        -0.6
+      ],
+      [
+        6.5,
+        1.5199999999999996,
+        -0.6
+      ],
+      [
+        7.5,
+        1.5199999999999996,
+        -0.6
+      ]
+    ],
+    "point_coordinates_from_THERE": [
+      [
+        -0.5,
+        0.0,
+        0.5
+      ],
+      [
+        -0.5,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "receiver_A": {
+      "contact": [
+        3.5,
+        1.0,
+        -3.5
+      ],
+      "face_uv": [
+        0.0,
+        0.0
+      ],
+      "incidence": 1.0,
+      "status": "detached contact",
+      "travel": 0.5
+    },
+    "receiver_B": {
+      "contact": [
+        6.5,
+        1.5199999999999996,
+        -0.6
+      ],
+      "face_uv": [
+        0.0,
+        0.0
+      ],
+      "incidence": 1.0,
+      "status": "detached contact",
+      "travel": 0.5
+    },
+    "receiver_full_width": 0.25,
+    "reverse_side_refusal": {
+      "contact": [
+        3.5,
+        1.0,
+        -3.5
+      ],
+      "face_uv": [
+        0.0,
+        0.0
+      ],
+      "incidence": -1.0,
+      "status": "wrong entry side",
+      "travel": 1.0
+    },
+    "roles": [
+      "original FROM HERE",
+      "inherited HALF end",
+      "candidate THERE",
+      "Stitching test face center"
+    ]
+  },
+  "entering_ordinary": {
+    "build": "cea38e4369b313af2f4eaf72f8e05163a5827d22",
+    "completed_Drawbridge_evidence": "cr293-drawbridge-ordinary.json",
+    "immediate_backout": "0f060a2fe4777e528f7a036c986ec5180991afe2",
+    "immediate_backout_seal": "1a5fa45cc615029a5013615e4c091954829fb37b",
+    "new_HALF_and_ONE_browser_witness": null,
+    "route": "/machine/at-rest",
+    "seal": "4bd5d1048caa0d59bbfc2f31d2c9db1460865f8d"
+  },
+  "first_missing": "Same-owner finite directed Road receiver at the terminal of the entering HALF, with surviving preceding Purchase and loaded support in the same occurrence.",
+  "native_fixture": {
+    "all_actual_yields": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "build": "cea38e4369b313af2f4eaf72f8e05163a5827d22",
+    "comparison_B28": {
+      "actual": null,
+      "authored_i": null,
+      "bar": [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      "camera": {
+        "eye": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "toward": [
+          6.948683298050514,
+          4.866049894151541,
+          -1.23
+        ]
+      },
+      "chart": "B",
+      "door": "ROOMING/02",
+      "halves": {
+        "chord": 0.7071067811865476,
+        "curved_comparison": {
+          "chord": 0.5562305898749054,
+          "developed": 0.5654866776461627,
+          "source": "twentieth-c-relationings.json#/bellows/0–3"
+        },
+        "entered_half": null,
+        "first_missing": "An ordered finite Road receipt supporting the entering HALF at this shared reference.",
+        "inverse": [
+          [
+            6.5,
+            1.5199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.0,
+            1.5199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "offices": [
+          {
+            "actual": null,
+            "endpoints": [
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.0,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "extent": 0.5,
+            "office": "human-retained",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+          },
+          {
+            "actual": null,
+            "endpoints": [
+              [
+                6.0,
+                1.5199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.5,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "extent": 0.5,
+            "office": "cob-toward-finger",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+          }
+        ],
+        "prepared_one": 1.0,
+        "road": null,
+        "shared": [
+          6.0,
+          1.5199999999999996,
+          -0.6000000000000001
+        ]
+      },
+      "material_step": null,
+      "occasion": 1,
+      "receiving_face": null,
+      "reference": [
+        6.0,
+        2.5199999999999996,
+        -0.1200000000000001
+      ],
+      "seat": [
+        6.0,
+        2.0199999999999996,
+        -0.6000000000000001
+      ],
+      "source": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+      "station": {
+        "detent": null,
+        "helical_up": 0.125,
+        "plan_bearing": -45,
+        "sample": 36,
+        "signed_up": 0.0,
+        "station": 28
+      }
+    },
+    "exact_native_back_A27": true,
+    "exact_withhold_reclasp_back_A28": true,
+    "foreign_refused": true,
+    "fourth_YT_preview_returned": true,
+    "opening_A27": {
+      "actual": null,
+      "authored_i": null,
+      "bar": [
+        3,
+        2.4,
+        -1
+      ],
+      "camera": {
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "toward": [
+          3.948683298050514,
+          1.63,
+          -0.15395010584845892
+        ]
+      },
+      "chart": "A",
+      "door": "ROOMING/02",
+      "halves": {
+        "chord": 0.7071067811865476,
+        "curved_comparison": {
+          "chord": 0.5562305898749054,
+          "developed": 0.5654866776461627,
+          "source": "twentieth-c-relationings.json#/bellows/0–3"
+        },
+        "entered_half": null,
+        "first_missing": "An ordered finite Road receipt supporting the entering HALF at this shared reference.",
+        "inverse": [
+          [
+            3.5,
+            1.0,
+            -3.5
+          ],
+          [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          [
+            3,
+            1,
+            -3
+          ]
+        ],
+        "offices": [
+          {
+            "actual": null,
+            "endpoints": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3.0,
+                1.0,
+                -3.5
+              ]
+            ],
+            "extent": 0.5,
+            "office": "human-retained",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+          },
+          {
+            "actual": null,
+            "endpoints": [
+              [
+                3.0,
+                1.0,
+                -3.5
+              ],
+              [
+                3.5,
+                1.0,
+                -3.5
+              ]
+            ],
+            "extent": 0.5,
+            "office": "cob-toward-finger",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+          }
+        ],
+        "prepared_one": 1.0,
+        "road": null,
+        "shared": [
+          3.0,
+          1.0,
+          -3.5
+        ]
+      },
+      "material_step": null,
+      "occasion": 1,
+      "receiving_face": null,
+      "reference": [
+        3.0,
+        0.52,
+        -2.5
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "source": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+      "station": {
+        "detent": null,
+        "helical_up": 0.09375,
+        "plan_bearing": -56.25,
+        "sample": 39,
+        "signed_up": 0.03750000000000009,
+        "station": 27
+      }
+    },
+    "scope": "single synthetic owner, ROOMING/02, FT, in-memory native reader",
+    "stale_refused": true,
+    "taking_up_A28": {
+      "actual": null,
+      "authored_i": null,
+      "bar": [
+        3,
+        2.4,
+        -1
+      ],
+      "camera": {
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "toward": [
+          3.948683298050514,
+          1.63,
+          -0.15395010584845892
+        ]
+      },
+      "chart": "A",
+      "door": "ROOMING/02",
+      "halves": {
+        "chord": 0.7071067811865476,
+        "curved_comparison": {
+          "chord": 0.5562305898749054,
+          "developed": 0.5654866776461627,
+          "source": "twentieth-c-relationings.json#/bellows/0–3"
+        },
+        "entered_half": null,
+        "first_missing": "An ordered finite Road receipt supporting the entering HALF at this shared reference.",
+        "inverse": [
+          [
+            3.5,
+            1.0,
+            -3.5
+          ],
+          [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          [
+            3,
+            1,
+            -3
+          ]
+        ],
+        "offices": [
+          {
+            "actual": null,
+            "endpoints": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3.0,
+                1.0,
+                -3.5
+              ]
+            ],
+            "extent": 0.5,
+            "office": "human-retained",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+          },
+          {
+            "actual": null,
+            "endpoints": [
+              [
+                3.0,
+                1.0,
+                -3.5
+              ],
+              [
+                3.5,
+                1.0,
+                -3.5
+              ]
+            ],
+            "extent": 0.5,
+            "office": "cob-toward-finger",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+          }
+        ],
+        "prepared_one": 1.0,
+        "road": null,
+        "shared": [
+          3.0,
+          1.0,
+          -3.5
+        ]
+      },
+      "material_step": null,
+      "occasion": 1,
+      "receiving_face": null,
+      "reference": [
+        3.0,
+        0.52,
+        -2.5
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "source": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+      "station": {
+        "detent": null,
+        "helical_up": 0.125,
+        "plan_bearing": -45,
+        "sample": 36,
+        "signed_up": 0.0,
+        "station": 28
+      }
+    }
+  },
+  "native_record_scope": "27 and 28 are station addresses from one synthetic owner and original FIRST TOUCH. They supply no Road contact.",
+  "stock": {
+    "centerline_AABB_hits": [
+      [],
+      [],
+      []
+    ],
+    "curved_and_seated_joint_distance": 2.495083627225179,
+    "curved_first_exit": {
+      "A": [
+        3.0,
+        2.36403731420198,
+        -1.01
+      ],
+      "B": [
+        6.0,
+        4.01,
+        -1.9640373142019802
+      ],
+      "back": [
+        3.0,
+        2.36403731420198,
+        -1.0099999999999998
+      ]
+    },
+    "curved_first_stock": {
+      "entry_fraction": 0.0,
+      "exit_fraction": 0.42444817476892954,
+      "stock": "cb:monitor"
+    },
+    "curved_origin_A": [
+      3,
+      2.4,
+      -1
+    ],
+    "generous_fixed_origin_Cloth_shortfall": 0.15255208603341464,
+    "historical_Wall_trial_axis_endpoints": [
+      {
+        "A": [
+          1.5,
+          0,
+          -5.1
+        ],
+        "B": [
+          4.5,
+          -0.08000000000000007,
+          0.4
+        ],
+        "back": [
+          1.5,
+          0.0,
+          -5.1
+        ]
+      },
+      {
+        "A": [
+          1.5,
+          0,
+          -2.7
+        ],
+        "B": [
+          4.5,
+          2.3199999999999994,
+          0.4
+        ],
+        "back": [
+          1.5,
+          0.0,
+          -2.7
+        ]
+      }
+    ],
+    "historical_Wall_trial_obstruction": {
+      "departure": {
+        "A": [
+          2.755109556971024,
+          1.04,
+          -2.7
+        ],
+        "B": [
+          5.755109556971024,
+          2.3199999999999994,
+          -0.64
+        ],
+        "back": [
+          2.755109556971024,
+          1.04,
+          -2.7
+        ]
+      },
+      "entry": {
+        "A": [
+          2.7028715642162298,
+          1.1,
+          -2.7
+        ],
+        "B": [
+          5.702871564216229,
+          2.3199999999999994,
+          -0.7000000000000001
+        ],
+        "back": [
+          2.7028715642162293,
+          1.1,
+          -2.7
+        ]
+      },
+      "finite_loaded_wall_support": null,
+      "signed_angle_A_Z_departure": -50.35441536366889,
+      "signed_angle_A_Z_entry": -47.55775905248206,
+      "source": "cb:seat",
+      "tested_witness": "FOUR point on detached 90-degree Wall trial"
+    },
+    "intermediate_comparison": {
+      "difference": 0.0031250000000000028,
+      "linear_between_filed_nodes": 0.01875,
+      "native_drawbridge_sample": null,
+      "quadratic": 0.021875000000000002,
+      "t": 0.125
+    },
+    "nearest_finite_Cloth_purchase": 1.4325520860334147,
+    "trial_cube_AABB_hits": [
+      [
+        {
+          "entry_fraction": 0.0,
+          "exit_fraction": 0.7999999999999998,
+          "stock": "cb:seat"
+        }
+      ],
+      [],
+      []
+    ],
+    "trial_cube_HALF_side": 0.05
+  }
+}
