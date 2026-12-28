@@ -1810,3 +1810,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-293 the 1.750 Elevationings, two joints and reliable ceiling · Bill Green XXVI · Station 25
 
 [Receiving](bill-xxii-janusite-atlas/cr293-1750-elevations-receiving-xxvi.md) · [Signed Return](bill-xxii-janusite-atlas/cr293-1750-elevations-return-xxvi.md) · [Paired perimeter, hinge and ceiling section](../../architecture/inspectioning/machine-atlas/cr290/general-geometry/cr293-1750-elevations.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr293-1750-elevations/return.json). Both appointed FOURs and all eight E′ encounters are recorded with signed reversals. The native +630° station is 1.750 above its ZEROETH and absolute Y=.750. U13 retains center. Mounted articulation, common material stitch and ceiling election remain open.
+
+### CR-293 Inaugural Holding and FIRST TOUCH · Bill Green XXVI · Station 25
+
+[Receiving](bill-xxii-janusite-atlas/cr293-inaugural-holding-receiving-xxvi.md).
