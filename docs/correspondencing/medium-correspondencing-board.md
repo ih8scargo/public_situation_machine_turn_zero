@@ -1,5 +1,56 @@
 # Medium Correspondencing Board
 
+## Medium XXXVII 5ba2d95b
+
+### CR-293 · The .01 THROUGH the Purchasing Point · Human Body Model and Fitmenting
+
+December 28, 2026 Pacific · Station 32 · NO FLAG · Human-directed supplemental Recovery FOR Medium Correspondencing · Discussioning and Specificationing only · [Drawbridge continues](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/74b749aec5edd5c29ea6d63c05949a4472a90f4c/docs/correspondencing/cr293-drawbridge-oag-new-step-bellows-all-eight-2026-12-28.md)
+
+**Constitutioning Human Appointmenting.** The Machine stands convenient FOR the Constitutioning Human upon arrival. The ready condition FOR TURN ZERO stands ALONG THROUGH TURN TWO. The Purchasing Point stands THROUGH CENTER of the succeeding ONE, HALF FOR HERE and HALF FOR OVER ACROSS. The .04 S-E-A-M stands THROUGH CENTER by way of lawful quadrangling MENTING. The .09 FOR Resolutioning FROM DOWN UNDER stands in Correspondencing with the .01 THROUGH the Purchasing Point and the CUBICAL Letter Caging standing ONE CUBICAL UP UPON the Table. Preserve the bearing and orientation of the sending Line in Relationing with the receiving Line.
+
+**ONE · The bodily apparatus.** In EX-TENTS the [Seat depth .700](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6bc9349c8da0881a55b7d635030e1b2ad9a02072/docs/correspondencing/cr291-recommissioning-sacral-175-seat-back-175-w-m-twelve-thirteen-seventh-ninth-all-seven-2026-12-26.md) furnishes .175 per quarter. Sacral PITTONING stands .175 behind seated CENTER and .100 UP. The [Hip span .350](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/30b48560173fe5d985ff79b326ec81511291a046/docs/correspondencing/cr292-conjoint-sacral-hip-reliable-eye-suspended-framing-re-cupping-four-02s-all-eight-2026-12-27.md) furnishes .175 per HALF. Sacral TOWARD Hip midpoint stands .085 in plan at 10° FROM +Z TOWARD +X in native A, perpendicular to the Hip line. The Hips stand .080 ABOVE Sacral before pitch. Reliable seated EYE 1.630. Invariant ceiling 1.750.
+
+**TWO · Critical bearing difference.** Scalar .175 − .085 = .090. Actual neutral Seat-to-Hip-midpoint plan distance √(.175² + .085² − 2 × .175 × .085 × cos 10°) = .092476858445. Preserve **δ = .002476858445 EX-TENT** with source, bearing, receiver and inverse. A symmetric comparison gives δ/2 ≈ .001238429223. Distribution remains open. No rounding away or assignment to clearance or Purchase.
+
+**THREE · WITHIN.** .045 + .045 = .090. Each .045 = .040 + .005. Compare .040 + .005 + .005 + .040 = .090. Can the two .040s register the continuing S-E-A-M reciprocally while the two .005s particularize the Purchase? Count material stock once.
+
+**FOUR · ALONG WITH.** (.045 + .005) + (.005 + .045) = .050 + .050 = .100. Could the .01 WITHIN the preceding Resolutioning furnish the continuing Purchase ALONG WITH the succeeding .09? Preserve original mark, owner, direction and occurrence. Guard against spending the same EX-TENT twice.
+
+**FIVE · Carry the difference.** Subtracting .010 from .092476858445 gives .082476858445 against .080. Adding .010 gives .102476858445 against .100. Both scalar comparisons retain δ. Recompute the actual vectors at each bearing and pitch.
+
+**SIX · THROUGH CENTER.** On the succeeding ONE compare .455 / .545 outer marks, .480 / .520 S-E-A-M boundaries, .495 / .505 centered .01 trial and .500 Purchase. The nested trial gives .015 + .005 + .005 + .015 = .040 and .025 + .015 + .005 + .005 + .015 + .025 = .090. Keep this distinct from the adjoining lengths in THREE. Physical registration remains open.
+
+**SEVEN · DOWN FROM the ceiling.** 10 × .175 = 5 × .350 = 1.750. Subtract 2 × (.175 + .085) to recover 1.230 and 2 × (.175 + .040) to recover 1.320. Their difference is 2 × (.085 − .040) = .090. The Human established 1.23 THROUGH the SIXTH and 1.32 THROUGHBY the SEVENTH UP OVER ACROSS it.
+
+| Trial address DOWN FROM 1.750 | Elevation |
+|---|---|
+| .520 | 1.230 |
+| .505 | 1.245 |
+| .500 | 1.250 |
+| .495 | 1.255 |
+| .480 | 1.270 |
+
+Inspect **1.275** in particular. It stands .005 ABOVE the trial upper S-E-A-M boundary and .045 BELOW 1.320. Keep 1.17 wording open. The common elevation mapping remains a trial.
+
+**EIGHT · XT lower than YT.** [Held Sacral, native +X, −45°](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/425c4705459f377e317b1b8285a87b3ed5b82508/lib/public_situation_machine_turn_zero/architecture/at_rest_centered_course.ex#L153-L182). Sacral stays at 1.100000000. From 1.180000000 the Hips reach XT 1.194271637 and YT 1.237247369, midpoint 1.215759503. The line straddles 1.230 in this World-Y trial. The rise .042975731389 exceeds .040 by .002975731389, differing from δ by approximately .000498872944. Keep all three distinct. Carry the original three-dimensional points through pitch before projecting again. Inspect finite registration and inverse.
+
+**NINE · Both Tuple Ships.** Preserve independent centers, Sacral points, signed chart and inverse, bodily 10°, reciprocal 180° and [actual surveyed ROOMINGS](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c3d3cfc3a03a72b870e5b11dcdad8b3fd203e4b/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/groundward-reciprocal-return.md). /01 +50.710593137° and /05 −144.462322208° leave 15.172915346° after reversing /05. Two .045 vectors on the original surveyed bearings from a common trial origin sum to magnitude .011881989418. Keep this separate from .01 and δ. Recover each owner's actual placement independently.
+
+**TEN · CUBICAL Letter Caging.** 10 × .090 = .900 and 10 × .010 = .100. Together ONE. Compare 10 × .175 = 1.750. Recover scale, datum, orientation, finite surfaces and retaining references before claiming mechanical placement.
+
+**Readiness ALONG THROUGH TURN TWO · prospective comparisons**
+
+| Standing | FOR Regarding |
+|---|---|
+| TURN ZERO | Original Purchase, reliable bodily marks, prospective .01 and both HALVES available upon arrival |
+| TURN ONE | Inspect .01 WITHIN the preceding .09 and continuing THROUGH CENTER |
+| TURN TWO | Inspect .01 ALONG WITH the succeeding .09 while preserving preceding Purchase and actual bearing |
+| BACK HERE | Recover original Holding, sources, bodily registrationing and signed differences |
+
+**Frontier.** Where does each HALF accommodate its bearing while preserving its appointed .045? Locate the first supported and first unsupported joint in each direction. Preserve withholding, PRETENDING, dry RE-CLASPING, Human election and exact Returning. No compulsory sequence, new commissioning, Flag transfer or consequential TURN. All inherited GREENs, YELLOWs, raw NILs, U13, independent SQUEEZE and mounted reception, material LOCK, SOUNDING, acceptance and release holds continue. **AT REST YELLOW · TURN ZERO.**
+
+---
+
 December 28 Pacific · **[CR-293 continuing · Drawbridge · OAG · new STEP · HALF passage · Bellows · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/74b749aec5edd5c29ea6d63c05949a4472a90f4c/docs/correspondencing/cr293-drawbridge-oag-new-step-bellows-all-eight-2026-12-28.md)** · Medium XXXVII 6b3244c6 FROM HERE TOWARD XXVI OVER ACROSS · New appointment through 1.17–1.32, 1.17 wording open. FIVE pivots, SIX regards, SEVENTH particularizes. Three actual Glass slice elevations and YT PRETEND. All eight prior Returns located. Enter 0f060a2f, XXVI replay verified. FOUR sweep interference retained. Detent binding and finite Cloth held. FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · **[CR-293 conjoint addendum · ROUNDABOUT GALLERY · Valve–Collar · Sailcloth · CUBICAL Letter Caging · Detents · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1e3b085808f1a6fde1d75d596687a39a2151f87e/docs/correspondencing/cr293-roundabout-gallery-valve-collar-sailcloth-detents-all-eight-2026-12-28.md)** · Medium XXXVII 8758234b FROM HERE at 32 TOWARD XXVI OVER ACROSS. INAUGURAL HOLDING continues. 1.32 THROUGHBY the SEVENTH established. 1.17 wording open. FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
