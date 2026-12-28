@@ -1986,3 +1986,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **Station 29 · CR-293 · Tail B** · [Roundabout Gallery](earline-tail-cr293-roundabout.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-roundabout/return.json)
 - **Station 29 · CR-293 · Tail B** · [Drawbridge](earline-tail-cr293-drawbridge.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-drawbridge/return.json)
 - **Station 29 · CR-293 · Tail B** · [HALF Passageway](earline-tail-cr293-half-passageway.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-half-passageway/return.json)
+- **Station 29 · CR-293 · Tail B** · [THROUGH CENTER](earline-tail-cr293-through-center.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-through-center/return.json)
