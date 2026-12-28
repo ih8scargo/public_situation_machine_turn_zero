@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="840" viewBox="0 0 1280 840" role="img" aria-labelledby="title desc"><title id="title">Fixed Camera, Framing and Globular Purchase</title><desc id="desc">Native source projections and detached prospective controls · AT REST YELLOW</desc>
+<style>text{font-family:system-ui,sans-serif;fill:#183249}.title{font-weight:700;font-size:30px}.head{font-weight:660;font-size:18px}.body{font-size:15px}.small{font-size:13px}.mono{font:14px monospace}.muted{font-size:13px;fill:#526a80}.panel{fill:#fff;stroke:#afc1cf}.accent{fill:#e4f3ee;stroke:#6c9e8b}.line,.dash,.green,.warm,.grid{fill:none;stroke-linejoin:round}.line{stroke:#276999;stroke-width:2.3}.dash{stroke:#7b643e;stroke-width:2;stroke-dasharray:6 4}.green{stroke:#257761;stroke-width:2.4}.warm{stroke:#a1464f;stroke-width:2.2}.grid{stroke:#a8bcc9;stroke-width:1}.dot{fill:#214c73}.gold{fill:#a56023}.halo{fill:none;stroke:#83aa9d;stroke-width:2}</style>
+<rect width="1280" height="840" fill="#f1f6f8"/>
+<text x="33" y="47" class="title">Fixed Camera, Framing and Globular Purchase</text>
+<text x="34" y="73" class="muted">CR-292 · Station 26 · Native source projections and detached prospective controls · AT REST YELLOW</text>
+<rect x="30" y="94" width="620" height="451" rx="10" class="panel"/>
+<rect x="667" y="94" width="583" height="451" rx="10" class="panel"/>
+<text x="50" y="125" class="head">Fixed Camera · X/Y elevation of modeled targets</text>
+<text x="688" y="125" class="head">Globular Ring and pupil · normalized section</text>
+<line x1="94.20000000000003" y1="410.26" x2="547.2" y2="410.26" class="grid"/>
+<circle cx="320.70000000000005" cy="180.8" r="3.7" class="dot"/>
+<text x="329.70000000000005" y="170.8" class="small">Camera (6,6,−2)</text>
+<line x1="320.70000000000005" y1="180.8" x2="320.70000000000005" y2="411.8" class="line"/>
+<circle cx="320.70000000000005" cy="411.8" r="3.7" class="dot"/>
+<line x1="320.70000000000005" y1="180.8" x2="502.0575522319656" y2="371.9533884202545" class="dash"/>
+<circle cx="502.0575522319656" cy="371.9533884202545" r="3.7" class="dot"/>
+<line x1="320.70000000000005" y1="180.8" x2="529.9587141138065" y2="366.0600635618321" class="dash"/>
+<circle cx="529.9587141138065" cy="366.0600635618321" r="3.7" class="dot"/>
+<line x1="320.70000000000005" y1="180.8" x2="105.6645912641194" y2="448.53169660137434" class="warm"/>
+<circle cx="105.6645912641194" cy="448.53169660137434" r="3.7" class="gold"/>
+<line x1="320.70000000000005" y1="180.8" x2="421.13446633137863" y2="375.06830339862563" class="dash"/>
+<circle cx="421.13446633137863" cy="375.06830339862563" r="3.7" class="dot"/>
+<line x1="320.70000000000005" y1="180.8" x2="220.2655336686214" y2="448.53169660137434" class="warm"/>
+<circle cx="220.2655336686214" cy="448.53169660137434" r="3.7" class="gold"/>
+<line x1="320.70000000000005" y1="180.8" x2="535.7354087358806" y2="375.06830339862563" class="dash"/>
+<circle cx="535.7354087358806" cy="375.06830339862563" r="3.7" class="dot"/>
+<polyline points="105.66,448.53 421.13,375.07" class="green"/>
+<polyline points="220.27,448.53 535.74,375.07" class="green"/>
+<text x="49" y="479" class="muted">Red rays strike the modeled annulus before the two low tine ends.</text>
+<text x="49" y="502" class="muted">Aimed high ends and raised Framing end above the Table surface.</text>
+<text x="49" y="525" class="muted">X 151 / Y 77 drawing units. Elevation suppresses Z.</text>
+<circle cx="947" cy="316" r="143" class="halo"/>
+<line x1="789.7" y1="316" x2="1104.3" y2="316" class="grid"/>
+<line x1="947" y1="473.3" x2="947" y2="158.7" class="grid"/>
+<line x1="947" y1="316" x2="1048.1162697096763" y2="214.8837302903237" class="line"/>
+<circle cx="1048.1162697096763" cy="214.8837302903237" r="3.7" class="dot"/>
+<line x1="947" y1="316" x2="967.2232539419352" y2="295.77674605806476" class="green"/>
+<circle cx="967.2232539419352" cy="295.77674605806476" r="3.7" class="dot"/>
+<line x1="947" y1="316" x2="947" y2="287.4" class="dash"/>
+<circle cx="947" cy="287.4" r="3.7" class="dot"/>
+<line x1="947" y1="316" x2="1051.655339149515" y2="211.34466085048504" class="warm"/>
+<circle cx="1051.655339149515" cy="211.34466085048504" r="3.7" class="gold"/>
+<text x="979" y="203" class="small">boundary 1.0</text>
+<text x="964" y="289" class="small">pupil .20</text>
+<text x="693" y="483" class="muted">Re-aim at fixed .20, or change amount on one elected ray.</text>
+<text x="693" y="506" class="muted">Outside amount refuses. Amber mark is displaced for legibility.</text>
+<text x="693" y="529" class="muted">Normalized radius 143 drawing units. Equal radii are local only.</text>
+<rect x="30" y="563" width="1220" height="194" rx="10" class="panel"/>
+<text x="50" y="594" class="head">U reservation, signed Fold and exact inverse</text>
+<text x="50" y="622" class="body">Station 24–28 ↔ Gauge 0,3,6,9,12 ↔ detached U .48,.49,.50,.51,.52; installed transfer held.</text>
+<text x="50" y="650" class="body">180° about Table +Y, then 90° about Table +X. Reverse in opposite order through the registered origins.</text>
+<text x="50" y="678" class="body">Fold center and crease stay fixed. ±.438527193° yields alternate ±.01 depths. P, .005 Across and .005 depth retain their own sources.</text>
+<text x="50" y="706" class="body">Amount thresholds .999 / 1.000 / 1.001 classify inside / endpoint / outside in the trial. Actual authority stays with existing guards.</text>
+<text x="50" y="734" class="muted">The fixed Camera, seated Eye, sweeping EYE BAR and Light carry separate addresses.</text>
+<text x="35" y="813" class="muted">Camera A (6,6,−2), B (9,3.02,−5.6). Native Globe is an anisotropic embedding of the normalized Ring section.</text>
+<a href="return.md"><text x="1112" y="813" class="muted">Worked Return →</text></a>
+</svg>
