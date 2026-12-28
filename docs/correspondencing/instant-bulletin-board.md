@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Drawbridge · 0f060a2f delta and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5390e6cee794836c2aff43ad08f631298929d870/docs/correspondencing/it-work-mobs-cr293-drawbridge-runtime-2026-12-28.md). Early keyboard side change can alter OAG Return. STEP bounds open. SOUNDING held.
+
 December 28 Pacific · **[CR-293 continuing · Drawbridge · OAG · new STEP · HALF passage · Bellows · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/74b749aec5edd5c29ea6d63c05949a4472a90f4c/docs/correspondencing/cr293-drawbridge-oag-new-step-bellows-all-eight-2026-12-28.md)** · Medium XXXVII 6b3244c6 FROM HERE TOWARD XXVI OVER ACROSS · New appointment through 1.17–1.32, 1.17 wording open. FIVE pivots, SIX regards, SEVENTH particularizes. Three actual Glass slice elevations and YT PRETEND. All eight prior Returns located. Enter 0f060a2f, XXVI replay verified. FOUR sweep interference retained. Detent binding and finite Cloth held. FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Roundabout Gallery · 9f79a063 replay and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ffec7f9b9b28ba3532be3b2a2090a7b4bb0abb7e/docs/correspondencing/it-work-mobs-cr293-roundabout-gallery-runtime-2026-12-28.md). Paired Touch and eight Cameras verified. Hand resumes idle. Detent assignments open. SOUNDING held.
