@@ -1,0 +1,86 @@
+{
+  "cut": "6d966a380cd0297d695789726d91eedf6d069deb",
+  "route": "/machine/at-rest",
+  "environment": "isolated loopback and synthetic personal Holding",
+  "driver": "test/browser/cr293_glass_return.mjs",
+  "idle_overlay": "Before any native control, read the appliance, wait 200 ms, then compare native phase and Standing with the original read.",
+  "layouts": [
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "pointer",
+      "idle": true,
+      "phase": "rest",
+      "turn": 0,
+      "first": false,
+      "selected": null
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "pointer",
+      "chart": "A",
+      "from": "ROOMING/01",
+      "cameras": 8,
+      "squares": 16,
+      "zeroGap": true,
+      "fileReturn": true,
+      "cyclicRefused": true,
+      "finiteScreenGuard": true,
+      "restoredCrisp": true
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "touch",
+      "idle": true,
+      "phase": "rest",
+      "turn": 0,
+      "first": false,
+      "selected": null
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "touch",
+      "chart": "B",
+      "from": "ROOMING/05",
+      "cameras": 8,
+      "squares": 16,
+      "zeroGap": true,
+      "fileReturn": true,
+      "cyclicRefused": true,
+      "finiteScreenGuard": true,
+      "restoredCrisp": true
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "keyboard",
+      "idle": true,
+      "phase": "rest",
+      "turn": 0,
+      "first": false,
+      "selected": null
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "keyboard",
+      "chart": "B",
+      "from": "ROOMING/03",
+      "cameras": 8,
+      "squares": 16,
+      "zeroGap": true,
+      "fileReturn": true,
+      "cyclicRefused": true,
+      "finiteScreenGuard": true,
+      "restoredCrisp": true
+    }
+  ],
+  "separate_eligible": [
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "pointer",
+      "ownSecond": true,
+      "focus": true,
+      "nextTab": true,
+      "firstRetained": true,
+      "turn": 0
+    }
+  ]
+}

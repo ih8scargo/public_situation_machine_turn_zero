@@ -33,6 +33,8 @@
 
 [CR-293 EYE BAR, Glass Return and FIRST PINNING](cr293-eye-glass.md) carries the exact 7a75a51b replay, the finite mirror and Sacral redirect, eight split bearings and the detached Issuing boundary and Toe order.
 
+[CR-293 Water Table, Nozzling and directed HEAD](cr293-water-table.md) recovers the original finite Water Table stock, tests the prepared Wall-floor and 45° probes, and replays identical I on both exact cuts.
+
 ## Reading the census
 
 The native lattice is 10 Cards × 16 ordered Square comparisons × 2 signed charts. It references 320 distinct **comparison cells**, with 16 distinct native Relationing IDs, four identity and twelve nonidentity. Each native ID carries both ordered source frames and its explicit reverse. The 320 native response cells are corroborated by Station 28's independently produced exact Atlas. The current native check covered all 320 prepared reference cells. The exhaustive ordinary occurrence history of each cell remains unassessed. The earlier 320 connected NAV comparison set retains its own cut and field scope.
