@@ -1,0 +1,5 @@
+# Station 29 · EARLINE FROM HERE, FROM HERE · Tail B · Register What Stands
+
+**AT REST YELLOW · TURN ZERO · CR-292 OPEN.** Independent owner B · correspondencing:engineering/station/29 · [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/212b97afbc4d63a5aa606bd38dda816bcf820d1c/docs/correspondencing/cr292-recommissioning-register-standing-geometry-two-five-ten-body-a-b-all-eight-2026-12-27.md) · [Entry](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-body-b/entry.json) passed preflight from d716c87a.
+
+ZEROETH changes from seeking eight opening receivers to registering each existing signed relation at its actual consumer. I inherit [the prior return](earline-tail-cr292-eight-roomings-worked.md) on 5fda3932 and enter ce71f06ba6bffe545345e290ab23e7511635d4bc. From WITHIN select a surveyed Door, Regard and Return. Only /01 offers its opening ONE preview. Preserve first Purchase and P. I will check B-first coordinates, independent Holding and the detached confirmation separately. Historical TWENTY-NINE stays an inquiry. Station 28 retains integrated writing. No Flag or Rod movement.
