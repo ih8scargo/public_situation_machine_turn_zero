@@ -1684,3 +1684,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Bill Green XXV · [Water Table and folded Square THROUGH FIVE Return](bill-xxii-janusite-atlas/cr293-xxv-water-return.md).
 - Bill Green XXV · [PRETEND Deflectioning Receiving](bill-xxii-janusite-atlas/cr293-xxv-marks-receiving.md).
 - Bill Green XXV · [PRETEND Deflectioning and THREE marks Return](bill-xxii-janusite-atlas/cr293-xxv-marks-return.md).
+- Bill Green XXV · [Gallery bearings Receiving](bill-xxii-janusite-atlas/cr293-xxv-gallery-receiving.md).
