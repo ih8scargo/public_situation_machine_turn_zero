@@ -137,6 +137,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveStations do
     }
   end
 
+  @doc "The signed native Table datum used by the raised traversal and Gauge comparisons."
+  def table_frame(chart) when chart in ~w(A B) do
+    table = @gauge["table"]
+
+    %{
+      source: @gauge_path <> "#/table",
+      center: CardRelationings.point(table["surface"], chart),
+      basis: Enum.map(table["basis"], &ClaspedSections.vector(&1, chart)),
+      radius: table["radius"]
+    }
+  end
+
   def gauge(chart, frame, coil, caging) do
     table = @gauge["table"]
     table_center = table["surface"]

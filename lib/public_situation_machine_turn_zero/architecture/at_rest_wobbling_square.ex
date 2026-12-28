@@ -103,6 +103,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
 
   def fold_image([along, across, _], chart, sense), do: square(along, across, chart, sense, nil)
 
+  @doc "The centered TWO's local Detent and the fixed FOUR crease in the appointed fold."
+  def particularizing_detent(chart) when chart in ~w(A B) do
+    sideways = :math.sin(@angle)
+    along = :math.cos(@angle)
+    yt = [2 + along + sideways, 2 + sideways - along, 0]
+    e = [2 + 2 * sideways, 2 - 2 * sideways, 0]
+    midpoint = Enum.zip_with(yt, e, &((&1 + &2) / 2))
+    [before, at_half, boundary] = Enum.map([yt, midpoint, e], &fold(&1, @bend))
+    folded = fold_image(sub(yt, @center), chart, 1)
+
+    %{
+      source: folded.source,
+      trial_degrees: 22.5,
+      fold_degrees: folded.angle_degrees,
+      diagonal_b: [@pivot, [4, 0, 0]],
+      local: [yt, midpoint, e],
+      local_folded: [before, at_half, boundary],
+      local_inverse: Enum.map([boundary, at_half, before], &fold(&1, -@bend)),
+      lower_right_depth: List.last(before),
+      halfway_depth: List.last(at_half),
+      toward_e: norm(sub(e, yt)),
+      upper_right_trial: folded.pinch.depth_each,
+      receiving_normal: nil
+    }
+  end
+
   defp square(along, across, chart, sense, e_course) do
     filed = AtRestBendingableOne.filed_square("constitutional:HERE")
     origin = hd(filed["boundary"])

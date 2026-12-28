@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDioramaTest 
     AtRestConjointDiorama,
     AtRestQuadrangling,
     AtRestScene,
+    AtRestStanchion,
     CardMotor,
     CardRelationings,
     CardThreshold,
@@ -106,6 +107,51 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDioramaTest 
       assert joint["support"] == nil
       assert line["real"] == nil
     end
+  end
+
+  test "the Horse Stanchion regards E, one native Cage and the Table without furnishing a receiver" do
+    cards = CardMotor.initial()
+
+    [a, b] =
+      for chart <- ~w(A B) do
+        card = CardMotor.face(9, chart)
+        AtRestStanchion.regard(%{chart: chart, card: card["id"]}, nil, cards, %{}, nil, nil)
+      end
+
+    for read <- [a, b] do
+      detent = read.detent
+      comparison = read.numerical
+      assert_in_delta detent.local_trial.toward_e, 2 - :math.sqrt(2), 1.0e-12
+      assert_in_delta detent.local_trial.lower_right_depth, 0.004142135624, 1.0e-12
+      assert_in_delta detent.local_trial.halfway_depth, 0.002071067812, 1.0e-12
+      assert_in_delta detent.local_trial.fold_degrees, 0.438527193, 1.0e-9
+      assert comparison.particularizing_reserve == 0.01
+      assert_in_delta comparison.conditional_result, 0.586626756582472, 1.0e-9
+      assert_in_delta comparison.difference, 0.000840318955567, 1.0e-9
+      assert_in_delta comparison.finite_gap, 1.430028139, 1.0e-9
+      assert_in_delta comparison.up_normal_dot, 0.0, 1.0e-12
+      assert length(read.letters) == 25
+      assert detent.return == Enum.reverse(detent.forward)
+      assert Enum.all?(detent.forward, &(&1.residual < 1.0e-12))
+      assert Enum.all?(read.table.rows, &(&1.regard.residual < 1.0e-12))
+      assert read.material_effect == :none
+      assert detent.locative == nil
+      assert detent.mounted_receiver == nil
+      assert comparison.shared_occurrence == nil
+      assert read.cage.recipient == nil
+      assert read.table.receiver == nil
+    end
+
+    assert b.line == Enum.map(a.line, &CardRelationings.point(&1, "B"))
+    assert b.cage.return == Enum.map(a.cage.return, &CardRelationings.point(&1, "B"))
+    assert b.table.return == Enum.map(a.table.return, &CardRelationings.point(&1, "B"))
+
+    other = List.last(a.letters)["id"]
+    read = AtRestStanchion.regard(%{chart: "A", card: a.card}, nil, cards, %{}, nil, other)
+    assert read.cage.office["id"] == other
+    assert read.frame == a.frame
+    refused = AtRestStanchion.regard(%{chart: "A", card: a.card}, nil, cards, %{}, nil, "unfiled")
+    assert is_binary(refused.cage.refusal)
   end
 
   test "all sixteen signed frames preserve ordered corners, inverses and composition" do

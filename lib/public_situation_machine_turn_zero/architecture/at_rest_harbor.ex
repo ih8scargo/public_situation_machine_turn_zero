@@ -325,7 +325,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
     tail_contact = get_in(string, ["receiving", "finite", "contact"])
     ribbon = Enum.map(ClaspedSections.course("A").sections, & &1.center)
     ribbon_hits = seam_trace(ribbon, plan["plane"]["corners"])
-    neutral = neutral_collar(seat)
+    neutral = CollarRegistration.neutral(seat)
     neutral_trial = CollarRegistration.ordered_comparison(neutral, "A")
     claim = %{seat: seat, pose: pose, occurrence: occurrence, neutral: neutral, elected: collar}
     pull = pulling_read(cards, plan, string, claim)
@@ -437,20 +437,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
            }}
         end)
     }
-  end
-
-  defp neutral_collar(seat) do
-    [first | _] = InauguralComingAboard.pockets(InauguralComingAboard.prepared())
-
-    plane =
-      ProjectioningManifold.receiving(
-        first,
-        [0, 0],
-        0,
-        ProjectioningManifold.inherited_plane(nil)
-      )
-
-    CollarRegistration.prospective(%{"plane" => plane}, %{"nativePin" => seat}, "A")
   end
 
   defp purchase_comparison(%{"planeSeparation" => normal, "finiteParallel" => finite}, radius)

@@ -49,6 +49,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestScore,
     AtRestRecursive,
     AtRestReadiness,
+    AtRestStanchion,
     AtRestReceivingCourse,
     AtRestHandleTrial,
     AtRestRestep,
@@ -897,6 +898,29 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             params,
             socket.assigns.context.native_iii,
             socket.assigns.operative_stock
+          )
+        else
+          reading
+        end
+
+      reading =
+        if identity == :recognized and reading.ordinal in [5, 8, 9] and
+             params["stanchion"] == true do
+          crossing = sources["projectioning-crossing"]
+          receipt = purchasing_netting(socket, crossing)
+          detent = AtRestObservationaryNetting.locative_detent(receipt, reading.chart)
+
+          Map.put(
+            reading,
+            :stanchion,
+            AtRestStanchion.regard(
+              reading,
+              current_groundward_registration(socket),
+              socket.assigns.cards,
+              restep,
+              detent,
+              params["stanchion_letter"]
+            )
           )
         else
           reading

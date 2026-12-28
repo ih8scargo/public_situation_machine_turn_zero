@@ -23,6 +23,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.CollarRegistration do
   @extent 6
   @tolerance 1.0e-10
 
+  @doc "First filed PRETEND Pocket at zero additional bearing for the independent Collar control."
+  def neutral(seat) do
+    alias PublicSituationMachineTurnZero.Architecture.InauguralComingAboard
+
+    [first | _] = InauguralComingAboard.pockets(InauguralComingAboard.prepared())
+
+    plane =
+      ProjectioningManifold.receiving(
+        first,
+        [0, 0],
+        0,
+        ProjectioningManifold.inherited_plane(nil)
+      )
+
+    prospective(%{"plane" => plane}, %{"nativePin" => seat}, "A")
+  end
+
   def acquired(turns, turn, face) do
     with %{"succession" => %{"tunnel" => %{"openedAt" => opening}}} <- turn,
          %{"plane" => plane} = opened <- Enum.find(turns, &(&1["index"] == opening)) do

@@ -134,6 +134,11 @@ export class EncompassingCards {
       if (this.reading?.conjoint) showStation(this.item,this.reading.conjoint)
     })
     on("card", "change", () => this.elect({ordinal: Number(this.item("card").value), travel: "direct"}))
+    on("stanchion", "toggle", () => {
+      const panel = this.item("stanchion")
+      if (this.entry && panel.open && !panel.hidden) this.elect()
+    })
+    on("stanchion-letter", "change", () => this.elect())
     on("local-reading", "click", () => this.focusLocalReading())
     for (const key of ["bilateral-side", "bilateral-target"])
       on(key, "change", () => this.showBilateral(this.reading?.door_bilateral))
@@ -252,6 +257,8 @@ export class EncompassingCards {
     this.item("winding").value = "0"
     this.item("bearings").open = false
     this.item("conjoint").open = false
+    this.item("stanchion").open = false
+    this.item("stanchion-letter").replaceChildren()
     this.bearing = null
     this.item("source").open = false
     this.item("shared-seat").open = false
@@ -454,6 +461,13 @@ export class EncompassingCards {
     const token = ++this.token
     const {ordinal, chart, mode} = state
     const signed = {...context, ordinal, chart, mode, source: card.charts[chart], elected: true}
+    if (this.item("stanchion").open && [5, 8, 9].includes(ordinal)) {
+      signed.stanchion = true
+      signed.stanchion_letter = this.item("stanchion-letter").value || null
+      this.item("stanchion-standing").textContent = "Reading the signed Horse Stanchion…"
+      this.item("stanchion-detent").replaceChildren()
+      this.item("stanchion-comparisons").replaceChildren()
+    }
     if (this.cageRequest) signed.cage = this.cageRequest
     if (Number.isInteger(this.windingStation)) signed.winding = this.windingStation
     if (!this.item("line").open) this.follow = false
@@ -556,6 +570,82 @@ export class EncompassingCards {
     }))
   }
 
+  showStanchion(read, ordinal) {
+    const panel = this.item("stanchion")
+    const letter = this.item("stanchion-letter")
+    panel.hidden = ![5, 8, 9].includes(ordinal)
+    if (panel.hidden) panel.open = false
+    if (!read) {
+      letter.disabled = true
+      this.item("stanchion-standing").textContent =
+        "Regard through a recognized owner and the current signed Card."
+      this.item("stanchion-detent").replaceChildren()
+      this.item("stanchion-comparisons").replaceChildren()
+      return
+    }
+
+    const rows = (id, entries) => this.item(id).replaceChildren(...entries.flatMap(([title, value]) => {
+      const term = document.createElement("dt")
+      const detail = document.createElement("dd")
+      term.textContent = title
+      detail.textContent = value
+      return [term, detail]
+    }))
+    const course = points => points.map(point).join(" → ")
+    const extent = value => Number(value).toFixed(9)
+    const {detent, numerical, cage, table, owner_local: owner} = read
+    const local = detent.local_trial
+    const selected = cage.office?.id ?? letter.value
+    letter.replaceChildren(...read.letters.map(entry =>
+      new Option(`${entry.index + 1} · ${entry.word} · ${entry.letter}`, entry.id)))
+    if (selected) letter.value = selected
+    letter.disabled = false
+
+    const occasion = owner?.prepared?.phase ?? owner?.acquired?.phase ?? "Fixed filed reference"
+    this.item("stanchion-standing").textContent =
+      `${read.chart} · ${occasion} · Groundward to Seat ${course(read.line)} · signed basis ${course(read.frame.basis)}. ${read.refusal}`
+    rows("stanchion-detent", [
+      ["E · filed directed span",
+        `${detent.source} · ${course(detent.forward.map(row => row.point))} · from Seat ` +
+        `${course(detent.forward.map(row => row.coordinates))} · bearing ${course(detent.forward.map(row => row.bearing))} · ` +
+        `Return ${course(detent.return.map(row => row.return))}.`],
+      ["E · adjoining signed tangents",
+        `${course(detent.tangents)} · inverse ${course(detent.inverse_tangents)}. ` +
+        (detent.locative ? `Current locative PRETEND · ${detent.locative.qualification}.` :
+          "Current locative PRETEND receipt HELD.")],
+      ["Centered TWO · fixed B and .01 reserve",
+        `Local B ${course(local.diagonal_b)} · E ${point(local.local.at(-1))} · fold ${extent(local.fold_degrees)}° · ` +
+        `upper trial ${extent(local.upper_right_trial)} · YT depth ${extent(local.lower_right_depth)} · ` +
+        `HALF depth ${extent(local.halfway_depth)} · YT→E ${extent(local.toward_e)} EX-TENTS · local inverse ${course(local.local_inverse)}. ` +
+        `Original ${numerical.particularizing_reserve.toFixed(2)} FOR Particularizing. Mount HELD.`],
+      ["Conditional ONE and Collar comparison",
+        `k ${extent(numerical.k)} · scale ${numerical.scale.toFixed(2)} · component ${extent(numerical.projected)} · ` +
+        `remainder ${extent(numerical.remainder)} · ratio ${extent(numerical.ratio)} · signed Collar gap ` +
+        `${extent(numerical.signed_gap)} · finite gap ${extent(numerical.finite_gap)} · conditional resultant ` +
+        `${extent(numerical.conditional_result)} · excess over E ${extent(numerical.difference)} EX-TENTS. ` +
+        `Half remainder ${extent(numerical.half_remainder)} · reserve difference ${extent(numerical.difference_from_reserve)} · ` +
+        `diagnostic horizontal ${extent(numerical.diagnostic_horizontal)} · magnitude difference ${extent(numerical.diagnostic_difference)}. Common origin HELD.`]
+    ])
+
+    const comparisons = []
+    if (cage.endpoints) {
+      const [from, toward] = cage.endpoints
+      comparisons.push(["Directed Letter Cage",
+        `${cage.office.source} · addresses ${extent(from.address)} → ${extent(toward.address)} · ` +
+        `${course(cage.endpoints.map(row => row.origin.point))} · tangent change ${extent(cage.tangent_change_degrees)}° · ` +
+        `inverse tangents ${course(cage.inverse_tangents)} · opposite normal ${point(cage.opposite_normal)} · ` +
+        `ordered Toes ${course(cage.toes)} · Return ${course(cage.return)}. Finite carrier and REAL Line correspondence HELD.`])
+    } else {
+      comparisons.push(["Directed Letter Cage", cage.refusal])
+    }
+    comparisons.push(["OUT AROUND ABOUT the Table",
+      `${table.frame.source} · center ${point(table.frame.center)} · normal ${point(table.frame.basis.at(-1))} · ${table.gauge_source} · ` +
+      table.rows.map(row => `${point(row.regard.point)} · azimuth ${extent(row.azimuth)}° · radial ${extent(row.radial)} · ` +
+        `depth ${extent(row.table_local[2])} · rim gap ${extent(row.rim_gap)}`).join(" → ") +
+      ` · Return ${course(table.return)}. Directed finite Gauge receiver HELD.`])
+    rows("stanchion-comparisons", comparisons)
+  }
+
   show(reading) {
     this.reading = reading
     this.root.dataset.reading = JSON.stringify(reading)
@@ -576,6 +666,7 @@ export class EncompassingCards {
       `FROM NINTH ${point(ninth.from)} · AWAY FROM TWO ${point(ninth.away)} · TOWARD ZERO ${point(ninth.toward)}` +
       ` · signed sightline ${point(ninth.direction)}. The Card Rail has its own filed endpoints.`
     this.item("nav-bearing").hidden = !downward
+    this.showStanchion(reading.stanchion, reading.ordinal)
     this.compareDoorMovement(reading)
     this.showBilateral(reading.door_bilateral)
     this.showCage(reading.cage_addressing)
