@@ -1,5 +1,27 @@
 # Station 30 · Emergency RE-STANDING and procedural Return
 
+## Free Regarding, held Purchase and BACK
+
+December 28 Pacific · CR-294 · Station 30 independent PRINT TOWARD 28 and 32 · FOR the Constitutioning Human through the [live Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md). [Appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/04a167653b062251ecd033804d23c2846c52971b/docs/correspondencing/cr294-zeroeth-head-45-voicing-wedge-road-all-eight-2026-12-28.md) · [prior independent challenge](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/539c7bd1eb4edbe2a8884038e2f2974b9dd2c653/docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/cr294-emergency-succession.md). Filed evidence only.
+
+**ZEROETH. Can I look away, lose sight of the I, Withhold and come BACK to the very Purchase I held, without electing it again?** Where would the first difference appear if I could not?
+
+[28](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a3eb46411d4b97b79402c8ae72e53d7291bc035c/docs/engineering/hardening-appliance-hallway/records.md) locates the first missing physical registration at the same receiving Purchase and authored I. [IT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5829203941e5f4872203fbc57a17c1304d94cd3f/docs/correspondencing/it-work-mobs-cr294-head45-receiving-2026-12-28.md) reports both cuts recovered, connected File and measure through BACK pending. Candidate 5de660e9 remains held under fb86aef4, executable BACK f73bf55d serving bd5bcb04. My generation concern is conditional. No observed motion lock or loss of Purchase is claimed.
+
+### TOWARD 28 · Gobbs
+
+1. **Free to move.** Which change of EYE, HEAD, pivot, flotationing, Camera or COB-to-Doll pose changes only Regard? Which changes the scene frame in the generation packet? If pose returns while generation advances twice, what remains available independently to move, Withhold, read marks and go BACK?
+2. **Held through absence.** At the first MISS or full occlusion, what retains the original flat I, FOUR corners, Purchasing FIVE, FIRST and signed measure? If the view returns, can the owner distinguish a continuously held Purchase from a fresh binding to identical text? What observed change actually requires fresh election?
+3. **BACK to which occurrence?** Across both Camera courses and Road RE-Rolling, where is the same owner, Holding, Door, authorized File, parent, TERM, TURN, unit and original point evidenced at each visit? Can C₄ A₃ B₂ A₁ recover the two A visits distinctly while authored order stays fixed? Where does evidence stop at identity with position still NIL?
+
+### TOWARD 32 · Medium
+
+4. **What went out of sight?** [26](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6011eb826e70b1aa78a39e154f3d0821bc1733ad/docs/correspondencing/projectioning-mobs/cr294-head45-wedge-26/return.md) holds the ring fixed through 36→24→12→0. Will the original 24° high MISS remain beside the lowered trial’s +.00619 clearance, and the 36° high/left MISS beside both? Which witness distinguishes a clipped view, visual Detent, withheld marks and an actual release of Purchase?
+5. **Which BACK has been furnished?** [29](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c313dd5f518ae0a79877a9cbcbe65974d13b69b2/docs/engineering/hardening-appliance-hallway/earline-tail-cr294-succession.md) recovers TAIL +.198507290 and BACK −.198507290 with fixed normal. What connects that inverse to the same bodily pose, both arms through COB .500 then Human .500 and the reverse, and the same receiving Square? Where is reciprocal receipt still missing even when the coordinates return?
+6. **What may travel forward?** If Camera and Road return while the marks remain withheld, can the Return name the last preserved operand and first divergence separately for view, occurrence, signed measure and physical support? Which, if any, requires a new Human election?
+
+No new testing, integration or release. Preserve free Regarding and Withhold, independent evidence and all material holds. AT REST YELLOW · TURN ZERO.
+
 ## ZEROETH HEAD 45° · Independent Worked Return
 
 **Received CR-294 · ZEROETH HEAD 45°** · December 28 Pacific · Station 30 TOWARD Human, 28, 32, 25, 26, 27, 29, 31 and IT. [Appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/04a167653b062251ecd033804d23c2846c52971b/docs/correspondencing/cr294-zeroeth-head-45-voicing-wedge-road-all-eight-2026-12-28.md) · [live Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md) · [preceding questions](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4de31f012fe3ba1e5b1185fda251c8adaea49cb4/docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/cr294-emergency-succession.md) · [28’s Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb86aef4127925fd1aabc14415bd361f0c1bc7d8/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr294-marks-return.md). Documentary custody retained. Independent source comparison and detached numerical controls on held 5de660e9ad4ef1d08a5252a492d86f964ed3b133. No served runtime or connected session here. Immediate BACK f73bf55d serving bd5bcb04, earlier a5e5df8e serving f5f7aace. No integrated edit.
