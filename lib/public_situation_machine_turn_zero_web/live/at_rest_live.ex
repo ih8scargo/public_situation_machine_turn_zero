@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     ApplianceShell,
+    AtRestAgar,
     AtRestArrangement,
     AtRestBoundedFurnishing,
     AtRestComingAboard,
@@ -1166,6 +1167,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         survey: survey,
         route: route,
         joins: AtRestRoomingSequence.source_joins(),
+        agar: Map.new(~w(A B), &{&1, AtRestAgar.read(&1)}),
+        agar_holding: if(identity == :recognized, do: socket.assigns.holding),
         marks: marks,
         identity: identity,
         phase: context.native_iii.phase,
@@ -1392,13 +1395,33 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   def handle_event("at-rest-groundward", params, socket) when is_map(params) do
     socket = refresh_context(socket)
     %{context: context, groundward_reading: reading, holding: holding} = socket.assigns
+    agar = params["office"] == "agar"
+
+    ordinary =
+      socket.assigns.address == "ninth-perch" or
+        (agar && socket.assigns.identity == :recognized &&
+           context.native_iii.phase in ~w(within rooming confirmed) &&
+           match?(%{}, ResponsiveApproach.rooming(socket.assigns.address)))
 
     cond do
-      not current_packet?(socket, params) or socket.assigns.address != "ninth-perch" ->
-        {:reply, %{refusal: "The signed NINTH Reading has changed.", context: context}, socket}
+      not current_packet?(socket, params) or not ordinary ->
+        refusal =
+          if agar,
+            do: "The signed Agar File source has changed.",
+            else: "The signed NINTH Reading has changed."
+
+        {:reply, %{refusal: refusal, context: context}, socket}
 
       not is_binary(holding) or params["holding"] != holding ->
         {:reply, %{refusal: "This Reading requires its exact signed Groundward Holding."}, socket}
+
+      reading &&
+          (Map.get(reading, :agar, false) != agar ||
+             (agar && reading.browse != params["browse"])) ->
+        {:reply, %{refusal: "Return to the originating Groundward File reading."}, socket}
+
+      agar && params["action"] not in ~w(open folder file cancel return) ->
+        {:reply, %{refusal: "The Agar File walk is a read-only comparison."}, socket}
 
       params["action"] == "cancel" ->
         socket =
@@ -1452,10 +1475,34 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             opening: PublicSituationMachineTurnZero.Architecture.ThereHereRegard.opening()
           }
 
+          next =
+            if agar do
+              registration = current_groundward_registration(socket)
+
+              trace =
+                resource &&
+                  %{
+                    file: Map.take(resource, ~w(id folder kind source revision label)),
+                    owner_scope: registration && registration.owner_scope,
+                    grounding_folder: registration && registration.folder,
+                    term: registration && registration.term,
+                    holding_revision: context.standing.revision,
+                    turn: context.standing.turn,
+                    handler: "AtRestLive.handle_event/3 · at-rest-groundward / file",
+                    target: "Grounding.ordinary_resources/6 · authorized read",
+                    pointer: TwoZeroLocalities.pointer(resource),
+                    file_to_angle: nil
+                  }
+
+              Map.merge(next, %{agar: true, agar_trace: trace})
+            else
+              next
+            end
+
           reply = %{reading: next}
 
           reply =
-            if socket.assigns.two_zero_localities,
+            if socket.assigns.two_zero_localities || agar,
               do: Map.put(reply, :file_pointer, TwoZeroLocalities.pointer(resource)),
               else: reply
 

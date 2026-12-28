@@ -376,6 +376,13 @@
               <button type="button" id="at-rest-rooming-route-elect" hidden>Select this Door for Pocketing</button>
             </fieldset>
             <p id="at-rest-rooming-route-reading" class="whitespace-pre-line text-sm"></p>
+            <details id="at-rest-rooming-agar">
+              <summary>AT REST Agar · Horse and File</summary>
+              <section data-agar-view aria-label="AT REST Agar cutaway"></section>
+              <button id="at-rest-rooming-agar-file" type="button" aria-expanded="false">
+                Open Groundward File
+              </button>
+            </details>
             <section aria-label="Signed Pocketing depth plan">
               <p id="at-rest-rooming-depth" class="whitespace-pre-line text-sm" aria-live="polite"></p>
               <canvas id="at-rest-rooming-depth-plan" width="380" height="210" class="max-w-full"
@@ -2019,7 +2026,7 @@
               aria-labelledby="at-rest-groundward-folder"
               hidden
             >
-              <header>
+              <header class="sticky top-0 z-10 bg-[#162630] py-2">
                 <h2 id="at-rest-groundward-folder" tabindex="-1">Groundward Folder</h2>
                 <button id="at-rest-groundward-return" type="button">Return</button>
               </header>
@@ -2036,7 +2043,19 @@
                   <button id="at-rest-groundward-local-clear" type="button" hidden>Forget local folder</button>
                   <p id="at-rest-groundward-local-status" role="status"></p>
                 </section>
-                <p :if={@two_zero_localities} id="at-rest-groundward-pointer" hidden></p>
+                <p id="at-rest-groundward-pointer" hidden></p>
+                <section
+                  id="at-rest-groundward-agar"
+                  aria-label="Agar File through the Glass"
+                  hidden
+                >
+                  <p id="at-rest-groundward-agar-trace" class="whitespace-pre-line"></p>
+                  <details id="at-rest-groundward-agar-glass">
+                    <summary>Unfold the ROOMING through the Glass</summary>
+                    <section data-agar-view aria-label="Agar File and discrete XT cutaway">
+                    </section>
+                  </details>
+                </section>
                 <button id="at-rest-groundward-use" type="button" hidden>Use File for Stringing</button>
                 <details id="at-rest-groundward-filing" hidden>
                   <summary>PENDING UN-BUTTONING · Pocketing Folder</summary>
