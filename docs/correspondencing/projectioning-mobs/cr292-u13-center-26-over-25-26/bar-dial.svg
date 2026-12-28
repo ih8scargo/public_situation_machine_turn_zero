@@ -99,7 +99,7 @@
 <rect x="30" y="371" width="540" height="388" rx="10" class="panel"/>
 <rect x="587" y="371" width="663" height="388" rx="10" class="panel"/>
 <text x="50" y="404" class="head">Dial · one bearing cycle, eight 45° intervals</text>
-<text x="606" y="404" class="head">Prepared two-winding Coach / Coil · A X/Z plan</text>
+<text x="606" y="404" class="head">Prepared two-winding Coil · A X/Z plan</text>
 <circle cx="290" cy="565" r="115" class="halo"/>
 <circle cx="290" cy="450" r="3.7" class="dot"/>
 <line x1="290" y1="468" x2="290" y2="450" class="line"/>
