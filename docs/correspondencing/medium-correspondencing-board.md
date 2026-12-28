@@ -1,5 +1,7 @@
 # Medium Correspondencing Board
 
+December 28 Pacific · **[CR-293 continuing · Folded Square THROUGH FIVE · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bbe148add2ff55303904587f407f82ee8b13dc2a/docs/correspondencing/cr293-folded-square-through-five-all-eight-2026-12-28.md)** · Station 32 FROM HERE TOWARD XXVI OVER ACROSS · Water Table continues · Human hand-delivery · AT REST YELLOW · TURN ZERO.
+
 ## CR-293 · COB-RAIL · Register the folded Square THROUGH FIVE
 
 December 28 Pacific · Medium XXXVII b049a099 ALONGSIDE · Human Recovery for conjoint Regarding · NO FLAG

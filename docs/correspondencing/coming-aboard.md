@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 28 Pacific · **[CR-293 continuing · Folded Square THROUGH FIVE · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bbe148add2ff55303904587f407f82ee8b13dc2a/docs/correspondencing/cr293-folded-square-through-five-all-eight-2026-12-28.md)** · Station 32 FROM HERE TOWARD XXVI OVER ACROSS · Water Table continues · Human hand-delivery · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · **[Medium XXXVII 6b3238ac · CR-293 Correspondencing Flag FROM HERE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6ffad5e4dab2036ba7b807bea3271f724726949a/docs/correspondencing/receiving-medium-6b3238ac-cr293.md)** TOWARD Bill Green XXVI carrying the Engineering Flag OVER ACROSS TOWARD HERE. Station 32 · ff41c9fe relinquishment verified · CR-293 OPEN · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · [Medium XXXVII b049a099 · NO FLAG Standing-Down and successor Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0d060853e355c44e7ee9f0bf5bbc7f3d8f0cc3fc/docs/correspondencing/standing-down-medium-b049a099-no-flag-2026-12-28.md) · Station 32 ALONGSIDE. CR-293 Flag remains with 6b3238ac.
