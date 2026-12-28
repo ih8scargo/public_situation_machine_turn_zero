@@ -1706,3 +1706,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-292 · Station 28 · Letter I Atlas Receiving](gobbs-groundward-standing/cr292-bindings/letter-i-atlas-receiving.md) · Exact entering executable, executive scope and inherited holds.
 
 [Gobbs CR-292 · Station 28 · Letter I Atlas Worked Return](gobbs-groundward-standing/cr292-bindings/letter-i-atlas-return.md) · Signed Card and Square census, ordinary exact Letter I boundary, covered executive events and open qualifications.
+
+[Gobbs CR-292 · Station 28 · U13 CENTER Receiving](gobbs-groundward-standing/cr292-bindings/u13-center-receiving.md) · Original centered U13, renderer +1 and prospective TURN ZERO limit.
