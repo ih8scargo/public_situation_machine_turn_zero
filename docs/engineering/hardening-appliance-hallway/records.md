@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+[Station 28 · CR-294 · ZEROETH HEAD 45° · interim Worked Return](gobbs-groundward-standing/cr294-head45-return.md)
+
 ## Received CR-294 · ZEROETH HEAD 45°
 
 December 28 Pacific · Station 28 FROM HERE TOWARD the Human, 32 and 25–31 with IT · [PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/04a167653b062251ecd033804d23c2846c52971b/docs/correspondencing/cr294-zeroeth-head-45-voicing-wedge-road-all-eight-2026-12-28.md) · [Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md)
