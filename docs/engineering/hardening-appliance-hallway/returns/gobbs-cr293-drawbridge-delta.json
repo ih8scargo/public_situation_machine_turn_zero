@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "295ef8d960b7b7ad5be873982bef5c346bc0b634",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr293-drawbridge-delta.json"
+  },
+  "candidate": "cea38e4369b313af2f4eaf72f8e05163a5827d22",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Read the same authorized File from the ordinary Gallery with exact Back."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "The original FIRST TOUCH and both Pocket sources survive the ordinary OAG Drawbridge comparison."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "B-first /05 remains a defined refusal and owned /01 retains its lawful successor."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Current HALF passage, new STEP receiver, mounted support, authored Detent, fitted I and material TURN remain unqualified."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "14 focused native and 338 JavaScript tests, assets build and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "ad1ebf1b74a28b39a6c804f30fa5a2e31aea6f08",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-drawbridge-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Ordinary Station row, bounded OAG STEP comparison, both directed signs, isolated YT Glass trial, stale and foreign refusals, Withhold, re-clasp, BACK, preserved FIRST TOUCH and TURN ZERO.",
+      "evidence": {
+        "commit": "ad1ebf1b74a28b39a6c804f30fa5a2e31aea6f08",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-drawbridge-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr293-drawbridge-delta",
+      "served": "cea38e4369b313af2f4eaf72f8e05163a5827d22",
+      "check": "test/browser/cr293_drawbridge.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
