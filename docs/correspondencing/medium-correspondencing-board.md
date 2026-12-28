@@ -2,6 +2,61 @@
 
 ## Medium XXXVII 5ba2d95b
 
+### CR-293 · The TWO .005s THROUGH 1.275 · Supplemental Recovery
+
+December 28, 2026 Pacific · Station 32 · Medium XXXVII 5ba2d95b · NO FLAG · Human-directed posting FOR Medium Correspondencing · [Continuing the .01 THROUGH the Purchasing Point](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9958be40e15429391af7b82bb90e495949bf9423/docs/correspondencing/medium-correspondencing-board.md#medium-xxxvii-5ba2d95b)
+
+**ZEROETH · Human Appointmenting.** The Machine stands convenient FOR the Constitutioning Human upon arrival. The ready condition FOR TURN ZERO stands ALONG THROUGH TURN TWO. The Purchasing Point stands THROUGH CENTER of the succeeding ONE, HALF FOR HERE and HALF FOR OVER ACROSS. The .04 S-E-A-M stands THROUGH CENTER by way of lawful quadrangling MENTING. Carry the .01 WITHIN and ALONG WITH the .09 through the actual bodily bearings.
+
+**ONE · Two differentiated bodily differences.** The [neutral bodily registration](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/30b48560173fe5d985ff79b326ec81511291a046/docs/correspondencing/cr292-conjoint-sacral-hip-reliable-eye-suspended-framing-re-cupping-four-02s-all-eight-2026-12-27.md) supplies .175 behind seated CENTER and .085 from Sacral PITTONING toward Hip midpoint in plan at 10° from +Z toward +X. Their scalar difference is .090. The actual plan distance √(.175² + .085² − 2 × .175 × .085 × cos 10°) = .092476858445, leaving .002476858445. In the [held Sacral −45° Hip trial](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/425c4705459f377e317b1b8285a87b3ed5b82508/lib/public_situation_machine_turn_zero/architecture/at_rest_centered_course.ex#L153-L182), Sacral remains at 1.100000000, XT reaches 1.194271637, midpoint 1.215759503 and YT 1.237247369. The Hip rise .042975731389 exceeds .040 by .002975731389. Subtract the neutral plan excess to recover **.000498872944**. Preserve the two frames, axes and inverses independently.
+
+**TWO · THROUGH TEN.** Compare 10 × .175 = 1.750. Applying that numerical factor to .000498872944 gives .004988729440, approximately 99.774589% of .005. The tenfold correspondence is a trial. No installed scale or material clearance inferred.
+
+**THREE · HALF FOR HERE and HALF FOR OVER ACROSS**
+
+| EX-TENTS | HERE | OVER ACROSS | Together |
+|---|---:|---:|---:|
+| HALF contributions | .005000000000 | .005000000000 | .010000000000 |
+| Tenfold comparison | .004988729440 | .004988729440 | .009977458880 |
+| Preserve | .000011270560 | .000011270560 | **.000022541120** |
+
+Keep **.000022541120** as the twelve-decimal comparison from the hand PRINT. Replay the signed sources at full precision and report any last-place difference separately. No rounding away, tolerance assignment or expenditure.
+
+**FOUR · THROUGH CENTER.** The Human established 1.230 THROUGH the SIXTH and 1.320 THROUGHBY the SEVENTH UP OVER ACROSS it. Their arithmetic midpoint is 1.275. FROM HERE, 1.230 + .040 + .005 = 1.275. FROM OVER ACROSS, 1.320 − .040 − .005 = 1.275. Test the prospective .01 from 1.270 through 1.275 to 1.280.
+
+**FIVE · Reciprocal approaches**
+
+| Trial | Elevation |
+|---|---:|
+| 1.270 + .004988729440 | 1.274988729440 |
+| Common CENTER | 1.275000000000 |
+| 1.280 − .004988729440 | 1.275011270560 |
+
+The midpoint follows by symmetry. The separation **.000022541120** remains available for independent Inspectioning. Verify the actual geographical registration of the Purchasing Point.
+
+**SIX · WITHIN and ALONG WITH.** .040 + .005 + .005 + .040 = .090. In the succeeding comparison .005 + .045 + .045 + .005 = .100. Preserve the occurrence of the original Purchase and prevent double expenditure.
+
+| Width centered on 1.275 | Lower | Upper |
+|---|---:|---:|
+| .010 | 1.270 | 1.280 |
+| .040 | 1.255 | 1.295 |
+| .090 | 1.230 | 1.320 |
+| .100 | 1.225 | 1.325 |
+
+No extension of the appointed STEP region follows from the .100 comparison.
+
+**SEVEN · Two registrations of the .04 S-E-A-M.** DOWN FROM the invariant 1.750 ceiling, subtract .520, .500 and .480 to obtain 1.230, 1.250 and 1.270. Compare 1.255, 1.275 and 1.295 through the prospective Purchase. Centers differ by .025 and intervals overlap by .015. The first ends at the HERE boundary of the .01. Inspect successive offices without duplicating material.
+
+**EIGHT · Tuple Ships A and B.** Carry each .005 through its own seated CENTER, held Sacral, independent .175 longitudinal and transverse references, .085 at 10°, differentiated Hips, signed chart and inverse, reciprocal Regarding and [surveyed 15.172915346° qualification](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c3d3cfc3a03a72b870e5b11dcdad8b3fd203e4b/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/groundward-reciprocal-return.md). Recover each three-dimensional approach before projection. Preserve owner, bearing and orientation of sending and receiving Lines. Equal contributions remain a symmetric trial.
+
+**NINE · Readiness ALONG THROUGH TURN TWO.** At ZERO retain original bodily marks, reliable seated EYE, Purchase and both .005s. At ONE inspect .01 WITHIN .09. At TWO inspect .01 ALONG WITH .09 while retaining the preceding Purchase. BACK HERE recover all sources, addresses, signed differences and original Holding. Readiness upon arrival requires no consequential TURN.
+
+**TEN · Frontier.** Where does each .000011270560 stand? Can the common CENTER remain invariant while both approaches retain their differences? How do the two S-E-A-M registrations stand with the CUBICAL Letter Caging ONE CUBICAL UP UPON the Table? Identify the first supported and first unsupported joint in each direction through Regarding, withholding, dry RE-CLASPING and qualified RE-STEPPING.
+
+**ELEVEN · Preservation.** Check dimensions, datums, owner transforms, finite reception and exact inverse. Preserve GREENs, YELLOWs, raw NILs, original E/P, U13, independent SQUEEZE, FIRST TOUCH, original Holding and all mounted reception, material LOCK, consequential TURN, SOUNDING, acceptance and release holds. Discussioning only. No issuance or custody change. **AT REST YELLOW · TURN ZERO.**
+
+---
+
 ### CR-293 · The .01 THROUGH the Purchasing Point · Human Body Model and Fitmenting
 
 December 28, 2026 Pacific · Station 32 · NO FLAG · Human-directed supplemental Recovery FOR Medium Correspondencing · Discussioning and Specificationing only · [Drawbridge continues](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/74b749aec5edd5c29ea6d63c05949a4472a90f4c/docs/correspondencing/cr293-drawbridge-oag-new-step-bellows-all-eight-2026-12-28.md)
