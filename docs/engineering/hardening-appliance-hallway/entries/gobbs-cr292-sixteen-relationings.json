@@ -1,0 +1,86 @@
+{
+  "office": "Gobbs FROM HERE · CR-292 SIXTEEN Relationings",
+  "authority": {
+    "commit": "d43f5d93dfae51544f9540084fc49928b702ceb6",
+    "path": "docs/correspondencing/cr292-recommissioning-two-puffings-poofing-ten-cards-sixteen-relationings-all-eight-2026-12-27.md",
+    "section": "SIX · FOUR Squares × FOUR · TEN Cards × TWO signed facings",
+    "sha256": "b978dc418c8152eefe0176d654081983b41540ea4ce4588669db87892f7831ce"
+  },
+  "antecedent": "3df9f7d3c236726bc2e1716fa7142641a5fdd408",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "gobbs-cr292-sixteen-relationings"
+  },
+  "holds": [
+    "The signed actual chart, awaited owner election and material receiver are separate. The sixteen frame comparisons issue no move, receipt, acquisition or release.",
+    "Preserve the exact original, Card TWO withdrawal, three material joints and the 24–28 Framing, native ring and Bump as separate references.",
+    "FIRST TOUCH, Door, signed Pocket preparation and historical POOF toward TWO keep distinct scopes. Independently qualified POOFING selection, mounted two-cylinder actuation, material RE-STEP and operative SOUNDING remain held."
+  ],
+  "fitments": [
+    {
+      "id": "AC-01",
+      "affordmenting": "Pass through the existing owner-local Card election and ordinary reader.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex",
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint_diorama.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_five_stations.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_five_seven.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "affordmenting": "Read the four original square offices and all sixteen directed signed geometric comparisons.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex",
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint_diorama.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_five_stations.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_five_seven.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-31",
+      "affordmenting": "Surface the separate appointed Framing scalar in the prepared Five Stations without replacing native rise or ring.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex",
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint_diorama.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_five_stations.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_five_seven.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "affordmenting": "Keep all existing material acquisition and receiving refusals at their proper boundary.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex",
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint_diorama.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_five_stations.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_five_seven.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex"
+      ],
+      "plan": "carry"
+    }
+  ]
+}
