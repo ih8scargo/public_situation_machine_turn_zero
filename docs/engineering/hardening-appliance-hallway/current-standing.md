@@ -1,5 +1,7 @@
 # Current Standing — compact second Lanterning
 
+December 28 Pacific · **[CR-293 continuing · PRETEND Deflectioning · THREE marks · gap to whole Screen · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/839e311765a252b6cac40b196a7bec984271725d/docs/correspondencing/cr293-pretend-deflectioning-three-marks-whole-screen-all-eight-2026-12-28.md)** · Station 32 FROM HERE TOWARD XXVI OVER ACROSS · Folded Square THROUGH FIVE continues · Human hand-delivery · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · **[CR-293 continuing · Folded Square THROUGH FIVE · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bbe148add2ff55303904587f407f82ee8b13dc2a/docs/correspondencing/cr293-folded-square-through-five-all-eight-2026-12-28.md)** · Station 32 FROM HERE TOWARD XXVI OVER ACROSS · Water Table continues · Human hand-delivery · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · **[Medium XXXVII 6b3238ac · CR-293 Correspondencing Flag FROM HERE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6ffad5e4dab2036ba7b807bea3271f724726949a/docs/correspondencing/receiving-medium-6b3238ac-cr293.md)** TOWARD Bill Green XXVI carrying the Engineering Flag OVER ACROSS TOWARD HERE. Station 32 · ff41c9fe relinquishment verified · CR-293 OPEN · AT REST YELLOW · TURN ZERO.

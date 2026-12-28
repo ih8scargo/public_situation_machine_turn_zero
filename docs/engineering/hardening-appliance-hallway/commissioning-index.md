@@ -1,5 +1,7 @@
 # Commissioning index — targeted Conjoined Regarding retrieval
 
+December 28 Pacific · **[CR-293 continuing · PRETEND Deflectioning · THREE marks · gap to whole Screen · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/839e311765a252b6cac40b196a7bec984271725d/docs/correspondencing/cr293-pretend-deflectioning-three-marks-whole-screen-all-eight-2026-12-28.md)** · Station 32 FROM HERE TOWARD XXVI OVER ACROSS · Folded Square THROUGH FIVE continues · Human hand-delivery · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · **[CR-293 continuing · Folded Square THROUGH FIVE · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bbe148add2ff55303904587f407f82ee8b13dc2a/docs/correspondencing/cr293-folded-square-through-five-all-eight-2026-12-28.md)** · Station 32 FROM HERE TOWARD XXVI OVER ACROSS · Water Table continues · Human hand-delivery · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · **[CR-293 continuing · FIVE source joins · TWO Floors and TWO Ceilings · visible Pocket depth](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/df38d64477e7367cc49154f779e53df91ec0ec8f/docs/correspondencing/cr293-five-source-joins-two-floors-two-ceilings-2026-12-28.md)** · Medium 642a9d8a · Supplemental wiring ledger FOR Human hand-delivery. CR-282 § TWO governs the encompassing EIGHT. FOUR local. ALCOVE, GLASS, POINTING-BAR, JOINED-I, COB-RAIL remain open. Preserve seated EYE, distinguish depths. AT REST YELLOW · TURN ZERO.
