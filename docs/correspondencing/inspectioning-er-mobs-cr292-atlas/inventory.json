@@ -1,0 +1,1416 @@
+{
+ "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+ "legacyCut": "a83f5f532ed71c135f54c2e1106e48e81ce440b9",
+ "legacyPath": "docs/architecture/inspectioning/machine-atlas/cr290",
+ "legacy": {
+  "executable": "354af692b9d176e7eec9e6d35a519aaee59e8993",
+  "viewerPose": "A0",
+  "joints": [
+   {
+    "id": "P-01",
+    "plate": "c",
+    "title": "Authoring frame to this receiving Door",
+    "evidence": "open",
+    "ends": [
+     "Authorized authored Line, point, placement datum and ordered frame",
+     "Revalidated held Door FOUR at the same authenticated Seat"
+    ],
+    "boundary": "The authorized derivative carries point, mark, signed normal and datum reference. The directed mate between ordered frames, origin and scale and its signed inverse are unbound.",
+    "next": "Keep the private source frame server-side. Require the actual grant, mark, revision, ordered mating, signed section, Holding and Seat, then forward and inverse through the same Door receipt.",
+    "standing": "Gobbs with XXVI and XXV",
+    "consumer": "TWO/FIVE and ordinary receiving FIVE",
+    "source": "lib/public_situation_machine_turn_zero/architecture/at_rest_five_attachment.ex#L238-L280",
+    "test": "The same numerical point at the correct Seat with an independent placement datum keeps fifth_point nil.",
+    "fragmentFound": true
+   },
+   {
+    "id": "G-02",
+    "plate": "c",
+    "title": "Door TWO and sixteen Gallery addresses",
+    "evidence": "prepared",
+    "ends": [
+     "ROOMING/02 signed Door survey and two rotated footprints",
+     "Ordinary inaugural ROOMING receiver"
+    ],
+    "boundary": "Both rays reach the first finite center, but its Light arrives from the wrong signed side (+.397366596). Pocketing 2 passes the directed optical survey. The ordinary receiver is absent for both.",
+    "next": "Use Door TWO’s own finite receiver with an authorized election and signed inverse. Reopen on its own receipt.",
+    "standing": "XXVI, Gobbs and EARLINE",
+    "consumer": "ROOMING Regard, prospect and native Door action",
+    "source": "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex#L84-L159",
+    "test": "Door THREE Pocketing 1 misses directed reception. Door FOUR Pocketing 2 exceeds the finite shell by .678525328 EX-TENT.",
+    "fragmentFound": true
+   },
+   {
+    "id": "S-01",
+    "plate": "b",
+    "title": "Station 26 and the final receiver",
+    "evidence": "prepared",
+    "ends": [
+     "Native Station 24–28 and retained Station 26 reference",
+     "Finite mounted 27→28 receiver and eligible LOCK"
+    ],
+    "boundary": "The prepared +.050 EX-TENT maximum and reverse order read at their own addressing. The last load transfer remains held.",
+    "next": "Show same-occurrence support, finite landing and consent before an actual advance.",
+    "standing": "Gobbs and Independent",
+    "consumer": "Native Station reader on Cards 5–7",
+    "source": "lib/public_situation_machine_turn_zero/architecture/at_rest_five_stations.ex",
+    "test": "Change Fold and side, then recover Station 26 and the original appointment.",
+    "fragmentFound": true
+   },
+   {
+    "id": "W-01",
+    "plate": "d",
+    "title": "Numbered Fold and two crease addresses",
+    "evidence": "prepared",
+    "ends": [
+     "Filed constitutional FOUR and the PRINT’s prepared four-by-four",
+     "Original numbering, mounted hinge and same-source terminal"
+    ],
+    "boundary": "SIX at (1.5,2.5) and the shared corner (1,3) stay distinct. A comparison of their routes does not furnish a material successor.",
+    "next": "Recover original ordered numbering and an installed directed hinge and signed mate.",
+    "standing": "XXVI, XXV and Projectioning-er",
+    "consumer": "Numbered Wall and Head/Tail native Card observations",
+    "source": "lib/public_situation_machine_turn_zero/architecture/at_rest_bendingable_one.ex#L37-L135",
+    "test": "Reverse numbering and +30° Fold, keeping cell identity and separate canvas and native results.",
+    "fragmentFound": true
+   },
+   {
+    "id": "C-01",
+    "plate": "e",
+    "title": "Seated optics and both approaches",
+    "evidence": "connected",
+    "ends": [
+     "NINTH Eye, independent Light and two signed approach frames",
+     "Finite Perch faces, Glass and opaque Monitor"
+    ],
+    "boundary": "Eye and Light keep distinct finite hits. WITHIN misses the Slate on the prepared Door comparison. Cage reaches its own origin. The structural FIVE and NINTH control differ.",
+    "next": "Supply the actual placed source and receiving face for the directed optical path under the same authority.",
+    "standing": "Gobbs and Projectioning-er",
+    "consumer": "TWO/FIVE/NINTH bilateral Side and Target read",
+    "source": "lib/public_situation_machine_turn_zero/architecture/at_rest_bilateral_purchasing.ex#L24-L58",
+    "test": "Check finite edge, outside-segment and reversed incidence; keep original Eye and Light separate.",
+    "fragmentFound": true
+   },
+   {
+    "id": "H-01",
+    "plate": "e",
+    "title": "Same-occurrence Hailing and signed SOUNDING",
+    "evidence": "open",
+    "ends": [
+     "Original saved lesson and current offering scope",
+     "Directed signed section, explicit Transformationing, election and separately authorized Return"
+    ],
+    "boundary": "A separately seeded supplier is a different occurrence. The inherited signed SOUNDING resource remains unavailable.",
+    "next": "Furnish the original joined occurrence and verify the current directed grant. Keep original material and permissioned SOUNDING separate.",
+    "standing": "Gobbs and EARLINE",
+    "consumer": "Received Hailing and ordinary receiving FIVE",
+    "source": "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex",
+    "test": "Require withdrawal and exact Return without disclosure of a private course.",
+    "fragmentFound": true
+   },
+   {
+    "id": "O-01",
+    "plate": "opening",
+    "title": "THREE and SIX through NINE",
+    "evidence": "prepared",
+    "ends": [
+     "Original continuous THE–PUBLIC XZ curvature with XT toward XT",
+     "YT Bar and installed E receiving relation"
+    ],
+    "boundary": "The 03/04 point and tangent are shared on the filed curve. T/H/E offices and the separate YT Bar require a signed mate to the Opening.",
+    "next": "Identify source origin, orientation, signed ordered section, receiver, support and current election.",
+    "standing": "Projectioning-er with XXVI",
+    "consumer": "Civic source and Cage/Bunting reads",
+    "source": "lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex#L21-L54",
+    "test": "Re-sum the polyline source extents and recover the directed 03/04 and C₉ tangents.",
+    "fragmentFound": true
+   },
+   {
+    "id": "L-02",
+    "plate": "bunting",
+    "title": "Projectioning Law, Bunting and U13",
+    "evidence": "prepared",
+    "ends": [
+     "25 civic Letter identities, ordered Bar, prepared Bunting NEXT TWO",
+     "Exact 26-to-25 finite correspondence, receiving ASSENT and Cage–Gallery support"
+    ],
+    "boundary": "N₁₈→M₁₉, U13 .50 and sample 72 are distinct registered operands. Workshop two-tine and ZEROETH Return stand prepared. Mounted maximum UP is unavailable.",
+    "next": "Verify signed Bar bounds, opened solids and finite sweep, same-Letter half-turn and ASSENT, Cage mounting and finite CENTER Return at the qualified height.",
+    "standing": "Projectioning-er, Gobbs and Independent",
+    "consumer": "Cage winding read, FIVE Bunting and Projectioning Law",
+    "source": "lib/public_situation_machine_turn_zero/architecture/at_rest_center_regarding.ex#L204-L265",
+    "test": "Check the .72 N/M shared point, .50/sample 72 and separate prepared Workshop reciprocal cut.",
+    "fragmentFound": true
+   },
+   {
+    "id": "F-01",
+    "plate": "f",
+    "title": "Retained HALFs and the winding wrap",
+    "evidence": "connected",
+    "ends": [
+     "FIRST TOUCH, two HALF offices and prepared coil positions",
+     "Authorized succeeding terminal, directed TEN and filed ZERO"
+    ],
+    "boundary": "Native intervals and the prepared wrap return. The actual two-half endpoint attachment, directed ordered TEN and separate ZERO remain unbound.",
+    "next": "Match ordered predecessor and signed finite terminal under the same lawful receipt. Verify exact Return and renewed election on reopening.",
+    "standing": "EARLINE, Gobbs and XXV",
+    "consumer": "Current native Gold Ring and Card winding controls",
+    "source": "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L29-L115",
+    "test": "Run 0→8 and back to 7, maintaining the change from sample 12 to 96 and the original chart identity.",
+    "fragmentFound": true
+   },
+   {
+    "id": "R-01",
+    "plate": "g",
+    "title": "Directed FIVE through SIX and installed support",
+    "evidence": "open",
+    "ends": [
+     "Verified preceding Tail, original authored point and receiving YT",
+     "Supported finite FIVE–SIX with Seat/Stanchion, common W/M and Cup–Collar–Valve/Sailcloth"
+    ],
+    "boundary": "The six-unit conditional ray and inverse are readable. Its installed support, exact prior authored terminal and qualifying election remain held.",
+    "next": "Name each mounted mate and same-occurrence support before a directed pass or signed Consequential Return.",
+    "standing": "Gobbs, EARLINE and XXVI",
+    "consumer": "Conditional SIX, ordinary receiving FIVE and separate physical supports",
+    "source": "lib/public_situation_machine_turn_zero/architecture/at_rest_gold_ring.ex#L212-L224",
+    "test": "Refuse a prepared terminal, different chart mate and missing support without spending TURN.",
+    "fragmentFound": true
+   }
+  ]
+ },
+ "svg": {
+  "b.svg": {
+   "viewBox": "0 0 1120 592",
+   "texts": 31,
+   "sha256": "8ed61376a52b70295393283f40ec4c5841284d05d9790f21f7c4bb0f8ee12bb2"
+  },
+  "f.svg": {
+   "viewBox": "0 0 1120 592",
+   "texts": 25,
+   "sha256": "d67b7c8764a0c901eb56cc6a910c72d58e7d81ddc15e7efd51ff1dc739de2105"
+  },
+  "g.svg": {
+   "viewBox": "0 0 1120 592",
+   "texts": 27,
+   "sha256": "a24d0e6ee4087645798420855e9624c1034e32fe29adcb00d4567299c1a3d079"
+  },
+  "e.svg": {
+   "viewBox": "0 0 1120 592",
+   "texts": 24,
+   "sha256": "047714818c8e82c21e1216fd5b3dfbe3265136757b6af9bf4c76cad35d04dec1"
+  },
+  "bunting.svg": {
+   "viewBox": "0 0 1120 592",
+   "texts": 77,
+   "sha256": "c983558f02297130ec88c6c8f47be2ae4418bd8ccc4fa7cb11a813e607c3d852"
+  },
+  "opening.svg": {
+   "viewBox": "0 0 1120 592",
+   "texts": 35,
+   "sha256": "a524384a1447835a90a7ec1a72f03526bb1bd6452c7483caa2da3cfcf5064384"
+  },
+  "d.svg": {
+   "viewBox": "0 0 1120 592",
+   "texts": 48,
+   "sha256": "0d615407c619a59aa3f7128116302172a684511e0dcb4e661f25dca579453544"
+  },
+  "c.svg": {
+   "viewBox": "0 0 1120 592",
+   "texts": 27,
+   "sha256": "2f640b7e697df7d3a69a5cd8ff9179b80557060e0e1130d8be914aa63edf9907"
+  },
+  "a.svg": {
+   "viewBox": "0 0 1120 592",
+   "texts": 37,
+   "sha256": "3411090a0606434267073a7ed80af68f235c7be381c22e71637ce799c6837b76"
+  },
+  "camera.svg": {
+   "viewBox": "0 0 1120 592",
+   "texts": 48,
+   "sha256": "4a37c897c6e8d75b9b8861e057354aae99e3cb7387cccd69365d43fa2102939b"
+  }
+ },
+ "localHtmlFragments": [
+  [
+   "index.html",
+   "#pose-a",
+   true
+  ],
+  [
+   "index.html",
+   "#pose-a",
+   true
+  ],
+  [
+   "index.html",
+   "#pose-a",
+   true
+  ],
+  [
+   "index.html",
+   "#plate-b",
+   true
+  ],
+  [
+   "index.html",
+   "#plate-c",
+   true
+  ],
+  [
+   "index.html",
+   "#plate-d",
+   true
+  ],
+  [
+   "index.html",
+   "#plate-e",
+   true
+  ],
+  [
+   "index.html",
+   "#plate-f",
+   true
+  ],
+  [
+   "index.html",
+   "#plate-g",
+   true
+  ],
+  [
+   "index.html",
+   "#plate-opening",
+   true
+  ],
+  [
+   "index.html",
+   "#plate-bunting",
+   true
+  ],
+  [
+   "index.html",
+   "#joint-P-01",
+   true
+  ],
+  [
+   "index.html",
+   "#joint-G-02",
+   true
+  ],
+  [
+   "index.html",
+   "#joint-S-01",
+   true
+  ],
+  [
+   "index.html",
+   "#joint-W-01",
+   true
+  ],
+  [
+   "index.html",
+   "#joint-C-01",
+   true
+  ],
+  [
+   "index.html",
+   "#joint-H-01",
+   true
+  ],
+  [
+   "index.html",
+   "#joint-O-01",
+   true
+  ],
+  [
+   "index.html",
+   "#joint-L-02",
+   true
+  ],
+  [
+   "index.html",
+   "#joint-F-01",
+   true
+  ],
+  [
+   "index.html",
+   "#joint-R-01",
+   true
+  ],
+  [
+   "index.html",
+   "#overview-S-01",
+   true
+  ],
+  [
+   "index.html",
+   "#overview-P-01",
+   true
+  ],
+  [
+   "index.html",
+   "#overview-G-02",
+   true
+  ],
+  [
+   "index.html",
+   "#overview-W-01",
+   true
+  ],
+  [
+   "index.html",
+   "#overview-C-01",
+   true
+  ],
+  [
+   "index.html",
+   "#overview-H-01",
+   true
+  ],
+  [
+   "index.html",
+   "#overview-F-01",
+   true
+  ],
+  [
+   "index.html",
+   "#overview-R-01",
+   true
+  ],
+  [
+   "index.html",
+   "#overview-O-01",
+   true
+  ],
+  [
+   "index.html",
+   "#overview-L-02",
+   true
+  ],
+  [
+   "index.html",
+   "#joint-C-01",
+   true
+  ],
+  [
+   "index.html",
+   "#joint-F-01",
+   true
+  ],
+  [
+   "index.html",
+   "#joint-P-01",
+   true
+  ],
+  [
+   "index.html",
+   "#pose-a",
+   true
+  ],
+  [
+   "camera.html",
+   "#camera-sheet",
+   true
+  ],
+  [
+   "camera.html",
+   "index.html#overview-K-01",
+   true
+  ],
+  [
+   "camera.html",
+   "index.html#joint-S-01",
+   true
+  ],
+  [
+   "camera.html",
+   "index.html#joint-P-01",
+   true
+  ],
+  [
+   "camera.html",
+   "index.html#joint-G-02",
+   true
+  ],
+  [
+   "camera.html",
+   "index.html#joint-C-01",
+   true
+  ],
+  [
+   "camera.html",
+   "index.html#joint-O-01",
+   true
+  ],
+  [
+   "camera.html",
+   "index.html#joint-L-02",
+   true
+  ]
+ ],
+ "legacyCamera": "876644ca785da8d220c0a6281f2782dd175a656a",
+ "U13": {
+  "id": "inscription-letter-13",
+  "native": [
+   3.0000000000000044,
+   -0.7500000000000006,
+   -4.5
+  ],
+  "interval": [
+   0.48,
+   0.52
+  ],
+  "point": [
+   3.0000000000000044,
+   -0.7500000000000006,
+   -4.5
+  ],
+  "purchase": 0.5,
+  "mounted": null,
+  "prepared_next": {
+   "index": 2,
+   "degrees": 90,
+   "point": [
+    2.9999999999999996,
+    -0.75,
+    -4.5
+   ],
+   "dense_sample": 72
+  },
+  "dense_segment": [
+   72,
+   73
+  ],
+  "developed_address": 7.1070063099632526,
+  "native_return": [
+   3.0000000000000044,
+   -0.7500000000000006,
+   -4.5
+  ],
+  "segment_parameter": 4.980750899278196e-14,
+  "centerline_residual": 4.9164205652118054e-15,
+  "historical_trial": {
+   "source": "inscription-resolution-v1",
+   "point": [
+    1.6,
+    0.2893567291376131,
+    2.517722298161674
+   ]
+  },
+  "letters_after": 12,
+  "letters_before": 12,
+  "original_civic": {
+   "source": "civic-registration.json#/registration/inscription/letters",
+   "point": [
+    1.6,
+    0.2893567291376131,
+    2.517722298161674
+   ]
+  }
+ },
+ "handlerSource": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+ "literalClauses": [
+  {
+   "name": "at-rest-primitive-read",
+   "line": 271,
+   "literalJS": []
+  },
+  {
+   "name": "at-rest-primitive-read",
+   "line": 301,
+   "literalJS": []
+  },
+  {
+   "name": "at-rest-primitive-read",
+   "line": 318,
+   "literalJS": []
+  },
+  {
+   "name": "at-rest-succession-locality",
+   "line": 321,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-native-basis",
+   "line": 348,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-sensory",
+   "line": 366,
+   "literalJS": [
+    "assets/js/at-rest-table-plane.js",
+    "assets/js/at-rest-undulation.js"
+   ]
+  },
+  {
+   "name": "at-rest-conjoint",
+   "line": 416,
+   "literalJS": [
+    "assets/js/at-rest-conjoint.js"
+   ]
+  },
+  {
+   "name": "at-rest-inherited-offices",
+   "line": 431,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-onward",
+   "line": 453,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-toy-practice",
+   "line": 475,
+   "literalJS": [
+    "assets/js/at-rest-conjoint.js"
+   ]
+  },
+  {
+   "name": "at-rest-tamping",
+   "line": 576,
+   "literalJS": [
+    "assets/js/at-rest-roundabout.js"
+   ]
+  },
+  {
+   "name": "at-rest-four-crossing",
+   "line": 590,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-four-crossing",
+   "line": 598,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-roundabout-read",
+   "line": 616,
+   "literalJS": [
+    "assets/js/at-rest-roundabout.js"
+   ]
+  },
+  {
+   "name": "at-rest-horn-ribbon",
+   "line": 661,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-two-zero-read",
+   "line": 703,
+   "literalJS": [
+    "assets/js/at-rest-two-origins.js"
+   ]
+  },
+  {
+   "name": "at-rest-circuit-read",
+   "line": 723,
+   "literalJS": [
+    "assets/js/appliance-shell.js"
+   ]
+  },
+  {
+   "name": "at-rest-circuit-read",
+   "line": 735,
+   "literalJS": [
+    "assets/js/appliance-shell.js"
+   ]
+  },
+  {
+   "name": "at-rest-stage-one-read",
+   "line": 738,
+   "literalJS": [
+    "assets/js/appliance-shell.js",
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-stage-one-read",
+   "line": 752,
+   "literalJS": [
+    "assets/js/appliance-shell.js",
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-stage-one-read",
+   "line": 795,
+   "literalJS": [
+    "assets/js/appliance-shell.js",
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-encompassing-read",
+   "line": 798,
+   "literalJS": [
+    "assets/js/appliance-shell.js",
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-conjoint-bar",
+   "line": 937,
+   "literalJS": []
+  },
+  {
+   "name": "at-rest-select-tongue",
+   "line": 974,
+   "literalJS": []
+  },
+  {
+   "name": "at-rest-two-toward-sacral",
+   "line": 1021,
+   "literalJS": []
+  },
+  {
+   "name": "at-rest-bar-lettering",
+   "line": 1063,
+   "literalJS": []
+  },
+  {
+   "name": "at-rest-context",
+   "line": 1101,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-native-iii",
+   "line": 1126,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-native-iii",
+   "line": 1142,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-native-iii",
+   "line": 1165,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-native-iii",
+   "line": 1239,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-prepare-ribbon",
+   "line": 1280,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-rooming-fashion",
+   "line": 1294,
+   "literalJS": [
+    "assets/js/at-rest-conjoint.js",
+    "assets/js/at-rest-rooming-fashion.js"
+   ]
+  },
+  {
+   "name": "at-rest-groundward",
+   "line": 1369,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-architecture",
+   "line": 1462,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-authored-point",
+   "line": 1500,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-fashion-string",
+   "line": 1542,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-ceiling-prospect",
+   "line": 1560,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-seat-back",
+   "line": 1574,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-bounded-furnishing",
+   "line": 1592,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-bounded-furnishing",
+   "line": 1613,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-bounded-furnishing",
+   "line": 1639,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-on-on",
+   "line": 1649,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-on-on",
+   "line": 1685,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-rehearsal",
+   "line": 1772,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-rehearsal",
+   "line": 1775,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-regard",
+   "line": 1791,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-docenting-stand",
+   "line": 1799,
+   "literalJS": [
+    "assets/js/at-rest-docenting.js"
+   ]
+  },
+  {
+   "name": "at-rest-docenting-stand",
+   "line": 1822,
+   "literalJS": [
+    "assets/js/at-rest-docenting.js"
+   ]
+  },
+  {
+   "name": "at-rest-harbor-exchange",
+   "line": 1833,
+   "literalJS": [
+    "assets/js/at-rest-directed-harbor.js"
+   ]
+  },
+  {
+   "name": "at-rest-harbor-exchange",
+   "line": 1837,
+   "literalJS": [
+    "assets/js/at-rest-directed-harbor.js"
+   ]
+  },
+  {
+   "name": "regard-ninth-diorama",
+   "line": 1920,
+   "literalJS": [
+    "assets/js/workshop/floatationing/dimensional.js"
+   ]
+  },
+  {
+   "name": "ninth-pivot-reference",
+   "line": 1989,
+   "literalJS": [
+    "assets/js/workshop/floatationing/diorama.js"
+   ]
+  },
+  {
+   "name": "ninth-pivot-reference",
+   "line": 2046,
+   "literalJS": [
+    "assets/js/workshop/floatationing/diorama.js"
+   ]
+  },
+  {
+   "name": "ninth-pivot-reference",
+   "line": 2109,
+   "literalJS": [
+    "assets/js/workshop/floatationing/diorama.js"
+   ]
+  },
+  {
+   "name": "ninth-pivot-reference",
+   "line": 2172,
+   "literalJS": [
+    "assets/js/workshop/floatationing/diorama.js"
+   ]
+  },
+  {
+   "name": "ninth-pivot-reference",
+   "line": 2198,
+   "literalJS": [
+    "assets/js/workshop/floatationing/diorama.js"
+   ]
+  },
+  {
+   "name": "ninth-pivot-reference",
+   "line": 2241,
+   "literalJS": [
+    "assets/js/workshop/floatationing/diorama.js"
+   ]
+  },
+  {
+   "name": "return-ninth-diorama",
+   "line": 2273,
+   "literalJS": []
+  },
+  {
+   "name": "at-rest-incoming-five",
+   "line": 2283,
+   "literalJS": [
+    "assets/js/at-rest-directed-harbor.js"
+   ]
+  },
+  {
+   "name": "at-rest-center-clip",
+   "line": 2335,
+   "literalJS": [
+    "assets/js/at-rest-directed-harbor.js"
+   ]
+  },
+  {
+   "name": "at-rest-harbor-observation",
+   "line": 2519,
+   "literalJS": [
+    "assets/js/at-rest-en-furnishing.js"
+   ]
+  },
+  {
+   "name": "at-rest-undertaking",
+   "line": 2549,
+   "literalJS": [
+    "assets/js/at-rest-en-furnishing.js"
+   ]
+  },
+  {
+   "name": "at-rest-reciprocal-helmet",
+   "line": 2579,
+   "literalJS": [
+    "assets/js/at-rest-en-furnishing.js",
+    "assets/js/at-rest-same-material.js"
+   ]
+  },
+  {
+   "name": "at-rest-reciprocal-helmet",
+   "line": 2583,
+   "literalJS": [
+    "assets/js/at-rest-en-furnishing.js",
+    "assets/js/at-rest-same-material.js"
+   ]
+  },
+  {
+   "name": "at-rest-situation-pathway",
+   "line": 2606,
+   "literalJS": [
+    "assets/js/at-rest-en-furnishing.js"
+   ]
+  },
+  {
+   "name": "at-rest-situation-pathway",
+   "line": 2610,
+   "literalJS": [
+    "assets/js/at-rest-en-furnishing.js"
+   ]
+  },
+  {
+   "name": "ninth-dependencies",
+   "line": 2660,
+   "literalJS": [
+    "assets/js/at-rest-en-furnishing.js"
+   ]
+  },
+  {
+   "name": "ninth-dependencies",
+   "line": 2664,
+   "literalJS": [
+    "assets/js/at-rest-en-furnishing.js"
+   ]
+  },
+  {
+   "name": "at-rest-embodied-cob",
+   "line": 2691,
+   "literalJS": [
+    "assets/js/at-rest-embodied-cob.js"
+   ]
+  },
+  {
+   "name": "at-rest-observationary-regard",
+   "line": 2742,
+   "literalJS": [
+    "assets/js/at-rest-en-furnishing.js"
+   ]
+  },
+  {
+   "name": "at-rest-rugging-bookmark",
+   "line": 2810,
+   "literalJS": [
+    "assets/js/at-rest-rugging-steering.js"
+   ]
+  },
+  {
+   "name": "at-rest-en-furnishing",
+   "line": 2852,
+   "literalJS": [
+    "assets/js/at-rest-en-furnishing.js"
+   ]
+  },
+  {
+   "name": "at-rest-docenting-sounding",
+   "line": 2898,
+   "literalJS": [
+    "assets/js/at-rest-docenting.js"
+   ]
+  },
+  {
+   "name": "at-rest-groundward-plate",
+   "line": 2915,
+   "literalJS": [
+    "assets/js/at-rest-groundward-plate.js"
+   ]
+  },
+  {
+   "name": "at-rest-docenting-restore",
+   "line": 2942,
+   "literalJS": [
+    "assets/js/at-rest-docenting.js"
+   ]
+  },
+  {
+   "name": "at-rest-docenting-clear",
+   "line": 2959,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js",
+    "assets/js/at-rest-docenting.js"
+   ]
+  },
+  {
+   "name": "at-rest-reopen",
+   "line": 2968,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-follow",
+   "line": 2980,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-arrange",
+   "line": 2992,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-ninth-arrange",
+   "line": 3013,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-sounding-preference",
+   "line": 3029,
+   "literalJS": [
+    "assets/js/at-rest-aperture.js"
+   ]
+  },
+  {
+   "name": "at-rest-disclosure",
+   "line": 3039,
+   "literalJS": []
+  }
+ ],
+ "distinctNames": 60,
+ "noDoubleQuotedOccurrence": [
+  "at-rest-bar-lettering",
+  "at-rest-conjoint-bar",
+  "at-rest-disclosure",
+  "at-rest-primitive-read",
+  "at-rest-select-tongue",
+  "at-rest-two-toward-sacral",
+  "return-ninth-diorama"
+ ],
+ "limit": "Lexical screen across assets/js. Empty file lists do not prove missing dispatch. Group by name before counting.",
+ "pixelControls": [
+  {
+   "fraction": 0,
+   "Q": [
+    0.075,
+    -0.025
+   ],
+   "O": [
+    406,
+    120
+   ],
+   "P": [
+    407.1075,
+    120.54
+   ],
+   "Qpx": [
+    408.42499999999995,
+    120.675
+   ],
+   "OP": 1.2321348343424279,
+   "PQ": 1.3243984483530007,
+   "bisector": 23.253717879387487
+  },
+  {
+   "fraction": 0.5,
+   "Q": [
+    0.075,
+    -0.02391304347826087
+   ],
+   "O": [
+    406,
+    120
+   ],
+   "P": [
+    407.1075,
+    120.54
+   ],
+   "Qpx": [
+    408.4402173913043,
+    120.64565217391305
+   ],
+   "OP": 1.2321348343424279,
+   "PQ": 1.3368986599355577,
+   "bisector": 22.878439481205355
+  },
+  {
+   "fraction": 1,
+   "Q": [
+    0.075,
+    -0.02282608695652174
+   ],
+   "O": [
+    406,
+    120
+   ],
+   "P": [
+    407.1075,
+    120.54
+   ],
+   "Qpx": [
+    408.4554347826087,
+    120.61630434782609
+   ],
+   "OP": 1.2321348343424279,
+   "PQ": 1.3500927863163412,
+   "bisector": 22.5
+  },
+  {
+   "fraction": 0.5,
+   "Q": [
+    0.075,
+    -0.02391304347826087
+   ],
+   "O": [
+    406,
+    120
+   ],
+   "P": [
+    407.1075,
+    120.54
+   ],
+   "Qpx": [
+    408.4402173913043,
+    120.64565217391305
+   ],
+   "OP": 1.2321348343424279,
+   "PQ": 1.3368986599355577,
+   "bisector": 22.878439481205355
+  },
+  {
+   "fraction": 0,
+   "Q": [
+    0.075,
+    -0.025
+   ],
+   "O": [
+    406,
+    120
+   ],
+   "P": [
+    407.1075,
+    120.54
+   ],
+   "Qpx": [
+    408.42499999999995,
+    120.675
+   ],
+   "OP": 1.2321348343424279,
+   "PQ": 1.3243984483530007,
+   "bisector": 23.253717879387487
+  }
+ ],
+ "lexicalReview": {
+  "at-rest-bar-lettering": "LiveView template dispatch",
+  "at-rest-conjoint-bar": "LiveView template dispatch",
+  "at-rest-disclosure": "LiveView template dispatch",
+  "at-rest-primitive-read": "Internal delegation at at_rest_live.ex:337. External caller unassessed.",
+  "at-rest-select-tongue": "LiveView template dispatch",
+  "at-rest-two-toward-sacral": "LiveView template dispatch",
+  "return-ninth-diorama": "Diorama template phx-click, socket target not independently witnessed"
+ },
+ "controls": {
+  "I-J-II-I": {
+   "inputs": [
+    "I",
+    "J",
+    "II",
+    "I"
+   ],
+   "turn": 0,
+   "phase": "isolated PRETEND",
+   "changedDigest": true,
+   "oldJRefused": true,
+   "originalIRecovered": true,
+   "cage": "inscription-letter-1",
+   "interval": [
+    0,
+    0.04
+   ],
+   "unchanged": [
+    "carrier identity",
+    "native Toes",
+    "projected Toes",
+    "output"
+   ],
+   "extent": 0.025,
+   "projected": 1.7110901518009054,
+   "mounted": null
+  },
+  "U13": {
+   "ordinal": 13,
+   "glyph": "U",
+   "I": [
+    8,
+    11,
+    16,
+    23
+   ],
+   "replacement": "J",
+   "replaced": "refused",
+   "removed": "refused"
+  },
+  "rail": {
+   "boundaries": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "unit": "EX-TENT",
+   "segments": 10,
+   "length": 0.6,
+   "developed": 6
+  },
+  "B repeat": {
+   "same": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "firstReturn": "signed context changed at 1 to 0",
+   "isolatedReturn": "exact"
+  }
+ },
+ "selectorLabels": [
+  [
+   "inscription-letter-1",
+   "2 · THE · T"
+  ],
+  [
+   "inscription-letter-2",
+   "3 · THE · H"
+  ],
+  [
+   "inscription-letter-3",
+   "4 · THE · E"
+  ],
+  [
+   "inscription-letter-4",
+   "5 · PUBLIC · P"
+  ],
+  [
+   "inscription-letter-5",
+   "6 · PUBLIC · U"
+  ],
+  [
+   "inscription-letter-6",
+   "7 · PUBLIC · B"
+  ],
+  [
+   "inscription-letter-7",
+   "8 · PUBLIC · L"
+  ],
+  [
+   "inscription-letter-8",
+   "9 · PUBLIC · I"
+  ],
+  [
+   "inscription-letter-9",
+   "10 · PUBLIC · C"
+  ],
+  [
+   "inscription-letter-10",
+   "11 · SITUATION · S"
+  ],
+  [
+   "inscription-letter-11",
+   "12 · SITUATION · I"
+  ],
+  [
+   "inscription-letter-12",
+   "13 · SITUATION · T"
+  ],
+  [
+   "inscription-letter-13",
+   "14 · SITUATION · U"
+  ],
+  [
+   "inscription-letter-14",
+   "15 · SITUATION · A"
+  ],
+  [
+   "inscription-letter-15",
+   "16 · SITUATION · T"
+  ],
+  [
+   "inscription-letter-16",
+   "17 · SITUATION · I"
+  ],
+  [
+   "inscription-letter-17",
+   "18 · SITUATION · O"
+  ],
+  [
+   "inscription-letter-18",
+   "19 · SITUATION · N"
+  ],
+  [
+   "inscription-letter-19",
+   "20 · MACHINE · M"
+  ],
+  [
+   "inscription-letter-20",
+   "21 · MACHINE · A"
+  ],
+  [
+   "inscription-letter-21",
+   "22 · MACHINE · C"
+  ],
+  [
+   "inscription-letter-22",
+   "23 · MACHINE · H"
+  ],
+  [
+   "inscription-letter-23",
+   "24 · MACHINE · I"
+  ],
+  [
+   "inscription-letter-24",
+   "25 · MACHINE · N"
+  ],
+  [
+   "inscription-letter-25",
+   "26 · MACHINE · E"
+  ]
+ ],
+ "screens": {
+  "phone.png": "dd0d884ac2f8032c5a84b3cce369fc622ffab1dffb79c62e351170c344e9a5ab",
+  "gallery.png": "c5ca785210a3e154f590c915171f5adb60baaef88081b2ced1f47d981d50a347",
+  "square.png": "4ddd56d972ef5d7e67533cdd39d4e5e6a1382d94804efd5b71fb50bf958f1641"
+ },
+ "selectionSamples": [
+  "A 8 9 · PUBLIC · I Directed Letter Cagecivic-registration.json#/registration/inscription/letters · addresses 0.280000000 → 0.320000000 · [1.503508, 0, 1.052768] → [1.575692,",
+  "A 11 12 · SITUATION · I Directed Letter Cagecivic-registration.json#/registration/inscription/letters · addresses 0.400000000 → 0.440000000 · [1.6, 0.024308, 1.877837] → [1.6, 0.0",
+  "A 16 17 · SITUATION · I Directed Letter Cagecivic-registration.json#/registration/inscription/letters · addresses 0.600000000 → 0.640000000 · [1.6, 0.8, 2.985641] → [1.6, 1.052768",
+  "A 23 24 · MACHINE · I Directed Letter Cagecivic-registration.json#/registration/inscription/letters · addresses 0.880000000 → 0.920000000 · [2.202416, 2.85093, 3.2] → [2.505786,",
+  "A 13 14 · SITUATION · U Directed Letter Cagecivic-registration.json#/registration/inscription/letters · addresses 0.480000000 → 0.520000000 · [1.6, 0.214359, 2.4] → [1.6, 0.374329",
+  "A 8 9 · PUBLIC · I Directed Letter Cagecivic-registration.json#/registration/inscription/letters · addresses 0.280000000 → 0.320000000 · [1.503508, 0, 1.052768] → [1.575692,",
+  "B 8 9 · PUBLIC · I Directed Letter Cagecivic-registration.json#/registration/inscription/letters · addresses 0.280000000 → 0.320000000 · [4.503508, 6.072768, 0.4] → [4.575692",
+  "B 11 12 · SITUATION · I Directed Letter Cagecivic-registration.json#/registration/inscription/letters · addresses 0.400000000 → 0.440000000 · [4.6, 6.897837, 0.375692] → [4.6, 7.1",
+  "B 16 17 · SITUATION · I Directed Letter Cagecivic-registration.json#/registration/inscription/letters · addresses 0.600000000 → 0.640000000 · [4.6, 8.005641, -0.4] → [4.6, 8.12350",
+  "B 23 24 · MACHINE · I Directed Letter Cagecivic-registration.json#/registration/inscription/letters · addresses 0.880000000 → 0.920000000 · [5.202416, 8.22, -2.45093] → [5.50578",
+  "B 13 14 · SITUATION · U Directed Letter Cagecivic-registration.json#/registration/inscription/letters · addresses 0.480000000 → 0.520000000 · [4.6, 7.42, 0.185641] → [4.6, 7.64846",
+  "B 8 9 · PUBLIC · I Directed Letter Cagecivic-registration.json#/registration/inscription/letters · addresses 0.280000000 → 0.320000000 · [4.503508, 6.072768, 0.4] → [4.575692"
+ ],
+ "substitutionScope": "Disposable authored draft at fixed File, locality ONE and TURN ZERO. No receipt. Digest changes but geometry is a leading carrier."
+}

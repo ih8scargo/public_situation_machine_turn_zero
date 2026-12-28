@@ -1,0 +1,78 @@
+# Station 30 · Independent Machine Atlas and Letter I inspection
+
+FOR 32, Human, Gobbs and Correspondencing Mobs Medium · [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8546a78f65be33b3d2b2b75afe1bba437a362430/docs/correspondencing/cr292-general-geometry-machine-atlas-letter-i-all-eight-2026-12-27.md) · [Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6f38220e17b98c89dec1ed98cf2a34af86709999/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-machine-atlas-station-30.md)
+
+**What may I do throughby the COB from here?** From seated NINTH select a filed Letter Cage, inspect both bearings and return. With an eligible authored successor, elect locality TWO in ROOMING/01, preview an amount on its Road, read the prospective COB result and return. The selector misnumbers every Letter. The preview preserves a String revision but does not establish which civic I was carried to U13 or installed on the Table.
+
+ZEROETH · Starting with [Station 30 · Held Square UPSTAGING Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e17aa2f9e2b2a4b0411ffea88884ac809a02788c/docs/correspondencing/inspectioning-er-mobs-cr292-held-square-upstaging-worked-return.md) · [Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e17aa2f9e2b2a4b0411ffea88884ac809a02788c/docs/architecture/constitutional-invariants/rounds/independent-cr292-held-square-upstaging/return.json), follow identity from source to visible effect. [Verified executable](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/87f1b64ca8c815d47a05ee96cc87a687d4852159) `87f1b64ca8c815d47a05ee96cc87a687d4852159`, under seal `fce9b7017697a32d69bd786f042534e0530b288c`. Later 4f9cadf1 Receiving shows no lib/assets/test delta. Entry ba667ab6, 140-dependency preflight and local gate passed. 24 native tests and one isolated substitution case passed. Independent review only. No Constructioning.
+
+## Census before any consolidation
+
+[Sheet probes CSV](./inspectioning-er-mobs-cr292-atlas/coverage.csv) · [Joined Card and corner readings JSON](./inspectioning-er-mobs-cr292-atlas/cells.json) · [Legacy register, events, controls and observations JSON](./inspectioning-er-mobs-cr292-atlas/inventory.json)
+
+| Independent inventory | Denominator | Observed coverage | Limits |
+|---|---:|---|---|
+| [Machine Atlas](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a83f5f532ed71c135f54c2e1106e48e81ce440b9/docs/architecture/inspectioning/machine-atlas/cr290/README.md) at a83f5f53 | 10 joint IDs | 2 connected, 5 prepared, 3 open by its own labels | 10 SVG files including supplemental views. No conversion of earlier letters into new sheet numbers |
+| Local HTML fragment occurrences | 43 | 43 target IDs found | Scope is the two HTML documents. External links, interactive focus, scale and print layout unassessed |
+| Commission A–R | 18 applicable probes, one per sheet | 6 registered at stated scope, 2 missing required registration, 10 unassessed for full qualification | 0 excluded. A probe tests one relation per topic. Sheet completeness unknown |
+| Ordered Square relationships | 16 unique | 4 identity, 12 nonidentity, all registered for Regarding | 32 chart renderings. Mounted use outside this denominator |
+| Card × ordered pair × chart | 320 applicable | 320 observed, 0 missing, 0 unassessed, 0 excluded | 80 identity and 240 nonidentity cells. 1,280 corner comparisons |
+| Active AT REST event names | 60 distinct from 83 literal clauses | 53 double-quoted JS candidates, 6 further template dispatches, 1 internal delegation | Catchall excluded. A name match alone gives no executed effect |
+| Civic selector | 25 stable IDs | 25 visible number mismatches in A. Four I selections and U13 repeated on B | Count of defective labels overlaps the 25 registered IDs |
+
+Do not add these denominators. The census samples narration, the earlier joint register, workshops, Card files, live handlers, rendered fields and runtime separately. The historical register identifies executable 354af692, camera evidence 876644ca. Its P-01, H-01 and R-01 were open. Historical trials and installation claims retain their cuts. A–G, opening, bunting and Camera addresses remain in the earlier Atlas. This is a cross-check for the Atlas coordinator. Full A–R production, workshop and persisted writer coverage, every command's visible outcome, later TURNs and external editions remain unassessed. No consolidated residual register assigned.
+
+## 1 · Source-to-screen discrepancy FOR Gobbs
+
+NINE → Horse Stanchion → Letter Cage. [Native selector list](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex#L55-L89) preserves one-based index. [Renderer](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/assets/js/appliance-encompassing-cards.js#L595-L602) adds one again. A enumerated all 25 IDs, displayed 2 through 26. The underlying request selected the right office. Pointer A and touch B each read the following and returned to I8.
+
+| Filed ID suffix | Visible number | Filed glyph | Ordered interval |
+|---:|---:|---|---|
+| 8 | 9 | PUBLIC I | .28–.32 |
+| 11 | 12 | SITUATION I | .40–.44 |
+| 16 | 17 | SITUATION I | .60–.64 |
+| 23 | 24 | MACHINE I | .88–.92 |
+| 13 | 14 | SITUATION U | .48–.52 |
+
+Use the supplied index for the label. Preserve entry.id, ordinals, historical quotations and geometry. Smallest regression is to compare every option label with its native index in both charts, including first, U13 and last. [Square viewport, 920 × 920, U13 shown as 14](./inspectioning-er-mobs-cr292-atlas/square.png).
+
+[Filed Cage fallback](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex#L140-L149) uses the leading Cage when no Letter is elected. [Ribbon identity](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex#L23-L42) assigns inscription-letter-1, interval [0,.04]. That leading civic glyph is T. Neither path uniquely appoints I. [U13](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13.ex#L31-L60) gives normalized .5, bearing center (15,3,0), Cage center (1.6,.289356729,2.517722298). Prior Atlas native point (3,−.75,−4.5) retains its own frame and null mounting. Replacing U13 with J and deleting U13 in detached catalogues each refused the ordered native 25-letter Cage. Preserve the different centers until their transforms and common occurrence are supplied.
+
+**Substitution challenge.** In the isolated [ROOMING setup](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/test/public_situation_machine_turn_zero/architecture/rooming_fashion_test.exs#L39-L53) keep one synthetic owner, File garden-notes, locality ONE, TURN ZERO and .025. Replace draft I → J → II → I, recovering the frame and digest each time. Each request used the current digest. Stale J after restoration refused. I and J revisions differed. [Carrier](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/head_tail_registration.ex#L73-L101) identity, native and projected Toes, and output stayed equal. Available .138963900921218 and projected 1.711090151801 for all four. Restoring I recovered the entire Gallery reading. This demonstrates a prepared carrier that is insensitive to these text changes. It cannot certify a glyph-specific physical route. The independent Road Material change with String held fixed remains open.
+
+**First stop for Letter I.** Determine which filed I, or which separately appointed authored mark, belongs to this String and preserve its occurrence through the Cage and Coil. Require that key on input, re-scroll, readback and inverse. A constant first carrier, equal projected amounts and U13's common center cannot furnish it. The [joining lines](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/computatorium.ex#L285-L316) give CUBICAL bottom (6,0,−2), center (6,1.5,−2), roof (6,3,−2) and Table top (6,3.02,−2). The measure cob_up=1 alone supplies no same-origin OUT and UP or supported receiving mate.
+
+## 2 · TEN Cards and sixteen directions
+
+[Native faces](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L176-L180) → [guard and binding](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex#L217-L248) → [signed corners](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/card_relationings.ex#L28-L90) → [change and reverse](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/assets/js/appliance-encompassing-cards.js#L41-L51) → [ordinary rendering](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/assets/js/appliance-encompassing-cards.js#L739-L779). Each row in cells.json joins card to the native face, Storybooking clause, directed path and boundary, then geometry to four original, mapped and inverse coordinates. Rxy uses the ordered indices in squares. Reverse is Ryx. A/B are charts, independent of owner. The shared qualification is read-only with mounting null and material effect none. Null permanentStockLength is unprovided, never a zero-length Card.
+
+| Order | Native application reading | Boundaries |
+|---|---|---|
+| ZERO | Rail · originating Needle and sacral PITTONING | 0–1 |
+| ONE | Traversaling Seat | 1–2 |
+| TWO | Projectioning Cross | 2–3 |
+| THREE | Working S-E-A-M | 3–4 |
+| FOUR | HERE Square | 4–5 |
+| FIVE | Purchasing Surfacing | 5–6 |
+| SIX | Reliable AT REST | 6–7 |
+| SEVEN | Particular Deformationing | 7–8 |
+| EIGHT | Bow String | 8–9 |
+| NINE | NINTH Perch | 9–10 |
+
+Both chart paths have eleven ordered boundaries, ten continuous .60 intervals and length 6 EX-TENTS. Equal length provides no basis for equating the six COB THROUGH extents. 10–5–2 uses the originating TENTH reference, FIFTH and Crossing. 3–6–9 links SEAM, reliable Framing and NINTH. The fitted TENTH corner remains held. No Card 10. Reciprocal Regarding supplies no reverse material step.
+
+Read each Card in its ordinary panel. For each chart dispatch the two existing selection changes through the DOM for all sixteen pairs. Compare the displayed status, four From/Toward corners, deltas, lengths and inverse against signed source coordinates. This is an automated selection replay. It does not count 320 manual gestures or 320 stored records. Maximum residual 9.992007221626409e−16. [Phone viewport 390 × 844, B NINE field-side identity](./inspectioning-er-mobs-cr292-atlas/phone.png).
+
+A returned exactly. On first B descent from ONE to ZERO the [context guard](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/assets/js/appliance-encompassing-cards.js#L478-L490) reported “The signed context changed. Elect the current Thing.” Another replay used the same synthetic owner concurrently. Cause unassigned. Isolated B repeat matched all ten captured bindings, returned the same view and Standing and passed fourteen negative guards, as did A. Repeat with separately recorded context revisions to distinguish concurrent activity from an unsolicited change. Count repeated observations once.
+
+## 3 · Ordinary affordances and remaining refusals
+
+[Gallery viewport 1580 × 1040, FIRST, source and prospective FIVE](./inspectioning-er-mobs-cr292-atlas/gallery.png). All three screenshots are cropped readings from actual synthetic browser sessions. At NINTH → ROOMING → live measures, held successor requires TWO. ONE refused, TWO previewed .025 of .273511885691, projected and reciprocal 3.343600685548. TERM, FIRST /01 and successor /02 remained separate. Zero and exact available accepted. Excess, negative, stale, invalid and foreign replay refused. Forward, reverse and downward readings preserved selection. Both Returns recovered Standing and entry. Original E absent. The visible Wall message still calls a face miss at t=.390886821 “outside the finite segment”. The earlier constructed endpoint discrepancy and .01 reserve stand.
+
+[Live handler inventory](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L271-L341). Five apparent JS omissions are ordinary template actions, one is a Diorama template return and primitive-read receives internal delegation. Template candidates still require event-specific reachability tests. The tracked .ex, .heex, .eex and .js scan found four case-insensitive CUBICLE lines. [SeatedWedging](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/seated_wedging.ex#L384-L402) and the [consumer](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/assets/js/at-rest-aperture.js#L4724-L4730) use internal identifiers. Visible copy there says ONE CUBICAL. Preserve those identifiers. Historical notices and generated editions outside that scan remain unassessed.
+
+[HEAD samples](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/at_rest_gold_ring.ex#L263-L289) and [canvas consumer](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/assets/js/appliance-encompassing-cards.js#L1030-L1068). Flat projection (406+37u+14v,120−27v). O=(0,0), P=(.0375,−.020), first Q=(.075,−.025). Independently computed O→P 1.232135 px. P→Q 1.324398 → 1.336899 → 1.350093 → 1.336899 → 1.324398 px. Bisector 23.253718° → 22.878439° → 22.5° then back. .005 Across alone gives (.070,−.135) intrinsic px. [Folded depth](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/assets/js/continuity-production.js#L4-L6) .005 gives −.70 vertical px. These are projected separations. Perceptibility, clipping and pixel density on the elected Human device remain unproved. No rounding to a new pixel address. Keep 1.10(1−1/√2), .04 per axis, signed Glass .009625, .000375 and .01 distinct. Cross to finished center 3.222483514 and historical Pointer–bore 3.220138013 retain separate endpoints.
+
+Human wording remains submitted for constitutional review. No new adoption, installed mount, SOUNDING, REAL Line, LOCK, acquisition, Engineering acceptance or release. Station 25 retains Flag. Gobbs sole integration. Medium NO FLAG.
+
+**Station 30 · AT REST YELLOW · TURN ZERO · CR-292 OPEN**

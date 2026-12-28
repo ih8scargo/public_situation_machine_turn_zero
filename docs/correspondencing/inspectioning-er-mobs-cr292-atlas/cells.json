@@ -1,0 +1,8275 @@
+{
+ "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+ "scope": "Independent PRETEND TURN ZERO. Join cell.card to cards.id and cell.geometry to signed. Relation ID Rxy indexes ordered squares x to y. Owner labels are disposable aliases.",
+ "clause": "FOUR and FIVE",
+ "units": "EX-TENT",
+ "precision": "Rendered coordinates 6 decimals, lengths 9. Residuals native. Independent comparison below 1e-10, no authority for material fit.",
+ "producer": "CardRelationings.square_office_binding/1 via EncompassingCards",
+ "source": [
+  "priv/grounding/twentieth/lawful-relationings.json#/squares",
+  "priv/grounding/eighteenth/configurationings.json#/configuration",
+  "priv/grounding/twentieth/encompassing-storybooking.json#/entries"
+ ],
+ "consumer": "assets/js/appliance-encompassing-cards.js#showSquareRelation",
+ "event": "at-rest-encompassing-read then FROM and TOWARD change",
+ "guard": "current owner, source, revision, elected ordinal and chart",
+ "refusal": "stale, foreign, unregistered or missing election",
+ "authority": "read_only_regard",
+ "mounting": null,
+ "reason": "No mounted authority from corner comparison",
+ "material_effect": "none",
+ "transition": "Reverse swaps the ordered pair. Camera Return recovers entry separately.",
+ "accountable": "Station 30 independent replay. Gobbs integration.",
+ "squares": [
+  "grounded-HERE",
+  "constitutional:HERE",
+  "monitor-FOUR-projected-HERE",
+  "field-side"
+ ],
+ "cards": [
+  {
+   "id": "A0",
+   "chart": "A",
+   "owner": "fixture-A",
+   "story": {
+    "heading": "ZERO · Groundward, sacral PITTONING and originating Needle Purchase",
+    "inscription": "Groundward · the origin stays held",
+    "passage": "Look DOWN. Here is where the Regard begins. Follow it UP toward the Seat and look back once. You can return to this point without taking a new Purchase."
+   },
+   "thing": "rail",
+   "direction": {
+    "from": [
+     3,
+     1.0999999999999999,
+     -3.175
+    ],
+    "toward": [
+     3.380393222300872,
+     1.4441458618106275,
+     -2.863769181753831
+    ],
+    "tangent": [
+     0.6339887038347868,
+     0.573576436351046,
+     0.5187180304102811
+    ]
+   },
+   "title": "Originating Needle Purchase",
+   "office": "FROM DOWN UNDER through sacral PITTONING",
+   "boundary": [
+    0,
+    1
+   ],
+   "register": "rail-line/0",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Origin retained; fitted departure YELLOW",
+   "returnTo": "eighteenth:configuration/across/0",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/here/0"
+  },
+  {
+   "id": "A1",
+   "chart": "A",
+   "owner": "fixture-A",
+   "story": {
+    "heading": "ONE · Traversaling Seat",
+    "inscription": "THIS ONE TRAVERSALING SEAT FOR STANDING UP SEATED UPON.",
+    "passage": "You can stay seated while your Regard goes around the Seat. See the support below you and the Table where you can fashion. Come back to the same Seat."
+   },
+   "thing": "seat",
+   "direction": {
+    "from": [
+     3.380393222300872,
+     1.4441458618106275,
+     -2.863769181753831
+    ],
+    "toward": [
+     3.7607864446017443,
+     1.788291723621255,
+     -2.552538363507663
+    ],
+    "tangent": [
+     0.6339887038347871,
+     0.5735764363510459,
+     0.5187180304102806
+    ]
+   },
+   "title": "Seated locality",
+   "office": "ACROSS ONE · UP ONE · ONE ON ONE",
+   "boundary": [
+    1,
+    2
+   ],
+   "register": "rail-line/1",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Signed seats and Pan registered; pivot mounting YELLOW",
+   "returnTo": "eighteenth:configuration/across/1",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/here/1"
+  },
+  {
+   "id": "A2",
+   "chart": "A",
+   "owner": "fixture-A",
+   "story": {
+    "heading": "TWO · Projectioning Crossing and Opening OVER ACROSS",
+    "inscription": "Cross prepared · unlocked or Cross locked, as the signed prospect stands",
+    "passage": "Here is where you mean to go. Point first and see where the Crossing can receive you. You may hold this prospect and still look along the edge. Release it from the Cross when you wish."
+   },
+   "thing": "projectioning-cross",
+   "direction": {
+    "from": [
+     3.7607864446017443,
+     1.788291723621255,
+     -2.552538363507663
+    ],
+    "toward": [
+     4.141179666902617,
+     2.132437585431883,
+     -2.241307545261494
+    ],
+    "tangent": [
+     0.6339887038347872,
+     0.573576436351046,
+     0.5187180304102809
+    ]
+   },
+   "title": "Opening to the Projectioning Cross",
+   "office": "FROM TWO toward the particular Pocketing",
+   "boundary": [
+    2,
+    3
+   ],
+   "register": "rail-line/2",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Cross and aperture charts retained",
+   "returnTo": "eighteenth:configuration/across/2",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/here/2"
+  },
+  {
+   "id": "A3",
+   "chart": "A",
+   "owner": "fixture-A",
+   "story": {
+    "heading": "THREE · RE-Surfacing Table and SEAM",
+    "inscription": "Table held · SEAM TOWARD Fashioning",
+    "passage": "Follow the line from the Crossing to this supported edge. This is where your prospect stands to be read. Go along a little, then come back to the edge you took."
+   },
+   "thing": "working-seam",
+   "direction": {
+    "from": [
+     4.141179666902617,
+     2.132437585431883,
+     -2.241307545261494
+    ],
+    "toward": [
+     4.5215728892034885,
+     2.4765834472425103,
+     -1.9300767270153258
+    ],
+    "tangent": [
+     0.6339887038347868,
+     0.5735764363510463,
+     0.518718030410281
+    ]
+   },
+   "title": "SEAM TOWARD Fashioning",
+   "office": "FROM TWO TOWARD THREE · Table at TWO AND A HALF",
+   "boundary": [
+    3,
+    4
+   ],
+   "register": "rail-line/3",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Tuple address and World Table kept separately",
+   "returnTo": "eighteenth:configuration/across/3",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/here/3"
+  },
+  {
+   "id": "A4",
+   "chart": "A",
+   "owner": "fixture-A",
+   "story": {
+    "heading": "FOUR · Reciprocal FOUR and WEDGING",
+    "inscription": "Held corner · reciprocal Reading",
+    "passage": "Hold this corner for reference. Turn your Regard and find the same corner by its sign. The other face can come into view while your work stays with you."
+   },
+   "thing": "here-square",
+   "direction": {
+    "from": [
+     4.5215728892034885,
+     2.4765834472425103,
+     -1.9300767270153258
+    ],
+    "toward": [
+     4.901966111504361,
+     2.820729309053138,
+     -1.6188459087691571
+    ],
+    "tangent": [
+     0.6339887038347874,
+     0.5735764363510456,
+     0.518718030410281
+    ]
+   },
+   "title": "Intervening reciprocal Relationing",
+   "office": "FROM FIVE THROUGH FOUR TOWARD THREE",
+   "boundary": [
+    4,
+    5
+   ],
+   "register": "rail-line/4",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Perpendicular FOURs stay differentiated",
+   "returnTo": "eighteenth:configuration/across/4",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/here/4"
+  },
+  {
+   "id": "A5",
+   "chart": "A",
+   "owner": "fixture-A",
+   "story": {
+    "heading": "FIVE · Regarding THROUGH FOUR TOWARD THREE",
+    "inscription": "FIVE THROUGH FOUR TOWARD THREE",
+    "passage": "See where this line actually stops. You can still follow FOUR back toward the Table by its own address. Return through the same place you left."
+   },
+   "thing": "purchase-surface-five",
+   "direction": {
+    "from": [
+     4.901966111504361,
+     2.820729309053138,
+     -1.6188459087691571
+    ],
+    "toward": [
+     5.282359333805234,
+     3.164875170863766,
+     -1.3076150905229886
+    ],
+    "tangent": [
+     0.633988703834787,
+     0.5735764363510466,
+     0.5187180304102803
+    ]
+   },
+   "title": "Reciprocal Regarding",
+   "office": "Recover the material fashioned FROM TWO INTO THREE",
+   "boundary": [
+    5,
+    6
+   ],
+   "register": "rail-line/5",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "A/B bound readbacks; fitted purchase YELLOW",
+   "returnTo": "eighteenth:configuration/across/5",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/here/5"
+  },
+  {
+   "id": "A6",
+   "chart": "A",
+   "owner": "fixture-A",
+   "story": {
+    "heading": "SIX · Reliable AT REST",
+    "inscription": "SIX reliable · current Regard may move",
+    "passage": "Hold this while you look toward what varies. Come back and see the same reference standing."
+   },
+   "thing": "six",
+   "direction": {
+    "from": [
+     5.282359333805234,
+     3.164875170863766,
+     -1.3076150905229886
+    ],
+    "toward": [
+     5.662752556106106,
+     3.5090210326743936,
+     -0.9963842722768201
+    ],
+    "tangent": [
+     0.6339887038347876,
+     0.5735764363510457,
+     0.5187180304102808
+    ]
+   },
+   "title": "Reliable AT REST",
+   "office": "SIX stands throughout the TURN",
+   "boundary": [
+    6,
+    7
+   ],
+   "register": "rail-line/6",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Reliable framing remains present",
+   "returnTo": "eighteenth:configuration/across/6",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/here/6"
+  },
+  {
+   "id": "A7",
+   "chart": "A",
+   "owner": "fixture-A",
+   "story": {
+    "heading": "SEVEN · Particular Deformationing",
+    "inscription": "SEVENTH prospective · SIX held",
+    "passage": "See what moves as you move the Regard. Keep SIX before you. Now look at what changed and what came back."
+   },
+   "thing": "particular-deformationing",
+   "direction": {
+    "from": [
+     5.662752556106106,
+     3.5090210326743936,
+     -0.9963842722768201
+    ],
+    "toward": [
+     6.043145778406978,
+     3.853166894485021,
+     -0.6851534540306519
+    ],
+    "tangent": [
+     0.6339887038347868,
+     0.5735764363510463,
+     0.518718030410281
+    ]
+   },
+   "title": "Particular Deformationing",
+   "office": "SEVEN restored THROUGHBY Projectioning",
+   "boundary": [
+    7,
+    8
+   ],
+   "register": "rail-line/7",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Exact inherited interpolation; loaded law YELLOW",
+   "returnTo": "eighteenth:configuration/across/7",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/here/7"
+  },
+  {
+   "id": "A8",
+   "chart": "A",
+   "owner": "fixture-A",
+   "story": {
+    "heading": "EIGHT · Bow String",
+    "inscription": "Bow String · follow the curve",
+    "passage": "Follow the Bow from its held end. Look along the curve, then regard the direct interval. Both readings belong to these same ends."
+   },
+   "thing": "bow-string",
+   "direction": {
+    "from": [
+     6.043145778406978,
+     3.853166894485021,
+     -0.6851534540306519
+    ],
+    "toward": [
+     6.4235390007078506,
+     4.1973127562956485,
+     -0.37392263578448315
+    ],
+    "tangent": [
+     0.6339887038347874,
+     0.5735764363510456,
+     0.518718030410281
+    ]
+   },
+   "title": "Bow String",
+   "office": "Curvature, closure and centerline standing THROUGH EIGHT",
+   "boundary": [
+    8,
+    9
+   ],
+   "register": "rail-line/8",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Native Closure Bow; loaded transfer YELLOW",
+   "returnTo": "eighteenth:configuration/across/8",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/here/8"
+  },
+  {
+   "id": "A9",
+   "chart": "A",
+   "owner": "fixture-A",
+   "story": {
+    "heading": "NINE · Perch and Groundward Outreadingmenting",
+    "inscription": "NINTH · Regard the source, then choose",
+    "passage": "From UP UPON NINTH, hold the source in view. Open one File if you elect it. Return to your place and see what is still held."
+   },
+   "thing": "ninth-perch",
+   "direction": {
+    "from": [
+     6.4235390007078506,
+     4.1973127562956485,
+     -0.37392263578448315
+    ],
+    "toward": [
+     6.803932223008722,
+     4.541458618106276,
+     -0.06269181753831443
+    ],
+    "tangent": [
+     0.6339887038347866,
+     0.573576436351046,
+     0.5187180304102815
+    ]
+   },
+   "title": "NINTH Perch and doorway",
+   "office": "Conjoint Regarding TOWARD the REAL PRETEND TERRESTRIAL COMPUTER",
+   "boundary": [
+    9,
+    10
+   ],
+   "register": "rail-line/9",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Read-only resource and NINTH references; mounted Door YELLOW",
+   "returnTo": "eighteenth:configuration/across/9",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/here/9"
+  },
+  {
+   "id": "B0",
+   "chart": "B",
+   "owner": "fixture-B",
+   "story": {
+    "heading": "ZERO · Groundward, sacral PITTONING and originating Needle Purchase",
+    "inscription": "Groundward · the origin stays held",
+    "passage": "Look DOWN. Here is where the Regard begins. Follow it UP toward the Seat and look back once. You can return to this point without taking a new Purchase."
+   },
+   "thing": "rail",
+   "direction": {
+    "from": [
+     6,
+     1.8449999999999998,
+     -0.7
+    ],
+    "toward": [
+     6.380393222300873,
+     2.1562308182461685,
+     -1.0441458618106276
+    ],
+    "tangent": [
+     0.6339887038347873,
+     0.518718030410281,
+     -0.5735764363510458
+    ]
+   },
+   "title": "Groundward ancestry",
+   "office": "Reciprocal signed chart can return the same datum. Independent fitted reverse face YELLOW.",
+   "boundary": [
+    0,
+    1
+   ],
+   "register": "rail-line/0",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Origin retained; fitted departure YELLOW",
+   "returnTo": "eighteenth:configuration/here/0",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/across/0"
+  },
+  {
+   "id": "B1",
+   "chart": "B",
+   "owner": "fixture-B",
+   "story": {
+    "heading": "ONE · Traversaling Seat",
+    "inscription": "THIS ONE TRAVERSALING SEAT FOR STANDING UP SEATED UPON.",
+    "passage": "You can stay seated while your Regard goes around the Seat. See the support below you and the Table where you can fashion. Come back to the same Seat."
+   },
+   "thing": "seat",
+   "direction": {
+    "from": [
+     6.380393222300873,
+     2.1562308182461685,
+     -1.0441458618106276
+    ],
+    "toward": [
+     6.760786444601744,
+     2.4674616364923367,
+     -1.388291723621255
+    ],
+    "tangent": [
+     0.6339887038347868,
+     0.518718030410281,
+     -0.5735764363510463
+    ]
+   },
+   "title": "Seated bearing",
+   "office": "Carried frame and ONE ON ONE. Fitted pivot support YELLOW.",
+   "boundary": [
+    1,
+    2
+   ],
+   "register": "rail-line/1",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Signed seats and Pan registered; pivot mounting YELLOW",
+   "returnTo": "eighteenth:configuration/here/1",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/across/1"
+  },
+  {
+   "id": "B2",
+   "chart": "B",
+   "owner": "fixture-B",
+   "story": {
+    "heading": "TWO · Projectioning Crossing and Opening OVER ACROSS",
+    "inscription": "Cross prepared · unlocked or Cross locked, as the signed prospect stands",
+    "passage": "Here is where you mean to go. Point first and see where the Crossing can receive you. You may hold this prospect and still look along the edge. Release it from the Cross when you wish."
+   },
+   "thing": "projectioning-cross",
+   "direction": {
+    "from": [
+     6.760786444601744,
+     2.4674616364923367,
+     -1.388291723621255
+    ],
+    "toward": [
+     7.141179666902617,
+     2.7786924547385055,
+     -1.732437585431883
+    ],
+    "tangent": [
+     0.6339887038347872,
+     0.5187180304102809,
+     -0.573576436351046
+    ]
+   },
+   "title": "Projectioning Cross",
+   "office": "Retained A/B cross bases supply a reciprocal comparison. Physical plane transfer YELLOW.",
+   "boundary": [
+    2,
+    3
+   ],
+   "register": "rail-line/2",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Cross and aperture charts retained",
+   "returnTo": "eighteenth:configuration/here/2",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/across/2"
+  },
+  {
+   "id": "B3",
+   "chart": "B",
+   "owner": "fixture-B",
+   "story": {
+    "heading": "THREE · RE-Surfacing Table and SEAM",
+    "inscription": "Table held · SEAM TOWARD Fashioning",
+    "passage": "Follow the line from the Crossing to this supported edge. This is where your prospect stands to be read. Go along a little, then come back to the edge you took."
+   },
+   "thing": "working-seam",
+   "direction": {
+    "from": [
+     7.141179666902617,
+     2.7786924547385055,
+     -1.732437585431883
+    ],
+    "toward": [
+     7.5215728892034885,
+     3.0899232729846737,
+     -2.0765834472425104
+    ],
+    "tangent": [
+     0.6339887038347868,
+     0.518718030410281,
+     -0.5735764363510463
+    ]
+   },
+   "title": "Particular Table readback",
+   "office": "B's prospective and qualified placements retain the same TERM and TURN.",
+   "boundary": [
+    3,
+    4
+   ],
+   "register": "rail-line/3",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Tuple address and World Table kept separately",
+   "returnTo": "eighteenth:configuration/here/3",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/across/3"
+  },
+  {
+   "id": "B4",
+   "chart": "B",
+   "owner": "fixture-B",
+   "story": {
+    "heading": "FOUR · Reciprocal FOUR and WEDGING",
+    "inscription": "Held corner · reciprocal Reading",
+    "passage": "Hold this corner for reference. Turn your Regard and find the same corner by its sign. The other face can come into view while your work stays with you."
+   },
+   "thing": "here-square",
+   "direction": {
+    "from": [
+     7.5215728892034885,
+     3.0899232729846737,
+     -2.0765834472425104
+    ],
+    "toward": [
+     7.901966111504361,
+     3.4011540912308424,
+     -2.420729309053138
+    ],
+    "tangent": [
+     0.6339887038347874,
+     0.518718030410281,
+     -0.5735764363510456
+    ]
+   },
+   "title": "Transverse reference",
+   "office": "The several FOURs retain separate signed relations. Material interface YELLOW.",
+   "boundary": [
+    4,
+    5
+   ],
+   "register": "rail-line/4",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Perpendicular FOURs stay differentiated",
+   "returnTo": "eighteenth:configuration/here/4",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/across/4"
+  },
+  {
+   "id": "B5",
+   "chart": "B",
+   "owner": "fixture-B",
+   "story": {
+    "heading": "FIVE · Regarding THROUGH FOUR TOWARD THREE",
+    "inscription": "FIVE THROUGH FOUR TOWARD THREE",
+    "passage": "See where this line actually stops. You can still follow FOUR back toward the Table by its own address. Return through the same place you left."
+   },
+   "thing": "purchase-surface-five",
+   "direction": {
+    "from": [
+     7.901966111504361,
+     3.4011540912308424,
+     -2.420729309053138
+    ],
+    "toward": [
+     8.282359333805234,
+     3.712384909477011,
+     -2.764875170863766
+    ],
+    "tangent": [
+     0.6339887038347868,
+     0.5187180304102805,
+     -0.5735764363510465
+    ]
+   },
+   "title": "Return THROUGH FOUR",
+   "office": "Exact inherited material address and Bearing survive reciprocal Regarding.",
+   "boundary": [
+    5,
+    6
+   ],
+   "register": "rail-line/5",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "A/B bound readbacks; fitted purchase YELLOW",
+   "returnTo": "eighteenth:configuration/here/5",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/across/5"
+  },
+  {
+   "id": "B6",
+   "chart": "B",
+   "owner": "fixture-B",
+   "story": {
+    "heading": "SIX · Reliable AT REST",
+    "inscription": "SIX reliable · current Regard may move",
+    "passage": "Hold this while you look toward what varies. Come back and see the same reference standing."
+   },
+   "thing": "six",
+   "direction": {
+    "from": [
+     8.282359333805234,
+     3.712384909477011,
+     -2.764875170863766
+    ],
+    "toward": [
+     8.662752556106106,
+     4.023615727723179,
+     -3.1090210326743937
+    ],
+    "tangent": [
+     0.6339887038347879,
+     0.51871803041028,
+     -0.5735764363510459
+    ]
+   },
+   "title": "Reliable AT REST",
+   "office": "SIX and invariant Camera persist through this comparison.",
+   "boundary": [
+    6,
+    7
+   ],
+   "register": "rail-line/6",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Reliable framing remains present",
+   "returnTo": "eighteenth:configuration/here/6",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/across/6"
+  },
+  {
+   "id": "B7",
+   "chart": "B",
+   "owner": "fixture-B",
+   "story": {
+    "heading": "SEVEN · Particular Deformationing",
+    "inscription": "SEVENTH prospective · SIX held",
+    "passage": "See what moves as you move the Regard. Keep SIX before you. Now look at what changed and what came back."
+   },
+   "thing": "particular-deformationing",
+   "direction": {
+    "from": [
+     8.662752556106106,
+     4.023615727723179,
+     -3.1090210326743937
+    ],
+    "toward": [
+     9.043145778406977,
+     4.334846545969348,
+     -3.453166894485021
+    ],
+    "tangent": [
+     0.6339887038347857,
+     0.518718030410282,
+     -0.5735764363510466
+    ]
+   },
+   "title": "SEVEN Projectioning",
+   "office": "Same interpolated and rigid corners through the proper Table map.",
+   "boundary": [
+    7,
+    8
+   ],
+   "register": "rail-line/7",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Exact inherited interpolation; loaded law YELLOW",
+   "returnTo": "eighteenth:configuration/here/7",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/across/7"
+  },
+  {
+   "id": "B8",
+   "chart": "B",
+   "owner": "fixture-B",
+   "story": {
+    "heading": "EIGHT · Bow String",
+    "inscription": "Bow String · follow the curve",
+    "passage": "Follow the Bow from its held end. Look along the curve, then regard the direct interval. Both readings belong to these same ends."
+   },
+   "thing": "bow-string",
+   "direction": {
+    "from": [
+     9.043145778406977,
+     4.334846545969348,
+     -3.453166894485021
+    ],
+    "toward": [
+     9.423539000707851,
+     4.646077364215516,
+     -3.7973127562956486
+    ],
+    "tangent": [
+     0.6339887038347892,
+     0.5187180304102801,
+     -0.5735764363510445
+    ]
+   },
+   "title": "Bow String inquiry",
+   "office": "Native curved Closure Bow behind the comparison. Loaded reciprocal Bow YELLOW.",
+   "boundary": [
+    8,
+    9
+   ],
+   "register": "rail-line/8",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Native Closure Bow; loaded transfer YELLOW",
+   "returnTo": "eighteenth:configuration/here/8",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/across/8"
+  },
+  {
+   "id": "B9",
+   "chart": "B",
+   "owner": "fixture-B",
+   "story": {
+    "heading": "NINE · Perch and Groundward Outreadingmenting",
+    "inscription": "NINTH · Regard the source, then choose",
+    "passage": "From UP UPON NINTH, hold the source in view. Open one File if you elect it. Return to your place and see what is still held."
+   },
+   "thing": "ninth-perch",
+   "direction": {
+    "from": [
+     9.423539000707851,
+     4.646077364215516,
+     -3.7973127562956486
+    ],
+    "toward": [
+     9.803932223008722,
+     4.957308182461685,
+     -4.141458618106276
+    ],
+    "tangent": [
+     0.633988703834786,
+     0.5187180304102823,
+     -0.5735764363510462
+    ]
+   },
+   "title": "Perch and resource inquiry",
+   "office": "Native NINTH Flat and read-only resource ancestry. Opposite Door mount YELLOW.",
+   "boundary": [
+    9,
+    10
+   ],
+   "register": "rail-line/9",
+   "affordments": [
+    "point",
+    "approach",
+    "return"
+   ],
+   "standing": "Read-only resource and NINTH references; mounted Door YELLOW",
+   "returnTo": "eighteenth:configuration/here/9",
+   "permanentStockLength": null,
+   "source": "eighteenth:configuration/across/9"
+  }
+ ],
+ "signed": {
+  "AR00": {
+   "inverse": {
+    "from": "grounded-HERE",
+    "toward": "grounded-HERE"
+   },
+   "from": "grounded-HERE",
+   "toward": "grounded-HERE",
+   "corners": [
+    {
+     "from": [
+      1,
+      0,
+      -1
+     ],
+     "extent": 0,
+     "toward": [
+      1,
+      0,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      1,
+      0,
+      -1
+     ],
+     "returned": [
+      1,
+      0,
+      -1
+     ]
+    },
+    {
+     "from": [
+      5,
+      0,
+      -1
+     ],
+     "extent": 0,
+     "toward": [
+      5,
+      0,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      5,
+      0,
+      -1
+     ],
+     "returned": [
+      5,
+      0,
+      -1
+     ]
+    },
+    {
+     "from": [
+      5,
+      0,
+      -5
+     ],
+     "extent": 0,
+     "toward": [
+      5,
+      0,
+      -5
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      5,
+      0,
+      -5
+     ],
+     "returned": [
+      5,
+      0,
+      -5
+     ]
+    },
+    {
+     "from": [
+      1,
+      0,
+      -5
+     ],
+     "extent": 0,
+     "toward": [
+      1,
+      0,
+      -5
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      1,
+      0,
+      -5
+     ],
+     "returned": [
+      1,
+      0,
+      -5
+     ]
+    }
+   ]
+  },
+  "AR01": {
+   "inverse": {
+    "from": "constitutional:HERE",
+    "toward": "grounded-HERE"
+   },
+   "from": "grounded-HERE",
+   "toward": "constitutional:HERE",
+   "corners": [
+    {
+     "from": [
+      1,
+      0,
+      -1
+     ],
+     "extent": 2.896156645116933,
+     "toward": [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0.7239117953136975,
+      -2.8042244963020826
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      1,
+      0.7239117953136975,
+      -3.804224496302083
+     ],
+     "returned": [
+      1,
+      0,
+      -1
+     ]
+    },
+    {
+     "from": [
+      5,
+      0,
+      -1
+     ],
+     "extent": 2.896156645116933,
+     "toward": [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0.7239117953136975,
+      -2.8042244963020826
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      5,
+      0.7239117953136975,
+      -3.804224496302083
+     ],
+     "returned": [
+      5,
+      0,
+      -1
+     ]
+    },
+    {
+     "from": [
+      5,
+      0,
+      -5
+     ],
+     "extent": 5.397812997627992,
+     "toward": [
+      5,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "inverse_residual": 1.1102230246251565e-16,
+     "delta": [
+      0,
+      2.7760882046863022,
+      4.629224496302083
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      5,
+      2.7760882046863022,
+      -0.3707755036979168
+     ],
+     "returned": [
+      5,
+      1.1102230246251565e-16,
+      -5
+     ]
+    },
+    {
+     "from": [
+      1,
+      0,
+      -5
+     ],
+     "extent": 5.397812997627992,
+     "toward": [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "inverse_residual": 1.1102230246251565e-16,
+     "delta": [
+      0,
+      2.7760882046863022,
+      4.629224496302083
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      1,
+      2.7760882046863022,
+      -0.3707755036979168
+     ],
+     "returned": [
+      1,
+      1.1102230246251565e-16,
+      -5
+     ]
+    }
+   ]
+  },
+  "AR02": {
+   "inverse": {
+    "from": "monitor-FOUR-projected-HERE",
+    "toward": "grounded-HERE"
+   },
+   "from": "grounded-HERE",
+   "toward": "monitor-FOUR-projected-HERE",
+   "corners": [
+    {
+     "from": [
+      1,
+      0,
+      -1
+     ],
+     "extent": 0.3999999999999999,
+     "toward": [
+      1,
+      0.3999999999999999,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0.3999999999999999,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      1,
+      0.3999999999999999,
+      -1
+     ],
+     "returned": [
+      1,
+      0,
+      -1
+     ]
+    },
+    {
+     "from": [
+      5,
+      0,
+      -1
+     ],
+     "extent": 0.3999999999999999,
+     "toward": [
+      5,
+      0.3999999999999999,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0.3999999999999999,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      5,
+      0.3999999999999999,
+      -1
+     ],
+     "returned": [
+      5,
+      0,
+      -1
+     ]
+    },
+    {
+     "from": [
+      5,
+      0,
+      -5
+     ],
+     "extent": 5.946427498927402,
+     "toward": [
+      5,
+      4.4,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      4.4,
+      4
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      5,
+      4.4,
+      -1
+     ],
+     "returned": [
+      5,
+      0,
+      -5
+     ]
+    },
+    {
+     "from": [
+      1,
+      0,
+      -5
+     ],
+     "extent": 5.946427498927402,
+     "toward": [
+      1,
+      4.4,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      4.4,
+      4
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      1,
+      4.4,
+      -1
+     ],
+     "returned": [
+      1,
+      0,
+      -5
+     ]
+    }
+   ]
+  },
+  "AR03": {
+   "inverse": {
+    "from": "field-side",
+    "toward": "grounded-HERE"
+   },
+   "from": "grounded-HERE",
+   "toward": "field-side",
+   "corners": [
+    {
+     "from": [
+      1,
+      0,
+      -1
+     ],
+     "extent": 5.181894311944026,
+     "toward": [
+      4,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      3,
+      2.906411795313697,
+      -3.0667244963020828
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "returned": [
+      1,
+      0,
+      -1
+     ]
+    },
+    {
+     "from": [
+      5,
+      0,
+      -1
+     ],
+     "extent": 5.181894311944026,
+     "toward": [
+      8,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      3,
+      2.906411795313697,
+      -3.0667244963020828
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "returned": [
+      5,
+      0,
+      -1
+     ]
+    },
+    {
+     "from": [
+      5,
+      0,
+      -5
+     ],
+     "extent": 7.256437129215604,
+     "toward": [
+      8,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     "inverse_residual": 2.220446049250313e-16,
+     "delta": [
+      3,
+      4.958588204686302,
+      4.366724496302083
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      8,
+      4.958588204686302,
+      -0.633275503697917
+     ],
+     "returned": [
+      5,
+      2.220446049250313e-16,
+      -5
+     ]
+    },
+    {
+     "from": [
+      1,
+      0,
+      -5
+     ],
+     "extent": 7.256437129215604,
+     "toward": [
+      4,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     "inverse_residual": 2.220446049250313e-16,
+     "delta": [
+      3,
+      4.958588204686302,
+      4.366724496302083
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      4,
+      4.958588204686302,
+      -0.633275503697917
+     ],
+     "returned": [
+      1,
+      2.220446049250313e-16,
+      -5
+     ]
+    }
+   ]
+  },
+  "AR10": {
+   "inverse": {
+    "from": "grounded-HERE",
+    "toward": "constitutional:HERE"
+   },
+   "from": "constitutional:HERE",
+   "toward": "grounded-HERE",
+   "corners": [
+    {
+     "from": [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     "extent": 2.896156645116933,
+     "toward": [
+      1,
+      0,
+      -1
+     ],
+     "inverse_residual": 4.965068306494546e-16,
+     "delta": [
+      0,
+      -0.7239117953136975,
+      2.8042244963020826
+     ],
+     "forward_residual": 2.220446049250313e-16,
+     "mapped": [
+      1,
+      2.220446049250313e-16,
+      -1
+     ],
+     "returned": [
+      1,
+      0.7239117953136973,
+      -3.804224496302083
+     ]
+    },
+    {
+     "from": [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     "extent": 2.896156645116933,
+     "toward": [
+      5,
+      0,
+      -1
+     ],
+     "inverse_residual": 4.965068306494546e-16,
+     "delta": [
+      0,
+      -0.7239117953136975,
+      2.8042244963020826
+     ],
+     "forward_residual": 2.220446049250313e-16,
+     "mapped": [
+      5,
+      2.220446049250313e-16,
+      -1
+     ],
+     "returned": [
+      5,
+      0.7239117953136973,
+      -3.804224496302083
+     ]
+    },
+    {
+     "from": [
+      5,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "extent": 5.397812997627992,
+     "toward": [
+      5,
+      0,
+      -5
+     ],
+     "inverse_residual": 3.885780586188048e-16,
+     "delta": [
+      0,
+      -2.7760882046863022,
+      -4.629224496302083
+     ],
+     "forward_residual": 1.1102230246251565e-16,
+     "mapped": [
+      5,
+      -1.1102230246251565e-16,
+      -5
+     ],
+     "returned": [
+      5,
+      2.7760882046863022,
+      -0.37077550369791684
+     ]
+    },
+    {
+     "from": [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "extent": 5.397812997627992,
+     "toward": [
+      1,
+      0,
+      -5
+     ],
+     "inverse_residual": 3.885780586188048e-16,
+     "delta": [
+      0,
+      -2.7760882046863022,
+      -4.629224496302083
+     ],
+     "forward_residual": 1.1102230246251565e-16,
+     "mapped": [
+      1,
+      -1.1102230246251565e-16,
+      -5
+     ],
+     "returned": [
+      1,
+      2.7760882046863022,
+      -0.37077550369791684
+     ]
+    }
+   ]
+  },
+  "AR11": {
+   "inverse": {
+    "from": "constitutional:HERE",
+    "toward": "constitutional:HERE"
+   },
+   "from": "constitutional:HERE",
+   "toward": "constitutional:HERE",
+   "corners": [
+    {
+     "from": [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     "extent": 0,
+     "toward": [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     "inverse_residual": 4.965068306494546e-16,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 4.965068306494546e-16,
+     "mapped": [
+      1,
+      0.7239117953136973,
+      -3.804224496302083
+     ],
+     "returned": [
+      1,
+      0.7239117953136973,
+      -3.804224496302083
+     ]
+    },
+    {
+     "from": [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     "extent": 0,
+     "toward": [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     "inverse_residual": 4.965068306494546e-16,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 4.965068306494546e-16,
+     "mapped": [
+      5,
+      0.7239117953136973,
+      -3.804224496302083
+     ],
+     "returned": [
+      5,
+      0.7239117953136973,
+      -3.804224496302083
+     ]
+    },
+    {
+     "from": [
+      5,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "extent": 0,
+     "toward": [
+      5,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 1.6653345369377348e-16,
+     "mapped": [
+      5,
+      2.7760882046863022,
+      -0.37077550369791706
+     ],
+     "returned": [
+      5,
+      2.7760882046863022,
+      -0.3707755036979168
+     ]
+    },
+    {
+     "from": [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "extent": 0,
+     "toward": [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 1.6653345369377348e-16,
+     "mapped": [
+      1,
+      2.7760882046863022,
+      -0.37077550369791706
+     ],
+     "returned": [
+      1,
+      2.7760882046863022,
+      -0.3707755036979168
+     ]
+    }
+   ]
+  },
+  "AR12": {
+   "inverse": {
+    "from": "monitor-FOUR-projected-HERE",
+    "toward": "constitutional:HERE"
+   },
+   "from": "constitutional:HERE",
+   "toward": "monitor-FOUR-projected-HERE",
+   "corners": [
+    {
+     "from": [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     "extent": 2.8228697945183394,
+     "toward": [
+      1,
+      0.3999999999999999,
+      -1
+     ],
+     "inverse_residual": 4.965068306494546e-16,
+     "delta": [
+      0,
+      -0.3239117953136976,
+      2.8042244963020826
+     ],
+     "forward_residual": 2.220446049250313e-16,
+     "mapped": [
+      1,
+      0.3999999999999999,
+      -0.9999999999999998
+     ],
+     "returned": [
+      1,
+      0.7239117953136973,
+      -3.804224496302083
+     ]
+    },
+    {
+     "from": [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     "extent": 2.8228697945183394,
+     "toward": [
+      5,
+      0.3999999999999999,
+      -1
+     ],
+     "inverse_residual": 4.965068306494546e-16,
+     "delta": [
+      0,
+      -0.3239117953136976,
+      2.8042244963020826
+     ],
+     "forward_residual": 2.220446049250313e-16,
+     "mapped": [
+      5,
+      0.3999999999999999,
+      -0.9999999999999998
+     ],
+     "returned": [
+      5,
+      0.7239117953136973,
+      -3.804224496302083
+     ]
+    },
+    {
+     "from": [
+      5,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "extent": 1.7415547610412851,
+     "toward": [
+      5,
+      4.4,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      1.6239117953136981,
+      -0.6292244963020828
+     ],
+     "forward_residual": 8.881784197001252e-16,
+     "mapped": [
+      5,
+      4.3999999999999995,
+      -1
+     ],
+     "returned": [
+      5,
+      2.7760882046863022,
+      -0.37077550369791723
+     ]
+    },
+    {
+     "from": [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "extent": 1.7415547610412851,
+     "toward": [
+      1,
+      4.4,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      1.6239117953136981,
+      -0.6292244963020828
+     ],
+     "forward_residual": 8.881784197001252e-16,
+     "mapped": [
+      1,
+      4.3999999999999995,
+      -1
+     ],
+     "returned": [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ]
+    }
+   ]
+  },
+  "AR13": {
+   "inverse": {
+    "from": "field-side",
+    "toward": "constitutional:HERE"
+   },
+   "from": "constitutional:HERE",
+   "toward": "field-side",
+   "corners": [
+    {
+     "from": [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     "extent": 3.7191682537900856,
+     "toward": [
+      4,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      3,
+      2.182499999999999,
+      -0.2625000000000002
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "returned": [
+      1,
+      0.7239117953136975,
+      -3.804224496302083
+     ]
+    },
+    {
+     "from": [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     "extent": 3.7191682537900856,
+     "toward": [
+      8,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      3,
+      2.182499999999999,
+      -0.2625000000000002
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "returned": [
+      5,
+      0.7239117953136975,
+      -3.804224496302083
+     ]
+    },
+    {
+     "from": [
+      5,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "extent": 3.719168253790086,
+     "toward": [
+      8,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      3,
+      2.1825,
+      -0.2625000000000002
+     ],
+     "forward_residual": 1.1102230246251565e-16,
+     "mapped": [
+      8,
+      4.958588204686302,
+      -0.6332755036979173
+     ],
+     "returned": [
+      5,
+      2.7760882046863022,
+      -0.3707755036979168
+     ]
+    },
+    {
+     "from": [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "extent": 3.719168253790086,
+     "toward": [
+      4,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      3,
+      2.1825,
+      -0.2625000000000002
+     ],
+     "forward_residual": 1.1102230246251565e-16,
+     "mapped": [
+      4,
+      4.958588204686302,
+      -0.6332755036979173
+     ],
+     "returned": [
+      1,
+      2.7760882046863022,
+      -0.3707755036979168
+     ]
+    }
+   ]
+  },
+  "AR20": {
+   "inverse": {
+    "from": "grounded-HERE",
+    "toward": "monitor-FOUR-projected-HERE"
+   },
+   "from": "monitor-FOUR-projected-HERE",
+   "toward": "grounded-HERE",
+   "corners": [
+    {
+     "from": [
+      1,
+      0.3999999999999999,
+      -1
+     ],
+     "extent": 0.3999999999999999,
+     "toward": [
+      1,
+      0,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      -0.3999999999999999,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      1,
+      0,
+      -1
+     ],
+     "returned": [
+      1,
+      0.3999999999999999,
+      -1
+     ]
+    },
+    {
+     "from": [
+      5,
+      0.3999999999999999,
+      -1
+     ],
+     "extent": 0.3999999999999999,
+     "toward": [
+      5,
+      0,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      -0.3999999999999999,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      5,
+      0,
+      -1
+     ],
+     "returned": [
+      5,
+      0.3999999999999999,
+      -1
+     ]
+    },
+    {
+     "from": [
+      5,
+      4.4,
+      -1
+     ],
+     "extent": 5.946427498927402,
+     "toward": [
+      5,
+      0,
+      -5
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      -4.4,
+      -4
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      5,
+      0,
+      -5
+     ],
+     "returned": [
+      5,
+      4.4,
+      -1
+     ]
+    },
+    {
+     "from": [
+      1,
+      4.4,
+      -1
+     ],
+     "extent": 5.946427498927402,
+     "toward": [
+      1,
+      0,
+      -5
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      -4.4,
+      -4
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      1,
+      0,
+      -5
+     ],
+     "returned": [
+      1,
+      4.4,
+      -1
+     ]
+    }
+   ]
+  },
+  "AR21": {
+   "inverse": {
+    "from": "constitutional:HERE",
+    "toward": "monitor-FOUR-projected-HERE"
+   },
+   "from": "monitor-FOUR-projected-HERE",
+   "toward": "constitutional:HERE",
+   "corners": [
+    {
+     "from": [
+      1,
+      0.3999999999999999,
+      -1
+     ],
+     "extent": 2.8228697945183394,
+     "toward": [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0.3239117953136976,
+      -2.8042244963020826
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      1,
+      0.7239117953136975,
+      -3.804224496302083
+     ],
+     "returned": [
+      1,
+      0.3999999999999999,
+      -1
+     ]
+    },
+    {
+     "from": [
+      5,
+      0.3999999999999999,
+      -1
+     ],
+     "extent": 2.8228697945183394,
+     "toward": [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0.3239117953136976,
+      -2.8042244963020826
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      5,
+      0.7239117953136975,
+      -3.804224496302083
+     ],
+     "returned": [
+      5,
+      0.3999999999999999,
+      -1
+     ]
+    },
+    {
+     "from": [
+      5,
+      4.4,
+      -1
+     ],
+     "extent": 1.7415547610412851,
+     "toward": [
+      5,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "inverse_residual": 1.1102230246251565e-16,
+     "delta": [
+      0,
+      -1.6239117953136981,
+      0.6292244963020828
+     ],
+     "forward_residual": 9.930136612989092e-16,
+     "mapped": [
+      5,
+      2.7760882046863027,
+      -0.37077550369791634
+     ],
+     "returned": [
+      5,
+      4.4,
+      -0.9999999999999999
+     ]
+    },
+    {
+     "from": [
+      1,
+      4.4,
+      -1
+     ],
+     "extent": 1.7415547610412851,
+     "toward": [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "inverse_residual": 1.1102230246251565e-16,
+     "delta": [
+      0,
+      -1.6239117953136981,
+      0.6292244963020828
+     ],
+     "forward_residual": 9.930136612989092e-16,
+     "mapped": [
+      1,
+      2.7760882046863027,
+      -0.37077550369791634
+     ],
+     "returned": [
+      1,
+      4.4,
+      -0.9999999999999999
+     ]
+    }
+   ]
+  },
+  "AR22": {
+   "inverse": {
+    "from": "monitor-FOUR-projected-HERE",
+    "toward": "monitor-FOUR-projected-HERE"
+   },
+   "from": "monitor-FOUR-projected-HERE",
+   "toward": "monitor-FOUR-projected-HERE",
+   "corners": [
+    {
+     "from": [
+      1,
+      0.3999999999999999,
+      -1
+     ],
+     "extent": 0,
+     "toward": [
+      1,
+      0.3999999999999999,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      1,
+      0.3999999999999999,
+      -1
+     ],
+     "returned": [
+      1,
+      0.3999999999999999,
+      -1
+     ]
+    },
+    {
+     "from": [
+      5,
+      0.3999999999999999,
+      -1
+     ],
+     "extent": 0,
+     "toward": [
+      5,
+      0.3999999999999999,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      5,
+      0.3999999999999999,
+      -1
+     ],
+     "returned": [
+      5,
+      0.3999999999999999,
+      -1
+     ]
+    },
+    {
+     "from": [
+      5,
+      4.4,
+      -1
+     ],
+     "extent": 0,
+     "toward": [
+      5,
+      4.4,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      5,
+      4.4,
+      -1
+     ],
+     "returned": [
+      5,
+      4.4,
+      -1
+     ]
+    },
+    {
+     "from": [
+      1,
+      4.4,
+      -1
+     ],
+     "extent": 0,
+     "toward": [
+      1,
+      4.4,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      1,
+      4.4,
+      -1
+     ],
+     "returned": [
+      1,
+      4.4,
+      -1
+     ]
+    }
+   ]
+  },
+  "AR23": {
+   "inverse": {
+    "from": "field-side",
+    "toward": "monitor-FOUR-projected-HERE"
+   },
+   "from": "monitor-FOUR-projected-HERE",
+   "toward": "field-side",
+   "corners": [
+    {
+     "from": [
+      1,
+      0.3999999999999999,
+      -1
+     ],
+     "extent": 4.968591271568521,
+     "toward": [
+      4,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      3,
+      2.506411795313697,
+      -3.0667244963020828
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "returned": [
+      1,
+      0.3999999999999999,
+      -1
+     ]
+    },
+    {
+     "from": [
+      5,
+      0.3999999999999999,
+      -1
+     ],
+     "extent": 4.968591271568521,
+     "toward": [
+      8,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      3,
+      2.506411795313697,
+      -3.0667244963020828
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "returned": [
+      5,
+      0.3999999999999999,
+      -1
+     ]
+    },
+    {
+     "from": [
+      5,
+      4.4,
+      -1
+     ],
+     "extent": 3.07351714467362,
+     "toward": [
+      8,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      3,
+      0.558588204686302,
+      0.3667244963020826
+     ],
+     "forward_residual": 8.881784197001252e-16,
+     "mapped": [
+      8,
+      4.958588204686302,
+      -0.6332755036979165
+     ],
+     "returned": [
+      5,
+      4.4,
+      -0.9999999999999996
+     ]
+    },
+    {
+     "from": [
+      1,
+      4.4,
+      -1
+     ],
+     "extent": 3.07351714467362,
+     "toward": [
+      4,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      3,
+      0.558588204686302,
+      0.3667244963020826
+     ],
+     "forward_residual": 8.881784197001252e-16,
+     "mapped": [
+      4,
+      4.958588204686302,
+      -0.6332755036979165
+     ],
+     "returned": [
+      1,
+      4.4,
+      -0.9999999999999996
+     ]
+    }
+   ]
+  },
+  "AR30": {
+   "inverse": {
+    "from": "grounded-HERE",
+    "toward": "field-side"
+   },
+   "from": "field-side",
+   "toward": "grounded-HERE",
+   "corners": [
+    {
+     "from": [
+      4,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "extent": 5.181894311944026,
+     "toward": [
+      1,
+      0,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      -3,
+      -2.906411795313697,
+      3.0667244963020828
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      1,
+      0,
+      -1
+     ],
+     "returned": [
+      4,
+      2.906411795313697,
+      -4.066724496302083
+     ]
+    },
+    {
+     "from": [
+      8,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "extent": 5.181894311944026,
+     "toward": [
+      5,
+      0,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      -3,
+      -2.906411795313697,
+      3.0667244963020828
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      5,
+      0,
+      -1
+     ],
+     "returned": [
+      8,
+      2.906411795313697,
+      -4.066724496302083
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     "extent": 7.256437129215604,
+     "toward": [
+      5,
+      0,
+      -5
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      -3,
+      -4.958588204686302,
+      -4.366724496302083
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      5,
+      0,
+      -5
+     ],
+     "returned": [
+      8,
+      4.958588204686302,
+      -0.633275503697917
+     ]
+    },
+    {
+     "from": [
+      4,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     "extent": 7.256437129215604,
+     "toward": [
+      1,
+      0,
+      -5
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      -3,
+      -4.958588204686302,
+      -4.366724496302083
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      1,
+      0,
+      -5
+     ],
+     "returned": [
+      4,
+      4.958588204686302,
+      -0.633275503697917
+     ]
+    }
+   ]
+  },
+  "AR31": {
+   "inverse": {
+    "from": "constitutional:HERE",
+    "toward": "field-side"
+   },
+   "from": "field-side",
+   "toward": "constitutional:HERE",
+   "corners": [
+    {
+     "from": [
+      4,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "extent": 3.7191682537900856,
+     "toward": [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      -3,
+      -2.182499999999999,
+      0.2625000000000002
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      1,
+      0.7239117953136975,
+      -3.804224496302083
+     ],
+     "returned": [
+      4,
+      2.906411795313697,
+      -4.066724496302083
+     ]
+    },
+    {
+     "from": [
+      8,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "extent": 3.7191682537900856,
+     "toward": [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      -3,
+      -2.182499999999999,
+      0.2625000000000002
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      5,
+      0.7239117953136975,
+      -3.804224496302083
+     ],
+     "returned": [
+      8,
+      2.906411795313697,
+      -4.066724496302083
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     "extent": 3.719168253790086,
+     "toward": [
+      5,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "inverse_residual": 5.551115123125783e-16,
+     "delta": [
+      -3,
+      -2.1825,
+      0.2625000000000002
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      5,
+      2.7760882046863022,
+      -0.3707755036979168
+     ],
+     "returned": [
+      8,
+      4.958588204686302,
+      -0.6332755036979169
+     ]
+    },
+    {
+     "from": [
+      4,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     "extent": 3.719168253790086,
+     "toward": [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "inverse_residual": 5.551115123125783e-16,
+     "delta": [
+      -3,
+      -2.1825,
+      0.2625000000000002
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      1,
+      2.7760882046863022,
+      -0.3707755036979168
+     ],
+     "returned": [
+      4,
+      4.958588204686302,
+      -0.6332755036979169
+     ]
+    }
+   ]
+  },
+  "AR32": {
+   "inverse": {
+    "from": "monitor-FOUR-projected-HERE",
+    "toward": "field-side"
+   },
+   "from": "field-side",
+   "toward": "monitor-FOUR-projected-HERE",
+   "corners": [
+    {
+     "from": [
+      4,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "extent": 4.968591271568521,
+     "toward": [
+      1,
+      0.3999999999999999,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      -3,
+      -2.506411795313697,
+      3.0667244963020828
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      1,
+      0.3999999999999999,
+      -1
+     ],
+     "returned": [
+      4,
+      2.906411795313697,
+      -4.066724496302083
+     ]
+    },
+    {
+     "from": [
+      8,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "extent": 4.968591271568521,
+     "toward": [
+      5,
+      0.3999999999999999,
+      -1
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      -3,
+      -2.506411795313697,
+      3.0667244963020828
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      5,
+      0.3999999999999999,
+      -1
+     ],
+     "returned": [
+      8,
+      2.906411795313697,
+      -4.066724496302083
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     "extent": 3.07351714467362,
+     "toward": [
+      5,
+      4.4,
+      -1
+     ],
+     "inverse_residual": 8.881784197001252e-16,
+     "delta": [
+      -3,
+      -0.558588204686302,
+      -0.3667244963020826
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      5,
+      4.4,
+      -1
+     ],
+     "returned": [
+      8,
+      4.958588204686302,
+      -0.6332755036979165
+     ]
+    },
+    {
+     "from": [
+      4,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     "extent": 3.07351714467362,
+     "toward": [
+      1,
+      4.4,
+      -1
+     ],
+     "inverse_residual": 8.881784197001252e-16,
+     "delta": [
+      -3,
+      -0.558588204686302,
+      -0.3667244963020826
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      1,
+      4.4,
+      -1
+     ],
+     "returned": [
+      4,
+      4.958588204686302,
+      -0.6332755036979165
+     ]
+    }
+   ]
+  },
+  "AR33": {
+   "inverse": {
+    "from": "field-side",
+    "toward": "field-side"
+   },
+   "from": "field-side",
+   "toward": "field-side",
+   "corners": [
+    {
+     "from": [
+      4,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "extent": 0,
+     "toward": [
+      4,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "returned": [
+      4,
+      2.906411795313697,
+      -4.066724496302083
+     ]
+    },
+    {
+     "from": [
+      8,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "extent": 0,
+     "toward": [
+      8,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     "returned": [
+      8,
+      2.906411795313697,
+      -4.066724496302083
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     "extent": 0,
+     "toward": [
+      8,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     "inverse_residual": 9.992007221626409e-16,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      8,
+      4.958588204686302,
+      -0.633275503697917
+     ],
+     "returned": [
+      8,
+      4.958588204686302,
+      -0.6332755036979164
+     ]
+    },
+    {
+     "from": [
+      4,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     "extent": 0,
+     "toward": [
+      4,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     "inverse_residual": 9.992007221626409e-16,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      4,
+      4.958588204686302,
+      -0.633275503697917
+     ],
+     "returned": [
+      4,
+      4.958588204686302,
+      -0.6332755036979164
+     ]
+    }
+   ]
+  },
+  "BR00": {
+   "inverse": {
+    "from": "grounded-HERE",
+    "toward": "grounded-HERE"
+   },
+   "from": "grounded-HERE",
+   "toward": "grounded-HERE",
+   "corners": [
+    {
+     "from": [
+      4,
+      4.02,
+      0.3999999999999999
+     ],
+     "extent": 0,
+     "toward": [
+      4,
+      4.02,
+      0.3999999999999999
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      4.02,
+      0.3999999999999999
+     ],
+     "returned": [
+      4,
+      4.02,
+      0.3999999999999999
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.02,
+      0.3999999999999999
+     ],
+     "extent": 0,
+     "toward": [
+      8,
+      4.02,
+      0.3999999999999999
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      4.02,
+      0.3999999999999999
+     ],
+     "returned": [
+      8,
+      4.02,
+      0.3999999999999999
+     ]
+    },
+    {
+     "from": [
+      8,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "extent": 0,
+     "toward": [
+      8,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "returned": [
+      8,
+      0.019999999999999574,
+      0.3999999999999999
+     ]
+    },
+    {
+     "from": [
+      4,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "extent": 0,
+     "toward": [
+      4,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "returned": [
+      4,
+      0.019999999999999574,
+      0.3999999999999999
+     ]
+    }
+   ]
+  },
+  "BR01": {
+   "inverse": {
+    "from": "constitutional:HERE",
+    "toward": "grounded-HERE"
+   },
+   "from": "grounded-HERE",
+   "toward": "constitutional:HERE",
+   "corners": [
+    {
+     "from": [
+      4,
+      4.02,
+      0.3999999999999999
+     ],
+     "extent": 2.896156645116933,
+     "toward": [
+      4,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      -2.8042244963020826,
+      -0.7239117953136975
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      4,
+      1.2157755036979165,
+      -0.3239117953136976
+     ],
+     "returned": [
+      4,
+      4.02,
+      0.3999999999999999
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.02,
+      0.3999999999999999
+     ],
+     "extent": 2.896156645116933,
+     "toward": [
+      8,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      -2.8042244963020826,
+      -0.7239117953136975
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      8,
+      1.2157755036979165,
+      -0.3239117953136976
+     ],
+     "returned": [
+      8,
+      4.02,
+      0.3999999999999999
+     ]
+    },
+    {
+     "from": [
+      8,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "extent": 5.397812997627992,
+     "toward": [
+      8,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      0,
+      4.629224496302083,
+      -2.7760882046863022
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      8,
+      4.649224496302082,
+      -2.3760882046863028
+     ],
+     "returned": [
+      8,
+      0.019999999999999574,
+      0.40000000000000036
+     ]
+    },
+    {
+     "from": [
+      4,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "extent": 5.397812997627992,
+     "toward": [
+      4,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      0,
+      4.629224496302083,
+      -2.7760882046863022
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      4,
+      4.649224496302082,
+      -2.3760882046863028
+     ],
+     "returned": [
+      4,
+      0.019999999999999574,
+      0.40000000000000036
+     ]
+    }
+   ]
+  },
+  "BR02": {
+   "inverse": {
+    "from": "monitor-FOUR-projected-HERE",
+    "toward": "grounded-HERE"
+   },
+   "from": "grounded-HERE",
+   "toward": "monitor-FOUR-projected-HERE",
+   "corners": [
+    {
+     "from": [
+      4,
+      4.02,
+      0.3999999999999999
+     ],
+     "extent": 0.3999999999999999,
+     "toward": [
+      4,
+      4.02,
+      0
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      -0.3999999999999999
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      4.02,
+      0
+     ],
+     "returned": [
+      4,
+      4.02,
+      0.3999999999999999
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.02,
+      0.3999999999999999
+     ],
+     "extent": 0.3999999999999999,
+     "toward": [
+      8,
+      4.02,
+      0
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      -0.3999999999999999
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      4.02,
+      0
+     ],
+     "returned": [
+      8,
+      4.02,
+      0.3999999999999999
+     ]
+    },
+    {
+     "from": [
+      8,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "extent": 5.946427498927402,
+     "toward": [
+      8,
+      4.02,
+      -4
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      4,
+      -4.4
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      4.02,
+      -4
+     ],
+     "returned": [
+      8,
+      0.019999999999999574,
+      0.3999999999999999
+     ]
+    },
+    {
+     "from": [
+      4,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "extent": 5.946427498927402,
+     "toward": [
+      4,
+      4.02,
+      -4
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      4,
+      -4.4
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      4.02,
+      -4
+     ],
+     "returned": [
+      4,
+      0.019999999999999574,
+      0.3999999999999999
+     ]
+    }
+   ]
+  },
+  "BR03": {
+   "inverse": {
+    "from": "field-side",
+    "toward": "grounded-HERE"
+   },
+   "from": "grounded-HERE",
+   "toward": "field-side",
+   "corners": [
+    {
+     "from": [
+      4,
+      4.02,
+      0.3999999999999999
+     ],
+     "extent": 5.181894311944026,
+     "toward": [
+      7,
+      0.9532755036979168,
+      -2.506411795313697
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      3,
+      -3.0667244963020828,
+      -2.906411795313697
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      7,
+      0.9532755036979164,
+      -2.506411795313697
+     ],
+     "returned": [
+      4,
+      4.02,
+      0.3999999999999999
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.02,
+      0.3999999999999999
+     ],
+     "extent": 5.181894311944026,
+     "toward": [
+      11,
+      0.9532755036979168,
+      -2.506411795313697
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      3,
+      -3.0667244963020828,
+      -2.906411795313697
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      11,
+      0.9532755036979164,
+      -2.506411795313697
+     ],
+     "returned": [
+      8,
+      4.02,
+      0.3999999999999999
+     ]
+    },
+    {
+     "from": [
+      8,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "extent": 7.2564371292156045,
+     "toward": [
+      11,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "inverse_residual": 7.108895957933346e-16,
+     "delta": [
+      3,
+      4.366724496302083,
+      -4.958588204686302
+     ],
+     "forward_residual": 8.881784197001252e-16,
+     "mapped": [
+      11,
+      4.386724496302083,
+      -4.558588204686302
+     ],
+     "returned": [
+      8,
+      0.01999999999999913,
+      0.39999999999999936
+     ]
+    },
+    {
+     "from": [
+      4,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "extent": 7.2564371292156045,
+     "toward": [
+      7,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "inverse_residual": 7.108895957933346e-16,
+     "delta": [
+      3,
+      4.366724496302083,
+      -4.958588204686302
+     ],
+     "forward_residual": 8.881784197001252e-16,
+     "mapped": [
+      7,
+      4.386724496302083,
+      -4.558588204686302
+     ],
+     "returned": [
+      4,
+      0.01999999999999913,
+      0.39999999999999936
+     ]
+    }
+   ]
+  },
+  "BR10": {
+   "inverse": {
+    "from": "grounded-HERE",
+    "toward": "constitutional:HERE"
+   },
+   "from": "constitutional:HERE",
+   "toward": "grounded-HERE",
+   "corners": [
+    {
+     "from": [
+      4,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     "extent": 2.896156645116933,
+     "toward": [
+      4,
+      4.02,
+      0.3999999999999999
+     ],
+     "inverse_residual": 2.7755575615628914e-16,
+     "delta": [
+      0,
+      2.8042244963020826,
+      0.7239117953136975
+     ],
+     "forward_residual": 2.220446049250313e-16,
+     "mapped": [
+      4,
+      4.02,
+      0.3999999999999997
+     ],
+     "returned": [
+      4,
+      1.2157755036979168,
+      -0.32391179531369746
+     ]
+    },
+    {
+     "from": [
+      8,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     "extent": 2.896156645116933,
+     "toward": [
+      8,
+      4.02,
+      0.3999999999999999
+     ],
+     "inverse_residual": 2.7755575615628914e-16,
+     "delta": [
+      0,
+      2.8042244963020826,
+      0.7239117953136975
+     ],
+     "forward_residual": 2.220446049250313e-16,
+     "mapped": [
+      8,
+      4.02,
+      0.3999999999999997
+     ],
+     "returned": [
+      8,
+      1.2157755036979168,
+      -0.32391179531369746
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "extent": 5.397812997627992,
+     "toward": [
+      8,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      -4.629224496302083,
+      2.7760882046863022
+     ],
+     "forward_residual": 2.482534153247273e-16,
+     "mapped": [
+      8,
+      0.019999999999999796,
+      0.4
+     ],
+     "returned": [
+      8,
+      4.649224496302082,
+      -2.3760882046863023
+     ]
+    },
+    {
+     "from": [
+      4,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "extent": 5.397812997627992,
+     "toward": [
+      4,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      -4.629224496302083,
+      2.7760882046863022
+     ],
+     "forward_residual": 2.482534153247273e-16,
+     "mapped": [
+      4,
+      0.019999999999999796,
+      0.4
+     ],
+     "returned": [
+      4,
+      4.649224496302082,
+      -2.3760882046863023
+     ]
+    }
+   ]
+  },
+  "BR11": {
+   "inverse": {
+    "from": "constitutional:HERE",
+    "toward": "constitutional:HERE"
+   },
+   "from": "constitutional:HERE",
+   "toward": "constitutional:HERE",
+   "corners": [
+    {
+     "from": [
+      4,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     "extent": 0,
+     "toward": [
+      4,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     "inverse_residual": 3.554447978966673e-16,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 2.7755575615628914e-16,
+     "mapped": [
+      4,
+      1.2157755036979168,
+      -0.32391179531369746
+     ],
+     "returned": [
+      4,
+      1.2157755036979168,
+      -0.32391179531369735
+     ]
+    },
+    {
+     "from": [
+      8,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     "extent": 0,
+     "toward": [
+      8,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     "inverse_residual": 3.554447978966673e-16,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 2.7755575615628914e-16,
+     "mapped": [
+      8,
+      1.2157755036979168,
+      -0.32391179531369746
+     ],
+     "returned": [
+      8,
+      1.2157755036979168,
+      -0.32391179531369735
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "extent": 0,
+     "toward": [
+      8,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "returned": [
+      8,
+      4.649224496302082,
+      -2.3760882046863023
+     ]
+    },
+    {
+     "from": [
+      4,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "extent": 0,
+     "toward": [
+      4,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "returned": [
+      4,
+      4.649224496302082,
+      -2.3760882046863023
+     ]
+    }
+   ]
+  },
+  "BR12": {
+   "inverse": {
+    "from": "monitor-FOUR-projected-HERE",
+    "toward": "constitutional:HERE"
+   },
+   "from": "constitutional:HERE",
+   "toward": "monitor-FOUR-projected-HERE",
+   "corners": [
+    {
+     "from": [
+      4,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     "extent": 2.8228697945183394,
+     "toward": [
+      4,
+      4.02,
+      0
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      0,
+      2.8042244963020826,
+      0.3239117953136976
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      4.02,
+      0
+     ],
+     "returned": [
+      4,
+      1.2157755036979165,
+      -0.3239117953136976
+     ]
+    },
+    {
+     "from": [
+      8,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     "extent": 2.8228697945183394,
+     "toward": [
+      8,
+      4.02,
+      0
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      0,
+      2.8042244963020826,
+      0.3239117953136976
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      4.02,
+      0
+     ],
+     "returned": [
+      8,
+      1.2157755036979165,
+      -0.3239117953136976
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "extent": 1.7415547610412847,
+     "toward": [
+      8,
+      4.02,
+      -4
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      0,
+      -0.6292244963020828,
+      -1.6239117953136977
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      4.02,
+      -4
+     ],
+     "returned": [
+      8,
+      4.649224496302082,
+      -2.3760882046863028
+     ]
+    },
+    {
+     "from": [
+      4,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "extent": 1.7415547610412847,
+     "toward": [
+      4,
+      4.02,
+      -4
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      0,
+      -0.6292244963020828,
+      -1.6239117953136977
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      4.02,
+      -4
+     ],
+     "returned": [
+      4,
+      4.649224496302082,
+      -2.3760882046863028
+     ]
+    }
+   ]
+  },
+  "BR13": {
+   "inverse": {
+    "from": "field-side",
+    "toward": "constitutional:HERE"
+   },
+   "from": "constitutional:HERE",
+   "toward": "field-side",
+   "corners": [
+    {
+     "from": [
+      4,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     "extent": 3.719168253790086,
+     "toward": [
+      7,
+      0.9532755036979168,
+      -2.506411795313697
+     ],
+     "inverse_residual": 9.155133597044475e-16,
+     "delta": [
+      3,
+      -0.2625000000000002,
+      -2.182499999999999
+     ],
+     "forward_residual": 3.3306690738754696e-16,
+     "mapped": [
+      7,
+      0.9532755036979165,
+      -2.506411795313697
+     ],
+     "returned": [
+      4,
+      1.215775503697916,
+      -0.3239117953136974
+     ]
+    },
+    {
+     "from": [
+      8,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     "extent": 3.719168253790086,
+     "toward": [
+      11,
+      0.9532755036979168,
+      -2.506411795313697
+     ],
+     "inverse_residual": 9.155133597044475e-16,
+     "delta": [
+      3,
+      -0.2625000000000002,
+      -2.182499999999999
+     ],
+     "forward_residual": 3.3306690738754696e-16,
+     "mapped": [
+      11,
+      0.9532755036979165,
+      -2.506411795313697
+     ],
+     "returned": [
+      8,
+      1.215775503697916,
+      -0.3239117953136974
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "extent": 3.719168253790086,
+     "toward": [
+      11,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      3,
+      -0.2625000000000002,
+      -2.1824999999999997
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      11,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "returned": [
+      8,
+      4.649224496302082,
+      -2.3760882046863028
+     ]
+    },
+    {
+     "from": [
+      4,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "extent": 3.719168253790086,
+     "toward": [
+      7,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      3,
+      -0.2625000000000002,
+      -2.1824999999999997
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      7,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "returned": [
+      4,
+      4.649224496302082,
+      -2.3760882046863028
+     ]
+    }
+   ]
+  },
+  "BR20": {
+   "inverse": {
+    "from": "grounded-HERE",
+    "toward": "monitor-FOUR-projected-HERE"
+   },
+   "from": "monitor-FOUR-projected-HERE",
+   "toward": "grounded-HERE",
+   "corners": [
+    {
+     "from": [
+      4,
+      4.02,
+      0
+     ],
+     "extent": 0.3999999999999999,
+     "toward": [
+      4,
+      4.02,
+      0.3999999999999999
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0.3999999999999999
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      4.02,
+      0.3999999999999999
+     ],
+     "returned": [
+      4,
+      4.02,
+      0
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.02,
+      0
+     ],
+     "extent": 0.3999999999999999,
+     "toward": [
+      8,
+      4.02,
+      0.3999999999999999
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0.3999999999999999
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      4.02,
+      0.3999999999999999
+     ],
+     "returned": [
+      8,
+      4.02,
+      0
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.02,
+      -4
+     ],
+     "extent": 5.946427498927402,
+     "toward": [
+      8,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      -4,
+      4.4
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "returned": [
+      8,
+      4.02,
+      -4
+     ]
+    },
+    {
+     "from": [
+      4,
+      4.02,
+      -4
+     ],
+     "extent": 5.946427498927402,
+     "toward": [
+      4,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      -4,
+      4.4
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "returned": [
+      4,
+      4.02,
+      -4
+     ]
+    }
+   ]
+  },
+  "BR21": {
+   "inverse": {
+    "from": "constitutional:HERE",
+    "toward": "monitor-FOUR-projected-HERE"
+   },
+   "from": "monitor-FOUR-projected-HERE",
+   "toward": "constitutional:HERE",
+   "corners": [
+    {
+     "from": [
+      4,
+      4.02,
+      0
+     ],
+     "extent": 2.8228697945183394,
+     "toward": [
+      4,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      -2.8042244963020826,
+      -0.3239117953136976
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      4,
+      1.2157755036979165,
+      -0.3239117953136976
+     ],
+     "returned": [
+      4,
+      4.02,
+      0
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.02,
+      0
+     ],
+     "extent": 2.8228697945183394,
+     "toward": [
+      8,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      -2.8042244963020826,
+      -0.3239117953136976
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      8,
+      1.2157755036979165,
+      -0.3239117953136976
+     ],
+     "returned": [
+      8,
+      4.02,
+      0
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.02,
+      -4
+     ],
+     "extent": 1.7415547610412847,
+     "toward": [
+      8,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0.6292244963020828,
+      1.6239117953136977
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      8,
+      4.649224496302082,
+      -2.3760882046863028
+     ],
+     "returned": [
+      8,
+      4.02,
+      -4
+     ]
+    },
+    {
+     "from": [
+      4,
+      4.02,
+      -4
+     ],
+     "extent": 1.7415547610412847,
+     "toward": [
+      4,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0.6292244963020828,
+      1.6239117953136977
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      4,
+      4.649224496302082,
+      -2.3760882046863028
+     ],
+     "returned": [
+      4,
+      4.02,
+      -4
+     ]
+    }
+   ]
+  },
+  "BR22": {
+   "inverse": {
+    "from": "monitor-FOUR-projected-HERE",
+    "toward": "monitor-FOUR-projected-HERE"
+   },
+   "from": "monitor-FOUR-projected-HERE",
+   "toward": "monitor-FOUR-projected-HERE",
+   "corners": [
+    {
+     "from": [
+      4,
+      4.02,
+      0
+     ],
+     "extent": 0,
+     "toward": [
+      4,
+      4.02,
+      0
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      4.02,
+      0
+     ],
+     "returned": [
+      4,
+      4.02,
+      0
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.02,
+      0
+     ],
+     "extent": 0,
+     "toward": [
+      8,
+      4.02,
+      0
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      4.02,
+      0
+     ],
+     "returned": [
+      8,
+      4.02,
+      0
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.02,
+      -4
+     ],
+     "extent": 0,
+     "toward": [
+      8,
+      4.02,
+      -4
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      4.02,
+      -4
+     ],
+     "returned": [
+      8,
+      4.02,
+      -4
+     ]
+    },
+    {
+     "from": [
+      4,
+      4.02,
+      -4
+     ],
+     "extent": 0,
+     "toward": [
+      4,
+      4.02,
+      -4
+     ],
+     "inverse_residual": 0,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      4.02,
+      -4
+     ],
+     "returned": [
+      4,
+      4.02,
+      -4
+     ]
+    }
+   ]
+  },
+  "BR23": {
+   "inverse": {
+    "from": "field-side",
+    "toward": "monitor-FOUR-projected-HERE"
+   },
+   "from": "monitor-FOUR-projected-HERE",
+   "toward": "field-side",
+   "corners": [
+    {
+     "from": [
+      4,
+      4.02,
+      0
+     ],
+     "extent": 4.968591271568521,
+     "toward": [
+      7,
+      0.9532755036979168,
+      -2.506411795313697
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      3,
+      -3.0667244963020828,
+      -2.506411795313697
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      7,
+      0.9532755036979164,
+      -2.506411795313697
+     ],
+     "returned": [
+      4,
+      4.02,
+      4.440892098500626e-16
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.02,
+      0
+     ],
+     "extent": 4.968591271568521,
+     "toward": [
+      11,
+      0.9532755036979168,
+      -2.506411795313697
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      3,
+      -3.0667244963020828,
+      -2.506411795313697
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      11,
+      0.9532755036979164,
+      -2.506411795313697
+     ],
+     "returned": [
+      8,
+      4.02,
+      4.440892098500626e-16
+     ]
+    },
+    {
+     "from": [
+      8,
+      4.02,
+      -4
+     ],
+     "extent": 3.07351714467362,
+     "toward": [
+      11,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "inverse_residual": 8.881784197001252e-16,
+     "delta": [
+      3,
+      0.3667244963020826,
+      -0.558588204686302
+     ],
+     "forward_residual": 8.881784197001252e-16,
+     "mapped": [
+      11,
+      4.386724496302083,
+      -4.558588204686302
+     ],
+     "returned": [
+      8,
+      4.0200000000000005,
+      -4
+     ]
+    },
+    {
+     "from": [
+      4,
+      4.02,
+      -4
+     ],
+     "extent": 3.07351714467362,
+     "toward": [
+      7,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "inverse_residual": 8.881784197001252e-16,
+     "delta": [
+      3,
+      0.3667244963020826,
+      -0.558588204686302
+     ],
+     "forward_residual": 8.881784197001252e-16,
+     "mapped": [
+      7,
+      4.386724496302083,
+      -4.558588204686302
+     ],
+     "returned": [
+      4,
+      4.0200000000000005,
+      -4
+     ]
+    }
+   ]
+  },
+  "BR30": {
+   "inverse": {
+    "from": "grounded-HERE",
+    "toward": "field-side"
+   },
+   "from": "field-side",
+   "toward": "grounded-HERE",
+   "corners": [
+    {
+     "from": [
+      7,
+      0.9532755036979168,
+      -2.506411795313697
+     ],
+     "extent": 5.181894311944026,
+     "toward": [
+      4,
+      4.02,
+      0.3999999999999999
+     ],
+     "inverse_residual": 3.3306690738754696e-16,
+     "delta": [
+      -3,
+      3.0667244963020828,
+      2.906411795313697
+     ],
+     "forward_residual": 2.220446049250313e-16,
+     "mapped": [
+      4,
+      4.02,
+      0.3999999999999997
+     ],
+     "returned": [
+      7,
+      0.9532755036979165,
+      -2.506411795313697
+     ]
+    },
+    {
+     "from": [
+      11,
+      0.9532755036979168,
+      -2.506411795313697
+     ],
+     "extent": 5.181894311944026,
+     "toward": [
+      8,
+      4.02,
+      0.3999999999999999
+     ],
+     "inverse_residual": 3.3306690738754696e-16,
+     "delta": [
+      -3,
+      3.0667244963020828,
+      2.906411795313697
+     ],
+     "forward_residual": 2.220446049250313e-16,
+     "mapped": [
+      8,
+      4.02,
+      0.3999999999999997
+     ],
+     "returned": [
+      11,
+      0.9532755036979165,
+      -2.506411795313697
+     ]
+    },
+    {
+     "from": [
+      11,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "extent": 7.2564371292156045,
+     "toward": [
+      8,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "inverse_residual": 8.881784197001252e-16,
+     "delta": [
+      -3,
+      -4.366724496302083,
+      4.958588204686302
+     ],
+     "forward_residual": 1.1102230246251565e-16,
+     "mapped": [
+      8,
+      0.019999999999999574,
+      0.3999999999999998
+     ],
+     "returned": [
+      11,
+      4.386724496302083,
+      -4.558588204686302
+     ]
+    },
+    {
+     "from": [
+      7,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "extent": 7.2564371292156045,
+     "toward": [
+      4,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     "inverse_residual": 8.881784197001252e-16,
+     "delta": [
+      -3,
+      -4.366724496302083,
+      4.958588204686302
+     ],
+     "forward_residual": 1.1102230246251565e-16,
+     "mapped": [
+      4,
+      0.019999999999999574,
+      0.3999999999999998
+     ],
+     "returned": [
+      7,
+      4.386724496302083,
+      -4.558588204686302
+     ]
+    }
+   ]
+  },
+  "BR31": {
+   "inverse": {
+    "from": "constitutional:HERE",
+    "toward": "field-side"
+   },
+   "from": "field-side",
+   "toward": "constitutional:HERE",
+   "corners": [
+    {
+     "from": [
+      7,
+      0.9532755036979168,
+      -2.506411795313697
+     ],
+     "extent": 3.719168253790086,
+     "toward": [
+      4,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     "inverse_residual": 4.965068306494546e-16,
+     "delta": [
+      -3,
+      0.2625000000000002,
+      2.182499999999999
+     ],
+     "forward_residual": 2.7755575615628914e-16,
+     "mapped": [
+      4,
+      1.2157755036979168,
+      -0.32391179531369746
+     ],
+     "returned": [
+      7,
+      0.9532755036979166,
+      -2.5064117953136966
+     ]
+    },
+    {
+     "from": [
+      11,
+      0.9532755036979168,
+      -2.506411795313697
+     ],
+     "extent": 3.719168253790086,
+     "toward": [
+      8,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     "inverse_residual": 4.965068306494546e-16,
+     "delta": [
+      -3,
+      0.2625000000000002,
+      2.182499999999999
+     ],
+     "forward_residual": 2.7755575615628914e-16,
+     "mapped": [
+      8,
+      1.2157755036979168,
+      -0.32391179531369746
+     ],
+     "returned": [
+      11,
+      0.9532755036979166,
+      -2.5064117953136966
+     ]
+    },
+    {
+     "from": [
+      11,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "extent": 3.719168253790086,
+     "toward": [
+      8,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "inverse_residual": 8.881784197001252e-16,
+     "delta": [
+      -3,
+      0.2625000000000002,
+      2.1824999999999997
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      8,
+      4.649224496302082,
+      -2.3760882046863028
+     ],
+     "returned": [
+      11,
+      4.386724496302083,
+      -4.558588204686302
+     ]
+    },
+    {
+     "from": [
+      7,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "extent": 3.719168253790086,
+     "toward": [
+      4,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "inverse_residual": 8.881784197001252e-16,
+     "delta": [
+      -3,
+      0.2625000000000002,
+      2.1824999999999997
+     ],
+     "forward_residual": 4.440892098500626e-16,
+     "mapped": [
+      4,
+      4.649224496302082,
+      -2.3760882046863028
+     ],
+     "returned": [
+      7,
+      4.386724496302083,
+      -4.558588204686302
+     ]
+    }
+   ]
+  },
+  "BR32": {
+   "inverse": {
+    "from": "monitor-FOUR-projected-HERE",
+    "toward": "field-side"
+   },
+   "from": "field-side",
+   "toward": "monitor-FOUR-projected-HERE",
+   "corners": [
+    {
+     "from": [
+      7,
+      0.9532755036979168,
+      -2.506411795313697
+     ],
+     "extent": 4.968591271568521,
+     "toward": [
+      4,
+      4.02,
+      0
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      -3,
+      3.0667244963020828,
+      2.506411795313697
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      4.02,
+      0
+     ],
+     "returned": [
+      7,
+      0.9532755036979164,
+      -2.506411795313697
+     ]
+    },
+    {
+     "from": [
+      11,
+      0.9532755036979168,
+      -2.506411795313697
+     ],
+     "extent": 4.968591271568521,
+     "toward": [
+      8,
+      4.02,
+      0
+     ],
+     "inverse_residual": 4.440892098500626e-16,
+     "delta": [
+      -3,
+      3.0667244963020828,
+      2.506411795313697
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      4.02,
+      0
+     ],
+     "returned": [
+      11,
+      0.9532755036979164,
+      -2.506411795313697
+     ]
+    },
+    {
+     "from": [
+      11,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "extent": 3.07351714467362,
+     "toward": [
+      8,
+      4.02,
+      -4
+     ],
+     "inverse_residual": 8.881784197001252e-16,
+     "delta": [
+      -3,
+      -0.3667244963020826,
+      0.558588204686302
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      8,
+      4.02,
+      -4
+     ],
+     "returned": [
+      11,
+      4.386724496302083,
+      -4.558588204686302
+     ]
+    },
+    {
+     "from": [
+      7,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "extent": 3.07351714467362,
+     "toward": [
+      4,
+      4.02,
+      -4
+     ],
+     "inverse_residual": 8.881784197001252e-16,
+     "delta": [
+      -3,
+      -0.3667244963020826,
+      0.558588204686302
+     ],
+     "forward_residual": 0,
+     "mapped": [
+      4,
+      4.02,
+      -4
+     ],
+     "returned": [
+      7,
+      4.386724496302083,
+      -4.558588204686302
+     ]
+    }
+   ]
+  },
+  "BR33": {
+   "inverse": {
+    "from": "field-side",
+    "toward": "field-side"
+   },
+   "from": "field-side",
+   "toward": "field-side",
+   "corners": [
+    {
+     "from": [
+      7,
+      0.9532755036979168,
+      -2.506411795313697
+     ],
+     "extent": 0,
+     "toward": [
+      7,
+      0.9532755036979168,
+      -2.506411795313697
+     ],
+     "inverse_residual": 9.930136612989092e-16,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 3.3306690738754696e-16,
+     "mapped": [
+      7,
+      0.9532755036979165,
+      -2.506411795313697
+     ],
+     "returned": [
+      7,
+      0.9532755036979159,
+      -2.5064117953136966
+     ]
+    },
+    {
+     "from": [
+      11,
+      0.9532755036979168,
+      -2.506411795313697
+     ],
+     "extent": 0,
+     "toward": [
+      11,
+      0.9532755036979168,
+      -2.506411795313697
+     ],
+     "inverse_residual": 9.930136612989092e-16,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 3.3306690738754696e-16,
+     "mapped": [
+      11,
+      0.9532755036979165,
+      -2.506411795313697
+     ],
+     "returned": [
+      11,
+      0.9532755036979159,
+      -2.5064117953136966
+     ]
+    },
+    {
+     "from": [
+      11,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "extent": 0,
+     "toward": [
+      11,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "inverse_residual": 8.881784197001252e-16,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 8.881784197001252e-16,
+     "mapped": [
+      11,
+      4.386724496302083,
+      -4.558588204686302
+     ],
+     "returned": [
+      11,
+      4.386724496302083,
+      -4.558588204686302
+     ]
+    },
+    {
+     "from": [
+      7,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "extent": 0,
+     "toward": [
+      7,
+      4.386724496302082,
+      -4.558588204686302
+     ],
+     "inverse_residual": 8.881784197001252e-16,
+     "delta": [
+      0,
+      0,
+      0
+     ],
+     "forward_residual": 8.881784197001252e-16,
+     "mapped": [
+      7,
+      4.386724496302083,
+      -4.558588204686302
+     ],
+     "returned": [
+      7,
+      4.386724496302083,
+      -4.558588204686302
+     ]
+    }
+   ]
+  }
+ },
+ "cells": [
+  {
+   "id": "A0-R00",
+   "card": "A0",
+   "relation": "R00",
+   "geometry": "AR00",
+   "reverse": "AR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A0-R01",
+   "card": "A0",
+   "relation": "R01",
+   "geometry": "AR01",
+   "reverse": "AR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A0-R02",
+   "card": "A0",
+   "relation": "R02",
+   "geometry": "AR02",
+   "reverse": "AR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A0-R03",
+   "card": "A0",
+   "relation": "R03",
+   "geometry": "AR03",
+   "reverse": "AR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A0-R10",
+   "card": "A0",
+   "relation": "R10",
+   "geometry": "AR10",
+   "reverse": "AR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A0-R11",
+   "card": "A0",
+   "relation": "R11",
+   "geometry": "AR11",
+   "reverse": "AR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A0-R12",
+   "card": "A0",
+   "relation": "R12",
+   "geometry": "AR12",
+   "reverse": "AR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A0-R13",
+   "card": "A0",
+   "relation": "R13",
+   "geometry": "AR13",
+   "reverse": "AR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A0-R20",
+   "card": "A0",
+   "relation": "R20",
+   "geometry": "AR20",
+   "reverse": "AR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A0-R21",
+   "card": "A0",
+   "relation": "R21",
+   "geometry": "AR21",
+   "reverse": "AR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "A0-R22",
+   "card": "A0",
+   "relation": "R22",
+   "geometry": "AR22",
+   "reverse": "AR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A0-R23",
+   "card": "A0",
+   "relation": "R23",
+   "geometry": "AR23",
+   "reverse": "AR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A0-R30",
+   "card": "A0",
+   "relation": "R30",
+   "geometry": "AR30",
+   "reverse": "AR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A0-R31",
+   "card": "A0",
+   "relation": "R31",
+   "geometry": "AR31",
+   "reverse": "AR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 5.551115123125783e-16
+  },
+  {
+   "id": "A0-R32",
+   "card": "A0",
+   "relation": "R32",
+   "geometry": "AR32",
+   "reverse": "AR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A0-R33",
+   "card": "A0",
+   "relation": "R33",
+   "geometry": "AR33",
+   "reverse": "AR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.992007221626409e-16
+  },
+  {
+   "id": "A1-R00",
+   "card": "A1",
+   "relation": "R00",
+   "geometry": "AR00",
+   "reverse": "AR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A1-R01",
+   "card": "A1",
+   "relation": "R01",
+   "geometry": "AR01",
+   "reverse": "AR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A1-R02",
+   "card": "A1",
+   "relation": "R02",
+   "geometry": "AR02",
+   "reverse": "AR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A1-R03",
+   "card": "A1",
+   "relation": "R03",
+   "geometry": "AR03",
+   "reverse": "AR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A1-R10",
+   "card": "A1",
+   "relation": "R10",
+   "geometry": "AR10",
+   "reverse": "AR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A1-R11",
+   "card": "A1",
+   "relation": "R11",
+   "geometry": "AR11",
+   "reverse": "AR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A1-R12",
+   "card": "A1",
+   "relation": "R12",
+   "geometry": "AR12",
+   "reverse": "AR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A1-R13",
+   "card": "A1",
+   "relation": "R13",
+   "geometry": "AR13",
+   "reverse": "AR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A1-R20",
+   "card": "A1",
+   "relation": "R20",
+   "geometry": "AR20",
+   "reverse": "AR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A1-R21",
+   "card": "A1",
+   "relation": "R21",
+   "geometry": "AR21",
+   "reverse": "AR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "A1-R22",
+   "card": "A1",
+   "relation": "R22",
+   "geometry": "AR22",
+   "reverse": "AR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A1-R23",
+   "card": "A1",
+   "relation": "R23",
+   "geometry": "AR23",
+   "reverse": "AR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A1-R30",
+   "card": "A1",
+   "relation": "R30",
+   "geometry": "AR30",
+   "reverse": "AR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A1-R31",
+   "card": "A1",
+   "relation": "R31",
+   "geometry": "AR31",
+   "reverse": "AR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 5.551115123125783e-16
+  },
+  {
+   "id": "A1-R32",
+   "card": "A1",
+   "relation": "R32",
+   "geometry": "AR32",
+   "reverse": "AR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A1-R33",
+   "card": "A1",
+   "relation": "R33",
+   "geometry": "AR33",
+   "reverse": "AR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.992007221626409e-16
+  },
+  {
+   "id": "A2-R00",
+   "card": "A2",
+   "relation": "R00",
+   "geometry": "AR00",
+   "reverse": "AR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A2-R01",
+   "card": "A2",
+   "relation": "R01",
+   "geometry": "AR01",
+   "reverse": "AR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A2-R02",
+   "card": "A2",
+   "relation": "R02",
+   "geometry": "AR02",
+   "reverse": "AR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A2-R03",
+   "card": "A2",
+   "relation": "R03",
+   "geometry": "AR03",
+   "reverse": "AR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A2-R10",
+   "card": "A2",
+   "relation": "R10",
+   "geometry": "AR10",
+   "reverse": "AR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A2-R11",
+   "card": "A2",
+   "relation": "R11",
+   "geometry": "AR11",
+   "reverse": "AR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A2-R12",
+   "card": "A2",
+   "relation": "R12",
+   "geometry": "AR12",
+   "reverse": "AR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A2-R13",
+   "card": "A2",
+   "relation": "R13",
+   "geometry": "AR13",
+   "reverse": "AR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A2-R20",
+   "card": "A2",
+   "relation": "R20",
+   "geometry": "AR20",
+   "reverse": "AR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A2-R21",
+   "card": "A2",
+   "relation": "R21",
+   "geometry": "AR21",
+   "reverse": "AR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "A2-R22",
+   "card": "A2",
+   "relation": "R22",
+   "geometry": "AR22",
+   "reverse": "AR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A2-R23",
+   "card": "A2",
+   "relation": "R23",
+   "geometry": "AR23",
+   "reverse": "AR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A2-R30",
+   "card": "A2",
+   "relation": "R30",
+   "geometry": "AR30",
+   "reverse": "AR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A2-R31",
+   "card": "A2",
+   "relation": "R31",
+   "geometry": "AR31",
+   "reverse": "AR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 5.551115123125783e-16
+  },
+  {
+   "id": "A2-R32",
+   "card": "A2",
+   "relation": "R32",
+   "geometry": "AR32",
+   "reverse": "AR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A2-R33",
+   "card": "A2",
+   "relation": "R33",
+   "geometry": "AR33",
+   "reverse": "AR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.992007221626409e-16
+  },
+  {
+   "id": "A3-R00",
+   "card": "A3",
+   "relation": "R00",
+   "geometry": "AR00",
+   "reverse": "AR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A3-R01",
+   "card": "A3",
+   "relation": "R01",
+   "geometry": "AR01",
+   "reverse": "AR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A3-R02",
+   "card": "A3",
+   "relation": "R02",
+   "geometry": "AR02",
+   "reverse": "AR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A3-R03",
+   "card": "A3",
+   "relation": "R03",
+   "geometry": "AR03",
+   "reverse": "AR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A3-R10",
+   "card": "A3",
+   "relation": "R10",
+   "geometry": "AR10",
+   "reverse": "AR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A3-R11",
+   "card": "A3",
+   "relation": "R11",
+   "geometry": "AR11",
+   "reverse": "AR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A3-R12",
+   "card": "A3",
+   "relation": "R12",
+   "geometry": "AR12",
+   "reverse": "AR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A3-R13",
+   "card": "A3",
+   "relation": "R13",
+   "geometry": "AR13",
+   "reverse": "AR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A3-R20",
+   "card": "A3",
+   "relation": "R20",
+   "geometry": "AR20",
+   "reverse": "AR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A3-R21",
+   "card": "A3",
+   "relation": "R21",
+   "geometry": "AR21",
+   "reverse": "AR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "A3-R22",
+   "card": "A3",
+   "relation": "R22",
+   "geometry": "AR22",
+   "reverse": "AR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A3-R23",
+   "card": "A3",
+   "relation": "R23",
+   "geometry": "AR23",
+   "reverse": "AR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A3-R30",
+   "card": "A3",
+   "relation": "R30",
+   "geometry": "AR30",
+   "reverse": "AR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A3-R31",
+   "card": "A3",
+   "relation": "R31",
+   "geometry": "AR31",
+   "reverse": "AR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 5.551115123125783e-16
+  },
+  {
+   "id": "A3-R32",
+   "card": "A3",
+   "relation": "R32",
+   "geometry": "AR32",
+   "reverse": "AR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A3-R33",
+   "card": "A3",
+   "relation": "R33",
+   "geometry": "AR33",
+   "reverse": "AR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.992007221626409e-16
+  },
+  {
+   "id": "A4-R00",
+   "card": "A4",
+   "relation": "R00",
+   "geometry": "AR00",
+   "reverse": "AR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A4-R01",
+   "card": "A4",
+   "relation": "R01",
+   "geometry": "AR01",
+   "reverse": "AR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A4-R02",
+   "card": "A4",
+   "relation": "R02",
+   "geometry": "AR02",
+   "reverse": "AR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A4-R03",
+   "card": "A4",
+   "relation": "R03",
+   "geometry": "AR03",
+   "reverse": "AR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A4-R10",
+   "card": "A4",
+   "relation": "R10",
+   "geometry": "AR10",
+   "reverse": "AR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A4-R11",
+   "card": "A4",
+   "relation": "R11",
+   "geometry": "AR11",
+   "reverse": "AR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A4-R12",
+   "card": "A4",
+   "relation": "R12",
+   "geometry": "AR12",
+   "reverse": "AR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A4-R13",
+   "card": "A4",
+   "relation": "R13",
+   "geometry": "AR13",
+   "reverse": "AR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A4-R20",
+   "card": "A4",
+   "relation": "R20",
+   "geometry": "AR20",
+   "reverse": "AR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A4-R21",
+   "card": "A4",
+   "relation": "R21",
+   "geometry": "AR21",
+   "reverse": "AR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "A4-R22",
+   "card": "A4",
+   "relation": "R22",
+   "geometry": "AR22",
+   "reverse": "AR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A4-R23",
+   "card": "A4",
+   "relation": "R23",
+   "geometry": "AR23",
+   "reverse": "AR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A4-R30",
+   "card": "A4",
+   "relation": "R30",
+   "geometry": "AR30",
+   "reverse": "AR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A4-R31",
+   "card": "A4",
+   "relation": "R31",
+   "geometry": "AR31",
+   "reverse": "AR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 5.551115123125783e-16
+  },
+  {
+   "id": "A4-R32",
+   "card": "A4",
+   "relation": "R32",
+   "geometry": "AR32",
+   "reverse": "AR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A4-R33",
+   "card": "A4",
+   "relation": "R33",
+   "geometry": "AR33",
+   "reverse": "AR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.992007221626409e-16
+  },
+  {
+   "id": "A5-R00",
+   "card": "A5",
+   "relation": "R00",
+   "geometry": "AR00",
+   "reverse": "AR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A5-R01",
+   "card": "A5",
+   "relation": "R01",
+   "geometry": "AR01",
+   "reverse": "AR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A5-R02",
+   "card": "A5",
+   "relation": "R02",
+   "geometry": "AR02",
+   "reverse": "AR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A5-R03",
+   "card": "A5",
+   "relation": "R03",
+   "geometry": "AR03",
+   "reverse": "AR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A5-R10",
+   "card": "A5",
+   "relation": "R10",
+   "geometry": "AR10",
+   "reverse": "AR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A5-R11",
+   "card": "A5",
+   "relation": "R11",
+   "geometry": "AR11",
+   "reverse": "AR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A5-R12",
+   "card": "A5",
+   "relation": "R12",
+   "geometry": "AR12",
+   "reverse": "AR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A5-R13",
+   "card": "A5",
+   "relation": "R13",
+   "geometry": "AR13",
+   "reverse": "AR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A5-R20",
+   "card": "A5",
+   "relation": "R20",
+   "geometry": "AR20",
+   "reverse": "AR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A5-R21",
+   "card": "A5",
+   "relation": "R21",
+   "geometry": "AR21",
+   "reverse": "AR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "A5-R22",
+   "card": "A5",
+   "relation": "R22",
+   "geometry": "AR22",
+   "reverse": "AR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A5-R23",
+   "card": "A5",
+   "relation": "R23",
+   "geometry": "AR23",
+   "reverse": "AR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A5-R30",
+   "card": "A5",
+   "relation": "R30",
+   "geometry": "AR30",
+   "reverse": "AR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A5-R31",
+   "card": "A5",
+   "relation": "R31",
+   "geometry": "AR31",
+   "reverse": "AR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 5.551115123125783e-16
+  },
+  {
+   "id": "A5-R32",
+   "card": "A5",
+   "relation": "R32",
+   "geometry": "AR32",
+   "reverse": "AR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A5-R33",
+   "card": "A5",
+   "relation": "R33",
+   "geometry": "AR33",
+   "reverse": "AR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.992007221626409e-16
+  },
+  {
+   "id": "A6-R00",
+   "card": "A6",
+   "relation": "R00",
+   "geometry": "AR00",
+   "reverse": "AR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A6-R01",
+   "card": "A6",
+   "relation": "R01",
+   "geometry": "AR01",
+   "reverse": "AR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A6-R02",
+   "card": "A6",
+   "relation": "R02",
+   "geometry": "AR02",
+   "reverse": "AR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A6-R03",
+   "card": "A6",
+   "relation": "R03",
+   "geometry": "AR03",
+   "reverse": "AR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A6-R10",
+   "card": "A6",
+   "relation": "R10",
+   "geometry": "AR10",
+   "reverse": "AR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A6-R11",
+   "card": "A6",
+   "relation": "R11",
+   "geometry": "AR11",
+   "reverse": "AR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A6-R12",
+   "card": "A6",
+   "relation": "R12",
+   "geometry": "AR12",
+   "reverse": "AR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A6-R13",
+   "card": "A6",
+   "relation": "R13",
+   "geometry": "AR13",
+   "reverse": "AR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A6-R20",
+   "card": "A6",
+   "relation": "R20",
+   "geometry": "AR20",
+   "reverse": "AR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A6-R21",
+   "card": "A6",
+   "relation": "R21",
+   "geometry": "AR21",
+   "reverse": "AR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "A6-R22",
+   "card": "A6",
+   "relation": "R22",
+   "geometry": "AR22",
+   "reverse": "AR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A6-R23",
+   "card": "A6",
+   "relation": "R23",
+   "geometry": "AR23",
+   "reverse": "AR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A6-R30",
+   "card": "A6",
+   "relation": "R30",
+   "geometry": "AR30",
+   "reverse": "AR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A6-R31",
+   "card": "A6",
+   "relation": "R31",
+   "geometry": "AR31",
+   "reverse": "AR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 5.551115123125783e-16
+  },
+  {
+   "id": "A6-R32",
+   "card": "A6",
+   "relation": "R32",
+   "geometry": "AR32",
+   "reverse": "AR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A6-R33",
+   "card": "A6",
+   "relation": "R33",
+   "geometry": "AR33",
+   "reverse": "AR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.992007221626409e-16
+  },
+  {
+   "id": "A7-R00",
+   "card": "A7",
+   "relation": "R00",
+   "geometry": "AR00",
+   "reverse": "AR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A7-R01",
+   "card": "A7",
+   "relation": "R01",
+   "geometry": "AR01",
+   "reverse": "AR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A7-R02",
+   "card": "A7",
+   "relation": "R02",
+   "geometry": "AR02",
+   "reverse": "AR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A7-R03",
+   "card": "A7",
+   "relation": "R03",
+   "geometry": "AR03",
+   "reverse": "AR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A7-R10",
+   "card": "A7",
+   "relation": "R10",
+   "geometry": "AR10",
+   "reverse": "AR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A7-R11",
+   "card": "A7",
+   "relation": "R11",
+   "geometry": "AR11",
+   "reverse": "AR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A7-R12",
+   "card": "A7",
+   "relation": "R12",
+   "geometry": "AR12",
+   "reverse": "AR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A7-R13",
+   "card": "A7",
+   "relation": "R13",
+   "geometry": "AR13",
+   "reverse": "AR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A7-R20",
+   "card": "A7",
+   "relation": "R20",
+   "geometry": "AR20",
+   "reverse": "AR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A7-R21",
+   "card": "A7",
+   "relation": "R21",
+   "geometry": "AR21",
+   "reverse": "AR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "A7-R22",
+   "card": "A7",
+   "relation": "R22",
+   "geometry": "AR22",
+   "reverse": "AR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A7-R23",
+   "card": "A7",
+   "relation": "R23",
+   "geometry": "AR23",
+   "reverse": "AR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A7-R30",
+   "card": "A7",
+   "relation": "R30",
+   "geometry": "AR30",
+   "reverse": "AR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A7-R31",
+   "card": "A7",
+   "relation": "R31",
+   "geometry": "AR31",
+   "reverse": "AR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 5.551115123125783e-16
+  },
+  {
+   "id": "A7-R32",
+   "card": "A7",
+   "relation": "R32",
+   "geometry": "AR32",
+   "reverse": "AR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A7-R33",
+   "card": "A7",
+   "relation": "R33",
+   "geometry": "AR33",
+   "reverse": "AR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.992007221626409e-16
+  },
+  {
+   "id": "A8-R00",
+   "card": "A8",
+   "relation": "R00",
+   "geometry": "AR00",
+   "reverse": "AR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A8-R01",
+   "card": "A8",
+   "relation": "R01",
+   "geometry": "AR01",
+   "reverse": "AR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A8-R02",
+   "card": "A8",
+   "relation": "R02",
+   "geometry": "AR02",
+   "reverse": "AR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A8-R03",
+   "card": "A8",
+   "relation": "R03",
+   "geometry": "AR03",
+   "reverse": "AR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A8-R10",
+   "card": "A8",
+   "relation": "R10",
+   "geometry": "AR10",
+   "reverse": "AR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A8-R11",
+   "card": "A8",
+   "relation": "R11",
+   "geometry": "AR11",
+   "reverse": "AR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A8-R12",
+   "card": "A8",
+   "relation": "R12",
+   "geometry": "AR12",
+   "reverse": "AR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A8-R13",
+   "card": "A8",
+   "relation": "R13",
+   "geometry": "AR13",
+   "reverse": "AR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A8-R20",
+   "card": "A8",
+   "relation": "R20",
+   "geometry": "AR20",
+   "reverse": "AR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A8-R21",
+   "card": "A8",
+   "relation": "R21",
+   "geometry": "AR21",
+   "reverse": "AR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "A8-R22",
+   "card": "A8",
+   "relation": "R22",
+   "geometry": "AR22",
+   "reverse": "AR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A8-R23",
+   "card": "A8",
+   "relation": "R23",
+   "geometry": "AR23",
+   "reverse": "AR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A8-R30",
+   "card": "A8",
+   "relation": "R30",
+   "geometry": "AR30",
+   "reverse": "AR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A8-R31",
+   "card": "A8",
+   "relation": "R31",
+   "geometry": "AR31",
+   "reverse": "AR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 5.551115123125783e-16
+  },
+  {
+   "id": "A8-R32",
+   "card": "A8",
+   "relation": "R32",
+   "geometry": "AR32",
+   "reverse": "AR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A8-R33",
+   "card": "A8",
+   "relation": "R33",
+   "geometry": "AR33",
+   "reverse": "AR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.992007221626409e-16
+  },
+  {
+   "id": "A9-R00",
+   "card": "A9",
+   "relation": "R00",
+   "geometry": "AR00",
+   "reverse": "AR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A9-R01",
+   "card": "A9",
+   "relation": "R01",
+   "geometry": "AR01",
+   "reverse": "AR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A9-R02",
+   "card": "A9",
+   "relation": "R02",
+   "geometry": "AR02",
+   "reverse": "AR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A9-R03",
+   "card": "A9",
+   "relation": "R03",
+   "geometry": "AR03",
+   "reverse": "AR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A9-R10",
+   "card": "A9",
+   "relation": "R10",
+   "geometry": "AR10",
+   "reverse": "AR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A9-R11",
+   "card": "A9",
+   "relation": "R11",
+   "geometry": "AR11",
+   "reverse": "AR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.965068306494546e-16
+  },
+  {
+   "id": "A9-R12",
+   "card": "A9",
+   "relation": "R12",
+   "geometry": "AR12",
+   "reverse": "AR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A9-R13",
+   "card": "A9",
+   "relation": "R13",
+   "geometry": "AR13",
+   "reverse": "AR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A9-R20",
+   "card": "A9",
+   "relation": "R20",
+   "geometry": "AR20",
+   "reverse": "AR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A9-R21",
+   "card": "A9",
+   "relation": "R21",
+   "geometry": "AR21",
+   "reverse": "AR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "A9-R22",
+   "card": "A9",
+   "relation": "R22",
+   "geometry": "AR22",
+   "reverse": "AR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "A9-R23",
+   "card": "A9",
+   "relation": "R23",
+   "geometry": "AR23",
+   "reverse": "AR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A9-R30",
+   "card": "A9",
+   "relation": "R30",
+   "geometry": "AR30",
+   "reverse": "AR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "A9-R31",
+   "card": "A9",
+   "relation": "R31",
+   "geometry": "AR31",
+   "reverse": "AR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 5.551115123125783e-16
+  },
+  {
+   "id": "A9-R32",
+   "card": "A9",
+   "relation": "R32",
+   "geometry": "AR32",
+   "reverse": "AR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "A9-R33",
+   "card": "A9",
+   "relation": "R33",
+   "geometry": "AR33",
+   "reverse": "AR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.992007221626409e-16
+  },
+  {
+   "id": "B0-R00",
+   "card": "B0",
+   "relation": "R00",
+   "geometry": "BR00",
+   "reverse": "BR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B0-R01",
+   "card": "B0",
+   "relation": "R01",
+   "geometry": "BR01",
+   "reverse": "BR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B0-R02",
+   "card": "B0",
+   "relation": "R02",
+   "geometry": "BR02",
+   "reverse": "BR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B0-R03",
+   "card": "B0",
+   "relation": "R03",
+   "geometry": "BR03",
+   "reverse": "BR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B0-R10",
+   "card": "B0",
+   "relation": "R10",
+   "geometry": "BR10",
+   "reverse": "BR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 2.7755575615628914e-16
+  },
+  {
+   "id": "B0-R11",
+   "card": "B0",
+   "relation": "R11",
+   "geometry": "BR11",
+   "reverse": "BR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 3.554447978966673e-16
+  },
+  {
+   "id": "B0-R12",
+   "card": "B0",
+   "relation": "R12",
+   "geometry": "BR12",
+   "reverse": "BR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B0-R13",
+   "card": "B0",
+   "relation": "R13",
+   "geometry": "BR13",
+   "reverse": "BR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.155133597044475e-16
+  },
+  {
+   "id": "B0-R20",
+   "card": "B0",
+   "relation": "R20",
+   "geometry": "BR20",
+   "reverse": "BR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B0-R21",
+   "card": "B0",
+   "relation": "R21",
+   "geometry": "BR21",
+   "reverse": "BR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B0-R22",
+   "card": "B0",
+   "relation": "R22",
+   "geometry": "BR22",
+   "reverse": "BR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B0-R23",
+   "card": "B0",
+   "relation": "R23",
+   "geometry": "BR23",
+   "reverse": "BR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B0-R30",
+   "card": "B0",
+   "relation": "R30",
+   "geometry": "BR30",
+   "reverse": "BR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B0-R31",
+   "card": "B0",
+   "relation": "R31",
+   "geometry": "BR31",
+   "reverse": "BR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B0-R32",
+   "card": "B0",
+   "relation": "R32",
+   "geometry": "BR32",
+   "reverse": "BR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B0-R33",
+   "card": "B0",
+   "relation": "R33",
+   "geometry": "BR33",
+   "reverse": "BR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "B1-R00",
+   "card": "B1",
+   "relation": "R00",
+   "geometry": "BR00",
+   "reverse": "BR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B1-R01",
+   "card": "B1",
+   "relation": "R01",
+   "geometry": "BR01",
+   "reverse": "BR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B1-R02",
+   "card": "B1",
+   "relation": "R02",
+   "geometry": "BR02",
+   "reverse": "BR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B1-R03",
+   "card": "B1",
+   "relation": "R03",
+   "geometry": "BR03",
+   "reverse": "BR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B1-R10",
+   "card": "B1",
+   "relation": "R10",
+   "geometry": "BR10",
+   "reverse": "BR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 2.7755575615628914e-16
+  },
+  {
+   "id": "B1-R11",
+   "card": "B1",
+   "relation": "R11",
+   "geometry": "BR11",
+   "reverse": "BR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 3.554447978966673e-16
+  },
+  {
+   "id": "B1-R12",
+   "card": "B1",
+   "relation": "R12",
+   "geometry": "BR12",
+   "reverse": "BR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B1-R13",
+   "card": "B1",
+   "relation": "R13",
+   "geometry": "BR13",
+   "reverse": "BR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.155133597044475e-16
+  },
+  {
+   "id": "B1-R20",
+   "card": "B1",
+   "relation": "R20",
+   "geometry": "BR20",
+   "reverse": "BR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B1-R21",
+   "card": "B1",
+   "relation": "R21",
+   "geometry": "BR21",
+   "reverse": "BR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B1-R22",
+   "card": "B1",
+   "relation": "R22",
+   "geometry": "BR22",
+   "reverse": "BR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B1-R23",
+   "card": "B1",
+   "relation": "R23",
+   "geometry": "BR23",
+   "reverse": "BR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B1-R30",
+   "card": "B1",
+   "relation": "R30",
+   "geometry": "BR30",
+   "reverse": "BR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B1-R31",
+   "card": "B1",
+   "relation": "R31",
+   "geometry": "BR31",
+   "reverse": "BR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B1-R32",
+   "card": "B1",
+   "relation": "R32",
+   "geometry": "BR32",
+   "reverse": "BR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B1-R33",
+   "card": "B1",
+   "relation": "R33",
+   "geometry": "BR33",
+   "reverse": "BR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "B2-R00",
+   "card": "B2",
+   "relation": "R00",
+   "geometry": "BR00",
+   "reverse": "BR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B2-R01",
+   "card": "B2",
+   "relation": "R01",
+   "geometry": "BR01",
+   "reverse": "BR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B2-R02",
+   "card": "B2",
+   "relation": "R02",
+   "geometry": "BR02",
+   "reverse": "BR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B2-R03",
+   "card": "B2",
+   "relation": "R03",
+   "geometry": "BR03",
+   "reverse": "BR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B2-R10",
+   "card": "B2",
+   "relation": "R10",
+   "geometry": "BR10",
+   "reverse": "BR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 2.7755575615628914e-16
+  },
+  {
+   "id": "B2-R11",
+   "card": "B2",
+   "relation": "R11",
+   "geometry": "BR11",
+   "reverse": "BR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 3.554447978966673e-16
+  },
+  {
+   "id": "B2-R12",
+   "card": "B2",
+   "relation": "R12",
+   "geometry": "BR12",
+   "reverse": "BR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B2-R13",
+   "card": "B2",
+   "relation": "R13",
+   "geometry": "BR13",
+   "reverse": "BR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.155133597044475e-16
+  },
+  {
+   "id": "B2-R20",
+   "card": "B2",
+   "relation": "R20",
+   "geometry": "BR20",
+   "reverse": "BR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B2-R21",
+   "card": "B2",
+   "relation": "R21",
+   "geometry": "BR21",
+   "reverse": "BR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B2-R22",
+   "card": "B2",
+   "relation": "R22",
+   "geometry": "BR22",
+   "reverse": "BR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B2-R23",
+   "card": "B2",
+   "relation": "R23",
+   "geometry": "BR23",
+   "reverse": "BR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B2-R30",
+   "card": "B2",
+   "relation": "R30",
+   "geometry": "BR30",
+   "reverse": "BR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B2-R31",
+   "card": "B2",
+   "relation": "R31",
+   "geometry": "BR31",
+   "reverse": "BR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B2-R32",
+   "card": "B2",
+   "relation": "R32",
+   "geometry": "BR32",
+   "reverse": "BR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B2-R33",
+   "card": "B2",
+   "relation": "R33",
+   "geometry": "BR33",
+   "reverse": "BR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "B3-R00",
+   "card": "B3",
+   "relation": "R00",
+   "geometry": "BR00",
+   "reverse": "BR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B3-R01",
+   "card": "B3",
+   "relation": "R01",
+   "geometry": "BR01",
+   "reverse": "BR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B3-R02",
+   "card": "B3",
+   "relation": "R02",
+   "geometry": "BR02",
+   "reverse": "BR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B3-R03",
+   "card": "B3",
+   "relation": "R03",
+   "geometry": "BR03",
+   "reverse": "BR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B3-R10",
+   "card": "B3",
+   "relation": "R10",
+   "geometry": "BR10",
+   "reverse": "BR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 2.7755575615628914e-16
+  },
+  {
+   "id": "B3-R11",
+   "card": "B3",
+   "relation": "R11",
+   "geometry": "BR11",
+   "reverse": "BR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 3.554447978966673e-16
+  },
+  {
+   "id": "B3-R12",
+   "card": "B3",
+   "relation": "R12",
+   "geometry": "BR12",
+   "reverse": "BR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B3-R13",
+   "card": "B3",
+   "relation": "R13",
+   "geometry": "BR13",
+   "reverse": "BR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.155133597044475e-16
+  },
+  {
+   "id": "B3-R20",
+   "card": "B3",
+   "relation": "R20",
+   "geometry": "BR20",
+   "reverse": "BR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B3-R21",
+   "card": "B3",
+   "relation": "R21",
+   "geometry": "BR21",
+   "reverse": "BR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B3-R22",
+   "card": "B3",
+   "relation": "R22",
+   "geometry": "BR22",
+   "reverse": "BR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B3-R23",
+   "card": "B3",
+   "relation": "R23",
+   "geometry": "BR23",
+   "reverse": "BR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B3-R30",
+   "card": "B3",
+   "relation": "R30",
+   "geometry": "BR30",
+   "reverse": "BR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B3-R31",
+   "card": "B3",
+   "relation": "R31",
+   "geometry": "BR31",
+   "reverse": "BR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B3-R32",
+   "card": "B3",
+   "relation": "R32",
+   "geometry": "BR32",
+   "reverse": "BR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B3-R33",
+   "card": "B3",
+   "relation": "R33",
+   "geometry": "BR33",
+   "reverse": "BR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "B4-R00",
+   "card": "B4",
+   "relation": "R00",
+   "geometry": "BR00",
+   "reverse": "BR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B4-R01",
+   "card": "B4",
+   "relation": "R01",
+   "geometry": "BR01",
+   "reverse": "BR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B4-R02",
+   "card": "B4",
+   "relation": "R02",
+   "geometry": "BR02",
+   "reverse": "BR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B4-R03",
+   "card": "B4",
+   "relation": "R03",
+   "geometry": "BR03",
+   "reverse": "BR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B4-R10",
+   "card": "B4",
+   "relation": "R10",
+   "geometry": "BR10",
+   "reverse": "BR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 2.7755575615628914e-16
+  },
+  {
+   "id": "B4-R11",
+   "card": "B4",
+   "relation": "R11",
+   "geometry": "BR11",
+   "reverse": "BR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 3.554447978966673e-16
+  },
+  {
+   "id": "B4-R12",
+   "card": "B4",
+   "relation": "R12",
+   "geometry": "BR12",
+   "reverse": "BR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B4-R13",
+   "card": "B4",
+   "relation": "R13",
+   "geometry": "BR13",
+   "reverse": "BR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.155133597044475e-16
+  },
+  {
+   "id": "B4-R20",
+   "card": "B4",
+   "relation": "R20",
+   "geometry": "BR20",
+   "reverse": "BR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B4-R21",
+   "card": "B4",
+   "relation": "R21",
+   "geometry": "BR21",
+   "reverse": "BR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B4-R22",
+   "card": "B4",
+   "relation": "R22",
+   "geometry": "BR22",
+   "reverse": "BR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B4-R23",
+   "card": "B4",
+   "relation": "R23",
+   "geometry": "BR23",
+   "reverse": "BR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B4-R30",
+   "card": "B4",
+   "relation": "R30",
+   "geometry": "BR30",
+   "reverse": "BR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B4-R31",
+   "card": "B4",
+   "relation": "R31",
+   "geometry": "BR31",
+   "reverse": "BR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B4-R32",
+   "card": "B4",
+   "relation": "R32",
+   "geometry": "BR32",
+   "reverse": "BR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B4-R33",
+   "card": "B4",
+   "relation": "R33",
+   "geometry": "BR33",
+   "reverse": "BR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "B5-R00",
+   "card": "B5",
+   "relation": "R00",
+   "geometry": "BR00",
+   "reverse": "BR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B5-R01",
+   "card": "B5",
+   "relation": "R01",
+   "geometry": "BR01",
+   "reverse": "BR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B5-R02",
+   "card": "B5",
+   "relation": "R02",
+   "geometry": "BR02",
+   "reverse": "BR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B5-R03",
+   "card": "B5",
+   "relation": "R03",
+   "geometry": "BR03",
+   "reverse": "BR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B5-R10",
+   "card": "B5",
+   "relation": "R10",
+   "geometry": "BR10",
+   "reverse": "BR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 2.7755575615628914e-16
+  },
+  {
+   "id": "B5-R11",
+   "card": "B5",
+   "relation": "R11",
+   "geometry": "BR11",
+   "reverse": "BR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 3.554447978966673e-16
+  },
+  {
+   "id": "B5-R12",
+   "card": "B5",
+   "relation": "R12",
+   "geometry": "BR12",
+   "reverse": "BR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B5-R13",
+   "card": "B5",
+   "relation": "R13",
+   "geometry": "BR13",
+   "reverse": "BR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.155133597044475e-16
+  },
+  {
+   "id": "B5-R20",
+   "card": "B5",
+   "relation": "R20",
+   "geometry": "BR20",
+   "reverse": "BR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B5-R21",
+   "card": "B5",
+   "relation": "R21",
+   "geometry": "BR21",
+   "reverse": "BR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B5-R22",
+   "card": "B5",
+   "relation": "R22",
+   "geometry": "BR22",
+   "reverse": "BR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B5-R23",
+   "card": "B5",
+   "relation": "R23",
+   "geometry": "BR23",
+   "reverse": "BR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B5-R30",
+   "card": "B5",
+   "relation": "R30",
+   "geometry": "BR30",
+   "reverse": "BR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B5-R31",
+   "card": "B5",
+   "relation": "R31",
+   "geometry": "BR31",
+   "reverse": "BR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B5-R32",
+   "card": "B5",
+   "relation": "R32",
+   "geometry": "BR32",
+   "reverse": "BR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B5-R33",
+   "card": "B5",
+   "relation": "R33",
+   "geometry": "BR33",
+   "reverse": "BR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "B6-R00",
+   "card": "B6",
+   "relation": "R00",
+   "geometry": "BR00",
+   "reverse": "BR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B6-R01",
+   "card": "B6",
+   "relation": "R01",
+   "geometry": "BR01",
+   "reverse": "BR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B6-R02",
+   "card": "B6",
+   "relation": "R02",
+   "geometry": "BR02",
+   "reverse": "BR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B6-R03",
+   "card": "B6",
+   "relation": "R03",
+   "geometry": "BR03",
+   "reverse": "BR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B6-R10",
+   "card": "B6",
+   "relation": "R10",
+   "geometry": "BR10",
+   "reverse": "BR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 2.7755575615628914e-16
+  },
+  {
+   "id": "B6-R11",
+   "card": "B6",
+   "relation": "R11",
+   "geometry": "BR11",
+   "reverse": "BR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 3.554447978966673e-16
+  },
+  {
+   "id": "B6-R12",
+   "card": "B6",
+   "relation": "R12",
+   "geometry": "BR12",
+   "reverse": "BR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B6-R13",
+   "card": "B6",
+   "relation": "R13",
+   "geometry": "BR13",
+   "reverse": "BR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.155133597044475e-16
+  },
+  {
+   "id": "B6-R20",
+   "card": "B6",
+   "relation": "R20",
+   "geometry": "BR20",
+   "reverse": "BR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B6-R21",
+   "card": "B6",
+   "relation": "R21",
+   "geometry": "BR21",
+   "reverse": "BR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B6-R22",
+   "card": "B6",
+   "relation": "R22",
+   "geometry": "BR22",
+   "reverse": "BR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B6-R23",
+   "card": "B6",
+   "relation": "R23",
+   "geometry": "BR23",
+   "reverse": "BR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B6-R30",
+   "card": "B6",
+   "relation": "R30",
+   "geometry": "BR30",
+   "reverse": "BR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B6-R31",
+   "card": "B6",
+   "relation": "R31",
+   "geometry": "BR31",
+   "reverse": "BR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B6-R32",
+   "card": "B6",
+   "relation": "R32",
+   "geometry": "BR32",
+   "reverse": "BR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B6-R33",
+   "card": "B6",
+   "relation": "R33",
+   "geometry": "BR33",
+   "reverse": "BR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "B7-R00",
+   "card": "B7",
+   "relation": "R00",
+   "geometry": "BR00",
+   "reverse": "BR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B7-R01",
+   "card": "B7",
+   "relation": "R01",
+   "geometry": "BR01",
+   "reverse": "BR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B7-R02",
+   "card": "B7",
+   "relation": "R02",
+   "geometry": "BR02",
+   "reverse": "BR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B7-R03",
+   "card": "B7",
+   "relation": "R03",
+   "geometry": "BR03",
+   "reverse": "BR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B7-R10",
+   "card": "B7",
+   "relation": "R10",
+   "geometry": "BR10",
+   "reverse": "BR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 2.7755575615628914e-16
+  },
+  {
+   "id": "B7-R11",
+   "card": "B7",
+   "relation": "R11",
+   "geometry": "BR11",
+   "reverse": "BR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 3.554447978966673e-16
+  },
+  {
+   "id": "B7-R12",
+   "card": "B7",
+   "relation": "R12",
+   "geometry": "BR12",
+   "reverse": "BR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B7-R13",
+   "card": "B7",
+   "relation": "R13",
+   "geometry": "BR13",
+   "reverse": "BR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.155133597044475e-16
+  },
+  {
+   "id": "B7-R20",
+   "card": "B7",
+   "relation": "R20",
+   "geometry": "BR20",
+   "reverse": "BR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B7-R21",
+   "card": "B7",
+   "relation": "R21",
+   "geometry": "BR21",
+   "reverse": "BR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B7-R22",
+   "card": "B7",
+   "relation": "R22",
+   "geometry": "BR22",
+   "reverse": "BR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B7-R23",
+   "card": "B7",
+   "relation": "R23",
+   "geometry": "BR23",
+   "reverse": "BR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B7-R30",
+   "card": "B7",
+   "relation": "R30",
+   "geometry": "BR30",
+   "reverse": "BR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B7-R31",
+   "card": "B7",
+   "relation": "R31",
+   "geometry": "BR31",
+   "reverse": "BR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B7-R32",
+   "card": "B7",
+   "relation": "R32",
+   "geometry": "BR32",
+   "reverse": "BR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B7-R33",
+   "card": "B7",
+   "relation": "R33",
+   "geometry": "BR33",
+   "reverse": "BR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "B8-R00",
+   "card": "B8",
+   "relation": "R00",
+   "geometry": "BR00",
+   "reverse": "BR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B8-R01",
+   "card": "B8",
+   "relation": "R01",
+   "geometry": "BR01",
+   "reverse": "BR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B8-R02",
+   "card": "B8",
+   "relation": "R02",
+   "geometry": "BR02",
+   "reverse": "BR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B8-R03",
+   "card": "B8",
+   "relation": "R03",
+   "geometry": "BR03",
+   "reverse": "BR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B8-R10",
+   "card": "B8",
+   "relation": "R10",
+   "geometry": "BR10",
+   "reverse": "BR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 2.7755575615628914e-16
+  },
+  {
+   "id": "B8-R11",
+   "card": "B8",
+   "relation": "R11",
+   "geometry": "BR11",
+   "reverse": "BR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 3.554447978966673e-16
+  },
+  {
+   "id": "B8-R12",
+   "card": "B8",
+   "relation": "R12",
+   "geometry": "BR12",
+   "reverse": "BR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B8-R13",
+   "card": "B8",
+   "relation": "R13",
+   "geometry": "BR13",
+   "reverse": "BR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.155133597044475e-16
+  },
+  {
+   "id": "B8-R20",
+   "card": "B8",
+   "relation": "R20",
+   "geometry": "BR20",
+   "reverse": "BR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B8-R21",
+   "card": "B8",
+   "relation": "R21",
+   "geometry": "BR21",
+   "reverse": "BR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B8-R22",
+   "card": "B8",
+   "relation": "R22",
+   "geometry": "BR22",
+   "reverse": "BR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B8-R23",
+   "card": "B8",
+   "relation": "R23",
+   "geometry": "BR23",
+   "reverse": "BR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B8-R30",
+   "card": "B8",
+   "relation": "R30",
+   "geometry": "BR30",
+   "reverse": "BR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B8-R31",
+   "card": "B8",
+   "relation": "R31",
+   "geometry": "BR31",
+   "reverse": "BR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B8-R32",
+   "card": "B8",
+   "relation": "R32",
+   "geometry": "BR32",
+   "reverse": "BR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B8-R33",
+   "card": "B8",
+   "relation": "R33",
+   "geometry": "BR33",
+   "reverse": "BR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  },
+  {
+   "id": "B9-R00",
+   "card": "B9",
+   "relation": "R00",
+   "geometry": "BR00",
+   "reverse": "BR00",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B9-R01",
+   "card": "B9",
+   "relation": "R01",
+   "geometry": "BR01",
+   "reverse": "BR10",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B9-R02",
+   "card": "B9",
+   "relation": "R02",
+   "geometry": "BR02",
+   "reverse": "BR20",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B9-R03",
+   "card": "B9",
+   "relation": "R03",
+   "geometry": "BR03",
+   "reverse": "BR30",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B9-R10",
+   "card": "B9",
+   "relation": "R10",
+   "geometry": "BR10",
+   "reverse": "BR01",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 2.7755575615628914e-16
+  },
+  {
+   "id": "B9-R11",
+   "card": "B9",
+   "relation": "R11",
+   "geometry": "BR11",
+   "reverse": "BR11",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 3.554447978966673e-16
+  },
+  {
+   "id": "B9-R12",
+   "card": "B9",
+   "relation": "R12",
+   "geometry": "BR12",
+   "reverse": "BR21",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B9-R13",
+   "card": "B9",
+   "relation": "R13",
+   "geometry": "BR13",
+   "reverse": "BR31",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.155133597044475e-16
+  },
+  {
+   "id": "B9-R20",
+   "card": "B9",
+   "relation": "R20",
+   "geometry": "BR20",
+   "reverse": "BR02",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B9-R21",
+   "card": "B9",
+   "relation": "R21",
+   "geometry": "BR21",
+   "reverse": "BR12",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 4.440892098500626e-16
+  },
+  {
+   "id": "B9-R22",
+   "card": "B9",
+   "relation": "R22",
+   "geometry": "BR22",
+   "reverse": "BR22",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 0
+  },
+  {
+   "id": "B9-R23",
+   "card": "B9",
+   "relation": "R23",
+   "geometry": "BR23",
+   "reverse": "BR32",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B9-R30",
+   "card": "B9",
+   "relation": "R30",
+   "geometry": "BR30",
+   "reverse": "BR03",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B9-R31",
+   "card": "B9",
+   "relation": "R31",
+   "geometry": "BR31",
+   "reverse": "BR13",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B9-R32",
+   "card": "B9",
+   "relation": "R32",
+   "geometry": "BR32",
+   "reverse": "BR23",
+   "identity": false,
+   "observed": "four rendered corners matched",
+   "maxResidual": 8.881784197001252e-16
+  },
+  {
+   "id": "B9-R33",
+   "card": "B9",
+   "relation": "R33",
+   "geometry": "BR33",
+   "reverse": "BR33",
+   "identity": true,
+   "observed": "four rendered corners matched",
+   "maxResidual": 9.930136612989092e-16
+  }
+ ]
+}
