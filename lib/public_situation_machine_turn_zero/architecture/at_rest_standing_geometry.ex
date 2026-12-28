@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStandingGeometry do
   @moduledoc "Source readback for TWO, FIVE, TENTH and the shared signed Body."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestAgar,
     AtRestCenteredCourse,
     AtRestClosingRegister,
     AtRestGlass,
@@ -66,6 +67,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStandingGeometry do
       rooming_joins: AtRestRoomingSequence.source_joins(),
       rooming_marks: AtRestRoomingSequence.marks(chart),
       closing_register: AtRestClosingRegister.read(chart, reciprocal),
+      agar: AtRestAgar.read(chart),
       seat_contact: AtRestSeatContact.read(chart, readings, reciprocal, tenth),
       body: %{
         points: readings,

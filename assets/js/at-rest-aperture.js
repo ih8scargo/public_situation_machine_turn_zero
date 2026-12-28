@@ -3,6 +3,7 @@ import {parkedBearing, recoverBearing, claspReceipt, showDetent} from "./at-rest
 import {readPanel, describe as describeWall} from "./at-rest-wall"
 import {GroundwardLocalFile} from "./groundward-local-file.mjs"
 import {AtRestScore, OperatorClock} from "./at-rest-score"
+import {showAgar} from "./at-rest-agar.js"
 import {AtRestDocenting} from "./at-rest-docenting"
 import {GalleryPlan} from "./at-rest-gallery"
 import {AtRestDoorRegard} from "./at-rest-door-regard"
@@ -395,6 +396,7 @@ class Aperture {
     this.listen(this.element("rooming-ray"), "change", () => this.updateRoomingRay())
     this.listen(this.element("gallery-regard-chart"), "change", () => {
       this.renderNative()
+      this.renderGalleryAgar()
       this.invalidate()
     })
     this.contacts = new Map()
@@ -461,6 +463,16 @@ class Aperture {
     this.listen(this.element("groundward-local-file"), "click", () => this.groundwardLocal.check())
     this.listen(this.element("groundward-local-clear"), "click", () => this.groundwardLocal.clear())
     this.listen(this.element("groundward-open"), "click", () => this.readGroundward("open"))
+    this.listen(this.element("rooming-agar-file"), "click", event => {
+      const reading = this.roomingRegard?.reading
+      if (!reading?.agar_holding) return
+      const chart = this.element("gallery-regard-chart").value
+      this.readGroundward("open", {agar: {
+        opener: event.currentTarget,
+        holding: {id: reading.agar_holding, label: "authorized Groundward Folder"},
+        geometry: reading.agar[chart]
+      }})
+    })
     this.listen(this.element("groundward-return"), "click", () => this.cancelGroundward())
     this.listen(this.element("groundward-use"), "click", () => this.readGroundward("use-for-stringing"))
     if (this.element("groundward-filing")) {
@@ -684,15 +696,17 @@ class Aperture {
       geometry_revision: this.context.geometry_revision, receiver_revision: this.context.receiver_revision}, reply)
   }
 
-  readGroundward(action, {id, revision} = {}) {
+  readGroundward(action, {id, revision, agar} = {}) {
     const context = this.context
-    const holding = context?.selected?.groundward?.folder
+    const comparison = agar ?? this.groundwardAgar
+    const holding = comparison?.holding ?? context?.selected?.groundward?.folder
     if (!holding || this.groundwardRequest || (action === "open") === Boolean(this.groundward)) return
 
     if (action === "open") {
       const view = this.model.view
       this.groundwardPrior = {...view, center: view.center.clone()}
       this.groundwardBrowse = crypto.randomUUID()
+      this.groundwardAgar = comparison
     }
     const request = this.groundwardRequest = {}
     if (action === "file" || action === "folder") this.groundwardLocal.show(null)
@@ -701,7 +715,8 @@ class Aperture {
     panel.setAttribute("aria-busy", "true")
     this.sendPreference("at-rest-groundward", {
       action, id, revision, holding: holding.id, browse: this.groundwardBrowse,
-      step: this.groundward?.step ?? null
+      step: this.groundward?.step ?? null,
+      office: comparison ? "agar" : null
     }, reply => {
       if (request !== this.groundwardRequest) return
       this.groundwardRequest = null
@@ -727,7 +742,8 @@ class Aperture {
       }
       panel.hidden = false
       status.textContent = reply.filing_status || ""
-      this.element("groundward-open").setAttribute("aria-expanded", "true")
+      const opener = comparison?.opener ?? this.element("groundward-open")
+      opener.setAttribute("aria-expanded", "true")
       this.element(reply.reading.file ? "groundward-title" : "groundward-folder").focus({preventScroll: true})
     })
   }
@@ -735,9 +751,11 @@ class Aperture {
   cancelGroundward(notify = true) {
     const browse = this.groundwardBrowse
     if (!browse) return
-    const holding = this.context?.selected?.groundward?.folder?.id
+    const comparison = this.groundwardAgar
+    const holding = comparison?.holding.id ?? this.context?.selected?.groundward?.folder?.id
     this.closeGroundward()
-    if (notify && holding) this.sendPreference("at-rest-groundward", {action: "cancel", browse, holding})
+    if (notify && holding) this.sendPreference("at-rest-groundward", {action: "cancel", browse, holding,
+      office: comparison ? "agar" : null})
   }
 
   renderGroundward(holding) {
@@ -771,16 +789,33 @@ class Aperture {
       ? `Originating File · ${file.scope} · ${file.source} · ${file.revision}` : ""
     this.element("groundward-preview").textContent = file
       ? (typeof file.preview === "string" ? file.preview : JSON.stringify(file.preview, null, 2)) : ""
-    this.element("groundward-use").hidden = !file || !this.context?.native_iii.receipt
+    const trace = this.groundward.agar_trace
+    const agar = this.element("groundward-agar")
+    agar.hidden = !trace
+    if (trace) {
+      this.element("groundward-agar-trace").textContent = [
+        `Groundward EN-STANDING-MENTING Folder File · ${this.groundward.folder.label}`,
+        `File File ${trace.file.id} · source ${trace.file.source} · revision ${trace.file.revision}`,
+        `Holding revision ${trace.holding_revision} · owner scope ${trace.owner_scope ?? "NIL"} · TERM ${trace.term ?? "NIL"} · TURN ${trace.turn}`,
+        `${trace.handler} → ${trace.target}`,
+        "File-to-angle registration NIL. Unfold to regard the prepared opening and detached XT/YT trial."
+      ].join("\n")
+      const glass = this.element("groundward-agar-glass")
+      glass.open = false
+      showAgar(glass.querySelector("[data-agar-view]"), this.groundwardAgar.geometry)
+    }
+    this.element("groundward-use").hidden = !file || Boolean(this.groundwardAgar) || !this.context?.native_iii.receipt
     const filing = this.element("groundward-filing")
     if (filing) {
-      filing.hidden = !file || !this.context?.native_iii.receipt
+      filing.hidden = !file || Boolean(this.groundwardAgar) || !this.context?.native_iii.receipt
       this.element("groundward-confirm").hidden = !this.groundward.pocketing
     }
   }
 
   closeGroundward(restore = true) {
     const prior = this.groundwardPrior
+    const opener = this.groundwardAgar?.opener ?? this.element("groundward-open")
+    this.groundwardAgar = null
     this.groundwardLocal.show(null)
     this.groundwardRequest = this.groundward = this.groundwardPrior = this.groundwardBrowse = null
     const panel = this.element("groundward")
@@ -794,7 +829,8 @@ class Aperture {
     this.element("groundward-opening").textContent = ""
     this.element("groundward-folder").textContent = "Groundward Folder"
     this.element("groundward-status").textContent = ""
-    const opener = this.element("groundward-open")
+    this.element("groundward-agar").hidden = true
+    this.element("groundward-agar-glass").open = false
     opener.setAttribute("aria-expanded", "false")
     if (restore && prior) {
       this.cancelInput()
@@ -4536,6 +4572,15 @@ class Aperture {
     })
   }
 
+  renderGalleryAgar() {
+    const reading = this.roomingRegard?.reading
+    if (!reading?.agar) return
+    const chart = this.element("gallery-regard-chart").value
+    const panel = this.element("rooming-agar")
+    this.element("rooming-agar-file").disabled = !reading.agar_holding
+    showAgar(panel.querySelector("[data-agar-view]"), reading.agar[chart], reading.marks[chart])
+  }
+
   setRoomingRequest(request = null) {
     this.roomingRequest = request
     this.element("rooming-route").disabled = Boolean(request)
@@ -4633,6 +4678,7 @@ class Aperture {
       }
       this.updateRoomingView()
       this.element("rooming-route-door").value = reading.room.id
+      this.renderGalleryAgar()
       const returnFocus = control ?? this.element("native-iii").querySelector('[data-native-iii="back-gallery"]')
       returnFocus.focus({preventScroll: true})
     })
@@ -6229,6 +6275,10 @@ export const AtRestAperture = {
       this.encompassing = new EncompassingCards(course,
         (payload, reply) => this.pushEvent("at-rest-encompassing-read", payload, reply),
         {chart: () => this.appliance.reciprocalNinth ? "B" : "A",
+          openAgar: (opener, geometry) => {
+            const holding = this.appliance.context?.selected?.groundward?.folder
+            if (geometry && holding) this.appliance.readGroundward("open", {agar: {opener, geometry, holding}})
+          },
           selected: () => ({rail: 0, seat: 1, "projectioning-cross": 2, table: 3, "working-seam": 3,
             here: 4, "reciprocal-five": 5, six: 6, "ninth-perch": 9})[this.appliance.selected],
           changed: (reading, measure, references) => this.appliance.drawCardMeasure(reading, measure, references),

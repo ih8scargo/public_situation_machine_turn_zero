@@ -1,6 +1,7 @@
 import {foldedSquareCanvasPoint, showAcquiredRoad, showFileMark, showFileSurfacing, showLine, showRoadPosition, showSourceSection, showWinding} from "./continuity-production.js"
 import {showConjoint, showStation} from "./conjoint-regard.js"
 import {regard} from "./reciprocal-bearings.js"
+import {showAgar} from "./at-rest-agar.js"
 
 const repo = "https://github.com/ih8scargo/public_situation_machine_turn_zero"
 const sourceURL = ({path, revision}) => `${repo}/blob/${revision}/${path}`
@@ -24,7 +25,7 @@ const pressTime = 550
 const pressTravel = 9
 
 export class EncompassingCards {
-  constructor(root, read, {chart, selected, changed, view, scroll, signal}) {
+  constructor(root, read, {chart, selected, changed, view, scroll, signal, openAgar}) {
     this.root = root
     this.read = read
     this.chart = chart
@@ -38,6 +39,7 @@ export class EncompassingCards {
     this.comparisons = new Map()
     this.item = name => root.querySelector(`#ninth-course-${name}`)
     const on = (name, event, callback) => this.item(name).addEventListener(event, callback, {signal})
+    on("agar-file", "click", event => openAgar?.(event.currentTarget, this.reading?.standing_geometry?.agar))
     for (const name of ["square-from", "square-toward"]) {
       on(name, "change", () => this.showSquareRelation(this.reading?.square_office_binding))
     }
@@ -258,7 +260,7 @@ export class EncompassingCards {
     this.item("winding").value = "0"
     this.item("bearings").open = false
     this.item("conjoint").open = false
-    for (const section of ["standing-geometry", "groundward-geometry", "historical-body", "seat-contact", "closing-register", "rooming-witness"])
+    for (const section of ["standing-geometry", "groundward-geometry", "historical-body", "seat-contact", "closing-register", "rooming-witness", "agar"])
       this.item(section).open = false
     this.item("stanchion").open = false
     this.item("stanchion-letter").replaceChildren()
@@ -616,6 +618,7 @@ export class EncompassingCards {
     ))
     this.showSeatContact(read.seat_contact)
     this.showClosingRegister(read.closing_register, read.rooming_floor_trials, read.rooming_joins)
+    if (read.agar) showAgar(this.item("agar").querySelector("[data-agar-view]"), read.agar)
     this.showRoomingWitness(read.rooming_floor_trials, read.rooming_marks, read.seat_contact.hip_halves)
     this.localityValues("geometry-route", [
       `TWO · Eye to Cross ${course(two.forward)} · Return ${course(two.inverse)} · signed direction ${point(two.direction)}.`,
