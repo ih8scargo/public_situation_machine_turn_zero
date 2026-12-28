@@ -614,9 +614,11 @@ export class EncompassingCards {
         (detent.locative ? `Current locative PRETEND · ${detent.locative.qualification}.` :
           "Current locative PRETEND receipt HELD.")],
       ["Centered TWO · fixed B and .01 reserve",
-        `Local B ${course(local.diagonal_b)} · E ${point(local.local.at(-1))} · fold ${extent(local.fold_degrees)}° · ` +
+        `Local B ${course(local.diagonal_b)} · E ${point(local.local_e)} · fold ${extent(local.fold_degrees)}° · ` +
         `upper trial ${extent(local.upper_right_trial)} · YT depth ${extent(local.lower_right_depth)} · ` +
-        `HALF depth ${extent(local.halfway_depth)} · YT→E ${extent(local.toward_e)} EX-TENTS · local inverse ${course(local.local_inverse)}. ` +
+        `HALF depth ${extent(local.halfway_depth)} · YT→E ${extent(local.toward_e)} · E→XT at zero depth ` +
+        `${extent(local.remaining_at_zero)} EX-TENTS. Signed fold tangents ${course(local.directed_tangents)} · ` +
+        `inverse tangents ${course(local.inverse_tangents)} · local inverse ${course(local.local_inverse)}. ` +
         `Original ${numerical.particularizing_reserve.toFixed(2)} FOR Particularizing. Mount HELD.`],
       ["Conditional ONE and Collar comparison",
         `k ${extent(numerical.k)} · scale ${numerical.scale.toFixed(2)} · component ${extent(numerical.projected)} · ` +

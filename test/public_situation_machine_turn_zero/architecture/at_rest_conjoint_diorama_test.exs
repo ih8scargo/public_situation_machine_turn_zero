@@ -122,12 +122,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDioramaTest 
       detent = read.detent
       comparison = read.numerical
       assert_in_delta detent.local_trial.toward_e, 2 - :math.sqrt(2), 1.0e-12
+      assert_in_delta detent.local_trial.remaining_at_zero, :math.sqrt(2), 1.0e-12
+      trial = detent.local_trial
+
+      assert Enum.all?(Enum.zip(trial.local, Enum.reverse(trial.local_inverse)), fn {from, back} ->
+               norm(sub(from, back)) < 1.0e-12
+             end)
+
+      assert Enum.all?(Enum.zip(trial.directed_tangents, Enum.reverse(trial.inverse_tangents)), fn
+               {forward, back} -> abs(dot(forward, back) + 1) < 1.0e-12
+             end)
+
       assert_in_delta detent.local_trial.lower_right_depth, 0.004142135624, 1.0e-12
       assert_in_delta detent.local_trial.halfway_depth, 0.002071067812, 1.0e-12
       assert_in_delta detent.local_trial.fold_degrees, 0.438527193, 1.0e-9
       assert comparison.particularizing_reserve == 0.01
-      assert_in_delta comparison.conditional_result, 0.586626756582472, 1.0e-9
-      assert_in_delta comparison.difference, 0.000840318955567, 1.0e-9
+      assert_in_delta comparison.conditional_result, 0.586626756750649, 1.0e-12
+      assert_in_delta comparison.difference, 0.000840319123744, 1.0e-12
       assert_in_delta comparison.finite_gap, 1.430028139, 1.0e-9
       assert_in_delta comparison.up_normal_dot, 0.0, 1.0e-12
       assert length(read.letters) == 25

@@ -109,21 +109,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
     along = :math.cos(@angle)
     yt = [2 + along + sideways, 2 + sideways - along, 0]
     e = [2 + 2 * sideways, 2 - 2 * sideways, 0]
+    xt = [2 - along + sideways, 2 - sideways - along, 0]
     midpoint = Enum.zip_with(yt, e, &((&1 + &2) / 2))
-    [before, at_half, boundary] = Enum.map([yt, midpoint, e], &fold(&1, @bend))
-    folded = fold_image(sub(yt, @center), chart, 1)
+    points = [yt, midpoint, e, xt]
+    [before, at_half, _, _] = folded_points = Enum.map(points, &fold(&1, @bend))
+
+    [folded, boundary, fixed] =
+      Enum.map([yt, e, xt], &fold_image(sub(&1, @center), chart, 1))
+
+    tangents = [
+      unit(sub(boundary.particular, folded.particular)),
+      unit(sub(fixed.particular, boundary.particular))
+    ]
 
     %{
       source: folded.source,
       trial_degrees: 22.5,
       fold_degrees: folded.angle_degrees,
       diagonal_b: [@pivot, [4, 0, 0]],
-      local: [yt, midpoint, e],
-      local_folded: [before, at_half, boundary],
-      local_inverse: Enum.map([boundary, at_half, before], &fold(&1, -@bend)),
+      local: points,
+      local_e: e,
+      local_folded: folded_points,
+      local_inverse: Enum.map(Enum.reverse(folded_points), &fold(&1, -@bend)),
+      directed_tangents: tangents,
+      inverse_tangents:
+        Enum.map(Enum.reverse(tangents), fn tangent -> Enum.map(tangent, &(-&1)) end),
       lower_right_depth: List.last(before),
       halfway_depth: List.last(at_half),
       toward_e: norm(sub(e, yt)),
+      remaining_at_zero: norm(sub(xt, e)),
       upper_right_trial: folded.pinch.depth_each,
       receiving_normal: nil
     }
