@@ -1871,6 +1871,8 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-293 Opening · EARLINE FROM HERE · Head A · Station 27.** [Worked Return](earline-head-cr293-opening-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr293-opening-worked/return.json) · [Ordinary trace and signed geometry](earline-head-cr293-opening-trace.json).
 
+- **CR-293 Water Table Line · EARLINE FROM HERE · Head A · Station 27.** [Supplemental Return](earline-head-cr293-water-table-delta.md).
+
 - **CR-293 FIRST PINNING · EARLINE FROM HERE · Head A · Station 27.** [Supplemental Return](earline-head-cr293-first-pinning-delta.md) · [Signed section](earline-head-cr293-first-pinning-section.svg).
 
 - **CR-293 EYE BAR and Glass Return · EARLINE FROM HERE · Head A · Station 27.** [Supplemental Return](earline-head-cr293-eye-glass-delta.md) · [Signed section](earline-head-cr293-eye-glass-section.svg).
