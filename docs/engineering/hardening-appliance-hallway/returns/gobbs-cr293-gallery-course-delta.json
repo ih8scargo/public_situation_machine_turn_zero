@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "79ac6c4f47e217363e65dc503b4bc788fe500d5c",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr293-gallery-course-delta.json"
+  },
+  "candidate": "b856ed39b3025baecf32bd5f88ec65ee7554e5ce",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Read the same authorized File from the ordinary Gallery with exact Back."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Same-owner Gallery browse with all eight trial steps, declared absolute poses, exact /02 restoration and signed FIVE projection control."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "B-first /05 remains a defined refusal and owned /01 retains its lawful successor."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Fitted FIVE receiving surface, independent OUTSTANDING extremity, actual acquisition, eligible NEAR reverse pin and mounted opening remain unqualified."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "20 focused native and 362 JavaScript tests, assets build and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "4e96a9e5b5d509097cf09fd99f699a1d5471d1f4",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-gallery-course-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Ordinary Gallery course across all eight from original TWO, with live FIVE Camera comparison, exact TWO restoration, Withhold and separate native SECOND focus replay.",
+      "evidence": {
+        "commit": "4e96a9e5b5d509097cf09fd99f699a1d5471d1f4",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-gallery-course-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr293-gallery-course-delta",
+      "served": "b856ed39b3025baecf32bd5f88ec65ee7554e5ce",
+      "check": "test/browser/cr293_gallery_course.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
