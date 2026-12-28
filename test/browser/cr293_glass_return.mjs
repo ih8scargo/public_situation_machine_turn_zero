@@ -198,6 +198,12 @@ try {
     const agar = page.locator("#at-rest-rooming-agar")
     const opener = agar.getByRole("button", {name:"Open Groundward File"})
     await reveal(agar, opener)
+    await page.waitForFunction(() => {
+      const node = document.querySelector("#at-rest-hook")
+      const app = window.liveSocket.owner(node).getHook(node).appliance
+      const eye = app.roomingRegard?.reading.eye
+      return eye && app.camera.position.toArray().every((value, i) => Math.abs(value - eye[i]) < 1e-9)
+    })
     const retained = await read()
     assert.equal(Boolean(retained.route.available.opening), first === 1)
     const matrix = await camera()
