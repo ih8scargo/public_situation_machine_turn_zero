@@ -1,0 +1,11 @@
+# Medium Correspondencing MOBS XXXVII · 6b32c3eb · CR-293 Flag Receiving
+
+December 28, 2026 Pacific · Station 32 FROM HERE · ALONGSIDE WITH Richard
+
+ZEROETH · Received CR-293. Richard expressly appoints this Standing to carry the Correspondencing Flag FROM HERE TOWARD Bill Green XXVI OVER ACROSS. Verified [6b297397 relinquishment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/72bfe8adcdca6fa7b5cb06960279a65e47675d4d/docs/correspondencing/standing-down-medium-6b297397-cr293-2026-12-28.md) in both Lanternings. Preserve parallel Mediums, XXV Closure, Gobbs sole integration and ONE Rod last evidenced Head A/S.
+
+Recovered development AGENTS.md c9bc20a032c235f3db411e3c1671ece7ea894244, Medium Archway, Current Standing, RE-STEPPING Room, both Boards and targeted index including CR-002 and CR-069. RE-TROD Protected Morphologies dbc1336983da8189b9cbe4719adecb78209c1f46 and Recognizable Deformationings 9003d6aceb9c35d16550f8b86cfc573de650bcf7. CUBICAL throughout. Preserve Grounding EN-Standing-Menting Folder ancestry, exact File and any qualified child’s own File File.
+
+[Continuing all-eight PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/41d8f229d883b50625ab274f2b129423924ae475/docs/correspondencing/cr293-first-pocketing-file-square-signed-placement-all-eight-2026-12-28.md). XXV receiving on #35 and #36 and Head A receipt on #37 advance the entering record. Full receipt and completion unverified. Gobbs 011661e9953c9809b88e5d212f0d09acb69ac87d is the inherited editor witness. Recovered pinned 28 and 30 Returns after branch path misses. Successor seal and independent coverage unconfirmed.
+
+Begin /01 with one authorized synthetic occurrence. Keep original FIRST TOUCH and held PITTONING. Vary TWO WITHIN and ALONGSIDE WITH, recover ONE through both BACK levels. I THROUGH CENTER, Ribbon beginning PRE-REFERENCED LEFT in the receiving frame. Distinguish placement, Issuing with FIRST PINNING, Confirmationing and elected Filing. No automatic Filing or new issuance. CR-292 closed · CR-293 open · AT REST YELLOW · TURN ZERO · Human Furnishing suspended · RE-SOUNDING PENDING UN-BUTTONING. Loaded reception, LOCK, consequential TURN, acceptance and release held.
