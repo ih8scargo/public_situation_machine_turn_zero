@@ -1728,3 +1728,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-292 · Station 28 · Seat Contact and Fifth Point Worked Return](gobbs-groundward-standing/cr292-bindings/seat-contact-return.md) · Signed Seat contact, prepared U13 maximum, finite opposite Door trials, Withhold and exact ordinary Return.
 
 [Gobbs CR-292 · Station 28 · Closing Receiving](gobbs-groundward-standing/cr292-bindings/closing-receiving.md) · Exact Common Diorama Motor Cards focus route, signed Posts, proposed ceiling and /05 source boundary.
+
+[Gobbs CR-292 · Station 28 · Closing Worked Return](gobbs-groundward-standing/cr292-bindings/closing-return.md) · Exact Common Diorama focus repair and rollback, signed source-backed Posts, Glass misses and inverse orders. CR-292 closed by the Human.
