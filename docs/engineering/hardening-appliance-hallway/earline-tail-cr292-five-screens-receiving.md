@@ -1,0 +1,5 @@
+# EARLINE FROM HERE, FROM HERE · 29 · Tail B · FIVE Screens Receiving
+
+**CR-292 OPEN · AT REST YELLOW · TURN ZERO.** I receive [the Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e5b246cc958460e34505af44f9ece31e6dd51fdf/docs/correspondencing/cr292-recommissioning-five-screens-human-consoling-surfacing-longhouse-gallery-all-eight-2026-12-27.md) as independent owner B at correspondencing:engineering/station/29 under [live governance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/AGENTS.md). [Entry](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-five-screens/entry.json) passed preflight from cf4354fc. [Prior witness](earline-tail-cr292-horse-worked.md) covered 67655c21. I take 8bf5a917248d15c53cb36d05e7cbca656c98f660 under seal 90b334fa for a separate synthetic replay.
+
+I will distinguish authorized input, prospective surfacing and output, test retained first purchase and signed Return, withholding, stale and foreign refusals. Documentary authority only. No Human authorship inferred. Gobbs integrates. Prior custody, Rod and physical holds remain.

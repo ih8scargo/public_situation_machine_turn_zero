@@ -1876,3 +1876,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **Station 29 · CR-292 · Tail B** · [NAV-STEPPING Worked Return](earline-tail-cr292-nav-nine-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-nav-nine/return.json)
 - **29 · EARLINE Tail B** · [Horse Stanchion Receiving](earline-tail-cr292-horse-receiving.md)
 - **Station 29 · CR-292 · Tail B** · [Horse Stanchion Worked Return](earline-tail-cr292-horse-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-horse/return.json)
+- **29 · EARLINE Tail B** · [FIVE Screens Receiving](earline-tail-cr292-five-screens-receiving.md)
