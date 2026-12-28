@@ -1,0 +1,40 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>31 / ONE FROM THERE</title>
+<style>body{max-width:960px;margin:auto;padding:22px;background:#fbfaf6;color:#183248;font:17px/1.45 system-ui}small,b{color:#006754}h1{margin:6px 0;font-size:31px}button{font:inherit;padding:9px;margin:3px 1px;border:1px solid #70948c;border-radius:5px;color:inherit;background:white}button[aria-pressed=true]{background:#006754;color:white}svg{width:100%;background:white;font:15px system-ui;fill:#183248}input{width:100%;accent-color:#006754}output{font-variant-numeric:tabular-nums}section{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}@media(max-width:680px){section{grid-template-columns:1fr}}</style>
+<small>31 / PRETEND · PHONE B /05 · TURN ZERO</small><h1>ONE FROM THERE</h1>
+<p>Trace a candidate from its proposed origin. Green shows the finite Cloth, gray the parent and rust the test course. Neither view grants a Road receipt.</p>
+<nav><button>28 · inherited edge</button><button>Curved SEAM</button><button>Center aim</button></nav>
+<section><svg id="plan" viewBox="0 0 440 370"></svg><svg id="face" viewBox="0 0 440 370"></svg></section>
+<label>Developed travel <input id="step" type="range" min="0" max="1000" value="0"></label><output id="out"></output>
+<p id="detail"></p><button id="cut">Plane crossing</button> <button id="back">BACK to entry</button>
+<p><small>Detached comparisons • EX-TENT • The actual COB mark and succeeding Purchase remain NIL.</small></p>
+<script>
+const data={"cloth": [[2.1008373205171775, 1.275, -0.9268529383309536], [2.70874559916415, 1.275, -1.6698519455661418], [2.70874559916415, 1.4949999999999997, -1.6698519455661418], [2.1008373205171775, 1.4949999999999997, -0.9268529383309536]], "pipe": [[1.919089504006691, 3.6, -2.2777586970745176], [2.0807611844574883, 3.6, -2.0807611844574883]], "edge": [[2.0807611844574883, 3.6, -2.0807611844574883], [2.715154468621133, 3.6, -1.307750731094751]], "old": [[3.0, 2.4, -1.0], [3.0, 2.315271903766348, -1.0235600023617584], [3.0, 2.2318019007583025, -1.0512490363012406], [3.0, 2.1497910775242173, -1.0830003965104138], [3.0, 2.0694370053205637, -1.1187375911814432], [3.0, 1.990933264145466, -1.1583745262821576], [3.0, 1.9385156030822626, -1.1881542504703533], [3.0, 1.9144689763875302, -1.2018157129641143], [3.0, 1.840228351213446, -1.2489564976035976], [3.0, 1.7683902407919687, -1.299683313921366], [3.0, 1.6991277094233785, -1.3538739565737656], [3.0, 1.632607616612424, -1.4113978755561072], [3.0, 1.5689902150891584, -1.4721164907090616], [3.0, 1.5465197123293954, -1.4957763820213803]], "new": [[3.0, 1.5465197123293954, -1.4957763820213803], [3.0, 1.5084287647460777, -1.5358835255704035], [3.0, 1.4510691634216148, -1.602545359767819], [3.0, 1.3970495954194686, -1.6719413991038392], [3.0, 1.346500198610511, -1.743904462441329], [3.0, 1.2995427509192592, -1.818261184457488], [3.0, 1.2562903769501883, -1.8948324332960997], [3.0, 1.2540596878826673, -1.8992776993539597], [3.0, 1.2168472754606496, -1.973433742111863], [3.0, 1.1813084683369401, -2.053875753467179], [3.0, 1.1497595716782518, -2.135964675510804], [3.0, 1.122276589539993, -2.219502748839396], [3.0, 1.0989257308333593, -2.3042887229172337], [3.0, 1.0847057747390347, -2.36798054855777]], "center": [[3.0, 1.5465197123293954, -1.4957763820213803], [2.4047914598406637, 1.3849999999999998, -1.2983524419485477]], "hit": [[2.563587141782819, 3.6, -1.492436053211182], [3, 1.193699117452333, -2.0258295465877363], [2.4047914598406637, 1.3849999999999998, -1.2983524419485477]]}
+const el=id=>document.getElementById(id),buttons=[...document.querySelectorAll("nav button")],step=el('step')
+let i=0
+const diff=(a,b)=>a.map((x,j)=>x-b[j]),dot=(a,b)=>a.reduce((s,x,j)=>s+x*b[j],0),len=a=>Math.hypot(...a)
+const u=diff(data.cloth[1],data.cloth[0]).map(x=>x/.96)
+const distances=[.7610830211764716,.6402505540245252,len(diff(...data.center))]
+function draw(s){
+ buttons.forEach((b,k)=>b.setAttribute('aria-pressed',i===k))
+ const path=[data.edge,data.new,data.center][i],parent=i?data.old:data.pipe
+ let r=s,p=path[0]
+ for(let j=1;j<path.length;j++){const d=diff(path[j],p),l=len(d);if(r<=l){p=p.map((x,k)=>x+d[k]*r/l);break}r-=l;p=path[j]}
+ const project=q=>[96+140*dot(diff(q,data.cloth[0]),u),310-107*(q[1]-1.275)]
+ for(let [id,xy,title] of [['plan',q=>[32+235*(q[0]-1.7),48+168*(-q[2]-.8)],'A plan · +X right, −Z down'],['face',project,'Cloth projection · UP vertical']]){
+ let svg='<text x="18" y="25">'+title+'</text>'
+ function line(points,color,w){svg+='<polyline fill="none" stroke="'+color+'" stroke-width="'+w+'" points="'+points.map(q=>xy(q).join(',')).join(' ')+'"/>'}
+ function dotAt(q,c,r){let [x,y]=xy(q);svg+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>'}
+ line([...data.cloth,data.cloth[0]],'#006754',4);line(parent,'#8791a3',2);line(path,'#b43b18',2)
+ dotAt(path[0],'#183248',5);dotAt(data.hit[i],'#b43b18',5);dotAt(p,'#d78800',7)
+ svg+='<text x="17" y="358">Navy origin · rust plane cut · gold cursor</text>'
+ el(id).innerHTML=svg
+ }
+ el('out').textContent='Travel '+s.toFixed(6)+'  /  A ('+p.map(x=>x.toFixed(5)).join(', ')+')  /  B ('+[p[0]+3,p[2]+5.02,.4-p[1]].map(x=>x.toFixed(5)).join(', ')+')'
+ el('detail').textContent=['Pipe boundary at .178540. The plane crossing at .761083 is 2.105 above the Cloth.','Next two filed HALF sections. At .640251 the path misses laterally by .459945 with negative incidence.','Detached aim only. The center is .647563 away and needs a 92.826° departure from the inherited tangent.'][i]
+}
+function select(k){i=k;step.max=String(i===2?Math.floor(distances[i]*1000):1000);step.value=0;draw(0)}
+buttons.forEach((b,j)=>b.onclick=()=>select(j));step.oninput=()=>draw(step.value/1000)
+el('cut').onclick=()=>{step.value=Math.round(distances[i]*1000);draw(distances[i])}
+el('back').onclick=()=>{select(0);buttons[0].focus()};select(0)
+</script>
