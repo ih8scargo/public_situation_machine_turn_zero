@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 885" role="img" aria-labelledby="title desc">
+<title id="title">CR-294 Station 26 · U13 common address, plan and elevation</title><desc id="desc">Filed Valve, Collar and Eye in plan and elevation, detached Workshop U13 center and tines, the shared .010 interval and its .015 flanks, four .020 reference spans and four Bellows readings. Finite receiving cylinder and mounted Head and Tail bearings are unregistered.</desc>
+<style>text{font:15px system-ui,sans-serif;fill:#1b2e39} .title{font:bold 25px system-ui,sans-serif}.h{font:bold 18px system-ui,sans-serif}.s{font:13px system-ui,sans-serif}.axis{fill:none;stroke:#95a6ac;stroke-width:1}.trace{fill:none;stroke:#126d68;stroke-width:2}.cmp{fill:none;stroke:#754f83;stroke-width:2;stroke-dasharray:5 4}.mark{fill:none;stroke:#a46b00;stroke-width:2}.rule{stroke:#daE2e5;stroke-width:1}.n{font-variant-numeric:tabular-nums}.panel{fill:#f7fafb;stroke:#dde6e8}</style>
+<rect width="1200" height="885" rx="10" fill="white"/>
+<text x="36" y="36" class="title">U13 THROUGH 1.260 · common .010 · TWO .015s</text>
+<text x="36" y="62">Station 26 · YT TOWARD YT PINNING · AT REST YELLOW · TURN ZERO</text>
+<rect class="panel" x="32" y="84" width="434" height="195" rx="8"/><rect class="panel" x="490" y="84" width="434" height="195" rx="8"/><rect class="panel" x="949" y="84" width="218" height="195" rx="8"/>
+<text x="48" y="110" class="h">Filed A plan · Z / X</text><text x="506" y="110" class="h">Filed A elevation · Z / Y</text>
+<path d="M57 245 H439 M515 245 H899" class="axis"/>
+<path d="M116.03999999999999 109.19999999999999 L312.225 211.5" class="cmp"/><path d="M574.04 219.43 L770.225 210.675" class="cmp"/><path d="M118.5 129 L278.4 129" class="trace"/><path d="M576.5 174.11 L736.4 174.11" class="trace"/>
+<circle cx="116.03999999999999" cy="109.19999999999999" r="4" fill="#8b382f"/><text x="123.03999999999999" y="102.19999999999999">Valve exit</text><circle cx="312.225" cy="211.5" r="4" fill="#674690"/><text x="303.225" y="230.5">Collar center</text><circle cx="118.5" cy="129" r="4" fill="#126d68"/><text x="69.5" y="119">Seated EYE</text><circle cx="278.4" cy="129" r="4" fill="#126d68"/><text x="252.39999999999998" y="117">Eye Bar tip</text><circle cx="364.5" cy="129" r="4" fill="#126d68"/><text x="366.5" y="147">WEDGING</text><circle cx="574.04" cy="219.43" r="4" fill="#8b382f"/><text x="532.04" y="239.43">Valve exit</text><circle cx="770.225" cy="210.675" r="4" fill="#674690"/><text x="760.225" y="231.675">Collar center</text><circle cx="576.5" cy="174.11" r="4" fill="#126d68"/><text x="540.5" y="162.11">Seated EYE</text><circle cx="736.4" cy="174.11" r="4" fill="#126d68"/><text x="714.4" y="162.11">Eye Bar tip</text><circle cx="822.5" cy="94.80000000000001" r="4" fill="#126d68"/><text x="830.5" y="89.80000000000001">WEDGING</text>
+<text x="48" y="265" class="s">Z increases right · X increases up · dashed Valve→Collar comparison</text>
+<text x="506" y="265" class="s">Near and rear Glass depths have their own planes · see ledger</text>
+<text x="965" y="110" class="h">Prepared U13</text>
+<path d="M999 135 V217 Q999 239 1057 239 Q1115 239 1115 217 V135" class="cmp"/>
+<circle cx="1057" cy="184" r="4" fill="#674690"/><text x="1024" y="174" class="s">CENTER</text><text x="965" y="265" class="s">Comparison · own scale and depth</text>
+<text x="36" y="314" class="h">The address register · integer thousandths · centered and successive courses</text>
+<text x="42" y="363">1.245 centered</text><rect x="288" y="345" width="480" height="25" fill="#cce5e2" stroke="#8799a1"/><line x1="528" y1="345" x2="528" y2="370" class="axis"/>
+<text x="42" y="395">1.260 centered</text><rect x="468" y="377" width="480" height="25" fill="#eeeadb" stroke="#8799a1"/><line x1="708" y1="377" x2="708" y2="402" class="axis"/>
+<text x="42" y="427">1.275 centered</text><rect x="648" y="409" width="480" height="25" fill="#e4deed" stroke="#8799a1"/><line x1="888" y1="409" x2="888" y2="434" class="axis"/>
+<path d="M648 341 V485" class="cmp"/><path d="M768 341 V485" class="cmp"/>
+<text x="42" y="475">Centered .040</text>
+<rect x="468" y="455" width="180" height="29" fill="#f3deb3" stroke="#7a898b"/><text x="558" y="475" text-anchor="middle">.015</text><rect x="648" y="455" width="60" height="29" fill="#a9dbcb" stroke="#7a898b"/><text x="678" y="475" text-anchor="middle">.005</text><rect x="708" y="455" width="60" height="29" fill="#a9dbcb" stroke="#7a898b"/><text x="738" y="475" text-anchor="middle">.005</text><rect x="768" y="455" width="180" height="29" fill="#f3deb3" stroke="#7a898b"/><text x="858" y="475" text-anchor="middle">.015</text>
+<text x="42" y="534">Successive references</text><path d="M348 521 H888" class="axis"/>
+<circle cx="348" cy="521" r="4" fill="#1b2e39"/><text x="348" y="543" text-anchor="middle">1.230</text><circle cx="528" cy="521" r="4" fill="#1b2e39"/><text x="528" y="543" text-anchor="middle">1.245</text><circle cx="708" cy="521" r="4" fill="#1b2e39"/><text x="708" y="543" text-anchor="middle">1.260</text><circle cx="888" cy="521" r="4" fill="#1b2e39"/><text x="888" y="543" text-anchor="middle">1.275</text>
+<text x="42" y="572" class="s">Groundward preview 1.320 → 1.170 → HERE · at 1.260 the two distances are .090 and .060 · address-to-world transform open</text>
+<line class="rule" x1="36" x2="1165" y1="590" y2="590"/>
+<text x="36" y="619" class="h">FOUR .020s · source-depth comparisons</text><text x="36" y="645">Appointed order · NEAR → REAR → REAR → NEAR</text>
+<text x="36" y="673">Face origin A Z</text><text x="220" y="673">−1.010 → −.990 → −.970</text>
+<text x="36" y="700">Centered A Z</text><text x="220" y="700">−1.020 → −1.000 → −.980</text>
+<text x="36" y="729" class="s">Finite Glass NEAR −1.034 · REAR −1.025 · signed plate back by reversing order</text>
+<text x="648" y="619" class="h">I / EYE · held gold-ring reference</text>
+<circle cx="660" cy="646" r="9" class="mark"/><text x="680" y="651">Held point symbol · actual ring contour open</text>
+<text x="648" y="682">0° · baseline</text><text x="648" y="706" class="s">+0.05635</text><text x="772" y="682">12° · edge</text><text x="772" y="706" class="s">+0.01585</text><text x="896" y="682">24° · above</text><text x="896" y="706" class="s">−0.03881</text><text x="1020" y="682">36° · high / left</text><text x="1020" y="706" class="s">−0.08176</text>
+<text x="648" y="729" class="s">Monitor front Z −1.010 · four finite-window margins</text>
+<line class="rule" x1="36" x2="1165" y1="750" y2="750"/>
+<text x="36" y="782" class="h">First missing joint · same-occurrence finite YT receiving cylinder</text>
+<text x="36" y="809">Fitted pinning NIL · YT cylinder ID, axis, radius and ends open · HEAD and TAIL mounting and reciprocal incidence open</text>
+<text x="36" y="836" class="s">Prepared coordinates and signed comparisons retain independent planes. The plate uses no invented cylinder or material through-path.</text>
+</svg>
