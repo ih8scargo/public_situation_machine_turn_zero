@@ -1,0 +1,1028 @@
+{
+  "compare": [
+    {
+      "route": "Gallery",
+      "input": "pointer",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 1"
+      ]
+    },
+    {
+      "build": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "input": "pointer",
+      "starting": "ROOMING/01",
+      "exactBack": true,
+      "routeControl": false
+    },
+    {
+      "route": "Gallery",
+      "input": "touch",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 5"
+      ]
+    },
+    {
+      "build": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "input": "touch",
+      "starting": "ROOMING/05",
+      "exactBack": true,
+      "routeControl": false
+    },
+    {
+      "route": "Gallery",
+      "input": "keyboard",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 3"
+      ]
+    },
+    {
+      "build": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "input": "keyboard",
+      "starting": "ROOMING/03",
+      "exactBack": true,
+      "routeControl": false
+    }
+  ],
+  "bwide": [
+    {
+      "route": "Measuring",
+      "input": "wide",
+      "invoker": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null,
+        null,
+        "Measuring Diorama \u00b7 TEN Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null,
+        null,
+        "Regard one station left"
+      ]
+    },
+    {
+      "route": "Motor Cards",
+      "input": "wide",
+      "invoker": "atlas-focus/cards",
+      "returned": [
+        "BUTTON",
+        "",
+        "atlas-focus",
+        "cards",
+        null,
+        "Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "framing-corner",
+        "3",
+        null,
+        "Upper-left WEDGING"
+      ]
+    }
+  ],
+  "bphone": [
+    {
+      "route": "Measuring",
+      "input": "phone",
+      "invoker": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null,
+        null,
+        "Measuring Diorama \u00b7 TEN Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null,
+        null,
+        "Regard one station left"
+      ]
+    },
+    {
+      "route": "Motor Cards",
+      "input": "phone",
+      "invoker": "atlas-focus/cards",
+      "returned": [
+        "BUTTON",
+        "",
+        "atlas-focus",
+        "cards",
+        null,
+        "Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "framing-corner",
+        "3",
+        null,
+        "Upper-left WEDGING"
+      ]
+    }
+  ],
+  "bsquare": [
+    {
+      "route": "Measuring",
+      "input": "square",
+      "invoker": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null,
+        null,
+        "Measuring Diorama \u00b7 TEN Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null,
+        null,
+        "Regard one station left"
+      ]
+    },
+    {
+      "route": "Motor Cards",
+      "input": "square",
+      "invoker": "atlas-focus/cards",
+      "returned": [
+        "BUTTON",
+        "",
+        "atlas-focus",
+        "cards",
+        null,
+        "Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "framing-corner",
+        "3",
+        null,
+        "Upper-left WEDGING"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "route": "Gallery",
+      "input": "pointer",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 1"
+      ]
+    },
+    {
+      "route": "Measuring",
+      "input": "pointer",
+      "invoker": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null,
+        null,
+        "Measuring Diorama \u00b7 TEN Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null,
+        null,
+        "Regard one station left"
+      ]
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "pointer",
+      "chart": "A",
+      "start": "ROOMING/01",
+      "routes": [
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04",
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08"
+      ],
+      "reciprocalJumps": 4,
+      "exactReturn": true,
+      "withheldFive": true,
+      "staleAndForeignRefused": true,
+      "glyphAndHipWitnesses": true,
+      "depthSequenceAllEight": true,
+      "greenSourceJoins": 0
+    },
+    {
+      "route": "Gallery",
+      "input": "touch",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 5"
+      ]
+    },
+    {
+      "route": "Measuring",
+      "input": "touch",
+      "invoker": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null,
+        null,
+        "Measuring Diorama \u00b7 TEN Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null,
+        null,
+        "Regard one station left"
+      ]
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "touch",
+      "chart": "B",
+      "start": "ROOMING/05",
+      "routes": [
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08",
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04"
+      ],
+      "reciprocalJumps": 4,
+      "exactReturn": true,
+      "withheldFive": true,
+      "staleAndForeignRefused": true,
+      "glyphAndHipWitnesses": true,
+      "depthSequenceAllEight": true,
+      "greenSourceJoins": 0
+    },
+    {
+      "route": "Gallery",
+      "input": "keyboard",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 3"
+      ]
+    },
+    {
+      "route": "Measuring",
+      "input": "keyboard",
+      "invoker": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null,
+        null,
+        "Measuring Diorama \u00b7 TEN Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null,
+        null,
+        "Regard one station left"
+      ]
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "keyboard",
+      "chart": "B",
+      "start": "ROOMING/03",
+      "routes": [
+        "ROOMING/03",
+        "ROOMING/04",
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08",
+        "ROOMING/01",
+        "ROOMING/02"
+      ],
+      "reciprocalJumps": 4,
+      "exactReturn": true,
+      "withheldFive": true,
+      "staleAndForeignRefused": true,
+      "glyphAndHipWitnesses": true,
+      "depthSequenceAllEight": true,
+      "greenSourceJoins": 0
+    }
+  ],
+  "label": [
+    {
+      "input": "pointer",
+      "label": "TOWARD ROOMING/05 \u00b7 entering selected Thing ROOMING/01"
+    },
+    {
+      "route": "Gallery",
+      "input": "pointer",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 1"
+      ]
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "pointer",
+      "starting": "ROOMING/01",
+      "exactBack": true,
+      "routeControl": true
+    },
+    {
+      "input": "touch",
+      "label": "TOWARD ROOMING/01 \u00b7 entering selected Thing ROOMING/05"
+    },
+    {
+      "route": "Gallery",
+      "input": "touch",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 5"
+      ]
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "touch",
+      "starting": "ROOMING/05",
+      "exactBack": true,
+      "routeControl": true
+    },
+    {
+      "input": "keyboard",
+      "label": "TOWARD ROOMING/07 \u00b7 entering selected Thing ROOMING/03"
+    },
+    {
+      "route": "Gallery",
+      "input": "keyboard",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 3"
+      ]
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "keyboard",
+      "starting": "ROOMING/03",
+      "exactBack": true,
+      "routeControl": true
+    }
+  ],
+  "race": [
+    {
+      "route": "Gallery",
+      "input": "touch",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 5"
+      ]
+    },
+    {
+      "pending": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "route": "Measuring",
+      "input": "touch",
+      "invoker": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null,
+        null,
+        "Measuring Diorama \u00b7 TEN Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null,
+        null,
+        "Regard one station left"
+      ]
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "touch",
+      "chart": "B",
+      "start": "ROOMING/05",
+      "routes": [
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08",
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04"
+      ],
+      "reciprocalJumps": 4,
+      "exactReturn": true,
+      "withheldFive": true,
+      "staleAndForeignRefused": true,
+      "glyphAndHipWitnesses": true,
+      "depthSequenceAllEight": true,
+      "greenSourceJoins": 0
+    }
+  ],
+  "wide": [
+    {
+      "route": "Motor Cards",
+      "input": "wide",
+      "invoker": "atlas-focus/cards",
+      "returned": [
+        "BUTTON",
+        "",
+        "atlas-focus",
+        "cards",
+        null,
+        "Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "framing-corner",
+        "3",
+        null,
+        "Upper-left WEDGING"
+      ]
+    }
+  ],
+  "phone": [
+    {
+      "route": "Motor Cards",
+      "input": "phone",
+      "invoker": "atlas-focus/cards",
+      "returned": [
+        "BUTTON",
+        "",
+        "atlas-focus",
+        "cards",
+        null,
+        "Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "framing-corner",
+        "3",
+        null,
+        "Upper-left WEDGING"
+      ]
+    }
+  ],
+  "square": [
+    {
+      "route": "Motor Cards",
+      "input": "square",
+      "invoker": "atlas-focus/cards",
+      "returned": [
+        "BUTTON",
+        "",
+        "atlas-focus",
+        "cards",
+        null,
+        "Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "framing-corner",
+        "3",
+        null,
+        "Upper-left WEDGING"
+      ]
+    }
+  ],
+  "second": [
+    {
+      "cancel": true,
+      "firstRetained": true
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "ordinaryOwnSuccessor": true,
+      "firstReceiptRetained": true,
+      "turn": 0
+    }
+  ],
+  "chartA": [
+    {
+      "id": "ROOMING/01",
+      "regard_origin": [
+        3,
+        1.63,
+        -3
+      ],
+      "regard_toward": [
+        5.321871897609963,
+        1.63,
+        -1.1002866292282119
+      ],
+      "finite_door": [
+        [
+          6.294243704427226,
+          0,
+          0.23795590084880286
+        ],
+        [
+          6.826163448243326,
+          0,
+          -0.41216823048198653
+        ],
+        [
+          6.826163448243326,
+          2.05,
+          -0.41216823048198653
+        ],
+        [
+          6.294243704427226,
+          2.05,
+          0.23795590084880286
+        ]
+      ],
+      "proposed_mark": [
+        6.560203576335276,
+        1.025,
+        -0.08710616481659184
+      ],
+      "physical_yt_offset": null
+    },
+    {
+      "id": "ROOMING/02",
+      "regard_origin": [
+        3,
+        1.63,
+        -3
+      ],
+      "regard_toward": [
+        3.948683298050514,
+        1.63,
+        -0.15395010584845892
+      ],
+      "finite_door": [
+        [
+          4.056200738496239,
+          0,
+          1.4967588327594352
+        ],
+        [
+          4.85309470885867,
+          0,
+          1.2311275093052914
+        ],
+        [
+          4.85309470885867,
+          2.05,
+          1.2311275093052914
+        ],
+        [
+          4.056200738496239,
+          2.05,
+          1.4967588327594352
+        ]
+      ],
+      "proposed_mark": [
+        4.454647723677454,
+        1.025,
+        1.3639431710323633
+      ],
+      "physical_yt_offset": null
+    },
+    {
+      "id": "ROOMING/03",
+      "regard_origin": [
+        3,
+        1.63,
+        -3
+      ],
+      "regard_toward": [
+        1.543071206464104,
+        1.63,
+        -0.37752817163538666
+      ],
+      "finite_door": [
+        [
+          0.39889646060724687,
+          0,
+          0.8171534390640474
+        ],
+        [
+          1.1331885725493385,
+          0,
+          1.2250935012540982
+        ],
+        [
+          1.1331885725493385,
+          2.05,
+          1.2250935012540982
+        ],
+        [
+          0.39889646060724687,
+          2.05,
+          0.8171534390640474
+        ]
+      ],
+      "proposed_mark": [
+        0.7660425165782927,
+        1.025,
+        1.0211234701590728
+      ],
+      "physical_yt_offset": null
+    },
+    {
+      "id": "ROOMING/04",
+      "regard_origin": [
+        3,
+        1.63,
+        -3
+      ],
+      "regard_toward": [
+        0.05825797292723944,
+        1.63,
+        -2.411651594585448
+      ],
+      "finite_door": [
+        [
+          -1.5930398849362701,
+          0,
+          -2.50970966215454
+        ],
+        [
+          -1.4283023314201957,
+          0,
+          -1.6860218945741672
+        ],
+        [
+          -1.4283023314201957,
+          2.05,
+          -1.6860218945741672
+        ],
+        [
+          -1.5930398849362701,
+          2.05,
+          -2.50970966215454
+        ]
+      ],
+      "proposed_mark": [
+        -1.510671108178233,
+        1.025,
+        -2.0978657783643535
+      ],
+      "physical_yt_offset": null
+    },
+    {
+      "id": "ROOMING/05",
+      "regard_origin": [
+        3,
+        1.63,
+        -3
+      ],
+      "regard_toward": [
+        1.2562854188427106,
+        1.63,
+        -5.441200413620205
+      ],
+      "finite_door": [
+        [
+          0.6680723667989854,
+          0,
+          -6.9872940089130005
+        ],
+        [
+          -0.015463749014672012,
+          0,
+          -6.49905392618896
+        ],
+        [
+          -0.015463749014672012,
+          2.05,
+          -6.49905392618896
+        ],
+        [
+          0.6680723667989854,
+          2.05,
+          -6.9872940089130005
+        ]
+      ],
+      "proposed_mark": [
+        0.32630430889215667,
+        1.025,
+        -6.74317396755098
+      ],
+      "physical_yt_offset": null
+    },
+    {
+      "id": "ROOMING/06",
+      "regard_origin": [
+        3,
+        1.63,
+        -3
+      ],
+      "regard_toward": [
+        4.181757895737503,
+        1.63,
+        -5.757435090054173
+      ],
+      "finite_door": [
+        [
+          5.198069686071755,
+          0,
+          -7.0626210326798144
+        ],
+        [
+          4.425987860856586,
+          0,
+          -7.393513243486316
+        ],
+        [
+          4.425987860856586,
+          2.05,
+          -7.393513243486316
+        ],
+        [
+          5.198069686071755,
+          2.05,
+          -7.0626210326798144
+        ]
+      ],
+      "proposed_mark": [
+        4.812028773464171,
+        1.025,
+        -7.228067138083065
+      ],
+      "physical_yt_offset": null
+    },
+    {
+      "id": "ROOMING/07",
+      "regard_origin": [
+        3,
+        1.63,
+        -3
+      ],
+      "regard_toward": [
+        5.530984463196322,
+        1.63,
+        -4.610626476579478
+      ],
+      "finite_door": [
+        [
+          7.1063305502888205,
+          0,
+          -5.115289439241047
+        ],
+        [
+          6.655355136846566,
+          0,
+          -5.823965088936018
+        ],
+        [
+          6.655355136846566,
+          2.05,
+          -5.823965088936018
+        ],
+        [
+          7.1063305502888205,
+          2.05,
+          -5.115289439241047
+        ]
+      ],
+      "proposed_mark": [
+        6.880842843567693,
+        1.025,
+        -5.469627264088532
+      ],
+      "physical_yt_offset": null
+    },
+    {
+      "id": "ROOMING/08",
+      "regard_origin": [
+        3,
+        1.63,
+        -3
+      ],
+      "regard_toward": [
+        5.987679619403112,
+        1.63,
+        -2.7283927618724446
+      ],
+      "finite_door": [
+        [
+          7.543083736413579,
+          0,
+          -2.1652604214879787
+        ],
+        [
+          7.6191337630892955,
+          0,
+          -3.0018107149208504
+        ],
+        [
+          7.6191337630892955,
+          2.05,
+          -3.0018107149208504
+        ],
+        [
+          7.543083736413579,
+          2.05,
+          -2.1652604214879787
+        ]
+      ],
+      "proposed_mark": [
+        7.581108749751437,
+        1.025,
+        -2.5835355682044145
+      ],
+      "physical_yt_offset": null
+    }
+  ]
+}
