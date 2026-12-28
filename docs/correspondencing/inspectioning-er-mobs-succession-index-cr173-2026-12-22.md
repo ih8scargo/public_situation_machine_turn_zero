@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+- [Station 30 · TWO Seat contact Squares Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d4897df20a73c0ec5cbf1333eb86f01a433c8bcc/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-seat-contact-station-30.md) · c68ef19f, 15 segment and eight Door challenges.
+
 - [Station 30 Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/582366454fcb822d9687243b0e3bfb1a02560b3d/docs/correspondencing/inspectioning-er-mobs-cr292-groundward-1750-worked-return.md) · [signed plate](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/582366454fcb822d9687243b0e3bfb1a02560b3d/docs/correspondencing/inspectioning-er-mobs-cr292-groundward-1750/plan.svg) · [Invariants](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/582366454fcb822d9687243b0e3bfb1a02560b3d/docs/architecture/constitutional-invariants/rounds/independent-cr292-groundward-1750/return.json) · CR-292 Groundward · 3d464d8e refuses 02 as first, successor retained, Motor focus recovered. Eight CAP readings and finite /05 misses. AT REST YELLOW · TURN ZERO.
 
 - [Station 30 · Groundward SIX + SIX Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/436c5c54667f43a915f2a4969fd6f4e3f738bb4b/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-groundward-1750-station-30.md) · 3d464d8e standing, focus and first-key replay.
