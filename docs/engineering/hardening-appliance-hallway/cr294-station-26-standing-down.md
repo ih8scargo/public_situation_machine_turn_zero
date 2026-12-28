@@ -1,0 +1,3 @@
+# Station 26 · Standing-Down
+
+[Station 26 · Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a308db4486202c0f6d9fe9dd9a72774909d6343e/docs/correspondencing/projectioning-mobs/standing-down-cr294-lanterning-station-26-2026-12-28.md) · [Live Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md#one-live-correspondencing-s-e-a-m) · Outgoing writing custody ends upon verified indexing. Successor by Human appointment. CR-294 OPEN · all holds preserved · AT REST YELLOW · TURN ZERO.
