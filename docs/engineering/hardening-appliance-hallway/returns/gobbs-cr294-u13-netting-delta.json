@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "7bdecce5d2322620856e936b10716e0edd350b4c",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr294-u13-netting-delta.json"
+  },
+  "candidate": "bd5bcb04e6b587708966f2a3acb87a7b02d0ddb2",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Read the same authorized File from the ordinary Gallery with exact Back."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Original FIRST TOUCH survives ordinary HALF and detached ONE, finite signed control and exact return."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "B-first /05 remains a defined refusal and owned /01 retains its lawful successor."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Current HALF passage, new STEP receiver, mounted support, authored Detent, fitted I and material TURN remain unqualified."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "10 focused native and 338 JavaScript tests, assets build and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "b72ae42577c77674bc688ebe1c95ec27e811af0d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr294-u13-netting-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Pointer A, phone B and keyboard passed U13 addressing and both approaches, Ingram’s four windows and no drift, both Camera paths, retained measure and BACK. 32 pointer and phone rows plus four keyboard rows retain the original File, FIRST and both arrangements.",
+      "evidence": {
+        "commit": "b72ae42577c77674bc688ebe1c95ec27e811af0d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr294-u13-netting-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr294-u13-netting-delta",
+      "served": "bd5bcb04e6b587708966f2a3acb87a7b02d0ddb2",
+      "check": "test/browser/cr293_eight_doors.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
