@@ -1900,3 +1900,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **Station 29 · CR-292 · Tail B** · [Held Square Worked Return](earline-tail-cr292-held-square-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-held-square/return.json)
 - **29 · EARLINE Tail B** · [Atlas Letter I Receiving](earline-tail-cr292-atlas-i-receiving.md)
 - **Station 29 · CR-292 · Tail B** · [Atlas Letter I Worked Return](earline-tail-cr292-atlas-i-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-atlas-i/return.json)
+- **29 · EARLINE Tail B** · [U13 Receiving](earline-tail-cr292-u13-receiving.md)
