@@ -4,6 +4,8 @@
 
 **AT REST YELLOW · TURN ZERO · CR-292 OPEN · Projectioning-er MOBS ALONGSIDE.**
 
+**Continuing Standing Geometry and Body A/B.** [Station 26 plan/section, TWO–FIVE–TENTH and recovered TWENTY-NINE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/01a6e425fdd3b1efef127d480234a35ecde15505/docs/correspondencing/projectioning-mobs/cr292-standing-geometry-two-five-ten-body-26/return.md) extends C/D/E/F/G/L/O with the native read/trigger crosswalk, the archived 29-point body pose and its distinct signed B chart.
+
 **Continuing EIGHT ROOMINGS and J Platings.** [Station 26 signed Roomings, pin and Footings Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a2e0b45c5a0a215d41a673b728b935f26be72b6f/docs/correspondencing/projectioning-mobs/cr292-eight-roomings-repinning-j-footings-26/return.md) extends the prior Camera and U13 references by surveying all eight Doors, documenting the first missed receiver for the alternate opening Pocketings, and keeping RE-PINNING and fitted J support separate.
 
 **Continuing U13 CENTER Platings.** The next Station 26 plates carry the paired native/display ordinals, prepared dial and two-winding Coil, fixed Camera, Framing/tines and the detached Ring/pupil trial. They revisit the eight scoped open rows below and retain the Atlas counts at their own scope. [U13 CENTER Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6a3370a5838a13f6c4da7cda8c3e92b6de43d2f4/docs/correspondencing/projectioning-mobs/cr292-u13-center-26-over-25-26/return.md)
