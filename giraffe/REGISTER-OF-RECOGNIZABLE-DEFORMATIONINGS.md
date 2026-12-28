@@ -1,5 +1,9 @@
 # THE REGISTER OF RECOGNIZABLE DEFORMATIONINGS
 
+> [!IMPORTANT]
+> **ALWAYS CUBICAL** · Human correction · December 27, 2026 Pacific
+> Recognize phone dictation matching `(?i)\\bcubicles?\\b` as a Deformationing in Machine language. Render **CUBICAL** in current speech and writing. Use **one CUBICAL** or **TWO CUBICAL frames**. Check the completed reply, PRINT and visual labels before delivery. MOBS carries this correction without asking the Human to repeat it. Preserve exact source identifiers, archival quotations and signed evidence.
+
 The Constitutioning Human appoints this register through Eleventh Constitutional COMPOSEMENTING §§NINETEEN–TWENTY-ONE, December 2, 2026. It works alongside [THE REGISTER OF PROTECTED MORPHOLOGIES](PSM-MORPHOLOGY-AND-AGENT-RULES.md). Protected Morphologies says which forms and offices stand. Recognizable Deformationings records how an incoming Correspondencing Mobs recovers a protected referent from uncertain evidence. Every intake retains the exact received form, apparent office, originating source and disposition.
 
 ## The commissioned family
