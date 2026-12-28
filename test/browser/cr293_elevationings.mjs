@@ -163,7 +163,7 @@ try {
     const before = await read()
     await press(section.getByRole("button", {name:"BACK from 1.750 Elevationings"}))
     assert.equal(await section.getAttribute("open"), null)
-    assert.ok(await section.locator("summary").evaluate(node => node === document.activeElement))
+    assert.ok(await section.locator(":scope > summary").evaluate(node => node === document.activeElement))
     assert.deepEqual(await read(), before)
     assert.equal(before.standing.turn, 0)
     console.log(JSON.stringify({build,input,chart,from:chosen,bearings:8,hinges:2,returned:true,focus:true,turn:before.standing.turn}))
