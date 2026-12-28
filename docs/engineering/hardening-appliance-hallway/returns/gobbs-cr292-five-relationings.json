@@ -1,0 +1,78 @@
+{
+  "entry": {
+    "commit": "e72fa47599f074db638223a1cf0ef1e79670cc1d",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-five-relationings.json"
+  },
+  "candidate": "6f27bdfbb02d93178d0ab2d90db2cc5bfb389b37",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Hip, seated Eye and separate posed Eye are signed in both charts."
+    },
+    {
+      "id": "AC-28",
+      "disposition": "unresolved",
+      "account": "The two .02 courses and inverse are visible. Their four elected finite face bindings remain held."
+    },
+    {
+      "id": "AC-30",
+      "disposition": "unresolved",
+      "account": "The three sections, Station 24 refusal and Cup inverse are visible. Mounted supported attachment remains held."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Signed scalar Framing is read alongside the native region, preserving the separate Bump and held receiver."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "failed",
+      "account": "The full candidate native run returned 951 tests, 1 failure and 1 skipped at four cases and a 180-second per-case limit. The failed signed SOUNDING Return again listed `assets/js/app.js` as unavailable. The inherited skip is `places little naming stitches on their originating shelves and the FOR across the seam`. The focused signed comparison test, warnings-as-errors compilation, built assets and all 355 JavaScript tests passed. The exact-entry preflight closed 137 dependencies and local Invariants verification passed.",
+      "evidence": {
+        "commit": "1bf2b62610881bf887d508f5c1fff4662a17200b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/five-relationings-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Targeted probe used the existing seated-yaw entrance and Return controls for both authorized synthetic profiles. The exact rendered readout included all five signed comparisons and held dispositions.",
+      "evidence": {
+        "commit": "1bf2b62610881bf887d508f5c1fff4662a17200b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/five-relationings-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr292-five-relationings",
+      "served": "6f27bdfbb02d93178d0ab2d90db2cc5bfb389b37",
+      "check": "test/browser/gobbs_seated_yaw.mjs",
+      "covers": [
+        "AC-23",
+        "AC-28",
+        "AC-30",
+        "AC-31"
+      ],
+      "encompassing": false
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "The targeted Hailing course cleared the open Card TWO derivative in both supplier orders and refused fresh FIVE while retaining the local view.",
+      "evidence": {
+        "commit": "1bf2b62610881bf887d508f5c1fff4662a17200b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/five-relationings-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr292-five-relationings",
+      "served": "6f27bdfbb02d93178d0ab2d90db2cc5bfb389b37",
+      "check": "test/browser/cr288_cob_recognition.mjs",
+      "covers": [
+        "AC-23"
+      ],
+      "encompassing": false
+    }
+  ]
+}

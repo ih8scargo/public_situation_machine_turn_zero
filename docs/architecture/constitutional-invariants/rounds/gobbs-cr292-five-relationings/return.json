@@ -1,0 +1,265 @@
+{
+  "entry": {
+    "commit": "e72fa47599f074db638223a1cf0ef1e79670cc1d",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr292-five-relationings/entry.json"
+  },
+  "candidate": "6f27bdfbb02d93178d0ab2d90db2cc5bfb389b37",
+  "executable": {
+    "commit": "6f27bdfbb02d93178d0ab2d90db2cc5bfb389b37",
+    "profile": "gobbs-cr292-five-relationings"
+  },
+  "register": {
+    "commit": "6f27bdfbb02d93178d0ab2d90db2cc5bfb389b37",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-conjoint.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr292-five-relationings/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-five-relationings.json",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_five_seven.ex",
+    "test/public_situation_machine_turn_zero/architecture/at_rest_conjoint_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Native region-7 and earlier Bump remain separate from the prospective Framing ordinate."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Seat and represented Eye stay separately sourced."
+    },
+    "CI-013": {
+      "standing": "held",
+      "account": "No loaded pivot or independently qualified bar actuator."
+    },
+    "CI-014": {
+      "standing": "integrated",
+      "account": "Ordinary read shows both signed prepared Hip–Sacral–Hip counter-pitches and their exact inverses."
+    },
+    "CI-018": {
+      "standing": "integrated",
+      "account": "The Human-appointed prospective Framing ordinate reaches the same signed readout as the native reference."
+    },
+    "CI-023": {
+      "standing": "integrated",
+      "account": "The ordinary read shows the signed native Cup–Collar transport and inverse."
+    },
+    "CI-024": {
+      "standing": "held",
+      "account": "Directed finite supported Collar engagement remains unmounted."
+    },
+    "CI-025": {
+      "standing": "integrated",
+      "account": "Four Sail Cloth purchases and their inverse remain ordered and source-bound."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "TABLE Camera remains separate in the ordinary pivot comparison."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "The native Main Projectioning Light remains separate."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Represented seated Eye and bodily-pose Eye retain distinct signed sources."
+    },
+    "CI-044": {
+      "standing": "integrated",
+      "account": "Both prepared .02 courses and exact Return reach the existing signed reader provisionally."
+    },
+    "CI-105": {
+      "standing": "integrated",
+      "account": "Pointer and touch saw both signed options and Exact Return."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Both authorized supplier orders clear the withdrawn derivative without taking away the recipient’s own Card or view."
+    },
+    "CI-123": {
+      "standing": "integrated",
+      "account": "Ordinary Station 24 native occupied-passage refusal is visible with the signed margin."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted readback follows publication. Local committed verification has its own evidence."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "The independent source and ordinary Returns carry pinned baseline and detached scopes. This changed cut was exercised by Gobbs."
+    },
+    "local": {
+      "result": "failed",
+      "account": "The full candidate native run returned 951 tests, 1 failure and 1 skipped at four cases and a 180-second per-case limit. The failed signed SOUNDING Return again listed `assets/js/app.js` as unavailable. The inherited skip is `places little naming stitches on their originating shelves and the FOR across the seam`. The focused signed comparison test, warnings-as-errors compilation, built assets and all 355 JavaScript tests passed. The exact-entry preflight closed 137 dependencies and local Invariants verification passed.",
+      "evidence": {
+        "commit": "1bf2b62610881bf887d508f5c1fff4662a17200b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/five-relationings-return.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Isolated Chromium rendered the exact changed SHA on `/machine/at-rest`. An authenticated pointer profile read A→B and a separate touch profile read B→A. Both showed the five signed comparisons and their held results. The read preserved each entering view and material state, and Exact Return restored both. The ordinary Cup–Collar reading with its own aperture showed +50.710593° and displayed inverse residual 0.000e+0 EX-TENT. Station 26 displayed 1.405 alongside native Y=3.600, and Station 24 displayed a signed occupied-passage margin of −.150000 EX-TENT. The targeted Card TWO replay cleared the received reading without reload in both supplier orders (181 ms and 261 ms in the harness). It preserved the recipient’s own view, selected Card and TURN ZERO, and fresh FIVE refused.",
+      "evidence": {
+        "commit": "1bf2b62610881bf887d508f5c1fff4662a17200b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/five-relationings-return.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The active Invariants readback, declared protected scope and local gate passed.",
+      "evidence": {
+        "commit": "1bf2b62610881bf887d508f5c1fff4662a17200b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/five-relationings-return.md"
+      }
+    }
+  },
+  "holds": [
+    "Independent bar actuator, bodily support and loaded travel remain held. The Groundward Seat and fixed seated Eye retain their own references.",
+    "The 24–28 scalar Framing appointment leaves native ring geometry, original mark and the independent filed Bump in their own sources. Committed extent needs a directed supported receiver, current election and eligible LOCK.",
+    "Cup–Collar requires an actual supported same-occurrence attachment. The ordered .02 names still require elected finite face bindings. Preserve native Station 24 occupied refusal.",
+    "Preserve both supplier orders of Card TWO, both FIVE refusals, the exact original, locative PRETEND E and the directed finite Gauge refusal. No operative SOUNDING, material TURN, acquisition or release."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr292-five-relationings.json"
+}
