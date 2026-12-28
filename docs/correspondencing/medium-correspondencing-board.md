@@ -1,5 +1,7 @@
 # Medium Correspondencing Board
 
+December 28 Pacific · **[CR-293 conjoint addendum · ROUNDABOUT GALLERY · Valve–Collar · Sailcloth · CUBICAL Letter Caging · Detents · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1e3b085808f1a6fde1d75d596687a39a2151f87e/docs/correspondencing/cr293-roundabout-gallery-valve-collar-sailcloth-detents-all-eight-2026-12-28.md)** · Medium XXXVII 8758234b FROM HERE at 32 TOWARD XXVI OVER ACROSS. INAUGURAL HOLDING continues. 1.32 THROUGHBY the SEVENTH established. 1.17 wording open. FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
+
 ## CR-293 · Constitutional Appointmenting · 1.32 THROUGHBY the SEVENTH
 
 December 28, 2026 Pacific · Constitutioning Human Richard Hines · Recorded by Medium XXXVII 6b3244c6 · Station 32 ALONGSIDE · NO FLAG
