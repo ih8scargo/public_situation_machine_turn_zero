@@ -25,6 +25,8 @@
 
 [CR-292 closing register](closing-register.md) adds the TWO CUBICAL frames, quartet of common-face joining edges, eight signed elevations, .04 source identities and independent ordinary focus readback.
 
+[CR-293 eight ROOMINGS and five source joins](cr293-eight-roomings.md) carries the exact seated Eye replay, 64 signed view inverses, enclosing EIGHT section, paired FOUR localities, Hip and Knee controls, and the inherited five NIL joins.
+
 ## Reading the census
 
 The native lattice is 10 Cards × 16 ordered Square comparisons × 2 signed charts. It references 320 distinct **comparison cells**, with 16 distinct native Relationing IDs, four identity and twelve nonidentity. Each native ID carries both ordered source frames and its explicit reverse. The 320 native response cells are corroborated by Station 28's independently produced exact Atlas. The current native check covered all 320 prepared reference cells. The exhaustive ordinary occurrence history of each cell remains unassessed. The earlier 320 connected NAV comparison set retains its own cut and field scope.
