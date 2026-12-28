@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-293
 
+**30 · Seated Eye and eight ROOMINGS** · [Station 30 Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/efced4be86c9f705cb33444c08994859e40e715b/docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye-worked-return.md) · [Plating](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/efced4be86c9f705cb33444c08994859e40e715b/docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/plan.svg) · [Invariants](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/efced4be86c9f705cb33444c08994859e40e715b/docs/architecture/constitutional-invariants/rounds/independent-cr293-seated-eye/return.json) · a010b4bb served. Both focus paths recover. Pocket centers coincide in seated projection. Only /01 supplies FIRST. Pin identity and support remain held.
+
 [30 · CR-293 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/17c15fe661de1d5ecffb4fefec3b238daebcb521/docs/correspondencing/inspectioning-er-mobs-receiving-cr293-seated-eye-station-30.md) · Seated Eye, eight ROOMINGS and Pocketing · a010b4bb.
 
 ## Incoming Human Appointmenting · CR-292
