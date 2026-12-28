@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" font-family="sans-serif" font-size="16" fill="#14333e">
+<rect width="960" height="640" fill="#f9f7ef"/>
+<text x="34" y="40" font-size="24">29  /  Signed section     ·     CR-293     /     B and E</text>
+<text x="34" y="78">Each owner locally  ·  index frame</text>
+<path d="M45 122H381V458H45Z M213 122V458" stroke="#25656d" fill="#e7f1ed" stroke-width="2"/>
+<path d="M45 122h336M45 458h336" stroke="#225665" stroke-width="5"/>
+<text x="45" y="110">8 × 8 ceiling    −w ↓</text><text x="45" y="484">8 × 8 floor    +w ↑</text>
+<text x="69" y="274">HERE</text><text x="69" y="298">4 × 8</text><text x="229" y="274">OVER ACROSS</text><text x="229" y="298">4 × 8</text>
+<text x="135" y="355">+u →   │   ← −u</text>
+<text x="436" y="78">Native section at X = 3    ·    +Y ↑     +Z →</text>
+<path d="M465 218H945V458H465Z M705 218V458" fill="none" stroke="#829c99" stroke-dasharray="6 4"/>
+<path d="M485 218H725V458H485Z" fill="#e1ece9" stroke="#25656d" stroke-width="2"/>
+<path d="M505 458H665M745 458H905" stroke="#c67529" stroke-width="7"/>
+<path d="M585 458V218" stroke="#14333e" stroke-width="3"/>
+<path d="M465 388H945" stroke="#a13b2d" stroke-dasharray="4 5"/>
+<circle cx="705" cy="388" r="5" fill="#a13b2d"/>
+<path d="M585 392.8L705 388" stroke="#713798" stroke-width="2"/>
+<path d="M664 388V336" stroke="#267b96" stroke-width="3"/>
+<text x="485" y="202">Fixed SIX</text><text x="756" y="202">NEXT trial SIX</text>
+<text x="599" y="251">Post 6</text><text x="601" y="322">Glass</text>
+<text x="748" y="379">Trial Fifth 1.750</text>
+<text x="481" y="482">−5.5</text><text x="574" y="482">−3</text><text x="693" y="482">0</text><text x="739" y="482">1</text><text x="898" y="482">5</text>
+<text x="437" y="126">Orange    local FOUR spans</text><text x="437" y="152">Dashed    adjoining SIXES, length 12</text>
+<path d="M34 514H926" stroke="#b9c5bf"/>
+<text x="34" y="547">B chart UP = −Z′    ·    floor normal −Z′    ·    ceiling normal +Z′ after aligned transport</text>
+<text x="34" y="579">RE-STEPPING support and receiving faces unplaced    ·    owner transform NIL</text>
+<text x="34" y="611">Independent scales    ·    no 12 → 8 fitting    ·    joint ray below Glass</text>
+</svg>

@@ -1,0 +1,45 @@
+# Station 29 · EARLINE FROM HERE, FROM HERE · Tail B
+## CR-293 supplement toward 28 and 32 · changed B and E
+
+**First action · /01 with a retained FIRST.** I opened NINTH → Measuring Diorama → TWO → Registered Body → Closing Register. On the same synthetic Holding I returned, prepared SECOND [.12,−.08], cancelled, prepared again and confirmed. FIRST remained identical after Return, cancellation and confirmation. SECOND addressed /01 Pocket 02. TURN stayed ZERO.
+
+[December 28 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/df38d64477e7367cc49154f779e53df91ec0ec8f/docs/correspondencing/cr293-five-source-joins-two-floors-two-ceilings-2026-12-28.md) · [opening Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8816c3159277d1f7e1aa5bf3648743093b5371c1/docs/engineering/hardening-appliance-hallway/earline-tail-cr293-seated-worked.md) · [existing preflight](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-seated/entry.json). Served locally and checked marker `a010b4bb70c6eff0a57090b5d9be7e40f13acf9a` under 18ecfa32. Rollback df435de849e13ad25c157e3036e46a9eb4acf018. 39d2cda5 adds Station 28 receipt only. Same round, no integrated edits.
+
+[Signed section](earline-tail-cr293-five-joins/section.svg) · [Knee variants](earline-tail-cr293-five-joins/knees.csv) · [Glass cuts](earline-tail-cr293-five-joins/glass.csv) · [B replay](earline-tail-cr293-five-joins/views.jsonl) · [FIRST check](earline-tail-cr293-five-joins/first.txt)
+
+### ZEROETH · correct the floor
+
+[CR-282 § TWO](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c3d2901350f3da9d0640679559bec4607feb5f7d/docs/correspondencing/conjoint-cr282-eight-computatorium-zero-one-ribbon-passageway-helical-re-stringing-registered-joints-all-six-2026-12-25.md) supersedes the earlier FOUR floor reading. Independent owner charts each have 8 × 8 floor and ceiling. In a trial local index convention pick the low corner O, u across the split, v along it and w up. Unit index pitch, 0…8 on each axis, 512 unit cells. Floor w=0 inward +w, ceiling w=8 inward −w. HALF Lines at v=4,w=0 run u=0→4 and 4→8 with inverse 8→4→0. Each HALF spans 4 × 8. Seam u=4 spans v=0→8 and reverses. These lines are comparison addresses. Transport would require each owner’s O, proper basis R and physical pitch p, x=O+pRq and q=Rᵀ(x−O)/p. Neither owner’s physical registration to Cage, directed common seam or finite RE-STEPPING support and receiving faces is furnished. Leave them unplaced. Opposed normals alone cannot carry load.
+
+[Native world](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/docs/architecture/inspectioning/machine-atlas/source-world.json) · HERE SIX X 0…6, Z −6…0 translates +6Z to NEXT, inverse −6Z. Interiors disjoint, common Z=0. Centered FOURs X 1…5, Z −5…−1 and +1…+5 leave ONE each side only in those trials. Against fixed X 1.5…7.5, Z −5.5….5, HERE overlap is 3.5 × 4 = 14 of 16. NEXT starts .5 beyond and overlaps zero. No TWELVE compression. Ground Post (3,0,−3) through Seat ONE to (3,6,−3) stays separate from trial internal Y=1.750 and joint (3,1.750,0).
+
+### B · ALCOVE
+
+[Original ZERO wording](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8546a78f65be33b3d2b2b75afe1bba437a362430/docs/correspondencing/cr292-general-geometry-machine-atlas-letter-i-all-eight-2026-12-27.md) places the Groundward Square ONE under seated Standing. [Civic Alcove](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/lib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex#L883) is introductory WITHIN Storybooking. Neither supplies adopted Sitting-In boundaries. Ordered local trial from (1,0,−5) goes +X four, +Z four, −X four, −Z four. Reverse the edges and signs. This traversal winds −Y, opposite the supporting +Y face. Chart B C(x,y,z)=(x+3,z+5.02,.4−y), inverse (X−3,.4−Z,Y−5.02), UP −Z′. It transports coordinates only.
+
+[Body](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3741d99dd6620172c760b007066afe7a3e867e93/docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json) · [Civic Hips](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/df435de849e13ad25c157e3036e46a9eb4acf018/priv/grounding/eighteenth/civic-registration.json) · [detached control](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3bee9187f6cda45006131f91e6a97e60d57ccb78/docs/correspondencing/medium-correspondencing-board.md). Active +10° about Sacral vertical through (3,1.10,−3.175) gives relative (cx+sz,y,−sx+cz), inverse −10°. Keep original patches and Ankles fixed. Native Pan upper face Y=1.10, X 2.65…3.35, Z −3.35…−2.65 contains both .120 patches. Their downward faces meet it geometrically.
+
+|Side by bend control|Projected X,Z|Nearest patch edge|Nearest compatible Knee XYZ|Bend from straight|
+|---|---|---:|---|---:|
+|L / XT|3.187101,−3.121680|.028320|3.178795,.758686,−2.817008|10.204988°|
+|R / YT|2.842419,−3.060903|.030903|2.820427,.797765,−2.709033|28.651289°|
+
+**Move the base point to the projection.** At each listed X,Z the vertical is 1.10 → 1.14 → 1.18, B Z′ −.70 → −.74 → −.78. Both directed .040s invert. The archived center line to the civic Hip remains oblique, plan .033912433 and length .086891042. No HALF ownership, W/M phase, five ends, pin or load follows.
+
+With Hip H and Ankle A, d=|A−H| and v=(A−H)/d, the Knee circle center is H+av where a=(.520²−.570²+d²)/(2d). Radius √(.520²−a²). Project the old Knee onto that circle for the nearest solution. I varied phase 0°,90°,180°,270° on both sides at both yaw settings. All 16 kept Thigh .520 and Shin .570 within 1e−12. Returning to zero yaw and nearest phase recovers both 22.079740° bends. Opposite civic Knees have Y .709546 and .672916. Changing Knee branch never changes either fixed Foot.
+
+[Independent Landinging](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/priv/grounding/eighteenth/configurationings.json) centers at (3,0,−3), radius 1.50. Ankle and Toe X=3.175 or 2.825, Y,Z=(.245,−2.57) and (.210,−2.435). Both project inside the circle. With archived Foot radius .037 the lowest capsule point is **.173 above** its plane. Neither Foot has demonstrated contact there. First missing for 27/29 with 25 is adopted owner-local support with actual sole and landing incidence, then load.
+
+### E · GLASS
+
+[Closing source](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/lib/public_situation_machine_turn_zero/architecture/at_rest_closing_register.ex) · finite Glass X 2.2…3.8, Y 1.75…3.05. Near and far outward normals −Z and +Z, B −Y′ and +Y′. Neutral Eye (3,1.630,−3) to trial joint reaches Z −1.034 after 1.967572171, below by .041360. Reversing from joint first reaches −1.025 after 1.025819672, below by .041000. Both line extensions miss. The fixed Bar horizontal reference at Eye height would miss by .120. With B Head pitch +45° the re-aimed deficits are .042614/.042243, at −45° .066215/.065638. Camera recovery supplies no returning ray.
+
+The .040 lift leaves .001360/.001000 and moves the Eye. The .040 cube at Monitor Z −1 spans −1.020…−.980, leaving .005 to far Glass. Keep both .005 controls and .010 reserve. The two trial ONE intervals −1→0 and 0→1 do not bind 1.10(1−1/√2)=.322182541 to a face. First missing for 26/29 is the same owner’s directed issuer, finite ONE endpoints and actual receiver. Reverse geometry remains a control.
+
+### Connected scope and refusal
+
+[Entering ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/54afa481a6b149b140632a47db18a5ed8d7311e4/docs/architecture/inspectioning/machine-atlas/cr290/general-geometry/actuarial.json) and [Station 25](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1986db3e4ae3e9ee8c4c467ac47e55f06168c7ba/docs/architecture/inspectioning/machine-atlas/cr290/general-geometry/actuarial.json) matched byte for byte. Filtering registered=false gives B ALCOVE, E GLASS, F POINTING-BAR, I JOINED-I, N COB-RAIL with raw NIL, 24 others registered. Only GLASS matched those literal labels in the 2,152-character Closing list. This comparison cannot establish five connected joins on that Holding. F/I/N remain with their leads.
+
+Separate B touch replay /05 → /06 → /07 → /08 → /01 → /02 → /03 → /04 → /05. Nine selections, 63 observations, connected swirl samples. Only /01 exposed an opening. Gallery and TABLE Camera, direct preview, Withhold and BACK restored entering center, yaw and Standing on return. /05 still lacks its initializer. Keep the prior signed offsets and inverse. No new occupation or borrowed FIRST. Station 28 retains integrated wiring. Independent RE-SOUNDING conditions, ONE Rod, original E/P, material LOCK, SOUNDING, consequential TURN, acceptance and release remain held.
+
+**CR-293 continues · AT REST YELLOW · TURN ZERO.**
