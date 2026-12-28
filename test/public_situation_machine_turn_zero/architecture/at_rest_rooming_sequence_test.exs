@@ -19,6 +19,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoomingSequenceTest 
     assert indexed["ROOMING/05"].available.refusal =~ "own directed opening"
     assert indexed["ROOMING/05"].charts["A"].ordered.wrong_order_residual > 3
 
+    transitions = AtRestRoomingSequence.transitions(plan)
+    assert map_size(transitions) == 8
+
+    for {_, origins} <- transitions, {from, charts} <- origins, {_, chart} <- charts do
+      assert chart.from == from
+      assert chart.residual < 1.0e-12
+    end
+
+    relative = transitions["ROOMING/05"]["ROOMING/01"]["A"]
+    assert_in_delta relative.degrees, 164.8270846545, 1.0e-9
+    assert_in_delta relative.wrong_order_residual, 3.4258184014, 1.0e-9
+
     for row <- rows do
       assert indexed[row.opposite].opposite == row.toward
       assert indexed[row.next].previous == row.toward

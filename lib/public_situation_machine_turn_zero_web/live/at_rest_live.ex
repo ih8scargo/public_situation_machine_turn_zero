@@ -1152,7 +1152,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     with %{door: door, regarding: regarding} = gallery <- seated_rooming(socket, params),
          %{} = room <- ResponsiveApproach.rooming(door) do
       survey = AtRestRoomingSurvey.read(gallery)
-      route = AtRestRoomingSequence.regard(gallery, survey, selected)
+      route = AtRestRoomingSequence.regard(gallery, survey, selected, params["prior_rooming"])
 
       marks =
         Map.new(~w(A B), fn chart ->

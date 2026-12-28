@@ -4558,7 +4558,7 @@ class Aperture {
     request.binding = JSON.stringify([context.scope, context.geometry_revision, context.receiver_revision])
 
     this.sendPreference("at-rest-native-iii", {
-      action: "regard-rooming", source: context.selected.source, ...(target ? {rooming: target} : {})
+      action: "regard-rooming", source: context.selected.source, ...(target ? {rooming: target, prior_rooming: previousDoor} : {})
     }, ({rooming_regard: reading, refusal}) => {
       if (this.roomingRequest !== request) return
       this.roomingRequest = null
@@ -5021,6 +5021,7 @@ class Aperture {
       const route = regarding.reading.route
       const routeChart = route.charts[chart]
       const mark = regarding.reading.marks[chart]
+      const incoming = routeChart.from_prior_door
       const jumpAllowed = this.context.standing.identity === "recognized" &&
         ["within", "rooming", "confirmed"].includes(native.phase)
       this.element("rooming-route").hidden = !jumpAllowed
@@ -5028,6 +5029,7 @@ class Aperture {
       electDoor.hidden = native.phase !== "within" || !route.available.opening || Boolean(native.token)
       this.element("rooming-route-reading").textContent = [
         `FROM ${regarding.previousDoor} · TOWARD ${room.id} · entering selected Thing ${route.from}.`,
+        incoming && `Prior Door comparison ${incoming.degrees.toFixed(6)}° · first ${formatValue(incoming.from_first)} → turned first ${formatValue(incoming.turned_to_first)} → local second ${formatValue(incoming.toward_second)} · inverse ${formatValue(incoming.origin_recovered)}.`,
         `View ${chart} · seated Eye ${formatValue(routeChart.regard_origin)} · toward ${formatValue(routeChart.regard_toward)} · ray ${formatValue(routeChart.direction)}.`,
         `Fixed Seat ${formatValue(routeChart.fixed.seat)} · Sacral ${formatValue(routeChart.fixed.sacral)} · Eye Bar ${formatValue(routeChart.fixed.eye_bar)} · invariant Camera ${formatValue(routeChart.fixed.camera)}.`,
         `XT Table ${formatValue(routeChart.fixed.xt_table)} · prepared Ribbon face ${formatValue(routeChart.fixed.prepared_ribbon_face)}. Supported YT offset and new occupation unset.`,
@@ -5036,7 +5038,7 @@ class Aperture {
           ? `Own opening ${route.available.opening.receiver}. ${route.available.successor ? "Pocketing TWO needs the authenticated FIRST and its own successor controls." : "Further receiver unset."}`
           : route.available.refusal,
         "Back to Gallery restores the entering view and Standing."
-      ].join("\n")
+      ].filter(Boolean).join("\n")
       const {pair, repinning, reciprocal, door_height_trial: heightTrial} = survey
       const trialRay = heightTrial.charts[chart]
       const reciprocalRows = []

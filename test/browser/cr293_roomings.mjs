@@ -130,6 +130,10 @@ try {
       assert.equal(Boolean(result.route.available.opening), id === ids[0])
       assert.equal(result.route.charts[chart].new_occupation, null)
       assert.ok(result.route.charts[chart].ordered.inverse_residual < 1e-12)
+      const arrival = result.route.charts[chart].from_prior_door
+      assert.equal(arrival.toward, id)
+      assert.ok(ids.includes(arrival.from))
+      assert.ok(arrival.residual < 1e-12)
       integrated.add(id)
     }
     for (let i = 0; i < 8; i++) {
@@ -153,6 +157,14 @@ try {
     await route("door").selectOption("ROOMING/05")
     await confirm("ROOMING/05")
     assert.equal(await route("elect").isVisible(), false)
+    await route("door").selectOption("ROOMING/01")
+    await confirm("ROOMING/01")
+    await press(route("opposite"))
+    await confirm("ROOMING/05")
+    const opposite = (await read()).route.charts[chart].from_prior_door
+    assert.equal(opposite.from, "ROOMING/01")
+    assert.ok(Math.abs(opposite.degrees - 164.8270846545) < 1e-8)
+    assert.ok(Math.abs(opposite.wrong_order_residual - 3.4258184014) < 1e-8)
     await press(route("withhold"))
     await route("reading").getByText(/Withheld proposed mark/).waitFor()
     const refused = await send("regard-rooming", {rooming:"ROOMING/05", geometry_revision:"stale"})
