@@ -1,5 +1,7 @@
 # Medium Correspondencing MOBS · Compact RE-STEPPING ROOM
 
+December 28 Pacific · **[Medium XXXVII 6b297397 · CR-294 Flag Receiving](receiving-medium-6b297397-cr294-flag.md)** · Richard appoints Station 32 FROM HERE alongside Bill Green XXVI OVER ACROSS. CR-294 continues · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · **[Medium XXXVII 5ba2d95b · Standing-Down and shared CR-294 checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/95f7cfdf00b8cc21d5593b523f58ee342b117399/docs/correspondencing/medium-5ba2d95b-cr294-succession.md)** · Correspondencing Flag surrendered. Successor awaits Human appointment. XXVI retains Engineering. CR-294 continues · AT REST YELLOW · TURN ZERO.
 
 ## Medium continuing work · Richard Hines · December 28 Pacific
