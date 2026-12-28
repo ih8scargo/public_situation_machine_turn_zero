@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestGalleryCourse,
     AtRestGalleryFile,
     AtRestGalleryFraming,
+    AtRestGalleryNav,
     AtRestElevationings,
     AtRestInauguralHolding,
     AtRestPreReference,
@@ -1200,7 +1201,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
              params
            ) do
       {file, socket} = gallery_file(socket, frame, gallery, params["file_action"])
-      {:reply, %{framing: Map.put(frame, :file, file)}, socket}
+      nav =
+        AtRestGalleryNav.read(
+          socket.assigns.cards, frame, file, params["nav_mode"],
+          socket.assigns.context.standing.turn
+        )
+      {:reply, %{framing: Map.merge(frame, %{file: file, nav: nav})}, socket}
     else
       {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
       _ -> {:reply, %{refusal: "Recover the signed Door and current Holding."}, socket}
@@ -4898,6 +4904,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       %{
         placement: placement,
         label: source["descriptor"]["label"],
+        marks: AtRestGalleryNav.ordered_marks(socket.assigns.cards, source, holding, frame.first.source),
         retained: true,
         issuing: "NIL. This proposed address has no qualified native Issuing receipt.",
         confirmation: gallery_confirmation(socket.assigns, frame, placement),

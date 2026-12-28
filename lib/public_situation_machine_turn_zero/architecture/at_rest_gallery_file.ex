@@ -62,6 +62,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryFile do
           normalized_flat: %{i: i, left: signed_point.(l), xt: signed_point.(xt)}
         },
         incidence: incidence,
+        outline_incidence:
+          outline_incidence(
+            frame.first.outline,
+            frame.chart,
+            a_corners,
+            eye,
+            depth,
+            front,
+            gallery.bearing
+          ),
         ribbon: "Ordered surveyed outline and proposed Footing. File-to-material marks held.",
         first_pinning: nil,
         fitted: nil,
@@ -96,6 +106,51 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryFile do
       nil ->
         %{result: "MISS", reason: "No incidence with this ordered receiving face.", veiling: nil}
     end
+  end
+
+  defp outline_incidence(outline, chart, corners, eye, depth, front, bearing) do
+    sign = &CardRelationings.point(&1, chart)
+
+    rays =
+      Enum.map(outline, fn corner ->
+        point = CardRelationings.native_point(corner, chart)
+        incidence(corners, eye, sub(point, eye), depth, front, bearing, sign)
+      end)
+
+    %{
+      rays: rays,
+      segment_receives: Enum.all?(rays, &(&1.result == "HIT" and &1.parameter <= 1 + @epsilon)),
+      extension_receives: Enum.all?(rays, &(&1.result == "HIT")),
+      first_miss: Enum.find_index(rays, &(&1.result == "MISS" or &1.parameter > 1 + @epsilon)),
+      clipped_uv: clipped_outline(rays)
+    }
+  end
+
+  defp clipped_outline(rays) do
+    if Enum.all?(rays, &(&1[:receiving] == true)) do
+      Enum.reduce([{0, 0, 1}, {0, 1, -1}, {1, 0, 1}, {1, 1, -1}], Enum.map(rays, & &1.uv), fn
+        _, [] ->
+          []
+
+        {axis, limit, sense}, polygon ->
+          inside = fn point -> (Enum.at(point, axis) - limit) * sense >= 0 end
+
+          Enum.zip_reduce([List.last(polygon) | polygon], polygon, [], fn from, to, clipped ->
+            case {inside.(from), inside.(to)} do
+              {true, true} -> [to | clipped]
+              {false, false} -> clipped
+              {true, false} -> [edge_intersection(from, to, axis, limit) | clipped]
+              {false, true} -> [to, edge_intersection(from, to, axis, limit) | clipped]
+            end
+          end)
+          |> Enum.reverse()
+      end)
+    end
+  end
+
+  defp edge_intersection(from, to, axis, limit) do
+    fraction = (limit - Enum.at(from, axis)) / (Enum.at(to, axis) - Enum.at(from, axis))
+    Enum.zip_with(from, to, &(&1 + fraction * (&2 - &1)))
   end
 
   defp gallery_center(corners), do: corners |> Enum.reduce([0, 0, 0], &add/2) |> scale(0.25)

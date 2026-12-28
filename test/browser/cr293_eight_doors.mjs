@@ -189,6 +189,14 @@ try {
 
     const fileRead = framing.locator("[data-framing-file]")
     const addressRead = framing.locator("[data-framing-receiving]")
+    const nav = framing.locator("[data-gallery-nav]")
+    const navStatus = nav.locator("[data-nav-status]")
+    const navOutline = nav.locator("[data-nav-outline]")
+    const onward = nav.getByRole("button", {name:"Check qualified ONWARD"})
+    const tryOne = nav.getByRole("button", {name:"Try NAV-STEP · prepared TURN ONE"})
+    const tryTwo = nav.getByRole("button", {name:"Try NAV-STEP · prepared TURN TWO"})
+    const withholdNav = nav.getByRole("button", {name:"Withhold NAV-STEP"})
+    const reclaspNav = nav.getByRole("button", {name:"Dry re-clasp NAV-STEP"})
     const groundwardEntries = page.locator("#at-rest-groundward-entries")
     const browse = framing.getByRole("button", {name:"Choose Groundward File for ONE"})
     const bind = page.getByRole("button", {name:"Use this exact File for ONE"})
@@ -279,6 +287,24 @@ try {
         await frameOpening.getByText(/Succeeding opening 1.82 · signed gap or overlap 0.07/).waitFor()
         assert.equal(await closure.textContent(), closed)
         const before = await read()
+        await reveal(nav, onward)
+        await nav.getByText(/Prepared ONE 1 · chord 0.707106781/).waitFor()
+        await nav.getByText(/height 0.07 · inverse/).waitFor()
+        await navOutline.getByText(/finite segment MISS/).waitFor()
+        const outlineBefore = await navOutline.textContent()
+        await press(onward)
+        await framing.getByText(/ONWARD held.*Ordered authored Ribbon marks/).waitFor()
+        await press(tryOne)
+        await navStatus.getByText(/THEN · prepared TURN ONE · material TURN 0/).waitFor()
+        await press(tryTwo)
+        await navStatus.getByText(/THEN · prepared TURN TWO · material TURN 0/).waitFor()
+        assert.equal(await navOutline.textContent(), outlineBefore)
+        await press(withholdNav)
+        await framing.getByText(/NAV-STEP withheld/).waitFor()
+        assert.deepEqual((await read()).view, before.view)
+        await press(reclaspNav)
+        await framing.getByText(/NAV-STEP dry re-clasped/).waitFor()
+        assert.equal(await navOutline.textContent(), outlineBefore)
         await press(framing.getByRole("button", {name:"Visit succeeding framing UP OVER"}))
         await identity.getByText(/Succeeding framing/).waitFor()
         assert.notDeepEqual((await read()).view, before.view)
@@ -308,6 +334,9 @@ try {
           fixedAndMoving:await framing.locator("[data-framing-diagonal]").textContent(),
           decimal:await framing.locator("[data-framing-midpoint]").textContent(),
           receiving:await identity.textContent(), inverse:true,
+          nav: await navStatus.textContent(), outline: await navOutline.textContent(),
+          floor: await nav.getByText(/Preceding ceiling .*Proposed Floor/).textContent(),
+          purchase: await nav.getByText(/Prepared ONE 1 · chord/).textContent(),
           fileRetained: true, signedAddress:(await addressRead.textContent()).split(" · veiling NIL")[0],
           firstFailure:"Physical loaded Footings and fitted same-occurrence receiving Square NIL",
           turn:0, demonstrated:["edit each","two closure rules","independent ceiling and opening","visit, BACK and withhold","direct TWO, ONE, ZERO"]

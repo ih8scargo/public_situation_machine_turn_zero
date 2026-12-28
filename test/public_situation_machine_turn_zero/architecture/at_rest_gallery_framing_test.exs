@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryFramingTest d
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestGalleryFile,
     AtRestGalleryFraming,
+    AtRestGalleryNav,
     CardMotor,
     CardRelationings,
     CardThreshold
@@ -133,6 +134,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryFramingTest d
     assert b_receipt.incidence.result == receipt.incidence.result
     assert b_receipt.chart_inverse_residual < 1.0e-9
     assert b_receipt.square.normalized_flat.i == CardRelationings.point(origin, "B")
+  end
+
+  test "ceiling furnishes a translated finite Floor trial before either NAV-STEP", c do
+    for chart <- ~w(A B) do
+      assert {:ok, frame} = read(c, "ROOMING/01", %{"chart" => chart})
+      draft = put_in(frame.draft["opening"], 1.82)
+      assert {:ok, placed} = read(c, "ROOMING/01", %{"chart" => chart, "draft" => draft})
+      file = %{refusal: "exact File missing"}
+      before = AtRestGalleryNav.read(c.cards, placed, file, "zero", 0)
+      one = AtRestGalleryNav.read(c.cards, placed, file, "within", 0)
+      two = AtRestGalleryNav.read(c.cards, placed, file, "along", 0)
+      assert before.preceding == one.preceding and one.preceding == two.preceding
+      assert before.floor == one.floor and one.floor == two.floor
+      assert before.purchase == one.purchase and one.purchase == two.purchase
+      assert_in_delta before.vertical_offset, 0.07, 1.0e-10
+      assert before.inverse == Enum.map(before.offset, &(-&1))
+      assert before.inverse_residual < 1.0e-9
+      assert before.purchase.available == 1
+      assert_in_delta before.purchase.chord, 1 / :math.sqrt(2), 1.0e-10
+      assert two.carried_loop == nil and two.actual_debit == nil
+      assert two.material_turn == 0
+    end
   end
 
   defp read(c, door, options \\ %{}),
