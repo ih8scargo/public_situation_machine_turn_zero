@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="855" viewBox="0 0 1280 855" role="img" aria-labelledby="title desc"><title id="title">CAP elevation, finite Glass and ordered section twist</title><desc id="desc">Signed elevation and oblique comparison · common Eye, held CENTER and native Ribbon</desc><style>
+text{font-family:system-ui,sans-serif;fill:#183651}.title{font-size:30px;font-weight:700}.head{font-size:18px;font-weight:680}.body{font-size:15px}.small{font-size:12px}.mono{font:14px monospace}.muted{font-size:13px;fill:#476178}.panel{fill:#fff;stroke:#aebfcb}.blue,.green,.purple,.red,.brown,.gray,.dash,.fine{fill:none;stroke-linejoin:round}.blue{stroke:#24649a;stroke-width:2.3}.green{stroke:#27745e;stroke-width:2.2}.purple{stroke:#775590;stroke-width:1.8}.red{stroke:#a74249;stroke-width:2}.brown{stroke:#87632c;stroke-width:2.1}.gray{stroke:#a5b8c7;stroke-width:1.15}.dash{stroke:#8c754d;stroke-width:1.7;stroke-dasharray:7 4}.fine{stroke:#3b827b;stroke-width:1.5;stroke-dasharray:4 4}.dot{fill:#224c71}.warn{fill:#aa4550}
+</style><rect width="1280" height="855" fill="#f1f6fa"/>
+<text x="34" y="47" class="title">CAP elevation, finite Glass and ordered section twist</text>
+<text x="34" y="72" class="muted">CR-292 · Station 26 · Signed elevation and oblique comparison · common Eye, held CENTER and native Ribbon</text>
+<rect x="30" y="95" width="610" height="363" rx="10" class="panel"/>
+<rect x="654" y="95" width="596" height="363" rx="10" class="panel"/>
+<text x="49" y="127" class="head">A elevation · Z / Y</text>
+<text x="673" y="127" class="head">A/B ordered CAP footprint and inclined FOUR</text>
+<polyline class="gray" points="145.60,400.00 522.80,400.00"/>
+<polyline class="purple" points="244.00,344.00 229.65,338.40"/>
+<polyline class="blue" points="244.00,308.72 350.60,308.72"/>
+<polyline class="green" points="318.83,302.00 408.00,265.60"/>
+<polyline class="dash" points="350.60,308.72 405.95,308.72"/>
+<polyline class="dash" points="302.36,308.72 318.83,302.00"/>
+<polyline class="purple" points="178.05,359.46 459.60,244.54"/>
+<polyline class="brown" points="211.20,338.40 211.20,302.00 216.12,302.00 216.12,338.40"/>
+<polyline class="gray" points="405.95,302.00 405.95,229.20"/>
+<circle cx="244.00" cy="308.72" r="4" class="dot"/><text x="232" y="329.72" class="small">common Eye</text>
+<circle cx="213.66" cy="302.00" r="4" class="dot"/><text x="153.65999999999997" y="289" class="small">CAP 1.750</text>
+<circle cx="318.83" cy="302.00" r="4" class="dot"/><text x="324.82500000000005" y="324" class="small">inclined CENTER</text>
+<circle cx="408.00" cy="265.60" r="4" class="dot"/><text x="415" y="252.60000000000002" class="small">TWO</text>
+<text x="48" y="435" class="muted">Z 82 / Y 56. Dashed extensions meet behind the prospective issuer.</text>
+<polyline class="brown" points="795.00,235.35 1064.50,235.35 1064.50,286.65 795.00,286.65 795.00,235.35"/>
+<circle cx="795.00" cy="235.35" r="4" class="dot"/><text x="740" y="225.3499999999998" class="small">CAP 1</text>
+<circle cx="1064.50" cy="235.35" r="4" class="dot"/><text x="1071.5" y="225.3499999999998" class="small">CAP 2</text>
+<circle cx="1064.50" cy="286.65" r="4" class="dot"/><text x="1071.5" y="303.6499999999998" class="small">CAP 3</text>
+<circle cx="795.00" cy="286.65" r="4" class="dot"/><text x="740" y="303.6499999999998" class="small">CAP 4</text>
+<text x="674" y="181" class="muted">A top-face detail · X 385 / Z 855 per EX-TENT</text>
+<text x="674" y="327" class="body">Four verticals: y=0 → 1.750 in A; Z′=.40 → −1.35 in B.</text>
+<text x="674" y="356" class="body">CAP edges .70 × .06. Inclined FOUR has a different normal.</text>
+<text x="674" y="386" class="body">Its center shares height only; native depth gap is 1.2525…1.3125.</text>
+<text x="674" y="423" class="muted">Four appointed A/B pairs and supported TENTH corners are NIL.</text>
+<rect x="30" y="477" width="1220" height="311" rx="10" class="panel"/>
+<text x="49" y="511" class="head">Ribbon 24 THROUGH 27 TOWARD 30 · oblique section</text>
+<polyline class="blue" points="456.65,734.64 318.71,709.68 201.75,676.01"/>
+<polyline class="purple" points="457.83,731.76 449.80,741.24 455.47,737.52 463.50,728.04 457.83,731.76"/>
+<circle cx="456.65" cy="734.64" r="4" class="dot"/><text x="464.65000000000003" y="722.6400000000001" class="small">24</text>
+<polyline class="purple" points="312.67,706.79 322.08,717.69 324.75,712.56 315.34,701.67 312.67,706.79"/>
+<circle cx="318.71" cy="709.68" r="4" class="dot"/><text x="326.7112980333519" y="697.6763361263124" class="small">27</text>
+<polyline class="purple" points="195.08,672.92 204.28,683.80 208.42,679.11 199.22,668.22 195.08,672.92"/>
+<circle cx="201.75" cy="676.01" r="4" class="dot"/><text x="209.7489546928895" y="664.0126821273839" class="small">30</text>
+<polyline class="green" points="311.49,725.96 327.50,695.21 325.94,693.39 309.92,724.14 311.49,725.96"/>
+<polyline class="fine" points="325.94,693.39 309.92,724.14 311.49,725.96 327.50,695.21 325.94,693.39"/>
+<text x="629" y="552" class="body">The green and dashed cross-cuts at 27 are opposite trial senses.</text>
+<text x="629" y="579" class="body">Twist about its own travel normal with centerline fixed.</text>
+<text x="629" y="607" class="body">Section .12 × .02 EX-TENT. Restore each vertex by inverse rotation.</text>
+<text x="629" y="635" class="body">H-centered body yaw maps 24 away from 30 by 4.432349213.</text>
+<text x="629" y="663" class="body">The separate Pan 24 and U13/J are different registered references.</text>
+<text x="629" y="718" class="muted">Oblique map: X 426, Y −275, Z contributes 195 across and 94 down.</text>
+<text x="629" y="745" class="muted">Signed orientation trial only. Actual mounted receiver remains held.</text>
+<text x="35" y="826" class="muted">A→B point (x+3,z+5.02,.40−y) · inverse (X′−3,.40−Z′,Y′−5.02) · vectors (x,z,−y) · AT REST YELLOW</text>
+<a href="return.md"><text x="1128" y="826" class="muted">Worked Return →</text></a>
+</svg>
