@@ -1770,3 +1770,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-294 · Station 28 · NAV-STEPPING](gobbs-groundward-standing/cr294-nav-stepping-return.md) · Exact File and finite outline, ceiling-to-Floor inverse, two prepared HALVES, reversible NAV-STEP and held ONWARD.
 
 [Gobbs CR-294 · Station 28 · Bellows Camera and Lily Pads](gobbs-groundward-standing/cr294-camera-courses-return.md) · Two reversible Camera courses, raw and swung bearings, finite Bellows cuts, retained FILE and held receiving mount.
+
+[Gobbs CR-294 · Station 28 · U13 Netting](gobbs-groundward-standing/cr294-u13-netting-return.md) · Signed common .010 and flanks, ordinary reversible Netting and exact measure, and Ingram’s four held-point Bellows comparisons.
