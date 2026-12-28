@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestCobRecognition,
     AtRestGoldRing,
+    AtRestInauguralHolding,
     CardRelationings,
     Computatorium,
     DirectedHarbor,
@@ -37,6 +38,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
     %{
       phase: if(phase == "within" && room, do: "rooming", else: phase),
       first_touch: touch,
+      inaugural_holding:
+        AtRestInauguralHolding.read(cards, local, owner, receipts.first, receipts.successor),
       holding_release: get_in(cards, ~w(inaugural_coming_aboard firstTouchRelease)),
       holding_release_challenge: holding_release_challenge(cards, owner),
       opening_pocketing:

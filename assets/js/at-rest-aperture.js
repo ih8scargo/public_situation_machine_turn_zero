@@ -6,6 +6,7 @@ import {AtRestScore, OperatorClock} from "./at-rest-score"
 import {clearWaterAgar, showWaterAgar} from "./at-rest-water-table.mjs"
 import {resetElevationings, showElevationings} from "./at-rest-elevationings.mjs"
 import {resetGalleryCourse, showGalleryCourse} from "./at-rest-gallery-course.mjs"
+import {showInauguralHolding} from "./at-rest-inaugural-holding.mjs"
 import {showDeflectioning} from "./at-rest-deflectioning.mjs"
 import {showFoldedSquare} from "./at-rest-folded-square.mjs"
 import {showAgar} from "./at-rest-agar.js"
@@ -4579,7 +4580,13 @@ class Aperture {
         }
       }
       if (action === "touch" && current === entering && !reply.refusal && reply.context &&
-          this.native.phase === "seated") this.renderFirstTouch(purchase)
+          this.native.phase === "seated") {
+        this.renderFirstTouch(purchase)
+        const touch = this.element("native-iii").querySelector('[data-native-iii="touch"]')
+        if ([touch, document.body].includes(document.activeElement)) {
+          this.element("first-touch-purchase").focus({preventScroll:true})
+        }
+      }
       if (action==="restep-sweep" && (current===entering || current===this.context)) {
         showDetent(this.element("detent"),claspReceipt(entering,params,reply,this.context))
         this.doorRegard?.render()
@@ -5057,6 +5064,11 @@ class Aperture {
     this.doorRegard?.render()
     const native = this.native
     const panel = this.element("native-iii")
+    showInauguralHolding(this.element("inaugural-holding"), native.inaugural_holding, (data, done) =>
+      this.sendPreference("at-rest-inaugural-holding", data, reply => {
+        if (reply.context) this.acceptReply({context: reply.context})
+        done(reply)
+      }))
     const rooming = native.phase === "rooming"
     const within = native.phase === "within" || rooming
     const selectedDoor = this.selected?.startsWith("ROOMING/")

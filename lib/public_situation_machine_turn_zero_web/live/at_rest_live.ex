@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestDeflectioning,
     AtRestGalleryCourse,
     AtRestElevationings,
+    AtRestInauguralHolding,
     AtRestPreReference,
     AtRestArrangement,
     AtRestBoundedFurnishing,
@@ -1140,6 +1141,21 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
        context: socket.assigns.context,
        arrangements: AtRestArrangement.read(socket.assigns.owner)
      }, socket}
+  end
+
+  def handle_event("at-rest-inaugural-holding", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+    %{owner: owner, holding: holding, native_iii: local, cards: cards} = socket.assigns
+
+    with :recognized <- socket.assigns.identity,
+         true <- current_packet?(socket, params),
+         {:ok, changed} <- AtRestInauguralHolding.operate(cards, local, owner, holding, params) do
+      socket = socket |> assign(:native_iii, changed) |> refresh_context()
+      {:reply, %{context: socket.assigns.context}, socket}
+    else
+      {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
+      _ -> {:reply, %{refusal: "Recover the current signed occasion and Holding."}, socket}
+    end
   end
 
   def handle_event("at-rest-elevationings", %{"chart" => chart, "mode" => mode, "degrees" => degrees} = params, socket) do

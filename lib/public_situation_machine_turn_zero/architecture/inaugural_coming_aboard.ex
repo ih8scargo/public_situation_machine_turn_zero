@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestFirstTouch,
+    AtRestInauguralHolding,
     CardRelationings,
     CardThreshold,
     ClaspedSections,
@@ -61,8 +62,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
                "Inaugural PUFFING · Traversaling Seat",
                SeatEqualization.read(next)
              ) do
-        {:ok, put_in(addressed, ["inaugural_coming_aboard", "firstTouch"], touch), office,
-         evidence}
+        touch =
+          Map.put(touch, "inauguralRegistrations", AtRestInauguralHolding.registrations(touch, evidence))
+
+        {:ok, put_in(addressed, ["inaugural_coming_aboard", "firstTouch"], touch), office, evidence}
       end
     else
       {:error, "The inaugural Seat has already been addressed in this Holding."}
