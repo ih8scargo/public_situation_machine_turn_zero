@@ -1821,4 +1821,4 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 
 ### CR-293 Drawbridge, curved HALF and Bellows · Bill Green XXVI · Station 25
 
-[Receiving](bill-xxii-janusite-atlas/cr293-drawbridge-receiving-xxvi.md).
+[Receiving](bill-xxii-janusite-atlas/cr293-drawbridge-receiving-xxvi.md) · [Signed Return](bill-xxii-janusite-atlas/cr293-drawbridge-return-xxvi.md) · [Drawbridge, HALF and Bellows ledger](../../architecture/inspectioning/machine-atlas/cr290/general-geometry/cr293-drawbridge.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr293-drawbridge/return.json). Keep the prospective STEP and original mark distinct. Curved HALF has a signed comparison and still needs its first supported Road receiver.
