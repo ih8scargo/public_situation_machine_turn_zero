@@ -1,0 +1,1206 @@
+{
+  "atlas_reads": [
+    {
+      "build": "ce71f06ba6bffe545345e290ab23e7511635d4bc",
+      "size": "wide",
+      "first": "A",
+      "events": [
+        {
+          "kind": "body",
+          "x": {
+            "chart": "A",
+            "points": [
+              [
+                "groundward-cylinder",
+                [
+                  3,
+                  0.5215,
+                  -2.6087876341103406
+                ]
+              ],
+              [
+                "seat-axle",
+                [
+                  3,
+                  0.47,
+                  -3
+                ]
+              ],
+              [
+                "seat",
+                [
+                  3,
+                  1,
+                  -3
+                ]
+              ],
+              [
+                "seated-human",
+                [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              ],
+              [
+                "seat-back",
+                [
+                  3,
+                  1.425,
+                  -3.4
+                ]
+              ],
+              [
+                "table",
+                [
+                  6,
+                  3.02,
+                  -2
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "body",
+          "x": {
+            "chart": "B",
+            "points": [
+              [
+                "groundward-cylinder",
+                [
+                  6,
+                  2.411212365889659,
+                  -0.12150000000000016
+                ]
+              ],
+              [
+                "seat-axle",
+                [
+                  6,
+                  2.0199999999999996,
+                  -0.07000000000000006
+                ]
+              ],
+              [
+                "seat",
+                [
+                  6,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ]
+              ],
+              [
+                "seated-human",
+                [
+                  6,
+                  1.8449999999999998,
+                  -0.7
+                ]
+              ],
+              [
+                "seat-back",
+                [
+                  6,
+                  1.6199999999999997,
+                  -1.0250000000000001
+                ]
+              ],
+              [
+                "table",
+                [
+                  9,
+                  3.0199999999999996,
+                  -2.62
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "return",
+          "x": true
+        },
+        {
+          "kind": "embodying",
+          "x": {
+            "chart": "A",
+            "points": [
+              [
+                "Seat",
+                [
+                  3,
+                  1,
+                  -3
+                ]
+              ],
+              [
+                "Sacral PITTONING",
+                [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              ],
+              [
+                "Monitor",
+                [
+                  3,
+                  2.4,
+                  -1
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "embodying",
+          "x": {
+            "chart": "B",
+            "points": [
+              [
+                "Seat",
+                [
+                  6,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ]
+              ],
+              [
+                "Sacral PITTONING",
+                [
+                  6,
+                  1.8449999999999998,
+                  -0.7
+                ]
+              ],
+              [
+                "Monitor",
+                [
+                  6,
+                  4.02,
+                  -2
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "return",
+          "x": true
+        },
+        {
+          "kind": "door",
+          "x": [
+            "A",
+            "ROOMING/01",
+            "ROOMING/01 \u00b7 50.711\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "A",
+            "ROOMING/02",
+            "ROOMING/02 \u00b7 18.435\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "A",
+            "ROOMING/03",
+            "ROOMING/03 \u00b7 -29.055\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "A",
+            "ROOMING/04",
+            "ROOMING/04 \u00b7 -78.690\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "A",
+            "ROOMING/05",
+            "ROOMING/05 \u00b7 -144.462\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "A",
+            "ROOMING/06",
+            "ROOMING/06 \u00b7 156.801\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "A",
+            "ROOMING/07",
+            "ROOMING/07 \u00b7 122.471\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "A",
+            "ROOMING/08",
+            "ROOMING/08 \u00b7 84.806\u00b0"
+          ]
+        },
+        {
+          "kind": "return",
+          "x": true
+        },
+        {
+          "kind": "card",
+          "x": [
+            9,
+            "eighteenth:configuration/here/9",
+            "A"
+          ]
+        },
+        {
+          "kind": "inverse",
+          "x": [
+            9,
+            "eighteenth:configuration/across/9",
+            "B"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            8,
+            "eighteenth:configuration/here/8",
+            "A"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            7,
+            "eighteenth:configuration/here/7",
+            "A"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            6,
+            "eighteenth:configuration/here/6",
+            "A"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            5,
+            "eighteenth:configuration/here/5",
+            "A"
+          ]
+        },
+        {
+          "kind": "inverse",
+          "x": [
+            5,
+            "eighteenth:configuration/across/5",
+            "B"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            4,
+            "eighteenth:configuration/here/4",
+            "A"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            3,
+            "eighteenth:configuration/here/3",
+            "A"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            2,
+            "eighteenth:configuration/here/2",
+            "A"
+          ]
+        },
+        {
+          "kind": "inverse",
+          "x": [
+            2,
+            "eighteenth:configuration/across/2",
+            "B"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            1,
+            "eighteenth:configuration/here/1",
+            "A"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            0,
+            "eighteenth:configuration/here/0",
+            "A"
+          ]
+        },
+        {
+          "kind": "inverse",
+          "x": [
+            0,
+            "eighteenth:configuration/across/0",
+            "B"
+          ]
+        },
+        {
+          "kind": "return",
+          "x": true
+        }
+      ],
+      "max_distance": 2.220446049250313e-16,
+      "focus_after_cards": "BODY"
+    },
+    {
+      "build": "ce71f06ba6bffe545345e290ab23e7511635d4bc",
+      "size": "phone",
+      "first": "B",
+      "events": [
+        {
+          "kind": "body",
+          "x": {
+            "chart": "B",
+            "points": [
+              [
+                "groundward-cylinder",
+                [
+                  6,
+                  2.411212365889659,
+                  -0.12150000000000016
+                ]
+              ],
+              [
+                "seat-axle",
+                [
+                  6,
+                  2.0199999999999996,
+                  -0.07000000000000006
+                ]
+              ],
+              [
+                "seat",
+                [
+                  6,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ]
+              ],
+              [
+                "seated-human",
+                [
+                  6,
+                  1.8449999999999998,
+                  -0.7
+                ]
+              ],
+              [
+                "seat-back",
+                [
+                  6,
+                  1.6199999999999997,
+                  -1.0250000000000001
+                ]
+              ],
+              [
+                "table",
+                [
+                  9,
+                  3.0199999999999996,
+                  -2.62
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "body",
+          "x": {
+            "chart": "A",
+            "points": [
+              [
+                "groundward-cylinder",
+                [
+                  3,
+                  0.5215,
+                  -2.6087876341103406
+                ]
+              ],
+              [
+                "seat-axle",
+                [
+                  3,
+                  0.47,
+                  -3
+                ]
+              ],
+              [
+                "seat",
+                [
+                  3,
+                  1,
+                  -3
+                ]
+              ],
+              [
+                "seated-human",
+                [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              ],
+              [
+                "seat-back",
+                [
+                  3,
+                  1.425,
+                  -3.4
+                ]
+              ],
+              [
+                "table",
+                [
+                  6,
+                  3.02,
+                  -2
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "return",
+          "x": true
+        },
+        {
+          "kind": "embodying",
+          "x": {
+            "chart": "B",
+            "points": [
+              [
+                "Seat",
+                [
+                  6,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ]
+              ],
+              [
+                "Sacral PITTONING",
+                [
+                  6,
+                  1.8449999999999998,
+                  -0.7
+                ]
+              ],
+              [
+                "Monitor",
+                [
+                  6,
+                  4.02,
+                  -2
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "embodying",
+          "x": {
+            "chart": "A",
+            "points": [
+              [
+                "Seat",
+                [
+                  3,
+                  1,
+                  -3
+                ]
+              ],
+              [
+                "Sacral PITTONING",
+                [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              ],
+              [
+                "Monitor",
+                [
+                  3,
+                  2.4,
+                  -1
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "return",
+          "x": true
+        },
+        {
+          "kind": "door",
+          "x": [
+            "B",
+            "ROOMING/01",
+            "ROOMING/01 \u00b7 50.711\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "B",
+            "ROOMING/02",
+            "ROOMING/02 \u00b7 18.435\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "B",
+            "ROOMING/03",
+            "ROOMING/03 \u00b7 -29.055\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "B",
+            "ROOMING/04",
+            "ROOMING/04 \u00b7 -78.690\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "B",
+            "ROOMING/05",
+            "ROOMING/05 \u00b7 -144.462\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "B",
+            "ROOMING/06",
+            "ROOMING/06 \u00b7 156.801\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "B",
+            "ROOMING/07",
+            "ROOMING/07 \u00b7 122.471\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "B",
+            "ROOMING/08",
+            "ROOMING/08 \u00b7 84.806\u00b0"
+          ]
+        },
+        {
+          "kind": "return",
+          "x": true
+        },
+        {
+          "kind": "card",
+          "x": [
+            9,
+            "eighteenth:configuration/across/9",
+            "B"
+          ]
+        },
+        {
+          "kind": "inverse",
+          "x": [
+            9,
+            "eighteenth:configuration/here/9",
+            "A"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            8,
+            "eighteenth:configuration/across/8",
+            "B"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            7,
+            "eighteenth:configuration/across/7",
+            "B"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            6,
+            "eighteenth:configuration/across/6",
+            "B"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            5,
+            "eighteenth:configuration/across/5",
+            "B"
+          ]
+        },
+        {
+          "kind": "inverse",
+          "x": [
+            5,
+            "eighteenth:configuration/here/5",
+            "A"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            4,
+            "eighteenth:configuration/across/4",
+            "B"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            3,
+            "eighteenth:configuration/across/3",
+            "B"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            2,
+            "eighteenth:configuration/across/2",
+            "B"
+          ]
+        },
+        {
+          "kind": "inverse",
+          "x": [
+            2,
+            "eighteenth:configuration/here/2",
+            "A"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            1,
+            "eighteenth:configuration/across/1",
+            "B"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            0,
+            "eighteenth:configuration/across/0",
+            "B"
+          ]
+        },
+        {
+          "kind": "inverse",
+          "x": [
+            0,
+            "eighteenth:configuration/here/0",
+            "A"
+          ]
+        },
+        {
+          "kind": "return",
+          "x": true
+        }
+      ],
+      "max_distance": 2.220446049250313e-16,
+      "focus_after_cards": "BODY"
+    },
+    {
+      "build": "ce71f06ba6bffe545345e290ab23e7511635d4bc",
+      "size": "square",
+      "first": "A",
+      "events": [
+        {
+          "kind": "body",
+          "x": {
+            "chart": "A",
+            "points": [
+              [
+                "groundward-cylinder",
+                [
+                  3,
+                  0.5215,
+                  -2.6087876341103406
+                ]
+              ],
+              [
+                "seat-axle",
+                [
+                  3,
+                  0.47,
+                  -3
+                ]
+              ],
+              [
+                "seat",
+                [
+                  3,
+                  1,
+                  -3
+                ]
+              ],
+              [
+                "seated-human",
+                [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              ],
+              [
+                "seat-back",
+                [
+                  3,
+                  1.425,
+                  -3.4
+                ]
+              ],
+              [
+                "table",
+                [
+                  6,
+                  3.02,
+                  -2
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "body",
+          "x": {
+            "chart": "B",
+            "points": [
+              [
+                "groundward-cylinder",
+                [
+                  6,
+                  2.411212365889659,
+                  -0.12150000000000016
+                ]
+              ],
+              [
+                "seat-axle",
+                [
+                  6,
+                  2.0199999999999996,
+                  -0.07000000000000006
+                ]
+              ],
+              [
+                "seat",
+                [
+                  6,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ]
+              ],
+              [
+                "seated-human",
+                [
+                  6,
+                  1.8449999999999998,
+                  -0.7
+                ]
+              ],
+              [
+                "seat-back",
+                [
+                  6,
+                  1.6199999999999997,
+                  -1.0250000000000001
+                ]
+              ],
+              [
+                "table",
+                [
+                  9,
+                  3.0199999999999996,
+                  -2.62
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "return",
+          "x": true
+        },
+        {
+          "kind": "embodying",
+          "x": {
+            "chart": "A",
+            "points": [
+              [
+                "Seat",
+                [
+                  3,
+                  1,
+                  -3
+                ]
+              ],
+              [
+                "Sacral PITTONING",
+                [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              ],
+              [
+                "Monitor",
+                [
+                  3,
+                  2.4,
+                  -1
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "embodying",
+          "x": {
+            "chart": "B",
+            "points": [
+              [
+                "Seat",
+                [
+                  6,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ]
+              ],
+              [
+                "Sacral PITTONING",
+                [
+                  6,
+                  1.8449999999999998,
+                  -0.7
+                ]
+              ],
+              [
+                "Monitor",
+                [
+                  6,
+                  4.02,
+                  -2
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "return",
+          "x": true
+        },
+        {
+          "kind": "door",
+          "x": [
+            "A",
+            "ROOMING/01",
+            "ROOMING/01 \u00b7 50.711\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "A",
+            "ROOMING/02",
+            "ROOMING/02 \u00b7 18.435\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "A",
+            "ROOMING/03",
+            "ROOMING/03 \u00b7 -29.055\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "A",
+            "ROOMING/04",
+            "ROOMING/04 \u00b7 -78.690\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "A",
+            "ROOMING/05",
+            "ROOMING/05 \u00b7 -144.462\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "A",
+            "ROOMING/06",
+            "ROOMING/06 \u00b7 156.801\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "A",
+            "ROOMING/07",
+            "ROOMING/07 \u00b7 122.471\u00b0"
+          ]
+        },
+        {
+          "kind": "door",
+          "x": [
+            "A",
+            "ROOMING/08",
+            "ROOMING/08 \u00b7 84.806\u00b0"
+          ]
+        },
+        {
+          "kind": "return",
+          "x": true
+        },
+        {
+          "kind": "card",
+          "x": [
+            9,
+            "eighteenth:configuration/here/9",
+            "A"
+          ]
+        },
+        {
+          "kind": "inverse",
+          "x": [
+            9,
+            "eighteenth:configuration/across/9",
+            "B"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            8,
+            "eighteenth:configuration/here/8",
+            "A"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            7,
+            "eighteenth:configuration/here/7",
+            "A"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            6,
+            "eighteenth:configuration/here/6",
+            "A"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            5,
+            "eighteenth:configuration/here/5",
+            "A"
+          ]
+        },
+        {
+          "kind": "inverse",
+          "x": [
+            5,
+            "eighteenth:configuration/across/5",
+            "B"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            4,
+            "eighteenth:configuration/here/4",
+            "A"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            3,
+            "eighteenth:configuration/here/3",
+            "A"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            2,
+            "eighteenth:configuration/here/2",
+            "A"
+          ]
+        },
+        {
+          "kind": "inverse",
+          "x": [
+            2,
+            "eighteenth:configuration/across/2",
+            "B"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            1,
+            "eighteenth:configuration/here/1",
+            "A"
+          ]
+        },
+        {
+          "kind": "card",
+          "x": [
+            0,
+            "eighteenth:configuration/here/0",
+            "A"
+          ]
+        },
+        {
+          "kind": "inverse",
+          "x": [
+            0,
+            "eighteenth:configuration/across/0",
+            "B"
+          ]
+        },
+        {
+          "kind": "return",
+          "x": true
+        }
+      ],
+      "max_distance": 2.220446049250313e-16,
+      "focus_after_cards": "BODY"
+    }
+  ],
+  "ordinary_door_runs": [
+    {
+      "build": "ce71f06ba6bffe545345e290ab23e7511635d4bc",
+      "input": "pointer",
+      "first": "A",
+      "width": 1440,
+      "rooms": [
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04",
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08"
+      ],
+      "opening": "rooming:pretend/01/pocketing/01",
+      "unsupportedDoors": 7,
+      "wrongRoomRefused": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "exactViewReturn": true,
+      "receipt": null
+    },
+    {
+      "build": "ce71f06ba6bffe545345e290ab23e7511635d4bc",
+      "input": "touch",
+      "first": "B",
+      "width": 390,
+      "rooms": [
+        "ROOMING/08",
+        "ROOMING/07",
+        "ROOMING/06",
+        "ROOMING/05",
+        "ROOMING/04",
+        "ROOMING/03",
+        "ROOMING/02",
+        "ROOMING/01"
+      ],
+      "opening": "rooming:pretend/01/pocketing/01",
+      "unsupportedDoors": 7,
+      "wrongRoomRefused": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "exactViewReturn": true,
+      "receipt": null
+    },
+    {
+      "build": "ce71f06ba6bffe545345e290ab23e7511635d4bc",
+      "input": "pointer",
+      "first": "B",
+      "width": 900,
+      "rooms": [
+        "ROOMING/08",
+        "ROOMING/07",
+        "ROOMING/06",
+        "ROOMING/05",
+        "ROOMING/04",
+        "ROOMING/03",
+        "ROOMING/02",
+        "ROOMING/01"
+      ],
+      "opening": "rooming:pretend/01/pocketing/01",
+      "unsupportedDoors": 7,
+      "wrongRoomRefused": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "exactViewReturn": true,
+      "receipt": null
+    }
+  ]
+}
