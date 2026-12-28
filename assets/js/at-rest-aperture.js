@@ -3,6 +3,7 @@ import {parkedBearing, recoverBearing, claspReceipt, showDetent} from "./at-rest
 import {readPanel, describe as describeWall} from "./at-rest-wall"
 import {GroundwardLocalFile} from "./groundward-local-file.mjs"
 import {AtRestScore, OperatorClock} from "./at-rest-score"
+import {clearWaterAgar, showWaterAgar} from "./at-rest-water-table.mjs"
 import {showAgar} from "./at-rest-agar.js"
 import {showPreReference} from "./at-rest-pre-reference.mjs"
 import {showPittoning} from "./at-rest-glass-return.mjs"
@@ -472,7 +473,7 @@ class Aperture {
       this.readGroundward("open", {agar: {
         opener: event.currentTarget,
         holding: {id: reading.agar_holding, label: "authorized Groundward Folder"},
-        geometry: reading.agar[chart], rooming: reading.room.id
+        geometry: reading.agar[chart], water: reading.water[chart], rooming: reading.room.id
       }})
     })
     this.listen(this.element("groundward-return"), "click", () => this.cancelGroundward())
@@ -811,6 +812,7 @@ class Aperture {
       pittoning.open = false
       showPittoning(pittoning.querySelector("[data-pittoning-content]"), this.groundward.pittoning)
       showPreReference(this.element("groundward-pre-reference"), this.groundward.pre_reference)
+      showWaterAgar(glass.querySelector("[data-water-agar]"), this.groundwardAgar.water, trace)
       showAgar(glass.querySelector("[data-agar-view]"), this.groundwardAgar.geometry)
     }
     this.element("groundward-use").hidden = !file || Boolean(this.groundwardAgar) || !this.context?.native_iii.receipt
@@ -838,6 +840,7 @@ class Aperture {
     this.element("groundward-opening").textContent = ""
     this.element("groundward-folder").textContent = "Groundward Folder"
     this.element("groundward-status").textContent = ""
+    clearWaterAgar(this.element("groundward-agar-glass").querySelector("[data-water-agar]"))
     this.element("groundward-agar").hidden = true
     this.element("groundward-agar-glass").open = false
     opener.setAttribute("aria-expanded", "false")
@@ -4592,6 +4595,7 @@ class Aperture {
     const chart = this.element("gallery-regard-chart").value
     const panel = this.element("rooming-agar")
     this.element("rooming-agar-file").disabled = !reading.agar_holding
+    showWaterAgar(panel.querySelector("[data-water-agar]"), reading.water[chart])
     showAgar(panel.querySelector("[data-agar-view]"), reading.agar[chart], reading.marks[chart])
   }
 
@@ -4602,6 +4606,7 @@ class Aperture {
 
   backToGallery() {
     const previous = this.roomingRegard
+    clearWaterAgar(this.element("rooming-agar").querySelector("[data-water-agar]"))
     this.roomingRegard = null
     this.setRoomingRequest()
     if (!previous) return

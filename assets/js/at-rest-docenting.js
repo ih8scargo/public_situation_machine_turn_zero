@@ -2,6 +2,7 @@ import {Box3, Vector3} from "three"
 import {AtRestEnFurnishing} from "./at-rest-en-furnishing"
 import {GroundwardPlate} from "./at-rest-groundward-plate"
 import {discard, stroke} from "./at-rest-architecture"
+import {showMounting} from "./at-rest-water-table.mjs"
 import {showCameraRead} from "./at-rest-glass-return.mjs"
 
 const localities = [
@@ -88,7 +89,7 @@ export class AtRestDocenting {
           Math.hypot(event.clientX - contact.x, event.clientY - contact.y) > 10) return
       const {button} = contact
       this.touchHandled = button
-      if (button.dataset.docent.startsWith("furnishing-") || button.dataset.docent === "glass-return-close")
+      if (button.dataset.docent.startsWith("furnishing-") || ["glass-return-close", "water-close"].includes(button.dataset.docent))
         this.furnishingTouch = {x: event.clientX, y: event.clientY}
       event.preventDefault()
       button.focus({preventScroll: true})
@@ -104,6 +105,11 @@ export class AtRestDocenting {
       if (button) this.operate(button.dataset.docent, button)
     })
     appliance.listen(appliance.root, "keydown", event => {
+      if (event.key === "Escape" && this.waterOpener && this.element("water-panel").contains(event.target)) {
+        event.preventDefault()
+        this.closeWater()
+        return
+      }
       if (event.key === "Escape" && this.glassPlanOpener && this.element("glass-return-panel").contains(event.target)) {
         event.preventDefault()
         this.closeGlassPlan()
@@ -129,6 +135,8 @@ export class AtRestDocenting {
   }
 
   operate(action, button) {
+    if (action === "water-table") return this.openWater(button)
+    if (action === "water-close") return this.closeWater()
     if (action === "glass-return-plan") return this.openGlassPlan(button)
     if (action === "glass-return-close") return this.closeGlassPlan()
     if (this.busy) return
@@ -192,6 +200,32 @@ export class AtRestDocenting {
       this.element("subject").focus({preventScroll: true})
       this.render()
     })
+  }
+
+  openWater(button) {
+    const request = this.waterRequest = {}
+    this.waterOpener = button
+    button.setAttribute("aria-expanded", "true")
+    const section = this.element("water-panel")
+    section.hidden = false
+    section.querySelector("button").focus({preventScroll: true})
+    section.querySelector("[data-water-section]").replaceChildren()
+    const status = section.querySelector("[data-water-status]")
+    status.textContent = "Reading the signed mounting section."
+    const chart = this.appliance.reciprocalNinth ? "B" : "A"
+    this.appliance.sendPreference("at-rest-water-table", {chart}, reply => {
+      if (this.waterRequest !== request) return
+      status.textContent = reply.refusal ?? ""
+      if (reply.water) showMounting(section.querySelector("[data-water-section]"), reply.water)
+    })
+  }
+
+  closeWater() {
+    const opener = this.waterOpener
+    this.waterOpener = this.waterRequest = null
+    this.element("water-panel").hidden = true
+    opener?.setAttribute("aria-expanded", "false")
+    opener?.focus({preventScroll: true})
   }
 
   openGlassPlan(button) {
