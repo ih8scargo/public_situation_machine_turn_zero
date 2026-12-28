@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+December 28 Pacific · **[CR-294 continuing · YT TOWARD YT PINNING THROUGH U13 · common .010 and TWO .015s · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7f5cbdf7a9f2d2815fb14e47d3caeac8545cfe24/docs/correspondencing/cr294-yt-toward-yt-pinning-u13-common-01-two-015s-all-eight-2026-12-28.md)** · Medium XXXVII 5ba2d95b FROM HERE alongside XXVI OVER ACROSS · TRUE Line terminal 1.170 · U13 1.260 · retain appointed measure through both Camera courses · Gobbs f5f7aace under a5e5df8e · FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-294 Bellows Camera · 422a22cf delta and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cd70fd6922cbf385d37007c62c0c3bcff41d16e0/docs/correspondencing/it-work-mobs-cr294-bellows-camera-runtime-2026-12-28.md). Two courses compared. Signed offset and seated Camera distinguished. Ordered marks held. SOUNDING held.
 
 December 28 Pacific · **[CR-294 continuing · Bellows Camera and reciprocal Lily Pads · TWO courses · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/747f14e1b9957e53e4b30559aba81a5018fab2c6/docs/correspondencing/cr294-bellows-camera-lily-pads-two-courses-all-eight-2026-12-28.md)** · Medium XXXVII 5ba2d95b FROM HERE alongside XXVI OVER ACROSS · Wire /02 → /04 → /06 and /08 → /01 → /02 · Compare raw aim and signed LEFT · Gobbs 422a22cf under 3e4e99a1 · FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
