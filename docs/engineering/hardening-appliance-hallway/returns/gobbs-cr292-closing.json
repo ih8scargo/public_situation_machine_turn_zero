@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "9daa17e7cf7a9ae6304fbf8994dd0b47406fd2d4",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-closing.json"
+  },
+  "candidate": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Ordinary current view, selection and focus Return recovered."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Signed Groundward Post, CUBICAL frame comparison and direct Eye/Glass miss retain their separate geometry."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Preserved own /01 opening and authenticated successor; finite /05 trial without own opening."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Physical Post and Seat support, independent B, Fifth Point, returning Light and fitted TENTH remain open."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "31 focused native tests, 355 JavaScript tests and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "82568736a79f3aac7cbad0a12e331632d21bfe0e",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/closing-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Replayed exact Common Diorama Motor Cards 9→8 Return, stable Camera, Standing, receipt and next Tab on three layouts. Ordinary signed Closing Register, /05 Withhold and own /01 successor were separately verified.",
+      "evidence": {
+        "commit": "82568736a79f3aac7cbad0a12e331632d21bfe0e",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/closing-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr292-closing",
+      "served": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "check": "test/browser/cr292_closing_focus.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
