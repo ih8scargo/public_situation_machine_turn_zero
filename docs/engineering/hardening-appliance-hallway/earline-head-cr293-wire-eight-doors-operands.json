@@ -1,0 +1,2487 @@
+{
+  "context": {
+    "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+    "turn": 0,
+    "chart": "A",
+    "owner": "one retained synthetic A",
+    "reverse": [
+      {
+        "door": 1,
+        "maxMatrixDifference": 0
+      },
+      {
+        "door": 8,
+        "maxMatrixDifference": 0
+      },
+      {
+        "door": 7,
+        "maxMatrixDifference": 0
+      },
+      {
+        "door": 6,
+        "maxMatrixDifference": 0
+      },
+      {
+        "door": 5,
+        "maxMatrixDifference": 0
+      },
+      {
+        "door": 4,
+        "maxMatrixDifference": 0
+      },
+      {
+        "door": 3,
+        "maxMatrixDifference": 0
+      },
+      {
+        "door": 2,
+        "maxMatrixDifference": 0
+      }
+    ],
+    "firstRetained": true,
+    "withheld": true,
+    "backFocus": true,
+    "heldMark": {
+      "source": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+      "tip": [
+        5.321871897609963,
+        2.15,
+        -0.6002866292282119
+      ],
+      "actual": null
+    }
+  },
+  "bothCircuitControls": {
+    "forward": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      1,
+      2
+    ],
+    "reverse": [
+      2,
+      1,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2
+    ]
+  },
+  "fixed": {
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "sacral": [
+      3,
+      1.0999999999999999,
+      -3.175
+    ],
+    "eye": [
+      3,
+      1.63,
+      -3
+    ],
+    "camera": [
+      6,
+      6,
+      -2
+    ],
+    "eye_bar": [
+      3,
+      1.63,
+      -1.7
+    ]
+  },
+  "rows": [
+    {
+      "door": 2,
+      "camera": [
+        -0.9486832980505138,
+        0,
+        0.31622776601683805,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.31622776601683805,
+        0,
+        -0.9486832980505138,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "oneCamera": [
+        -0.9486832980505138,
+        0,
+        0.31622776601683766,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.31622776601683766,
+        0,
+        -0.9486832980505138,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "twoCamera": [
+        -0.9486832980505138,
+        0,
+        0.316227766016838,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.316227766016838,
+        0,
+        -0.9486832980505138,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "pockets": [
+        {
+          "ordinal": 1,
+          "center": [
+            3.4743416490252566,
+            1.63,
+            -1.576975052924229
+          ],
+          "outline": [
+            [
+              3.6166441437328336,
+              1.5299999999999998,
+              -1.6244092178267548
+            ],
+            [
+              3.33203915431768,
+              1.5299999999999998,
+              -1.5295408880217032
+            ],
+            [
+              3.33203915431768,
+              1.73,
+              -1.5295408880217032
+            ],
+            [
+              3.6166441437328336,
+              1.73,
+              -1.6244092178267548
+            ]
+          ],
+          "margin": 3.243416490252569
+        },
+        {
+          "ordinal": 2,
+          "center": [
+            4.020794323559794,
+            1.63,
+            0.06238297067938037
+          ],
+          "outline": [
+            [
+              4.16309681826737,
+              1.5299999999999998,
+              0.014948805776854535
+            ],
+            [
+              3.8784918288522165,
+              1.5299999999999998,
+              0.1098171355819062
+            ],
+            [
+              3.8784918288522165,
+              1.73,
+              0.1098171355819062
+            ],
+            [
+              4.16309681826737,
+              1.73,
+              0.014948805776854535
+            ]
+          ],
+          "margin": 1.5153814052327412
+        }
+      ],
+      "visibility": [
+        {
+          "target": 1,
+          "reading": "Exposed at all samples. 5 of 5 rays clear. The offset Camera, centered perimeter and transverse Cupping plane need a signed common transform before a finite material reception.",
+          "pretendThroughRestored": false
+        },
+        {
+          "target": 2,
+          "reading": "Occluded at all samples. 0 of 5 rays clear. The offset Camera, centered perimeter and transverse Cupping plane need a signed common transform before a finite material reception.",
+          "pretendThroughRestored": true
+        }
+      ],
+      "visibleReceivers": {
+        "opening": false,
+        "secondary": false
+      },
+      "ready": [
+        "zero",
+        "within",
+        "along"
+      ],
+      "arrangements": [
+        {
+          "arrangement": "WITHIN",
+          "status": "refused at first fashion action",
+          "pocketOne": "prepared reference",
+          "pocketTwo": "prepared reference",
+          "footings": [
+            null,
+            null
+          ],
+          "closure": null,
+          "nextOpening": null,
+          "firstFailedAction": "Fashion Pocketing ONE in the current framing with the original confirmed FIRST",
+          "cobraMarkSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+          "receiver": null
+        },
+        {
+          "arrangement": "ALONGSIDE WITH",
+          "status": "refused at first fashion action",
+          "pocketOne": "prepared reference",
+          "pocketTwo": "prepared reference",
+          "footings": [
+            null,
+            null
+          ],
+          "closure": null,
+          "nextOpening": null,
+          "firstFailedAction": "Fashion Pocketing ONE in the current framing with the original confirmed FIRST",
+          "cobraMarkSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+          "receiver": null
+        }
+      ],
+      "receivingSquare": [
+        [
+          4.056200738496239,
+          0,
+          1.4967588327594352
+        ],
+        [
+          4.85309470885867,
+          0,
+          1.2311275093052914
+        ],
+        [
+          4.85309470885867,
+          2.05,
+          1.2311275093052914
+        ],
+        [
+          4.056200738496239,
+          2.05,
+          1.4967588327594352
+        ]
+      ],
+      "surveySource": "ROOMING/02",
+      "surveyDirection": [
+        0.948683298050514,
+        0,
+        2.846049894151541
+      ],
+      "priorDoorComparison": {
+        "from": "ROOMING/02",
+        "toward": "ROOMING/02",
+        "degrees": 0,
+        "wrong_order_residual": 0,
+        "residual": 0,
+        "from_first": [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+        ],
+        "turned_to_first": [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+        ],
+        "toward_second": [
+          4.020794323559794,
+          1.63,
+          0.06238297067938037
+        ],
+        "origin_recovered": [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+        ]
+      },
+      "proposedGalleryMark": [
+        4.454647723677454,
+        1.025,
+        1.3639431710323633
+      ],
+      "mountedReceiver": null
+    },
+    {
+      "door": 3,
+      "camera": [
+        -0.8741572761215382,
+        0,
+        -0.4856429311786321,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.4856429311786321,
+        0,
+        -0.8741572761215382,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "oneCamera": [
+        -0.8741572761215377,
+        0,
+        -0.4856429311786324,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.4856429311786324,
+        0,
+        -0.8741572761215377,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "twoCamera": [
+        -0.8741572761215382,
+        0,
+        -0.4856429311786321,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.4856429311786321,
+        0,
+        -0.8741572761215382,
+        0,
+        2.9999999999999996,
+        1.63,
+        -3.0000000000000004,
+        1
+      ],
+      "pockets": [
+        {
+          "ordinal": 1,
+          "center": [
+            2.2715356032320515,
+            1.63,
+            -1.6887640858176935
+          ],
+          "outline": [
+            [
+              2.402659194650282,
+              1.5299999999999998,
+              -1.6159176461408986
+            ],
+            [
+              2.1404120118138206,
+              1.5299999999999998,
+              -1.761610525494488
+            ],
+            [
+              2.1404120118138206,
+              1.73,
+              -1.761610525494488
+            ],
+            [
+              2.402659194650282,
+              1.73,
+              -1.6159176461408986
+            ]
+          ],
+          "margin": 3.6478150704935004
+        },
+        {
+          "ordinal": 2,
+          "center": [
+            1.4323275793635057,
+            1.63,
+            -0.17818964285431171
+          ],
+          "outline": [
+            [
+              1.5634511707817365,
+              1.5299999999999998,
+              -0.105343203177517
+            ],
+            [
+              1.3012039879452755,
+              1.5299999999999998,
+              -0.25103608253110643
+            ],
+            [
+              1.3012039879452755,
+              1.73,
+              -0.25103608253110643
+            ],
+            [
+              1.5634511707817365,
+              1.73,
+              -0.105343203177517
+            ]
+          ],
+          "margin": 1.9197799854736726
+        }
+      ],
+      "visibility": [
+        {
+          "target": 1,
+          "reading": "Exposed at all samples. 5 of 5 rays clear. The offset Camera, centered perimeter and transverse Cupping plane need a signed common transform before a finite material reception.",
+          "pretendThroughRestored": false
+        },
+        {
+          "target": 2,
+          "reading": "Partially occluded across the samples. 2 of 5 rays clear. The offset Camera, centered perimeter and transverse Cupping plane need a signed common transform before a finite material reception.",
+          "pretendThroughRestored": true
+        }
+      ],
+      "visibleReceivers": {
+        "opening": false,
+        "secondary": false
+      },
+      "ready": [
+        "zero",
+        "within",
+        "along"
+      ],
+      "arrangements": [
+        {
+          "arrangement": "WITHIN",
+          "status": "refused at first fashion action",
+          "pocketOne": "prepared reference",
+          "pocketTwo": "prepared reference",
+          "footings": [
+            null,
+            null
+          ],
+          "closure": null,
+          "nextOpening": null,
+          "firstFailedAction": "Fashion Pocketing ONE in the current framing with the original confirmed FIRST",
+          "cobraMarkSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+          "receiver": null
+        },
+        {
+          "arrangement": "ALONGSIDE WITH",
+          "status": "refused at first fashion action",
+          "pocketOne": "prepared reference",
+          "pocketTwo": "prepared reference",
+          "footings": [
+            null,
+            null
+          ],
+          "closure": null,
+          "nextOpening": null,
+          "firstFailedAction": "Fashion Pocketing ONE in the current framing with the original confirmed FIRST",
+          "cobraMarkSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+          "receiver": null
+        }
+      ],
+      "receivingSquare": [
+        [
+          0.39889646060724687,
+          0,
+          0.8171534390640474
+        ],
+        [
+          1.1331885725493385,
+          0,
+          1.2250935012540982
+        ],
+        [
+          1.1331885725493385,
+          2.05,
+          1.2250935012540982
+        ],
+        [
+          0.39889646060724687,
+          2.05,
+          0.8171534390640474
+        ]
+      ],
+      "surveySource": "ROOMING/03",
+      "surveyDirection": [
+        -1.456928793535896,
+        0,
+        2.6224718283646133
+      ],
+      "priorDoorComparison": {
+        "from": "ROOMING/02",
+        "toward": "ROOMING/03",
+        "degrees": -47.48955292199915,
+        "wrong_order_residual": 1.391632416172257,
+        "residual": 0,
+        "from_first": [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+        ],
+        "turned_to_first": [
+          2.2715356032320515,
+          1.63,
+          -1.6887640858176935
+        ],
+        "toward_second": [
+          1.4323275793635057,
+          1.63,
+          -0.17818964285431171
+        ],
+        "origin_recovered": [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+        ]
+      },
+      "proposedGalleryMark": [
+        0.7660425165782927,
+        1.025,
+        1.0211234701590728
+      ],
+      "mountedReceiver": null
+    },
+    {
+      "door": 4,
+      "camera": [
+        -0.19611613513818393,
+        0,
+        -0.98058067569092,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.98058067569092,
+        0,
+        -0.19611613513818393,
+        0,
+        3,
+        1.63,
+        -3.0000000000000004,
+        1
+      ],
+      "oneCamera": [
+        -0.19611613513818393,
+        0,
+        -0.9805806756909202,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.9805806756909202,
+        0,
+        -0.19611613513818393,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "twoCamera": [
+        -0.19611613513818393,
+        0,
+        -0.9805806756909202,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.9805806756909202,
+        0,
+        -0.19611613513818393,
+        0,
+        3,
+        1.63,
+        -2.9999999999999996,
+        1
+      ],
+      "pockets": [
+        {
+          "ordinal": 1,
+          "center": [
+            1.5291289864636197,
+            1.63,
+            -2.705825797292724
+          ],
+          "outline": [
+            [
+              1.558546406734347,
+              1.5299999999999998,
+              -2.5587386959390863
+            ],
+            [
+              1.4997115661928917,
+              1.5299999999999998,
+              -2.852912898646362
+            ],
+            [
+              1.4997115661928917,
+              1.73,
+              -2.852912898646362
+            ],
+            [
+              1.558546406734347,
+              1.73,
+              -2.5587386959390863
+            ]
+          ],
+          "margin": 1.0495097567963922
+        },
+        {
+          "ordinal": 2,
+          "center": [
+            -0.16534882482273883,
+            1.63,
+            -2.3669302350354524
+          ],
+          "outline": [
+            [
+              -0.1359314045520117,
+              1.5299999999999998,
+              -2.2198431336818145
+            ],
+            [
+              -0.19476624509346685,
+              1.5299999999999998,
+              -2.5140173363890908
+            ],
+            [
+              -0.19476624509346685,
+              1.73,
+              -2.5140173363890908
+            ],
+            [
+              -0.1359314045520117,
+              1.73,
+              -2.2198431336818145
+            ]
+          ],
+          "margin": -0.6785253282234356
+        }
+      ],
+      "visibility": [
+        {
+          "target": 1,
+          "reading": "Exposed at all samples. 5 of 5 rays clear. The offset Camera, centered perimeter and transverse Cupping plane need a signed common transform before a finite material reception.",
+          "pretendThroughRestored": false
+        },
+        {
+          "target": 2,
+          "reading": "Exposed at all samples. 5 of 5 rays clear. The offset Camera, centered perimeter and transverse Cupping plane need a signed common transform before a finite material reception.",
+          "pretendThroughRestored": false
+        }
+      ],
+      "visibleReceivers": {
+        "opening": false,
+        "secondary": false
+      },
+      "ready": [
+        "zero",
+        "within",
+        "along"
+      ],
+      "arrangements": [
+        {
+          "arrangement": "WITHIN",
+          "status": "refused at first fashion action",
+          "pocketOne": "prepared reference",
+          "pocketTwo": "prepared reference",
+          "footings": [
+            null,
+            null
+          ],
+          "closure": null,
+          "nextOpening": null,
+          "firstFailedAction": "Fashion Pocketing ONE in the current framing with the original confirmed FIRST",
+          "cobraMarkSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+          "receiver": null
+        },
+        {
+          "arrangement": "ALONGSIDE WITH",
+          "status": "refused at first fashion action",
+          "pocketOne": "prepared reference",
+          "pocketTwo": "prepared reference",
+          "footings": [
+            null,
+            null
+          ],
+          "closure": null,
+          "nextOpening": null,
+          "firstFailedAction": "Fashion Pocketing ONE in the current framing with the original confirmed FIRST",
+          "cobraMarkSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+          "receiver": null
+        }
+      ],
+      "receivingSquare": [
+        [
+          -1.5930398849362701,
+          0,
+          -2.50970966215454
+        ],
+        [
+          -1.4283023314201957,
+          0,
+          -1.6860218945741672
+        ],
+        [
+          -1.4283023314201957,
+          2.05,
+          -1.6860218945741672
+        ],
+        [
+          -1.5930398849362701,
+          2.05,
+          -2.50970966215454
+        ]
+      ],
+      "surveySource": "ROOMING/04",
+      "surveyDirection": [
+        -2.9417420270727606,
+        0,
+        0.588348405414552
+      ],
+      "priorDoorComparison": {
+        "from": "ROOMING/03",
+        "toward": "ROOMING/04",
+        "degrees": -49.63546342690264,
+        "wrong_order_residual": 1.450626695177789,
+        "residual": 0,
+        "from_first": [
+          2.2715356032320515,
+          1.63,
+          -1.6887640858176935
+        ],
+        "turned_to_first": [
+          1.5291289864636197,
+          1.63,
+          -2.705825797292724
+        ],
+        "toward_second": [
+          -0.16534882482273883,
+          1.63,
+          -2.3669302350354524
+        ],
+        "origin_recovered": [
+          2.2715356032320515,
+          1.63,
+          -1.6887640858176935
+        ]
+      },
+      "proposedGalleryMark": [
+        -1.510671108178233,
+        1.025,
+        -2.0978657783643535
+      ],
+      "mountedReceiver": null
+    },
+    {
+      "door": 5,
+      "camera": [
+        0.813733471206735,
+        0,
+        -0.5812381937190965,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.5812381937190965,
+        0,
+        0.813733471206735,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "oneCamera": [
+        0.8137334712067348,
+        0,
+        -0.5812381937190967,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.5812381937190967,
+        0,
+        0.8137334712067348,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "twoCamera": [
+        0.8137334712067348,
+        0,
+        -0.5812381937190967,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.5812381937190967,
+        0,
+        0.8137334712067348,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "pockets": [
+        {
+          "ordinal": 1,
+          "center": [
+            2.128142709421355,
+            1.63,
+            -4.2206002068101025
+          ],
+          "outline": [
+            [
+              2.006082688740345,
+              1.5299999999999998,
+              -4.133414477752238
+            ],
+            [
+              2.250202730102365,
+              1.5299999999999998,
+              -4.307785935867967
+            ],
+            [
+              2.250202730102365,
+              1.73,
+              -4.307785935867967
+            ],
+            [
+              2.006082688740345,
+              1.73,
+              -4.133414477752238
+            ]
+          ],
+          "margin": 2.8011626335213133
+        },
+        {
+          "ordinal": 2,
+          "center": [
+            1.1237427179212052,
+            1.63,
+            -5.626760194910311
+          ],
+          "outline": [
+            [
+              1.001682697240195,
+              1.5299999999999998,
+              -5.539574465852446
+            ],
+            [
+              1.2458027386022152,
+              1.5299999999999998,
+              -5.713945923968176
+            ],
+            [
+              1.2458027386022152,
+              1.73,
+              -5.713945923968176
+            ],
+            [
+              1.001682697240195,
+              1.73,
+              -5.539574465852446
+            ]
+          ],
+          "margin": 1.0731275485014855
+        }
+      ],
+      "visibility": [
+        {
+          "target": 1,
+          "reading": "Occluded at all samples. 0 of 5 rays clear. The offset Camera, centered perimeter and transverse Cupping plane need a signed common transform before a finite material reception.",
+          "pretendThroughRestored": true
+        },
+        {
+          "target": 2,
+          "reading": "Occluded at all samples. 0 of 5 rays clear. The offset Camera, centered perimeter and transverse Cupping plane need a signed common transform before a finite material reception.",
+          "pretendThroughRestored": true
+        }
+      ],
+      "visibleReceivers": {
+        "opening": false,
+        "secondary": false
+      },
+      "ready": [
+        "zero",
+        "within",
+        "along"
+      ],
+      "arrangements": [
+        {
+          "arrangement": "WITHIN",
+          "status": "refused at first fashion action",
+          "pocketOne": "prepared reference",
+          "pocketTwo": "prepared reference",
+          "footings": [
+            null,
+            null
+          ],
+          "closure": null,
+          "nextOpening": null,
+          "firstFailedAction": "Fashion Pocketing ONE in the current framing with the original confirmed FIRST",
+          "cobraMarkSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+          "receiver": null
+        },
+        {
+          "arrangement": "ALONGSIDE WITH",
+          "status": "refused at first fashion action",
+          "pocketOne": "prepared reference",
+          "pocketTwo": "prepared reference",
+          "footings": [
+            null,
+            null
+          ],
+          "closure": null,
+          "nextOpening": null,
+          "firstFailedAction": "Fashion Pocketing ONE in the current framing with the original confirmed FIRST",
+          "cobraMarkSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+          "receiver": null
+        }
+      ],
+      "receivingSquare": [
+        [
+          0.6680723667989854,
+          0,
+          -6.9872940089130005
+        ],
+        [
+          -0.015463749014672012,
+          0,
+          -6.49905392618896
+        ],
+        [
+          -0.015463749014672012,
+          2.05,
+          -6.49905392618896
+        ],
+        [
+          0.6680723667989854,
+          2.05,
+          -6.9872940089130005
+        ]
+      ],
+      "surveySource": "ROOMING/05",
+      "surveyDirection": [
+        -1.7437145811572894,
+        0,
+        -2.441200413620205
+      ],
+      "priorDoorComparison": {
+        "from": "ROOMING/04",
+        "toward": "ROOMING/05",
+        "degrees": -65.77225468204584,
+        "wrong_order_residual": 1.8765463679841055,
+        "residual": 0,
+        "from_first": [
+          1.5291289864636195,
+          1.63,
+          -2.7058257972927233
+        ],
+        "turned_to_first": [
+          2.128142709421355,
+          1.63,
+          -4.2206002068101025
+        ],
+        "toward_second": [
+          1.1237427179212052,
+          1.63,
+          -5.626760194910311
+        ],
+        "origin_recovered": [
+          1.5291289864636195,
+          1.63,
+          -2.7058257972927233
+        ]
+      },
+      "proposedGalleryMark": [
+        0.32630430889215667,
+        1.025,
+        -6.74317396755098
+      ],
+      "mountedReceiver": null
+    },
+    {
+      "door": 6,
+      "camera": [
+        0.9191450300180579,
+        0,
+        0.3939192985791677,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.3939192985791677,
+        0,
+        0.9191450300180579,
+        0,
+        3,
+        1.63,
+        -2.9999999999999996,
+        1
+      ],
+      "oneCamera": [
+        0.9191450300180577,
+        0,
+        0.393919298579168,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.393919298579168,
+        0,
+        0.9191450300180577,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "twoCamera": [
+        0.9191450300180577,
+        0,
+        0.39391929857916796,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.39391929857916796,
+        0,
+        0.9191450300180577,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "pockets": [
+        {
+          "ordinal": 1,
+          "center": [
+            3.590878947868752,
+            1.63,
+            -4.3787175450270865
+          ],
+          "outline": [
+            [
+              3.4530071933660436,
+              1.5299999999999998,
+              -4.437805439813962
+            ],
+            [
+              3.7287507023714603,
+              1.5299999999999998,
+              -4.319629650240212
+            ],
+            [
+              3.7287507023714603,
+              1.73,
+              -4.319629650240212
+            ],
+            [
+              3.4530071933660436,
+              1.73,
+              -4.437805439813962
+            ]
+          ],
+          "margin": 2.3078865529319543
+        },
+        {
+          "ordinal": 2,
+          "center": [
+            4.271585316479955,
+            1.63,
+            -5.967032405119893
+          ],
+          "outline": [
+            [
+              4.133713561977246,
+              1.5299999999999998,
+              -6.026120299906768
+            ],
+            [
+              4.409457070982663,
+              1.5299999999999998,
+              -5.907944510333017
+            ],
+            [
+              4.409457070982663,
+              1.73,
+              -5.907944510333017
+            ],
+            [
+              4.133713561977246,
+              1.73,
+              -6.026120299906768
+            ]
+          ],
+          "margin": 0.5798514679121265
+        }
+      ],
+      "visibility": [
+        {
+          "target": 1,
+          "reading": "Occluded at all samples. 0 of 5 rays clear. The offset Camera, centered perimeter and transverse Cupping plane need a signed common transform before a finite material reception.",
+          "pretendThroughRestored": true
+        },
+        {
+          "target": 2,
+          "reading": "Occluded at all samples. 0 of 5 rays clear. The offset Camera, centered perimeter and transverse Cupping plane need a signed common transform before a finite material reception.",
+          "pretendThroughRestored": true
+        }
+      ],
+      "visibleReceivers": {
+        "opening": false,
+        "secondary": false
+      },
+      "ready": [
+        "zero",
+        "within",
+        "along"
+      ],
+      "arrangements": [
+        {
+          "arrangement": "WITHIN",
+          "status": "refused at first fashion action",
+          "pocketOne": "prepared reference",
+          "pocketTwo": "prepared reference",
+          "footings": [
+            null,
+            null
+          ],
+          "closure": null,
+          "nextOpening": null,
+          "firstFailedAction": "Fashion Pocketing ONE in the current framing with the original confirmed FIRST",
+          "cobraMarkSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+          "receiver": null
+        },
+        {
+          "arrangement": "ALONGSIDE WITH",
+          "status": "refused at first fashion action",
+          "pocketOne": "prepared reference",
+          "pocketTwo": "prepared reference",
+          "footings": [
+            null,
+            null
+          ],
+          "closure": null,
+          "nextOpening": null,
+          "firstFailedAction": "Fashion Pocketing ONE in the current framing with the original confirmed FIRST",
+          "cobraMarkSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+          "receiver": null
+        }
+      ],
+      "receivingSquare": [
+        [
+          5.198069686071755,
+          0,
+          -7.0626210326798144
+        ],
+        [
+          4.425987860856586,
+          0,
+          -7.393513243486316
+        ],
+        [
+          4.425987860856586,
+          2.05,
+          -7.393513243486316
+        ],
+        [
+          5.198069686071755,
+          2.05,
+          -7.0626210326798144
+        ]
+      ],
+      "surveySource": "ROOMING/06",
+      "surveyDirection": [
+        1.181757895737503,
+        0,
+        -2.757435090054173
+      ],
+      "priorDoorComparison": {
+        "from": "ROOMING/05",
+        "toward": "ROOMING/06",
+        "degrees": -58.73626830562257,
+        "wrong_order_residual": 1.6949229605732443,
+        "residual": 0,
+        "from_first": [
+          2.128142709421356,
+          1.63,
+          -4.2206002068101025
+        ],
+        "turned_to_first": [
+          3.590878947868752,
+          1.63,
+          -4.3787175450270865
+        ],
+        "toward_second": [
+          4.271585316479955,
+          1.63,
+          -5.967032405119893
+        ],
+        "origin_recovered": [
+          2.128142709421356,
+          1.63,
+          -4.2206002068101025
+        ]
+      },
+      "proposedGalleryMark": [
+        4.812028773464171,
+        1.025,
+        -7.228067138083065
+      ],
+      "mountedReceiver": null
+    },
+    {
+      "door": 7,
+      "camera": [
+        0.5368754921931593,
+        0,
+        0.8436614877321076,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.8436614877321076,
+        0,
+        0.5368754921931593,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "oneCamera": [
+        0.5368754921931593,
+        0,
+        0.8436614877321076,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.8436614877321076,
+        0,
+        0.5368754921931593,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "twoCamera": [
+        0.5368754921931592,
+        0,
+        0.8436614877321076,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.8436614877321076,
+        0,
+        0.5368754921931592,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "pockets": [
+        {
+          "ordinal": 1,
+          "center": [
+            4.265492231598161,
+            1.63,
+            -3.805313238289739
+          ],
+          "outline": [
+            [
+              4.184960907769188,
+              1.5299999999999998,
+              -3.9318624614495548
+            ],
+            [
+              4.346023555427135,
+              1.5299999999999998,
+              -3.678764015129923
+            ],
+            [
+              4.346023555427135,
+              1.73,
+              -3.678764015129923
+            ],
+            [
+              4.184960907769188,
+              1.73,
+              -3.9318624614495548
+            ]
+          ],
+          "margin": 5.01920240520265
+        },
+        {
+          "ordinal": 2,
+          "center": [
+            5.723368882279267,
+            1.63,
+            -4.733052925086806
+          ],
+          "outline": [
+            [
+              5.642837558450294,
+              1.5299999999999998,
+              -4.859602148246622
+            ],
+            [
+              5.803900206108242,
+              1.5299999999999998,
+              -4.60650370192699
+            ],
+            [
+              5.803900206108242,
+              1.73,
+              -4.60650370192699
+            ],
+            [
+              5.642837558450294,
+              1.73,
+              -4.859602148246622
+            ]
+          ],
+          "margin": 3.291167320182822
+        }
+      ],
+      "visibility": [
+        {
+          "target": 1,
+          "reading": "Exposed at all samples. 5 of 5 rays clear. The offset Camera, centered perimeter and transverse Cupping plane need a signed common transform before a finite material reception.",
+          "pretendThroughRestored": false
+        },
+        {
+          "target": 2,
+          "reading": "Exposed at all samples. 5 of 5 rays clear. The offset Camera, centered perimeter and transverse Cupping plane need a signed common transform before a finite material reception.",
+          "pretendThroughRestored": false
+        }
+      ],
+      "visibleReceivers": {
+        "opening": false,
+        "secondary": false
+      },
+      "ready": [
+        "zero",
+        "within",
+        "along"
+      ],
+      "arrangements": [
+        {
+          "arrangement": "WITHIN",
+          "status": "refused at first fashion action",
+          "pocketOne": "prepared reference",
+          "pocketTwo": "prepared reference",
+          "footings": [
+            null,
+            null
+          ],
+          "closure": null,
+          "nextOpening": null,
+          "firstFailedAction": "Fashion Pocketing ONE in the current framing with the original confirmed FIRST",
+          "cobraMarkSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+          "receiver": null
+        },
+        {
+          "arrangement": "ALONGSIDE WITH",
+          "status": "refused at first fashion action",
+          "pocketOne": "prepared reference",
+          "pocketTwo": "prepared reference",
+          "footings": [
+            null,
+            null
+          ],
+          "closure": null,
+          "nextOpening": null,
+          "firstFailedAction": "Fashion Pocketing ONE in the current framing with the original confirmed FIRST",
+          "cobraMarkSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+          "receiver": null
+        }
+      ],
+      "receivingSquare": [
+        [
+          7.1063305502888205,
+          0,
+          -5.115289439241047
+        ],
+        [
+          6.655355136846566,
+          0,
+          -5.823965088936018
+        ],
+        [
+          6.655355136846566,
+          2.05,
+          -5.823965088936018
+        ],
+        [
+          7.1063305502888205,
+          2.05,
+          -5.115289439241047
+        ]
+      ],
+      "surveySource": "ROOMING/07",
+      "surveyDirection": [
+        2.5309844631963223,
+        0,
+        -1.610626476579478
+      ],
+      "priorDoorComparison": {
+        "from": "ROOMING/06",
+        "toward": "ROOMING/07",
+        "degrees": -34.33021719550332,
+        "wrong_order_residual": 1.0199770619515458,
+        "residual": 0,
+        "from_first": [
+          3.5908789478687515,
+          1.63,
+          -4.3787175450270865
+        ],
+        "turned_to_first": [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+        ],
+        "toward_second": [
+          5.723368882279267,
+          1.63,
+          -4.733052925086806
+        ],
+        "origin_recovered": [
+          3.5908789478687515,
+          1.63,
+          -4.3787175450270865
+        ]
+      },
+      "proposedGalleryMark": [
+        6.880842843567693,
+        1.025,
+        -5.469627264088532
+      ],
+      "mountedReceiver": null
+    },
+    {
+      "door": 8,
+      "camera": [
+        -0.09053574604251846,
+        0,
+        0.995893206467704,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.995893206467704,
+        0,
+        -0.09053574604251846,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "oneCamera": [
+        -0.09053574604251913,
+        0,
+        0.9958932064677039,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.9958932064677039,
+        0,
+        -0.09053574604251913,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "twoCamera": [
+        -0.0905357460425189,
+        0,
+        0.995893206467704,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.995893206467704,
+        0,
+        -0.0905357460425189,
+        0,
+        2.9999999999999996,
+        1.63,
+        -3,
+        1
+      ],
+      "pockets": [
+        {
+          "ordinal": 1,
+          "center": [
+            4.493839809701556,
+            1.63,
+            -2.864196380936222
+          ],
+          "outline": [
+            [
+              4.507420171607934,
+              1.5299999999999998,
+              -3.0135803619063775
+            ],
+            [
+              4.480259447795179,
+              1.5299999999999998,
+              -2.7148123999660667
+            ],
+            [
+              4.480259447795179,
+              1.73,
+              -2.7148123999660667
+            ],
+            [
+              4.507420171607934,
+              1.73,
+              -3.0135803619063775
+            ]
+          ],
+          "margin": 4.022680508593631
+        },
+        {
+          "ordinal": 2,
+          "center": [
+            6.214778211410643,
+            1.63,
+            -2.707747435326305
+          ],
+          "outline": [
+            [
+              6.228358573317021,
+              1.5299999999999998,
+              -2.8571314162964607
+            ],
+            [
+              6.201197849504265,
+              1.5299999999999998,
+              -2.55836345435615
+            ],
+            [
+              6.201197849504265,
+              1.73,
+              -2.55836345435615
+            ],
+            [
+              6.228358573317021,
+              1.73,
+              -2.8571314162964607
+            ]
+          ],
+          "margin": 2.2946454235738027
+        }
+      ],
+      "visibility": [
+        {
+          "target": 1,
+          "reading": "Exposed at all samples. 5 of 5 rays clear. The offset Camera, centered perimeter and transverse Cupping plane need a signed common transform before a finite material reception.",
+          "pretendThroughRestored": false
+        },
+        {
+          "target": 2,
+          "reading": "Exposed at all samples. 5 of 5 rays clear. The offset Camera, centered perimeter and transverse Cupping plane need a signed common transform before a finite material reception.",
+          "pretendThroughRestored": false
+        }
+      ],
+      "visibleReceivers": {
+        "opening": false,
+        "secondary": false
+      },
+      "ready": [
+        "zero",
+        "within",
+        "along"
+      ],
+      "arrangements": [
+        {
+          "arrangement": "WITHIN",
+          "status": "refused at first fashion action",
+          "pocketOne": "prepared reference",
+          "pocketTwo": "prepared reference",
+          "footings": [
+            null,
+            null
+          ],
+          "closure": null,
+          "nextOpening": null,
+          "firstFailedAction": "Fashion Pocketing ONE in the current framing with the original confirmed FIRST",
+          "cobraMarkSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+          "receiver": null
+        },
+        {
+          "arrangement": "ALONGSIDE WITH",
+          "status": "refused at first fashion action",
+          "pocketOne": "prepared reference",
+          "pocketTwo": "prepared reference",
+          "footings": [
+            null,
+            null
+          ],
+          "closure": null,
+          "nextOpening": null,
+          "firstFailedAction": "Fashion Pocketing ONE in the current framing with the original confirmed FIRST",
+          "cobraMarkSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+          "receiver": null
+        }
+      ],
+      "receivingSquare": [
+        [
+          7.543083736413579,
+          0,
+          -2.1652604214879787
+        ],
+        [
+          7.6191337630892955,
+          0,
+          -3.0018107149208504
+        ],
+        [
+          7.6191337630892955,
+          2.05,
+          -3.0018107149208504
+        ],
+        [
+          7.543083736413579,
+          2.05,
+          -2.1652604214879787
+        ]
+      ],
+      "surveySource": "ROOMING/08",
+      "surveyDirection": [
+        2.987679619403112,
+        0,
+        0.2716072381275554
+      ],
+      "priorDoorComparison": {
+        "from": "ROOMING/07",
+        "toward": "ROOMING/08",
+        "degrees": -37.665621198583295,
+        "wrong_order_residual": 1.1156462143056074,
+        "residual": 0,
+        "from_first": [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+        ],
+        "turned_to_first": [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+        ],
+        "toward_second": [
+          6.214778211410643,
+          1.63,
+          -2.707747435326305
+        ],
+        "origin_recovered": [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+        ]
+      },
+      "proposedGalleryMark": [
+        7.581108749751437,
+        1.025,
+        -2.5835355682044145
+      ],
+      "mountedReceiver": null
+    },
+    {
+      "door": 1,
+      "camera": [
+        -0.6332377902572628,
+        0,
+        0.773957299203321,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.773957299203321,
+        0,
+        -0.6332377902572628,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "oneCamera": [
+        -0.6332377902572628,
+        0,
+        0.7739572992033209,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.7739572992033209,
+        0,
+        -0.6332377902572628,
+        0,
+        3,
+        1.63,
+        -3,
+        1
+      ],
+      "twoCamera": [
+        -0.6332377902572628,
+        0,
+        0.7739572992033211,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.7739572992033211,
+        0,
+        -0.6332377902572628,
+        0,
+        2.9999999999999996,
+        1.63,
+        -3,
+        1
+      ],
+      "pockets": [
+        {
+          "ordinal": 1,
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "outline": [
+            [
+              4.255921617343571,
+              1.5299999999999998,
+              -2.1662369094946037
+            ],
+            [
+              4.065950280266392,
+              1.5299999999999998,
+              -1.9340497197336075
+            ],
+            [
+              4.065950280266392,
+              1.73,
+              -1.9340497197336075
+            ],
+            [
+              4.255921617343571,
+              1.73,
+              -2.1662369094946037
+            ]
+          ],
+          "margin": 5.606335201775948
+        },
+        {
+          "ordinal": 2,
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "outline": [
+            [
+              5.593346984674097,
+              1.5299999999999998,
+              -1.0719797907696276
+            ],
+            [
+              5.403375647596919,
+              1.5299999999999998,
+              -0.8397926010086314
+            ],
+            [
+              5.403375647596919,
+              1.73,
+              -0.8397926010086314
+            ],
+            [
+              5.593346984674097,
+              1.73,
+              -1.0719797907696276
+            ]
+          ],
+          "margin": 3.8783001167561197
+        }
+      ],
+      "visibility": [
+        {
+          "target": 1,
+          "reading": "Exposed at all samples. 5 of 5 rays clear. The offset Camera, centered perimeter and transverse Cupping plane need a signed common transform before a finite material reception.",
+          "pretendThroughRestored": false
+        },
+        {
+          "target": 2,
+          "reading": "Exposed at all samples. 5 of 5 rays clear. The offset Camera, centered perimeter and transverse Cupping plane need a signed common transform before a finite material reception.",
+          "pretendThroughRestored": false
+        }
+      ],
+      "visibleReceivers": {
+        "opening": true,
+        "secondary": true
+      },
+      "ready": [
+        "zero",
+        "within",
+        "along"
+      ],
+      "arrangements": [
+        {
+          "arrangement": "WITHIN",
+          "status": "refused at first fashion action",
+          "pocketOne": "prepared reference",
+          "pocketTwo": "prepared reference",
+          "footings": [
+            null,
+            null
+          ],
+          "closure": null,
+          "nextOpening": null,
+          "firstFailedAction": "Fashion Pocketing ONE in the current framing with the original confirmed FIRST",
+          "cobraMarkSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+          "receiver": null
+        },
+        {
+          "arrangement": "ALONGSIDE WITH",
+          "status": "refused at first fashion action",
+          "pocketOne": "prepared reference",
+          "pocketTwo": "prepared reference",
+          "footings": [
+            null,
+            null
+          ],
+          "closure": null,
+          "nextOpening": null,
+          "firstFailedAction": "Fashion Pocketing ONE in the current framing with the original confirmed FIRST",
+          "cobraMarkSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+          "receiver": null
+        }
+      ],
+      "receivingSquare": [
+        [
+          6.294243704427226,
+          0,
+          0.23795590084880286
+        ],
+        [
+          6.826163448243326,
+          0,
+          -0.41216823048198653
+        ],
+        [
+          6.826163448243326,
+          2.05,
+          -0.41216823048198653
+        ],
+        [
+          6.294243704427226,
+          2.05,
+          0.23795590084880286
+        ]
+      ],
+      "surveySource": "ROOMING/01",
+      "surveyDirection": [
+        2.321871897609963,
+        0,
+        1.8997133707717881
+      ],
+      "priorDoorComparison": {
+        "from": "ROOMING/08",
+        "toward": "ROOMING/01",
+        "degrees": -34.094977954765554,
+        "wrong_order_residual": 1.0131961395009639,
+        "residual": 0,
+        "from_first": [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+        ],
+        "turned_to_first": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "toward_second": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "origin_recovered": [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+        ]
+      },
+      "proposedGalleryMark": [
+        6.560203576335276,
+        1.025,
+        -0.08710616481659184
+      ],
+      "mountedReceiver": null
+    }
+  ],
+  "native": {
+    "square": {
+      "flat": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        [
+          1.0,
+          2.4,
+          -5.0
+        ]
+      ],
+      "center": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "pinning_origin": "XT TOWARD YT"
+    },
+    "legs": {
+      "ROOMING/01": {
+        "offset": [
+          1.3374253673305265,
+          0.0,
+          1.0942571187249763
+        ],
+        "from": "ROOMING/08",
+        "signed_residuals": {
+          "doubled": [
+            1.3374253673305265,
+            0.0,
+            1.0942571187249763
+          ],
+          "existing": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "omitted": [
+            -1.3374253673305265,
+            0.0,
+            -1.0942571187249763
+          ],
+          "reversed": [
+            -2.674850734661053,
+            0.0,
+            -2.1885142374499527
+          ]
+        },
+        "signed_inverse": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.493839809701556,
+            1.63,
+            -2.864196380936222
+          ]
+        ],
+        "inverse_residual": 0.0,
+        "eye_residual": 0.0
+      },
+      "ROOMING/02": {
+        "offset": [
+          0.546452674534537,
+          0.0,
+          1.6393580236036094
+        ],
+        "from": "ROOMING/01",
+        "signed_residuals": {
+          "doubled": [
+            0.546452674534537,
+            0.0,
+            1.6393580236036094
+          ],
+          "existing": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "omitted": [
+            -0.546452674534537,
+            0.0,
+            -1.6393580236036094
+          ],
+          "reversed": [
+            -1.092905349069074,
+            0.0,
+            -3.2787160472072188
+          ]
+        },
+        "signed_inverse": [
+          [
+            3.4743416490252566,
+            1.63,
+            -1.576975052924229
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "inverse_residual": 0.0,
+        "eye_residual": 0.0
+      },
+      "ROOMING/03": {
+        "offset": [
+          -0.8392080238685458,
+          0.0,
+          1.5105744429633818
+        ],
+        "from": "ROOMING/02",
+        "signed_residuals": {
+          "doubled": [
+            -0.8392080238685458,
+            0.0,
+            1.510574442963382
+          ],
+          "existing": [
+            0.0,
+            0.0,
+            2.220446049250313e-16
+          ],
+          "omitted": [
+            0.8392080238685458,
+            0.0,
+            -1.5105744429633816
+          ],
+          "reversed": [
+            1.6784160477370917,
+            0.0,
+            -3.0211488859267632
+          ]
+        },
+        "signed_inverse": [
+          [
+            2.2715356032320515,
+            1.63,
+            -1.6887640858176933
+          ],
+          [
+            3.4743416490252566,
+            1.63,
+            -1.576975052924229
+          ]
+        ],
+        "inverse_residual": 0.0,
+        "eye_residual": 0.0
+      },
+      "ROOMING/04": {
+        "offset": [
+          -1.6944778112863585,
+          0.0,
+          0.3388955622572718
+        ],
+        "from": "ROOMING/03",
+        "signed_residuals": {
+          "doubled": [
+            -1.6944778112863588,
+            0.0,
+            0.3388955622572718
+          ],
+          "existing": [
+            -2.220446049250313e-16,
+            0.0,
+            0.0
+          ],
+          "omitted": [
+            1.6944778112863583,
+            0.0,
+            -0.3388955622572718
+          ],
+          "reversed": [
+            3.388955622572717,
+            0.0,
+            -0.6777911245145436
+          ]
+        },
+        "signed_inverse": [
+          [
+            1.5291289864636195,
+            1.63,
+            -2.705825797292724
+          ],
+          [
+            2.2715356032320515,
+            1.63,
+            -1.6887640858176933
+          ]
+        ],
+        "inverse_residual": 0.0,
+        "eye_residual": 0.0
+      },
+      "ROOMING/05": {
+        "offset": [
+          -1.0043999915001498,
+          0.0,
+          -1.4061599881002085
+        ],
+        "from": "ROOMING/04",
+        "signed_residuals": {
+          "doubled": [
+            -1.0043999915001498,
+            0.0,
+            -1.4061599881002085
+          ],
+          "existing": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "omitted": [
+            1.0043999915001498,
+            0.0,
+            1.4061599881002085
+          ],
+          "reversed": [
+            2.0087999830002996,
+            0.0,
+            2.812319976200417
+          ]
+        },
+        "signed_inverse": [
+          [
+            2.128142709421355,
+            1.63,
+            -4.2206002068101025
+          ],
+          [
+            1.5291289864636193,
+            1.63,
+            -2.705825797292724
+          ]
+        ],
+        "inverse_residual": 2.220446049250313e-16,
+        "eye_residual": 0.0
+      },
+      "ROOMING/06": {
+        "offset": [
+          0.6807063686112027,
+          0.0,
+          -1.5883148600928063
+        ],
+        "from": "ROOMING/05",
+        "signed_residuals": {
+          "doubled": [
+            0.6807063686112027,
+            0.0,
+            -1.5883148600928063
+          ],
+          "existing": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "omitted": [
+            -0.6807063686112027,
+            0.0,
+            1.5883148600928063
+          ],
+          "reversed": [
+            -1.3614127372224054,
+            0.0,
+            3.1766297201856126
+          ]
+        },
+        "signed_inverse": [
+          [
+            3.590878947868752,
+            1.63,
+            -4.3787175450270865
+          ],
+          [
+            2.128142709421355,
+            1.63,
+            -4.2206002068101025
+          ]
+        ],
+        "inverse_residual": 0.0,
+        "eye_residual": 0.0
+      },
+      "ROOMING/07": {
+        "offset": [
+          1.457876650681106,
+          0.0,
+          -0.9277396867970671
+        ],
+        "from": "ROOMING/06",
+        "signed_residuals": {
+          "doubled": [
+            1.457876650681106,
+            0.0,
+            -0.9277396867970671
+          ],
+          "existing": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "omitted": [
+            -1.457876650681106,
+            0.0,
+            0.9277396867970671
+          ],
+          "reversed": [
+            -2.915753301362212,
+            0.0,
+            1.8554793735941342
+          ]
+        },
+        "signed_inverse": [
+          [
+            4.265492231598161,
+            1.63,
+            -3.805313238289739
+          ],
+          [
+            3.590878947868752,
+            1.63,
+            -4.3787175450270865
+          ]
+        ],
+        "inverse_residual": 4.440892098500626e-16,
+        "eye_residual": 0.0
+      },
+      "ROOMING/08": {
+        "offset": [
+          1.7209384017090867,
+          0.0,
+          0.15644894560991673
+        ],
+        "from": "ROOMING/07",
+        "signed_residuals": {
+          "doubled": [
+            1.7209384017090867,
+            0.0,
+            0.15644894560991673
+          ],
+          "existing": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "omitted": [
+            -1.7209384017090867,
+            0.0,
+            -0.15644894560991673
+          ],
+          "reversed": [
+            -3.4418768034181735,
+            0.0,
+            -0.31289789121983347
+          ]
+        },
+        "signed_inverse": [
+          [
+            4.493839809701556,
+            1.63,
+            -2.864196380936222
+          ],
+          [
+            4.265492231598161,
+            1.63,
+            -3.805313238289739
+          ]
+        ],
+        "inverse_residual": 0.0,
+        "eye_residual": 0.0
+      }
+    },
+    "surveyed_bearings": {
+      "ROOMING/01": 50.71059313749963,
+      "ROOMING/02": 18.434948822921996,
+      "ROOMING/03": -29.054604099077164,
+      "ROOMING/04": -78.69006752597981,
+      "ROOMING/05": -144.4623222080256,
+      "ROOMING/06": 156.8014094863518,
+      "ROOMING/07": 122.47119229084849,
+      "ROOMING/08": 84.80557109226517
+    },
+    "circuit": {
+      "source": "ROOMING/02",
+      "angular_residual": 3.180554681463517e-15,
+      "beginning": [
+        3.4743416490252566,
+        1.63,
+        -1.576975052924229
+      ],
+      "ending": [
+        3.4743416490252566,
+        1.63,
+        -1.576975052924229
+      ],
+      "position_residual": 0.0
+    },
+    "raw_square_diagonal": [
+      4.0,
+      0.0,
+      -4.0
+    ],
+    "raw_square_diagonal_norm": 5.656854249492381,
+    "diagonal_unit": [
+      0.7071067811865475,
+      0.0,
+      -0.7071067811865475
+    ],
+    "physical_diagonal_binding": null
+  },
+  "reciprocalArithmetic": {
+    "neutralDelta": "0.0024768584451631687",
+    "pitchExcess": "0.002975731389140126",
+    "between": "0.0004988729439769573",
+    "tenfold": "0.0049887294397695730",
+    "directedRemaining": [
+      "0.0000112705602304270",
+      "-0.0000112705602304270"
+    ],
+    "combinedUnelected": "0.0000225411204608540",
+    "displayRemaining": ".000011270560",
+    "displayCombined": ".000022541120",
+    "actualCommonPoint": null,
+    "actualTenfoldPlacement": null
+  },
+  "separateLocalControls": {
+    "ownDoor": "ROOMING/01",
+    "address": [
+      0.15,
+      -0.1
+    ],
+    "nextPrepared": true,
+    "cancelled": true,
+    "ninth": {
+      "ceiling": {
+        "normal": [
+          0,
+          -1,
+          0
+        ],
+        "b": [
+          6,
+          3.0199999999999996,
+          -5.6
+        ],
+        "a": [
+          3,
+          6,
+          -2
+        ],
+        "qualification": {
+          "refusal": "At the occupied Table, finish two authored occasions in one tunnel before inspecting the whole PRETEND ceiling.",
+          "qualified": false
+        },
+        "prepared": true
+      },
+      "opening": {
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "b": [
+          6,
+          3.0199999999999996,
+          -5.6
+        ],
+        "a": [
+          3,
+          6,
+          -2
+        ],
+        "mounted_entry": null,
+        "next_approaching_ceiling": [
+          3,
+          12,
+          -2
+        ],
+        "eligible_native": false,
+        "prepared": true
+      },
+      "acquired": false
+    },
+    "dryReclasp": true,
+    "turn": 0,
+    "firstRetained": true
+  }
+}

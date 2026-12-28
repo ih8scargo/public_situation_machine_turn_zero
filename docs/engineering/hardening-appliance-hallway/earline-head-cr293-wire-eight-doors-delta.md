@@ -1,0 +1,36 @@
+# CR-293 EIGHT Doors · TWO Pocketings · EARLINE FROM HERE · Head A · Station 27
+
+**AT REST YELLOW · TURN ZERO · TOWARD Gobbs 28 and Medium XXXVII 6b297397 at 32.** Governing AGENTS blob `c9bc20a032c235f3db411e3c1671ece7ea894244`. The newer verified entering seal `847503e286c8b5423b39da6ca459d5e7b7ee3fd5` served `ba8366d145a20feb4776ec14920b58aa657522e7` in local Cloud on `/machine/at-rest`. Its immediate backout is `901a44e96e7cf1273101d68d0ddd0aca0a58029d` under `0b9a387842f7af14934c3fb6503c37db5c9817fd`. [Charge §27](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed5e436d529ea0c5d46586e9943d52fdecd09677/docs/correspondencing/cr293-wire-all-eight-gallery-doors-two-pocketings-1275-2026-12-28.md#s27) · [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8162444304) · [Entering seal](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/847503e286c8b5423b39da6ca459d5e7b7ee3fd5/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-bodily-readiness-return.md)
+
+## Sixteen A courses from the retained FIRST
+
+I used one retained synthetic A owner with confirmed FIRST in /01, entered Gallery Regard from /02, then used ordinary Next through /03→/04→/05→/06→/07→/08→/01→/02. Previous completed the reverse circuit without a reset. Both forward and reverse returned the current Camera matrix to its starting value. At each door I selected Prepared Pocketing 1 → 2 → 1. The first Camera returned to the same matrix when reselected, the prepared centers remained recoverable, and both targets had their own finite signed sight comparison. For blocked lines I exercised PRETEND THROUGH and restored the material sightline.
+
+Each intended WITHIN or ALONGSIDE WITH course hit the same first failure. With this original confirmed FIRST, the Gallery supplies prepared Pocketing targets but has no action to fashion Pocketing ONE inside that door's RE-STEPPING framing. Both rows per door are marked blocked there. Adjusting the second arranged Pocketing, arrival order of the two Footings, joint closure, mark issuance and opening UP OVER were unreachable in the paired course. The isolated NINTH controls below have their own scope. [Sixteen-row evidence, bearings, finite openings and recorded inverses](earline-head-cr293-wire-eight-doors-operands.json)
+
+| A Door | Seated clear sample rays, ONE / TWO | WITHIN | ALONGSIDE WITH |
+| --- | --- | --- | --- |
+| /01 | 5 / 5 | Blocked at first fashioning | Blocked at first fashioning |
+| /02 | 5 / 0 | Blocked at first fashioning | Blocked at first fashioning |
+| /03 | 5 / 2 | Blocked at first fashioning | Blocked at first fashioning |
+| /04 | 5 / 5 | Blocked at first fashioning | Blocked at first fashioning |
+| /05 | 0 / 0 | Blocked at first fashioning | Blocked at first fashioning |
+| /06 | 0 / 0 | Blocked at first fashioning | Blocked at first fashioning |
+| /07 | 5 / 5 | Blocked at first fashioning | Blocked at first fashioning |
+| /08 | 5 / 5 | Blocked at first fashioning | Blocked at first fashioning |
+
+Every Door offered the three prospective Regardings at TURN ZERO. I elected TURN TWO directly, then WITHIN, then BACK to the TURN ZERO control with focus restored. At /02 I chose 1.275, changed the line’s PRETEND office to FROM DOWN UNDER, restored UP, withheld and re-clasped the original comparison. Gallery Withhold and BACK restored the initial Camera, FIRST TOUCH, FIRST, selected Thing and focus. The prepared COB tip remained `(5.321871898,2.15,−.600286629)` from `ResponsiveApproach.cob_base/2`. The surveyed Door proposal moved with its own Door. Actual COB issuance remained NIL.
+
+## Additional ordinary controls
+
+Outside the Gallery reader, **Prepare next Pocketing FROM WITHIN** was available on the owner's original /01. I entered `[+.15,−.10]`, observed the pending successor, and used **Return to prior view** to cancel it and recover FIRST. The prepared successor has its own route and no simultaneous WITHIN/ALONGSIDE WITH arrangement on this cut.
+
+In NINTH **Ceiling and Flooring**, I prepared the preceding Ceiling. The succeeding Flooring became available after electing Pocketing 1. Preparing it yielded equal reference A coordinates and opposite face normals. The ceiling qualification and acquisition stayed false. Cancel cleared the preview. A separate **RE-CLASP without material** retained FIRST and TURN ZERO. These are reversible NINTH comparisons. The Gallery still lacks linked controls for two Footings, the closure Conditioning and an independently set opening above the original framing. [Observed /01 and NINTH controls](earline-head-cr293-wire-eight-doors-operands.json)
+
+## Fixed, moving and TWO .005s
+
+The fixed Seat `(3,1,−3)`, Sacral `(3,1.1,−3.175)`, Eye `(3,1.63,−3)` and invariant Table Camera `(6,6,−2)` stayed available alongside the moving surveyed Door and active view. The native accumulated /02 residual was zero in position and approximately `3.18e−15°`. In the existing relative course the operand taking the composed first center to the second uses each door’s filed displacement. I compared its existing, omitted, reversed and doubled application. At /01 the actual filed vector was `(+1.337425367,0,+1.094257119)`. The existing residual was zero, omission gave the negative vector, reversal twice that negative vector, and doubling the original positive vector. The corresponding inverse and vectors for all eight are in the operands. The native Square's diagonal from its first to opposite corner is `(4,0,−4)`, length `4√2`, with center `(3,2.4,−3)`. No signed binding established that diagonal as a placement correction to the individual Door or receiving frame. The /01 and /05 surveyed angles retain +50.710593137° and −144.462322208°, with 15.172915346° after reversing /05. [Ordinary relative course source](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ba8366d145a20feb4776ec14920b58aa657522e7/lib/public_situation_machine_turn_zero/architecture/at_rest_gallery_course.ex)
+
+Using the filed A −45° rise and neutral plan distance at their returned precision, the difference between pitch excess and neutral δ is `.0004988729439769573`. Its tenfold trial is `.0049887294397695730`. The signed remaining distances are ±`.0000112705602304270`, with combined magnitude `.0000225411204608540`. The Human-carried display remains .000011270560 each and .000022541120 combined. 1.275 is their arithmetic midpoint. The physical common point and tenfold placement remain NIL. The current signed .01 identity is available in the three prospective readings, with no supported material debit or CUBICAL Letter Caging placement. The two .04 intervals in the PRINT overlap arithmetically by .015 and have centers separated by .025. THE LAWFUL QUADRANGLING MENTING retains its signed Square source, with physical S-E-A-M continuity held.
+
+**First furnishing TOWARD 28 and 32.** Connect a reversible first Pocketing editor to the selected Gallery Door and retained FIRST. The paired Footings and two Conditionings need their first signed reads in that same frame. This Return records A on the sealed .01 build. Consequential TURN, operative SOUNDING, material LOCK, acceptance and release remain held.
