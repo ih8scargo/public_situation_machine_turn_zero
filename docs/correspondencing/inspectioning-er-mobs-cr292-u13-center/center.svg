@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 490" width="980" height="490" font-family="sans-serif" font-size="17" fill="#163147">
+<title>Station 30 • U13 centered unit trial and independent normal</title>
+<rect width="980" height="490" fill="#faf7ef"/>
+<text x="36" y="42" font-size="24" font-weight="bold">30    /    U13 • Signed local trial in A and B</text>
+<text x="36" y="72">Bar b →      •      Letter s →      •      reciprocal r ←      /      equal units assumed</text>
+<path stroke="#daa135" stroke-width="26" d="M100 149H880"/>
+<path stroke="#176460" stroke-width="26" d="M115 149H865"/>
+<path stroke="#a6e1d4" stroke-width="26" d="M475 149H505"/>
+<path stroke="#163147" stroke-dasharray="4 3" d="M490 109V216"/>
+<g text-anchor="middle">
+<text x="100" y="120">b 0</text><text x="490" y="101">b 13 • s 12.5 • r 13</text><text x="880" y="120">b 26</text>
+<text x="115" y="190">s 0</text><text x="865" y="190">s 25</text>
+<text x="100" y="220">r 26</text><text x="880" y="220">r 0</text>
+<text x="490" y="243">U13 spans b 12.5 to 13.5   /   gold ends ½ each</text>
+</g>
+<path stroke="#abc1bf" d="M36 268H944"/>
+<path fill="#cde9e1" stroke="#176460" d="M55 331l102 -30 96 30 -102 30Z"/>
+<path stroke="#176460" stroke-width="2" d="M55 331H253M157 301L151 361"/>
+<path stroke="#be6627" stroke-width="3" d="M154 431V331l-7 12m7 -12 7 12"/>
+<circle cx="154" cy="331" r="4"/><circle cx="154" cy="431" r="4"/>
+<text x="171" y="431">O</text><text x="167" y="391">+n</text><text x="262" y="335">+x</text><text x="176" y="307">+y</text>
+<text x="355" y="316" font-weight="bold">ONE UP OVER   /   local section only</text>
+<text x="355" y="353">O + t n     •     x ⟂ y     •     n = x × y</text>
+<text x="355" y="389">0 ≤ t ≤ 1     •     trial face at t = 1</text>
+<text x="355" y="425">World origin, scale and receiving side still open.</text>
+<text x="36" y="470" font-size="14">CR-292    /    INDEPENDENT INSPECTIONING-ER MOBS    /    AT REST YELLOW    /    TURN ZERO</text>
+</svg>
