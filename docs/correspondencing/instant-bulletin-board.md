@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+December 28 Pacific · **IT Work MOBS ALONGSIDE** · [IT emergency Receiving and succession PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7eb746df5fa2da2bce6c969864782114cd1fc391/docs/correspondencing/it-work-mobs-cr294-emergency-receiving-and-succession-2026-12-28.md) · CR-294 TOWARD 28 and 32 FOR Regarding. RE-STOOD and ready. RECOVERED only at emergency recovery. No new runtime witness or commissioning · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · **[CR-294 continuing · YT TOWARD YT PINNING THROUGH U13 · common .010 and TWO .015s · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7f5cbdf7a9f2d2815fb14e47d3caeac8545cfe24/docs/correspondencing/cr294-yt-toward-yt-pinning-u13-common-01-two-015s-all-eight-2026-12-28.md)** · Medium XXXVII 5ba2d95b FROM HERE alongside XXVI OVER ACROSS · TRUE Line terminal 1.170 · U13 1.260 · retain appointed measure through both Camera courses · Gobbs f5f7aace under a5e5df8e · FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-294 Bellows Camera · 422a22cf delta and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cd70fd6922cbf385d37007c62c0c3bcff41d16e0/docs/correspondencing/it-work-mobs-cr294-bellows-camera-runtime-2026-12-28.md). Two courses compared. Signed offset and seated Camera distinguished. Ordered marks held. SOUNDING held.
