@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 460" style="font:16px sans-serif;fill:#173d51">
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#c1d8da" fill="none"/></pattern><pattern id="plan" href="#grid" x="20" y="20"/></defs>
+<text x="40" y="25">A • X →   Y ↑   /   section z = −3</text>
+<text x="515" y="25">A • Z →   X ↑   /   plan y = 0</text>
+<g fill="url(#grid)" stroke="#164461" stroke-width="2">
+<rect x="40" y="80" width="320" height="320"/><rect x="80" y="160" width="240" height="240"/>
+<rect fill="url(#plan)" x="500" y="60" width="320" height="320"/><rect fill="url(#plan)" x="540" y="100" width="240" height="240"/>
+<path d="M200 80V400 M500 220H820" stroke-dasharray="5 5"/>
+<path d="M520 400V160H1000V400Z M760 160V400" fill-rule="evenodd" stroke-dasharray="7 4" fill="none" stroke="#bd652b"/>
+<path d="M580 360V200H740V360Z M820 360V200H980V360Z M60 400H220" stroke="#038579" fill="#038579" fill-opacity=".12" stroke-width="5"/>
+<path d="M140 400V160" stroke-width="5"/><path stroke="#b84723" d="M140 400V330" stroke-width="5"/>
+<path stroke="#038579" stroke-width="5" d="M40 80H360M40 400H360"/></g>
+<g fill="#bd5423"><circle cx="140" cy="330" r="5"/><text x="151" y="326">1.750 trial</text><circle cx="760" cy="280" r="6"/></g>
+<text x="45" y="68">8   ceiling ↓ −Y</text><text x="48" y="425">0   floor ↑ +Y</text>
+<text x="150" y="148">Post 6</text><text x="85" y="260">4 × 8</text><text x="235" y="260">4 × 8</text>
+<text x="530" y="89">EIGHT</text><text x="555" y="126">fixed SIX</text>
+<text x="615" y="260">HERE</text><text x="865" y="260">NEXT</text>
+<text x="575" y="315">14 / 16 inside SIX</text><text x="675" y="438">FIFTH • trial at (3,1.75,0)</text>
+<text x="505" y="152" fill="#bd5423">centered SIX × 2  →  12 continues off sheet</text>
+<text x="40" y="454">RE-STEPPING   ↑ support ?    ↓ receiver ?   /   unplaced</text></svg>
