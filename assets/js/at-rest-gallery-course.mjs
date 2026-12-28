@@ -1,3 +1,4 @@
+import {galleryFraming} from "./at-rest-gallery-framing.mjs"
 import {drawbridgeCourse} from "./at-rest-drawbridge.mjs"
 
 const courses = new WeakMap()
@@ -79,7 +80,8 @@ function mount(host, binding) {
   const controls = [start, next, withhold, back, sampleCamera]
   const roundabout = roundaboutCourse()
   const drawbridge = drawbridgeCourse()
-  box.replaceChildren(...controls, status, sample, roundabout.host, drawbridge.host, report, residuals, detail)
+  const framing = galleryFraming(mode => drawbridge.regard(mode))
+  box.replaceChildren(...controls, status, sample, roundabout.host, framing.host, drawbridge.host, report, residuals, detail)
 
   function returnTwo(close) {
     if (latest.commands.pending()) return
@@ -125,6 +127,7 @@ function mount(host, binding) {
       packet.sequence[index] !== latest.door
     roundabout.update(packet, latest)
     drawbridge.update(latest, packet != null)
+    framing.update(latest)
     if (!packet) return
     const scene = packet.charts[latest.chart]
     const row = scene.tuple[latest.door]
@@ -179,6 +182,7 @@ function mount(host, binding) {
     else {
       roundabout.clear()
       drawbridge.reset()
+      framing.close()
     }
   }
   function reset() {

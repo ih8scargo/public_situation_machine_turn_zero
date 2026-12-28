@@ -1,0 +1,234 @@
+const doors = Array.from({length:8}, (_, i) => `ROOMING/0${i + 1}`)
+const number = value => value == null ? "NIL" : Number(value.toFixed(9))
+const point = value => value ? "(" + value.map(number).join(", ") + ")" : "NIL"
+
+function tag(name, text = "") {
+  const node = document.createElement(name)
+  node.textContent = text
+  return node
+}
+
+function labeled(label, input) {
+  const node = tag("label", label + " ")
+  node.append(input)
+  return node
+}
+
+function select(options) {
+  const input = tag("select")
+  for (const [value, label] of options) input.append(new Option(label, value))
+  return input
+}
+
+function numeric(min, max, step) {
+  const input = tag("input")
+  Object.assign(input, {type:"number", min, max, step})
+  return input
+}
+
+function button(label, action) {
+  const control = tag("button", label)
+  control.type = "button"
+  control.onclick = action
+  return control
+}
+
+function pocketEditor(ordinal, apply) {
+  const name = ordinal === "first" ? "ONE" : "TWO"
+  const host = tag("fieldset")
+  const fields = {
+    across:numeric(-1, 1, "any"), up:numeric(-1, 1, "any"), depth:numeric(-1, 1, "any"),
+    foot:numeric(0, 3, "any")
+  }
+  const reading = tag("p")
+  reading.dataset.framingPocket = ordinal
+  const place = button(`Place Pocketing ${name}`, () =>
+    apply(ordinal, Object.fromEntries(Object.entries(fields).map(([id, input]) => [id, input.valueAsNumber]))))
+  host.append(tag("legend", `Pocketing ${name} · PRETEND framing`),
+    labeled(`Across ${name}`, fields.across), labeled(`Up ${name}`, fields.up),
+    labeled(`Depth ${name}`, fields.depth), labeled(`Footing ${name} elevation`, fields.foot), place, reading)
+  return {host, sync(draft) { for (const [id, input] of Object.entries(fields)) input.value = draft[id] },
+    show(p) {
+      reading.textContent = `${p.id} · filed source ${p.source} · trial center ${point(p.center)}. Trial aperture ${p.outline.map(point).join(" → ")} · original ${p.original.map(point).join(" → ")}. Footing ${point(p.footprint.point)} · trial rounding radius ${p.footprint.radius} · actual support NIL.`
+    }}
+}
+
+export function galleryFraming(regard) {
+  const host = tag("details")
+  host.dataset.galleryFraming = ""
+  const summary = tag("summary", "All eight Doors · fashion TWO Pocketings")
+  const door = select(doors.map(id => [id, id]))
+  const arrangement = select([["within", "WITHIN"], ["alongside", "ALONGSIDE WITH"]])
+  const rule = select([["first", "Either Footing reaches ceiling"], ["both", "Both Footings reach ceiling"]])
+  const ceiling = numeric(0, 3, "any")
+  const opening = numeric(0, 3, "any")
+  const identity = tag("p")
+  identity.dataset.framingIdentity = ""
+  const status = tag("p")
+  status.setAttribute("role", "status")
+  const relation = tag("p")
+  relation.dataset.framingRelation = ""
+  const closure = tag("p")
+  closure.dataset.framingClosure = ""
+  const next = tag("p")
+  next.dataset.framingOpening = ""
+  const diagonal = tag("p")
+  diagonal.dataset.framingDiagonal = ""
+  const midpoint = tag("p")
+  midpoint.dataset.framingMidpoint = ""
+  const first = pocketEditor("first", setPocket)
+  const second = pocketEditor("second", setPocket)
+  const work = tag("div")
+  work.hidden = true
+  const visit = button("Visit succeeding framing UP OVER", () => {
+    if (!packet || pending || frameView === "succeeding") return
+    savedView = latest.commands.capture()
+    request(packet.draft, "succeeding", "Succeeding framing · PRETEND", false, result => latest.commands.lookFraming(result.render.next))
+  })
+  const back = button("BACK to current framing", () => {
+    if (!packet || pending || frameView === "current") return
+    request(packet.draft, "current", "Returned to the current framing.", false, () => {
+      if (savedView) latest.commands.restore(savedView)
+      savedView = null
+      visit.focus({preventScroll:true})
+    })
+  })
+
+  work.append(labeled("Pocketing arrangement", arrangement), first.host, second.host, relation,
+    labeled("Closure ceiling", ceiling), labeled("Closure rule", rule),
+    button("Set closure Conditioning", () => edit({ceiling:ceiling.valueAsNumber, rule:rule.value}, "Closure Conditioning compared.")),
+    closure, labeled("Succeeding opening elevation", opening),
+    button("Set succeeding opening Conditioning", () => edit({opening:opening.valueAsNumber}, "Opening Conditioning compared.")),
+    next, visit, back, diagonal, midpoint,
+    ...[["zero", "Regard TURN ZERO"], ["within", "Regard TURN ONE · WITHIN"], ["along", "Regard TURN TWO · ALONG WITH"]].map(
+      ([mode, label]) => button(label, () => regard(mode))),
+    button("Withhold framing", () => {
+      if (pending) return
+      if (savedView) latest.commands.restore(savedView)
+      savedView = null
+      frameView = "current"
+      latest.commands.paintFraming(null)
+      status.textContent = "Withheld at the retained Door. Earlier draft retained."
+      visit.disabled = false
+      back.disabled = true
+    }),
+    button("Re-clasp prepared framing", () => {
+      if (pending) return
+      if (savedView) latest.commands.restore(savedView)
+      savedView = null
+      request(null, "current", "Prepared framing re-clasped.", true)
+    }),
+    button("BACK to Gallery bearings", () => {
+      close()
+      summary.focus({preventScroll:true})
+    }))
+  host.append(summary, labeled("Approach surveyed Door", door), identity, status, work)
+
+  let latest
+  let packet
+  let pending
+  let savedView
+  let frameView = "current"
+  const drafts = new Map()
+
+  function setPocket(which, fields) {
+    edit({[which]:fields}, `Pocketing ${which === "first" ? "ONE" : "TWO"} placed in PRETEND.`)
+  }
+
+  function edit(fields, feedback) {
+    if (!packet) return
+    request({...packet.draft, ...fields}, frameView, feedback)
+  }
+
+  function request(draft, view = "current", feedback = "", sync = false, apply) {
+    if (!latest?.commands.touch || pending || latest.commands.pending() || !host.open) return
+    const active = pending = {}
+    const {holding, occasion} = latest.commands.touch
+    latest.commands.frame({draft, view, holding, occasion, chart:latest.chart}, reply => {
+      if (pending !== active) return
+      pending = null
+      if (reply.refusal) {
+        status.textContent = reply.refusal
+        return
+      }
+      packet = reply.framing
+      frameView = packet.view
+      drafts.set(latest.door, packet.draft)
+      if (sync) syncFields()
+      render()
+      apply?.(packet)
+      status.textContent = feedback || packet.first_refusal
+    })
+  }
+
+  function syncFields() {
+    const d = packet.draft
+    first.sync(d.first)
+    second.sync(d.second)
+    arrangement.value = d.arrangement
+    rule.value = d.rule
+    ceiling.value = d.ceiling
+    opening.value = d.opening
+  }
+
+  function render() {
+    const r = packet
+    work.hidden = !r
+    if (!r) {
+      identity.textContent = ""
+      return
+    }
+    const c = r.closure
+    const o = r.opening
+    const q = r.relation
+    const m = r.midpoint
+    identity.textContent = `${r.door} · ${r.chart} · ${r.owner} · FIRST TOUCH ${r.occasion} · surveyed bearing ${number(r.bearing)}° · Eye ${point(r.eye)} toward ${point(r.camera_target)}. Receiving aperture ${r.native_receiver.map(point).join(" → ")}. ${r.view === "current" ? "Current" : "Succeeding"} framing.`
+    first.show(r.first)
+    second.show(r.second)
+    relation.textContent = `${q.arrangement} · enclosure margins ${point(q.margin)} · signed planar gap ${point(q.separation)} · depth ${number(q.depth)} · enclosed ${q.enclosed ? "yes" : "no"} · common edge ${q.common_edge ? "yes" : "no"} · projected overlap ${q.projected_overlap ? "yes" : "no"}. Loaded interference NIL.`
+    closure.textContent = `Ceiling ${number(c.elevation)} · signed Footing distances ${point(c.distances)} · ${c.order} at equal further travel · ${c.rule === "both" ? "Both required" : "Either sufficient"} · trial condition ${c.ready ? "reached" : "held"}. Prospective mark ${point(c.prospective)} from ${c.mark_basis} · displayed trial mark ${point(c.displayed)}. Prepared COB ${point(r.mark.prepared)} · actual ${point(r.mark.actual)} · ${r.mark.source}.`
+    next.textContent = `Succeeding opening ${number(o.elevation)} · signed gap or overlap ${number(o.gap)} · inverse ${number(o.inverse)} · trial positions ${o.next_centers.map(point).join(" / ")}. Parents ${o.parents.join(" + ")}. Actual preceding Purchase and succeeding Stitching NIL.`
+    diagonal.textContent = `Fixed Seat ${point(r.local_seat)} · Stanchion ${r.fixed_stanchion.map(point).join(" → ")} · axis ${point(r.fixed_axis)}. Pocket frame axes ${r.axes.map(point).join(" / ")} · surveyed pivot ${number(r.pivot_degrees)}°, inverse ${number(r.inverse_degrees)}°, residual ${number(r.pivot_inverse)}. Native Pocket offset ${point(r.diagonal.measured)} · Square trial ${point(r.diagonal.proposal)} from two ${number(r.diagonal.leg)} legs. Residuals ${r.diagonal.controls.map(item => `${item.kind} ${point(item.residual)}`).join(" / ")}. Fitted transform and CUBICAL Caging retaining face NIL.`
+    midpoint.textContent = `Two .005s THROUGH 1.275 · computed arrivals ${m.below.toFixed(12)} and ${m.above.toFixed(12)} · signed remainders ${m.remaining_here.toFixed(12)} and ${m.remaining_across.toFixed(12)} · combined ${m.remaining_total.toFixed(12)}. The .04 centers are 1.250 and 1.275. Arithmetic overlap ${m.seam_overlap}. Physical registration NIL.`
+    visit.disabled = r.view === "succeeding"
+    back.disabled = r.view === "current"
+    latest.commands.paintFraming(r.render)
+  }
+
+  function close() {
+    if (savedView) latest?.commands.restore(savedView)
+    pending = packet = savedView = null
+    frameView = "current"
+    latest?.commands.paintFraming(null)
+    work.hidden = true
+    host.open = false
+  }
+
+  arrangement.onchange = () => edit({arrangement:arrangement.value}, "Arrangement compared.")
+  door.onchange = () => {
+    if (latest.commands.pending()) return
+    pending = null
+    latest.commands.navigate(door.value, door)
+  }
+  host.ontoggle = () => {
+    if (host.open) request(drafts.get(latest.door) ?? null, "current", "", true)
+    else close()
+  }
+
+  return {host, close, update(current) {
+    const changedDoor = !latest || current.door !== latest.door
+    const changedChart = !latest || current.chart !== latest.chart
+    latest = current
+    door.value = current.door
+    host.hidden = !current.commands.touch
+    if (host.open && (changedDoor || changedChart)) {
+      pending = null
+      if (changedDoor) {
+        packet = savedView = null
+        frameView = "current"
+        work.hidden = true
+      }
+      request(drafts.get(current.door) ?? null, frameView, "", true)
+    }
+  }}
+}

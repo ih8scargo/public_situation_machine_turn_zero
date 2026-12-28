@@ -101,6 +101,7 @@ export function drawbridgeCourse() {
   let packet
   let pending
   let available = false
+  let requestedRegard
 
   function request(operation, focus = false, passageChange = null, office = null, mode = null, returnRegard = false) {
     if (!available || pending || !host.open) return
@@ -156,6 +157,11 @@ export function drawbridgeCourse() {
       }
       status.textContent = feedback[operation] ?? "Current FIRST TOUCH · prepared Drawbridge."
       if (focus) status.focus({preventScroll:true})
+      if (requestedRegard) {
+        const next = requestedRegard
+        requestedRegard = null
+        request(packet.choice ? "preview" : "read", true, null, null, next)
+      }
     })
   }
 
@@ -275,7 +281,7 @@ export function drawbridgeCourse() {
   }
 
   function reset() {
-    pending = packet = savedView = null
+    pending = packet = savedView = requestedRegard = null
     latest?.commands.paintDrawbridge(null)
     status.textContent = row.textContent = marks.textContent = ""
     table.textContent = halves.textContent = filed.textContent = glass.textContent = ""
@@ -287,11 +293,20 @@ export function drawbridgeCourse() {
   host.ontoggle = () => {
     if (host.open) {
       savedView = latest.commands.capture()
-      request("read")
+      const next = requestedRegard
+      requestedRegard = null
+      request("read", Boolean(next), null, null, next)
     } else reset()
   }
 
-  return {host, reset, update(current, ready) {
+  return {host, reset, regard(mode) {
+    if (!available) return
+    if (host.open && !pending) request(packet?.choice ? "preview" : "read", true, null, null, mode)
+    else {
+      requestedRegard = mode
+      host.open = true
+    }
+  }, update(current, ready) {
     const changed = latest && (current.door !== latest.door || current.commands.touch?.occasion !== latest.commands.touch?.occasion)
     if (changed) reset()
     const chartChanged = latest && current.chart !== latest.chart
