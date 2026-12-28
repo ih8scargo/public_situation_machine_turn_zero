@@ -1851,6 +1851,8 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-292 Horse Stanchion · EARLINE FROM HERE · Head A · Station 27.** [Worked Return](earline-head-cr292-horse-stanchion-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-horse-stanchion-worked/return.json).
 
+- **CR-292 FIVE Presentationing Screens · EARLINE FROM HERE · Head A · Station 27.** [Receiving](earline-head-cr292-five-screens-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-five-screens-receiving/return.json).
+
 - **CR-292 Horse Stanchion · EARLINE FROM HERE · Head A · Station 27.** [Receiving](earline-head-cr292-horse-stanchion-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-horse-stanchion-receiving/return.json).
 
 - **CR-292 NAV-STEPPING · EARLINE FROM HERE · Head A · Station 27.** [Receiving](earline-head-cr292-nav-stepping-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-nav-stepping-receiving/return.json).
