@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="550" viewBox="0 0 760 550">
+<rect width="760" height="550" fill="#faf8ef"/>
+<g font-family="DejaVu Sans,sans-serif" font-size="13" fill="#173041">
+<text x="28" y="32" font-size="19" font-weight="bold">29   /   B 05      Glass return in depth</text>
+<text x="28" y="57">Native +Z →     +Y ↑     125 px / unit     •     X projected out</text>
+<path stroke="#afbbb9" stroke-dasharray="4 4" d="M135 80V470 M25 345H430 M25 470H430"/>
+<path stroke="#367178" stroke-width="3" d="M380.75 88.75V251.25"/>
+<path stroke="#233e53" stroke-width="2" d="M383.75 88.75V251.25 M135 266.25L385 170"/>
+<path stroke="#bf7520" stroke-width="2" stroke-dasharray="6 4" d="M380.75 171.636L135 77.022"/>
+<path stroke="#b03830" fill="none" stroke-width="2" d="M380.75 171.636L113.125 332.5 30 382.46"/>
+<path stroke="#147865" fill="none" stroke-width="3" stroke-dasharray="4 3" d="M113.125 332.5L135 345V470"/>
+<path stroke="#476487" stroke-width="2" d="M188.75 439.375L205.625 443.75V470"/>
+<g fill="#173041"><circle cx="135" cy="266.25" r="4"/><circle cx="113.125" cy="332.5" r="4"/><circle cx="135" cy="345" r="4"/><circle cx="135" cy="470" r="4"/><circle cx="380.75" cy="171.636" r="4"/></g>
+<text x="52" y="265">Eye</text><text x="41" y="326">Sacral</text><text x="147" y="363">Seat</text><text x="40" y="490">Ground datum</text>
+<text x="222" y="450">Toe +.210</text><text x="223" y="490">Landinging</text>
+<text x="179" y="85" fill="#98611d">Mirror rises</text><text x="399" y="167">Glass</text>
+<text x="473" y="106" font-weight="bold">First surface</text>
+<text x="473" y="129">Z −1.034   /   Y 2.38691</text>
+<text x="473" y="192" fill="#b03830" font-weight="bold">Trial aim at Sacral</text>
+<text x="473" y="215">At Z −3 it passes above</text>
+<text x="473" y="236">Seat by .205189 and</text>
+<text x="473" y="257">Ground by 1.205189.</text>
+<text x="473" y="313" fill="#147865" font-weight="bold">Two further legs</text>
+<text x="473" y="337">Dashed through solid stock.</text>
+<text x="473" y="358">No clear passage proved.</text>
+<text x="473" y="418" font-weight="bold">Feet at X 3 ± .175</text>
+<text x="473" y="441">Both project to one trace.</text>
+<text x="473" y="462">Support remains open.</text>
+<text x="28" y="528">CR-293    /    EARLINE Tail B     •     Trial geometry only     •     File point NIL     •     TURN ZERO</text>
+</g></svg>
