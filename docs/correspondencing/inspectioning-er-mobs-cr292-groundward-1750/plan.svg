@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="900" viewBox="0 0 1180 900" font-family="sans-serif" font-size="16" fill="#17364c"><title>Groundward, CAP correspondences and finite Door tests</title><rect width="1180" height="900" fill="#fcfaf3"/>
+<text x="36" y="49" font-size="28" fill="#17364c">30    /    Groundward • signed comparisons at TURN ZERO</text>
+<text x="36" y="82" font-size="18" fill="#17364c">01    PLAN A    /    +Z ↑    +X →</text>
+<polyline fill="none" stroke="#b37d21" stroke-width="2" stroke-dasharray="6 4" points="82.5,616.5 410.5,616.5 410.5,288.5 82.5,288.5 82.5,616.5"/>
+<polyline fill="none" stroke="#b44327" stroke-width="2" stroke-dasharray="5 3" points="123.5,575.5 369.5,575.5 369.5,329.5 123.5,329.5 123.5,575.5"/>
+<polyline fill="none" stroke="#17364c" stroke-width="2" stroke-dasharray="none" points="62,350 308,350 308,104 62,104 62,350"/>
+<polyline fill="none" stroke="#17364c" stroke-width="2" stroke-dasharray="none" points="62,596 308,596 308,350 62,350 62,596"/>
+<polyline fill="none" stroke="#007467" stroke-width="2" stroke-dasharray="none" points="103,555 267,555 267,391 103,391 103,555"/>
+<text x="80" y="135" font-size="16" fill="#17364c">NEXT   6 × 6</text>
+<text x="78" y="589" font-size="16" fill="#17364c">HERE   6 × 6</text>
+<text x="247" y="540" font-size="14" fill="#007467">FOUR</text>
+<circle cx="185" cy="473" r="4" fill="#17364c"/>
+<text x="191" y="466" font-size="14" fill="#17364c">H</text>
+<circle cx="246.5" cy="452.5" r="4" fill="#b44327"/>
+<text x="252.5" y="445.5" font-size="14" fill="#b44327">M</text>
+<circle cx="308" cy="432" r="4" fill="#17364c"/>
+<text x="314" y="425" font-size="14" fill="#17364c">T</text>
+<circle cx="185" cy="350" r="4" fill="#17364c"/>
+<text x="191" y="343" font-size="14" fill="#17364c">I trial</text>
+<polyline fill="none" stroke="#007467" stroke-width="1.6" stroke-dasharray="none" points="185,473 330.9683466297463,353.57135275748027"/>
+<circle cx="330.9683466297463" cy="353.57135275748027" r="4" fill="#007467"/>
+<text x="336.9683466297463" y="348.57135275748027" font-size="14" fill="#007467">01</text>
+<polyline fill="none" stroke="#007467" stroke-width="1.6" stroke-dasharray="none" points="185,473 75.37847666457843,626.4701326695902"/>
+<circle cx="75.37847666457843" cy="626.4701326695902" r="4" fill="#007467"/>
+<text x="81.37847666457843" y="621.4701326695902" font-size="14" fill="#007467">05</text>
+<polyline fill="none" stroke="#b44327" stroke-width="2" stroke-dasharray="none" points="417.62152333542156,278.52986733040984 330.9683466297463,353.57135275748027"/>
+<circle cx="417.62152333542156" cy="278.52986733040984" r="4" fill="#b44327"/>
+<text x="315.62152333542156" y="269.52986733040984" font-size="14" fill="#b44327">M turn of 05</text>
+<text x="42" y="665" font-size="16" fill="#b44327">Fixed SIX</text>
+<text x="160" y="665" font-size="16" fill="#b37d21">Fixed EIGHT</text>
+<text x="42" y="691" font-size="16" fill="#17364c">The two shell cuts exchange about M.</text>
+<text x="42" y="714" font-size="16" fill="#17364c">The Door centers miss by 2.795849.</text>
+<text x="510" y="82" font-size="18" fill="#17364c">02    CAP    /    same stock, two signed readings</text>
+<text x="510" y="113" font-size="16" fill="#17364c">A rises from y = 0 to 1.750. B descends from Z = .4 to −1.35.</text>
+<text x="510" y="145" font-size="16" fill="#007467">Pair             A (x, z)                         B (X, Y)                   top UV</text>
+<text x="510" y="178" font-size="16" fill="#17364c">A1 ↔ B1</text>
+<text x="640" y="178" font-size="16" fill="#17364c">(2.65, -3.34)</text>
+<text x="855" y="178" font-size="16" fill="#17364c">(5.65, 1.68)</text>
+<text x="1048" y="178" font-size="16" fill="#17364c">[0, 0]</text>
+<text x="510" y="207" font-size="16" fill="#17364c">A2 ↔ B2</text>
+<text x="640" y="207" font-size="16" fill="#17364c">(3.35, -3.34)</text>
+<text x="855" y="207" font-size="16" fill="#17364c">(6.35, 1.68)</text>
+<text x="1048" y="207" font-size="16" fill="#17364c">[1, 0]</text>
+<text x="510" y="236" font-size="16" fill="#17364c">A3 ↔ B3</text>
+<text x="640" y="236" font-size="16" fill="#17364c">(3.35, -3.40)</text>
+<text x="855" y="236" font-size="16" fill="#17364c">(6.35, 1.62)</text>
+<text x="1048" y="236" font-size="16" fill="#17364c">[1, 1]</text>
+<text x="510" y="265" font-size="16" fill="#17364c">A4 ↔ B4</text>
+<text x="640" y="265" font-size="16" fill="#17364c">(2.65, -3.40)</text>
+<text x="855" y="265" font-size="16" fill="#17364c">(5.65, 1.62)</text>
+<text x="1048" y="265" font-size="16" fill="#17364c">[0, 1]</text>
+<text x="510" y="305" font-size="16" fill="#b44327">All four vertical lines graze the stock. No owner mate is filed.</text>
+<text x="510" y="361" font-size="18" fill="#17364c">03    /01 FINITE DOOR    /    UV</text>
+<polyline fill="none" stroke="#17364c" stroke-width="2" stroke-dasharray="none" points="824,655 926,655 926,538 824,538 824,655"/>
+<polyline fill="none" stroke="#b37d21" stroke-width="1.2" stroke-dasharray="4 4" points="538.4000000000001,561.97096 977.0,561.97096"/>
+<circle cx="723.5230024213075" cy="561.9707317073171" r="5" fill="#b44327"/>
+<text x="715.5230024213075" y="549.9707317073171" font-size="14" fill="#b44327">H</text>
+<circle cx="957.5330720197408" cy="561.9707317073171" r="5" fill="#b44327"/>
+<text x="966.5330720197408" y="566.9707317073171" font-size="14" fill="#b44327">turned H</text>
+<circle cx="957.5330720197408" cy="417.7604897695019" r="5" fill="#b44327"/>
+<text x="799.5330720197408" y="422.7604897695019" font-size="14" fill="#b44327">aim via turned 05</text>
+<circle cx="875.0000000000001" cy="561.9707317073171" r="5" fill="#007467"/>
+<text x="844.0000000000001" y="524.9707317073171" font-size="14" fill="#007467">+15.17°</text>
+<circle cx="547.9975636766333" cy="561.9707317073171" r="5" fill="#b44327"/>
+<text x="524.9975636766333" y="548.9707317073171" font-size="14" fill="#b44327">−15.17°</text>
+<circle cx="875.0" cy="596.5" r="5" fill="#007467"/>
+<text x="854.0" y="619.5" font-size="14" fill="#007467">direct</text>
+<text x="510" y="704" font-size="16" fill="#17364c">Reversing 05 misses both jamb tests. Corrected H reaches u = .50.</text>
+<text x="510" y="730" font-size="16" fill="#17364c">The aimed Camera and horizontal Eye have different heights.</text>
+<polyline fill="none" stroke="#17364c" stroke-width="1" stroke-dasharray="none" points="38,760 1142,760"/>
+<text x="40" y="799" font-size="18" fill="#17364c">04    RIBBON    /    24 → 27 → 30</text>
+<text x="40" y="829" font-size="16" fill="#17364c">Trial section roll    0° → ±90° → ±180°     •     .120 × .020     •     centerline retained</text>
+<text x="40" y="862" font-size="14" fill="#17364c">CR-292    /    Independent Inspectioning-er MOBS    /    AT REST YELLOW    /    3d464d8e</text>
+<polyline fill="none" stroke="#007467" stroke-width="2" stroke-dasharray="none" points="873,813 939,813 939,825 873,825 873,813"/>
+<circle cx="939" cy="819" r="4" fill="#b44327"/>
+<polyline fill="none" stroke="#007467" stroke-width="2" stroke-dasharray="none" points="994,786 1006,786 1006,852 994,852 994,786"/>
+<circle cx="1000" cy="786" r="4" fill="#b44327"/>
+<polyline fill="none" stroke="#007467" stroke-width="2" stroke-dasharray="none" points="1061,813 1127,813 1127,825 1061,825 1061,813"/>
+<circle cx="1061" cy="819" r="4" fill="#b44327"/>
+</svg>
