@@ -60,12 +60,15 @@ export function ytPinning({tag, button, select, labeled, point}) {
       status.textContent = "Elect the exact File and enter a positive measure with its unit."
       return
     }
+    if (measures.get(key)?.binding && !current.file.marks) {
+      status.textContent = "Order withheld. The last qualified measure stays held."
+      return
+    }
     const origin = result?.original[originPick.value]
     if (!origin) {
       status.textContent = "Recover the original signed origin before retaining the measure."
       return
     }
-    visit = -1
     measures.set(key, {binding:current.file.marks?.binding, amount, units, origin, originName: originPick.value, pointer:current.first.center, bearing:current.bearing, chart:current.chart})
     reference = "originating reference"
     renderMeasure()
@@ -196,11 +199,10 @@ export function ytPinning({tag, button, select, labeled, point}) {
   const heldI = tag("output")
   heldI.dataset.roadOccurrence = ""
   heldI.style.overflowWrap = "anywhere"
-  let visit = -1
   let roadKey
   let obscured = false
 
-  function traverse(step) {
+  function traverse(step, home = false) {
     const file = current?.file
     const marks = file?.marks
     const path = marks?.road?.visits
@@ -213,16 +215,18 @@ export function ytPinning({tag, button, select, labeled, point}) {
       (saved.binding !== marks.binding && "The measure belongs to a different authored occurrence.")
     heldI.textContent = ""
     if (stop) {
-      visit = -1
-      roadRead.textContent = "Withheld · " + stop + " Road–Gauge MISS. Mark positions NIL."
+      roadRead.textContent = withheldRoad(stop, saved)
       return
     }
-    visit = Math.min(path.length-1,Math.max(-1,visit+step))
+    const visit = Math.min(path.length-1,Math.max(-1,(home ? -1 : saved.visit ?? -1)+step))
     const v = path[visit]
-    const i = marks.forward.find(row => row.mark === "I")
-    heldI.textContent = !i ? "Authored I absent from this TERM." : obscured
+    saved.visit = visit
+    saved.last = v ? `Visit ${v.visit}/${path.length}` : "ONE"
+    saved.obscured = obscured
+    const occurrences = marks.forward.filter(row => row.mark === "I")
+    heldI.textContent = !occurrences.length ? "Authored I absent from this TERM." : obscured
       ? "I out of sight in this display trial. The ledger is retained."
-      : `First authored I · address ${i.address} · identity ${i.identity}`
+      : occurrences.map(i => `Authored I · address ${i.address} · identity ${i.identity}`).join(" / ")
     roadRead.textContent = (v ? `Visit ${v.visit}/${path.length} · ${point(v.point)} · inverse residual ${v.inverse_error.toExponential(3)}` : "BACK at ONE") +
       ` · ${current.door} · FIRST ${current.occasion} · TURN ${current.nav.material_turn} · generation ${file.original_generation} → ${file.observed_generation} · TERM ${marks.term} · ${saved.amount} ${saved.units} from ${saved.originName} ${saved.chart} ${point(saved.origin)} · ONE ${point(saved.pointer)}. Proposed path only. Mark positions, fitted YT Axle and debit NIL.`
   }
@@ -237,12 +241,11 @@ export function ytPinning({tag, button, select, labeled, point}) {
         if (expected !== roadKey || measureAtRequest !== measures.get(key)) return
         result = packet.yt
         obscured = hide
-        if (home) visit = -1
-        traverse(step)
+        traverse(step, home)
       }, refusal => {
-        visit = -1
+        if (expected !== roadKey || measureAtRequest !== measures.get(key)) return
         heldI.textContent = ""
-        roadRead.textContent = "Withheld · " + refusal
+        roadRead.textContent = withheldRoad(refusal, measureAtRequest)
       })
   }
   road.append(roadTitle,
@@ -363,9 +366,8 @@ export function ytPinning({tag, button, select, labeled, point}) {
       }
       const nextRoad = JSON.stringify([key,packet.chart,packet.file?.marks?.binding])
       if (nextRoad !== roadKey) {
-        visit = -1
         roadKey = nextRoad
-        obscured = false
+        obscured = measures.get(key)?.obscured ?? false
       }
       renderMeasure()
       cloth.hidden = !result
@@ -513,4 +515,12 @@ function clothPlate(canvas,trial) {
     ctx.fillText(plan?"PLAN   +Z ↑":"ELEVATION   +Y ↑",x-192,30)
   }
   ctx.fillText("Native A    ·    Gold  trial ears    ·    Blue  Cloth edges",36,378)
+}
+
+
+export function withheldRoad(reason, saved) {
+  const last = saved?.last
+    ? "Last qualified reference held at " + saved.last + ". No movement or relinquishment inferred."
+    : "No qualified visit for this election."
+  return `Withheld · ${reason} ${last} Road–Gauge MISS. Mark positions NIL.`
 }

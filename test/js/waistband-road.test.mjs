@@ -1,6 +1,6 @@
 import test from "node:test"
 import assert from "node:assert/strict"
-import {clothTrial} from "../../assets/js/at-rest-yt-pinning.mjs"
+import {clothTrial, withheldRoad} from "../../assets/js/at-rest-yt-pinning.mjs"
 
 const source = {
   section: {Lear:[3.074,1.6,-3.045], Rear:[2.926,1.6,-3.045], head:[3,1.6,-3.045], trial:[3,1.75,-3.12]},
@@ -45,4 +45,11 @@ test("both outward rays distinguish shortfall, first edge, interior and signed B
     close(e.hit[1],1.9)
     close(e.hit[2],-1.35)
   })
+})
+
+test("withheld order separates the last qualified visit from a fresh election",()=>{
+  const held = Object.freeze({last:"Visit 4/6",visit:3})
+  assert.match(withheldRoad("Changed FIRST",held),/Changed FIRST.*held at Visit 4\/6.*No movement/)
+  assert.match(withheldRoad("Empty"),/No qualified visit/)
+  assert.doesNotMatch(withheldRoad("Empty"),/BACK at ONE/)
 })
