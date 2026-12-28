@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="740" viewBox="0 0 1120 740"><rect width="1120" height="740" fill="#f8f8f4"/>
+<text x="44" y="48" fill="#132f45" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="30">30    /    Two courses through EIGHT</text>
+<text x="44" y="79" fill="#536c80" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="17">A plan     +Z up     +X right     •     M schedule and seated survey</text>
+<rect x="60" y="121" width="528" height="528" fill="white" stroke="#8da4ae"/>
+<line x1="324.0" y1="385.0" x2="588.0" y2="121.0" stroke="#b9c9ca" stroke-width="1"/>
+<line x1="225.0" y1="418.0" x2="588.0" y2="121.0" stroke="#829aad" stroke-width="1.3"/>
+<circle cx="588.0" cy="121.0" r="5" fill="#132f45"/>
+<text x="574.0" y="109.0" fill="#132f45" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="16">/01</text>
+<line x1="324.0" y1="385.0" x2="324.0" y2="121.0" stroke="#007770" stroke-width="3"/>
+<line x1="225.0" y1="418.0" x2="324.0" y2="121.0" stroke="#829aad" stroke-width="1.3"/>
+<circle cx="324.0" cy="121.0" r="5" fill="#132f45"/>
+<text x="310.0" y="109.0" fill="#132f45" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="16">/02</text>
+<line x1="324.0" y1="385.0" x2="60.0" y2="121.0" stroke="#b9c9ca" stroke-width="1"/>
+<line x1="225.0" y1="418.0" x2="60.0" y2="121.0" stroke="#829aad" stroke-width="1.3"/>
+<circle cx="60.0" cy="121.0" r="5" fill="#132f45"/>
+<text x="46.0" y="109.0" fill="#132f45" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="16">/03</text>
+<line x1="324.0" y1="385.0" x2="60.0" y2="385.0" stroke="#007770" stroke-width="3"/>
+<line x1="225.0" y1="418.0" x2="60.0" y2="385.0" stroke="#829aad" stroke-width="1.3"/>
+<circle cx="60.0" cy="385.0" r="5" fill="#132f45"/>
+<text x="46.0" y="373.0" fill="#132f45" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="16">/04</text>
+<line x1="324.0" y1="385.0" x2="59.99999999999997" y2="649.0" stroke="#b9c9ca" stroke-width="1"/>
+<line x1="225.0" y1="418.0" x2="59.99999999999997" y2="649.0" stroke="#829aad" stroke-width="1.3"/>
+<circle cx="59.99999999999997" cy="649.0" r="5" fill="#132f45"/>
+<text x="45.99999999999997" y="676.0" fill="#132f45" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="16">/05</text>
+<line x1="324.0" y1="385.0" x2="324.0" y2="649.0" stroke="#007770" stroke-width="3"/>
+<line x1="225.0" y1="418.0" x2="324.0" y2="649.0" stroke="#829aad" stroke-width="1.3"/>
+<circle cx="324.0" cy="649.0" r="5" fill="#132f45"/>
+<text x="310.0" y="676.0" fill="#132f45" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="16">/06</text>
+<line x1="324.0" y1="385.0" x2="588.0" y2="649.0" stroke="#b9c9ca" stroke-width="1"/>
+<line x1="225.0" y1="418.0" x2="588.0" y2="649.0" stroke="#829aad" stroke-width="1.3"/>
+<circle cx="588.0" cy="649.0" r="5" fill="#132f45"/>
+<text x="574.0" y="676.0" fill="#132f45" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="16">/07</text>
+<line x1="324.0" y1="385.0" x2="588.0" y2="385.0" stroke="#b9c9ca" stroke-width="1"/>
+<line x1="225.0" y1="418.0" x2="588.0" y2="385.0" stroke="#829aad" stroke-width="1.3"/>
+<circle cx="588.0" cy="385.0" r="5" fill="#132f45"/>
+<text x="574.0" y="373.0" fill="#132f45" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="16">/08</text>
+<line x1="423.0" y1="352.0" x2="437.1753619531025" y2="398.7113307315361" stroke="#c34825" stroke-width="2.7"/>
+<circle cx="437.1753619531025" cy="398.7113307315361" r="5" fill="#c34825"/>
+<text x="424.1753619531025" y="421.7113307315361" fill="#c34825" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="15">P8</text>
+<line x1="423.0" y1="352.0" x2="389.89184686494355" y2="283.0884889286825" stroke="#c34825" stroke-width="2.7"/>
+<circle cx="389.89184686494355" cy="283.0884889286825" r="5" fill="#c34825"/>
+<text x="376.89184686494355" y="271.0884889286825" fill="#c34825" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="15">P1</text>
+<line x1="423.0" y1="352.0" x2="292.37242535494636" y2="215.88272393516087" stroke="#c34825" stroke-width="2.7"/>
+<circle cx="292.37242535494636" cy="215.88272393516087" r="5" fill="#c34825"/>
+<text x="279.37242535494636" y="203.88272393516087" fill="#c34825" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="15">P2</text>
+<circle cx="324.0" cy="385.0" r="7" fill="#007770"/>
+<text x="333.0" y="407.0" fill="#007770" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">M</text>
+<circle cx="225.0" cy="418.0" r="7" fill="#132f45"/>
+<text x="234.0" y="440.0" fill="#132f45" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">H</text>
+<circle cx="423.0" cy="352.0" r="7" fill="#c34825"/>
+<text x="432.0" y="374.0" fill="#c34825" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">T</text>
+<text x="42" y="714" fill="#132f45" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="15">Teal   M → Q      /      Blue-grey   H → Q      /      Rust   T → native TWO</text>
+<text x="640" y="133" fill="#132f45" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="23">Discrete changes in degrees</text>
+<text x="640" y="184" fill="#536c80" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="16">Leg</text>
+<text x="770" y="184" fill="#536c80" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="16">M → Q</text>
+<text x="883" y="184" fill="#536c80" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="16">Raw aim</text>
+<text x="1010" y="184" fill="#536c80" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="16">LEFT</text>
+<text x="640" y="223" fill="#007770" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">02 → 04</text>
+<text x="770" y="223" fill="#007770" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">-90</text>
+<text x="883" y="223" fill="#007770" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">-49.585</text>
+<text x="1010" y="223" fill="#007770" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">-49.585</text>
+<text x="640" y="268" fill="#007770" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">04 → 06</text>
+<text x="770" y="268" fill="#007770" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">-90</text>
+<text x="883" y="268" fill="#007770" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">-63.052</text>
+<text x="1010" y="268" fill="#007770" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">-63.052</text>
+<text x="640" y="313" fill="#c34825" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">08 → 01</text>
+<text x="770" y="313" fill="#c34825" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">-45</text>
+<text x="883" y="313" fill="#c34825" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">+171.220</text>
+<text x="1010" y="313" fill="#c34825" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">-8.780</text>
+<text x="640" y="358" fill="#c34825" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">01 → 02</text>
+<text x="770" y="358" fill="#c34825" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">-45</text>
+<text x="883" y="358" fill="#c34825" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">-18.159</text>
+<text x="1010" y="358" fill="#c34825" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">+161.841</text>
+<text x="640" y="433" fill="#132f45" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="23">/01   •   Only negative native dot</text>
+<text x="640" y="478" fill="#536c80" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="17">At FIVE the signed test gives −0.010808563.</text>
+<text x="640" y="507" fill="#536c80" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="17">The −90° choice reverses the candidate.</text>
+<text x="640" y="536" fill="#536c80" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="17">LEFT moves (−0.866113, +1.802733) in X, Z.</text>
+<text x="640" y="565" fill="#536c80" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="17"></text>
+<text x="640" y="594" fill="#536c80" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="17">Both routes recover the same /02 pose.</text>
+<text x="640" y="623" fill="#536c80" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="17">The visible camera stays at H. The rays</text>
+<text x="640" y="652" fill="#536c80" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="17">from T are separate comparisons.</text>
+</svg>
