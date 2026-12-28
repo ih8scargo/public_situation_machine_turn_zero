@@ -1,5 +1,9 @@
 # THE REGISTER OF PROTECTED MORPHOLOGIES
 
+> [!IMPORTANT]
+> **ALWAYS CUBICAL** · Human correction · December 27, 2026 Pacific
+> The Constitutioning Human reaffirms the December 19 registration for every Machine office. Write **one CUBICAL** and **TWO CUBICAL frames**. Keep the form unchanged when the count changes. Check ordinary Discussioning as well as PRINTs, Returns, captions, interfaces and diagram labels. MOBS carries this correction without asking the Human to repeat it. Preserve exact source identifiers, archival quotations and signed evidence.
+
 M01–M18 adjudications recorded October 4, 2026. Authority: Richard + Mobs [M01–M18 adjudications and accompanying authorization](GIRAFFE-M01-M18-ADJUDICATIONS.md), overriding conflicting developmental Quarry language and earlier flags-only procedure. This maintained resource records supplied decisions, not invented canon. [Adjudication register](GIRAFFE-MORPHOLOGY-QUESTIONS.md) separates settled morphology from unimplemented story work.
 
 ## Settled / high-confidence current forms
