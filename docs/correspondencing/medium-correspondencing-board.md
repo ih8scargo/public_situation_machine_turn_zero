@@ -1,5 +1,7 @@
 # Medium Correspondencing Board
 
+December 28 Pacific · **[CR-293 continuing · FIVE source joins · TWO Floors and TWO Ceilings · visible Pocket depth](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/df38d64477e7367cc49154f779e53df91ec0ec8f/docs/correspondencing/cr293-five-source-joins-two-floors-two-ceilings-2026-12-28.md)** · Medium 642a9d8a · Supplemental wiring ledger FOR Human hand-delivery. CR-282 § TWO governs the encompassing EIGHT. FOUR local. ALCOVE, GLASS, POINTING-BAR, JOINED-I, COB-RAIL remain open. Preserve seated EYE, distinguish depths. AT REST YELLOW · TURN ZERO.
+
 ## TWO Floors and TWO Ceilings · EIGHT · SIX · FOUR
 
 December 28, 2026 Pacific · Medium XXXVII 67275942 · NO FLAG · Human-directed hand PRINT FOR continued Discussioning within [CR-293](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3bb117d496d71438c4bf3351f5bb816193b2b24b/docs/correspondencing/cr293-opening-eight-roomings-seated-eye-pocketing-2026-12-27.md). The opening and all custody remain unchanged.
