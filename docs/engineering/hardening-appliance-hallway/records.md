@@ -1698,3 +1698,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Bill Green XXV · [HALF and ONE FROM THERE Return](bill-xxii-janusite-atlas/cr293-xxv-there-return.md).
 - Bill Green XXV · [THROUGH CENTER Receiving](bill-xxii-janusite-atlas/cr293-xxv-center-receiving.md).
 - Bill Green XXV · [THROUGH CENTER Return](bill-xxii-janusite-atlas/cr293-xxv-center-return.md).
+- Bill Green XXV · [WITHIN and ALONG WITH Receiving](bill-xxii-janusite-atlas/cr293-xxv-within-receiving.md).
