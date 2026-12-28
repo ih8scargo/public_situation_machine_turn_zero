@@ -1947,3 +1947,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **Station 29 · CR-293 · Tail B** · [Seated Eye Receiving](earline-tail-cr293-seated-receiving.md)
 - **Station 29 · CR-293 · Tail B** · [Seated Eye Return](earline-tail-cr293-seated-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-seated/return.json)
 - **Station 29 · CR-293 · Tail B** · [Supplement B and E · corrected floor and support](earline-tail-cr293-five-joins.md)
+- **Station 29 · CR-293 · Tail B** · [Agar, File and receiving corner](earline-tail-cr293-agar.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-agar/return.json)
