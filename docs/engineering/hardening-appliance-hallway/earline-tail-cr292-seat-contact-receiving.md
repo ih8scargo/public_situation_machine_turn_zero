@@ -1,0 +1,5 @@
+# Station 29 · EARLINE FROM HERE, FROM HERE · Tail B · TWO Seat contacts Receiving
+
+**CR-292 OPEN · AT REST YELLOW · TURN ZERO.** Independent B at correspondencing:engineering/station/29 receives [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9687d4867c9a743ba311e3b2a8fca56ca9f638e6/docs/correspondencing/cr292-two-seat-contact-squares-fifth-point-u13-horse-stanchion-all-eight-2026-12-27.md). [Entry](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-seat-contact/entry.json) passed preflight from b15fac0e.
+
+ZEROETH now starts DOWN UNDER at both ordered contact patches. Keep bodily sides distinct from owners, archived yaw distinct from chart and common U13 distinct from a supported FIFTH. Entering from [Groundward](earline-tail-cr292-groundward-b-worked.md) on 3d464d8e, replaying c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5 under 6c3d3cfc. From NINTH open Measuring Diorama → TWO → Standing geometry, elect B. From WITHIN Regard /05 before /01. Station 28 retains integration. Independent Rod protocol and SOUNDING holds remain.
