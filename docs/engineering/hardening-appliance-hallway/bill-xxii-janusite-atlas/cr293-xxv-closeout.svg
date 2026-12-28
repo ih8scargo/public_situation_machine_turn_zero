@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" role="img" aria-labelledby="title desc">
+<title id="title">ROOMING /01 · ONE at closure</title>
+<desc id="desc">The proposed rectangle stops 3.1 short of the face. Its extended center ray hits, but the left two corners fall outside the receiving rectangle.</desc>
+<rect width="900" height="590" fill="#fbf8f1"/>
+<g font-family="sans-serif" fill="#123943">
+<text x="42" y="42" font-size="15" letter-spacing="2">STATION 31   /   CR–293 CLOSED   /   f8f98c55</text>
+<text x="40" y="91" font-size="34" font-weight="bold">ONE at /01 · What reaches the Door?</text>
+<text x="42" y="135" font-size="18">Signed depth along the face normal</text>
+<path d="M60 209H520" stroke="#557079" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M60 209H210" stroke="#097368" stroke-width="5"/>
+<path d="M520 166V243" stroke="#123943" stroke-width="4"/>
+<circle cx="60" cy="209" r="6" fill="#123943"/><circle cx="210" cy="209" r="7" fill="#097368"/>
+<g font-size="16" text-anchor="middle"><text x="60" y="190">Eye</text><text x="210" y="190">ONE</text><text x="520" y="154">Door</text>
+<text x="60" y="244">−4.600</text><text x="210" y="244">−3.100</text><text x="520" y="265">0</text><text x="365" y="192">3.100 short</text></g>
+<path d="M42 288H523" stroke="#aab9b6"/>
+<g font-size="19"><text x="42" y="335" font-weight="bold">Extended rays on the ordered face</text>
+<text x="42" y="383">Center</text><text x="246" y="383" fill="#097368">+.358666667   inside</text>
+<text x="42" y="425">Corners 1 and 4</text><text x="246" y="425" fill="#097368">+.021333333   inside</text>
+<text x="42" y="467">Corners 2 and 3</text><text x="246" y="467" fill="#a33720">−.101333333   outside</text></g>
+<text x="42" y="542" font-size="16">EX-TENTS · PRETEND · fitted reception remains NIL</text>
+<g transform="translate(723 340)">
+<rect x="-84" y="-205" width="168" height="410" fill="#e1eeeb" stroke="#123943" stroke-width="2"/>
+<rect x="-104.2667" y="-182.3333" width="184" height="122.6667" fill="#e8bc6560" stroke="#91591f" stroke-width="2"/>
+<path d="M-84 0H84M0 -205V205" stroke="#577b7b" stroke-dasharray="4 6"/>
+<circle cx="-12.2667" cy="-121" r="5" fill="#123943"/>
+<g fill="#a33720"><circle cx="-104.2667" cy="-182.3333" r="5"/><circle cx="-104.2667" cy="-59.6667" r="5"/></g>
+<g fill="#097368"><circle cx="79.7333" cy="-182.3333" r="5"/><circle cx="79.7333" cy="-59.6667" r="5"/></g>
+<g font-size="18" font-weight="bold"><text x="-128" y="-176">3</text><text x="-128" y="-53">2</text><text x="98" y="-176">4</text><text x="98" y="-53">1</text></g>
+<text y="181" text-anchor="middle" font-size="15">.840 × 2.050</text></g></g></svg>
