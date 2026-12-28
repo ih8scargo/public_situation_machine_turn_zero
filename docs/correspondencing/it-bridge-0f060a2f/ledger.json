@@ -1,0 +1,417 @@
+{
+  "gallery": [
+    {
+      "build": "0f060a2fe4777e528f7a036c986ec5180991afe2",
+      "input": "pointer",
+      "chart": "A",
+      "rooms": 8,
+      "pretendRestored": true,
+      "fold": true,
+      "station": true,
+      "detentHeld": true,
+      "holdingRetained": true,
+      "cameraReturned": true,
+      "turn": 0
+    },
+    {
+      "build": "0f060a2fe4777e528f7a036c986ec5180991afe2",
+      "input": "touch",
+      "chart": "B",
+      "rooms": 8,
+      "pretendRestored": true,
+      "fold": true,
+      "station": true,
+      "detentHeld": true,
+      "holdingRetained": true,
+      "cameraReturned": true,
+      "turn": 0
+    },
+    {
+      "build": "0f060a2fe4777e528f7a036c986ec5180991afe2",
+      "input": "keyboard",
+      "chart": "B",
+      "rooms": 8,
+      "pretendRestored": true,
+      "fold": true,
+      "station": true,
+      "detentHeld": true,
+      "holdingRetained": true,
+      "cameraReturned": true,
+      "turn": 0
+    }
+  ],
+  "stations": [
+    {
+      "input": "pointer",
+      "rows": [
+        "Station 24 · cb:yt-pipe/station/24 · sample 48, bearing 0° · helical UP 0 · trial UP 0 · filed Letter C9. Reference (1.7, 3.6, -3) → trial (1.7, 3.6, -3).",
+        "Station 25 · cb:yt-pipe/station/25 · sample 45, bearing 11.25° · helical UP 0.03125 · trial UP 0.0375 · filed Letter I8. Reference (1.724979135, 3.6, -2.746382581) → trial (1.724979135, 3.6375, -2.746382581).",
+        "Station 26 · cb:yt-pipe/station/26 · sample 42, bearing 22.5° · helical UP 0.0625 · trial UP 0.05 · filed Letter I8. Reference (1.798956608, 3.6, -2.502511538) → trial (1.798956608, 3.65, -2.502511538).",
+        "Station 27 · cb:yt-pipe/station/27 · sample 39, bearing 33.75° · helical UP 0.09375 · trial UP 0.0375 · filed Letter L7. Reference (1.919089504, 3.6, -2.277758697) → trial (1.919089504, 3.6375, -2.277758697).",
+        "Station 28 · cb:yt-pipe/station/28 · sample 36, bearing 45° · helical UP 0.125 · trial UP 0 · filed Letter L7. Reference (2.080761184, 3.6, -2.080761184) → trial (2.080761184, 3.6, -2.080761184).",
+        "Station 27 · cb:yt-pipe/station/27 · sample 39, bearing 33.75° · helical UP 0.09375 · trial UP 0.0375 · filed Letter L7. Reference (1.919089504, 3.6, -2.277758697) → trial (1.919089504, 3.6375, -2.277758697).",
+        "Station 26 · cb:yt-pipe/station/26 · sample 42, bearing 22.5° · helical UP 0.0625 · trial UP 0.05 · filed Letter I8. Reference (1.798956608, 3.6, -2.502511538) → trial (1.798956608, 3.65, -2.502511538).",
+        "Station 25 · cb:yt-pipe/station/25 · sample 45, bearing 11.25° · helical UP 0.03125 · trial UP 0.0375 · filed Letter I8. Reference (1.724979135, 3.6, -2.746382581) → trial (1.724979135, 3.6375, -2.746382581).",
+        "Station 24 · cb:yt-pipe/station/24 · sample 48, bearing 0° · helical UP 0 · trial UP 0 · filed Letter C9. Reference (1.7, 3.6, -3) → trial (1.7, 3.6, -3)."
+      ],
+      "repeat": true
+    },
+    {
+      "build": "0f060a2fe4777e528f7a036c986ec5180991afe2",
+      "input": "pointer",
+      "chart": "A",
+      "rooms": 8,
+      "pretendRestored": true,
+      "fold": true,
+      "station": true,
+      "detentHeld": true,
+      "holdingRetained": true,
+      "cameraReturned": true,
+      "turn": 0
+    }
+  ],
+  "wait": [
+    {
+      "input": "keyboard",
+      "chart": "B",
+      "start": [
+        "500",
+        "A · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "lo": [
+        "0",
+        "B · Volume · 0.0% · (6.000000, 2.670000, 0.160000) · Pan margin +0.664400. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "hi": [
+        "1000",
+        "B · Volume · 100.0% · (6.000000, 2.020000, -1.090000) · Pan margin +0.200000. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "end": [
+        "500",
+        "A · Entering trial restored · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "summaryFocus": true,
+      "same": true,
+      "turn": 0
+    }
+  ],
+  "trial": [
+    {
+      "input": "pointer",
+      "rows": [
+        {
+          "requested": 1.16,
+          "actual": [
+            "664",
+            "A · Volume · 66.4% · (3.000000, 1.160273, -2.434381) · Pan margin +0.033885. The Seat trial remains detached from the GAP.",
+            "A"
+          ]
+        },
+        {
+          "requested": 1.17,
+          "actual": [
+            "670",
+            "A · Volume · 67.0% · (3.000000, 1.170877, -2.440518) · Pan margin +0.031148. The Seat trial remains detached from the GAP.",
+            "A"
+          ]
+        },
+        {
+          "requested": 1.23,
+          "actual": [
+            "705",
+            "A · Volume · 70.5% · (3.000000, 1.230273, -2.480205) · Pan margin +0.024013. The Seat trial remains detached from the GAP.",
+            "A"
+          ]
+        },
+        {
+          "requested": 1.25,
+          "actual": [
+            "717",
+            "A · Volume · 71.7% · (3.000000, 1.249587, -2.495284) · Pan margin +0.025205. The Seat trial remains detached from the GAP.",
+            "A"
+          ]
+        },
+        {
+          "requested": 1.275,
+          "actual": [
+            "733",
+            "A · Volume · 73.3% · (3.000000, 1.274429, -2.516501) · Pan margin +0.029653. The Seat trial remains detached from the GAP.",
+            "A"
+          ]
+        },
+        {
+          "requested": 1.32,
+          "actual": [
+            "764",
+            "A · Volume · 76.4% · (3.000000, 1.319384, -2.561034) · Pan margin +0.046736. The Seat trial remains detached from the GAP.",
+            "A"
+          ]
+        },
+        {
+          "requested": 1.33,
+          "actual": [
+            "772",
+            "A · Volume · 77.2% · (3.000000, 1.330263, -2.573219) · Pan margin +0.052727. The Seat trial remains detached from the GAP.",
+            "A"
+          ]
+        },
+        {
+          "requested": 1.32,
+          "actual": [
+            "764",
+            "A · Volume · 76.4% · (3.000000, 1.319384, -2.561034) · Pan margin +0.046736. The Seat trial remains detached from the GAP.",
+            "A"
+          ]
+        },
+        {
+          "requested": 1.275,
+          "actual": [
+            "733",
+            "A · Volume · 73.3% · (3.000000, 1.274429, -2.516501) · Pan margin +0.029653. The Seat trial remains detached from the GAP.",
+            "A"
+          ]
+        },
+        {
+          "requested": 1.25,
+          "actual": [
+            "717",
+            "A · Volume · 71.7% · (3.000000, 1.249587, -2.495284) · Pan margin +0.025205. The Seat trial remains detached from the GAP.",
+            "A"
+          ]
+        },
+        {
+          "requested": 1.23,
+          "actual": [
+            "705",
+            "A · Volume · 70.5% · (3.000000, 1.230273, -2.480205) · Pan margin +0.024013. The Seat trial remains detached from the GAP.",
+            "A"
+          ]
+        },
+        {
+          "requested": 1.17,
+          "actual": [
+            "670",
+            "A · Volume · 67.0% · (3.000000, 1.170877, -2.440518) · Pan margin +0.031148. The Seat trial remains detached from the GAP.",
+            "A"
+          ]
+        },
+        {
+          "requested": 1.16,
+          "actual": [
+            "664",
+            "A · Volume · 66.4% · (3.000000, 1.160273, -2.434381) · Pan margin +0.033885. The Seat trial remains detached from the GAP.",
+            "A"
+          ]
+        }
+      ],
+      "turn": 0
+    }
+  ],
+  "cancel": [
+    {
+      "input": "pointer",
+      "cancelled": true,
+      "same": true,
+      "phase": "seated",
+      "turn": 0
+    },
+    {
+      "input": "pointer",
+      "visit": 1,
+      "arrival": "rest",
+      "phase": "seated",
+      "before": [
+        240,
+        240
+      ],
+      "after": [
+        240,
+        240
+      ],
+      "repeat": false,
+      "ackVisible": true,
+      "status": "Screen pointer · seated Human source EmbodiedRegarding.read/4 · seated landmarks. Hit (2.958211, 1.722106, -3.063562) on the registered landmark trace. Presentation ray FROM (-2.867267, 9.799399, 12.471045) along (0.315698, -0.437729, -0.841860) · signed elevation -25.959081° from horizontal. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Viewport (0.500000, 0.466667) · Monitor UV (0.161719, 0.716592) · ray depth 16.013405. Signed Monitor-local OFFSET (-0.811875, 0.389865, 0.000000). A point (2.188125, 2.789865, -1.010000), B point (5.188125, 4.010000, -2.389865), inverse residual 2.22e-16. Bodily Eye → touched point A (-0.811875, 1.159865, 1.990000), B (-0.811875, 1.990000, -1.159865). COB .50 toward the Finger · Human .50 retained · FIRST TOUCH occasion [omitted] ",
+      "turn": 0,
+      "sameOnEntry": null,
+      "bar": false,
+      "available": false
+    },
+    {
+      "input": "touch",
+      "cancelled": true,
+      "same": true,
+      "phase": "seated",
+      "turn": 0
+    },
+    {
+      "input": "touch",
+      "visit": 1,
+      "arrival": "rest",
+      "phase": "seated",
+      "before": [
+        366,
+        366
+      ],
+      "after": [
+        366,
+        366
+      ],
+      "repeat": false,
+      "ackVisible": true,
+      "status": "Screen touch · seated Human source EmbodiedRegarding.read/4 · seated landmarks. Hit (2.958211, 1.722106, -3.063562) on the registered landmark trace. Presentation ray FROM (-2.867267, 9.799399, 12.471045) along (0.315698, -0.437729, -0.841860) · signed elevation -25.959079° from horizontal. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Viewport (0.500000, 0.466667) · Monitor UV (0.161719, 0.716592) · ray depth 16.013404. Signed Monitor-local OFFSET (-0.811875, 0.389865, 0.000000). A point (2.188125, 2.789865, -1.010000), B point (5.188125, 4.010000, -2.389865), inverse residual 2.22e-16. Bodily Eye → touched point A (-0.811875, 1.159865, 1.990000), B (-0.811875, 1.990000, -1.159865). COB .50 toward the Finger · Human .50 retained · FIRST TOUCH occasion [omitted] ",
+      "turn": 0,
+      "sameOnEntry": null,
+      "bar": false,
+      "available": false
+    }
+  ],
+  "resume": [
+    {
+      "input": "pointer",
+      "chart": "A",
+      "start": [
+        "500",
+        "A · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "lo": [
+        "0",
+        "A · Volume · 0.0% · (3.000000, 0.240000, -2.350000) · Pan margin +0.664400. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "hi": [
+        "1000",
+        "A · Volume · 100.0% · (3.000000, 1.490000, -3.000000) · Pan margin +0.200000. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "end": [
+        "500",
+        "A · Entering trial restored · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "summaryFocus": true,
+      "same": true,
+      "turn": 0
+    },
+    {
+      "input": "pointer",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    },
+    {
+      "input": "touch",
+      "chart": "B",
+      "start": [
+        "500",
+        "A · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "lo": [
+        "0",
+        "B · Volume · 0.0% · (6.000000, 2.670000, 0.160000) · Pan margin +0.664400. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "hi": [
+        "1000",
+        "B · Volume · 100.0% · (6.000000, 2.020000, -1.090000) · Pan margin +0.200000. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "end": [
+        "500",
+        "A · Entering trial restored · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "summaryFocus": true,
+      "same": true,
+      "turn": 0
+    },
+    {
+      "input": "touch",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    },
+    {
+      "input": "keyboard",
+      "chart": "B",
+      "start": [
+        "500",
+        "",
+        "A"
+      ],
+      "lo": [
+        "0",
+        "B · Volume · 0.0% · (6.000000, 2.670000, 0.160000) · Pan margin +0.664400. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "hi": [
+        "1000",
+        "B · Volume · 100.0% · (6.000000, 2.020000, -1.090000) · Pan margin +0.200000. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "end": [
+        "500",
+        "B · Entering trial restored · Volume · 50.0% · (6.000000, 2.670000, -0.440000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "summaryFocus": true,
+      "same": false,
+      "turn": 0
+    }
+  ],
+  "freshKeyboard": [
+    {
+      "input": "keyboard",
+      "chart": "B",
+      "start": [
+        "500",
+        "A · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "lo": [
+        "0",
+        "B · Volume · 0.0% · (6.000000, 2.670000, 0.160000) · Pan margin +0.664400. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "hi": [
+        "1000",
+        "B · Volume · 100.0% · (6.000000, 2.020000, -1.090000) · Pan margin +0.200000. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "end": [
+        "500",
+        "A · Entering trial restored · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "summaryFocus": true,
+      "same": true,
+      "turn": 0
+    },
+    {
+      "input": "keyboard",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    }
+  ]
+}
