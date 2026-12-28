@@ -2283,6 +2283,11 @@
             </select>
           </div>
           <div :if={@identity == :recognized} class="at-rest-draft-actions">
+            <label for="at-rest-gallery-locality">Gallery Pocketing</label>
+            <select id="at-rest-gallery-locality" data-rooming-gallery-choice>
+              <option value="one">Locality ONE</option>
+              <option value="two">Locality TWO</option>
+            </select>
             <p data-rooming-gallery-locality></p>
             <label for="at-rest-gallery-extent">EX-TENTS for LONGHOUSE Gallery</label>
             <input

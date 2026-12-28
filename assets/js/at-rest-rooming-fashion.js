@@ -249,6 +249,7 @@ export class AtRestRoomingFashion {
     this.measureSetting = panel.querySelector("[data-rooming-measure-setting]")
     this.galleryExtent = panel.querySelector("[data-rooming-gallery-extent]")
     this.galleryLocality = panel.querySelector("[data-rooming-gallery-locality]")
+    this.galleryChoice = panel.querySelector("[data-rooming-gallery-choice]")
     this.galleryDirection = panel.querySelector("[data-rooming-gallery-direction]")
     this.locality = "one"
     this.status = panel.querySelector("[data-rooming-fashion-status]")
@@ -290,6 +291,10 @@ export class AtRestRoomingFashion {
         preview()
       })
       appliance.listen(this.galleryDirection, "change", () => this.renderMeasure())
+      appliance.listen(this.galleryChoice, "change", () => {
+        this.showGalleryLocality()
+        this.requestMeasure()
+      })
     }
     appliance.listen(this.measureChart, "change", () => this.renderMeasure())
     appliance.listen(this.measureExtent, "change", () => this.drawMeasure())
@@ -392,11 +397,9 @@ export class AtRestRoomingFashion {
   }
 
   regard(locality) {
-    const active = this.reading?.galleryLocality
-    const current = active?.key === locality ? active : this.reading?.frame?.[locality]
+    const current = this.reading?.frame?.[locality]
     if (!current) return
     this.locality = locality
-    if (this.measurePanel.open) this.requestMeasure()
     this.appliance.model.view.center.copy(new Vector3(...current.pointA))
     this.appliance.invalidate()
     this.render()
@@ -408,11 +411,7 @@ export class AtRestRoomingFashion {
     const zeros = Object.values(projectioning.reservedZeros)
     this.road.textContent = road.text
     this.road.title = road.placement
-    if (this.galleryLocality) {
-      const active = this.reading.galleryLocality
-      const elected = active?.key === this.locality ? active : frame[this.locality]
-      this.galleryLocality.textContent = `${frame.room.id} · ${elected.office} · ${elected.source} ${point(elected.address)}`
-    }
+    this.showGalleryLocality()
     this.scope.textContent = `${road.reciprocal}. ${standing.office} · ${regarding.office}. ` +
       zeros.map(({office, standing, arc, directions}) => {
         const reference = directions?.charts[this.appliance.aperture.dataset.view] ?? directions?.charts.A
@@ -444,6 +443,15 @@ export class AtRestRoomingFashion {
     }
   }
 
+  showGalleryLocality() {
+    if (!this.galleryChoice || !this.reading) return
+    const {frame, galleryLocality: active} = this.reading
+    const locality = this.galleryChoice.value
+    const elected = active?.key === locality ? active : frame[locality]
+    this.galleryLocality.textContent =
+      `${frame.room.id} · ${elected.office} · ${elected.source} ${point(elected.address)}`
+  }
+
   requestMeasure(galleryExtent = null) {
     if (!this.panel.open || !this.measurePanel.open || !this.reading) return
     this.clearMeasure()
@@ -458,7 +466,7 @@ export class AtRestRoomingFashion {
       frame: frame.identity,
       digest: stringRevision,
       index: setting === "" ? null : Number(setting),
-      ...(galleryExtent === null ? {} : {gallery_extent: galleryExtent, gallery_locality: this.locality}),
+      ...(galleryExtent === null ? {} : {gallery_extent: galleryExtent, gallery_locality: this.galleryChoice.value}),
       holding: context.selected.groundward?.folder?.id,
       source: context.selected.source
     }, ({reading, refusal}) => {
@@ -736,7 +744,7 @@ export class AtRestRoomingFashion {
     const live = Boolean(record && !this.inFlight)
     const enabled = {
       one: live, poof: live && !!record.one && this.locality === "one",
-      two: live && Boolean(record.two || this.reading.galleryLocality?.key === "two"), save: live && !!stringRevision,
+      two: live && !!record.two, save: live && !!stringRevision,
       pending: live && this.locality === "two" && !!record.two,
       elect: live && !!record.pending?.headComputation, confirm: live && !!record.election,
       rooming: live, pocketing: live, return: true
@@ -760,6 +768,7 @@ export class AtRestRoomingFashion {
     this.measurePanel.open = false
     for (const control of [this.measureChart, this.measureExtent, this.measureSetting]) control.selectedIndex = 0
     if (this.galleryExtent) this.galleryExtent.value = ""
+    if (this.galleryChoice) this.galleryChoice.selectedIndex = 0
     if (this.galleryDirection) this.galleryDirection.selectedIndex = 0
     this.reading = this.inFlight = this.packet = this.entry = null
     this.locality = "one"
