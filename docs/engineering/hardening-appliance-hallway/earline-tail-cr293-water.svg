@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="515" viewBox="0 0 860 515">
+<rect width="860" height="515" fill="#fffaf0"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#153c47" font-size="14">
+<text x="30" y="39" font-size="22" font-weight="bold">29   /   B 05      Two courses at the Glass</text>
+<text x="30" y="67">Depth +Y′ →    Height −Z′ ↑    •    X′ = 6    •    EX-TENT</text>
+<rect x="100" y="109" width="144" height="296" fill="#deece9"/>
+<path d="M100 109V405 M244 109V405 M484 109V405" stroke="#799a9b"/>
+<text x="78" y="99">NEAR</text><text x="224" y="99">REAR</text><text x="422" y="99">Monitor</text>
+<text x="77" y="427">3.986</text><text x="223" y="427">3.995</text><text x="460" y="427">4.010</text>
+<text x="541" y="131" fill="#006d75" font-weight="bold">Eye → Monitor</text>
+<text x="541" y="157">NEAR    −1.990714</text><text x="541" y="179">REAR    −1.994196</text>
+<text x="541" y="229" fill="#b04b29" font-weight="bold">Monitor → Sacral trial</text>
+<text x="541" y="255">REAR    −1.990993</text><text x="541" y="277">NEAR    −1.985589</text>
+<text x="541" y="329">Return lower by .005125</text><text x="541" y="351">at NEAR. Deflector open.</text>
+<text x="541" y="399">No B directed FIRST.</text>
+<text x="30" y="481">Equal scale on both axes   •   .009 stock   •   Signed points only   •   No material transfer</text><polyline fill="none" stroke="#006d75" stroke-width="3" points="99.9999999999929,285.582914572863 243.99999999999125,229.86432160804026 484,137"/><circle cx="99.9999999999929" cy="285.582914572863" r="5" fill="#006d75"/><circle cx="243.99999999999125" cy="229.86432160804026" r="5" fill="#006d75"/><circle cx="484" cy="137" r="5" fill="#006d75"/><polyline fill="none" stroke="#b04b29" stroke-width="3" points="484,137 243.99999999999125,281.1108545034666 99.9999999999929,367.5773672055409"/><circle cx="484" cy="137" r="5" fill="#b04b29"/><circle cx="243.99999999999125" cy="281.1108545034666" r="5" fill="#b04b29"/><circle cx="99.9999999999929" cy="367.5773672055409" r="5" fill="#b04b29"/></g></svg>

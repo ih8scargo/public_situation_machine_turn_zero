@@ -1957,3 +1957,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **Station 29 · CR-293 · Tail B** · [PRE-REFERENCING Return](earline-tail-cr293-pre-referencing.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-pre-referencing/return.json)
 - **Station 29 · CR-293 · Tail B** · [Eye Glass Return](earline-tail-cr293-eye-return.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-eye-return/return.json)
 - **Station 29 · CR-293 · Tail B** · [FIRST PINNING](earline-tail-cr293-first-pin.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-first-pin/return.json)
+- **Station 29 · CR-293 · Tail B** · [Water Table and Cartridge](earline-tail-cr293-water.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-water/return.json)
