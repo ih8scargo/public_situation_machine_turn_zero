@@ -88,7 +88,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestYtPinning do
          collar: %{
            from: collar.comparison["archivedExit"],
            toward: collar.origin,
-           rise: collar.exit_rise,
+           station_rise: collar.exit_rise,
+           true_line_difference:
+             Enum.at(
+               CardRelationings.native_point(collar.comparison["archivedExit"], frame.chart),
+               1
+             ) -
+               @lower / 1000,
            elevation_change:
              Enum.at(CardRelationings.native_point(collar.origin, frame.chart), 1) -
                Enum.at(
