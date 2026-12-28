@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "f198e80b87b7aa5909daf8e791a701b864b9c191",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr293-first-pocketing-file-delta.json"
+  },
+  "candidate": "f8f98c559404683a9b16f92224eba146066e17d5",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Read the same authorized File from the ordinary Gallery with exact Back."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Original FIRST TOUCH survives ordinary HALF and detached ONE, finite signed control and exact return."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "B-first /05 remains a defined refusal and owned /01 retains its lawful successor."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Current HALF passage, new STEP receiver, mounted support, authored Detent, fitted I and material TURN remain unqualified."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "4 focused native and 338 JavaScript tests, assets build and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "3c000985f8d367e5db48f70866f06021a1b9c09e",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-first-pocketing-file-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "32 independent A and B rows and four keyboard rows passed exact File registration, separate edits, closure, separate opening, two BACK levels and TURN ZERO.",
+      "evidence": {
+        "commit": "3c000985f8d367e5db48f70866f06021a1b9c09e",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-first-pocketing-file-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr293-first-pocketing-file-delta",
+      "served": "f8f98c559404683a9b16f92224eba146066e17d5",
+      "check": "test/browser/cr293_eight_doors.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
