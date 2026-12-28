@@ -1,0 +1,392 @@
+{
+  "build": "81302a558185ba4ff9c4ec209cb824b12f8a2e12",
+  "seal": "59c4295d9c12abaed82016f829c43ff77f6b46cf",
+  "immediate_backout": {
+    "build": "cea38e4369b313af2f4eaf72f8e05163a5827d22",
+    "seal": "4bd5d1048caa0d59bbfc2f31d2c9db1460865f8d"
+  },
+  "route": "/machine/at-rest",
+  "source_stage25_seal": "1c30842695420ad110e950f83cc898c3f63f12d6",
+  "native": {
+    "scope": "synthetic current owner in ROOMING/02, native in memory",
+    "build": "81302a558185ba4ff9c4ec209cb824b12f8a2e12",
+    "comparison": [
+      {
+        "positive": {
+          "signed": 0.9999999999999998,
+          "allowed": true,
+          "parameter": 1.0000000000000002,
+          "point": [
+            3.0,
+            2.2351661688630466,
+            -0.7706791072343029
+          ],
+          "inside": true
+        },
+        "original": [
+          3,
+          2.4,
+          -1
+        ],
+        "chart": "A",
+        "side": "here",
+        "wrong_side": {
+          "signed": -0.9999999999999998,
+          "allowed": false,
+          "parameter": 1.0000000000000002,
+          "point": [
+            3.0,
+            2.2351661688630466,
+            -0.7706791072343029
+          ],
+          "inside": true
+        },
+        "fixed_origin": {
+          "signed": 0.9999999999999998,
+          "allowed": false,
+          "parameter": 0.05276772066681719,
+          "point": [
+            3.0,
+            2.436338303856561,
+            -0.9617382695477651
+          ],
+          "inside": false
+        },
+        "road_receipt": null,
+        "supported_side": null,
+        "first_stock_state": "start_inside",
+        "parent_in_new_frame": [
+          0.0,
+          0.27744158196234886,
+          0.9472322793331827
+        ],
+        "curved_tangent": [
+          0.0,
+          -0.688646456533651,
+          -0.7250972747870773
+        ],
+        "chosen_direction": [
+          -0.0,
+          0.688646456533651,
+          0.7250972747870773
+        ],
+        "candidate_THERE": [
+          3,
+          1.5465197123293954,
+          -1.4957763820213803
+        ],
+        "returned_THERE": [
+          3.0,
+          1.5465197123293957,
+          -1.4957763820213803
+        ],
+        "inverse_original": [
+          3.0,
+          2.4,
+          -1.0
+        ],
+        "material_stitch": null
+      },
+      {
+        "positive": {
+          "signed": 0.9999999999999998,
+          "allowed": true,
+          "parameter": 1.0000000000000002,
+          "point": [
+            6.0,
+            4.249320892765697,
+            -1.8351661688630467
+          ],
+          "inside": true
+        },
+        "original": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "chart": "B",
+        "side": "here",
+        "wrong_side": {
+          "signed": -0.9999999999999998,
+          "allowed": false,
+          "parameter": 1.0000000000000002,
+          "point": [
+            6.0,
+            4.249320892765697,
+            -1.8351661688630467
+          ],
+          "inside": true
+        },
+        "fixed_origin": {
+          "signed": 0.9999999999999998,
+          "allowed": false,
+          "parameter": 0.05276772066681719,
+          "point": [
+            6.0,
+            4.058261730452235,
+            -2.036338303856561
+          ],
+          "inside": false
+        },
+        "road_receipt": null,
+        "supported_side": null,
+        "first_stock_state": "start_inside",
+        "parent_in_new_frame": [
+          0.0,
+          0.27744158196234886,
+          0.9472322793331827
+        ],
+        "curved_tangent": [
+          0.0,
+          -0.7250972747870774,
+          0.6886464565336508
+        ],
+        "chosen_direction": [
+          0.0,
+          0.7250972747870774,
+          -0.688646456533651
+        ],
+        "candidate_THERE": [
+          6.0,
+          3.5242236179786195,
+          -1.1465197123293955
+        ],
+        "returned_THERE": [
+          6.0,
+          3.5242236179786195,
+          -1.1465197123293958
+        ],
+        "inverse_original": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "material_stitch": null
+      },
+      {
+        "positive": {
+          "signed": 0.9999999999999999,
+          "allowed": true,
+          "parameter": 0.9999999999999999,
+          "point": [
+            3.0,
+            0.8578732557957446,
+            -2.2208736568084575
+          ],
+          "inside": true
+        },
+        "original": [
+          3,
+          2.4,
+          -1
+        ],
+        "chart": "A",
+        "side": "across",
+        "wrong_side": {
+          "signed": -0.9999999999999999,
+          "allowed": false,
+          "parameter": 0.9999999999999999,
+          "point": [
+            3.0,
+            0.8578732557957446,
+            -2.2208736568084575
+          ],
+          "inside": true
+        },
+        "fixed_origin": {
+          "signed": 0.9999999999999999,
+          "allowed": false,
+          "parameter": 1.9472322793331824,
+          "point": [
+            3.0,
+            1.0590453907892594,
+            -2.4119328191219194
+          ],
+          "inside": false
+        },
+        "road_receipt": null,
+        "supported_side": null,
+        "first_stock_state": "start_inside",
+        "parent_in_new_frame": [
+          0.0,
+          0.27744158196234886,
+          -0.9472322793331827
+        ],
+        "curved_tangent": [
+          0.0,
+          -0.688646456533651,
+          -0.7250972747870773
+        ],
+        "chosen_direction": [
+          0.0,
+          -0.688646456533651,
+          -0.7250972747870773
+        ],
+        "candidate_THERE": [
+          3,
+          1.5465197123293954,
+          -1.4957763820213803
+        ],
+        "returned_THERE": [
+          3.0,
+          1.5465197123293954,
+          -1.49577638202138
+        ],
+        "inverse_original": [
+          3.0,
+          2.4,
+          -1.0
+        ],
+        "material_stitch": null
+      },
+      {
+        "positive": {
+          "signed": 0.9999999999999999,
+          "allowed": true,
+          "parameter": 0.9999999999999999,
+          "point": [
+            6.0,
+            2.799126343191542,
+            -0.4578732557957448
+          ],
+          "inside": true
+        },
+        "original": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "chart": "B",
+        "side": "across",
+        "wrong_side": {
+          "signed": -0.9999999999999999,
+          "allowed": false,
+          "parameter": 0.9999999999999999,
+          "point": [
+            6.0,
+            2.799126343191542,
+            -0.4578732557957448
+          ],
+          "inside": true
+        },
+        "fixed_origin": {
+          "signed": 0.9999999999999999,
+          "allowed": false,
+          "parameter": 1.9472322793331824,
+          "point": [
+            6.0,
+            2.60806718087808,
+            -0.6590453907892595
+          ],
+          "inside": false
+        },
+        "road_receipt": null,
+        "supported_side": null,
+        "first_stock_state": "start_inside",
+        "parent_in_new_frame": [
+          0.0,
+          0.27744158196234886,
+          -0.9472322793331827
+        ],
+        "curved_tangent": [
+          0.0,
+          -0.7250972747870774,
+          0.6886464565336508
+        ],
+        "chosen_direction": [
+          0.0,
+          -0.7250972747870774,
+          0.6886464565336508
+        ],
+        "candidate_THERE": [
+          6.0,
+          3.5242236179786195,
+          -1.1465197123293955
+        ],
+        "returned_THERE": [
+          6.0,
+          3.5242236179786195,
+          -1.1465197123293955
+        ],
+        "inverse_original": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "material_stitch": null
+      }
+    ],
+    "parent_return_equal": true,
+    "foreign_stale_side_transfer_refused": true
+  },
+  "browser": {
+    "environment": "Chromium on isolated loopback with synthetic own profiles",
+    "harness": "test/browser/cr293_half_passageway.mjs",
+    "replay": [
+      {
+        "build": "81302a558185ba4ff9c4ec209cb824b12f8a2e12",
+        "input": "pointer",
+        "chart": "A",
+        "station": 26,
+        "glass": "YT",
+        "bounds": true,
+        "staleRefused": true,
+        "foreignRefused": true,
+        "opposed": true,
+        "withheld": true,
+        "passageReturned": true,
+        "earlyKeyboard": false,
+        "returned": true,
+        "turn": 0
+      },
+      {
+        "build": "81302a558185ba4ff9c4ec209cb824b12f8a2e12",
+        "input": "touch",
+        "chart": "B",
+        "station": 26,
+        "glass": "YT",
+        "bounds": true,
+        "staleRefused": true,
+        "foreignRefused": true,
+        "opposed": true,
+        "withheld": true,
+        "passageReturned": true,
+        "earlyKeyboard": false,
+        "returned": true,
+        "turn": 0
+      },
+      {
+        "build": "81302a558185ba4ff9c4ec209cb824b12f8a2e12",
+        "input": "keyboard",
+        "chart": "B",
+        "station": 26,
+        "glass": "YT",
+        "bounds": true,
+        "staleRefused": true,
+        "foreignRefused": true,
+        "opposed": true,
+        "withheld": true,
+        "passageReturned": true,
+        "earlyKeyboard": true,
+        "returned": true,
+        "turn": 0
+      }
+    ],
+    "page_errors": 0,
+    "asserted": [
+      "STEP bounds and both signs",
+      "YT preview with retained source",
+      "curved origin inside Monitor",
+      "authored Road receipt and operative Loop NIL",
+      "positive detached contact",
+      "reverse-face refusal",
+      "fixed-origin refusal",
+      "stale and foreign refusal",
+      "attempted transfer refused",
+      "28 to 27 restores opening control focus",
+      "Withhold and re-clasp",
+      "BACK restores original FIRST TOUCH, Camera and summary focus at TURN ZERO",
+      "early and settled keyboard return with A, Passage 500 and summary focus"
+    ]
+  }
+}
