@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "7cbb4b58677739554aa4aef18819b24c55f0f559",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr293-roundabout-gallery-delta.json"
+  },
+  "candidate": "0f060a2fe4777e528f7a036c986ec5180991afe2",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Read the same authorized File from the ordinary Gallery with exact Back."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "The original FIRST TOUCH and both Pocket sources survive read-only Gallery and local PRETEND THROUGH."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "B-first /05 remains a defined refusal and owned /01 retains its lawful successor."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Signed Cupping common transform, finite Collar entry, mounted support, owner-local authored Detent crosswalk, fitted I and material TURN remain unqualified."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "13 focused native and 338 JavaScript tests, assets build and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "2b4d46f46b03a2342a278915c84e241628fbff92",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-roundabout-gallery-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Eight ordinary Gallery selections, separate surveyed/centered courses, finite occlusion and reversible PRETEND THROUGH, signed fold and Cloth comparisons, prepared Station and Civic Letter addresses, preserved FIRST TOUCH and TURN ZERO.",
+      "evidence": {
+        "commit": "2b4d46f46b03a2342a278915c84e241628fbff92",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-roundabout-gallery-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr293-roundabout-gallery-delta",
+      "served": "0f060a2fe4777e528f7a036c986ec5180991afe2",
+      "check": "test/browser/cr293_roundabout_gallery.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}

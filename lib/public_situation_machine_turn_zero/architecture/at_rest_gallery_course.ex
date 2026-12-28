@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryCourse do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestBendingableOne,
     AtRestDeflectioning,
+    AtRestRoundaboutGallery,
     AtRestStagePlate,
     AtRestStanchion,
     CardRelationings,
@@ -50,6 +51,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryCourse do
          %{
            tuple: Map.new(tuple, &{&1, row(absolutes[&1], chart, owning_room)}),
            legs: relatives,
+           roundabout: AtRestRoundaboutGallery.references(tuple, absolutes, chart),
            return_two: %{
              source: @two,
              beginning: sign.(one.center),
