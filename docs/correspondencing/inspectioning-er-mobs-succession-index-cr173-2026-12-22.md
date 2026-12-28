@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+[Station 30 · Horse Stanchion and Detents Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1c00639532abac8ab18eeeb3d339bf994b60a47d/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-horse-stanchion-station-30.md) · independent inspection continuing with NAV-STEPPING.
+
 [Station 30 · NAV-STEPPING Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/03713889cb25c625467168f1c651bcc6be21a498/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-nav-stepping-station-30.md) · independent inspection, entering 6f27bdfb.
 
 [Station 30 · Independent TWO PUFFINGS Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/468fdeca081fd4ba7f72e39b2b5836d3f1c021e6/docs/correspondencing/inspectioning-er-mobs-cr292-puffings-worked-return.md) · [Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/468fdeca081fd4ba7f72e39b2b5836d3f1c021e6/docs/architecture/constitutional-invariants/rounds/independent-cr292-puffings/return.json) · FOR Gobbs and Human · 6f27bdfb · 16 frame closures and 20 ordinary Card faces. Y 60→120 passes above equator. POOFING grant, six THROUGH addresses and material support HELD. AT REST YELLOW · TURN ZERO.
