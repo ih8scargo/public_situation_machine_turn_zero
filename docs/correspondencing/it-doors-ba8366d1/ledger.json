@@ -1,0 +1,4385 @@
+{
+  "matrix": [
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/01",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "opening preview only",
+      "second": "prepared reference only",
+      "failure": "No independent first rounding Footing adjustment in the tested opening. No arrangement election in this Door.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 50.710593137499636,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/01",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "opening preview only",
+      "second": "prepared reference only",
+      "failure": "No independent first rounding Footing adjustment in the tested opening. No arrangement election in this Door.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 50.710593137499636,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/02",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 18.43494882292202,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/02",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 18.43494882292202,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/03",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": -29.054604099077142,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/03",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": -29.054604099077142,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/04",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3.0000000000000004
+      ],
+      "bearing": -78.69006752597979,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/04",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3.0000000000000004
+      ],
+      "bearing": -78.69006752597979,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/05",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": -144.46232220802563,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/05",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": -144.46232220802563,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/06",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -2.9999999999999996
+      ],
+      "bearing": 156.80140948635182,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/06",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -2.9999999999999996
+      ],
+      "bearing": 156.80140948635182,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/07",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 122.47119229084849,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/07",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 122.47119229084849,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/08",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 84.80557109226521,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/08",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 84.80557109226521,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/01",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "opening preview only",
+      "second": "prepared reference only",
+      "failure": "No independent first rounding Footing adjustment in the tested opening. No arrangement election in this Door.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 50.710593137499636,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/01",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "opening preview only",
+      "second": "prepared reference only",
+      "failure": "No independent first rounding Footing adjustment in the tested opening. No arrangement election in this Door.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 50.710593137499636,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/02",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 18.43494882292202,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/02",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 18.43494882292202,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/03",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": -29.054604099077142,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/03",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": -29.054604099077142,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/04",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3.0000000000000004
+      ],
+      "bearing": -78.69006752597979,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/04",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3.0000000000000004
+      ],
+      "bearing": -78.69006752597979,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/05",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": -144.46232220802563,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/05",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": -144.46232220802563,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/06",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -2.9999999999999996
+      ],
+      "bearing": 156.80140948635182,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/06",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -2.9999999999999996
+      ],
+      "bearing": 156.80140948635182,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/07",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 122.47119229084849,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/07",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 122.47119229084849,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/08",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 84.80557109226521,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/08",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 84.80557109226521,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/01",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "opening preview only",
+      "second": "prepared reference only",
+      "failure": "No independent first rounding Footing adjustment in the tested opening. No arrangement election in this Door.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 50.710593137499636,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/01",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "opening preview only",
+      "second": "prepared reference only",
+      "failure": "No independent first rounding Footing adjustment in the tested opening. No arrangement election in this Door.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 50.710593137499636,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/02",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 18.43494882292202,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/02",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 18.43494882292202,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/03",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": -29.054604099077142,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/03",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": -29.054604099077142,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/04",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3.0000000000000004
+      ],
+      "bearing": -78.69006752597979,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/04",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3.0000000000000004
+      ],
+      "bearing": -78.69006752597979,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/05",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": -144.46232220802563,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/05",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": -144.46232220802563,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/06",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -2.9999999999999996
+      ],
+      "bearing": 156.80140948635182,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/06",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -2.9999999999999996
+      ],
+      "bearing": 156.80140948635182,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/07",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 122.47119229084849,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/07",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 122.47119229084849,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/08",
+      "arrangementRequested": "WITHIN",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 84.80557109226521,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/08",
+      "arrangementRequested": "ALONGSIDE WITH",
+      "owner": "separate disposable profile per input, no acquired owner transfer",
+      "first": "transported reference only",
+      "second": "prepared reference only",
+      "failure": "This ROOMING needs its own directed opening initializer.",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "actualCOB": null,
+      "nextOpening": null,
+      "standing": "blocked before arrangement",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": 84.80557109226521,
+      "inverse": "camera restored exactly to /01",
+      "measuredMaterial": false,
+      "preparedReference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · ",
+      "sourceScope": "Separate Drawbridge control for this input; not a Door receipt"
+    }
+  ],
+  "one": [
+    {
+      "input": "pointer",
+      "oneFirst": true,
+      "zero": true,
+      "reference": "Original prepared COB reference (3, 0.52, -2.5) · actual NIL · "
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "station": 26,
+      "glass": "YT",
+      "bounds": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "opposed": true,
+      "withheld": true,
+      "passageReturned": true,
+      "centered": true,
+      "stanchionFixed": true,
+      "directReadiness": true,
+      "earlyKeyboard": false,
+      "returned": true,
+      "turn": 0
+    },
+    {
+      "input": "touch",
+      "oneFirst": true,
+      "zero": true,
+      "reference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · "
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "station": 26,
+      "glass": "YT",
+      "bounds": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "opposed": true,
+      "withheld": true,
+      "passageReturned": true,
+      "centered": true,
+      "stanchionFixed": true,
+      "directReadiness": true,
+      "earlyKeyboard": false,
+      "returned": true,
+      "turn": 0
+    },
+    {
+      "input": "keyboard",
+      "oneFirst": true,
+      "zero": true,
+      "reference": "Original prepared COB reference (6, 2.52, -0.12) · actual NIL · "
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "station": 26,
+      "glass": "YT",
+      "bounds": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "opposed": true,
+      "withheld": true,
+      "passageReturned": true,
+      "centered": true,
+      "stanchionFixed": true,
+      "directReadiness": true,
+      "earlyKeyboard": true,
+      "returned": true,
+      "turn": 0
+    }
+  ],
+  "body": [
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "station": 26,
+      "glass": "YT",
+      "bounds": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "opposed": true,
+      "withheld": true,
+      "passageReturned": true,
+      "centered": true,
+      "stanchionFixed": true,
+      "directReadiness": true,
+      "earlyKeyboard": false,
+      "returned": true,
+      "turn": 0
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "station": 26,
+      "glass": "YT",
+      "bounds": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "opposed": true,
+      "withheld": true,
+      "passageReturned": true,
+      "centered": true,
+      "stanchionFixed": true,
+      "directReadiness": true,
+      "earlyKeyboard": false,
+      "returned": true,
+      "turn": 0
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "station": 26,
+      "glass": "YT",
+      "bounds": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "opposed": true,
+      "withheld": true,
+      "passageReturned": true,
+      "centered": true,
+      "stanchionFixed": true,
+      "directReadiness": true,
+      "earlyKeyboard": true,
+      "returned": true,
+      "turn": 0
+    }
+  ],
+  "early": [
+    {
+      "input": "keyboard",
+      "sequence": [
+        [
+          "opened",
+          "A",
+          "500",
+          ""
+        ],
+        [
+          "immediate B",
+          "B",
+          "500",
+          "B · Volume · 50.0% · (6.000000, 2.670000, -0.440000) · Pan margin +0.170555. The Seat trial remains detached from the GAP."
+        ],
+        [
+          "before toggle handler",
+          "B",
+          "500",
+          "B · Volume · 50.0% · (6.000000, 2.670000, -0.440000) · Pan margin +0.170555. The Seat trial remains detached from the GAP."
+        ]
+      ],
+      "low": "0",
+      "high": "1000",
+      "returned": "500",
+      "side": "A",
+      "focus": true,
+      "first": true
+    }
+  ],
+  "settled": [
+    {
+      "input": "pointer",
+      "chart": "A",
+      "start": [
+        "500",
+        "A · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "lo": [
+        "0",
+        "A · Volume · 0.0% · (3.000000, 0.240000, -2.350000) · Pan margin +0.664400. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "hi": [
+        "1000",
+        "A · Volume · 100.0% · (3.000000, 1.490000, -3.000000) · Pan margin +0.200000. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "end": [
+        "500",
+        "A · Entering trial restored · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "summaryFocus": true,
+      "same": true,
+      "turn": 0
+    },
+    {
+      "input": "pointer",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    },
+    {
+      "input": "touch",
+      "chart": "B",
+      "start": [
+        "500",
+        "A · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "lo": [
+        "0",
+        "B · Volume · 0.0% · (6.000000, 2.670000, 0.160000) · Pan margin +0.664400. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "hi": [
+        "1000",
+        "B · Volume · 100.0% · (6.000000, 2.020000, -1.090000) · Pan margin +0.200000. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "end": [
+        "500",
+        "A · Entering trial restored · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "summaryFocus": true,
+      "same": true,
+      "turn": 0
+    },
+    {
+      "input": "touch",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    },
+    {
+      "input": "keyboard",
+      "chart": "B",
+      "start": [
+        "500",
+        "A · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "lo": [
+        "0",
+        "B · Volume · 0.0% · (6.000000, 2.670000, 0.160000) · Pan margin +0.664400. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "hi": [
+        "1000",
+        "B · Volume · 100.0% · (6.000000, 2.020000, -1.090000) · Pan margin +0.200000. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "end": [
+        "500",
+        "A · Entering trial restored · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "summaryFocus": true,
+      "same": true,
+      "turn": 0
+    },
+    {
+      "input": "keyboard",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    }
+  ],
+  "doors": [
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "dir": 1,
+      "stops": [
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 4.160936 · 1.63 · -2.050143.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 5.498361 · 1.63 · -0.955886.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/01",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.773957299203321,
+            0,
+            -0.6332377902572628,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 50.710593137499636,
+          "dir": 1,
+          "opening": true,
+          "refusal": null,
+          "successor": true,
+          "elect": true,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 3.474342 · 1.63 · -1.576975.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 4.020794 · 1.63 · 0.062383.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/02",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.31622776601683805,
+            0,
+            -0.9486832980505138,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 18.43494882292202,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 2.271536 · 1.63 · -1.688764.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 1.432328 · 1.63 · -0.17819.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/03",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.4856429311786321,
+            0,
+            0.8741572761215382
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.8741572761215382,
+            0,
+            -0.4856429311786321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.4856429311786321,
+            0,
+            -0.8741572761215382,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -29.054604099077142,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 1.529129 · 1.63 · -2.705826.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A -0.165349 · 1.63 · -2.36693.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/04",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "ray": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.98058067569092,
+            0,
+            -0.19611613513818393,
+            0,
+            3,
+            1.63,
+            -3.0000000000000004,
+            1
+          ],
+          "bearing": -78.69006752597979,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 2.128143 · 1.63 · -4.2206.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 1.123743 · 1.63 · -5.62676.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/05",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.813733471206735,
+            0,
+            -0.5812381937190965,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.5812381937190965,
+            0,
+            0.813733471206735,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -144.46232220802563,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 3.590879 · 1.63 · -4.378718.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 4.271585 · 1.63 · -5.967032.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/06",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "ray": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.3939192985791677,
+            0,
+            0.9191450300180579,
+            0,
+            3,
+            1.63,
+            -2.9999999999999996,
+            1
+          ],
+          "bearing": 156.80140948635182,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 4.265492 · 1.63 · -3.805313.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 5.723369 · 1.63 · -4.733053.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/07",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.8436614877321076,
+            0,
+            -0.5368754921931593
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.5368754921931593,
+            0,
+            0.8436614877321076,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.8436614877321076,
+            0,
+            0.5368754921931593,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 122.47119229084849,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 4.49384 · 1.63 · -2.864196.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 6.214778 · 1.63 · -2.707747.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/08",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.995893206467704,
+            0,
+            -0.09053574604251846,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 84.80557109226521,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "door": "ROOMING/01",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.773957299203321,
+            0,
+            -0.6332377902572628,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 50.710593137499636
+        }
+      ]
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "dir": -1,
+      "stops": [
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 4.160936 · 1.63 · -2.050143.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 5.498361 · 1.63 · -0.955886.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/01",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.773957299203321,
+            0,
+            -0.6332377902572628,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 50.710593137499636,
+          "dir": -1,
+          "opening": true,
+          "refusal": null,
+          "successor": true,
+          "elect": true,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 4.49384 · 1.63 · -2.864196.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 6.214778 · 1.63 · -2.707747.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/08",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.995893206467704,
+            0,
+            -0.09053574604251846,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 84.80557109226521,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 4.265492 · 1.63 · -3.805313.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 5.723369 · 1.63 · -4.733053.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/07",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.8436614877321076,
+            0,
+            -0.5368754921931593
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.5368754921931593,
+            0,
+            0.8436614877321076,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.8436614877321076,
+            0,
+            0.5368754921931593,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 122.47119229084849,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 3.590879 · 1.63 · -4.378718.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 4.271585 · 1.63 · -5.967032.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/06",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "ray": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.3939192985791677,
+            0,
+            0.9191450300180579,
+            0,
+            3,
+            1.63,
+            -2.9999999999999996,
+            1
+          ],
+          "bearing": 156.80140948635182,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 2.128143 · 1.63 · -4.2206.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 1.123743 · 1.63 · -5.62676.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/05",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.813733471206735,
+            0,
+            -0.5812381937190965,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.5812381937190965,
+            0,
+            0.813733471206735,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -144.46232220802563,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 1.529129 · 1.63 · -2.705826.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A -0.165349 · 1.63 · -2.36693.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/04",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "ray": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.98058067569092,
+            0,
+            -0.19611613513818393,
+            0,
+            3,
+            1.63,
+            -3.0000000000000004,
+            1
+          ],
+          "bearing": -78.69006752597979,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 2.271536 · 1.63 · -1.688764.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 1.432328 · 1.63 · -0.17819.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/03",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.4856429311786321,
+            0,
+            0.8741572761215382
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.8741572761215382,
+            0,
+            -0.4856429311786321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.4856429311786321,
+            0,
+            -0.8741572761215382,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -29.054604099077142,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 3.474342 · 1.63 · -1.576975.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 4.020794 · 1.63 · 0.062383.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/02",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.31622776601683805,
+            0,
+            -0.9486832980505138,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 18.43494882292202,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "door": "ROOMING/01",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.773957299203321,
+            0,
+            -0.6332377902572628,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 50.710593137499636
+        }
+      ]
+    },
+    {
+      "route": "Gallery",
+      "input": "pointer",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 1"
+      ]
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "dir": 1,
+      "stops": [
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.160936 · 2.969857 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 8.498361 · 4.064114 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/01",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.773957299203321,
+            0,
+            -0.6332377902572628,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 50.710593137499636,
+          "dir": 1,
+          "opening": true,
+          "refusal": null,
+          "successor": true,
+          "elect": true,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 6.474342 · 3.443025 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 7.020794 · 5.082383 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/02",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.31622776601683805,
+            0,
+            -0.9486832980505138,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 18.43494882292202,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 5.271536 · 3.331236 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 4.432328 · 4.84181 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/03",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.4856429311786321,
+            0,
+            0.8741572761215382
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.8741572761215382,
+            0,
+            -0.4856429311786321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.4856429311786321,
+            0,
+            -0.8741572761215382,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -29.054604099077142,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 4.529129 · 2.314174 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 2.834651 · 2.65307 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/04",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "ray": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.98058067569092,
+            0,
+            -0.19611613513818393,
+            0,
+            3,
+            1.63,
+            -3.0000000000000004,
+            1
+          ],
+          "bearing": -78.69006752597979,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 5.128143 · 0.7994 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 4.123743 · -0.60676 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/05",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.813733471206735,
+            0,
+            -0.5812381937190965,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.5812381937190965,
+            0,
+            0.813733471206735,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -144.46232220802563,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 6.590879 · 0.641282 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 7.271585 · -0.947032 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/06",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "ray": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.3939192985791677,
+            0,
+            0.9191450300180579,
+            0,
+            3,
+            1.63,
+            -2.9999999999999996,
+            1
+          ],
+          "bearing": 156.80140948635182,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.265492 · 1.214687 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 8.723369 · 0.286947 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/07",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.8436614877321076,
+            0,
+            -0.5368754921931593
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.5368754921931593,
+            0,
+            0.8436614877321076,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.8436614877321076,
+            0,
+            0.5368754921931593,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 122.47119229084849,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.49384 · 2.155804 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 9.214778 · 2.312253 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/08",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.995893206467704,
+            0,
+            -0.09053574604251846,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 84.80557109226521,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "door": "ROOMING/01",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.773957299203321,
+            0,
+            -0.6332377902572628,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 50.710593137499636
+        }
+      ]
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "dir": -1,
+      "stops": [
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.160936 · 2.969857 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 8.498361 · 4.064114 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/01",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.773957299203321,
+            0,
+            -0.6332377902572628,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 50.710593137499636,
+          "dir": -1,
+          "opening": true,
+          "refusal": null,
+          "successor": true,
+          "elect": true,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.49384 · 2.155804 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 9.214778 · 2.312253 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/08",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.995893206467704,
+            0,
+            -0.09053574604251846,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 84.80557109226521,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.265492 · 1.214687 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 8.723369 · 0.286947 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/07",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.8436614877321076,
+            0,
+            -0.5368754921931593
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.5368754921931593,
+            0,
+            0.8436614877321076,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.8436614877321076,
+            0,
+            0.5368754921931593,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 122.47119229084849,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 6.590879 · 0.641282 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 7.271585 · -0.947032 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/06",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "ray": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.3939192985791677,
+            0,
+            0.9191450300180579,
+            0,
+            3,
+            1.63,
+            -2.9999999999999996,
+            1
+          ],
+          "bearing": 156.80140948635182,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 5.128143 · 0.7994 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 4.123743 · -0.60676 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/05",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.813733471206735,
+            0,
+            -0.5812381937190965,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.5812381937190965,
+            0,
+            0.813733471206735,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -144.46232220802563,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 4.529129 · 2.314174 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 2.834651 · 2.65307 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/04",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "ray": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.98058067569092,
+            0,
+            -0.19611613513818393,
+            0,
+            3,
+            1.63,
+            -3.0000000000000004,
+            1
+          ],
+          "bearing": -78.69006752597979,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 5.271536 · 3.331236 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 4.432328 · 4.84181 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/03",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.4856429311786321,
+            0,
+            0.8741572761215382
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.8741572761215382,
+            0,
+            -0.4856429311786321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.4856429311786321,
+            0,
+            -0.8741572761215382,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -29.054604099077142,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 6.474342 · 3.443025 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 7.020794 · 5.082383 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/02",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.31622776601683805,
+            0,
+            -0.9486832980505138,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 18.43494882292202,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "door": "ROOMING/01",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.773957299203321,
+            0,
+            -0.6332377902572628,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 50.710593137499636
+        }
+      ]
+    },
+    {
+      "route": "Gallery",
+      "input": "touch",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 1"
+      ]
+    },
+    {
+      "pending": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "dir": 1,
+      "stops": [
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.160936 · 2.969857 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 8.498361 · 4.064114 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/01",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.773957299203321,
+            0,
+            -0.6332377902572628,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 50.710593137499636,
+          "dir": 1,
+          "opening": true,
+          "refusal": null,
+          "successor": true,
+          "elect": true,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 6.474342 · 3.443025 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 7.020794 · 5.082383 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/02",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.31622776601683805,
+            0,
+            -0.9486832980505138,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 18.43494882292202,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 5.271536 · 3.331236 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 4.432328 · 4.84181 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/03",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.4856429311786321,
+            0,
+            0.8741572761215382
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.8741572761215382,
+            0,
+            -0.4856429311786321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.4856429311786321,
+            0,
+            -0.8741572761215382,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -29.054604099077142,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 4.529129 · 2.314174 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 2.834651 · 2.65307 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/04",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "ray": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.98058067569092,
+            0,
+            -0.19611613513818393,
+            0,
+            3,
+            1.63,
+            -3.0000000000000004,
+            1
+          ],
+          "bearing": -78.69006752597979,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 5.128143 · 0.7994 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 4.123743 · -0.60676 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/05",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.813733471206735,
+            0,
+            -0.5812381937190965,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.5812381937190965,
+            0,
+            0.813733471206735,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -144.46232220802563,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 6.590879 · 0.641282 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 7.271585 · -0.947032 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/06",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "ray": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.3939192985791677,
+            0,
+            0.9191450300180579,
+            0,
+            3,
+            1.63,
+            -2.9999999999999996,
+            1
+          ],
+          "bearing": 156.80140948635182,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.265492 · 1.214687 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 8.723369 · 0.286947 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/07",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.8436614877321076,
+            0,
+            -0.5368754921931593
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.5368754921931593,
+            0,
+            0.8436614877321076,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.8436614877321076,
+            0,
+            0.5368754921931593,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 122.47119229084849,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.49384 · 2.155804 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 9.214778 · 2.312253 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/08",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.995893206467704,
+            0,
+            -0.09053574604251846,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 84.80557109226521,
+          "dir": 1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "door": "ROOMING/01",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.773957299203321,
+            0,
+            -0.6332377902572628,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 50.710593137499636
+        }
+      ]
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "dir": -1,
+      "stops": [
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.160936 · 2.969857 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 8.498361 · 4.064114 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/01",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.773957299203321,
+            0,
+            -0.6332377902572628,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 50.710593137499636,
+          "dir": -1,
+          "opening": true,
+          "refusal": null,
+          "successor": true,
+          "elect": true,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.49384 · 2.155804 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 9.214778 · 2.312253 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/08",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.995893206467704,
+            0,
+            -0.09053574604251846,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 84.80557109226521,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.265492 · 1.214687 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 8.723369 · 0.286947 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/07",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.8436614877321076,
+            0,
+            -0.5368754921931593
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.5368754921931593,
+            0,
+            0.8436614877321076,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.8436614877321076,
+            0,
+            0.5368754921931593,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 122.47119229084849,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 6.590879 · 0.641282 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 7.271585 · -0.947032 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/06",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "ray": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.3939192985791677,
+            0,
+            0.9191450300180579,
+            0,
+            3,
+            1.63,
+            -2.9999999999999996,
+            1
+          ],
+          "bearing": 156.80140948635182,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 5.128143 · 0.7994 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 4.123743 · -0.60676 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/05",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.813733471206735,
+            0,
+            -0.5812381937190965,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.5812381937190965,
+            0,
+            0.813733471206735,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -144.46232220802563,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 4.529129 · 2.314174 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 2.834651 · 2.65307 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/04",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "ray": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.98058067569092,
+            0,
+            -0.19611613513818393,
+            0,
+            3,
+            1.63,
+            -3.0000000000000004,
+            1
+          ],
+          "bearing": -78.69006752597979,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 5.271536 · 3.331236 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 4.432328 · 4.84181 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "door": "ROOMING/03",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.4856429311786321,
+            0,
+            0.8741572761215382
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.8741572761215382,
+            0,
+            -0.4856429311786321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.4856429311786321,
+            0,
+            -0.8741572761215382,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -29.054604099077142,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "1": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 6.474342 · 3.443025 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "2": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 7.020794 · 5.082383 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "door": "ROOMING/02",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.31622776601683805,
+            0,
+            -0.9486832980505138,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 18.43494882292202,
+          "dir": -1,
+          "opening": false,
+          "refusal": "This ROOMING needs its own directed opening initializer.",
+          "successor": false,
+          "elect": false,
+          "arrangementButtons": 0
+        },
+        {
+          "door": "ROOMING/01",
+          "source": "ROOMING/01",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.773957299203321,
+            0,
+            -0.6332377902572628,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 50.710593137499636
+        }
+      ]
+    },
+    {
+      "route": "Gallery",
+      "input": "keyboard",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 1"
+      ]
+    }
+  ],
+  "opening": [
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "first": "A",
+      "width": 1440,
+      "rooms": [
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04",
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08"
+      ],
+      "opening": "rooming:pretend/01/pocketing/01",
+      "unsupportedDoors": 7,
+      "wrongRoomRefused": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "exactViewReturn": true,
+      "receipt": null
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "first": "B",
+      "width": 390,
+      "rooms": [
+        "ROOMING/08",
+        "ROOMING/07",
+        "ROOMING/06",
+        "ROOMING/05",
+        "ROOMING/04",
+        "ROOMING/03",
+        "ROOMING/02",
+        "ROOMING/01"
+      ],
+      "opening": "rooming:pretend/01/pocketing/01",
+      "unsupportedDoors": 7,
+      "wrongRoomRefused": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "exactViewReturn": true,
+      "receipt": null
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "first": "B",
+      "width": 900,
+      "rooms": [
+        "ROOMING/08",
+        "ROOMING/07",
+        "ROOMING/06",
+        "ROOMING/05",
+        "ROOMING/04",
+        "ROOMING/03",
+        "ROOMING/02",
+        "ROOMING/01"
+      ],
+      "opening": "rooming:pretend/01/pocketing/01",
+      "unsupportedDoors": 7,
+      "wrongRoomRefused": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "exactViewReturn": true,
+      "receipt": null
+    }
+  ],
+  "key": [
+    {
+      "input": "keyboard",
+      "buttons": [
+        "Regard ROOMING FROM WITHIN",
+        "Open ROOMING 1",
+        "POOF toward opening Pocketing ONE",
+        "Withdraw from ROOMING",
+        "RE-CLASP without material"
+      ],
+      "adjust": 3
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "first": "B",
+      "width": 900,
+      "rooms": [
+        "ROOMING/08",
+        "ROOMING/07",
+        "ROOMING/06",
+        "ROOMING/05",
+        "ROOMING/04",
+        "ROOMING/03",
+        "ROOMING/02",
+        "ROOMING/01"
+      ],
+      "opening": "rooming:pretend/01/pocketing/01",
+      "unsupportedDoors": 7,
+      "wrongRoomRefused": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "exactViewReturn": true,
+      "receipt": null
+    }
+  ],
+  "cancel": [
+    {
+      "input": "pointer",
+      "cancelled": true,
+      "phase": "rest",
+      "turn": 0,
+      "empty": true
+    },
+    {
+      "input": "pointer",
+      "cancelled": true,
+      "same": true,
+      "phase": "seated",
+      "turn": 0
+    },
+    {
+      "input": "touch",
+      "cancelled": true,
+      "phase": "rest",
+      "turn": 0,
+      "empty": true
+    },
+    {
+      "input": "touch",
+      "cancelled": true,
+      "same": true,
+      "phase": "seated",
+      "turn": 0
+    }
+  ]
+}
