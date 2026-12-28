@@ -1,0 +1,53 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>31 · YT through U13</title>
+<style>
+body{background:#102730;color:#e8f0ec;font:16px/1.5 system-ui;margin:4vw auto;padding:0 4vw;max-width:930px}
+h1{font:normal clamp(30px,5vw,52px) Georgia;margin:12px 0} h2{font-size:19px} small,output{color:#f6cc72} section{border-top:1px solid #597079;margin-top:22px;padding-top:10px}
+button,input{font:inherit;background:#24444d;color:white;border:1px solid #729297;padding:9px;border-radius:5px;margin:3px 0;max-width:90%}button{cursor:pointer}button[aria-pressed=true]{color:#102730;background:#f7ce77}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px}
+article{background:#183740;padding:14px;border-radius:8px} svg,output{display:block;width:100%}b{color:#72e2cd} input[type=range]{width:100%;accent-color:#ffcd68}
+</style>
+<small>CR-294　 /　 BILL GREEN XXV　 /　 TURN ZERO</small>
+<h1>One held point, four openings</h1>
+Station 26 · Monitor plane A　 Z −1.010<br>
+<small>◎ Held I</small>　<b>● Current Regard</b>　 Thin line · original opening
+<p id=steps></p>
+<main id=views aria-live=polite></main>
+<p>Read 0 → 12 → 0, then 0 → 12 → 24 → 36 → 24 → 12 → 0. At 36° both points remain high and left. The gap between the 0° bottom and 36° top is .025404.</p>
+<details><summary>Recover the fold and the sight</summary>
+<p>H (3, 1.63, −3) toward I (3, 2.40, −1). The held monitor point is (3, 2.39615). Add .045 to undo the trial. The disk uses the current sight extended to this plane. Symbols carry no physical diameter.</p>
+<svg viewBox="0 0 320 96" style="max-width:420px"><g stroke="#92afb5" fill="none"><circle cx="160" cy="48" r="37"/><path d="M100 48H220 M160 9V87"/></g><circle cx="160" cy="48" r="6" fill="none" stroke="#ffcb60" stroke-width="2"/><g fill="white" font-size="12"><text x="78" y="52">C₀</text><text x="225" y="52">C₁</text><text x="166" y="16">+</text><text x="166" y="90">−</text></g></svg>
+Ball and crease mnemonic only. Keep C₀ → C₁ and both sides in order. Actual contour, crease endpoints and authored occurrence remain open.</details>
+<section><small>PRETEND　 /　 NO FILING</small><h2>How far away is this Line FROM HERE FOR you?</h2>
+<label>Groundward address <input type=number min=1170 max=1320 id=num value=1260> thousandths</label>
+<input id=slider aria-label="Preview" type=range min=1170 max=1320 value=1260>
+<output id=net></output>
+<p>HERE 1.240–1.255　 /　 common 1.255–1.265　 /　 ACROSS 1.265–1.280</p>
+<label>COB above Table · trial <input type=number value=3 style="width:70px"> ft</label>
+<p>Square reference XT 0 → YT 1. Measure stays in feet. Actual election NIL.</p>
+<button id=back>BACK one fold</button> <button id=reset>Recover original</button>
+<output id=fold></output></section>
+<script>
+const data=[[2.91, 2.339796437659033, 3.09, 2.4797964376590325, 3.0, 2.3961499999999996, 3.0, 2.4097964376590326], [2.9281856205033465, 2.271995441019255, 3.1081856205033462, 2.4119954410192546, 3.0, 2.39615, 3.0181856205033464, 2.3419954410192547], [2.976424668390522, 2.2173395974096324, 3.156424668390522, 2.357339597409632, 3.0, 2.39615, 3.066424668390522, 2.287339597409632], [3.0471490138189186, 2.1743928897113816, 3.2271490138189183, 2.3143928897113812, 3.0, 2.39615, 3.1371490138189184, 2.2443928897113814]]
+let stops=[1275,1260,1245,1230,1170],stage=0
+function show(i){
+ let [l,b,r,u,x,y,a,c]=data[i]
+ Array.from(steps.children).forEach((e,j)=>e.setAttribute('aria-pressed',String(i===j)))
+ views.innerHTML=[0,.045].map(d=>{
+ let h=y-d, X=v=>30+(v-2.91)*1000,Y=v=>24+(2.48-v)*1000
+ let m=Math.min(x-l,r-x,h-b,u-h),state=m>=0?'INSIDE':(h>u?'HIGH ':'')+(x<l?'LEFT':'')
+ return '<article>'+ (d?'Trial · −.045':'Held · 0.000')+'　 /　'+i*12+'°<svg viewBox="0 0 378 350"><rect x="'+X(l)+'" y="'+Y(u)+'" width="180" height="140" fill="#214b55" stroke="#d9e9ea"/><circle cx="'+X(a)+'" cy="'+Y(c)+'" r="5" fill="#72e2cd"/><circle cx="'+X(x)+'" cy="'+Y(h)+'" r="7" stroke="#ffcb60" stroke-width="3" fill="none"/></svg><output>'+state+'　'+m.toFixed(6)+'</output>Top '+(u-h).toFixed(6)+'　 Left '+(x-l).toFixed(6)+'</article>'
+ }).join('')
+}
+for(let i=0;i<4;i++){let e=document.createElement('button');e.textContent=i*12+'°';e.onclick=()=>show(i);steps.append(e,' ')}
+function preview(p){
+ if(!Number.isInteger(p)||p<1170||p>1320){net.textContent='Outside · prior address retained';return}
+ slider.value=num.value=p
+ net.textContent=(p/1000).toFixed(3)+'　 FROM terminal +'+((p-1170)/1000).toFixed(3)+'　 TO upper '+((1320-p)/1000).toFixed(3)
+}
+slider.oninput=num.oninput=e=>preview(+e.target.value)
+function recover(){preview(stops[stage]);fold.textContent=['Collar · YT₃','U13 · XT₃ from YT₂','XT₂ from YT₁','XT₁','TRUE Line terminal'][stage];back.disabled=stage===4}
+back.onclick=()=>{stage++;recover()}
+reset.onclick=()=>{stage=0;recover();show(0)}
+show(0);recover()
+</script>

@@ -1709,3 +1709,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Bill Green XXV · [CR-294 Bellows Receiving](bill-xxii-janusite-atlas/cr294-xxv-bellows-receiving.md).
 - Bill Green XXV · [CR-294 Bellows and both courses Return](bill-xxii-janusite-atlas/cr294-xxv-bellows-return.md).
 - Bill Green XXV · [CR-294 YT PINNING Receiving](bill-xxii-janusite-atlas/cr294-xxv-ytpin-receiving.md).
+- Bill Green XXV · [CR-294 YT PINNING Return](bill-xxii-janusite-atlas/cr294-xxv-ytpin-return.md).
