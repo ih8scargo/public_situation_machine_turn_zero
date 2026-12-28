@@ -13,6 +13,9 @@ export function galleryCameraCourse({tag, button, select, labeled, point, number
     ["door_camera", "TABLE toward Door"], ["table", "TABLE toward native Pocket TWO"]
   ])
   const slices = select([["0", "Bellows 0"], ["1", "Bellows 1"], ["2", "Bellows 2"], ["3", "YT PRETEND"]])
+  courses.setAttribute("aria-label", "Camera course")
+  cameras.setAttribute("aria-label", "Compare Camera")
+  slices.setAttribute("aria-label", "Bellows slice")
   const station = tag("p")
   station.dataset.cameraCourseStop = ""
   station.setAttribute("role", "status")
