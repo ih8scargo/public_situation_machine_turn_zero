@@ -227,7 +227,7 @@ try {
           await press(advance)
           await stop.getByText(new RegExp(`^${room(door)} · stop ${i + 2}`)).waitFor()
           if (id === "1" && door === 1) {
-            await offsets.getByText(/Δ raw aim 171\.21963.*Δ LEFT -8\.78037.*comparison -90/).waitFor()
+            await offsets.getByText(/Δ raw aim 171\.219629.*Δ LEFT -8\.78037.*comparison -90/).waitFor()
           }
           if (id === "1" && door === 2) {
             await offsets.getByText(/Δ raw aim -18\.1593.*Δ LEFT 161\.840699/).waitFor()
