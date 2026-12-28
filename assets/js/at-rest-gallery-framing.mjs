@@ -107,12 +107,13 @@ export function galleryFraming(regard) {
   const navPurchase = tag("p")
   const navStatus = tag("p")
   navStatus.dataset.navStatus = ""
+  const navLandings = tag("p")
   const navOutline = tag("p")
   navOutline.dataset.navOutline = ""
   const before = button("BEFORE · retained ceiling", () => restoreNav("BEFORE · retained ceiling."))
   const withhold = button("Withhold NAV-STEP", () => restoreNav("NAV-STEP withheld. ONE and its Purchase retained."))
   const reclasp = button("Dry re-clasp NAV-STEP", () => restoreNav("NAV-STEP dry re-clasped at BEFORE."))
-  nav.append(tag("summary", "Ceiling, Floor and NAV-STEPPING"), navOutline, navGeometry, navPurchase,
+  nav.append(tag("summary", "Ceiling, Floor and NAV-STEPPING"), navOutline, navGeometry, navLandings, navPurchase,
     before,
     button("Try NAV-STEP · prepared TURN ONE", () => tryNav("within")),
     button("Try NAV-STEP · prepared TURN TWO", () => tryNav("along")),
@@ -269,8 +270,10 @@ export function galleryFraming(regard) {
     const turn = {zero:"BEFORE", within:"THEN · prepared TURN ONE", along:"THEN · prepared TURN TWO"}[n.mode]
     navStatus.textContent = `${turn} · material TURN ${n.material_turn} · fitted support and carried Loop NIL. ${n.first_refusal}`
     navGeometry.textContent = `Preceding ceiling ${point(n.preceding.origin)} · normal ${point(n.preceding.normal)}. Proposed Floor ${point(n.floor.origin)} · normal ${point(n.floor.normal)}. Signed offset ${point(n.offset)} · height ${number(n.vertical_offset)} · inverse ${point(n.inverse)} · residual ${n.inverse_residual.toExponential(6)}. Finite trial bounds at preceding and succeeding faces · ${point(n.preceding.surface[0])} → ${point(n.floor.surface[0])}.`
+    navLandings.textContent = n.landings.map(landing =>
+      `${landing.name} · ${landing.outline.map(point).join(" → ")}`).join(" / ") + ". Filed comparison · fitted interlock NIL."
     navPurchase.textContent = p.halves.map(half => `${half.office} ${number(half.extent)} · ${half.endpoints?.map(point).join(" → ") ?? "NIL"}`).join(" / ") +
-      `. Prepared ONE ${number(p.available)} · chord ${number(p.chord)} · reservation per new Pocketing ${number(p.reservation_per_new_pocketing)}. Pointing-able Thing · prepared ${point(n.pointing.prepared)} · actual ${point(n.pointing.actual)}. Actual payout, securing and debit NIL.`
+      `. Prepared ONE ${number(p.available)} · chord ${number(p.chord)} · bend ${number(p.bend)}° · reservation per new Pocketing ${number(p.reservation_per_new_pocketing)}. Pointing-able Thing · prepared ${point(n.pointing.prepared)} · actual ${point(n.pointing.actual)}. Actual payout, securing and debit NIL.`
     const outline = file?.placement?.outline_incidence
     navOutline.textContent = outline
       ? `Surveyed ONE trial · finite segment ${outline.segment_receives ? "HIT" : "MISS"} · extended outline ${outline.extension_receives ? "HIT" : "MISS"} · first failed corner ${outline.first_miss == null ? "NIL" : outline.first_miss + 1}. Ordered extension parameters and signed margins ${outline.rays.map(ray => point([ray.parameter, ray.edge_margin])).join(" / ")}. Clipped receiver UV ${outline.clipped_uv?.map(point).join(" → ") || "NIL"}. Authored mark order ${file.marks ? file.marks.ordered_addresses.join(", ") : "NIL"}.`

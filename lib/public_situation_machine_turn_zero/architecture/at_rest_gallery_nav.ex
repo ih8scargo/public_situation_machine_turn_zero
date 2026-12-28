@@ -5,17 +5,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryNav do
     AtRestBodilyReadiness,
     CardRelationings,
     ClaspedSections,
-    FurnishingSurface
+    FurnishingSurface,
+    TheatreStanding
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, norm: 1, sub: 2]
+    only: [add: 2, dot: 2, norm: 1, sub: 2]
 
   def read(cards, frame, file, mode, turn) do
     touch = get_in(cards, ~w(inaugural_coming_aboard firstTouch))
     chart = frame.chart
     preceding = frame.closure.prospective
-    retained = reheight(frame.first.footprint.corners, frame.closure.elevation, chart)
+    [foot_origin] = reheight([frame.first.footprint.point], frame.closure.elevation, chart)
+    at_ceiling = sub(preceding, foot_origin)
+
+    retained =
+      frame.first.footprint.corners
+      |> reheight(frame.closure.elevation, chart)
+      |> Enum.map(&add(&1, at_ceiling))
+
     [next | _] = frame.opening.next_centers
     [floor] = reheight([next], frame.opening.elevation, chart)
     offset = sub(floor, preceding)
@@ -40,6 +48,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryNav do
       pointing: frame.mark,
       purchase: halves,
       readiness: readiness.ready,
+      landings: directed_landings(chart),
       first_refusal: refusal(file),
       receiving_support: nil,
       carried_loop: nil,
@@ -103,12 +112,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryNav do
 
     %{
       halves: halves,
-      available: if(length(halves) == 2, do: Enum.sum(Enum.map(halves, & &1.extent))),
+      available: if(chain, do: Enum.sum(Enum.map(halves, & &1.extent))),
+      bend: bend(chain),
       chord: if(chain, do: norm(sub(List.last(chain), hd(chain)))),
       inverse: if(chain, do: Enum.reverse(chain)),
       reservation_per_new_pocketing: 1.5,
       loaded: nil
     }
+  end
+
+  defp bend([first, joint, last]) do
+    here = sub(joint, first)
+    across = sub(last, joint)
+    :math.acos(dot(here, across) / (norm(here) * norm(across))) * 180 / :math.pi()
+  end
+
+  defp bend(_), do: nil
+
+  defp directed_landings(chart) do
+    filed = TheatreStanding.underside_lines()
+    sign = &CardRelationings.point(&1, chart)
+
+    for landing <- ~w(here-approaching next-approaching) do
+      datum = filed[landing]
+      %{name: datum["name"], outline: Enum.map(hd(datum["paths"]), sign)}
+    end
   end
 
   defp refusal(%{refusal: text}), do: text
