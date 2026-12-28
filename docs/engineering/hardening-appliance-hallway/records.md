@@ -1764,3 +1764,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-293 · Station 28 · .01 WITHIN and ALONG WITH](gobbs-groundward-standing/cr293-bodily-readiness-return.md) · Direct PRETEND Regardings through TWO, one prepared .01, signed finite incidence and bodily δ at material TURN ZERO.
 
 [Gobbs CR-293 · Station 28 · EIGHT Doors](gobbs-groundward-standing/cr293-eight-doors-return.md) · Complete A/B ordinary two-Pocketing matrices, provisional two-Footing closure and independent opening through 1.275, succeeding frame and exact inverse at TURN ZERO.
+
+[Gobbs CR-293 · Station 28 · First Pocketing](gobbs-groundward-standing/cr293-first-pocketing-file-return.md) · Exact authorized Folder and File, signed finite PRETEND address, independent TWO, both BACK levels and held material reception.

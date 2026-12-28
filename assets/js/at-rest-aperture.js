@@ -820,6 +820,20 @@ class Aperture {
       showWaterAgar(glass.querySelector("[data-water-agar]"), this.groundwardAgar.water, trace)
       showAgar(glass.querySelector("[data-agar-view]"), this.groundwardAgar.geometry)
     }
+    const panel = this.element("groundward")
+    panel.querySelector("[data-bind-gallery-file]")?.remove()
+    if (file && this.groundwardAgar?.bind) {
+      const bind = document.createElement("button")
+      bind.type = "button"
+      bind.dataset.bindGalleryFile = ""
+      bind.textContent = "Use this exact File for ONE"
+      bind.onclick = () => this.groundwardAgar.bind(result => {
+        if (result?.placement) this.cancelGroundward()
+        else this.element("groundward-status").textContent =
+          result?.refusal || "Recover the current Gallery framing."
+      })
+      this.element("groundward-use").before(bind)
+    }
     this.element("groundward-use").hidden = !file || Boolean(this.groundwardAgar) || !this.context?.native_iii.receipt
     const filing = this.element("groundward-filing")
     if (filing) {
@@ -832,6 +846,7 @@ class Aperture {
     const prior = this.groundwardPrior
     const opener = this.groundwardAgar?.opener ?? this.element("groundward-open")
     this.groundwardAgar = null
+    this.element("groundward").querySelector("[data-bind-gallery-file]")?.remove()
     this.groundwardLocal.show(null)
     this.groundwardRequest = this.groundward = this.groundwardPrior = this.groundwardBrowse = null
     const panel = this.element("groundward")
@@ -4625,6 +4640,14 @@ class Aperture {
       frame: (data, callback) => this.sendPreference("at-rest-gallery-framing", {
         ...data, rooming: reading.room.id, source: this.context?.selected?.source
       }, callback),
+      openFramingFile: (opener, bind) => {
+        if (!reading.agar_holding) return
+        this.readGroundward("open", {agar: {
+          opener, bind,
+          holding: {id: reading.agar_holding, label: "authorized Groundward Folder"},
+          geometry: reading.agar[chart], water: reading.water[chart], rooming: reading.room.id
+        }})
+      },
       lookFraming: point => {
         this.viewFrom(reading.eye, point)
         this.invalidate()

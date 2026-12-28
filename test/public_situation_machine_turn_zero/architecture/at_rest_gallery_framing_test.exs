@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryFramingTest d
   use ExUnit.Case, async: true
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestGalleryFile,
     AtRestGalleryFraming,
     CardMotor,
     CardRelationings,
@@ -100,6 +101,38 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryFramingTest d
     assert {:error, _} = read(c, door, %{"holding" => "foreign"})
     assert {:error, _} = read(c, door, %{"occasion" => -1})
     assert {:error, _} = read(c, door, %{"draft" => put_in(a.draft, ["second", "depth"], 3)})
+  end
+
+  test "the particular signed File address rejects a reversed face and an outside ray", c do
+    door = "ROOMING/01"
+    gallery = CardThreshold.gallery_rotation(door)
+    assert {:ok, frame} = read(c, door)
+    source = %{revision: "synthetic", folder: "authorized"}
+    [a, b, cc, d] = gallery.own_aperture.charts["A"].four
+    origin = gallery.own_aperture.charts["A"].origin
+    basis = gallery.own_aperture.charts["A"].basis
+    point = CardThreshold.resolve([0.1, 0.15, 0.03], origin, basis)
+    placed = put_in(frame.first.center, point)
+    receipt = AtRestGalleryFile.placement(placed, gallery, source)
+    assert receipt.source == source
+    assert receipt.incidence.result == "HIT"
+    assert receipt.incidence.edge_margin > 0
+    assert_in_delta abs(Enum.at(receipt.address, 2)), 0.03, 1.0e-9
+    assert receipt.fitted == nil and receipt.first_pinning == nil
+    assert receipt.residual < 1.0e-9
+
+    reversed = put_in(gallery.own_aperture.charts["A"].four, [a, d, cc, b])
+    assert AtRestGalleryFile.placement(placed, reversed, source).incidence.result == "MISS"
+    outside = put_in(frame.first.center, CardThreshold.resolve([3, 0, 0], origin, basis))
+    assert AtRestGalleryFile.placement(outside, gallery, source).incidence.result == "MISS"
+
+    assert {:ok, b_frame} = read(c, door, %{"chart" => "B"})
+    b_placed = put_in(b_frame.first.center, CardRelationings.point(point, "B"))
+    b_receipt = AtRestGalleryFile.placement(b_placed, gallery, source)
+    assert b_receipt.source == receipt.source
+    assert b_receipt.incidence.result == receipt.incidence.result
+    assert b_receipt.chart_inverse_residual < 1.0e-9
+    assert b_receipt.square.normalized_flat.i == CardRelationings.point(origin, "B")
   end
 
   defp read(c, door, options \\ %{}),

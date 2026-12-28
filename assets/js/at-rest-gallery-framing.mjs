@@ -80,6 +80,27 @@ export function galleryFraming(regard) {
   midpoint.dataset.framingMidpoint = ""
   const first = pocketEditor("first", setPocket)
   const second = pocketEditor("second", setPocket)
+  const exactFile = tag("p")
+  exactFile.dataset.framingFile = ""
+  const receiving = tag("p")
+  receiving.dataset.framingReceiving = ""
+  const acts = tag("p")
+  const browseFile = button("Choose Groundward File for ONE", () => {
+    if (!packet || pending) return
+    latest.commands.openFramingFile(browseFile, done =>
+      request(packet.draft, frameView, "", false, result => done(result.file), "bind"))
+  })
+  const clearFile = button("Clear retained File", () => {
+    if (packet && !pending) request(packet.draft, frameView, "File binding cleared.", false, null, "clear")
+  })
+  const retainedOne = button("BACK to retained ONE", () => {
+    if (!packet || pending) return
+    request(packet.draft, "current", "Returned to retained ONE.", false, () => {
+      if (savedView) latest.commands.restore(savedView)
+      savedView = null
+      first.host.querySelector("button").focus({preventScroll:true})
+    })
+  })
   const work = tag("div")
   work.hidden = true
   const visit = button("Visit succeeding framing UP OVER", () => {
@@ -96,7 +117,8 @@ export function galleryFraming(regard) {
     })
   })
 
-  work.append(labeled("Pocketing arrangement", arrangement), first.host, second.host, relation,
+  work.append(labeled("Pocketing arrangement", arrangement), browseFile, clearFile, exactFile,
+    first.host, receiving, acts, retainedOne, second.host, relation,
     labeled("Closure ceiling", ceiling), labeled("Closure rule", rule),
     button("Set closure Conditioning", () => edit({ceiling:ceiling.valueAsNumber, rule:rule.value}, "Closure Conditioning compared.")),
     closure, labeled("Succeeding opening elevation", opening),
@@ -144,11 +166,11 @@ export function galleryFraming(regard) {
     request({...packet.draft, ...fields}, frameView, feedback)
   }
 
-  function request(draft, view = "current", feedback = "", sync = false, apply) {
+  function request(draft, view = "current", feedback = "", sync = false, apply, fileAction) {
     if (!latest?.commands.touch || pending || latest.commands.pending() || !host.open) return
     const active = pending = {}
     const {holding, occasion} = latest.commands.touch
-    latest.commands.frame({draft, view, holding, occasion, chart:latest.chart}, reply => {
+    latest.commands.frame({draft, view, holding, occasion, chart:latest.chart, file_action:fileAction}, reply => {
       if (pending !== active) return
       pending = null
       if (reply.refusal) {
@@ -189,6 +211,7 @@ export function galleryFraming(regard) {
     identity.textContent = `${r.door} · ${r.chart} · ${r.owner} · FIRST TOUCH ${r.occasion} · surveyed bearing ${number(r.bearing)}° · Eye ${point(r.eye)} toward ${point(r.camera_target)}. Receiving aperture ${r.native_receiver.map(point).join(" → ")}. ${r.view === "current" ? "Current" : "Succeeding"} framing.`
     first.show(r.first)
     second.show(r.second)
+    renderFile(r.file)
     relation.textContent = `${q.arrangement} · enclosure margins ${point(q.margin)} · signed planar gap ${point(q.separation)} · depth ${number(q.depth)} · enclosed ${q.enclosed ? "yes" : "no"} · common edge ${q.common_edge ? "yes" : "no"} · projected overlap ${q.projected_overlap ? "yes" : "no"}. Loaded interference NIL.`
     closure.textContent = `Ceiling ${number(c.elevation)} · signed Footing distances ${point(c.distances)} · ${c.order} at equal further travel · ${c.rule === "both" ? "Both required" : "Either sufficient"} · trial condition ${c.ready ? "reached" : "held"}. Prospective mark ${point(c.prospective)} from ${c.mark_basis} · displayed trial mark ${point(c.displayed)}. Prepared COB ${point(r.mark.prepared)} · actual ${point(r.mark.actual)} · ${r.mark.source}.`
     next.textContent = `Succeeding opening ${number(o.elevation)} · signed gap or overlap ${number(o.gap)} · inverse ${number(o.inverse)} · trial positions ${o.next_centers.map(point).join(" / ")}. Parents ${o.parents.join(" + ")}. Actual preceding Purchase and succeeding Stitching NIL.`
@@ -198,6 +221,21 @@ export function galleryFraming(regard) {
     visit.disabled = r.view === "succeeding"
     back.disabled = r.view === "current"
     if (paint) latest.commands.paintFraming(r.render)
+  }
+
+  function renderFile(file) {
+    const one = file?.placement
+    clearFile.hidden = !file?.retained
+    retainedOne.disabled = !one
+    exactFile.textContent = one
+      ? `Antecedent File · ${file.label} · revision ${one.source.revision} · authorized parent ${one.source.folder}.`
+      : file?.refusal ?? ""
+    receiving.textContent = one
+      ? `PRETEND address ${point(one.address)} through ${one.original_chart} · directed tangent ${point(one.direction)} · incidence ${number(one.incidence.signed)} · ${one.incidence.result} · finite margin ${number(one.incidence.edge_margin)} · inverse residual ${one.residual.toExponential(6)} · depth ${number(one.address[2])} · veiling NIL. Ordered Square ${one.square.corners.map(point).join(" → ")} · axes ${one.square.axes.map(point).join(" / ")} · scale ${point(one.square.scale)} · hand ${number(one.square.handedness)} · ${one.square.receiving_side}. I ${point(one.square.normalized_flat.i)} · LEFT ${point(one.square.normalized_flat.left)} · XT ${point(one.square.normalized_flat.xt)}. ${one.ribbon}`
+      : ""
+    acts.textContent = one
+      ? `Issuing / FIRST PINNING · ${file.issuing} Confirmationing · ${file.confirmation} Filing guard · ${file.filing} Fitted Footing NIL.`
+      : ""
   }
 
   function close() {
