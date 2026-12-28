@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   alias PublicSituationMachineTurnZero.Architecture.{
     ApplianceShell,
     AtRestAgar,
+    AtRestPreReference,
     AtRestArrangement,
     AtRestBoundedFurnishing,
     AtRestComingAboard,
@@ -1479,6 +1480,23 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             if agar do
               registration = current_groundward_registration(socket)
 
+              rooming =
+                cond do
+                  reading ->
+                    reading.agar_rooming
+
+                  socket.assigns.address == "ninth-perch" ->
+                    get_in(context, [:native_iii, :receipt, :door])
+
+                  true ->
+                    params["rooming"] || socket.assigns.address
+                end
+
+              chart =
+                if reading,
+                  do: reading.agar_chart,
+                  else: if(params["chart"] == "B", do: "B", else: "A")
+
               trace =
                 resource &&
                   %{
@@ -1494,7 +1512,15 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                     file_to_angle: nil
                   }
 
-              Map.merge(next, %{agar: true, agar_trace: trace})
+              Map.merge(next, %{
+                agar: true,
+                agar_trace: trace,
+                agar_rooming: rooming,
+                agar_chart: chart,
+                pre_reference:
+                  trace &&
+                    AtRestPreReference.read(socket.assigns.cards, trace, rooming, holding, chart)
+              })
             else
               next
             end
