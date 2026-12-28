@@ -1,0 +1,108 @@
+{
+  "backout": "be6262bed421d8a053da81f67c51111daea8c4bc",
+  "elevated_trial_served": false,
+  "environment": "isolated loopback, synthetic Holding",
+  "gallery_driver": "test/browser/cr293_gallery_course.mjs",
+  "observations": [
+    {
+      "build": "b856ed39b3025baecf32bd5f88ec65ee7554e5ce",
+      "chart": "A",
+      "exactReturn": true,
+      "focus": true,
+      "from": "ROOMING/01",
+      "input": "pointer",
+      "order": [
+        "/03",
+        "/04",
+        "/05",
+        "/06",
+        "/07",
+        "/08",
+        "/01",
+        "/02"
+      ],
+      "turn": 0,
+      "widthHeld": true
+    },
+    {
+      "build": "b856ed39b3025baecf32bd5f88ec65ee7554e5ce",
+      "chart": "B",
+      "exactReturn": true,
+      "focus": true,
+      "from": "ROOMING/05",
+      "input": "touch",
+      "order": [
+        "/03",
+        "/04",
+        "/05",
+        "/06",
+        "/07",
+        "/08",
+        "/01",
+        "/02"
+      ],
+      "turn": 0,
+      "widthHeld": true
+    },
+    {
+      "build": "b856ed39b3025baecf32bd5f88ec65ee7554e5ce",
+      "chart": "B",
+      "exactReturn": true,
+      "focus": true,
+      "from": "ROOMING/03",
+      "input": "keyboard",
+      "order": [
+        "/03",
+        "/04",
+        "/05",
+        "/06",
+        "/07",
+        "/08",
+        "/01",
+        "/02"
+      ],
+      "turn": 0,
+      "widthHeld": true
+    }
+  ],
+  "route": "/machine/at-rest",
+  "same_restored_File": {
+    "build": "b856ed39b3025baecf32bd5f88ec65ee7554e5ce",
+    "first_and_touch_retained": true,
+    "pre_draft_sequence": 5,
+    "saves": [
+      {
+        "bearing_input": -5.710593137499642,
+        "head": {
+          "character": "I",
+          "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+        },
+        "restored": true,
+        "sequence": 5
+      },
+      {
+        "bearing_input": 26.56505117707799,
+        "head": {
+          "character": "I",
+          "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+        },
+        "restored": true,
+        "sequence": 5
+      },
+      {
+        "bearing_input": null,
+        "head": {
+          "character": "I",
+          "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+        },
+        "restored": true,
+        "sequence": 5
+      }
+    ],
+    "touch": {
+      "mode": "unmeasured-command"
+    }
+  },
+  "seal": "279fcdcec9642a9db8ad1f6d382325b80f68f267",
+  "served": "b856ed39b3025baecf32bd5f88ec65ee7554e5ce"
+}
