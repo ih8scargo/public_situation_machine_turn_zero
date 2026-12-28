@@ -1,0 +1,2139 @@
+{
+  "executable": "ba8366d145a20feb4776ec14920b58aa657522e7",
+  "seal": "847503e286c8b5423b39da6ca459d5e7b7ee3fd5",
+  "immediate_backout": {
+    "executable": "901a44e96e7cf1273101d68d0ddd0aca0a58029d",
+    "seal": "0b9a387842f7af14934c3fb6503c37db5c9817fd"
+  },
+  "route": "/machine/at-rest",
+  "environment": "Chromium loopback on isolated synthetic profiles",
+  "page_errors": 0,
+  "readiness_harness": "test/browser/cr293_bodily_readiness.mjs",
+  "readiness": [
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "station": 26,
+      "glass": "YT",
+      "bounds": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "opposed": true,
+      "withheld": true,
+      "passageReturned": true,
+      "centered": true,
+      "stanchionFixed": true,
+      "directReadiness": true,
+      "earlyKeyboard": false,
+      "returned": true,
+      "turn": 0
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "station": 26,
+      "glass": "YT",
+      "bounds": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "opposed": true,
+      "withheld": true,
+      "passageReturned": true,
+      "centered": true,
+      "stanchionFixed": true,
+      "directReadiness": true,
+      "earlyKeyboard": false,
+      "returned": true,
+      "turn": 0
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "keyboard",
+      "chart": "B",
+      "station": 26,
+      "glass": "YT",
+      "bounds": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "opposed": true,
+      "withheld": true,
+      "passageReturned": true,
+      "centered": true,
+      "stanchionFixed": true,
+      "directReadiness": true,
+      "earlyKeyboard": true,
+      "returned": true,
+      "turn": 0
+    }
+  ],
+  "door_route": "FIRST TOUCH → Regard ROOMING FROM WITHIN → Next/Previous ROOMING and Target selector",
+  "approaches": [
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "pointer",
+      "chart": "A",
+      "door_trials": [
+        {
+          "door": "ROOMING/01",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/01",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              5.321871897609963,
+              1.63,
+              -1.1002866292282119
+            ],
+            "bearing": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              }
+            ],
+            "catalog": [
+              "rooming:pretend/01/pocketing/01",
+              "rooming:pretend/01/pocketing/02"
+            ],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/02",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/02",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              3.948683298050514,
+              1.63,
+              -0.15395010584845892
+            ],
+            "bearing": [
+              0.31622776601683794,
+              0,
+              0.9486832980505138
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  3.4743416490252566,
+                  1.63,
+                  -1.576975052924229
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  4.020794323559794,
+                  1.63,
+                  0.06238297067938037
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/03",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/03",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              1.543071206464104,
+              1.63,
+              -0.37752817163538666
+            ],
+            "bearing": [
+              -0.48564293117863205,
+              0,
+              0.8741572761215377
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  2.2715356032320515,
+                  1.63,
+                  -1.6887640858176935
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  1.4323275793635057,
+                  1.63,
+                  -0.17818964285431171
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/04",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/04",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3.0000000000000004
+            ],
+            "toward": [
+              0.05825797292723944,
+              1.63,
+              -2.411651594585448
+            ],
+            "bearing": [
+              -0.9805806756909202,
+              0,
+              0.19611613513818404
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  1.5291289864636197,
+                  1.63,
+                  -2.705825797292724
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  -0.16534882482273883,
+                  1.63,
+                  -2.3669302350354524
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/05",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/05",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              1.2562854188427106,
+              1.63,
+              -5.441200413620205
+            ],
+            "bearing": [
+              -0.5812381937190965,
+              0,
+              -0.813733471206735
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  2.128142709421355,
+                  1.63,
+                  -4.2206002068101025
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  1.1237427179212052,
+                  1.63,
+                  -5.626760194910311
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/06",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/06",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -2.9999999999999996
+            ],
+            "toward": [
+              4.181757895737503,
+              1.63,
+              -5.757435090054173
+            ],
+            "bearing": [
+              0.39391929857916763,
+              0,
+              -0.9191450300180578
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  3.590878947868752,
+                  1.63,
+                  -4.3787175450270865
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  4.271585316479955,
+                  1.63,
+                  -5.967032405119893
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/07",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/07",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              5.530984463196322,
+              1.63,
+              -4.610626476579478
+            ],
+            "bearing": [
+              0.8436614877321074,
+              0,
+              -0.5368754921931592
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  4.265492231598161,
+                  1.63,
+                  -3.805313238289739
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  5.723368882279267,
+                  1.63,
+                  -4.733052925086806
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/08",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/08",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              5.987679619403112,
+              1.63,
+              -2.7283927618724446
+            ],
+            "bearing": [
+              0.9958932064677039,
+              0,
+              0.09053574604251853
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  4.493839809701556,
+                  1.63,
+                  -2.864196380936222
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  6.214778211410643,
+                  1.63,
+                  -2.707747435326305
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/01",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/01",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              5.321871897609963,
+              1.63,
+              -1.1002866292282119
+            ],
+            "bearing": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              }
+            ],
+            "catalog": [
+              "rooming:pretend/01/pocketing/01",
+              "rooming:pretend/01/pocketing/02"
+            ],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/01",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/01",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              5.321871897609963,
+              1.63,
+              -1.1002866292282119
+            ],
+            "bearing": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              }
+            ],
+            "catalog": [
+              "rooming:pretend/01/pocketing/01",
+              "rooming:pretend/01/pocketing/02"
+            ],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/08",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/08",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              5.987679619403112,
+              1.63,
+              -2.7283927618724446
+            ],
+            "bearing": [
+              0.9958932064677039,
+              0,
+              0.09053574604251853
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  4.493839809701556,
+                  1.63,
+                  -2.864196380936222
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  6.214778211410643,
+                  1.63,
+                  -2.707747435326305
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/07",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/07",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              5.530984463196322,
+              1.63,
+              -4.610626476579478
+            ],
+            "bearing": [
+              0.8436614877321074,
+              0,
+              -0.5368754921931592
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  4.265492231598161,
+                  1.63,
+                  -3.805313238289739
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  5.723368882279267,
+                  1.63,
+                  -4.733052925086806
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/06",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/06",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -2.9999999999999996
+            ],
+            "toward": [
+              4.181757895737503,
+              1.63,
+              -5.757435090054173
+            ],
+            "bearing": [
+              0.39391929857916763,
+              0,
+              -0.9191450300180578
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  3.590878947868752,
+                  1.63,
+                  -4.3787175450270865
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  4.271585316479955,
+                  1.63,
+                  -5.967032405119893
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/05",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/05",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              1.2562854188427106,
+              1.63,
+              -5.441200413620205
+            ],
+            "bearing": [
+              -0.5812381937190965,
+              0,
+              -0.813733471206735
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  2.128142709421355,
+                  1.63,
+                  -4.2206002068101025
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  1.1237427179212052,
+                  1.63,
+                  -5.626760194910311
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/04",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/04",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3.0000000000000004
+            ],
+            "toward": [
+              0.05825797292723944,
+              1.63,
+              -2.411651594585448
+            ],
+            "bearing": [
+              -0.9805806756909202,
+              0,
+              0.19611613513818404
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  1.5291289864636197,
+                  1.63,
+                  -2.705825797292724
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  -0.16534882482273883,
+                  1.63,
+                  -2.3669302350354524
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/03",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/03",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              1.543071206464104,
+              1.63,
+              -0.37752817163538666
+            ],
+            "bearing": [
+              -0.48564293117863205,
+              0,
+              0.8741572761215377
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  2.2715356032320515,
+                  1.63,
+                  -1.6887640858176935
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  1.4323275793635057,
+                  1.63,
+                  -0.17818964285431171
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/02",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/02",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              3.948683298050514,
+              1.63,
+              -0.15395010584845892
+            ],
+            "bearing": [
+              0.31622776601683794,
+              0,
+              0.9486832980505138
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  3.4743416490252566,
+                  1.63,
+                  -1.576975052924229
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  4.020794323559794,
+                  1.63,
+                  0.06238297067938037
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/01",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/01",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              5.321871897609963,
+              1.63,
+              -1.1002866292282119
+            ],
+            "bearing": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              }
+            ],
+            "catalog": [
+              "rooming:pretend/01/pocketing/01",
+              "rooming:pretend/01/pocketing/02"
+            ],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        }
+      ],
+      "first_retained": true,
+      "return_camera_position_residual": 0,
+      "turn": 0
+    },
+    {
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "input": "touch",
+      "chart": "B",
+      "door_trials": [
+        {
+          "door": "ROOMING/01",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/01",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              5.321871897609963,
+              1.63,
+              -1.1002866292282119
+            ],
+            "bearing": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              }
+            ],
+            "catalog": [
+              "rooming:pretend/01/pocketing/01",
+              "rooming:pretend/01/pocketing/02"
+            ],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/02",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/02",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              3.948683298050514,
+              1.63,
+              -0.15395010584845892
+            ],
+            "bearing": [
+              0.31622776601683794,
+              0,
+              0.9486832980505138
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  3.4743416490252566,
+                  1.63,
+                  -1.576975052924229
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  4.020794323559794,
+                  1.63,
+                  0.06238297067938037
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/03",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/03",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              1.543071206464104,
+              1.63,
+              -0.37752817163538666
+            ],
+            "bearing": [
+              -0.48564293117863205,
+              0,
+              0.8741572761215377
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  2.2715356032320515,
+                  1.63,
+                  -1.6887640858176935
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  1.4323275793635057,
+                  1.63,
+                  -0.17818964285431171
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/04",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/04",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3.0000000000000004
+            ],
+            "toward": [
+              0.05825797292723944,
+              1.63,
+              -2.411651594585448
+            ],
+            "bearing": [
+              -0.9805806756909202,
+              0,
+              0.19611613513818404
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  1.5291289864636197,
+                  1.63,
+                  -2.705825797292724
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  -0.16534882482273883,
+                  1.63,
+                  -2.3669302350354524
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/05",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/05",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              1.2562854188427106,
+              1.63,
+              -5.441200413620205
+            ],
+            "bearing": [
+              -0.5812381937190965,
+              0,
+              -0.813733471206735
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  2.128142709421355,
+                  1.63,
+                  -4.2206002068101025
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  1.1237427179212052,
+                  1.63,
+                  -5.626760194910311
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/06",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/06",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -2.9999999999999996
+            ],
+            "toward": [
+              4.181757895737503,
+              1.63,
+              -5.757435090054173
+            ],
+            "bearing": [
+              0.39391929857916763,
+              0,
+              -0.9191450300180578
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  3.590878947868752,
+                  1.63,
+                  -4.3787175450270865
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  4.271585316479955,
+                  1.63,
+                  -5.967032405119893
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/07",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/07",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              5.530984463196322,
+              1.63,
+              -4.610626476579478
+            ],
+            "bearing": [
+              0.8436614877321074,
+              0,
+              -0.5368754921931592
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  4.265492231598161,
+                  1.63,
+                  -3.805313238289739
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  5.723368882279267,
+                  1.63,
+                  -4.733052925086806
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/08",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/08",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              5.987679619403112,
+              1.63,
+              -2.7283927618724446
+            ],
+            "bearing": [
+              0.9958932064677039,
+              0,
+              0.09053574604251853
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  4.493839809701556,
+                  1.63,
+                  -2.864196380936222
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  6.214778211410643,
+                  1.63,
+                  -2.707747435326305
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/01",
+          "direction": "next",
+          "preparedRead": {
+            "id": "ROOMING/01",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              5.321871897609963,
+              1.63,
+              -1.1002866292282119
+            ],
+            "bearing": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              }
+            ],
+            "catalog": [
+              "rooming:pretend/01/pocketing/01",
+              "rooming:pretend/01/pocketing/02"
+            ],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/01",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/01",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              5.321871897609963,
+              1.63,
+              -1.1002866292282119
+            ],
+            "bearing": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              }
+            ],
+            "catalog": [
+              "rooming:pretend/01/pocketing/01",
+              "rooming:pretend/01/pocketing/02"
+            ],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/08",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/08",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              5.987679619403112,
+              1.63,
+              -2.7283927618724446
+            ],
+            "bearing": [
+              0.9958932064677039,
+              0,
+              0.09053574604251853
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  4.493839809701556,
+                  1.63,
+                  -2.864196380936222
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  6.214778211410643,
+                  1.63,
+                  -2.707747435326305
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/07",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/07",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              5.530984463196322,
+              1.63,
+              -4.610626476579478
+            ],
+            "bearing": [
+              0.8436614877321074,
+              0,
+              -0.5368754921931592
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  4.265492231598161,
+                  1.63,
+                  -3.805313238289739
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  5.723368882279267,
+                  1.63,
+                  -4.733052925086806
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/06",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/06",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -2.9999999999999996
+            ],
+            "toward": [
+              4.181757895737503,
+              1.63,
+              -5.757435090054173
+            ],
+            "bearing": [
+              0.39391929857916763,
+              0,
+              -0.9191450300180578
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  3.590878947868752,
+                  1.63,
+                  -4.3787175450270865
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  4.271585316479955,
+                  1.63,
+                  -5.967032405119893
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/05",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/05",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              1.2562854188427106,
+              1.63,
+              -5.441200413620205
+            ],
+            "bearing": [
+              -0.5812381937190965,
+              0,
+              -0.813733471206735
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  2.128142709421355,
+                  1.63,
+                  -4.2206002068101025
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  1.1237427179212052,
+                  1.63,
+                  -5.626760194910311
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/04",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/04",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3.0000000000000004
+            ],
+            "toward": [
+              0.05825797292723944,
+              1.63,
+              -2.411651594585448
+            ],
+            "bearing": [
+              -0.9805806756909202,
+              0,
+              0.19611613513818404
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  1.5291289864636197,
+                  1.63,
+                  -2.705825797292724
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  -0.16534882482273883,
+                  1.63,
+                  -2.3669302350354524
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/03",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/03",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              1.543071206464104,
+              1.63,
+              -0.37752817163538666
+            ],
+            "bearing": [
+              -0.48564293117863205,
+              0,
+              0.8741572761215377
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  2.2715356032320515,
+                  1.63,
+                  -1.6887640858176935
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  1.4323275793635057,
+                  1.63,
+                  -0.17818964285431171
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/02",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/02",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              3.948683298050514,
+              1.63,
+              -0.15395010584845892
+            ],
+            "bearing": [
+              0.31622776601683794,
+              0,
+              0.9486832980505138
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  3.4743416490252566,
+                  1.63,
+                  -1.576975052924229
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  4.020794323559794,
+                  1.63,
+                  0.06238297067938037
+                ]
+              }
+            ],
+            "catalog": [],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        },
+        {
+          "door": "ROOMING/01",
+          "direction": "previous",
+          "preparedRead": {
+            "id": "ROOMING/01",
+            "eye": [
+              3,
+              1.63,
+              -3
+            ],
+            "position": [
+              3,
+              1.63,
+              -3
+            ],
+            "toward": [
+              5.321871897609963,
+              1.63,
+              -1.1002866292282119
+            ],
+            "bearing": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "pair": [
+              {
+                "source": "rooming:pretend/01/pocketing/01",
+                "center": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              },
+              {
+                "source": "rooming:pretend/01/pocketing/02",
+                "center": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              }
+            ],
+            "catalog": [
+              "rooming:pretend/01/pocketing/01",
+              "rooming:pretend/01/pocketing/02"
+            ],
+            "support": null
+          },
+          "targetsRegarded": [
+            1,
+            2
+          ],
+          "arrangements": {
+            "WITHIN": "first framing action unavailable",
+            "ALONGSIDE_WITH": "first framing action unavailable"
+          },
+          "first_failed_action": "Fashion the first Pocketing in the shared RE-STEPPING framing"
+        }
+      ],
+      "first_retained": true,
+      "return_camera_position_residual": 0,
+      "turn": 0
+    }
+  ],
+  "new_Gallery_courses_complete": 0,
+  "first_failed_action": "Fashion or adjust first Pocketing in the shared RE-STEPPING framing",
+  "actual_footing_load": null,
+  "actual_new_closure": null,
+  "actual_new_opening": null
+}

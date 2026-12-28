@@ -1834,3 +1834,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-293 .01 WITHIN and ALONG WITH, bodily bearings through TURN TWO · Bill Green XXVI · Station 25
 
 [Receiving](bill-xxii-janusite-atlas/cr293-body-turn-two-receiving-xxvi.md) · [Signed Return](bill-xxii-janusite-atlas/cr293-body-turn-two-return-xxvi.md) · [Native vectors and finite operands](../../architecture/inspectioning/machine-atlas/cr290/general-geometry/cr293-body-turn-two.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr293-body-turn-two/return.json). The 1.230 body cut is a detached finite comparison. The same .01 is counted once across prospective offices. Actual signed Road and seated support both remain open.
+
+### CR-293 EIGHT Doors, TWO Pocketings and TWO .005s THROUGH 1.275 · Bill Green XXVI · Station 25
+
+[Receiving](bill-xxii-janusite-atlas/cr293-wire-gallery-receiving-xxvi.md) · [Signed Return](bill-xxii-janusite-atlas/cr293-wire-gallery-return-xxvi.md) · [Ordinary Door rows](../../architecture/inspectioning/machine-atlas/cr290/general-geometry/cr293-wire-gallery-ordinary.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr293-wire-gallery/return.json). The signed Square offsets and two Footing comparisons carry. The newly requested authored pair remains distinct from the prepared targets at each Door.
