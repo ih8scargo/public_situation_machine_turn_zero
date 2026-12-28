@@ -1794,3 +1794,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-293 Water Table, Nozzling and directed HEAD · Bill Green XXVI · Station 25
 
 [Receiving](bill-xxii-janusite-atlas/cr293-water-table-receiving-xxvi.md) · [Signed Return](bill-xxii-janusite-atlas/cr293-water-table-return-xxvi.md) · [Atlas and section](../../architecture/inspectioning/machine-atlas/cr290/general-geometry/cr293-water-table.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr293-water-table/return.json). Original .040 Water Table stock is signed. Prepared Groundward trial misses finite Glass at 45°. Exact two-cut identical I is reproduced. The appointed Line-to-floor transfer, installed tip, whole-COB clearance and directed HEAD remain NIL.
+
+### CR-293 folded Square THROUGH FIVE and COB-RAIL · Bill Green XXVI · Station 25
+
+[Receiving](bill-xxii-janusite-atlas/cr293-folded-square-receiving-xxvi.md) · [Signed Return](bill-xxii-janusite-atlas/cr293-folded-square-return-xxvi.md) · [Fold, 320 pairings and reversible controls](../../architecture/inspectioning/machine-atlas/cr290/general-geometry/cr293-folded-square.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr293-folded-square/return.json). The two opposite fold depths and all ten signed Card intervals are filed. Card ZERO begins on a shared edge with zero margin. All twenty current signed Card reads retain COB-RAIL NIL, and directional HEAD still needs the first eligible owner-local Wheel sample.
