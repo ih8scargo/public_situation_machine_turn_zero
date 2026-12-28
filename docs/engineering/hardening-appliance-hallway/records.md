@@ -1966,3 +1966,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **Station 29 · CR-293 · Tail B** · [Water Table and Cartridge](earline-tail-cr293-water.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-water/return.json)
 - **Station 29 · CR-293 · Tail B** · [Folded Square THROUGH FIVE](earline-tail-cr293-folded-square.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-folded-square/return.json)
 - **Station 29 · CR-293 · Tail B** · [THREE marks](earline-tail-cr293-three-marks.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-three-marks/return.json)
+- **Station 29 · CR-293 · Tail B** · [Gallery bearings and return to TWO](earline-tail-cr293-gallery-bearings.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-gallery-bearings/return.json)
