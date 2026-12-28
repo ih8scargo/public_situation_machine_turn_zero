@@ -1,0 +1,1078 @@
+{
+  "ordinary": {
+    "build": "cea38e4369b313af2f4eaf72f8e05163a5827d22",
+    "localRoute": "/machine/at-rest",
+    "chart": "A",
+    "rooming": "ROOMING/01",
+    "trialElevation": 1.3,
+    "turn": 0,
+    "reproducedOwnerFile": {
+      "character": "I",
+      "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+    },
+    "firstTouch": "same throughout",
+    "lines": [
+      {
+        "station": {
+          "id": "cb:yt-pipe/station/27",
+          "reference": [
+            1.9190895040066909,
+            3.6,
+            -2.2777586970745176
+          ],
+          "letter": "L7",
+          "bearing": 33.75,
+          "station": 27,
+          "sample": 39,
+          "detent": null,
+          "trial": [
+            1.9190895040066909,
+            3.6375,
+            -2.2777586970745176
+          ],
+          "signed_up": 0.03750000000000009,
+          "plan_bearing": -56.25,
+          "helical_up": 0.09375
+        },
+        "stationRow": "Station 27 · FIRST TOUCH · Current signed owner · A ROOMING/01 Eye (3, 1.63, -3) → (5.321871898, 1.63, -1.100286629). Seat (3, 1, -3) · Bar at I/TWO (3, 2.4, -1) · authored I NIL · civic L7, cage sample 39 · Detent NIL. Filed plan bearing -56.25° · helical UP 0.09375 · PRETEND UP 0.0375. Station (1.919089504, 3.6, -2.277758697) → trial (1.919089504, 3.6375, -2.277758697). Camera Glass comparison · NEAR (5.402888889, 1.63, -1.034) outside or no cut · REAR (5.413888889, 1.63, -1.025) outside or no cut.",
+        "reference": [
+          5.321871897609963,
+          2.15,
+          -0.6002866292282119
+        ],
+        "markSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+        "actual": null,
+        "prospective": [
+          5.321871897609963,
+          1.3,
+          -0.6002866292282119
+        ],
+        "difference": {
+          "up": -0.8499999999999999,
+          "vector": [
+            0,
+            -0.8499999999999999,
+            0
+          ],
+          "directed": 0.8499999999999999
+        },
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "preparedBar": [
+          3,
+          2.4,
+          -1
+        ],
+        "authoredBarOccurrence": null,
+        "camera": {
+          "toward": [
+            5.321871897609963,
+            1.63,
+            -1.1002866292282119
+          ],
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "glass": [
+            {
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "return": [
+                2.9999999999999996,
+                1.63,
+                -3
+              ],
+              "source": "source-world.json#/stock/cb:glass",
+              "direction": [
+                0.773957299203321,
+                0,
+                0.6332377902572627
+              ],
+              "face": "NEAR",
+              "incidence": {
+                "signed": -0.6332377902572627,
+                "parameter": 3.104678890375892,
+                "point": [
+                  5.402888888888889,
+                  1.63,
+                  -1.0339999999999998
+                ],
+                "inside": false,
+                "uv": [
+                  2.001805555555556,
+                  -0.0923076923076924
+                ]
+              },
+              "boundary": [
+                [
+                  2.2,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  3.8,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  3.8,
+                  3.05,
+                  -1.034
+                ],
+                [
+                  2.2,
+                  3.05,
+                  -1.034
+                ]
+              ]
+            },
+            {
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "return": [
+                3,
+                1.63,
+                -3
+              ],
+              "source": "source-world.json#/stock/cb:glass",
+              "direction": [
+                0.773957299203321,
+                0,
+                0.6332377902572627
+              ],
+              "face": "REAR",
+              "incidence": {
+                "signed": 0.6332377902572627,
+                "parameter": 3.118891560779444,
+                "point": [
+                  5.413888888888889,
+                  1.63,
+                  -1.025
+                ],
+                "inside": false,
+                "uv": [
+                  2.0086805555555562,
+                  -0.0923076923076924
+                ]
+              },
+              "boundary": [
+                [
+                  2.2,
+                  1.75,
+                  -1.025
+                ],
+                [
+                  3.8,
+                  1.75,
+                  -1.025
+                ],
+                [
+                  3.8,
+                  3.05,
+                  -1.025
+                ],
+                [
+                  2.2,
+                  3.05,
+                  -1.025
+                ]
+              ]
+            }
+          ]
+        },
+        "halves": {
+          "inverse": [
+            [
+              3.5,
+              1,
+              -3.5
+            ],
+            [
+              3,
+              1,
+              -3.5
+            ],
+            [
+              3,
+              1,
+              -3
+            ]
+          ],
+          "road": null,
+          "chord": 0.7071067811865476,
+          "shared": [
+            3,
+            1,
+            -3.5
+          ],
+          "first_missing": "An ordered finite Road receipt supporting the entering HALF at this shared reference.",
+          "offices": [
+            {
+              "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+              "actual": null,
+              "extent": 0.5,
+              "office": "human-retained",
+              "endpoints": [
+                [
+                  3,
+                  1,
+                  -3
+                ],
+                [
+                  3,
+                  1,
+                  -3.5
+                ]
+              ]
+            },
+            {
+              "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+              "actual": null,
+              "extent": 0.5,
+              "office": "cob-toward-finger",
+              "endpoints": [
+                [
+                  3,
+                  1,
+                  -3.5
+                ],
+                [
+                  3.5,
+                  1,
+                  -3.5
+                ]
+              ]
+            }
+          ],
+          "prepared_one": 1,
+          "curved_comparison": {
+            "source": "twentieth-c-relationings.json#/bellows/0–3",
+            "developed": 0.5654866776461627,
+            "chord": 0.5562305898749054
+          },
+          "entered_half": null
+        },
+        "receivingFace": null,
+        "status": "PRETEND STEP · original COB mark retained."
+      },
+      {
+        "station": {
+          "id": "cb:yt-pipe/station/28",
+          "reference": [
+            2.0807611844574883,
+            3.6,
+            -2.0807611844574883
+          ],
+          "letter": "L7",
+          "bearing": 45,
+          "station": 28,
+          "sample": 36,
+          "detent": null,
+          "trial": [
+            2.0807611844574883,
+            3.6,
+            -2.0807611844574883
+          ],
+          "signed_up": 0,
+          "plan_bearing": -45,
+          "helical_up": 0.125
+        },
+        "stationRow": "Station 28 · FIRST TOUCH · Current signed owner · A ROOMING/01 Eye (3, 1.63, -3) → (5.321871898, 1.63, -1.100286629). Seat (3, 1, -3) · Bar at I/TWO (3, 2.4, -1) · authored I NIL · civic L7, cage sample 36 · Detent NIL. Filed plan bearing -45° · helical UP 0.125 · PRETEND UP 0. Station (2.080761184, 3.6, -2.080761184) → trial (2.080761184, 3.6, -2.080761184). Camera Glass comparison · NEAR (5.402888889, 1.63, -1.034) outside or no cut · REAR (5.413888889, 1.63, -1.025) outside or no cut.",
+        "reference": [
+          5.321871897609963,
+          2.15,
+          -0.6002866292282119
+        ],
+        "markSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+        "actual": null,
+        "prospective": [
+          5.321871897609963,
+          1.3,
+          -0.6002866292282119
+        ],
+        "difference": {
+          "up": -0.8499999999999999,
+          "vector": [
+            0,
+            -0.8499999999999999,
+            0
+          ],
+          "directed": 0.8499999999999999
+        },
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "preparedBar": [
+          3,
+          2.4,
+          -1
+        ],
+        "authoredBarOccurrence": null,
+        "camera": {
+          "toward": [
+            5.321871897609963,
+            1.63,
+            -1.1002866292282119
+          ],
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "glass": [
+            {
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "return": [
+                2.9999999999999996,
+                1.63,
+                -3
+              ],
+              "source": "source-world.json#/stock/cb:glass",
+              "direction": [
+                0.773957299203321,
+                0,
+                0.6332377902572627
+              ],
+              "face": "NEAR",
+              "incidence": {
+                "signed": -0.6332377902572627,
+                "parameter": 3.104678890375892,
+                "point": [
+                  5.402888888888889,
+                  1.63,
+                  -1.0339999999999998
+                ],
+                "inside": false,
+                "uv": [
+                  2.001805555555556,
+                  -0.0923076923076924
+                ]
+              },
+              "boundary": [
+                [
+                  2.2,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  3.8,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  3.8,
+                  3.05,
+                  -1.034
+                ],
+                [
+                  2.2,
+                  3.05,
+                  -1.034
+                ]
+              ]
+            },
+            {
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "return": [
+                3,
+                1.63,
+                -3
+              ],
+              "source": "source-world.json#/stock/cb:glass",
+              "direction": [
+                0.773957299203321,
+                0,
+                0.6332377902572627
+              ],
+              "face": "REAR",
+              "incidence": {
+                "signed": 0.6332377902572627,
+                "parameter": 3.118891560779444,
+                "point": [
+                  5.413888888888889,
+                  1.63,
+                  -1.025
+                ],
+                "inside": false,
+                "uv": [
+                  2.0086805555555562,
+                  -0.0923076923076924
+                ]
+              },
+              "boundary": [
+                [
+                  2.2,
+                  1.75,
+                  -1.025
+                ],
+                [
+                  3.8,
+                  1.75,
+                  -1.025
+                ],
+                [
+                  3.8,
+                  3.05,
+                  -1.025
+                ],
+                [
+                  2.2,
+                  3.05,
+                  -1.025
+                ]
+              ]
+            }
+          ]
+        },
+        "halves": {
+          "inverse": [
+            [
+              3.5,
+              1,
+              -3.5
+            ],
+            [
+              3,
+              1,
+              -3.5
+            ],
+            [
+              3,
+              1,
+              -3
+            ]
+          ],
+          "road": null,
+          "chord": 0.7071067811865476,
+          "shared": [
+            3,
+            1,
+            -3.5
+          ],
+          "first_missing": "An ordered finite Road receipt supporting the entering HALF at this shared reference.",
+          "offices": [
+            {
+              "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+              "actual": null,
+              "extent": 0.5,
+              "office": "human-retained",
+              "endpoints": [
+                [
+                  3,
+                  1,
+                  -3
+                ],
+                [
+                  3,
+                  1,
+                  -3.5
+                ]
+              ]
+            },
+            {
+              "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+              "actual": null,
+              "extent": 0.5,
+              "office": "cob-toward-finger",
+              "endpoints": [
+                [
+                  3,
+                  1,
+                  -3.5
+                ],
+                [
+                  3.5,
+                  1,
+                  -3.5
+                ]
+              ]
+            }
+          ],
+          "prepared_one": 1,
+          "curved_comparison": {
+            "source": "twentieth-c-relationings.json#/bellows/0–3",
+            "developed": 0.5654866776461627,
+            "chord": 0.5562305898749054
+          },
+          "entered_half": null
+        },
+        "receivingFace": null,
+        "status": "PRETEND STEP · original COB mark retained."
+      },
+      {
+        "station": {
+          "id": "cb:yt-pipe/station/27",
+          "reference": [
+            1.9190895040066909,
+            3.6,
+            -2.2777586970745176
+          ],
+          "letter": "L7",
+          "bearing": 33.75,
+          "station": 27,
+          "sample": 39,
+          "detent": null,
+          "trial": [
+            1.9190895040066909,
+            3.6375,
+            -2.2777586970745176
+          ],
+          "signed_up": 0.03750000000000009,
+          "plan_bearing": -56.25,
+          "helical_up": 0.09375
+        },
+        "stationRow": "Station 27 · FIRST TOUCH · Current signed owner · A ROOMING/01 Eye (3, 1.63, -3) → (5.321871898, 1.63, -1.100286629). Seat (3, 1, -3) · Bar at I/TWO (3, 2.4, -1) · authored I NIL · civic L7, cage sample 39 · Detent NIL. Filed plan bearing -56.25° · helical UP 0.09375 · PRETEND UP 0.0375. Station (1.919089504, 3.6, -2.277758697) → trial (1.919089504, 3.6375, -2.277758697). Camera Glass comparison · NEAR (5.402888889, 1.63, -1.034) outside or no cut · REAR (5.413888889, 1.63, -1.025) outside or no cut.",
+        "reference": [
+          5.321871897609963,
+          2.15,
+          -0.6002866292282119
+        ],
+        "markSource": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+        "actual": null,
+        "prospective": [
+          5.321871897609963,
+          1.3,
+          -0.6002866292282119
+        ],
+        "difference": {
+          "up": -0.8499999999999999,
+          "vector": [
+            0,
+            -0.8499999999999999,
+            0
+          ],
+          "directed": 0.8499999999999999
+        },
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "preparedBar": [
+          3,
+          2.4,
+          -1
+        ],
+        "authoredBarOccurrence": null,
+        "camera": {
+          "toward": [
+            5.321871897609963,
+            1.63,
+            -1.1002866292282119
+          ],
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "glass": [
+            {
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "return": [
+                2.9999999999999996,
+                1.63,
+                -3
+              ],
+              "source": "source-world.json#/stock/cb:glass",
+              "direction": [
+                0.773957299203321,
+                0,
+                0.6332377902572627
+              ],
+              "face": "NEAR",
+              "incidence": {
+                "signed": -0.6332377902572627,
+                "parameter": 3.104678890375892,
+                "point": [
+                  5.402888888888889,
+                  1.63,
+                  -1.0339999999999998
+                ],
+                "inside": false,
+                "uv": [
+                  2.001805555555556,
+                  -0.0923076923076924
+                ]
+              },
+              "boundary": [
+                [
+                  2.2,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  3.8,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  3.8,
+                  3.05,
+                  -1.034
+                ],
+                [
+                  2.2,
+                  3.05,
+                  -1.034
+                ]
+              ]
+            },
+            {
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "return": [
+                3,
+                1.63,
+                -3
+              ],
+              "source": "source-world.json#/stock/cb:glass",
+              "direction": [
+                0.773957299203321,
+                0,
+                0.6332377902572627
+              ],
+              "face": "REAR",
+              "incidence": {
+                "signed": 0.6332377902572627,
+                "parameter": 3.118891560779444,
+                "point": [
+                  5.413888888888889,
+                  1.63,
+                  -1.025
+                ],
+                "inside": false,
+                "uv": [
+                  2.0086805555555562,
+                  -0.0923076923076924
+                ]
+              },
+              "boundary": [
+                [
+                  2.2,
+                  1.75,
+                  -1.025
+                ],
+                [
+                  3.8,
+                  1.75,
+                  -1.025
+                ],
+                [
+                  3.8,
+                  3.05,
+                  -1.025
+                ],
+                [
+                  2.2,
+                  3.05,
+                  -1.025
+                ]
+              ]
+            }
+          ]
+        },
+        "halves": {
+          "inverse": [
+            [
+              3.5,
+              1,
+              -3.5
+            ],
+            [
+              3,
+              1,
+              -3.5
+            ],
+            [
+              3,
+              1,
+              -3
+            ]
+          ],
+          "road": null,
+          "chord": 0.7071067811865476,
+          "shared": [
+            3,
+            1,
+            -3.5
+          ],
+          "first_missing": "An ordered finite Road receipt supporting the entering HALF at this shared reference.",
+          "offices": [
+            {
+              "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+              "actual": null,
+              "extent": 0.5,
+              "office": "human-retained",
+              "endpoints": [
+                [
+                  3,
+                  1,
+                  -3
+                ],
+                [
+                  3,
+                  1,
+                  -3.5
+                ]
+              ]
+            },
+            {
+              "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+              "actual": null,
+              "extent": 0.5,
+              "office": "cob-toward-finger",
+              "endpoints": [
+                [
+                  3,
+                  1,
+                  -3.5
+                ],
+                [
+                  3.5,
+                  1,
+                  -3.5
+                ]
+              ]
+            }
+          ],
+          "prepared_one": 1,
+          "curved_comparison": {
+            "source": "twentieth-c-relationings.json#/bellows/0–3",
+            "developed": 0.5654866776461627,
+            "chord": 0.5562305898749054
+          },
+          "entered_half": null
+        },
+        "receivingFace": null,
+        "status": "PRETEND STEP · original COB mark retained."
+      }
+    ],
+    "oppositeSignedDifference": -0.85,
+    "withheld": true,
+    "backFocus": true,
+    "cameraInverseTolerance": 1e-08,
+    "stale": "Recover the same owner’s current, unrelinquished FIRST TOUCH and Holding.",
+    "foreign": "Recover the same owner’s current, unrelinquished FIRST TOUCH and Holding."
+  },
+  "detached": {
+    "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/seam/halfSections/0–1",
+    "developedPerHalf": [
+      0.5000000000000001,
+      0.5
+    ],
+    "developedOne": 1.0,
+    "chord": 0.9870272652832379,
+    "firstHalf": [
+      [
+        3,
+        2.4,
+        -1
+      ],
+      [
+        3,
+        2.315271903766348,
+        -1.0235600023617584
+      ],
+      [
+        3,
+        2.2318019007583025,
+        -1.0512490363012406
+      ],
+      [
+        3,
+        2.1497910775242173,
+        -1.0830003965104138
+      ],
+      [
+        3,
+        2.0694370053205637,
+        -1.1187375911814432
+      ],
+      [
+        3,
+        1.990933264145466,
+        -1.1583745262821576
+      ],
+      [
+        3,
+        1.9385156030822626,
+        -1.1881542504703533
+      ]
+    ],
+    "enteringHalf": [
+      [
+        3,
+        1.9385156030822626,
+        -1.1881542504703533
+      ],
+      [
+        3,
+        1.9144689763875302,
+        -1.2018157129641143
+      ],
+      [
+        3,
+        1.840228351213446,
+        -1.2489564976035976
+      ],
+      [
+        3,
+        1.7683902407919687,
+        -1.299683313921366
+      ],
+      [
+        3,
+        1.6991277094233785,
+        -1.3538739565737656
+      ],
+      [
+        3,
+        1.632607616612424,
+        -1.4113978755561072
+      ],
+      [
+        3,
+        1.5689902150891584,
+        -1.4721164907090616
+      ],
+      [
+        3,
+        1.5465197123293954,
+        -1.4957763820213803
+      ]
+    ],
+    "joint": [
+      3,
+      1.9385156030822626,
+      -1.1881542504703533
+    ],
+    "seatedJointDistance": 2.495083627225179,
+    "inverse": [
+      [
+        3,
+        1.5465197123293954,
+        -1.4957763820213803
+      ],
+      [
+        3,
+        1.5689902150891584,
+        -1.4721164907090616
+      ],
+      [
+        3,
+        1.632607616612424,
+        -1.4113978755561072
+      ],
+      [
+        3,
+        1.6991277094233785,
+        -1.3538739565737656
+      ],
+      [
+        3,
+        1.7683902407919687,
+        -1.299683313921366
+      ],
+      [
+        3,
+        1.840228351213446,
+        -1.2489564976035976
+      ],
+      [
+        3,
+        1.9144689763875302,
+        -1.2018157129641143
+      ],
+      [
+        3,
+        1.9385156030822626,
+        -1.1881542504703533
+      ],
+      [
+        3,
+        1.990933264145466,
+        -1.1583745262821576
+      ],
+      [
+        3,
+        2.0694370053205637,
+        -1.1187375911814432
+      ],
+      [
+        3,
+        2.1497910775242173,
+        -1.0830003965104138
+      ],
+      [
+        3,
+        2.2318019007583025,
+        -1.0512490363012406
+      ],
+      [
+        3,
+        2.315271903766348,
+        -1.0235600023617584
+      ],
+      [
+        3,
+        2.4,
+        -1
+      ]
+    ],
+    "insideOpaqueMonitorAtOrigin": true,
+    "signedStockCrossings": [
+      {
+        "stock": "cb:monitor",
+        "face": "HERE",
+        "point": [
+          3.0,
+          2.36403731420198,
+          -1.01
+        ],
+        "sampleSegment": 0,
+        "developedFromOrigin": 0.03732713181865293
+      },
+      {
+        "stock": "cb:glass",
+        "face": "THERE",
+        "point": [
+          3.0,
+          2.3109309575470505,
+          -1.025
+        ],
+        "sampleSegment": 1,
+        "developedFromOrigin": 0.09251628659248687
+      },
+      {
+        "stock": "cb:glass",
+        "face": "HERE",
+        "point": [
+          3.0,
+          2.2837999991786826,
+          -1.034
+        ],
+        "sampleSegment": 1,
+        "developedFromOrigin": 0.12110105354948886
+      }
+    ],
+    "conditionalThere": {
+      "pointA": [
+        3,
+        1.5465197123293954,
+        -1.4957763820213803
+      ],
+      "pointB": [
+        6.0,
+        3.5242236179786195,
+        -1.1465197123293955
+      ],
+      "pointBackA": [
+        3.0,
+        1.5465197123293954,
+        -1.49577638202138
+      ],
+      "signedLastSampleTangentA": [
+        0.0,
+        -0.688646456533651,
+        -0.7250972747870773
+      ],
+      "actualSupport": null
+    },
+    "detachedOne": {
+      "scope": "PRETEND, detached control by Head A at last sampled tangent. No physical support, motion or receipt.",
+      "origin": [
+        3,
+        1.5465197123293954,
+        -1.4957763820213803
+      ],
+      "end": [
+        3.0,
+        0.8578732557957445,
+        -2.2208736568084575
+      ],
+      "fullInverseOrigin": [
+        3.0,
+        1.5465197123293954,
+        -1.49577638202138
+      ],
+      "allowedSide": "negative signed distance to the test plane, increasing toward its positive normal",
+      "fixtureFaceCorners": [
+        [
+          2.95,
+          0.9937800061898034,
+          -2.005167015285006
+        ],
+        [
+          3.05,
+          0.9937800061898034,
+          -2.005167015285006
+        ],
+        [
+          3.05,
+          1.066289733668511,
+          -2.074031660938371
+        ],
+        [
+          2.95,
+          1.066289733668511,
+          -2.074031660938371
+        ]
+      ],
+      "positive": {
+        "status": "bounded hit",
+        "travel": 0.75,
+        "inside": true,
+        "point": [
+          3.0,
+          1.0300348699291573,
+          -2.0395993381116884
+        ]
+      },
+      "reversed": {
+        "status": "refused side or direction",
+        "signedNormalTravel": -1.0
+      },
+      "fixedOrigin": {
+        "status": "refused extent or finite face",
+        "travel": 1.6972322793331827,
+        "inside": false,
+        "point": [
+          3.0,
+          1.231207004922672,
+          -2.2306585004251502
+        ]
+      }
+    },
+    "actualReceivedHalf": null,
+    "actualOneOrigin": null,
+    "actualStitchingReceipt": null
+  }
+}

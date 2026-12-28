@@ -1875,6 +1875,8 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-293 DRAWBRIDGE OAG · EARLINE FROM HERE · Head A · Station 27.** [Supplemental Return](earline-head-cr293-drawbridge-oag-delta.md) · [Signed operands](earline-head-cr293-drawbridge-oag-operands.json).
 
+- **CR-293 HALF FOR Passageway · EARLINE FROM HERE · Head A · Station 27.** [Supplemental Return](earline-head-cr293-half-passageway-delta.md) · [Signed operands](earline-head-cr293-half-passageway-operands.json).
+
 - **CR-293 Inaugural Holding · EARLINE FROM HERE · Head A · Station 27.** [Supplemental Return](earline-head-cr293-inaugural-holding-delta.md) · [Signed operands](earline-head-cr293-inaugural-holding-operands.json).
 
 - **CR-293 1.750 Elevationings · EARLINE FROM HERE · Head A · Station 27.** [Supplemental Return](earline-head-cr293-1750-elevations-delta.md) · [Signed operands](earline-head-cr293-1750-elevations-operands.json).
