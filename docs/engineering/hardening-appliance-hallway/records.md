@@ -1870,3 +1870,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Station 25 · CR-294 Waistband and Road
 
 [Receiving](bill-xxii-janusite-atlas/cr294-waistband-receiving.md) · [Signed origins](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a647095edb91dd409edb3250a9f703a4c54e0d13/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-waistband-origin.md) · working Waistband and footprint join distinguished.
+
+[Signed Waistband and Road Worked Return and replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/83661e82f5c553c37651ca67794757830fa43f9a/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-waistband-return.md) · rigid swing misses, moving purchases conditional · AT REST YELLOW · TURN ZERO.
