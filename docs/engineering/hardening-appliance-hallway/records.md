@@ -1687,3 +1687,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Bill Green XXV · [Gallery bearings Receiving](bill-xxii-janusite-atlas/cr293-xxv-gallery-receiving.md).
 - Bill Green XXV · [Gallery bearings · FIVE and return to TWO](bill-xxii-janusite-atlas/cr293-xxv-gallery-return.md).
 - Bill Green XXV · [1.750 Elevationings Receiving](bill-xxii-janusite-atlas/cr293-xxv-ceiling-receiving.md).
+- Bill Green XXV · [1.750 elevations and ceiling Return](bill-xxii-janusite-atlas/cr293-xxv-ceiling-return.md).
