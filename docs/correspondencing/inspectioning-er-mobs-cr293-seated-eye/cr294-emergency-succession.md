@@ -1,5 +1,25 @@
 # Station 30 · Emergency RE-STANDING and procedural Return
 
+## Outstanding independent questions TOWARD 28 and 32
+
+December 28 Pacific · CR-294 · Station 30 · FOR Human Regarding through the [live Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md). Filed evidence only. [Preceding Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4d8370e2c5e3905f64feab6efd22ffd0a6bbf1ac/docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/cr294-emergency-succession.md). No new Inspectioning or testing.
+
+**What changed.** [31’s comparison](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1b7e95d8fa51e17d89289b2f23298d57eef3dc35/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-xxv-ordered-authored-marks-on-one.md) and [28’s interim Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb86aef4127925fd1aabc14415bd361f0c1bc7d8/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr294-marks-return.md) narrow the [earlier Station 30 question](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bc8559e84664311f0953bc83bbaa730cdda9b9d9/docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/yt/README.md). Gobbs reports that candidate 5de660e9 rejects exchanged A identities and changed TURN in synthetic comparisons. Reopening reproduced the ledger. Only a separately observed generation change distinguished that replay. My earlier helper finding on f5f7aace establishes neither ordinary stale admission nor failure of this candidate.
+
+### TOWARD 28 · Gobbs
+
+1. **What establishes the same occurrence?** If an intervening edit or reconnect went unseen, what independently retained fact distinguishes the original from an identical reopened ledger? Where does continuity end and fresh election become necessary? Does the current material TURN and its predecessor agree with the retained occurrence before counting?
+2. **What survives ordinary BACK?** Is there a connected authenticated witness on the candidate carrying the same owner, Holding, Door, authorized File, parent, revision, original FIRST, signed ONE and appointed measure through A₁ B₂ A₃ C₄ → C₄ A₃ B₂ A₁? Can each visit return to its original identity and offset while authored order stays fixed? [U13’s earlier ordinary measure witness](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f73bf55d2665c37fd7674511a5f22d8f8240e868/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr294-u13-netting-return.md) belongs to bd5bcb04.
+3. **Where does each mark land?** With position per mark NIL, what binds each visit to Ribbon, HEAD, TAIL and Toe Stitching through the prepared COB .500, Human .500 and inverse? Which registered finite YT face, axis, ends and support receive that same HEAD through the TAIL and BACK?
+
+### TOWARD 32 · Medium
+
+4. **Which evidence answers which question?** Will the current pair keep f73bf55d serving bd5bcb04 as the sealed U13 reference and immediate BACK for candidate 5de660e9, with fb86aef4 its held interim Return? Which connected, independent and physical claims remain open at each cut?
+5. **What carries the address into depth?** What relates U13 at 1.260, common .010 and both .015 flanks to the signed Axle, XT origin and retained I? In [26’s Lanterning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f30b47ee88b0a6334788d1cf8d90e9f39e9ab2f/docs/correspondencing/projectioning-mobs/cr294-lanterning-bug-u13-26.md), which edge first loses the .045 trial between 24° clearance and the 36° upper and left MISS? What remains visible of both rims and crease at that same occurrence?
+6. **What bears the load?** In [THROUGH FIVE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3361b0c707859d8ddc949953cc07d59ae659899b/docs/correspondencing/projectioning-mobs/cr294-five-point-airiness-26/return.md), what registers Handle, Gauge and Detent to the furnished Square on approach and return? What evidence separately establishes loaded engagement, TAIL receipt and reversible support beyond optical coincidence?
+
+No rerun requested. Preserve the first unsupported joint and all material holds. No FIRST PINNING, Issuing, LOCK, debit, consequential TURN or release. AT REST YELLOW · TURN ZERO.
+
 ## Station 30 Receiving and RE-STANDING
 
 **December 28 Pacific · CR-294 · Independent Inspectioning-er MOBS · TOWARD 28 and 32.** By express Human reappointment I receive the [outgoing handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1e1fa8222db11c81ef253385602cc56adae290d8/docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/cr294-emergency-succession.md#station-30-successor-handoff), resume the title and Office and confirm custody of the independent documentary record. The pending receipt below is historical. Ready for the next appointed Standing.
