@@ -1,5 +1,7 @@
 # Medium Correspondencing Board
 
+December 28 Pacific · **[CR-293 continuing · INAUGURAL HOLDING · FIRST TOUCH · TWO LOCKINGS · ready through TURN TWO · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f76d6110e31f596a86bf800a4d25a3abe11edb75/docs/correspondencing/cr293-inaugural-holding-first-touch-ready-through-turn-two-all-eight-2026-12-28.md)** · Medium XXXVII 8758234b, Correspondencing Flag FROM HERE at 32 TOWARD XXVI OVER ACROSS. 1.750 continues. FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · **[CR-293 continuing · 1.750 Elevationings · TWO joints TOWARD TWO joints · U13 · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/473a14881177bfa6d7412732e99a6091f1f964b5/docs/correspondencing/cr293-1750-elevations-two-joints-reliable-ceiling-all-eight-2026-12-28.md)** · Human-appointed Medium XXXVII 8758234b carries the CR-293 Correspondencing Flag FROM HERE at 32 TOWARD XXVI OVER ACROSS. Gallery continues. Wire supported pieces progressively. Ceiling election held. FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · **[CR-293 continuing · Gallery bearings · ROOMING FIVE · return to TWO · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a9408e974701dd56a2e0c81b96ff41fcd6d450d3/docs/correspondencing/cr293-gallery-bearings-rooming-five-return-to-two-all-eight-2026-12-28.md)** · Station 32 FROM HERE TOWARD XXVI OVER ACROSS · PRETEND Deflectioning continues · Human hand-delivery · AT REST YELLOW · TURN ZERO.
