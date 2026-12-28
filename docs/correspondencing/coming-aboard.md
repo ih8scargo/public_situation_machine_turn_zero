@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 28 Pacific · [Medium XXXVII 5ba2d95b · parallel Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2f41fc551fcb92d56289304497f92fe4b1374f4a/docs/correspondencing/receiving-medium-5ba2d95b-cr293.md) · Station 32 ALONGSIDE · NO FLAG · CR-293 Drawbridge · existing custody unchanged · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · [Medium XXXVII 6b297397 · parallel Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2993a9cbfae3f8d082c1734f1a9009515deb4948/docs/correspondencing/receiving-medium-6b297397-cr293.md) · Station 32 FROM HERE · NO FLAG · CR-293 Drawbridge · existing custody unchanged · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · **[CR-293 continuing · Drawbridge · OAG · new STEP · HALF passage · Bellows · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/74b749aec5edd5c29ea6d63c05949a4472a90f4c/docs/correspondencing/cr293-drawbridge-oag-new-step-bellows-all-eight-2026-12-28.md)** · Medium XXXVII 6b3244c6 FROM HERE TOWARD XXVI OVER ACROSS · New appointment through 1.17–1.32, 1.17 wording open. FIVE pivots, SIX regards, SEVENTH particularizes. Three actual Glass slice elevations and YT PRETEND. All eight prior Returns located. Enter 0f060a2f, XXVI replay verified. FOUR sweep interference retained. Detent binding and finite Cloth held. FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
