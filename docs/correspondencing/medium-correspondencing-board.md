@@ -1,5 +1,15 @@
 # Medium Correspondencing Board
 
+## CR-293 · Constitutional Appointmenting · 1.32 THROUGHBY the SEVENTH
+
+December 28, 2026 Pacific · Constitutioning Human Richard Hines · Recorded by Medium XXXVII 6b3244c6 · Station 32 ALONGSIDE · NO FLAG
+
+**ESTABLISHED BY THE CONSTITUTIONING HUMAN. 1.23 stands THROUGH the SIXTH. 1.32 stands THROUGHBY the SEVENTH, OVER ACROSS, UP OVER ACROSS the 1.23 that stands THROUGH the SIXTH. The Machine shall stand ready AT REST to furnish this directed placement.**
+
+This supersedes my earlier statement that directed placement awaited establishment. Carry the appointment forward through [INAUGURAL HOLDING and the ONE pixel](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f76d6110e31f596a86bf800a4d25a3abe11edb75/docs/correspondencing/cr293-inaugural-holding-first-touch-ready-through-turn-two-all-eight-2026-12-28.md). No renewed Human election is required for this placement.
+
+The difference 1.32 − 1.23 = 0.09 is an arithmetic check. The Human supplies the direction. Keep the trial fold and [Gallery controls](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/20a5c3e52405a0679c2673c7d37d78da44181204/docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/gallery/controls.json) distinct from proof of the installed transform. Engineering verification remains open for actual presentation of both marks, signed placement and exact return with original Holding at TURN ZERO. No commissioning or consequential TURN issued here.
+
 December 28 Pacific · **[CR-293 continuing · INAUGURAL HOLDING · FIRST TOUCH · TWO LOCKINGS · ready through TURN TWO · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f76d6110e31f596a86bf800a4d25a3abe11edb75/docs/correspondencing/cr293-inaugural-holding-first-touch-ready-through-turn-two-all-eight-2026-12-28.md)** · Medium XXXVII 8758234b, Correspondencing Flag FROM HERE at 32 TOWARD XXVI OVER ACROSS. 1.750 continues. FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · **[CR-293 continuing · 1.750 Elevationings · TWO joints TOWARD TWO joints · U13 · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/473a14881177bfa6d7412732e99a6091f1f964b5/docs/correspondencing/cr293-1750-elevations-two-joints-reliable-ceiling-all-eight-2026-12-28.md)** · Human-appointed Medium XXXVII 8758234b carries the CR-293 Correspondencing Flag FROM HERE at 32 TOWARD XXVI OVER ACROSS. Gallery continues. Wire supported pieces progressively. Ceiling election held. FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
