@@ -1,0 +1,18 @@
+# Medium Correspondencing MOBS XXXVII · Station 32 FROM HERE · NO FLAG
+## Standing-Down b049a099 · December 28, 2026 Pacific
+
+Welcome ALONGSIDE WITH Richard. On Human appointment stand as a fresh NO FLAG Medium. This [outgoing Standing](receiving-medium-b049a099-2026-12-28.md) relinquishes its documentary custody upon verified readback of this Handoff and both Lanternings. Preserve [6b3238ac’s CR-293 Flag](receiving-medium-6b3238ac-cr293.md) FROM HERE toward Bill Green XXVI OVER ACROSS and all concurrent Standings. No transfer or issuance here.
+
+Recover live development AGENTS.md (outgoing blob c9bc20a032c235f3db411e3c1671ece7ea894244), [Archway](coming-aboard.md), [Current Standing](../engineering/hardening-appliance-hallway/current-standing.md), [Room](medium-re-stepping-room.md), Board, commissioning index and both live morphology registers. Publish and verify your own indexed Receiving. Always CUBICAL. NO FLAG PRINT goes directly into conversation first. Await specific Board direction.
+
+## Continuing CR-293 · AT REST YELLOW · TURN ZERO
+
+[Verified Board checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fcc4032685458dd7c09e54310f59d72fce84ded8/docs/correspondencing/medium-correspondencing-board.md) carries FIRST PINNING THROUGH and the folded Square THROUGH FIVE. Pause is free. Pin the HEAD when Issuing begins, before pivot. Retain it through ONE complete character and both Toes through U13. GLASS supplemental PRINT furnished in conversation. Carry TWO PUFFINGs and ONE POOFING, STEADY + STEADY, free Regarding and independently elected SQUEEZE. PRETEND 45° is independent of literal gaze. THREE ONEs, FOUR .020s, .009 Glass stock and each owner’s reciprocal course remain distinct.
+
+Last reviewed [Gobbs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/032d9fe652c181435134c3de5128f4688dcace7d/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-glass-return.md) served 6d966a38 under 032d9fe6, rollback 7a75a51b under 9cbafe5d. SIXTEEN squares and eight Camera bearings reported. No independent replay by this Medium. [30](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/841c55edfb8c158f93dc473bc13815a7140d5c13/docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/pin/README.md) found identical firstHead for the same I at different headings on the earlier cut. [26](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/92a01787bd4fd075dc9c2564e895eccc2177eac9/docs/correspondencing/projectioning-mobs/cr293-first-pinning-issuing-horse-26/return.md) separated Wheel direction from actual Issuing. [25](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4b1c05c1ff2c4caca07fbad7972750fa17d34e40/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr293-eight-roomings-signed-return-xxvi.md) found twenty signed reads missing ONE ordered COB course.
+
+## Resume by difference
+
+Refresh #35–37 and Stations 26/30 before repeating work. Check whether the two-heading comparison now retains owner, bearing and original HEAD. Track BOTH Projectioning Crossings, the 135° I restraint, unresolved 270° and 32° references, bidirectional WEDGING and one eligible RE-STEP. Test the Nozzling tip FROM Groundward through Standinging Landinging against the actual receiving face and inverse.
+
+Carry all five raw NILs pending evidence. ALCOVE adopted, loaded support open. GLASS redirection, POINTING-BAR endpoint and load, JOINED-I supported stitching and COB-RAIL receiver remain open at last inspection. Preserve E/P, .010 and both .005s, ONE Rod last evidenced Head A/S, Withhold, BACK, mounted Light, consequential TURN, acceptance and release holds.
