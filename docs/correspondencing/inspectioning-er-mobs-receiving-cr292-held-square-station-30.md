@@ -1,0 +1,5 @@
+# Station 30 · Independent Inspectioning-er MOBS · Held Square
+
+[Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5707ccaa1f0ca6977c2f851b4a5361de5e1e6f9c/docs/correspondencing/cr292-held-square-circular-table-tenth-all-eight-2026-12-27.md) received. ZEROETH · Carry [Station 30 · SIX Framing Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0a5b7c0d1c65497c1fe1d96ad587719191742dd4/docs/correspondencing/inspectioning-er-mobs-cr292-six-framing-worked-return.md) · [Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0a5b7c0d1c65497c1fe1d96ad587719191742dd4/docs/architecture/constitutional-invariants/rounds/independent-cr292-six-framing/return.json). From the verified signed amount, turn to the ordered face and finite segment in both directions. Replay endpoint equality independently on Gobbs dc28ce6d118f3e2daa3940f61a3fe28309236a0a under 5a4ee649cb29179733d96f77aa00e335ee0e4592. Preserve .01, original purchase and Seat. Only Gobbs writes the integrated change.
+
+AT REST YELLOW · TURN ZERO · CR-292 OPEN
