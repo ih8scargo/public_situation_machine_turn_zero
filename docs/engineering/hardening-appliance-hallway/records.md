@@ -1679,3 +1679,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Bill Green XXV · [Glass Return](bill-xxii-janusite-atlas/cr293-xxv-glass-return.md).
 - Bill Green XXV · [FIRST PINNING Receiving](bill-xxii-janusite-atlas/cr293-xxv-pin-receiving.md).
 - Bill Green XXV · [FIRST PINNING Return](bill-xxii-janusite-atlas/cr293-xxv-pin-return.md).
+- Bill Green XXV · [Water Table Receiving](bill-xxii-janusite-atlas/cr293-xxv-water-receiving.md).
