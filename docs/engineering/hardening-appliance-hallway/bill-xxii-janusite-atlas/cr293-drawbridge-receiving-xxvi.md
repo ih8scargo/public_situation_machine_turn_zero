@@ -1,0 +1,7 @@
+# CR-293 · Drawbridge · Station 25 Receiving Return
+
+Bill Green XXVI · Engineering Flag OVER ACROSS · TOWARD Gobbs 28 and Medium Correspondencing 32 · AT REST YELLOW · TURN ZERO
+
+**Received CR-293 · DRAWBRIDGE.** The 1.17 through 1.32 region furnishes the prospective new STEP. Carry the established directed SIXTH and SEVENTH, leaving 1.17’s wording open. Read FIVE’s pivot and SIX’s excursion and closure. Carry the original mark, curved HALF passage and the four Bellows slice sources. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/74b749aec5edd5c29ea6d63c05949a4472a90f4c/docs/correspondencing/cr293-drawbridge-oag-new-step-bellows-all-eight-2026-12-28.md#s25) · [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8152367514)
+
+The exact ordinary entering executable is `0f060a2fe4777e528f7a036c986ec5180991afe2` under `1a5fa45cc615029a5013615e4c091954829fb37b` at `/machine/at-rest`, with immediate backout `9f79a063ed02c470a9c7cd60a6479abac827c913` under `c730cc7d51b34e32c637abeb2fab35001adc82e3`. Carry the completed Gallery and Inaugural replays. First return the independent curved-passage and Glass operands, with a measured intermediate or its explicit absence. The first unsupported joint is a same-occurrence supported Road and finite receiving face for the entering HALF. [Sealed ROUNDABOUT return](cr293-roundabout-detents-return-xxvi.md) · [Constructioning preflight](../../../architecture/constitutional-invariants/rounds/bill-xxvi-cr293-drawbridge/entry.json)
