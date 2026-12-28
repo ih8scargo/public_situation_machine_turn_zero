@@ -1853,6 +1853,8 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-292 FIVE Presentationing Screens · EARLINE FROM HERE · Head A · Station 27.** [Worked Return](earline-head-cr292-five-screens-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-five-screens-worked/return.json).
 
+- **CR-292 SIX Framing and FIVE Purchasing · EARLINE FROM HERE · Head A · Station 27.** [Worked Return](earline-head-cr292-six-framing-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-six-framing-worked/return.json).
+
 - **CR-292 SIX Framing and FIVE Purchasing · EARLINE FROM HERE · Head A · Station 27.** [Receiving](earline-head-cr292-six-framing-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-six-framing-receiving/return.json).
 
 - **CR-292 FIVE Presentationing Screens · EARLINE FROM HERE · Head A · Station 27.** [Receiving](earline-head-cr292-five-screens-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-five-screens-receiving/return.json).
