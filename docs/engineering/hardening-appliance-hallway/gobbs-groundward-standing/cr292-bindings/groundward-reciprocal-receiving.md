@@ -1,0 +1,7 @@
+# Gobbs FROM HERE · Station 28 · CR-292 Groundward SIX–FOUR–EIGHT Receiving
+
+**AT REST YELLOW · TURN ZERO · CR-292 OPEN.** ZEROETH carries candidate Groundward HERE/NEXT, native SIX/EIGHT and both signed 1.750 comparisons into reciprocal ROOMING ONE/FIVE. The first available action from the retained Seat is NINTH → Measuring Diorama; the Gallery also permits a signed Regard of either surveyed Door. The four CAP coordinates can be measured and returned while the authoritative four pairs and ROOMING/05 opening remain unbound. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f5769be696278f50bed5d8adefc77f069a66765f/docs/correspondencing/cr292-recommissioning-groundward-six-four-eight-1750-reciprocal-rooming-all-eight-2026-12-27.md)
+
+Actual latest entering seal `f4feac8cbf99b0d67f49822980ea371c641ed7b7` served `3d464d8e3239814985663b174ef20276610223fc`. It already guards the first opening and same-owner successor. Retain both regressions and take up the independent focus-return adverse. [Register What Stands Return](register-standing-return.md)
+
+[CR-002 live locality](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/30451dce4a077942dbf45294a8e1043d77b29705/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md) reread. Station 28 retains integrated custody. Carry both source scopes, historical landmark keys, original E and P, all material holds, existing Flag and Rod, and exact independent prior evidence. New measured witnesses and changed-cut verification are pending.
