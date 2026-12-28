@@ -1710,3 +1710,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-292 · Station 28 · U13 CENTER Receiving](gobbs-groundward-standing/cr292-bindings/u13-center-receiving.md) · Original centered U13, renderer +1 and prospective TURN ZERO limit.
 
 [Gobbs CR-292 · Station 28 · U13 CENTER Worked Return](gobbs-groundward-standing/cr292-bindings/u13-center-return.md) · Civic/display addresses, prepared dial, signed Framing, exact prospective Road limit and Grip Return.
+
+[Gobbs CR-292 · Station 28 · EIGHT ROOMINGS Receiving](gobbs-groundward-standing/cr292-bindings/eight-roomings-receiving.md) · Original seated origin, each opening Pocketing, exact P inheritance and the supported receiving hold.
