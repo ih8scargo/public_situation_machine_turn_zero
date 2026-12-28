@@ -1,0 +1,613 @@
+{
+  "gallery": [
+    {
+      "input": "pointer",
+      "within": true,
+      "initialChoice": null
+    },
+    {
+      "input": "pointer",
+      "depth": "Selected TWO \u00b7 3.228035085 EX-TENTS from the seated Eye \u00b7 signed A 5.498361 \u00b7 1.63 \u00b7 -0.955886.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped \u00b7 TWO in frame."
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "pointer",
+      "chart": "A",
+      "start": "ROOMING/01",
+      "routes": [
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04",
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08"
+      ],
+      "reciprocalJumps": 4,
+      "exactReturn": true,
+      "withheldFive": true,
+      "staleAndForeignRefused": true,
+      "glyphAndHipWitnesses": true,
+      "depthSequenceAllEight": true,
+      "greenSourceJoins": 0
+    },
+    {
+      "input": "touch",
+      "within": true,
+      "initialChoice": null
+    },
+    {
+      "input": "touch",
+      "depth": "Selected TWO \u00b7 3.228035085 EX-TENTS from the seated Eye \u00b7 signed B 4.123743 \u00b7 -0.60676 \u00b7 -1.23.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame \u00b7 TWO in frame."
+    },
+    {
+      "pending": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "touch",
+      "chart": "B",
+      "start": "ROOMING/05",
+      "routes": [
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08",
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04"
+      ],
+      "reciprocalJumps": 4,
+      "exactReturn": true,
+      "withheldFive": true,
+      "staleAndForeignRefused": true,
+      "glyphAndHipWitnesses": true,
+      "depthSequenceAllEight": true,
+      "greenSourceJoins": 0
+    },
+    {
+      "input": "keyboard",
+      "within": true,
+      "initialChoice": null
+    },
+    {
+      "input": "keyboard",
+      "depth": "Selected TWO \u00b7 3.228035085 EX-TENTS from the seated Eye \u00b7 signed B 4.432328 \u00b7 4.84181 \u00b7 -1.23.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame \u00b7 TWO in frame."
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "keyboard",
+      "chart": "B",
+      "start": "ROOMING/03",
+      "routes": [
+        "ROOMING/03",
+        "ROOMING/04",
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08",
+        "ROOMING/01",
+        "ROOMING/02"
+      ],
+      "reciprocalJumps": 4,
+      "exactReturn": true,
+      "withheldFive": true,
+      "staleAndForeignRefused": true,
+      "glyphAndHipWitnesses": true,
+      "depthSequenceAllEight": true,
+      "greenSourceJoins": 0
+    }
+  ],
+  "focus": [
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "pointer",
+      "route": "ninth",
+      "invoke": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null
+      ],
+      "camera": true,
+      "standing": true
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "pointer",
+      "route": "ninth",
+      "invoke": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null
+      ],
+      "camera": true,
+      "standing": true
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "pointer",
+      "chart": "A",
+      "options": 10,
+      "seatContacts": 2,
+      "archivedSegments": 15,
+      "preparedMaximum": 2,
+      "focus": "ninth-course-open",
+      "exactReturn": true
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "pointer",
+      "route": "common",
+      "invoke": "atlas-focus cards",
+      "steps": [
+        9,
+        "reciprocal 9",
+        8
+      ],
+      "expected": [
+        "BUTTON",
+        "",
+        "framing-corner",
+        "3"
+      ],
+      "returned": [
+        "BUTTON",
+        "",
+        "atlas-focus",
+        "cards"
+      ],
+      "restored": true,
+      "next": [
+        "BUTTON",
+        "",
+        "framing-corner",
+        "3"
+      ],
+      "camera": true,
+      "standing": true
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "touch",
+      "route": "ninth",
+      "invoke": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null
+      ],
+      "camera": true,
+      "standing": true
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "touch",
+      "route": "ninth",
+      "invoke": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null
+      ],
+      "camera": true,
+      "standing": true
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "touch",
+      "chart": "B",
+      "options": 10,
+      "seatContacts": 2,
+      "archivedSegments": 15,
+      "preparedMaximum": 2,
+      "focus": "ninth-course-open",
+      "exactReturn": true
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "touch",
+      "route": "common",
+      "invoke": "atlas-focus cards",
+      "steps": [
+        9,
+        "reciprocal 9",
+        8
+      ],
+      "expected": [
+        "BUTTON",
+        "",
+        "framing-corner",
+        "3"
+      ],
+      "returned": [
+        "BUTTON",
+        "",
+        "atlas-focus",
+        "cards"
+      ],
+      "restored": true,
+      "next": [
+        "BUTTON",
+        "",
+        "framing-corner",
+        "3"
+      ],
+      "camera": true,
+      "standing": true
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "keyboard",
+      "route": "ninth",
+      "invoke": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null
+      ],
+      "camera": true,
+      "standing": true
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "keyboard",
+      "route": "ninth",
+      "invoke": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null
+      ],
+      "camera": true,
+      "standing": true
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "keyboard",
+      "chart": "B",
+      "options": 10,
+      "seatContacts": 2,
+      "archivedSegments": 15,
+      "preparedMaximum": 2,
+      "focus": "ninth-course-open",
+      "exactReturn": true
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "keyboard",
+      "route": "common",
+      "invoke": "atlas-focus cards",
+      "steps": [
+        9,
+        "reciprocal 9",
+        8
+      ],
+      "expected": [
+        "BUTTON",
+        "",
+        "framing-corner",
+        "3"
+      ],
+      "returned": [
+        "BUTTON",
+        "",
+        "atlas-focus",
+        "cards"
+      ],
+      "restored": true,
+      "next": [
+        "BUTTON",
+        "",
+        "framing-corner",
+        "3"
+      ],
+      "camera": true,
+      "standing": true
+    }
+  ],
+  "cards": [
+    {
+      "ordinal": 0,
+      "chart": "A",
+      "card": "eighteenth:configuration/here/0",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [],
+      "firstEqual": true
+    },
+    {
+      "ordinal": 1,
+      "chart": "A",
+      "card": "eighteenth:configuration/here/1",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [],
+      "firstEqual": true
+    },
+    {
+      "ordinal": 2,
+      "chart": "A",
+      "card": "eighteenth:configuration/here/2",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [
+        "floor",
+        "post",
+        "authority",
+        "measures",
+        "ceiling"
+      ],
+      "patch": null,
+      "installed": null,
+      "fifth": null,
+      "firstEqual": true
+    },
+    {
+      "ordinal": 3,
+      "chart": "A",
+      "card": "eighteenth:configuration/here/3",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [],
+      "firstEqual": true
+    },
+    {
+      "ordinal": 4,
+      "chart": "A",
+      "card": "eighteenth:configuration/here/4",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [],
+      "firstEqual": true
+    },
+    {
+      "ordinal": 5,
+      "chart": "A",
+      "card": "eighteenth:configuration/here/5",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [
+        "floor",
+        "post",
+        "authority",
+        "measures",
+        "ceiling"
+      ],
+      "patch": null,
+      "installed": null,
+      "fifth": null,
+      "firstEqual": true
+    },
+    {
+      "ordinal": 6,
+      "chart": "A",
+      "card": "eighteenth:configuration/here/6",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [],
+      "firstEqual": true
+    },
+    {
+      "ordinal": 7,
+      "chart": "A",
+      "card": "eighteenth:configuration/here/7",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [],
+      "firstEqual": true
+    },
+    {
+      "ordinal": 8,
+      "chart": "A",
+      "card": "eighteenth:configuration/here/8",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [],
+      "firstEqual": true
+    },
+    {
+      "ordinal": 9,
+      "chart": "A",
+      "card": "eighteenth:configuration/here/9",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [
+        "floor",
+        "post",
+        "authority",
+        "measures",
+        "ceiling"
+      ],
+      "patch": null,
+      "installed": null,
+      "fifth": null,
+      "firstEqual": true
+    },
+    {
+      "ordinal": 9,
+      "chart": "B",
+      "card": "eighteenth:configuration/across/9",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [
+        "floor",
+        "post",
+        "authority",
+        "measures",
+        "ceiling"
+      ],
+      "patch": null,
+      "installed": null,
+      "fifth": null,
+      "firstEqual": true
+    },
+    {
+      "ordinal": 8,
+      "chart": "B",
+      "card": "eighteenth:configuration/across/8",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [],
+      "firstEqual": true
+    },
+    {
+      "ordinal": 7,
+      "chart": "B",
+      "card": "eighteenth:configuration/across/7",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [],
+      "firstEqual": true
+    },
+    {
+      "ordinal": 6,
+      "chart": "B",
+      "card": "eighteenth:configuration/across/6",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [],
+      "firstEqual": true
+    },
+    {
+      "ordinal": 5,
+      "chart": "B",
+      "card": "eighteenth:configuration/across/5",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [
+        "floor",
+        "post",
+        "authority",
+        "measures",
+        "ceiling"
+      ],
+      "patch": null,
+      "installed": null,
+      "fifth": null,
+      "firstEqual": true
+    },
+    {
+      "ordinal": 4,
+      "chart": "B",
+      "card": "eighteenth:configuration/across/4",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [],
+      "firstEqual": true
+    },
+    {
+      "ordinal": 3,
+      "chart": "B",
+      "card": "eighteenth:configuration/across/3",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [],
+      "firstEqual": true
+    },
+    {
+      "ordinal": 2,
+      "chart": "B",
+      "card": "eighteenth:configuration/across/2",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [
+        "floor",
+        "post",
+        "authority",
+        "measures",
+        "ceiling"
+      ],
+      "patch": null,
+      "installed": null,
+      "fifth": null,
+      "firstEqual": true
+    },
+    {
+      "ordinal": 1,
+      "chart": "B",
+      "card": "eighteenth:configuration/across/1",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [],
+      "firstEqual": true
+    },
+    {
+      "ordinal": 0,
+      "chart": "B",
+      "card": "eighteenth:configuration/across/0",
+      "cob_course": null,
+      "refusal": "An ordered COB course needs its own signed endpoints and common receiver.",
+      "closing": [],
+      "firstEqual": true
+    }
+  ],
+  "successor": [
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "phase": "confirmed",
+      "first": true,
+      "pending": false,
+      "second": false,
+      "turn": 0
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "ordinaryOwnSuccessor": true,
+      "firstReceiptRetained": true,
+      "turn": 0
+    }
+  ],
+  "afterSecondFocus": "BODY",
+  "privateOwner": null,
+  "hosted": null
+}
