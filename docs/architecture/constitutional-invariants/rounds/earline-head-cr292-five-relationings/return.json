@@ -1,0 +1,323 @@
+{
+  "entry": {
+    "commit": "b7c661ed6f5503e20c04113d2328dec283e26200",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-head-cr292-five-relationings/entry.json"
+  },
+  "candidate": "1dfd6329b41156fcaa6401f6789573b71739dd14",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-head-cr292-five-relationings/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr292-five-relationings-worked.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "ce2196d76948cd3957f14d9e5ae5ae138e34b8fd",
+    "profile": "Documentary Office branch. Independently check isolated Gobbs executable b53f38bd937da3f433e811baf4a5f8b212f809ae, tree 3f7cf9d0f5d3da8c17dfe20f18a5778bafcda62f, under seal 58cf66f2999408751c1407597e2bba73c787a5e5."
+  },
+  "register": {
+    "commit": "1dfd6329b41156fcaa6401f6789573b71739dd14",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Independent inspection preserves the inherited evidence and reports the bounded ordinary A-side witness."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Preflight and eight focused native tests passed.",
+      "evidence": {
+        "commit": "1dfd6329b41156fcaa6401f6789573b71739dd14",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr292-five-relationings-worked.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Authenticated exact-cut desktop pointer checks verified the draft E and seated readback with exact view Return. Coupled framing, filing/decline, touch and keyboard lanes were unexecuted.",
+      "evidence": {
+        "commit": "1dfd6329b41156fcaa6401f6789573b71739dd14",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr292-five-relationings-worked.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Read and compared candidate versus entering source and verified the A-local ordinary result.",
+      "evidence": {
+        "commit": "1dfd6329b41156fcaa6401f6789573b71739dd14",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr292-five-relationings-worked.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Prior scopes and all operative holds are preserved.",
+      "evidence": {
+        "commit": "1dfd6329b41156fcaa6401f6789573b71739dd14",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr292-five-relationings-worked.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Publication and public readback follow the local seal."
+    }
+  },
+  "holds": [
+    "Outgoing Handoff and outgoing relinquishment acknowledgment remain outstanding historical evidence under the bounded recovery appointment.",
+    "ONE Sounding Rod last evidenced at Head A, Bearinging Archway S. Present custody, release, transfer, and operative Sounding remain HELD.",
+    "Ordinary Engineering requires separate applicable entry, preflight, exact cut and authorized owner session. Preserve consent, mounting and support, acquisition, LOCK, material TURN, consequential RE-STEP, release and Human acceptance. CR-291 remains separate."
+  ]
+}
