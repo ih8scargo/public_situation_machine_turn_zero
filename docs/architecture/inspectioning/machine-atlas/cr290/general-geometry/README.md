@@ -17,6 +17,8 @@
 
 [Eight Roomings and Framing](eight-roomings.md) extends the signed Gallery plan with both bearing origins, first and second Pocketing space, finite refusals, parent and local re-reference, and the ordinary eight-Door replay.
 
+[Register What Stands](standing-geometry.md) extends the signed source registration with the Horse Stanchion, TWO/FIVE/TEN and the recovered Body points, plus actual native readers and the separate first-confirmation check.
+
 ## Reading the census
 
 The native lattice is 10 Cards × 16 ordered Square comparisons × 2 signed charts. It references 320 distinct **comparison cells**, with 16 distinct native Relationing IDs, four identity and twelve nonidentity. Each native ID carries both ordered source frames and its explicit reverse. The 320 native response cells are corroborated by Station 28's independently produced exact Atlas. The current native check covered all 320 prepared reference cells. The exhaustive ordinary occurrence history of each cell remains unassessed. The earlier 320 connected NAV comparison set retains its own cut and field scope.

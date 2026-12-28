@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1190 1190" role="img" aria-labelledby="title desc">
+<title id="title">Standing geometry, signed TWO, FIVE and TEN</title>
+<desc id="desc">Dual signed sections, source planes and Table plan. The archive Body landmarks, the current signed frame, the ordered native rear Seat-back face and the appointed TENTH locality have independent references.</desc>
+<style>text{font:14px sans-serif;fill:#24342f}.title{font:bold 30px sans-serif}.heading{font:bold 18px sans-serif}.small{font:12px sans-serif}.muted{fill:#4b6157}.seat{stroke:#355f70;stroke-width:3}.glass{stroke:#0c746d;stroke-width:3}.axis{stroke:#597463;stroke-dasharray:3 5}.eye{stroke:#906122;stroke-width:1.8}.route{stroke:#9a3541;stroke-width:1.8}.trial{fill:none;stroke:#946646;stroke-dasharray:5 4}.table{fill:#dae9e1;stroke:#285a55;stroke-width:1.8}.body{fill:#c4d2b5;stroke:#335246;stroke-width:1}.label{fill:#7a3d37}</style>
+<rect width="1190" height="1190" fill="#f4f2e7" />
+<text x="42.000" y="52.000" class="title">Register What Stands · TWO, FIVE, TEN</text>
+<text x="42.000" y="78.000" class="muted">Station 25 · Bill Green XXVI · signed source · AT REST YELLOW · TURN ZERO</text>
+<text x="42.000" y="104.000" class="small">Stock faces, optical sections, configured axes and appointed locality. World EX-TENT.</text>
+<text x="40.000" y="148.000" class="heading">A depth section · +Z right, +Y up</text>
+<line x1="89.000" y1="530.000" x2="488.600" y2="530.000" class="axis" />
+<line x1="153.800" y1="530.000" x2="153.800" y2="438.000" class="seat" />
+<circle cx="153.800" cy="530.000" r="3.8" class="body" />
+<text x="135.800" y="549.000" class="small">H Groundward</text>
+<circle cx="153.800" cy="438.000" r="3.8" class="body" />
+<text x="160.800" y="455.000" class="small">Seat</text>
+<circle cx="134.900" cy="428.800" r="3.8" class="body" />
+<text x="94.900" y="418.800" class="small">Sacral</text>
+<circle cx="153.800" cy="380.040" r="3.8" class="body" />
+<text x="165.800" y="368.040" class="small">Eye</text>
+<circle cx="369.800" cy="309.200" r="3.8" class="body" />
+<text x="377.800" y="301.200" class="small">TWO</text>
+<circle cx="261.800" cy="252.160" r="3.8" class="body" />
+<text x="268.800" y="236.160" class="small">Table surface</text>
+<circle cx="261.800" cy="530.000" r="3.8" class="body" />
+<text x="261.800" y="548.000" class="small">TENTH zero reference</text>
+<line x1="110.600" y1="428.800" x2="110.600" y2="369.000" class="seat" />
+<line x1="117.080" y1="428.800" x2="117.080" y2="369.000" class="seat" />
+<line x1="367.100" y1="369.000" x2="367.100" y2="249.400" class="glass" />
+<text x="375.100" y="261.400" class="small">Far Glass</text>
+<line x1="153.800" y1="380.040" x2="369.800" y2="309.200" class="eye" />
+<line x1="369.800" y1="309.200" x2="261.800" y2="252.160" class="route" />
+<circle cx="140.659" cy="421.440" r="2.8" class="body" />
+<circle cx="147.222" cy="421.440" r="2.8" class="body" />
+<text x="40.000" y="574.000" class="small">Fixed Seat and Sacral point · native rear-face winding and opposite outward normal</text>
+<text x="40.000" y="598.000" class="small">Rear Seat-back center 3.000, 1.425, -3.400</text>
+<text x="40.000" y="621.000" class="small">Current body: 31 named display references from the shared standing source</text>
+<text x="615.000" y="148.000" class="heading">B depth section · +Y′ right, −Z′ up</text>
+<line x1="664.000" y1="530.000" x2="1063.600" y2="530.000" class="axis" />
+<line x1="728.800" y1="530.000" x2="728.800" y2="438.000" class="seat" />
+<circle cx="728.800" cy="530.000" r="3.8" class="body" />
+<text x="710.800" y="549.000" class="small">H Groundward</text>
+<circle cx="728.800" cy="438.000" r="3.8" class="body" />
+<text x="735.800" y="455.000" class="small">Seat</text>
+<circle cx="709.900" cy="428.800" r="3.8" class="body" />
+<text x="669.900" y="418.800" class="small">Sacral</text>
+<circle cx="728.800" cy="380.040" r="3.8" class="body" />
+<text x="740.800" y="368.040" class="small">Eye</text>
+<circle cx="944.800" cy="309.200" r="3.8" class="body" />
+<text x="952.800" y="301.200" class="small">TWO</text>
+<circle cx="836.800" cy="252.160" r="3.8" class="body" />
+<text x="843.800" y="236.160" class="small">Table surface</text>
+<circle cx="836.800" cy="530.000" r="3.8" class="body" />
+<text x="836.800" y="548.000" class="small">TENTH zero reference</text>
+<line x1="685.600" y1="428.800" x2="685.600" y2="369.000" class="seat" />
+<line x1="692.080" y1="428.800" x2="692.080" y2="369.000" class="seat" />
+<line x1="942.100" y1="369.000" x2="942.100" y2="249.400" class="glass" />
+<text x="950.100" y="261.400" class="small">Far Glass</text>
+<line x1="728.800" y1="380.040" x2="944.800" y2="309.200" class="eye" />
+<line x1="944.800" y1="309.200" x2="836.800" y2="252.160" class="route" />
+<circle cx="715.659" cy="421.440" r="2.8" class="body" />
+<circle cx="722.222" cy="421.440" r="2.8" class="body" />
+<text x="615.000" y="574.000" class="small">Fixed Seat and Sacral point · native rear-face winding and opposite outward normal</text>
+<text x="615.000" y="598.000" class="small">Rear Seat-back center 6.000, 1.620, -1.025</text>
+<text x="615.000" y="621.000" class="small">Current body: 31 named display references from the shared standing source</text>
+<text x="44.000" y="683.000" class="heading">A Table plan · centered axial THREE trial</text>
+<rect x="83" y="728" width="372" height="372" class="trial" />
+<circle cx="269" cy="914" r="93.0" class="table" />
+<circle cx="269" cy="914" r="19.84" class="glass" />
+<rect x="261.25" y="906.25" width="15.5" height="15.5" class="trial" />
+<line x1="83.000" y1="914.000" x2="455.000" y2="914.000" class="axis" />
+<line x1="269.000" y1="728.000" x2="269.000" y2="1100.000" class="axis" />
+<text x="90.000" y="1120.000" class="small">Rim 1.50 · bore .32 · modeled .25 receiver · +X right / +Z up</text>
+<text x="90.000" y="1142.000" class="small">Outer SIX × SIX is the axial half-extent trial.</text>
+<text x="533.000" y="683.000" class="heading">Source identity and finite results</text>
+<text x="533.000" y="727.000" class="small">Stock rear FOUR .70 × .65 · thickness .06</text>
+<text x="533.000" y="763.000" class="small">Glass 1.60 × 1.30 · thickness .009</text>
+<text x="533.000" y="799.000" class="small">Far Glass incoming signed Y offset −.009625</text>
+<text x="533.000" y="835.000" class="small">Incoming and Table cuts separated .079096559</text>
+<text x="533.000" y="871.000" class="small">Physical Seat-back through Glass requires its fitted TENTH mate</text>
+<text x="533.000" y="907.000" class="small">Archive: 29 synthetic landmarks · current reader: 31 display references</text>
+<text x="533.000" y="943.000" class="small">Archive opposition: local 180° yaw · chart B: signed coordinate transform</text>
+<text x="533.000" y="979.000" class="small">29 actuarial occurrence rows · 24 registered sources · 5 source joins NIL</text>
+<text x="533.000" y="1015.000" class="small">No qualified Body-to-occurrence row bijection or material transfer</text>
+<text x="533.000" y="1098.000" class="small">ROOMING/01 first and successor eligible under separate native events.</text>
+<text x="533.000" y="1120.000" class="small label">Detached confirmation still admitted /02 as the first on this exact cut.</text>
+<text x="533.000" y="1142.000" class="small">Ordinary POOFING refused /02 as the opening; no material receipt.</text>
+</svg>
