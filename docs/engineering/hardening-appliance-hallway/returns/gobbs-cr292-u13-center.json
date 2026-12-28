@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "6506f5e7a1ea416c939eb2891f77691147599ae0",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-u13-center.json"
+  },
+  "candidate": "5fda39327a003c26b699787113c897199fcdeeba",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Current ordinary NINTH read, compare and Exact Return."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Signed Framing and Gallery controls preserve the selected scope, original occurrence identities and +1."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Prepared Coil and prospective Gallery readings retain signed directions, original first purchase and separate inverse."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Same-occurrence supported transfer through ordered Bar, Gauge and finite receiving face remains held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "30 focused native tests, 355 JavaScript tests, asset build and 137-dependency local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "a1343e652d8237260f4325b3dc6e421092d9a852",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/u13-center-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact ordinary candidate exercised civic and displayed Cage addresses, original U13, prepared dial 0/360/720, Source Return, and stale/foreign refusals in desktop, square and phone. Gallery preview accepted exact unrounded Road capacity, refused beyond and returned in A and B. Two-contact comparison, cancel and existing Fold controls recovered the entering origin. No physical acquisition.",
+      "evidence": {
+        "commit": "a1343e652d8237260f4325b3dc6e421092d9a852",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/u13-center-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr292-u13-center",
+      "served": "5fda39327a003c26b699787113c897199fcdeeba",
+      "check": "test/browser/cr292_u13_center.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
