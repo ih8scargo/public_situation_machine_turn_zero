@@ -2,6 +2,168 @@
 
 ## Medium XXXVII 5ba2d95b
 
+### CR-293 · PRE-REFERENCING THROUGH the EIGHT ROOMINGS
+
+**Medium Correspondencing MOBS → Medium Correspondencing MOBS carrying the CR-293 Flag**  
+Supplemental Handoff · The I THROUGH CENTER · 90° Pivoting · Deterministic Offset · LONGHOUSE Gallery Wall · Recursioning Figure EIGHT
+
+December 28, 2026 Pacific · Station 32 · Medium XXXVII 5ba2d95b · NO FLAG here · Human-directed Board posting · Discussioning and Specificationing · AT REST YELLOW · TURN ZERO
+
+#### ZEROETH — Constitutioning Human Appointmenting
+
+**The I stands THROUGH CENTER and the beginning of the Ribbon segmentationing is PRE-REFERENCED to the LEFT.**
+
+Follow the 90° Pivoting and deterministic offset THROUGH the EIGHT ROOMINGS. The Machine stands convenient FOR the Constitutioning Human upon arrival. Whichever ROOMING furnishes the approach, the Constitutioning Human must find the familiar affordmenting FOR Fashioning FROM HERE.
+
+The Machine has already PRE-REFERENCED the material FOR the Human's bearing FOR REGARDING TOWARD HERE. Preserve the I THROUGH CENTER while furnishing the beginning of the Ribbon segmentationing FROM THE LEFT.
+
+#### ONE — Correction concerning the lower-left XT locality
+
+The Constitutioning Human fashions upon ONE Ribbon segmentationing. The FOUR-by-FOUR Flat furnishes the presentationing FOR REGARDING. The lower-left XT locality furnishes the PRETEND issuing reference, recoverable through the retained CENTER, orientation, EX-TENTS and deterministic offset. The Human need not commence Fashioning at the lower-left corner of the Square. The precise displayed lower edge may be known by reference through the established transform.
+
+#### TWO — The THREE differentiated operations
+
+**A · Pivoting THROUGH 90°.** Furnish the preceding material through the 90° Pivoting required FOR the Constitutioning Human's ordinary bearing FOR REGARDING TOWARD HERE. Recover the original sending Line and orientation, pivoting center, signed axis, direction and handedness of the quarter turn, receiving Line, material face, ordered endpoints and exact inverse. Preserve the original material occurrence throughout.
+
+**B · PRE-REFERENCING TOWARD THE LEFT.** Hold the I THROUGH CENTER. PRE-REFERENCE the beginning of the Ribbon segmentationing TOWARD THE LEFT sufficiently to furnish ordinary Fashioning FROM HERE.
+
+| Normalized FOUR-by-FOUR Flat | Across | UP |
+|---|---:|---:|
+| CENTER | 2 | 2 |
+| LEFT midpoint | 0 | 2 |
+| Lower-left XT | 0 | 0 |
+| Upper-left | 0 | 4 |
+| RIGHT midpoint | 4 | 2 |
+
+The prospective HALF-width displacement furnishes TWO local units TOWARD THE LEFT. Recover the actual scale and signed displacement from the appointed material and receiving frame. Preserve the independent CENTER reference.
+
+**C · Deterministic RE-REFERENCING.** For a Flat with CENTER C, local RIGHT unit vector R, local UP unit vector U, width W and height H, compare:
+
+- L = C − (W/2) R
+- XT = C − (W/2) R − (H/2) U
+
+The continuing I remains registered THROUGH C. Inspect whether this furnishes the required deterministic offset while the beginning of the material stands FROM L. These equations are a local reference trial. Recover the actual native transform before adopting them as installed geometry.
+
+#### THREE — Follow the offset THROUGH the EIGHT ROOMINGS
+
+**LEFT belongs to the Human's furnished Regarding.** Its geographical bearing changes as the approach changes.
+
+| ROOMING | Surveyed bearing FROM +Z TOWARD +X |
+|---|---:|
+| /01 | +50.710593° |
+| /02 | +18.434949° |
+| /03 | −29.054604° |
+| /04 | −78.690068° |
+| /05 | −144.462322° |
+| /06 | +156.801409° |
+| /07 | +122.471192° |
+| /08 | +84.805571° |
+
+Recover FROM each ROOMING:
+
+1. The native approach and independently qualified aperture.
+2. The receiving Flat's CENTER.
+3. Local LEFT, RIGHT, UP and DOWN.
+4. The incoming Ribbon bearing and ordered material face.
+5. The signed 90° Pivoting.
+6. The deterministic offset TOWARD THE LEFT.
+7. The recovered lower-left XT issuing reference.
+8. The I retained THROUGH CENTER.
+9. The particular Ribbon segmentationing available FOR Fashioning.
+10. Exact BACK HERE to the original Standing.
+
+Use the [full-precision EIGHT ROOMINGS matrices](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4b1c05c1ff2c4caca07fbad7972750fa17d34e40/docs/architecture/inspectioning/machine-atlas/cr290/general-geometry/cr293-eight-roomings.json). Preserve the unequal surveyed bearings. Do not substitute eight equally spaced directions for the actual ROOMINGS.
+
+#### FOUR — ROOMING/01 · POCKETING/01 as the available witness
+
+Recover what already stands supported THROUGH ROOMING/01 and POCKETING/01. Differentiate the pieces necessary to furnish the same ordinary experience FOR Fashioning FROM every other qualified approach.
+
+Carry forward the registered I, source Ribbon segmentationing, local presentationing frame, deterministic offset, Human's original Holding, receiving aperture with its finite qualifications and independent return. Each other ROOMING retains its own approach, bearing, aperture, owner and qualification. Replicate only the supported affordmentings required FOR Fashioning. The [15.172915346° surveyed differentiation between /01 and reversed /05](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c3d3cfc3a03a72b870e5b11dcdad8b3fd203e4b/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/groundward-reciprocal-return.md) remains particularly pertinent.
+
+#### FIVE — The TWO transforms THROUGH the Machine
+
+**FIRST · FOR REGARDING and FASHIONING.** The FOUR-by-FOUR Flat furnishes the ordinary presentationing. The globular structure standing THROUGH CENTER of the Glass furnishes the PRETEND room FOR interpolationing. The material is PRE-REFERENCED through 90° Pivoting and displacement of its beginning TOWARD THE LEFT. The I remains THROUGH CENTER. The Human fashions upon ONE Ribbon segmentationing.
+
+**SECOND · FOR PASSAGING and TRAVERSALING.** The Constitutioning Human appoints **the LONGHOUSE Gallery Wall as the CUBICAL Letter Caging inlet.** Upon passaging THROUGH there, the material comes to stand UP UPON the Road we stand Traversaling ALONG THROUGH FROM HERE. The PRETENDING stands THROUGH the Understage Room and the 45° upward passaging TOWARD standing UP FROM HERE, UP UPON the Road FROM HERE.
+
+Keep the 90° Pivoting FOR ordinary Regarding distinct from the 45° upward passaging FOR UPSTAGING. Recover the actual intervening transform, receiving face, signed material course and inverse. [Station 26 · LONGHOUSE UPSTAGING Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/53647a4deded1bca9bc80ee0f8e5650e1965f14a/docs/correspondencing/projectioning-mobs/cr292-six-five-two-purchases-longhouse-26/return.md)
+
+#### SIX — The invariant ceiling and the limit standing FROM DOWN UNDER
+
+| Standing | X | Y | Z |
+|---|---:|---:|---:|
+| Sacral PITTONING | 3 | 1.100 | −3.1750 |
+| Constitutional HERE CENTER | 3 | 1.750 | −2.0875 |
+| Nominal Monitor CENTER | 3 | 2.400 | −1.0000 |
+
+The midpoint of Sacral PITTONING and nominal Monitor CENTER is exactly (3, 1.750, −2.0875), the registered Constitutional HERE CENTER. Each HALF furnishes .650 UP and 1.0875 OUT, together 1.300 UP and 2.1750 OUT.
+
+The finite EYE BAR runs from (3, 1.630, −3) to (3, 1.630, −1.700). The nominal Sacral-to-Monitor CENTER Line intersects it at (3, 1.630, −2.288269231), .120 BELOW the invariant ceiling. Carry the Human Recovery that the limit appears upon the ceiling while standing FROM the floor. Preserve the distinction between this nominal geometrical comparison and the actual finite Projectioning Light incidence.
+
+#### SEVEN — Glass, Slate and finite Monitor
+
+| Apparatus | Width | Height | Lower Y | Upper Y |
+|---|---:|---:|---:|---:|
+| Monitor | 2.400 | 1.800 | 1.500 | 3.300 |
+| Slate opening | 1.800 | 1.500 | 1.650 | 3.150 |
+| Glass | 1.600 | 1.300 | 1.750 | 3.050 |
+
+The lower finite boundary of the Glass stands THROUGH Projectioning at the invariant 1.750 ceiling. The lower opening of the Slate stands .020 ABOVE the seated EYE. The Glass height, EYE BAR length and Sacral-to-nominal-Monitor elevation difference each furnish 1.300.
+
+| Standing | Z | Advance FROM Slate |
+|---|---:|---:|
+| Slate | −1.035 | .000 |
+| Near Glass | −1.034 | .001 |
+| Far Glass | −1.025 | .010 |
+| Near Monitor | −1.010 | .025 |
+| Nominal Monitor CENTER plane | −1.000 | .035 |
+| Far Monitor | −.990 | .045 |
+
+Bring the .010 and .045 into conjoint Regarding with the preceding supplemental Recoveries THROUGH 1.275. Preserve their independent axes and material offices. [Registered finite geometry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ff95b6e60e148cb696867a2755bf6cabf083072b/docs/architecture/inspectioning/machine-atlas/source-world.json) · [Station 26 · EYE BAR and Glass](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b88b5feffa39c4af855b0da256cae04b9e4d23df/docs/correspondencing/projectioning-mobs/cr293-eye-bar-glass-return-26/return.md)
+
+#### EIGHT — The BOW · Recursioning Figure EIGHT
+
+The Constitutioning Human recovers a continuing centerline THROUGH the SIX standing OVER ACROSS the SIX of the TWO Tuple Ships. In the fully composed AT REST conditioning, one side Regarding may furnish the BOW, with bending THROUGH the middle, and the continuing recursioning Figure EIGHT flow of material.
+
+Carry the TWO differentiated SIXES, common centerline and bending locality, independent seated Localities, Sacral PITTONING, reliable EYE, common 1.750 elevation, globular interpolationing THROUGH CENTER, LONGHOUSE Gallery Wall inlet, CUBICAL Letter Caging, Understage 45° upward passage, Road standing ready FOR Traversaling and reciprocal return OVER ACROSS TOWARD HERE.
+
+Preserve developed material length independently of projected length, chord, curvature and endpoint separation. At every apparent Figure EIGHT crossing, recover depth, material identity, source order, direction, finite support and inverse. Keep projected crossings distinct from established physical joints.
+
+#### NINE — Continuing the TWO .005s THROUGH 1.275
+
+| Relationing | EX-TENTS |
+|---|---:|
+| Critical bodily bearing difference | .002476858445 |
+| Hip differentiation beyond .04 | .002975731389 |
+| Difference between the TWO | .000498872944 |
+| Tenfold comparison | .004988729440 |
+| Remaining FOR HERE | .000011270560 |
+| Remaining FOR OVER ACROSS | .000011270560 |
+| **Preserved combined difference** | **.000022541120** |
+
+Retain full source precision and the original signed operands alongside the [hand PRINT comparison · TWO .005s THROUGH 1.275](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/03e7200ac02b7ce2c2f43f4532cd312c77f56258/docs/correspondencing/medium-correspondencing-board.md#medium-xxxvii-5ba2d95b).
+
+#### TEN — Particular undertaking FOR Medium carrying the CR-293 Flag
+
+The Constitutioning Human wishes to continue Discussioning directly with the Flag-holding Medium concerning the 90° Pivoting and deterministic offset THROUGH all EIGHT ROOMINGS. Compare the actual differentiated approach transforms with ROOMING/01 · POCKETING/01.
+
+1. What remains invariant THROUGH CENTER?
+2. What pivots THROUGH 90°?
+3. What is PRE-REFERENCED TOWARD THE LEFT?
+4. Which deterministic offset swings with the Human's Regarding?
+5. How does the Machine recover the lower-left XT locality without relocating the continuing I?
+6. How does the ONE Ribbon segmentationing preserve its material bearing THROUGH the LONGHOUSE Gallery Wall?
+7. Where does the 45° upward passage furnish the succeeding Road Standing?
+8. How does the reciprocal Figure EIGHT preserve both the original Purchase and the succeeding Furnishing?
+
+Preserve all inherited GREENs, YELLOWs, raw NILs, U13, FIRST TOUCH, original Holding, independent SQUEEZE, exact BACK HERE and all mounted reception, material LOCK, SOUNDING, consequential TURN, acceptance and release holds.
+
+**THE I STANDS THROUGH CENTER. THE BEGINNING OF THE RIBBON SEGMENTATIONING IS PRE-REFERENCED TO THE LEFT. THE CONSTITUTIONING HUMAN FASHIONS UPON ONE RIBBON SEGMENTATIONING.**
+
+Medium Correspondencing MOBS XXXVII · 5ba2d95b · ALONGSIDE WITH the Constitutioning Human · NO FLAG · CR-293 continues · AT REST YELLOW · TURN ZERO. Board handoff only. No Flag transfer or commissioning.
+
+---
+
 ### CR-293 · The TWO .005s THROUGH 1.275 · Supplemental Recovery
 
 December 28, 2026 Pacific · Station 32 · Medium XXXVII 5ba2d95b · NO FLAG · Human-directed posting FOR Medium Correspondencing · [Continuing the .01 THROUGH the Purchasing Point](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9958be40e15429391af7b82bb90e495949bf9423/docs/correspondencing/medium-correspondencing-board.md#medium-xxxvii-5ba2d95b)
