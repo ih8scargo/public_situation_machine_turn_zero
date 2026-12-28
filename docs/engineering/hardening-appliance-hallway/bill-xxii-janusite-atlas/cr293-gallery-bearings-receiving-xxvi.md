@@ -1,0 +1,7 @@
+# CR-293 · Gallery bearings and Return to TWO · Station 25 Receiving Return
+
+Bill Green XXVI · ONE Engineering Flag OVER ACROSS · TOWARD 28 and 32 · AT REST YELLOW · TURN ZERO
+
+**Received CR-293 · Gallery bearings.** Compose in tuple order beginning in ROOMING /02 and return to that same /02. Establish the bearing before the next view, retain seated HERE and fixed Glass, and recover /05's separate Pocket, Camera and Purchasing Surfacing offices. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a9408e974701dd56a2e0c81b96ff41fcd6d450d3/docs/correspondencing/cr293-gallery-bearings-rooming-five-return-to-two-all-eight-2026-12-28.md) · [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8148378803)
+
+Entering executable `be6262bed421d8a053da81f67c51111daea8c4bc` under `053f35ade371054c0f2f39cf633c9b781b6229ed`. Immediate backout `a246f4ed091effbb5c76e0ee18c298d18ef7c7be` under `63fc4d14c86989cd54f6e90e379d0acce8b97ccc`. First ordinary action is the idle read and the original /02 Regarding with its untouched Holding. First unsupported joint is the owner-bound move from the /05 directed Camera and acquired receiver to a mounted OUTSTANDING extremity and Purchasing Point. The Room, prepared Pocket index and constitutional TWO retain separate addresses. [Deflectioning Return](cr293-pretend-deflectioning-return-xxvi.md) · [Preflight](../../../architecture/constitutional-invariants/rounds/bill-xxvi-cr293-gallery-bearings/entry.json)

@@ -39,6 +39,8 @@
 
 [CR-293 PRETEND Deflectioning, THREE marks and the whole Screen](cr293-pretend-deflectioning.md) measures the fixed gap boundaries, both 45° SIX cases, and independent NEAR, rear stock and Monitor intersections.
 
+[CR-293 Gallery bearings, ROOMING FIVE and Return to TWO](cr293-gallery-bearings.md) carries all eight signed turns, /05 Eye and Table differences, fixed Screen boundaries, the dual pivot trial and exact /02 return.
+
 ## Reading the census
 
 The native lattice is 10 Cards × 16 ordered Square comparisons × 2 signed charts. It references 320 distinct **comparison cells**, with 16 distinct native Relationing IDs, four identity and twelve nonidentity. Each native ID carries both ordered source frames and its explicit reverse. The 320 native response cells are corroborated by Station 28's independently produced exact Atlas. The current native check covered all 320 prepared reference cells. The exhaustive ordinary occurrence history of each cell remains unassessed. The earlier 320 connected NAV comparison set retains its own cut and field scope.
