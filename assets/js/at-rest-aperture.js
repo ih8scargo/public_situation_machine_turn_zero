@@ -4,6 +4,7 @@ import {readPanel, describe as describeWall} from "./at-rest-wall"
 import {GroundwardLocalFile} from "./groundward-local-file.mjs"
 import {AtRestScore, OperatorClock} from "./at-rest-score"
 import {clearWaterAgar, showWaterAgar} from "./at-rest-water-table.mjs"
+import {resetElevationings, showElevationings} from "./at-rest-elevationings.mjs"
 import {resetGalleryCourse, showGalleryCourse} from "./at-rest-gallery-course.mjs"
 import {showDeflectioning} from "./at-rest-deflectioning.mjs"
 import {showFoldedSquare} from "./at-rest-folded-square.mjs"
@@ -4599,6 +4600,10 @@ class Aperture {
     const panel = this.element("rooming-agar")
     this.element("rooming-agar-file").disabled = !reading.agar_holding
     showWaterAgar(panel.querySelector("[data-water-agar]"), reading.water[chart])
+    showElevationings(panel.querySelector("[data-elevationings]"), this.roomingRegard, (data, reply) =>
+      this.sendPreference("at-rest-elevationings", {
+        ...data, rooming: reading.room.id, source: this.context?.selected?.source
+      }, reply))
     showGalleryCourse(panel.querySelector("[data-gallery-course]"), reading.room.id, chart, {
       binding: this.roomingRegard.binding,
       request: reply => this.sendPreference("at-rest-gallery-course", {
@@ -4643,6 +4648,7 @@ class Aperture {
     const previous = this.roomingRegard
     clearWaterAgar(this.element("rooming-agar").querySelector("[data-water-agar]"))
     this.roomingRegard = null
+    resetElevationings(this.element("rooming-agar").querySelector("[data-elevationings]"))
     const course = this.element("rooming-agar").querySelector("[data-gallery-course]")
     course.open = false
     resetGalleryCourse(course)
