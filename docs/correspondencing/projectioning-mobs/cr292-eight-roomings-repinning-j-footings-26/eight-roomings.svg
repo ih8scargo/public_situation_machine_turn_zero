@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860" role="img" aria-labelledby="title desc"><title id="title">EIGHT ROOMINGS · signed approach and finite Door</title><desc id="desc">Plan and Camera section · AT REST YELLOW</desc><style>
+text{font-family:system-ui,sans-serif;fill:#18314b}.title{font-size:29px;font-weight:700}.head{font-size:19px;font-weight:660}.body{font-size:15px}.small{font-size:12px}.mono{font:14px monospace}.muted{font-size:13px;fill:#48647a}.panel{stroke:#b1c4d1;fill:#fff}.line,.dash,.wave,.red,.faint,.fine,.green{fill:none;stroke-linejoin:round}.line{stroke:#27669a;stroke-width:2}.dash{stroke:#86672f;stroke-width:1.6;stroke-dasharray:5 4}.wave{stroke:#6b4c99;stroke-width:1.8}.red{stroke:#ad4047;stroke-width:2.3}.faint{stroke:#a4bacc;stroke-width:1.05}.fine{stroke:#377e73;stroke-width:1.6;stroke-dasharray:5 4}.green{stroke:#23755c;stroke-width:2.3}.mark{fill:#20486e}.rust{fill:#a33d4b}.olive{fill:#387464}
+</style><rect width="1280" height="860" fill="#eff5f8"/>
+<text x="33" y="46" class="title">EIGHT ROOMINGS · signed approach and finite Door</text>
+<text x="34" y="72" class="muted">CR-292 · Projectioning-er MOBS · Station 26 · Plan and Camera section · AT REST YELLOW</text>
+<rect x="30" y="92" width="642" height="609" rx="10" class="panel"/>
+<rect x="687" y="92" width="562" height="609" rx="10" class="panel"/>
+<text x="48" y="123" class="head">A common plan · H and M stay fixed</text>
+<text x="707" y="123" class="head">Invariant TABLE Camera · own Door face cuts</text>
+<polyline class="line" points="269.50,594.50 661.50,594.50 661.50,218.50 269.50,218.50 269.50,594.50"/>
+<polyline class="faint" points="525.15,244.68 369.21,194.82 191.42,289.56 142.40,524.68 364.20,676.64 544.78,602.41 623.43,483.86 610.22,344.40 525.15,244.68"/>
+<polyline class="fine" points="465.50,406.50 661.50,218.50"/>
+<polyline class="line" points="392.00,430.00 566.45,293.09"/>
+<polyline class="wave" points="553.42,277.82 579.48,308.37"/>
+<circle cx="448.89" cy="385.36" r="2.7" class="mark"/>
+<circle cx="505.77" cy="340.71" r="3.1" class="olive"/>
+<circle cx="514.42" cy="333.93" r="4" class="olive"/>
+<text x="577.4499752404286" y="284.0939897463798" class="small">01</text>
+<polyline class="fine" points="465.50,406.50 465.50,218.50"/>
+<polyline class="line" points="392.00,430.00 463.28,224.89"/>
+<polyline class="wave" points="443.75,218.65 482.80,231.14"/>
+<circle cx="415.24" cy="363.12" r="2.7" class="mark"/>
+<circle cx="438.49" cy="296.24" r="3.1" class="olive"/>
+<circle cx="442.02" cy="286.07" r="4" class="olive"/>
+<text x="474.2777384601953" y="215.89467096147894" class="small">02</text>
+<polyline class="fine" points="465.50,406.50 269.50,218.50"/>
+<polyline class="line" points="392.00,430.00 282.54,241.01"/>
+<polyline class="wave" points="264.55,250.59 300.53,231.42"/>
+<circle cx="356.31" cy="368.37" r="2.7" class="mark"/>
+<circle cx="320.61" cy="306.74" r="3.1" class="olive"/>
+<circle cx="315.18" cy="297.37" r="4" class="olive"/>
+<text x="224.53608331233636" y="232.0071969025236" class="small">03</text>
+<polyline class="fine" points="465.50,406.50 269.50,406.50"/>
+<polyline class="line" points="392.00,430.00 170.98,387.60"/>
+<polyline class="wave" points="166.94,406.96 175.01,368.24"/>
+<circle cx="319.93" cy="416.17" r="2.7" class="mark"/>
+<circle cx="247.85" cy="402.35" r="3.1" class="olive"/>
+<circle cx="236.90" cy="400.25" r="4" class="rust"/>
+<text x="112.97711569926659" y="378.5996915831246" class="small">04</text>
+<polyline class="fine" points="465.50,406.50 269.50,594.50"/>
+<polyline class="line" points="392.00,430.00 260.99,605.93"/>
+<polyline class="wave" points="277.74,617.40 244.24,594.46"/>
+<circle cx="349.28" cy="487.37" r="2.7" class="mark"/>
+<circle cx="306.56" cy="544.74" r="3.1" class="olive"/>
+<circle cx="300.06" cy="553.46" r="4" class="olive"/>
+<text x="202.98891113571568" y="622.929176474896" class="small">05</text>
+<polyline class="fine" points="465.50,406.50 465.50,594.50"/>
+<polyline class="line" points="392.00,430.00 480.79,628.72"/>
+<polyline class="wave" points="499.71,620.94 461.87,636.50"/>
+<circle cx="420.95" cy="494.80" r="2.7" class="mark"/>
+<circle cx="449.91" cy="559.60" r="3.1" class="olive"/>
+<circle cx="454.31" cy="569.45" r="4" class="olive"/>
+<text x="491.7894098997443" y="645.7191554899041" class="small">06</text>
+<polyline class="fine" points="465.50,406.50 661.50,594.50"/>
+<polyline class="line" points="392.00,430.00 582.16,546.07"/>
+<polyline class="wave" points="593.21,529.42 571.11,562.73"/>
+<circle cx="454.01" cy="467.85" r="2.7" class="mark"/>
+<circle cx="516.02" cy="505.70" r="3.1" class="olive"/>
+<circle cx="525.45" cy="511.45" r="4" class="olive"/>
+<text x="593.1612993348169" y="563.0724814121611" class="small">07</text>
+<polyline class="fine" points="465.50,406.50 661.50,406.50"/>
+<polyline class="line" points="392.00,430.00 616.47,410.43"/>
+<polyline class="wave" points="614.61,390.77 618.34,430.09"/>
+<circle cx="465.20" cy="423.62" r="2.7" class="mark"/>
+<circle cx="538.40" cy="417.23" r="3.1" class="olive"/>
+<circle cx="549.52" cy="416.26" r="4" class="olive"/>
+<text x="627.4743287378204" y="401.4261717056075" class="small">08</text>
+<circle cx="392.00" cy="430.00" r="4" class="mark"/><text x="375" y="420" class="small">H</text>
+<circle cx="465.50" cy="406.50" r="4" class="mark"/><text x="472.5" y="423.5" class="small">M</text>
+<circle cx="539.00" cy="383.00" r="4" class="mark"/><text x="484" y="401" class="small">Camera plan</text>
+<text x="48" y="644" class="muted">Blue H rays: dots at 1.50 and 3.00, Door at 4.60. Green dashes: M rays.</text>
+<text x="48" y="667" class="muted">Colored points mark trial Pocketing TWO. Red /04 is outside EIGHT.</text>
+<text x="48" y="686" class="muted">Scale A X 49, A Z 47 drawing units per native unit.</text>
+<polyline class="line" points="1047.50,353.78 1182.50,353.78"/>
+<circle cx="1115.00" cy="172.00" r="4" class="mark"/>
+<text x="1123" y="162" class="small">Fixed A Camera</text>
+<polyline class="red" points="1115.00,172.00 1140.21,475.48"/>
+<circle cx="1140.21" cy="475.48" r="3.6" class="rust"/>
+<text x="1144.2091609350873" y="489.475" class="small">01</text>
+<polyline class="dash" points="1115.00,172.00 1045.46,475.48"/>
+<circle cx="1045.46" cy="475.48" r="3.6" class="mark"/>
+<text x="1039.4591475654854" y="497.475" class="small">02</text>
+<polyline class="dash" points="1115.00,172.00 879.47,475.48"/>
+<circle cx="879.47" cy="475.48" r="3.6" class="mark"/>
+<text x="883.4719132460232" y="489.475" class="small">03</text>
+<polyline class="dash" points="1115.00,172.00 777.02,475.48"/>
+<circle cx="777.02" cy="475.48" r="3.6" class="mark"/>
+<text x="771.0198001319795" y="497.475" class="small">04</text>
+<polyline class="dash" points="1115.00,172.00 859.68,475.48"/>
+<circle cx="859.68" cy="475.48" r="3.6" class="mark"/>
+<text x="863.6836939001471" y="489.475" class="small">05</text>
+<polyline class="dash" points="1115.00,172.00 1061.54,475.48"/>
+<circle cx="1061.54" cy="475.48" r="3.6" class="mark"/>
+<text x="1055.5412948058877" y="497.475" class="small">06</text>
+<polyline class="dash" points="1115.00,172.00 1154.64,475.48"/>
+<circle cx="1154.64" cy="475.48" r="3.6" class="mark"/>
+<text x="1158.6379279605462" y="489.475" class="small">07</text>
+<polyline class="red" points="1115.00,172.00 1186.15,475.48"/>
+<circle cx="1186.15" cy="475.48" r="3.6" class="rust"/>
+<text x="1180.1498937388146" y="497.475" class="small">08</text>
+<text x="707" y="556" class="body">Red /01 and /08 meet the modeled Table annulus first.</text>
+<text x="707" y="581" class="body">Aimed Camera target is the face center at Y=1.025.</text>
+<text x="707" y="606" class="body">H projects the eye-level crossing at Y=1.63 separately.</text>
+<text x="707" y="645" class="muted">X/Y projection only. Occlusion measured in full A geometry.</text>
+<text x="707" y="666" class="muted">Scale X 45, Y 61. B carries the same cuts with signed axes.</text>
+<rect x="30" y="716" width="1219" height="83" rx="10" class="panel"/>
+<text x="47" y="746" class="head">Camera → surveyed Door → signed local Pocketing → authorized P(n) → J → HERE</text>
+<text x="47" y="772" class="body">Only /01 has native initialized Pocketing sources. Surveyed rays and PRETEND rotated footprints carry no cross-room grant.</text>
+<text x="34" y="832" class="muted">B point (x+3,z+5.02,.40−y) · plan axes X′ / Y′, height along −Z′ · inverse (X′−3,.40−Z′,Y′−5.02).</text>
+<a href="return.md"><text x="1130" y="832" class="muted">Worked Return →</text></a>
+</svg>
