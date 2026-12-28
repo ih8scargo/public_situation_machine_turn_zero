@@ -2,6 +2,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardRelationings do
   @moduledoc "Source-addressed Card succession and positive Machine Piece comparisons."
   alias PublicSituationMachineTurnZero.Architecture.CardThreshold
 
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [cross: 2, norm: 1, sub: 2, unit: 1]
+
   @source_file Path.expand("../../../priv/grounding/twentieth/lawful-relationings.json", __DIR__)
   @external_resource @source_file
   @source @source_file |> File.read!() |> Jason.decode!()
@@ -20,6 +23,71 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardRelationings do
   def continuing, do: @continuing
   def joint(id), do: @joints[id]
   def center, do: @continuing["wedging"]["center"]
+
+  @doc "The source FOUR Squares as directed, read-only frame comparisons in one signed chart."
+  def square_office_binding(chart) when chart in ~w(A B) do
+    squares = Enum.map(@source["squares"], &square_frame(&1, chart))
+
+    %{
+      source: "priv/grounding/twentieth/lawful-relationings.json#/squares",
+      chart: chart,
+      squares: squares,
+      relations: for(from <- squares, toward <- squares, do: square_relation(from, toward)),
+      qualification: :read_only_regard,
+      mounting: nil,
+      material_effect: :none
+    }
+  end
+
+  defp square_frame(square, chart) do
+    [first, second, _, fourth] =
+      corners = Enum.map(Enum.take(square["boundary"], 4), &point(&1, chart))
+
+    u = unit(sub(second, first))
+    v = unit(sub(fourth, first))
+
+    %{
+      id: square["id"],
+      office: square["office"],
+      center: point(square["center"], chart),
+      basis: [u, v, cross(u, v)],
+      corners: corners,
+      source_boundary: square["sourceBoundary"]
+    }
+  end
+
+  defp square_relation(from, toward) do
+    corners =
+      Enum.zip_with(from.corners, toward.corners, fn a, b ->
+        delta = sub(b, a)
+        mapped = carry_square_point(a, from, toward)
+        returned = carry_square_point(mapped, toward, from)
+
+        %{
+          from: a,
+          toward: b,
+          delta: delta,
+          extent: norm(delta),
+          mapped: mapped,
+          returned: returned,
+          forward_residual: norm(sub(mapped, b)),
+          inverse_residual: norm(sub(returned, a))
+        }
+      end)
+
+    %{
+      from: from.id,
+      toward: toward.id,
+      inverse: %{from: toward.id, toward: from.id},
+      corners: corners
+    }
+  end
+
+  defp carry_square_point(point, from, toward) do
+    point
+    |> CardThreshold.chart(from.center, from.basis)
+    |> CardThreshold.resolve(toward.center, toward.basis)
+  end
 
   def references(side) do
     %{

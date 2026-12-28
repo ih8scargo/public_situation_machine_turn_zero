@@ -4,7 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestBendingableOne,
     AtRestCenteredCourse,
-    AtRestReadiness,
+    AtRestFiveStations,
     AtRestRegarding,
     AtRestStorybooking,
     AtRestTableGauge,
@@ -20,7 +20,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
     only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @authority "92de1c5fecdccedb211f8785d73479e91eeb56f0"
-  @framing_authority "30b48560173fe5d985ff79b326ec81511291a046 · FIVE Relationings § THREE"
   @tolerance 1.0e-9
 
   def read(reading, tuple, cards) do
@@ -122,7 +121,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
         trials: Enum.map([0, 45, -45], &AtRestCenteredCourse.hip_trial(three, &1, scope, chart)),
         mounted_strokes: hips.mounted_strokes
       },
-      framing: framing(chart),
+      framing: AtRestFiveStations.prospective_framing(chart),
       recupping: %{
         intervals: landing.intervals,
         native_station_24: landing.boundary["nativeStation24"],
@@ -141,34 +140,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
         mounted_joint: apertures.mounted_joint,
         first_missing: :owner_local_elected_face_assignment
       }
-    }
-  end
-
-  defp framing(chart) do
-    %{source: native_source, points: native_points} = AtRestReadiness.framing(chart)
-    native_by_station = Map.new(native_points, &{&1.address, &1.point})
-    ordinate = if chart == "A", do: 1, else: 2
-
-    rows =
-      Enum.with_index([1.205, 1.305, 1.405, 1.505, 1.605], 24)
-      |> Enum.map(fn {height, station} ->
-        signed = CardRelationings.point([0, height, 0], chart)
-
-        %{
-          station: station,
-          ordinate: Enum.at(signed, ordinate),
-          native: native_by_station[station]
-        }
-      end)
-
-    %{
-      source: @framing_authority,
-      native_source: native_source,
-      axis: if(chart == "A", do: "Y", else: "Z"),
-      rows: rows,
-      qualification: :prospective_framing,
-      committed_extent: nil,
-      first_missing: :directed_supported_receiver_and_eligible_lock
     }
   end
 

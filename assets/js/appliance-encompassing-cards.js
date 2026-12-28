@@ -38,6 +38,17 @@ export class EncompassingCards {
     this.comparisons = new Map()
     this.item = name => root.querySelector(`#ninth-course-${name}`)
     const on = (name, event, callback) => this.item(name).addEventListener(event, callback, {signal})
+    for (const name of ["square-from", "square-toward"]) {
+      on(name, "change", () => this.showSquareRelation(this.reading?.square_office_binding))
+    }
+    on("square-reverse", "click", () => {
+      const from = this.item("square-from")
+      const toward = this.item("square-toward")
+      const previousFrom = from.value
+      from.value = toward.value
+      toward.value = previousFrom
+      this.showSquareRelation(this.reading?.square_office_binding)
+    })
     for (const name of ["head-step", "head-view"]) {
       on(name, "change", () => this.showHeadTail(this.reading?.held_door?.head_tail))
     }
@@ -367,6 +378,7 @@ export class EncompassingCards {
   clearReading() {
     this.restoreApproach()
     this.reading = null
+    this.showSquareRelation(null)
     delete this.root.dataset.reading
     this.item("renewal").hidden = true
     this.item("unfollow").hidden = true
@@ -549,6 +561,7 @@ export class EncompassingCards {
     this.item("reading").hidden = false
     this.item("office").textContent = reading.office
     this.item("standing").textContent = reading.standing
+    this.showSquareRelation(reading.square_office_binding)
     this.compareDoorMovement(reading)
     this.showBilateral(reading.door_bilateral)
     this.showCage(reading.cage_addressing)
@@ -615,6 +628,37 @@ export class EncompassingCards {
       return row
     }))
     this.measure(this.electedMeasure)
+  }
+
+  showSquareRelation(binding) {
+    const panel = this.item("square-relationing")
+    panel.hidden = !binding
+    if (!binding) {
+      this.item("square-status").textContent = ""
+      this.localityValues("square-values", [])
+      return
+    }
+
+    const {squares, relations} = binding
+    for (const [name, initial] of [["square-from", 0], ["square-toward", 1]]) {
+      const control = this.item(name)
+      const current = control.value
+      if (!control.options.length) {
+        control.replaceChildren(...squares.map(square => new Option(square.id, square.id)))
+        control.value = squares.some(square => square.id === current) ? current : squares[initial].id
+      }
+    }
+    const from = squares.find(square => square.id === this.item("square-from").value)
+    const toward = squares.find(square => square.id === this.item("square-toward").value)
+    const relation = relations.find(row => row.from === from.id && row.toward === toward.id)
+    this.item("square-status").textContent =
+      `${this.reading.card} · view ${binding.chart} · ${from.id} → ${toward.id} · ${relations.length} directions. Material movement HELD.`
+    this.localityValues("square-values", [
+      `${binding.source} · FROM center ${point(from.center)} · TOWARD center ${point(toward.center)}.`,
+      ...relation.corners.map((corner, i) =>
+        `Corner ${i + 1} · ${point(corner.from)} → ${point(corner.toward)} · signed offset ${point(corner.delta)} · ${corner.extent.toFixed(9)} EX-TENT · inverse ${point(corner.returned)} (residual ${corner.inverse_residual.toExponential(3)}).`),
+      `Reverse direction reads ${relation.inverse.from} → ${relation.inverse.toward}. A supported finite receiver, same occurrence and material election remain required.`
+    ])
   }
 
   compareDoorMovement(reading) {
@@ -762,12 +806,15 @@ export class EncompassingCards {
       return
     }
     control.value = String(chosen.station)
+    const framing = read.prospective_framing
+    const appointed = framing?.rows.find(row => row.station === chosen.station)
     const pitch = read.hip_pitches.find(row => row.pitch === Number(this.item("hip-pitch").value))
     this.item("prepared-station-status").textContent =
       `Station ${chosen.station} · prepared UP ${extent(chosen.signed_up)} EX-TENT · hip pitch ${pitch.pitch}°. The registered pipe reference stays fixed.`
     this.localityValues("prepared-station-values", [
       `${chosen.id} · revision ${read.source_revision} · View ${read.chart}.`,
       `Pipe reference ${point(chosen.reference)} · trial ${point(chosen.trial)} · signed UP ${point(read.body.up)}.`,
+      appointed && `Prospective Framing ${framing.axis} ${appointed.ordinate.toFixed(3)} EX-TENT · native framing reference ${point(appointed.native)} · ${framing.source}. Committed extent HELD.`,
       `Native inverse ${point(chosen.native_inverse)} · prepared maximum at Station ${read.maximum} · source ${read.trial_source}.`,
       `Left XT ${point(read.body.left_xt)} · sacral ${point(pitch.sacral)} · right YT ${point(read.body.right_yt)} · pitch axis ${point(pitch.axis)}.`,
       `Hip Return ${pitch.returned.map(point).join(" → ")} · Station Return ${read.return_order.join(" → ")}.`,

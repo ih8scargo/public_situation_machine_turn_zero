@@ -31,6 +31,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveStations do
   @rise @register |> File.read!() |> Jason.decode!() |> Map.fetch!("deformationTrial")
   @addresses Enum.to_list(24..28)
   @region "cb:EIGHT-region-7"
+  @framing_authority "30b48560173fe5d985ff79b326ec81511291a046 · FIVE Relationings § THREE"
   @epsilon 1.0e-9
 
   def read(chart, %{points: [left, right], sacral: sacral}, scope, four) do
@@ -90,6 +91,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveStations do
         hip_pitches:
           Enum.map(pitches, &Map.take(&1, [:pitch, :axis, :sacral, :out_reading, :returned])),
         rows: readings,
+        prospective_framing: prospective_framing(chart, frame),
         intervals: frame.segments,
         return_order: frame.return_order,
         maximum: Enum.max_by(readings, & &1.magnitude).station,
@@ -104,6 +106,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveStations do
     else
       _ -> %{refusal: "The prepared source needs all five matched Stations from 24 through 28."}
     end
+  end
+
+  def prospective_framing(chart), do: prospective_framing(chart, AtRestReadiness.framing(chart))
+
+  defp prospective_framing(chart, %{source: native_source, points: native_points}) do
+    native_by_station = Map.new(native_points, &{&1.address, &1.point})
+    ordinate = if chart == "A", do: 1, else: 2
+
+    rows =
+      Enum.zip(@addresses, [1.205, 1.305, 1.405, 1.505, 1.605])
+      |> Enum.map(fn {station, height} ->
+        signed = CardRelationings.point([0, height, 0], chart)
+
+        %{
+          station: station,
+          ordinate: Enum.at(signed, ordinate),
+          native: native_by_station[station]
+        }
+      end)
+
+    %{
+      source: @framing_authority,
+      native_source: native_source,
+      axis: if(chart == "A", do: "Y", else: "Z"),
+      rows: rows,
+      qualification: :prospective_framing,
+      committed_extent: nil,
+      first_missing: :directed_supported_receiver_and_eligible_lock
+    }
   end
 
   def gauge(chart, frame, coil, caging) do

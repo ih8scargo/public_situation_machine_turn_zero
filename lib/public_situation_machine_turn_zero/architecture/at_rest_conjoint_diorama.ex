@@ -36,7 +36,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDiorama do
       ],
       native_squares: squares,
       five_pocketing: AtRestFivePocketing.read(chart),
-      square_office_binding: nil,
+      square_office_binding: CardRelationings.square_office_binding(chart),
       folding: %{
         office: "Each COB comes to stand by Folding FROM WITHIN",
         source: "R12 · Footings accretion and folding",

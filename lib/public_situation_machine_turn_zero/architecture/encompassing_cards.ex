@@ -238,6 +238,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
         reading =
           ordinal
           |> reading(chart, things)
+          |> Map.put(:square_office_binding, CardRelationings.square_office_binding(chart))
           |> Map.put(:shared_seat, shared_seat(ordinal, chart, current.turn))
 
         if params["comparison_chart"] == chart do
