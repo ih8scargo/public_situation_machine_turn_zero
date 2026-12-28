@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryCourseTest do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestGalleryCourse,
+    AtRestGalleryCameraCourse,
     CardMotor,
     CardRelationings
   }
@@ -47,5 +48,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryCourseTest do
     assert f.outstanding == nil
     assert f.receiver == nil
     assert read.directed_head == nil
+  end
+
+  test "Camera courses distinguish raw wrapping from the signed offset and recover both arrivals" do
+    charts = AtRestGalleryCourse.read(CardMotor.initial()).charts
+
+    for chart <- ~w(A B) do
+      c = charts[chart].camera_courses
+      assert Enum.map(c.paths, &List.last/1) == ["ROOMING/06", "ROOMING/02", "ROOMING/02"]
+      assert_in_delta c.steps["ROOMING/02"]["ROOMING/04"].middle, -90, 1.0e-8
+      assert_in_delta c.steps["ROOMING/04"]["ROOMING/06"].middle, -90, 1.0e-8
+      entry = c.steps["ROOMING/08"]["ROOMING/01"]
+      exit = c.steps["ROOMING/01"]["ROOMING/02"]
+      assert_in_delta entry.raw, 171.219630, 1.0e-6
+      assert_in_delta entry.offset, -8.780370, 1.0e-6
+      assert_in_delta exit.raw, -18.159301, 1.0e-6
+      assert_in_delta exit.offset, 161.840699, 1.0e-6
+      assert_in_delta c.steps["ROOMING/01"]["ROOMING/08"].offset, -entry.offset, 1.0e-9
+      assert length(c.bellows) == 4
+      assert Enum.all?(c.bellows, &(length(&1.original) == 2))
+      assert List.last(c.bellows).preview
+      assert c.lily.correspondence == nil
+      assert c.rows["ROOMING/01"].pivot.degrees == -90
+      assert c.rows["ROOMING/01"].pivot.residual < 1.0e-9
+      assert c.rows["ROOMING/01"].pivot.receiving_transform == nil
+    end
+
+    assert AtRestGalleryCameraCourse.sense(-1.0e-12) == -1
+    assert AtRestGalleryCameraCourse.sense(0) == 1
+    assert AtRestGalleryCameraCourse.sense(1.0e-12) == 1
   end
 end

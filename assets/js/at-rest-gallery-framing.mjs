@@ -1,3 +1,5 @@
+import {galleryCameraCourse} from "./at-rest-gallery-camera-course.mjs"
+
 const doors = Array.from({length:8}, (_, i) => `ROOMING/0${i + 1}`)
 const number = value => value == null ? "NIL" : Number(value.toFixed(9))
 const point = value => value ? "(" + value.map(number).join(", ") + ")" : "NIL"
@@ -101,6 +103,7 @@ export function galleryFraming(regard) {
       first.host.querySelector("button").focus({preventScroll:true})
     })
   })
+  const cameraCourse = galleryCameraCourse({tag, button, select, labeled, point, number})
   const nav = tag("details")
   nav.dataset.galleryNav = ""
   const navGeometry = tag("p")
@@ -123,7 +126,7 @@ export function galleryFraming(regard) {
       request(packet.draft, frameView, "", false,
         result => status.textContent = "ONWARD held. " + result.nav.first_refusal)
     }),
-    navStatus)
+    navStatus, cameraCourse.host)
   const work = tag("div")
   work.hidden = true
   const visit = button("Visit succeeding framing UP OVER", () => {
@@ -246,6 +249,7 @@ export function galleryFraming(regard) {
       return
     }
     renderNav(r.nav, r.file)
+    cameraCourse.update(latest, r)
     const c = r.closure
     const o = r.opening
     const q = r.relation
@@ -296,6 +300,7 @@ export function galleryFraming(regard) {
   }
 
   function close() {
+    cameraCourse.close()
     if (savedView) latest?.commands.restore(savedView)
     pending = packet = savedView = null
     frameView = "current"
@@ -320,6 +325,7 @@ export function galleryFraming(regard) {
     const changedDoor = !latest || current.door !== latest.door
     const changedChart = !latest || current.chart !== latest.chart
     latest = current
+    cameraCourse.update(current, changedDoor || changedChart ? null : packet)
     door.value = current.door
     host.hidden = !current.commands.touch
     if (host.open && (changedDoor || changedChart)) {

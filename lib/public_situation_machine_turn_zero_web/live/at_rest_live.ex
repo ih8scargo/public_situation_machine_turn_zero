@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestFoldedSquare,
     AtRestDeflectioning,
     AtRestDrawbridge,
+    AtRestGalleryCameraCourse,
     AtRestGalleryCourse,
     AtRestGalleryFile,
     AtRestGalleryFraming,
@@ -1206,7 +1207,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           socket.assigns.cards, frame, file, params["nav_mode"],
           socket.assigns.context.standing.turn
         )
-      {:reply, %{framing: Map.merge(frame, %{file: file, nav: nav})}, socket}
+      camera = AtRestGalleryCameraCourse.editable(frame)
+      {:reply, %{framing: Map.merge(frame, %{file: file, nav: nav, editable_camera: camera})}, socket}
     else
       {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
       _ -> {:reply, %{refusal: "Recover the signed Door and current Holding."}, socket}

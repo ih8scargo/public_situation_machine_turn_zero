@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryCourse do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestBendingableOne,
     AtRestDeflectioning,
+    AtRestGalleryCameraCourse,
     AtRestRoundaboutGallery,
     AtRestStagePlate,
     AtRestStanchion,
@@ -60,6 +61,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryCourse do
              angular_residual: degrees(angular(ending.bearing, start.bearing))
            },
            five: five_trial(absolutes[@five], chart, deflection),
+           camera_courses: AtRestGalleryCameraCourse.read(cards, absolutes, chart, deflection),
            marks: Enum.map(hip_trial, fn m -> Map.update!(m, :point, sign) end)
          }}
       end)

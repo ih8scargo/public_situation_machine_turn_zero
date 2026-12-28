@@ -4648,6 +4648,10 @@ class Aperture {
           geometry: reading.agar[chart], water: reading.water[chart], rooming: reading.room.id
         }})
       },
+      lookCourseCamera: ({origin, target}) => {
+        this.viewFrom(origin, target)
+        this.invalidate()
+      },
       lookFraming: point => {
         this.viewFrom(reading.eye, point)
         this.invalidate()

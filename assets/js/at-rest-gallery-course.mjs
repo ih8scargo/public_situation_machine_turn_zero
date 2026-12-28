@@ -127,7 +127,7 @@ function mount(host, binding) {
       packet.sequence[index] !== latest.door
     roundabout.update(packet, latest)
     drawbridge.update(latest, packet != null)
-    framing.update(latest)
+    framing.update({...latest, cameraCourse:packet?.charts[latest.chart]?.camera_courses})
     if (!packet) return
     const scene = packet.charts[latest.chart]
     const row = scene.tuple[latest.door]
