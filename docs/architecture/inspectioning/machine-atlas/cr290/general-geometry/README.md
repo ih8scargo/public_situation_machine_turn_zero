@@ -13,6 +13,8 @@
 | [Ordinary evidence](index.html#screens) | Exact phone, square and wide-view Letter I captures from the isolated ordinary replay. Archival Square/executive images label their own scope. The large physical Gallery installation is unqualified. |
 | [Letter I](index.html#letter-i) | Prepared Tail and optical I, four civic I leaves, actual Cage and prospective signed input, exact current stop and Constitutional Inscriptioning submission. |
 
+[U13 CENTER and 26 OVER 25](u13-center.md) adds the signed reserved-ONE Plating, protected TURN ZERO extent, displayed +1 readback and prospect and mount qualifications.
+
 ## Reading the census
 
 The native lattice is 10 Cards × 16 ordered Square comparisons × 2 signed charts. It references 320 distinct **comparison cells**, with 16 distinct native Relationing IDs, four identity and twelve nonidentity. Each native ID carries both ordered source frames and its explicit reverse. The 320 native response cells are corroborated by Station 28's independently produced exact Atlas. The current native check covered all 320 prepared reference cells. The exhaustive ordinary occurrence history of each cell remains unassessed. The earlier 320 connected NAV comparison set retains its own cut and field scope.
