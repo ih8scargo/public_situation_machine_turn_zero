@@ -352,6 +352,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
        when thing in ["particular-deformationing", "bow-string", "ninth-perch"] do
     Map.put(reading, :winding_addressing, %{
       range: coil.courses.prepared.indices,
+      step_degrees: coil.station_step.degrees,
       signed: HelicalNext.regarding_station(coil, chart, station)
     })
   end

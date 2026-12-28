@@ -227,6 +227,66 @@ for leaf in DATA["letter_i"]:
                             e(" → ".join(map(signed, cage["return"]))),
                             "null · requires a same-occurrence recipient"))
 
+u13 = json.loads((HERE / "u13-replay.json").read_text())
+center_trial = u13["A"]["center"]["comparison"]
+u13_plate = [
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 365" role="img" aria-labelledby="title">',
+    '<title id="title">U13 signed comparison and 26/25 scalar trial</title>',
+    '<style>text{font:13px system-ui;fill:#172d2a}.title{font-size:19px;font-weight:700}</style>',
+    '<rect width="720" height="365" rx="5" fill="#fcfbf4"/>',
+    '<text class="title" x="28" y="30">U13 CENTER · 26 Bar / 25 Letters</text>',
+    '<text x="28" y="51">Common origin 0; increasing Bar coordinate to the right · 24 px per trial unit</text>',
+    '<path d="M48 80H672" stroke="#172d2a"/>',
+    '<path d="M60 90H660" stroke="#28685d" stroke-width="4"/>',
+    '<path d="M348 90H372" stroke="#ac721a" stroke-width="7"/><path d="M360 64V107" stroke="#172d2a"/>',
+    '<text x="40" y="125">0 / .5</text><text x="282" y="125">U13 12.5 → 13.5 · center 13</text>',
+    '<text x="626" y="125">25.5 / 26</text>',
+    '<text x="28" y="147">Letter interval at each end leaves HALF · equal-unit trial b = s + .5; inverse s = b − .5</text>'
+]
+for chart, panel_x, ordinate in [("A", 28, 1), ("B", 373, 2)]:
+    readings = u13[chart]
+    c = readings["center"]
+    camera = readings["camera_comparison"]
+    coordinates = [camera["fixed_camera"], camera["structural_table"], camera["finished_table"]]
+    coordinates += [coord for tine in c["tines"] for coord in tine["endpoints"]]
+    minimum_x = min(point[0] for point in coordinates) - 0.3
+    origin_y = max(point[ordinate] for point in coordinates) + 0.1
+
+    def svg_point(coords):
+        return f"{panel_x + 18 * (coords[0] - minimum_x):.4f},{206 + 18 * (origin_y - coords[ordinate]):.4f}"
+
+    def stroke(points, colour, dash=False):
+        pattern = ' stroke-dasharray="4 3"' if dash else ""
+        return f'<polyline points="{" ".join(map(svg_point, points))}" fill="none" stroke="{colour}"{pattern}/>'
+
+    axis = "Y" if chart == "A" else "Z"
+    u13_plate.append(f'<text x="{panel_x}" y="181">Chart {chart} · X/{axis} section · 18 px per world extent</text>')
+    for tine in c["tines"]:
+        u13_plate.append(stroke(tine["endpoints"], "#28685d"))
+        u13_plate.append(stroke([camera["fixed_camera"], tine["endpoints"][-1]], "#ad741f", True))
+    u13_plate.append(stroke([camera["fixed_camera"], camera["structural_table"]], "#172d2a"))
+    for key, color in [("fixed_camera", "#172d2a"), ("finished_table", "#28685d")]:
+        x, y = svg_point(camera[key]).split(",")
+        u13_plate.append(f'<circle cx="{x}" cy="{y}" r="3" fill="{color}"/>')
+u13_plate.append('<text x="28" y="339">Green · prepared tines. Black · fixed Camera to structural Table. Dashed · aimed comparison.</text>')
+u13_plate.append('<text x="28" y="357">Signed source positions. Coincidence, obstructions and receiver support remain unqualified.</text></svg>')
+(HERE / "u13-course.svg").write_text("".join(u13_plate) + "\n")
+
+u13_visual = table(("Chart", "Civic Cage center", "Workshop center", "Camera", "Structural Table", "Finished Table"), [
+    (chart, e(signed(row["center"]["cage_center"])), e(signed(row["center"]["center"])),
+     *(e(signed(row["camera_comparison"][key])) for key in ("fixed_camera", "structural_table", "finished_table")))
+    for chart, row in u13.items()
+])
+u13_winding = table(("Station", "Phase", "Winding", "Sample", "Elevation A", "Elevation B"), [
+    (a["station"]["index"], f'{a["station"]["degrees"] % 360}°', a["station"]["winding"], a["station"]["sample"],
+     e(num(a["signed_elevation"])), e(num(b["signed_elevation"])))
+    for a, b in zip(u13["A"]["prepared_dial"], u13["B"]["prepared_dial"])
+])
+u13_framing = table(("Station", "A signed Y", "B signed Z", "Gauge", "Normalized U trial"), [
+    (a["station"], num(a["ordinate"]), num(b["ordinate"]), a["gauge_address"], num(a["letter_trial"]))
+    for a, b in zip(u13["A"]["center"]["framing"]["rows"], u13["B"]["center"]["framing"]["rows"])
+])
+
 page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Machine Atlas · CR-292 Letter I</title><style>
@@ -241,10 +301,18 @@ details.cells {{display:none}}}} </style></head><body id="top">
 <header><p>Gobbs FROM HERE · Station 28 · AT REST YELLOW · TURN ZERO</p>
 <h1>Machine Atlas · Letter I</h1><p>Integrated executive source and ordinary readback at <code>{BASE}</code>.</p>
 <p><a href="{PRINT}">Human PRINT</a> · <a href="{OLD}">Retained earlier Atlas</a> · <a href="plates.svg">SVG sheets</a> ·
-<a href="atlas.json">Machine-readable operands and 320 cells</a> · <a href="#letter-i">Exact Letter I boundary</a> · <a href="#events">Executive events</a></p></header>
+<a href="atlas.json">Machine-readable operands and 320 cells</a> · <a href="#u13-center">U13 Center and prepared dial</a> · <a href="#letter-i">Exact Letter I boundary</a> · <a href="#events">Executive events</a></p></header>
 <nav aria-label="A through R">{nav}</nav>
 <p class="scope">The assessed denominator covers 10 Cards, 20 signed faces, 16 unique ordered Square comparisons, and 320 response cells. The whole-Machine denominator and cross-office reconciliation remain unassessed. Index-only sheets mark geometry still due.</p>
 <section><h2>Platings A–R</h2><div class="two">{''.join(plates_html)}</div></section>
+<section id="u13-center"><h2>U13 CENTER · 26/25 continuation</h2>
+<p>Station 28 reads civic U13 with displayed ordinal 14. The +1 names the succeeding one-based boundary in the display convention. The same glyph ID addresses the original Cage. The appointed centers share .50, while the equal-unit placement and two end HALFs are a scalar trial. The installed ordered signed measure remains unset. Furnish the signed Bar and Letter endpoints, unit calibration, perpendicular Square axes, held center, finite incidence and same receiver through an eligible signed request.</p>
+<p><a href="u13-course.svg">Signed SVG with fixed Camera and aimed trial Rays</a> · <a href="u13-replay.json">U13 machine-readable source read</a> · <a href="#plate-I">Return to Plate I</a></p>
+{u13_visual}
+<h3>Prepared Framing and reciprocal coordinates</h3>{u13_framing}
+<p>u = .50 + (h − 1.405)/10; h = 1.405 + 10(u − .50). The interval width .04 is normalized. The .04 CUBICAL opening has physical axes. Gauge address, Coil sample 42 and the 180° alignment and 90° lift retain the native AtRestFiveStations.gauge source and await the same signed installed axis, pitch, phase and supported Gauge.</p>
+<h3>Prepared dial</h3>{u13_winding}
+<p>The ordinary NINTH selector sends the elected station through <code>at-rest-encompassing-read</code>. The registered HelicalNext returns a prepared signed point and inverse. The selected Cage can remain in the same Card reply. The Gallery exact limit sends the unrounded decimal using <code>at-rest-rooming-fashion</code>, under the existing signed owner/ROOMING and Road guards. This is a separate prospective Road capacity.</p></section>
 <section id="letter-i"><h2>Letter I and the exact boundary</h2>
 <p>Ordinary NINTH → Measuring Diorama → Primary Motor Card NINE → FROM the Horse Stanchion → Letter Cage. Pointer A-first and touch B-first read all four I leaves. The PRINT leaves the native Leaf address open. Signed comparison can return in either chart. Material passage stops at the absent same-occurrence Cage recipient and Table receiver.</p>
 {table(("Chart", "Word", "Leaf", "Native address FROM → TOWARD", "Inverse endpoints", "Recipient"), letter_rows)}

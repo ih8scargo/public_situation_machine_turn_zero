@@ -49,7 +49,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
         phase: phase.opened_yt_toward_yt,
         clear_forward_line: nil
       },
-      extent_correspondence: %{bar_extents: 26, letter_extents: 25, ordered_signed_measure: nil},
+      extent_correspondence: extent_correspondence(catalogue),
       half_turn: %{
         degrees: 180,
         moving_axis: nil,
@@ -57,6 +57,56 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
         receiving_assent: nil
       },
       gallery: %{transform: "Rail Line only", signed_cage_mount: nil}
+    }
+  end
+
+  @doc "Read the appointed center and equal-unit trial alongside the unset installed measure."
+  def extent_correspondence(catalogue) do
+    comparison =
+      with %{letters: letters, geometry: %{refused: []}} <- catalogue,
+           %{id: "inscription-letter-13", glyph: "U"} = center <- Enum.at(letters, 12) do
+        by_letter =
+          Map.new(letters, fn %{id: id, index: index} ->
+            {id,
+             %{
+               civic_ordinal: index,
+               displayed_ordinal: index + 1,
+               letter_boundaries: [index - 1, index],
+               trial_bar_boundaries: [index - 0.5, index + 0.5]
+             }}
+          end)
+
+        %{
+          appointment: "3d95ebaecccdcea6a15af3e402ea19dd275c739c · ZEROETH and TWO",
+          source: catalogue.source,
+          qualification: :equal_unit_trial,
+          original: center.id,
+          letter_center: 12.5,
+          bar_center: 13,
+          normalized_center: 0.5,
+          bar_interval: [0, 26],
+          letter_interval_on_bar: [0.5, 25.5],
+          end_halves: [[0, 0.5], [25.5, 26]],
+          offset: 0.5,
+          addresses: by_letter
+        }
+      else
+        _ -> nil
+      end
+
+    %{
+      bar_extents: 26,
+      letter_extents: 25,
+      reserved_projectioning: 1,
+      ordered_signed_measure: nil,
+      comparison: comparison,
+      required: %{
+        source:
+          "ProjectioningLaw · ordered extent; same original U13 and finite Projectioning Square",
+        trigger: "Appoint the measured same-origin bearing and qualifying receiver.",
+        evidence:
+          "Signed Bar and Letter endpoints, unit calibration, perpendicular Square axes, held center, finite incidence, receiver and inverse in A and B."
+      }
     }
   end
 

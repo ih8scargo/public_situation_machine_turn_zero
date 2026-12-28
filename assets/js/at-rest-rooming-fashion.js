@@ -248,6 +248,7 @@ export class AtRestRoomingFashion {
     this.measureExtent = panel.querySelector("[data-rooming-measure-extent]")
     this.measureSetting = panel.querySelector("[data-rooming-measure-setting]")
     this.galleryExtent = panel.querySelector("[data-rooming-gallery-extent]")
+    this.galleryLimit = panel.querySelector("[data-rooming-gallery-limit]")
     this.galleryLocality = panel.querySelector("[data-rooming-gallery-locality]")
     this.galleryChoice = panel.querySelector("[data-rooming-gallery-choice]")
     this.galleryDirection = panel.querySelector("[data-rooming-gallery-direction]")
@@ -285,6 +286,12 @@ export class AtRestRoomingFashion {
     if (this.galleryExtent) {
       const preview = () => this.requestMeasure(this.galleryExtent.value)
       appliance.listen(panel.querySelector("[data-rooming-gallery-preview]"), "click", preview)
+      appliance.listen(this.galleryLimit, "click", () => {
+        if (this.galleryLimit.disabled) return
+        const available = this.measuring.projection.condition.available
+        this.galleryExtent.value = String(available)
+        preview()
+      })
       appliance.listen(this.galleryExtent, "keydown", event => {
         if (event.key !== "Enter") return
         event.preventDefault()
@@ -564,6 +571,12 @@ export class AtRestRoomingFashion {
     const chart = this.measureChart.value
     const places = reading.charts[chart]
     const condition = reading.projection.condition
+    if (this.galleryLimit) {
+      const available = condition.available
+      this.galleryLimit.disabled = !(Number.isFinite(available) && available > 0)
+      this.galleryLimit.textContent = this.galleryLimit.disabled ? "Preview exact Road limit" :
+        `Preview exact Road limit · ${available} EX-TENTS`
+    }
     const degrees = reading.bearing
     const fraction = condition.humanFraction
     const tailFrom = reading.tail.preceding
@@ -732,6 +745,10 @@ export class AtRestRoomingFashion {
 
   clearMeasure() {
     this.measuring = this.measureRequest = null
+    if (this.galleryLimit) {
+      this.galleryLimit.disabled = true
+      this.galleryLimit.textContent = "Preview exact Road limit"
+    }
     this.measureValues.replaceChildren()
     this.measurePanel.querySelector("[data-rooming-circuit]")?.remove()
     this.measureStatus.textContent = ""

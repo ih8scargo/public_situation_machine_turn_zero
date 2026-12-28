@@ -149,6 +149,10 @@ export class EncompassingCards {
     on("cage-read", "click", () => this.electCage("selected"))
     on("cage-opposite", "click", () => this.electCage("reciprocal"))
     on("winding-start", "click", () => this.electWinding(0))
+    on("winding-dial", "change", () => {
+      const value = this.item("winding-dial").value
+      if (value !== "") this.electWinding(Number(value))
+    })
     on("winding-back", "click", () =>
       this.electWinding(this.reading?.winding_addressing?.signed?.adjacent.prior?.toward))
     on("winding-next", "click", () =>
@@ -581,6 +585,7 @@ export class EncompassingCards {
         "Regard through a recognized owner and the current signed Card."
       this.item("stanchion-detent").replaceChildren()
       this.item("stanchion-comparisons").replaceChildren()
+      this.item("u13-values").replaceChildren()
       return
     }
 
@@ -593,11 +598,15 @@ export class EncompassingCards {
     }))
     const course = points => points.map(point).join(" → ")
     const extent = value => Number(value).toFixed(9)
-    const {detent, numerical, cage, table, owner_local: owner} = read
+    const {detent, numerical, cage, table, projectioning_center: center, owner_local: owner} = read
     const local = detent.local_trial
     const selected = cage.office?.id ?? letter.value
-    letter.replaceChildren(...read.letters.map(entry =>
-      new Option(`${entry.index + 1} · ${entry.word} · ${entry.letter}`, entry.id)))
+    const addresses = center.comparison?.addresses
+    letter.replaceChildren(...read.letters.map(entry => {
+      const address = addresses?.[entry.id]
+      const displayed = address?.displayed_ordinal ?? entry.index + 1
+      return new Option(`${displayed} · ${entry.word} · ${entry.letter} · civic ${entry.index}`, entry.id)
+    }))
     if (selected) letter.value = selected
     letter.disabled = false
 
@@ -632,6 +641,10 @@ export class EncompassingCards {
     const comparisons = []
     if (cage.endpoints) {
       const [from, toward] = cage.endpoints
+      const address = addresses?.[cage.office.id]
+      if (address) comparisons.push(["Selected occurrence",
+        `${cage.office.id} · civic ${address.civic_ordinal} · displayed ${address.displayed_ordinal} · ` +
+        `Letter boundaries ${address.letter_boundaries.join(" → ")} · trial Bar ${address.trial_bar_boundaries.join(" → ")}.`])
       comparisons.push(["Directed Letter Cage",
         `${cage.office.source} · addresses ${extent(from.address)} → ${extent(toward.address)} · ` +
         `${course(cage.endpoints.map(row => row.origin.point))} · tangent change ${extent(cage.tangent_change_degrees)}° · ` +
@@ -646,6 +659,19 @@ export class EncompassingCards {
         `depth ${extent(row.table_local[2])} · rim gap ${extent(row.rim_gap)}`).join(" → ") +
       ` · Return ${course(table.return)}. Directed finite Gauge receiver HELD.`])
     rows("stanchion-comparisons", comparisons)
+    const trial = center.comparison
+    rows("u13-values", trial ? [
+      ["Original U13", `${trial.original} · civic 13 · displayed 14 · Letter unit center 12.5/25 = Bar 13/26 = .50.`],
+      ["Equal-unit placement trial", `b = s + .5 · inverse s = b − .5 · Letters on Bar ${trial.letter_interval_on_bar.join(" → ")} · ` +
+        `U13 interval ${trial.addresses[trial.original].trial_bar_boundaries.join(" → ")} · half bounds ${trial.end_halves.map(pair => pair.join(" → ")).join(" / ")}.`],
+      ["Signed comparison", `View ${read.chart} · workshop center ${point(center.center)} · civic Cage center ${point(center.cage_center)} · ` +
+        `ZEROETH ${course(center.bearing.line)} · tines ${center.tines.map(tine => course(tine.endpoints)).join(" / ")} · inverse residual ${center.inverse_residual.toExponential(3)}.`],
+      ["Five prospective Framing Stations", center.framing.rows.map(row =>
+        `${row.station}: ${center.framing.axis} ${row.ordinate.toFixed(3)} · Gauge ${row.gauge_address} · U trial ${row.letter_trial.toFixed(2)}`).join(" / ")],
+      ["Four I readings", center.regardings.join(" · ") + " · Common U13 reference; transfer requires the selected occurrence."],
+      ["Ordered signed measure", `Unset · ${center.required.source}. ${center.required.trigger} ${center.required.evidence}`],
+      ["Mounted Return", `Unset · ${center.actual_return.missing}`]
+    ] : [["U13", center.refusal]])
   }
 
   show(reading) {
@@ -672,7 +698,7 @@ export class EncompassingCards {
     this.compareDoorMovement(reading)
     this.showBilateral(reading.door_bilateral)
     this.showCage(reading.cage_addressing)
-    this.showWindingAddress(reading.winding_addressing)
+    this.showWindingAddress(reading.winding_addressing, reading.stanchion?.cage?.office?.id)
     this.showStations(reading.prepared_stations)
     const target = this.localReadingTarget()
     this.item("local-reading").hidden = !target
@@ -879,20 +905,31 @@ export class EncompassingCards {
     this.elect()
   }
 
-  showWindingAddress(read) {
+  showWindingAddress(read, occurrence) {
     this.item("signed-winding").hidden = !read
     const signed = read?.signed
     this.item("winding-back").disabled = !signed?.adjacent.prior
     this.item("winding-next").disabled = !signed?.adjacent.next
     if (!read) return
+    const dial = this.item("winding-dial")
+    const [first, last] = read.range
+    if (!dial.options.length) {
+      dial.replaceChildren(new Option("Choose a prepared bearing", ""), ...Array.from({length:last - first + 1}, (_, i) => {
+        const station = first + i
+        const degrees = station * read.step_degrees
+        return new Option(`${degrees}° · station ${station}`, station)
+      }))
+    }
+    dial.value = signed ? String(signed.station.index) : ""
     this.item("winding-status").textContent = signed ?
-      `Station ${signed.station.index} · winding ${signed.station.winding} · sample ${signed.station.sample} · ${signed.station.degrees}°.` :
+      `Station ${signed.station.index} · winding ${signed.station.winding} · sample ${signed.station.sample} · ${signed.station.degrees}° · phase ${signed.station.degrees % 360}° · signed elevation ${extent(signed.signed_elevation)} EX-TENT.` :
       "Regard the filed origin of the two prepared windings."
     if (!signed) return this.localityValues("winding-values", [])
     const {station, adjacent} = signed
     const passage = row => row &&
       `${row.from} → ${row.toward} · step ${row.sample_step} samples · ${row.degrees}° · offset ${point(row.offset)} · inverse ${point(row.inverse)} · residual ${row.residual.toExponential(3)} EX-TENT.`
     this.localityValues("winding-values", [
+      occurrence && `Selected Cage ${occurrence} · retained alongside the prepared winding Regard.`,
       `${signed.samples_per_winding} samples · ${signed.steps_per_winding} steps per winding · prepared range ${read.range.join(" through ")}.`,
       `Source ${signed.source} · axis ${point(signed.axis)} · pitch ${point(signed.pitch)} · radius ${extent(signed.radius)} EX-TENT.`,
       `Signed point ${point(station.point.regarded)} · native inverse ${point(station.point.inverse)} · basis ${station.basis.map(point).join(" / ")}.`,

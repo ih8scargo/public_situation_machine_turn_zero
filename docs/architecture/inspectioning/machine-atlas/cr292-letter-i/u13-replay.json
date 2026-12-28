@@ -1,0 +1,5802 @@
+{
+  "A": {
+    "camera_comparison": {
+      "finished_table": [
+        6,
+        3.02,
+        -2
+      ],
+      "fixed_camera": [
+        6,
+        6,
+        -2
+      ],
+      "fixed_origin_aimed_tines": [
+        [
+          13.8,
+          4.2,
+          0
+        ],
+        [
+          16.2,
+          4.2,
+          0
+        ]
+      ],
+      "obstruction_qualification": null,
+      "source": "fifteenth-contraption-authority.json#/camera · fountain-geometry-sources.json#/table",
+      "structural_table": [
+        6,
+        3,
+        -2
+      ]
+    },
+    "center": {
+      "actual_return": {
+        "direction": null,
+        "finite_line": null,
+        "missing": "A supported signed placement of the appointed CENTER and both tines, with its elected HERE-directed Bearing.",
+        "origin": null,
+        "target": [
+          3.0,
+          2.4,
+          -3.0
+        ]
+      },
+      "bearing": {
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "line": [
+          [
+            15,
+            3,
+            0
+          ],
+          [
+            15,
+            3,
+            2
+          ]
+        ]
+      },
+      "cage_center": [
+        1.6,
+        0.2893567291376131,
+        2.517722298161674
+      ],
+      "center": [
+        15,
+        3,
+        0
+      ],
+      "comparison": {
+        "addresses": {
+          "inscription-letter-1": {
+            "civic_ordinal": 1,
+            "displayed_ordinal": 2,
+            "letter_boundaries": [
+              0,
+              1
+            ],
+            "trial_bar_boundaries": [
+              0.5,
+              1.5
+            ]
+          },
+          "inscription-letter-10": {
+            "civic_ordinal": 10,
+            "displayed_ordinal": 11,
+            "letter_boundaries": [
+              9,
+              10
+            ],
+            "trial_bar_boundaries": [
+              9.5,
+              10.5
+            ]
+          },
+          "inscription-letter-11": {
+            "civic_ordinal": 11,
+            "displayed_ordinal": 12,
+            "letter_boundaries": [
+              10,
+              11
+            ],
+            "trial_bar_boundaries": [
+              10.5,
+              11.5
+            ]
+          },
+          "inscription-letter-12": {
+            "civic_ordinal": 12,
+            "displayed_ordinal": 13,
+            "letter_boundaries": [
+              11,
+              12
+            ],
+            "trial_bar_boundaries": [
+              11.5,
+              12.5
+            ]
+          },
+          "inscription-letter-13": {
+            "civic_ordinal": 13,
+            "displayed_ordinal": 14,
+            "letter_boundaries": [
+              12,
+              13
+            ],
+            "trial_bar_boundaries": [
+              12.5,
+              13.5
+            ]
+          },
+          "inscription-letter-14": {
+            "civic_ordinal": 14,
+            "displayed_ordinal": 15,
+            "letter_boundaries": [
+              13,
+              14
+            ],
+            "trial_bar_boundaries": [
+              13.5,
+              14.5
+            ]
+          },
+          "inscription-letter-15": {
+            "civic_ordinal": 15,
+            "displayed_ordinal": 16,
+            "letter_boundaries": [
+              14,
+              15
+            ],
+            "trial_bar_boundaries": [
+              14.5,
+              15.5
+            ]
+          },
+          "inscription-letter-16": {
+            "civic_ordinal": 16,
+            "displayed_ordinal": 17,
+            "letter_boundaries": [
+              15,
+              16
+            ],
+            "trial_bar_boundaries": [
+              15.5,
+              16.5
+            ]
+          },
+          "inscription-letter-17": {
+            "civic_ordinal": 17,
+            "displayed_ordinal": 18,
+            "letter_boundaries": [
+              16,
+              17
+            ],
+            "trial_bar_boundaries": [
+              16.5,
+              17.5
+            ]
+          },
+          "inscription-letter-18": {
+            "civic_ordinal": 18,
+            "displayed_ordinal": 19,
+            "letter_boundaries": [
+              17,
+              18
+            ],
+            "trial_bar_boundaries": [
+              17.5,
+              18.5
+            ]
+          },
+          "inscription-letter-19": {
+            "civic_ordinal": 19,
+            "displayed_ordinal": 20,
+            "letter_boundaries": [
+              18,
+              19
+            ],
+            "trial_bar_boundaries": [
+              18.5,
+              19.5
+            ]
+          },
+          "inscription-letter-2": {
+            "civic_ordinal": 2,
+            "displayed_ordinal": 3,
+            "letter_boundaries": [
+              1,
+              2
+            ],
+            "trial_bar_boundaries": [
+              1.5,
+              2.5
+            ]
+          },
+          "inscription-letter-20": {
+            "civic_ordinal": 20,
+            "displayed_ordinal": 21,
+            "letter_boundaries": [
+              19,
+              20
+            ],
+            "trial_bar_boundaries": [
+              19.5,
+              20.5
+            ]
+          },
+          "inscription-letter-21": {
+            "civic_ordinal": 21,
+            "displayed_ordinal": 22,
+            "letter_boundaries": [
+              20,
+              21
+            ],
+            "trial_bar_boundaries": [
+              20.5,
+              21.5
+            ]
+          },
+          "inscription-letter-22": {
+            "civic_ordinal": 22,
+            "displayed_ordinal": 23,
+            "letter_boundaries": [
+              21,
+              22
+            ],
+            "trial_bar_boundaries": [
+              21.5,
+              22.5
+            ]
+          },
+          "inscription-letter-23": {
+            "civic_ordinal": 23,
+            "displayed_ordinal": 24,
+            "letter_boundaries": [
+              22,
+              23
+            ],
+            "trial_bar_boundaries": [
+              22.5,
+              23.5
+            ]
+          },
+          "inscription-letter-24": {
+            "civic_ordinal": 24,
+            "displayed_ordinal": 25,
+            "letter_boundaries": [
+              23,
+              24
+            ],
+            "trial_bar_boundaries": [
+              23.5,
+              24.5
+            ]
+          },
+          "inscription-letter-25": {
+            "civic_ordinal": 25,
+            "displayed_ordinal": 26,
+            "letter_boundaries": [
+              24,
+              25
+            ],
+            "trial_bar_boundaries": [
+              24.5,
+              25.5
+            ]
+          },
+          "inscription-letter-3": {
+            "civic_ordinal": 3,
+            "displayed_ordinal": 4,
+            "letter_boundaries": [
+              2,
+              3
+            ],
+            "trial_bar_boundaries": [
+              2.5,
+              3.5
+            ]
+          },
+          "inscription-letter-4": {
+            "civic_ordinal": 4,
+            "displayed_ordinal": 5,
+            "letter_boundaries": [
+              3,
+              4
+            ],
+            "trial_bar_boundaries": [
+              3.5,
+              4.5
+            ]
+          },
+          "inscription-letter-5": {
+            "civic_ordinal": 5,
+            "displayed_ordinal": 6,
+            "letter_boundaries": [
+              4,
+              5
+            ],
+            "trial_bar_boundaries": [
+              4.5,
+              5.5
+            ]
+          },
+          "inscription-letter-6": {
+            "civic_ordinal": 6,
+            "displayed_ordinal": 7,
+            "letter_boundaries": [
+              5,
+              6
+            ],
+            "trial_bar_boundaries": [
+              5.5,
+              6.5
+            ]
+          },
+          "inscription-letter-7": {
+            "civic_ordinal": 7,
+            "displayed_ordinal": 8,
+            "letter_boundaries": [
+              6,
+              7
+            ],
+            "trial_bar_boundaries": [
+              6.5,
+              7.5
+            ]
+          },
+          "inscription-letter-8": {
+            "civic_ordinal": 8,
+            "displayed_ordinal": 9,
+            "letter_boundaries": [
+              7,
+              8
+            ],
+            "trial_bar_boundaries": [
+              7.5,
+              8.5
+            ]
+          },
+          "inscription-letter-9": {
+            "civic_ordinal": 9,
+            "displayed_ordinal": 10,
+            "letter_boundaries": [
+              8,
+              9
+            ],
+            "trial_bar_boundaries": [
+              8.5,
+              9.5
+            ]
+          }
+        },
+        "appointment": "3d95ebaecccdcea6a15af3e402ea19dd275c739c · ZEROETH and TWO",
+        "bar_center": 13,
+        "bar_interval": [
+          0,
+          26
+        ],
+        "end_halves": [
+          [
+            0,
+            0.5
+          ],
+          [
+            25.5,
+            26
+          ]
+        ],
+        "letter_center": 12.5,
+        "letter_interval_on_bar": [
+          0.5,
+          25.5
+        ],
+        "normalized_center": 0.5,
+        "offset": 0.5,
+        "original": "inscription-letter-13",
+        "qualification": "equal_unit_trial",
+        "source": "civic-registration.json#/registration/inscription/letters"
+      },
+      "framing": {
+        "axis": "Y",
+        "rows": [
+          {
+            "gauge_address": 0,
+            "letter_trial": 0.48,
+            "native": [
+              1.7,
+              3.6,
+              -3.0000000000000004
+            ],
+            "native_ordinate": 1.205,
+            "ordinate": 1.205,
+            "station": 24
+          },
+          {
+            "gauge_address": 3,
+            "letter_trial": 0.49,
+            "native": [
+              1.7249791354758004,
+              3.6,
+              -2.746382581379033
+            ],
+            "native_ordinate": 1.305,
+            "ordinate": 1.305,
+            "station": 25
+          },
+          {
+            "gauge_address": 6,
+            "letter_trial": 0.5,
+            "native": [
+              1.7989566077353274,
+              3.6,
+              -2.502511537925383
+            ],
+            "native_ordinate": 1.405,
+            "ordinate": 1.405,
+            "station": 26
+          },
+          {
+            "gauge_address": 9,
+            "letter_trial": 0.51,
+            "native": [
+              1.9190895040066909,
+              3.6,
+              -2.2777586970745176
+            ],
+            "native_ordinate": 1.505,
+            "ordinate": 1.505,
+            "station": 27
+          },
+          {
+            "gauge_address": 12,
+            "letter_trial": 0.52,
+            "native": [
+              2.0807611844574883,
+              3.6,
+              -2.0807611844574883
+            ],
+            "native_ordinate": 1.605,
+            "ordinate": 1.605,
+            "station": 28
+          }
+        ],
+        "source": "30b48560173fe5d985ff79b326ec81511291a046 · FIVE Relationings § THREE"
+      },
+      "inverse_residual": 0.0,
+      "ordered_signed_measure": null,
+      "regardings": [
+        "inscription-letter-8",
+        "inscription-letter-11",
+        "inscription-letter-16",
+        "inscription-letter-23"
+      ],
+      "required": {
+        "evidence": "Signed Bar and Letter endpoints, unit calibration, perpendicular Square axes, held center, finite incidence, receiver and inverse in A and B.",
+        "source": "ProjectioningLaw · ordered extent; same original U13 and finite Projectioning Square",
+        "trigger": "Appoint the measured same-origin bearing and qualifying receiver."
+      },
+      "tines": [
+        {
+          "endpoints": [
+            [
+              13.8,
+              1.8,
+              0
+            ],
+            [
+              13.8,
+              4.2,
+              0
+            ]
+          ],
+          "office": "left UPSTANDING"
+        },
+        {
+          "endpoints": [
+            [
+              16.2,
+              1.8,
+              0
+            ],
+            [
+              16.2,
+              4.2,
+              0
+            ]
+          ],
+          "office": "right UPSTANDING"
+        }
+      ]
+    },
+    "prepared_dial": [
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 0,
+            "inverse": [
+              4.5,
+              -1.0,
+              -3.0000000000000004
+            ],
+            "offset": [
+              -0.43933982822017903,
+              0.125,
+              -1.0606601717798214
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 1
+          },
+          "prior": null
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 0.0,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              1.0,
+              0,
+              -2.4492935982947064e-16
+            ],
+            [
+              -2.435621963539652e-16,
+              0.10551104075352305,
+              -0.9944181315116437
+            ],
+            [
+              2.5842751666701588e-17,
+              0.9944181315116437,
+              0.10551104075352305
+            ]
+          ],
+          "degrees": 0,
+          "index": 0,
+          "ordinal": 0,
+          "point": {
+            "a": [
+              4.5,
+              -1,
+              -3.0000000000000004
+            ],
+            "inverse": [
+              4.5,
+              -1,
+              -3.0000000000000004
+            ],
+            "regarded": [
+              4.5,
+              -1,
+              -3.0000000000000004
+            ]
+          },
+          "ray": [
+            0.4954273889074922,
+            -0.868649355217803,
+            -1.466759717853386e-16
+          ],
+          "sample": 96,
+          "winding": 0
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 1,
+            "inverse": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ],
+            "offset": [
+              -1.0606601717798214,
+              0.125,
+              -0.43933982822017814
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 2
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 1,
+            "inverse": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ],
+            "offset": [
+              0.43933982822017903,
+              -0.125,
+              1.0606601717798214
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 0
+          }
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 0.125,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              0.7071067811865474,
+              0,
+              -0.7071067811865477
+            ],
+            [
+              -0.7031598041267394,
+              0.10551104075352305,
+              -0.703159804126739
+            ],
+            [
+              0.07460757240686634,
+              0.9944181315116436,
+              0.0746075724068663
+            ]
+          ],
+          "degrees": 45,
+          "index": 1,
+          "ordinal": 1,
+          "point": {
+            "a": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ],
+            "inverse": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ],
+            "regarded": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ]
+          },
+          "ray": [
+            0.3632690771201467,
+            -0.8579458929422958,
+            -0.363269077120147
+          ],
+          "sample": 84,
+          "winding": 0
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 2,
+            "inverse": [
+              2.9999999999999996,
+              -0.75,
+              -4.5
+            ],
+            "offset": [
+              -1.0606601717798212,
+              0.125,
+              0.43933982822017903
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 3
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 2,
+            "inverse": [
+              2.9999999999999996,
+              -0.75,
+              -4.5
+            ],
+            "offset": [
+              1.0606601717798214,
+              -0.125,
+              0.43933982822017814
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 1
+          }
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 0.25,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              -1.8369701987210297e-16,
+              0,
+              -1.0
+            ],
+            [
+              -0.9944181315116437,
+              0.10551104075352305,
+              1.8267164726547394e-16
+            ],
+            [
+              0.10551104075352305,
+              0.9944181315116437,
+              -1.938206375002619e-17
+            ]
+          ],
+          "degrees": 90,
+          "index": 2,
+          "ordinal": 2,
+          "point": {
+            "a": [
+              2.9999999999999996,
+              -0.75,
+              -4.5
+            ],
+            "inverse": [
+              2.9999999999999996,
+              -0.75,
+              -4.5
+            ],
+            "regarded": [
+              2.9999999999999996,
+              -0.75,
+              -4.5
+            ]
+          },
+          "ray": [
+            -1.5785604700492166e-16,
+            -0.8459953170187581,
+            -0.5331903258521585
+          ],
+          "sample": 72,
+          "winding": 0
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 3,
+            "inverse": [
+              1.9393398282201784,
+              -0.625,
+              -4.060660171779821
+            ],
+            "offset": [
+              -0.43933982822017836,
+              0.125,
+              1.060660171779821
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 4
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 3,
+            "inverse": [
+              1.9393398282201784,
+              -0.625,
+              -4.060660171779821
+            ],
+            "offset": [
+              1.0606601717798212,
+              -0.125,
+              -0.43933982822017903
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 2
+          }
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 0.375,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              -0.7071067811865477,
+              0,
+              -0.7071067811865475
+            ],
+            [
+              -0.7031598041267391,
+              0.10551104075352305,
+              0.7031598041267394
+            ],
+            [
+              0.07460757240686632,
+              0.9944181315116436,
+              -0.07460757240686634
+            ]
+          ],
+          "degrees": 135,
+          "index": 3,
+          "ordinal": 3,
+          "point": {
+            "a": [
+              1.9393398282201784,
+              -0.625,
+              -4.060660171779821
+            ],
+            "inverse": [
+              1.9393398282201784,
+              -0.625,
+              -4.060660171779821
+            ],
+            "regarded": [
+              1.9393398282201784,
+              -0.625,
+              -4.060660171779821
+            ]
+          },
+          "ray": [
+            -0.3916295575958467,
+            -0.8326179071065928,
+            -0.3916295575958465
+          ],
+          "sample": 60,
+          "winding": 0
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 4,
+            "inverse": [
+              1.5,
+              -0.5,
+              -3.0
+            ],
+            "offset": [
+              0.4393398282201788,
+              0.125,
+              1.0606601717798214
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 5
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 4,
+            "inverse": [
+              1.5,
+              -0.5,
+              -3.0
+            ],
+            "offset": [
+              0.43933982822017836,
+              -0.125,
+              -1.060660171779821
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 3
+          }
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 0.5,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              -1.0,
+              0,
+              1.2246467991473532e-16
+            ],
+            [
+              1.217810981769826e-16,
+              0.10551104075352305,
+              0.9944181315116437
+            ],
+            [
+              -1.2921375833350794e-17,
+              0.9944181315116437,
+              -0.10551104075352305
+            ]
+          ],
+          "degrees": 180,
+          "index": 4,
+          "ordinal": 4,
+          "point": {
+            "a": [
+              1.5,
+              -0.5,
+              -3.0
+            ],
+            "inverse": [
+              1.5,
+              -0.5,
+              -3.0
+            ],
+            "regarded": [
+              1.5,
+              -0.5,
+              -3.0
+            ]
+          },
+          "ray": [
+            -0.5757786192909291,
+            -0.8176056393931193,
+            0.0
+          ],
+          "sample": 48,
+          "winding": 0
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 5,
+            "inverse": [
+              1.9393398282201788,
+              -0.375,
+              -1.9393398282201786
+            ],
+            "offset": [
+              1.0606601717798212,
+              0.125,
+              0.4393398282201786
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 6
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 5,
+            "inverse": [
+              1.9393398282201788,
+              -0.375,
+              -1.9393398282201786
+            ],
+            "offset": [
+              -0.4393398282201788,
+              -0.125,
+              -1.0606601717798214
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 4
+          }
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 0.625,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              -0.7071067811865475,
+              0,
+              0.7071067811865476
+            ],
+            [
+              0.7031598041267393,
+              0.10551104075352305,
+              0.7031598041267391
+            ],
+            [
+              -0.07460757240686633,
+              0.9944181315116436,
+              -0.07460757240686632
+            ]
+          ],
+          "degrees": 225,
+          "index": 5,
+          "ordinal": 5,
+          "point": {
+            "a": [
+              1.9393398282201788,
+              -0.375,
+              -1.9393398282201786
+            ],
+            "inverse": [
+              1.9393398282201788,
+              -0.375,
+              -1.9393398282201786
+            ],
+            "regarded": [
+              1.9393398282201788,
+              -0.375,
+              -1.9393398282201786
+            ]
+          },
+          "ray": [
+            -0.4235860265747706,
+            -0.8007182751637405,
+            0.42358602657477074
+          ],
+          "sample": 36,
+          "winding": 0
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 6,
+            "inverse": [
+              3.0,
+              -0.25,
+              -1.5
+            ],
+            "offset": [
+              1.060660171779821,
+              0.125,
+              -0.4393398282201788
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 7
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 6,
+            "inverse": [
+              3.0,
+              -0.25,
+              -1.5
+            ],
+            "offset": [
+              -1.0606601717798212,
+              -0.125,
+              -0.4393398282201786
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 5
+          }
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 0.75,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              6.123233995736766e-17,
+              0,
+              1.0
+            ],
+            [
+              0.9944181315116437,
+              0.10551104075352305,
+              -6.08905490884913e-17
+            ],
+            [
+              -0.10551104075352305,
+              0.9944181315116437,
+              6.460687916675397e-18
+            ]
+          ],
+          "degrees": 270,
+          "index": 6,
+          "ordinal": 6,
+          "point": {
+            "a": [
+              3.0,
+              -0.25,
+              -1.5
+            ],
+            "inverse": [
+              3.0,
+              -0.25,
+              -1.5
+            ],
+            "regarded": [
+              3.0,
+              -0.25,
+              -1.5
+            ]
+          },
+          "ray": [
+            0.0,
+            -0.7816794425127899,
+            0.6236804062602047
+          ],
+          "sample": 24,
+          "winding": 0
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 7,
+            "inverse": [
+              4.060660171779821,
+              -0.125,
+              -1.9393398282201788
+            ],
+            "offset": [
+              0.43933982822017903,
+              0.125,
+              -1.0606601717798212
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 8
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 7,
+            "inverse": [
+              4.060660171779821,
+              -0.125,
+              -1.9393398282201788
+            ],
+            "offset": [
+              -1.060660171779821,
+              -0.125,
+              0.4393398282201788
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 6
+          }
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 0.875,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              0.7071067811865476,
+              0,
+              0.7071067811865475
+            ],
+            [
+              0.7031598041267391,
+              0.10551104075352305,
+              -0.7031598041267393
+            ],
+            [
+              -0.07460757240686632,
+              0.9944181315116436,
+              0.07460757240686633
+            ]
+          ],
+          "degrees": 315,
+          "index": 7,
+          "ordinal": 7,
+          "point": {
+            "a": [
+              4.060660171779821,
+              -0.125,
+              -1.9393398282201788
+            ],
+            "inverse": [
+              4.060660171779821,
+              -0.125,
+              -1.9393398282201788
+            ],
+            "regarded": [
+              4.060660171779821,
+              -0.125,
+              -1.9393398282201788
+            ]
+          },
+          "ray": [
+            0.459421841431687,
+            -0.7601731008336428,
+            0.4594218414316871
+          ],
+          "sample": 12,
+          "winding": 0
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 8,
+            "inverse": [
+              4.5,
+              0.0,
+              -3.0
+            ],
+            "offset": [
+              -0.43933982822017903,
+              0.125,
+              -1.060660171779821
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 9
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 8,
+            "inverse": [
+              4.5,
+              0.0,
+              -3.0
+            ],
+            "offset": [
+              -0.43933982822017903,
+              -0.125,
+              1.0606601717798212
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 7
+          }
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 1.0,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              1.0,
+              0,
+              -2.4492935982947064e-16
+            ],
+            [
+              -2.435621963539652e-16,
+              0.10551104075352305,
+              -0.9944181315116437
+            ],
+            [
+              2.5842751666701588e-17,
+              0.9944181315116437,
+              0.10551104075352305
+            ]
+          ],
+          "degrees": 360,
+          "index": 8,
+          "ordinal": 0,
+          "point": {
+            "a": [
+              4.5,
+              0,
+              -3.0
+            ],
+            "inverse": [
+              4.5,
+              0,
+              -3.0
+            ],
+            "regarded": [
+              4.5,
+              0,
+              -3.0
+            ]
+          },
+          "ray": [
+            0.6771543229827597,
+            -0.7358410309745987,
+            0.0
+          ],
+          "sample": 96,
+          "winding": 1
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 9,
+            "inverse": [
+              4.060660171779821,
+              0.125,
+              -4.060660171779821
+            ],
+            "offset": [
+              -1.0606601717798214,
+              0.125,
+              -0.43933982822017903
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 10
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 9,
+            "inverse": [
+              4.060660171779821,
+              0.125,
+              -4.060660171779821
+            ],
+            "offset": [
+              0.43933982822017903,
+              -0.125,
+              1.060660171779821
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 8
+          }
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 1.125,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              0.7071067811865474,
+              0,
+              -0.7071067811865477
+            ],
+            [
+              -0.7031598041267394,
+              0.10551104075352305,
+              -0.703159804126739
+            ],
+            [
+              0.07460757240686634,
+              0.9944181315116436,
+              0.0746075724068663
+            ]
+          ],
+          "degrees": 405,
+          "index": 9,
+          "ordinal": 1,
+          "point": {
+            "a": [
+              4.060660171779821,
+              0.125,
+              -4.060660171779821
+            ],
+            "inverse": [
+              4.060660171779821,
+              0.125,
+              -4.060660171779821
+            ],
+            "regarded": [
+              4.060660171779821,
+              0.125,
+              -4.060660171779821
+            ]
+          },
+          "ray": [
+            0.4991673622622628,
+            -0.7082823511173137,
+            -0.4991673622622628
+          ],
+          "sample": 84,
+          "winding": 1
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 10,
+            "inverse": [
+              2.9999999999999996,
+              0.25,
+              -4.5
+            ],
+            "offset": [
+              -1.0606601717798212,
+              0.125,
+              0.43933982822017903
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 11
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 10,
+            "inverse": [
+              2.9999999999999996,
+              0.25,
+              -4.5
+            ],
+            "offset": [
+              1.0606601717798214,
+              -0.125,
+              0.43933982822017903
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 9
+          }
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 1.25,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              -1.8369701987210297e-16,
+              0,
+              -1.0
+            ],
+            [
+              -0.9944181315116437,
+              0.10551104075352305,
+              1.8267164726547394e-16
+            ],
+            [
+              0.10551104075352305,
+              0.9944181315116437,
+              -1.938206375002619e-17
+            ]
+          ],
+          "degrees": 450,
+          "index": 10,
+          "ordinal": 2,
+          "point": {
+            "a": [
+              2.9999999999999996,
+              0.25,
+              -4.5
+            ],
+            "inverse": [
+              2.9999999999999996,
+              0.25,
+              -4.5
+            ],
+            "regarded": [
+              2.9999999999999996,
+              0.25,
+              -4.5
+            ]
+          },
+          "ray": [
+            -2.1787934767831204e-16,
+            -0.6770565308208832,
+            -0.7359310117618296
+          ],
+          "sample": 72,
+          "winding": 1
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 11,
+            "inverse": [
+              1.9393398282201784,
+              0.375,
+              -4.060660171779821
+            ],
+            "offset": [
+              -0.43933982822017836,
+              0.125,
+              1.0606601717798214
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 12
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 11,
+            "inverse": [
+              1.9393398282201784,
+              0.375,
+              -4.060660171779821
+            ],
+            "offset": [
+              1.0606601717798212,
+              -0.125,
+              -0.43933982822017903
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 10
+          }
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 1.375,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              -0.7071067811865477,
+              0,
+              -0.7071067811865475
+            ],
+            [
+              -0.7031598041267391,
+              0.10551104075352305,
+              0.7031598041267394
+            ],
+            [
+              0.07460757240686632,
+              0.9944181315116436,
+              -0.07460757240686634
+            ]
+          ],
+          "degrees": 495,
+          "index": 11,
+          "ordinal": 3,
+          "point": {
+            "a": [
+              1.9393398282201784,
+              0.375,
+              -4.060660171779821
+            ],
+            "inverse": [
+              1.9393398282201784,
+              0.375,
+              -4.060660171779821
+            ],
+            "regarded": [
+              1.9393398282201784,
+              0.375,
+              -4.060660171779821
+            ]
+          },
+          "ray": [
+            -0.5423243722476665,
+            -0.6416919436398976,
+            -0.542324372247666
+          ],
+          "sample": 60,
+          "winding": 1
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 12,
+            "inverse": [
+              1.5,
+              0.5,
+              -2.9999999999999996
+            ],
+            "offset": [
+              0.4393398282201788,
+              0.125,
+              1.0606601717798214
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 13
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 12,
+            "inverse": [
+              1.5,
+              0.5,
+              -2.9999999999999996
+            ],
+            "offset": [
+              0.43933982822017836,
+              -0.125,
+              -1.0606601717798214
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 11
+          }
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 1.5,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              -1.0,
+              0,
+              1.2246467991473532e-16
+            ],
+            [
+              1.217810981769826e-16,
+              0.10551104075352305,
+              0.9944181315116437
+            ],
+            [
+              -1.2921375833350794e-17,
+              0.9944181315116437,
+              -0.10551104075352305
+            ]
+          ],
+          "degrees": 540,
+          "index": 12,
+          "ordinal": 4,
+          "point": {
+            "a": [
+              1.5,
+              0.5,
+              -2.9999999999999996
+            ],
+            "inverse": [
+              1.5,
+              0.5,
+              -2.9999999999999996
+            ],
+            "regarded": [
+              1.5,
+              0.5,
+              -2.9999999999999996
+            ]
+          },
+          "ray": [
+            -0.7987202330004001,
+            -0.601702575526968,
+            2.3646869144293705e-16
+          ],
+          "sample": 48,
+          "winding": 1
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 13,
+            "inverse": [
+              1.9393398282201788,
+              0.625,
+              -1.9393398282201781
+            ],
+            "offset": [
+              1.0606601717798212,
+              0.125,
+              0.4393398282201786
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 14
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 13,
+            "inverse": [
+              1.9393398282201788,
+              0.625,
+              -1.9393398282201781
+            ],
+            "offset": [
+              -0.4393398282201788,
+              -0.125,
+              -1.0606601717798214
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 12
+          }
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 1.625,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              -0.7071067811865475,
+              0,
+              0.7071067811865476
+            ],
+            [
+              0.7031598041267393,
+              0.10551104075352305,
+              0.7031598041267391
+            ],
+            [
+              -0.07460757240686633,
+              0.9944181315116436,
+              -0.07460757240686632
+            ]
+          ],
+          "degrees": 585,
+          "index": 13,
+          "ordinal": 5,
+          "point": {
+            "a": [
+              1.9393398282201788,
+              0.625,
+              -1.9393398282201781
+            ],
+            "inverse": [
+              1.9393398282201788,
+              0.625,
+              -1.9393398282201781
+            ],
+            "regarded": [
+              1.9393398282201788,
+              0.625,
+              -1.9393398282201781
+            ]
+          },
+          "ray": [
+            -0.5874430850294694,
+            -0.5566158852405478,
+            0.5874430850294697
+          ],
+          "sample": 36,
+          "winding": 1
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 14,
+            "inverse": [
+              3.0,
+              0.75,
+              -1.4999999999999996
+            ],
+            "offset": [
+              1.060660171779821,
+              0.125,
+              -0.4393398282201788
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 15
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 14,
+            "inverse": [
+              3.0,
+              0.75,
+              -1.4999999999999996
+            ],
+            "offset": [
+              -1.0606601717798212,
+              -0.125,
+              -0.4393398282201786
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 13
+          }
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 1.75,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              6.123233995736766e-17,
+              0,
+              1.0
+            ],
+            [
+              0.9944181315116437,
+              0.10551104075352305,
+              -6.08905490884913e-17
+            ],
+            [
+              -0.10551104075352305,
+              0.9944181315116437,
+              6.460687916675397e-18
+            ]
+          ],
+          "degrees": 630,
+          "index": 14,
+          "ordinal": 6,
+          "point": {
+            "a": [
+              3.0,
+              0.75,
+              -1.4999999999999996
+            ],
+            "inverse": [
+              3.0,
+              0.75,
+              -1.4999999999999996
+            ],
+            "regarded": [
+              3.0,
+              0.75,
+              -1.4999999999999996
+            ]
+          },
+          "ray": [
+            0.0,
+            -0.5060146113828584,
+            0.8625249057662362
+          ],
+          "sample": 24,
+          "winding": 1
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 15,
+            "inverse": [
+              4.060660171779821,
+              0.875,
+              -1.9393398282201784
+            ],
+            "offset": [
+              0.43933982822017903,
+              0.125,
+              -1.0606601717798212
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 16
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 15,
+            "inverse": [
+              4.060660171779821,
+              0.875,
+              -1.9393398282201784
+            ],
+            "offset": [
+              -1.060660171779821,
+              -0.125,
+              0.4393398282201788
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 14
+          }
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 1.875,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              0.7071067811865476,
+              0,
+              0.7071067811865475
+            ],
+            [
+              0.7031598041267391,
+              0.10551104075352305,
+              -0.7031598041267393
+            ],
+            [
+              -0.07460757240686632,
+              0.9944181315116436,
+              0.07460757240686633
+            ]
+          ],
+          "degrees": 675,
+          "index": 15,
+          "ordinal": 7,
+          "point": {
+            "a": [
+              4.060660171779821,
+              0.875,
+              -1.9393398282201784
+            ],
+            "inverse": [
+              4.060660171779821,
+              0.875,
+              -1.9393398282201784
+            ],
+            "regarded": [
+              4.060660171779821,
+              0.875,
+              -1.9393398282201784
+            ]
+          },
+          "ray": [
+            0.6316111411113196,
+            -0.4495939644258061,
+            0.63161114111132
+          ],
+          "sample": 12,
+          "winding": 1
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": null,
+          "prior": {
+            "degrees": -45,
+            "from": 16,
+            "inverse": [
+              4.5,
+              1.0,
+              -2.9999999999999996
+            ],
+            "offset": [
+              -0.43933982822017903,
+              -0.125,
+              1.0606601717798212
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 15
+          }
+        },
+        "axis": [
+          0.0,
+          1.0,
+          4.440892098500626e-16
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "height_axis": [
+          0,
+          1,
+          0
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626e-16
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 2.0,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              1.0,
+              0,
+              -2.4492935982947064e-16
+            ],
+            [
+              -2.435621963539652e-16,
+              0.10551104075352305,
+              -0.9944181315116437
+            ],
+            [
+              2.5842751666701588e-17,
+              0.9944181315116437,
+              0.10551104075352305
+            ]
+          ],
+          "degrees": 720,
+          "index": 16,
+          "ordinal": 0,
+          "point": {
+            "a": [
+              4.5,
+              1,
+              -2.9999999999999996
+            ],
+            "inverse": [
+              4.5,
+              1,
+              -2.9999999999999996
+            ],
+            "regarded": [
+              4.5,
+              1,
+              -2.9999999999999996
+            ]
+          },
+          "ray": [
+            0.9219821056073614,
+            -0.3872324843550917,
+            2.729615365167134e-16
+          ],
+          "sample": 96,
+          "winding": 2
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      }
+    ]
+  },
+  "B": {
+    "camera_comparison": {
+      "finished_table": [
+        9.0,
+        3.0199999999999996,
+        -2.62
+      ],
+      "fixed_camera": [
+        9.0,
+        3.0199999999999996,
+        -5.6
+      ],
+      "fixed_origin_aimed_tines": [
+        [
+          16.8,
+          5.02,
+          -3.8000000000000003
+        ],
+        [
+          19.2,
+          5.02,
+          -3.8000000000000003
+        ]
+      ],
+      "obstruction_qualification": null,
+      "source": "fifteenth-contraption-authority.json#/camera · fountain-geometry-sources.json#/table",
+      "structural_table": [
+        9.0,
+        3.0199999999999996,
+        -2.6
+      ]
+    },
+    "center": {
+      "actual_return": {
+        "direction": null,
+        "finite_line": null,
+        "missing": "A supported signed placement of the appointed CENTER and both tines, with its elected HERE-directed Bearing.",
+        "origin": null,
+        "target": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ]
+      },
+      "bearing": {
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "line": [
+          [
+            18.0,
+            5.02,
+            -2.6
+          ],
+          [
+            18.0,
+            7.02,
+            -2.6
+          ]
+        ]
+      },
+      "cage_center": [
+        4.6,
+        7.537722298161674,
+        0.11064327086238679
+      ],
+      "center": [
+        18.0,
+        5.02,
+        -2.6
+      ],
+      "comparison": {
+        "addresses": {
+          "inscription-letter-1": {
+            "civic_ordinal": 1,
+            "displayed_ordinal": 2,
+            "letter_boundaries": [
+              0,
+              1
+            ],
+            "trial_bar_boundaries": [
+              0.5,
+              1.5
+            ]
+          },
+          "inscription-letter-10": {
+            "civic_ordinal": 10,
+            "displayed_ordinal": 11,
+            "letter_boundaries": [
+              9,
+              10
+            ],
+            "trial_bar_boundaries": [
+              9.5,
+              10.5
+            ]
+          },
+          "inscription-letter-11": {
+            "civic_ordinal": 11,
+            "displayed_ordinal": 12,
+            "letter_boundaries": [
+              10,
+              11
+            ],
+            "trial_bar_boundaries": [
+              10.5,
+              11.5
+            ]
+          },
+          "inscription-letter-12": {
+            "civic_ordinal": 12,
+            "displayed_ordinal": 13,
+            "letter_boundaries": [
+              11,
+              12
+            ],
+            "trial_bar_boundaries": [
+              11.5,
+              12.5
+            ]
+          },
+          "inscription-letter-13": {
+            "civic_ordinal": 13,
+            "displayed_ordinal": 14,
+            "letter_boundaries": [
+              12,
+              13
+            ],
+            "trial_bar_boundaries": [
+              12.5,
+              13.5
+            ]
+          },
+          "inscription-letter-14": {
+            "civic_ordinal": 14,
+            "displayed_ordinal": 15,
+            "letter_boundaries": [
+              13,
+              14
+            ],
+            "trial_bar_boundaries": [
+              13.5,
+              14.5
+            ]
+          },
+          "inscription-letter-15": {
+            "civic_ordinal": 15,
+            "displayed_ordinal": 16,
+            "letter_boundaries": [
+              14,
+              15
+            ],
+            "trial_bar_boundaries": [
+              14.5,
+              15.5
+            ]
+          },
+          "inscription-letter-16": {
+            "civic_ordinal": 16,
+            "displayed_ordinal": 17,
+            "letter_boundaries": [
+              15,
+              16
+            ],
+            "trial_bar_boundaries": [
+              15.5,
+              16.5
+            ]
+          },
+          "inscription-letter-17": {
+            "civic_ordinal": 17,
+            "displayed_ordinal": 18,
+            "letter_boundaries": [
+              16,
+              17
+            ],
+            "trial_bar_boundaries": [
+              16.5,
+              17.5
+            ]
+          },
+          "inscription-letter-18": {
+            "civic_ordinal": 18,
+            "displayed_ordinal": 19,
+            "letter_boundaries": [
+              17,
+              18
+            ],
+            "trial_bar_boundaries": [
+              17.5,
+              18.5
+            ]
+          },
+          "inscription-letter-19": {
+            "civic_ordinal": 19,
+            "displayed_ordinal": 20,
+            "letter_boundaries": [
+              18,
+              19
+            ],
+            "trial_bar_boundaries": [
+              18.5,
+              19.5
+            ]
+          },
+          "inscription-letter-2": {
+            "civic_ordinal": 2,
+            "displayed_ordinal": 3,
+            "letter_boundaries": [
+              1,
+              2
+            ],
+            "trial_bar_boundaries": [
+              1.5,
+              2.5
+            ]
+          },
+          "inscription-letter-20": {
+            "civic_ordinal": 20,
+            "displayed_ordinal": 21,
+            "letter_boundaries": [
+              19,
+              20
+            ],
+            "trial_bar_boundaries": [
+              19.5,
+              20.5
+            ]
+          },
+          "inscription-letter-21": {
+            "civic_ordinal": 21,
+            "displayed_ordinal": 22,
+            "letter_boundaries": [
+              20,
+              21
+            ],
+            "trial_bar_boundaries": [
+              20.5,
+              21.5
+            ]
+          },
+          "inscription-letter-22": {
+            "civic_ordinal": 22,
+            "displayed_ordinal": 23,
+            "letter_boundaries": [
+              21,
+              22
+            ],
+            "trial_bar_boundaries": [
+              21.5,
+              22.5
+            ]
+          },
+          "inscription-letter-23": {
+            "civic_ordinal": 23,
+            "displayed_ordinal": 24,
+            "letter_boundaries": [
+              22,
+              23
+            ],
+            "trial_bar_boundaries": [
+              22.5,
+              23.5
+            ]
+          },
+          "inscription-letter-24": {
+            "civic_ordinal": 24,
+            "displayed_ordinal": 25,
+            "letter_boundaries": [
+              23,
+              24
+            ],
+            "trial_bar_boundaries": [
+              23.5,
+              24.5
+            ]
+          },
+          "inscription-letter-25": {
+            "civic_ordinal": 25,
+            "displayed_ordinal": 26,
+            "letter_boundaries": [
+              24,
+              25
+            ],
+            "trial_bar_boundaries": [
+              24.5,
+              25.5
+            ]
+          },
+          "inscription-letter-3": {
+            "civic_ordinal": 3,
+            "displayed_ordinal": 4,
+            "letter_boundaries": [
+              2,
+              3
+            ],
+            "trial_bar_boundaries": [
+              2.5,
+              3.5
+            ]
+          },
+          "inscription-letter-4": {
+            "civic_ordinal": 4,
+            "displayed_ordinal": 5,
+            "letter_boundaries": [
+              3,
+              4
+            ],
+            "trial_bar_boundaries": [
+              3.5,
+              4.5
+            ]
+          },
+          "inscription-letter-5": {
+            "civic_ordinal": 5,
+            "displayed_ordinal": 6,
+            "letter_boundaries": [
+              4,
+              5
+            ],
+            "trial_bar_boundaries": [
+              4.5,
+              5.5
+            ]
+          },
+          "inscription-letter-6": {
+            "civic_ordinal": 6,
+            "displayed_ordinal": 7,
+            "letter_boundaries": [
+              5,
+              6
+            ],
+            "trial_bar_boundaries": [
+              5.5,
+              6.5
+            ]
+          },
+          "inscription-letter-7": {
+            "civic_ordinal": 7,
+            "displayed_ordinal": 8,
+            "letter_boundaries": [
+              6,
+              7
+            ],
+            "trial_bar_boundaries": [
+              6.5,
+              7.5
+            ]
+          },
+          "inscription-letter-8": {
+            "civic_ordinal": 8,
+            "displayed_ordinal": 9,
+            "letter_boundaries": [
+              7,
+              8
+            ],
+            "trial_bar_boundaries": [
+              7.5,
+              8.5
+            ]
+          },
+          "inscription-letter-9": {
+            "civic_ordinal": 9,
+            "displayed_ordinal": 10,
+            "letter_boundaries": [
+              8,
+              9
+            ],
+            "trial_bar_boundaries": [
+              8.5,
+              9.5
+            ]
+          }
+        },
+        "appointment": "3d95ebaecccdcea6a15af3e402ea19dd275c739c · ZEROETH and TWO",
+        "bar_center": 13,
+        "bar_interval": [
+          0,
+          26
+        ],
+        "end_halves": [
+          [
+            0,
+            0.5
+          ],
+          [
+            25.5,
+            26
+          ]
+        ],
+        "letter_center": 12.5,
+        "letter_interval_on_bar": [
+          0.5,
+          25.5
+        ],
+        "normalized_center": 0.5,
+        "offset": 0.5,
+        "original": "inscription-letter-13",
+        "qualification": "equal_unit_trial",
+        "source": "civic-registration.json#/registration/inscription/letters"
+      },
+      "framing": {
+        "axis": "Z",
+        "rows": [
+          {
+            "gauge_address": 0,
+            "letter_trial": 0.48,
+            "native": [
+              4.7,
+              2.019999999999999,
+              -3.2
+            ],
+            "native_ordinate": 1.205,
+            "ordinate": -0.8050000000000002,
+            "station": 24
+          },
+          {
+            "gauge_address": 3,
+            "letter_trial": 0.49,
+            "native": [
+              4.724979135475801,
+              2.2736174186209666,
+              -3.2
+            ],
+            "native_ordinate": 1.305,
+            "ordinate": -0.905,
+            "station": 25
+          },
+          {
+            "gauge_address": 6,
+            "letter_trial": 0.5,
+            "native": [
+              4.798956607735327,
+              2.5174884620746165,
+              -3.2
+            ],
+            "native_ordinate": 1.405,
+            "ordinate": -1.0050000000000001,
+            "station": 26
+          },
+          {
+            "gauge_address": 9,
+            "letter_trial": 0.51,
+            "native": [
+              4.919089504006691,
+              2.742241302925482,
+              -3.2
+            ],
+            "native_ordinate": 1.505,
+            "ordinate": -1.105,
+            "station": 27
+          },
+          {
+            "gauge_address": 12,
+            "letter_trial": 0.52,
+            "native": [
+              5.080761184457488,
+              2.9392388155425113,
+              -3.2
+            ],
+            "native_ordinate": 1.605,
+            "ordinate": -1.205,
+            "station": 28
+          }
+        ],
+        "source": "30b48560173fe5d985ff79b326ec81511291a046 · FIVE Relationings § THREE"
+      },
+      "inverse_residual": 0.0,
+      "ordered_signed_measure": null,
+      "regardings": [
+        "inscription-letter-8",
+        "inscription-letter-11",
+        "inscription-letter-16",
+        "inscription-letter-23"
+      ],
+      "required": {
+        "evidence": "Signed Bar and Letter endpoints, unit calibration, perpendicular Square axes, held center, finite incidence, receiver and inverse in A and B.",
+        "source": "ProjectioningLaw · ordered extent; same original U13 and finite Projectioning Square",
+        "trigger": "Appoint the measured same-origin bearing and qualifying receiver."
+      },
+      "tines": [
+        {
+          "endpoints": [
+            [
+              16.8,
+              5.02,
+              -1.4000000000000001
+            ],
+            [
+              16.8,
+              5.02,
+              -3.8000000000000003
+            ]
+          ],
+          "office": "left UPSTANDING"
+        },
+        {
+          "endpoints": [
+            [
+              19.2,
+              5.02,
+              -1.4000000000000001
+            ],
+            [
+              19.2,
+              5.02,
+              -3.8000000000000003
+            ]
+          ],
+          "office": "right UPSTANDING"
+        }
+      ]
+    },
+    "prepared_dial": [
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 0,
+            "inverse": [
+              7.5,
+              2.019999999999999,
+              1.4
+            ],
+            "offset": [
+              -0.43933982822017903,
+              -1.0606601717798214,
+              -0.125
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 1
+          },
+          "prior": null
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 0.0,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              -4.440892098500626e-16,
+              -0.9944181315116438,
+              -0.10551104075352313
+            ],
+            [
+              0.0,
+              0.10551104075352313,
+              -0.9944181315116438
+            ]
+          ],
+          "degrees": 0,
+          "index": 0,
+          "ordinal": 0,
+          "point": {
+            "a": [
+              4.5,
+              -1,
+              -3.0000000000000004
+            ],
+            "inverse": [
+              4.5,
+              -1.0,
+              -3.0000000000000004
+            ],
+            "regarded": [
+              7.5,
+              2.019999999999999,
+              1.4
+            ]
+          },
+          "ray": [
+            0.49542738890749227,
+            0.0,
+            0.8686493552178027
+          ],
+          "sample": 96,
+          "winding": 0
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 1,
+            "inverse": [
+              7.060660171779821,
+              0.9593398282201777,
+              1.275
+            ],
+            "offset": [
+              -1.060660171779821,
+              -0.43933982822017814,
+              -0.125
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 2
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 1,
+            "inverse": [
+              7.060660171779821,
+              0.9593398282201777,
+              1.275
+            ],
+            "offset": [
+              0.43933982822017903,
+              1.0606601717798214,
+              0.125
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 0
+          }
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 0.125,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              0.7071067811865475,
+              -0.7071067811865479,
+              0.0
+            ],
+            [
+              -0.7031598041267393,
+              -0.7031598041267388,
+              -0.10551104075352313
+            ],
+            [
+              0.07460757240686622,
+              0.07460757240686622,
+              -0.9944181315116436
+            ]
+          ],
+          "degrees": 45,
+          "index": 1,
+          "ordinal": 1,
+          "point": {
+            "a": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ],
+            "inverse": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ],
+            "regarded": [
+              7.060660171779821,
+              0.9593398282201777,
+              1.275
+            ]
+          },
+          "ray": [
+            0.36326907712014656,
+            -0.36326907712014744,
+            0.8579458929422956
+          ],
+          "sample": 84,
+          "winding": 0
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 2,
+            "inverse": [
+              6.0,
+              0.5199999999999996,
+              1.15
+            ],
+            "offset": [
+              -1.0606601717798219,
+              0.43933982822017903,
+              -0.125
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 3
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 2,
+            "inverse": [
+              6.0,
+              0.5199999999999996,
+              1.15
+            ],
+            "offset": [
+              1.060660171779821,
+              0.43933982822017814,
+              0.125
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 1
+          }
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 0.25,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              -0.9944181315116438,
+              0.0,
+              -0.10551104075352313
+            ],
+            [
+              0.10551104075352313,
+              0.0,
+              -0.9944181315116438
+            ]
+          ],
+          "degrees": 90,
+          "index": 2,
+          "ordinal": 2,
+          "point": {
+            "a": [
+              2.9999999999999996,
+              -0.75,
+              -4.5
+            ],
+            "inverse": [
+              3.0,
+              -0.75,
+              -4.5
+            ],
+            "regarded": [
+              6.0,
+              0.5199999999999996,
+              1.15
+            ]
+          },
+          "ray": [
+            0.0,
+            -0.5331903258521589,
+            0.8459953170187582
+          ],
+          "sample": 72,
+          "winding": 0
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 3,
+            "inverse": [
+              4.939339828220178,
+              0.9593398282201786,
+              1.025
+            ],
+            "offset": [
+              -0.43933982822017814,
+              1.060660171779821,
+              -0.125
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 4
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 3,
+            "inverse": [
+              4.939339828220178,
+              0.9593398282201786,
+              1.025
+            ],
+            "offset": [
+              1.0606601717798219,
+              -0.43933982822017903,
+              0.125
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 2
+          }
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 0.375,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              -0.7071067811865479,
+              -0.7071067811865479,
+              0.0
+            ],
+            [
+              -0.7031598041267388,
+              0.7031598041267397,
+              -0.10551104075352313
+            ],
+            [
+              0.07460757240686622,
+              -0.07460757240686622,
+              -0.9944181315116436
+            ]
+          ],
+          "degrees": 135,
+          "index": 3,
+          "ordinal": 3,
+          "point": {
+            "a": [
+              1.9393398282201784,
+              -0.625,
+              -4.060660171779821
+            ],
+            "inverse": [
+              1.9393398282201781,
+              -0.625,
+              -4.060660171779821
+            ],
+            "regarded": [
+              4.939339828220178,
+              0.9593398282201786,
+              1.025
+            ]
+          },
+          "ray": [
+            -0.39162955759584683,
+            -0.39162955759584683,
+            0.8326179071065929
+          ],
+          "sample": 60,
+          "winding": 0
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 4,
+            "inverse": [
+              4.5,
+              2.0199999999999996,
+              0.8999999999999999
+            ],
+            "offset": [
+              0.43933982822017903,
+              1.0606601717798214,
+              -0.125
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 5
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 4,
+            "inverse": [
+              4.5,
+              2.0199999999999996,
+              0.8999999999999999
+            ],
+            "offset": [
+              0.43933982822017814,
+              -1.060660171779821,
+              0.125
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 3
+          }
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 0.5,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.9944181315116438,
+              -0.10551104075352313
+            ],
+            [
+              0.0,
+              -0.10551104075352313,
+              -0.9944181315116438
+            ]
+          ],
+          "degrees": 180,
+          "index": 4,
+          "ordinal": 4,
+          "point": {
+            "a": [
+              1.5,
+              -0.5,
+              -3.0
+            ],
+            "inverse": [
+              1.5,
+              -0.5,
+              -3.0
+            ],
+            "regarded": [
+              4.5,
+              2.0199999999999996,
+              0.8999999999999999
+            ]
+          },
+          "ray": [
+            -0.5757786192909293,
+            0.0,
+            0.8176056393931193
+          ],
+          "sample": 48,
+          "winding": 0
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 5,
+            "inverse": [
+              4.939339828220179,
+              3.080660171779821,
+              0.7749999999999999
+            ],
+            "offset": [
+              1.060660171779821,
+              0.4393398282201786,
+              -0.125
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 6
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 5,
+            "inverse": [
+              4.939339828220179,
+              3.080660171779821,
+              0.7749999999999999
+            ],
+            "offset": [
+              -0.43933982822017903,
+              -1.0606601717798214,
+              0.125
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 4
+          }
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 0.625,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              -0.7071067811865475,
+              0.7071067811865479,
+              0.0
+            ],
+            [
+              0.7031598041267393,
+              0.7031598041267388,
+              -0.10551104075352313
+            ],
+            [
+              -0.07460757240686622,
+              -0.07460757240686622,
+              -0.9944181315116436
+            ]
+          ],
+          "degrees": 225,
+          "index": 5,
+          "ordinal": 5,
+          "point": {
+            "a": [
+              1.9393398282201788,
+              -0.375,
+              -1.9393398282201786
+            ],
+            "inverse": [
+              1.939339828220179,
+              -0.375,
+              -1.9393398282201786
+            ],
+            "regarded": [
+              4.939339828220179,
+              3.080660171779821,
+              0.7749999999999999
+            ]
+          },
+          "ray": [
+            -0.4235860265747706,
+            0.42358602657477107,
+            0.8007182751637405
+          ],
+          "sample": 36,
+          "winding": 0
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 6,
+            "inverse": [
+              6.0,
+              3.5199999999999996,
+              0.6499999999999999
+            ],
+            "offset": [
+              1.060660171779821,
+              -0.43933982822017903,
+              -0.125
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 7
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 6,
+            "inverse": [
+              6.0,
+              3.5199999999999996,
+              0.6499999999999999
+            ],
+            "offset": [
+              -1.060660171779821,
+              -0.4393398282201786,
+              0.125
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 5
+          }
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 0.75,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.9944181315116438,
+              0.0,
+              -0.10551104075352313
+            ],
+            [
+              -0.10551104075352313,
+              0.0,
+              -0.9944181315116438
+            ]
+          ],
+          "degrees": 270,
+          "index": 6,
+          "ordinal": 6,
+          "point": {
+            "a": [
+              3.0,
+              -0.25,
+              -1.5
+            ],
+            "inverse": [
+              3.0,
+              -0.25,
+              -1.5
+            ],
+            "regarded": [
+              6.0,
+              3.5199999999999996,
+              0.6499999999999999
+            ]
+          },
+          "ray": [
+            0.0,
+            0.6236804062602044,
+            0.78167944251279
+          ],
+          "sample": 24,
+          "winding": 0
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 7,
+            "inverse": [
+              7.060660171779821,
+              3.0806601717798205,
+              0.5249999999999999
+            ],
+            "offset": [
+              0.43933982822017903,
+              -1.060660171779821,
+              -0.125
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 8
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 7,
+            "inverse": [
+              7.060660171779821,
+              3.0806601717798205,
+              0.5249999999999999
+            ],
+            "offset": [
+              -1.060660171779821,
+              0.43933982822017903,
+              0.125
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 6
+          }
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 0.875,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              0.7071067811865475,
+              0.7071067811865479,
+              0.0
+            ],
+            [
+              0.7031598041267388,
+              -0.7031598041267397,
+              -0.10551104075352313
+            ],
+            [
+              -0.07460757240686622,
+              0.07460757240686622,
+              -0.9944181315116436
+            ]
+          ],
+          "degrees": 315,
+          "index": 7,
+          "ordinal": 7,
+          "point": {
+            "a": [
+              4.060660171779821,
+              -0.125,
+              -1.9393398282201788
+            ],
+            "inverse": [
+              4.060660171779821,
+              -0.125,
+              -1.939339828220179
+            ],
+            "regarded": [
+              7.060660171779821,
+              3.0806601717798205,
+              0.5249999999999999
+            ]
+          },
+          "ray": [
+            0.45942184143168685,
+            0.45942184143168685,
+            0.7601731008336428
+          ],
+          "sample": 12,
+          "winding": 0
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 8,
+            "inverse": [
+              7.5,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "offset": [
+              -0.43933982822017903,
+              -1.060660171779821,
+              -0.125
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 9
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 8,
+            "inverse": [
+              7.5,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "offset": [
+              -0.43933982822017903,
+              1.060660171779821,
+              0.125
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 7
+          }
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 1.0,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              -4.440892098500626e-16,
+              -0.9944181315116438,
+              -0.10551104075352313
+            ],
+            [
+              0.0,
+              0.10551104075352313,
+              -0.9944181315116438
+            ]
+          ],
+          "degrees": 360,
+          "index": 8,
+          "ordinal": 0,
+          "point": {
+            "a": [
+              4.5,
+              0,
+              -3.0
+            ],
+            "inverse": [
+              4.5,
+              0.0,
+              -3.0
+            ],
+            "regarded": [
+              7.5,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          },
+          "ray": [
+            0.6771543229827595,
+            0.0,
+            0.7358410309745986
+          ],
+          "sample": 96,
+          "winding": 1
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 9,
+            "inverse": [
+              7.060660171779821,
+              0.9593398282201786,
+              0.2749999999999999
+            ],
+            "offset": [
+              -1.060660171779821,
+              -0.43933982822017903,
+              -0.125
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 10
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 9,
+            "inverse": [
+              7.060660171779821,
+              0.9593398282201786,
+              0.2749999999999999
+            ],
+            "offset": [
+              0.43933982822017903,
+              1.060660171779821,
+              0.125
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 8
+          }
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 1.125,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              0.7071067811865475,
+              -0.7071067811865479,
+              0.0
+            ],
+            [
+              -0.7031598041267393,
+              -0.7031598041267388,
+              -0.10551104075352313
+            ],
+            [
+              0.07460757240686622,
+              0.07460757240686622,
+              -0.9944181315116436
+            ]
+          ],
+          "degrees": 405,
+          "index": 9,
+          "ordinal": 1,
+          "point": {
+            "a": [
+              4.060660171779821,
+              0.125,
+              -4.060660171779821
+            ],
+            "inverse": [
+              4.060660171779821,
+              0.125,
+              -4.060660171779821
+            ],
+            "regarded": [
+              7.060660171779821,
+              0.9593398282201786,
+              0.2749999999999999
+            ]
+          },
+          "ray": [
+            0.49916736226226277,
+            -0.49916736226226277,
+            0.708282351117314
+          ],
+          "sample": 84,
+          "winding": 1
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 10,
+            "inverse": [
+              6.0,
+              0.5199999999999996,
+              0.1499999999999999
+            ],
+            "offset": [
+              -1.0606601717798219,
+              0.43933982822017903,
+              -0.125
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 11
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 10,
+            "inverse": [
+              6.0,
+              0.5199999999999996,
+              0.1499999999999999
+            ],
+            "offset": [
+              1.060660171779821,
+              0.43933982822017903,
+              0.125
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 9
+          }
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 1.25,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              -0.9944181315116438,
+              0.0,
+              -0.10551104075352313
+            ],
+            [
+              0.10551104075352313,
+              0.0,
+              -0.9944181315116438
+            ]
+          ],
+          "degrees": 450,
+          "index": 10,
+          "ordinal": 2,
+          "point": {
+            "a": [
+              2.9999999999999996,
+              0.25,
+              -4.5
+            ],
+            "inverse": [
+              3.0,
+              0.25,
+              -4.5
+            ],
+            "regarded": [
+              6.0,
+              0.5199999999999996,
+              0.1499999999999999
+            ]
+          },
+          "ray": [
+            0.0,
+            -0.7359310117618296,
+            0.6770565308208831
+          ],
+          "sample": 72,
+          "winding": 1
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 11,
+            "inverse": [
+              4.939339828220178,
+              0.9593398282201786,
+              0.02499999999999991
+            ],
+            "offset": [
+              -0.43933982822017814,
+              1.0606601717798214,
+              -0.125
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 12
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 11,
+            "inverse": [
+              4.939339828220178,
+              0.9593398282201786,
+              0.02499999999999991
+            ],
+            "offset": [
+              1.0606601717798219,
+              -0.43933982822017903,
+              0.125
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 10
+          }
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 1.375,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              -0.7071067811865479,
+              -0.7071067811865479,
+              0.0
+            ],
+            [
+              -0.7031598041267388,
+              0.7031598041267397,
+              -0.10551104075352313
+            ],
+            [
+              0.07460757240686622,
+              -0.07460757240686622,
+              -0.9944181315116436
+            ]
+          ],
+          "degrees": 495,
+          "index": 11,
+          "ordinal": 3,
+          "point": {
+            "a": [
+              1.9393398282201784,
+              0.375,
+              -4.060660171779821
+            ],
+            "inverse": [
+              1.9393398282201781,
+              0.375,
+              -4.060660171779821
+            ],
+            "regarded": [
+              4.939339828220178,
+              0.9593398282201786,
+              0.02499999999999991
+            ]
+          },
+          "ray": [
+            -0.5423243722476663,
+            -0.5423243722476663,
+            0.6416919436398976
+          ],
+          "sample": 60,
+          "winding": 1
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 12,
+            "inverse": [
+              4.5,
+              2.02,
+              -0.10000000000000009
+            ],
+            "offset": [
+              0.43933982822017903,
+              1.0606601717798214,
+              -0.125
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 13
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 12,
+            "inverse": [
+              4.5,
+              2.02,
+              -0.10000000000000009
+            ],
+            "offset": [
+              0.43933982822017814,
+              -1.0606601717798214,
+              0.125
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 11
+          }
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 1.5,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.9944181315116438,
+              -0.10551104075352313
+            ],
+            [
+              0.0,
+              -0.10551104075352313,
+              -0.9944181315116438
+            ]
+          ],
+          "degrees": 540,
+          "index": 12,
+          "ordinal": 4,
+          "point": {
+            "a": [
+              1.5,
+              0.5,
+              -2.9999999999999996
+            ],
+            "inverse": [
+              1.5,
+              0.5,
+              -2.9999999999999996
+            ],
+            "regarded": [
+              4.5,
+              2.02,
+              -0.10000000000000009
+            ]
+          },
+          "ray": [
+            -0.7987202330004002,
+            0.0,
+            0.6017025755269683
+          ],
+          "sample": 48,
+          "winding": 1
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 13,
+            "inverse": [
+              4.939339828220179,
+              3.0806601717798214,
+              -0.2250000000000001
+            ],
+            "offset": [
+              1.060660171779821,
+              0.4393398282201786,
+              -0.125
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 14
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 13,
+            "inverse": [
+              4.939339828220179,
+              3.0806601717798214,
+              -0.2250000000000001
+            ],
+            "offset": [
+              -0.43933982822017903,
+              -1.0606601717798214,
+              0.125
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 12
+          }
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 1.625,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              -0.7071067811865475,
+              0.7071067811865479,
+              0.0
+            ],
+            [
+              0.7031598041267393,
+              0.7031598041267388,
+              -0.10551104075352313
+            ],
+            [
+              -0.07460757240686622,
+              -0.07460757240686622,
+              -0.9944181315116436
+            ]
+          ],
+          "degrees": 585,
+          "index": 13,
+          "ordinal": 5,
+          "point": {
+            "a": [
+              1.9393398282201788,
+              0.625,
+              -1.9393398282201781
+            ],
+            "inverse": [
+              1.939339828220179,
+              0.625,
+              -1.9393398282201781
+            ],
+            "regarded": [
+              4.939339828220179,
+              3.0806601717798214,
+              -0.2250000000000001
+            ]
+          },
+          "ray": [
+            -0.5874430850294692,
+            0.5874430850294701,
+            0.5566158852405478
+          ],
+          "sample": 36,
+          "winding": 1
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 14,
+            "inverse": [
+              6.0,
+              3.52,
+              -0.3500000000000001
+            ],
+            "offset": [
+              1.060660171779821,
+              -0.4393398282201786,
+              -0.125
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 15
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 14,
+            "inverse": [
+              6.0,
+              3.52,
+              -0.3500000000000001
+            ],
+            "offset": [
+              -1.060660171779821,
+              -0.4393398282201786,
+              0.125
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 13
+          }
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 1.75,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.9944181315116438,
+              0.0,
+              -0.10551104075352313
+            ],
+            [
+              -0.10551104075352313,
+              0.0,
+              -0.9944181315116438
+            ]
+          ],
+          "degrees": 630,
+          "index": 14,
+          "ordinal": 6,
+          "point": {
+            "a": [
+              3.0,
+              0.75,
+              -1.4999999999999996
+            ],
+            "inverse": [
+              3.0,
+              0.75,
+              -1.4999999999999996
+            ],
+            "regarded": [
+              6.0,
+              3.52,
+              -0.3500000000000001
+            ]
+          },
+          "ray": [
+            0.0,
+            0.8625249057662359,
+            0.5060146113828585
+          ],
+          "sample": 24,
+          "winding": 1
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": {
+            "degrees": 45,
+            "from": 15,
+            "inverse": [
+              7.060660171779821,
+              3.0806601717798214,
+              -0.4750000000000001
+            ],
+            "offset": [
+              0.43933982822017903,
+              -1.0606601717798214,
+              -0.125
+            ],
+            "residual": 0.0,
+            "sample_step": -12,
+            "toward": 16
+          },
+          "prior": {
+            "degrees": -45,
+            "from": 15,
+            "inverse": [
+              7.060660171779821,
+              3.0806601717798214,
+              -0.4750000000000001
+            ],
+            "offset": [
+              -1.060660171779821,
+              0.4393398282201786,
+              0.125
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 14
+          }
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 1.875,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              0.7071067811865475,
+              0.7071067811865479,
+              0.0
+            ],
+            [
+              0.7031598041267388,
+              -0.7031598041267397,
+              -0.10551104075352313
+            ],
+            [
+              -0.07460757240686622,
+              0.07460757240686622,
+              -0.9944181315116436
+            ]
+          ],
+          "degrees": 675,
+          "index": 15,
+          "ordinal": 7,
+          "point": {
+            "a": [
+              4.060660171779821,
+              0.875,
+              -1.9393398282201784
+            ],
+            "inverse": [
+              4.060660171779821,
+              0.875,
+              -1.9393398282201781
+            ],
+            "regarded": [
+              7.060660171779821,
+              3.0806601717798214,
+              -0.4750000000000001
+            ]
+          },
+          "ray": [
+            0.6316111411113194,
+            0.6316111411113194,
+            0.449593964425806
+          ],
+          "sample": 12,
+          "winding": 1
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      },
+      {
+        "adjacent": {
+          "next": null,
+          "prior": {
+            "degrees": -45,
+            "from": 16,
+            "inverse": [
+              7.5,
+              2.02,
+              -0.6000000000000001
+            ],
+            "offset": [
+              -0.43933982822017903,
+              1.0606601717798214,
+              0.125
+            ],
+            "residual": 0.0,
+            "sample_step": 12,
+            "toward": 15
+          }
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "first_missing": "common_authored_five_installed_axis_phase_pitch_gauge_and_receiver",
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "height_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "pitch": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "radius": 1.5,
+        "samples_per_winding": 96,
+        "signed_elevation": 2.0,
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "station": {
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              -4.440892098500626e-16,
+              -0.9944181315116438,
+              -0.10551104075352313
+            ],
+            [
+              0.0,
+              0.10551104075352313,
+              -0.9944181315116438
+            ]
+          ],
+          "degrees": 720,
+          "index": 16,
+          "ordinal": 0,
+          "point": {
+            "a": [
+              4.5,
+              1,
+              -2.9999999999999996
+            ],
+            "inverse": [
+              4.5,
+              1.0,
+              -2.9999999999999996
+            ],
+            "regarded": [
+              7.5,
+              2.02,
+              -0.6000000000000001
+            ]
+          },
+          "ray": [
+            0.9219821056073614,
+            0.0,
+            0.3872324843550916
+          ],
+          "sample": 96,
+          "winding": 2
+        },
+        "stations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "step_degrees": 45,
+        "steps_per_winding": 8
+      }
+    ]
+  }
+}

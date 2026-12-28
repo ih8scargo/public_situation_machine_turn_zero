@@ -16,6 +16,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStanchion do
     FirstXtLineage,
     FurnishingSurface,
     InscriptionResolution,
+    ProjectioningLaw,
+    ProjectioningLawU13,
     SameNeedleAssembly,
     TheatreStanding,
     ThereHereRegard,
@@ -60,6 +62,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStanchion do
     filed = ThereHereRegard.detent_reference(chart)
     native = AtRestWobblingSquare.particularizing_detent(chart)
     forward = Enum.map(filed.forward, &compare_point(&1, frame))
+    letters = InscriptionResolution.letters()
+    catalogue = ProjectioningLaw.catalogue(letters)
 
     %{
       chart: chart,
@@ -83,12 +87,45 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStanchion do
       },
       numerical: numerical_comparison(native, up, chart),
       cage: cage(letter, chart, frame),
-      letters: Enum.map(InscriptionResolution.letters(), &Map.take(&1, ~w(id word letter index))),
+      letters: Enum.map(letters, &Map.take(&1, ~w(id word letter index))),
+      projectioning_center: projectioning_center(catalogue, letters, chart),
       table: table(chart, frame),
       material_effect: :none,
       refusal:
         "An actual transfer needs the same signed occurrence, finite receiver and mounted support."
     }
+  end
+
+  defp projectioning_center(catalogue, letters, chart) do
+    extent = ProjectioningLaw.extent_correspondence(catalogue)
+
+    with %{comparison: %{} = comparison} <- extent,
+         %{charts: charts} = u13 <- ProjectioningLawU13.read(catalogue, letters) do
+      signed = Map.fetch!(charts, chart)
+      framing = AtRestFiveStations.prospective_framing(chart)
+
+      stations =
+        Enum.map(framing.rows, fn row ->
+          Map.put(row, :letter_trial, 0.50 + (row.native_ordinate - 1.405) / 10)
+        end)
+
+      %{
+        comparison: comparison,
+        ordered_signed_measure: extent.ordered_signed_measure,
+        required: extent.required,
+        center: signed.center,
+        cage_center: CardRelationings.point(u13.cage_center, chart),
+        bearing: signed.zeroeth,
+        tines: signed.tines,
+        inverse_residual: signed.inverse_residual,
+        actual_return: signed.mounting.actual_return,
+        framing: %{source: framing.source, axis: framing.axis, rows: stations},
+        regardings: Enum.map(Enum.filter(letters, &(&1["letter"] == "I")), & &1["id"])
+      }
+    else
+      _ ->
+        %{refusal: "The registered original U13 and 25 ordered Letter occurrences are required."}
+    end
   end
 
   defp compare_point(point, frame) do

@@ -68,6 +68,49 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
     end
   end
 
+  test "the 26/25 center trial retains every civic and displayed boundary with no installed measure" do
+    registered = InscriptionResolution.letters()
+    catalogue = ProjectioningLaw.catalogue(registered)
+    extent = ProjectioningLaw.extent_correspondence(catalogue)
+    trial = extent.comparison
+    assert trial.original == "inscription-letter-13"
+    assert trial.letter_center / extent.letter_extents == trial.bar_center / extent.bar_extents
+    assert trial.end_halves == [[0, 0.5], [25.5, 26]]
+    assert trial.offset == 0.5
+    assert extent.ordered_signed_measure == nil
+
+    for %{"id" => id, "index" => civic} <- registered do
+      address = trial.addresses[id]
+      assert address.civic_ordinal == civic
+      assert address.displayed_ordinal == civic + 1
+      assert address.letter_boundaries == [civic - 1, civic]
+
+      assert Enum.map(address.trial_bar_boundaries, &(&1 - trial.offset)) ==
+               address.letter_boundaries
+    end
+
+    changed = List.update_at(registered, 12, &Map.put(&1, "samples", []))
+    refused = changed |> ProjectioningLaw.catalogue() |> ProjectioningLaw.extent_correspondence()
+    assert refused.comparison == nil
+    assert refused.ordered_signed_measure == nil
+  end
+
+  test "prepared dial repeats bearing with signed elevation in both charts" do
+    coil = HelicalNext.reference()
+
+    for chart <- ["A", "B"] do
+      stations = Enum.map(0..16, &HelicalNext.regarding_station(coil, chart, &1))
+      assert Enum.map(stations, & &1.station.degrees) == Enum.map(0..16, &(&1 * 45))
+      [start, first_turn, second_turn] = Enum.map([0, 8, 16], &Enum.at(stations, &1))
+      assert Enum.map([start, first_turn, second_turn], & &1.station.ordinal) == [0, 0, 0]
+      assert Enum.map([start, first_turn, second_turn], & &1.station.winding) == [0, 1, 2]
+      assert start.signed_elevation == 0
+      assert second_turn.signed_elevation > first_turn.signed_elevation
+      assert_in_delta second_turn.signed_elevation, 2 * first_turn.signed_elevation, 1.0e-12
+      assert HelicalNext.regarding_station(coil, chart, 17) == nil
+    end
+  end
+
   test "U13 keeps appointed CENTER, two tines, signed Bearing and distinct source Return" do
     letters = InscriptionResolution.letters()
     law = ProjectioningLaw.read(%{opened_yt_toward_yt: nil}, letters)

@@ -122,6 +122,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveStations do
         %{
           station: station,
           ordinate: Enum.at(signed, ordinate),
+          native_ordinate: height,
+          gauge_address: gauge_address(station),
           native: native_by_station[station]
         }
       end)
@@ -136,6 +138,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveStations do
       first_missing: :directed_supported_receiver_and_eligible_lock
     }
   end
+
+  defp gauge_address(station), do: 3 * (station - hd(@addresses))
 
   @doc "The signed native Table datum used by the raised traversal and Gauge comparisons."
   def table_frame(chart) when chart in ~w(A B) do
@@ -170,7 +174,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveStations do
     rows =
       frame.points
       |> Enum.map(fn row ->
-        a04 = 3 * (row.address - hd(@addresses))
+        a04 = gauge_address(row.address)
         overlay = Enum.at(reference["overlay"], a04)
         original = add(table_center, rotate.(sub(row.native, arc_center), normal, :math.pi()))
         raised = turn.(original, lift)

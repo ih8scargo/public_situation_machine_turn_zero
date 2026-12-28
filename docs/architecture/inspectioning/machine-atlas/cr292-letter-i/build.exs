@@ -139,3 +139,59 @@ File.write!(
   Path.join(directory, "atlas.json"),
   Jason.encode!(ordered.(ordered, data), pretty: true) <> "\n"
 )
+
+alias PublicSituationMachineTurnZero.Architecture.{
+  CardRelationings,
+  HelicalNext
+}
+
+coil = HelicalNext.reference()
+geometry_root = Path.expand("../../one-working-machine", directory)
+
+geometry =
+  geometry_root |> Path.join("fountain-geometry-sources.json") |> File.read!() |> Jason.decode!()
+
+camera =
+  geometry_root
+  |> Path.join("fifteenth-contraption-authority.json")
+  |> File.read!()
+  |> Jason.decode!()
+
+u13_charts =
+  Map.new(charts, fn chart ->
+    card = CardMotor.face(9, chart)["id"]
+
+    center =
+      AtRestStanchion.regard(
+        %{chart: chart, card: card},
+        nil,
+        nil,
+        nil,
+        nil,
+        "inscription-letter-13"
+      ).projectioning_center
+
+    sign = &CardRelationings.point(&1, chart)
+    table = geometry["table"]
+    [x, _, z] = table["center"]
+
+    {chart,
+     %{
+       center: center,
+       prepared_dial: Enum.map(0..16, &HelicalNext.regarding_station(coil, chart, &1)),
+       camera_comparison: %{
+         source:
+           "fifteenth-contraption-authority.json#/camera · fountain-geometry-sources.json#/table",
+         fixed_camera: sign.(camera["camera"]["origin"]),
+         structural_table: sign.(table["center"]),
+         finished_table: sign.([x, table["top"], z]),
+         fixed_origin_aimed_tines: Enum.map(center.tines, &List.last(&1.endpoints)),
+         obstruction_qualification: nil
+       }
+     }}
+  end)
+
+File.write!(
+  Path.join(directory, "u13-replay.json"),
+  Jason.encode!(ordered.(ordered, u13_charts), pretty: true) <> "\n"
+)

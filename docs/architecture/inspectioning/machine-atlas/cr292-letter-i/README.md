@@ -20,3 +20,11 @@ The export invokes the native CardMotor, CardRelationings and AtRestStanchion. I
 ## Constitutional submission
 
 The [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8546a78f65be33b3d2b2b75afe1bba437a362430/docs/correspondencing/cr292-general-geometry-machine-atlas-letter-i-all-eight-2026-12-27.md#one--submit-for-constitutional-inscriptioning) and [Station 27 filing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3600f2f93aae5bedfd82853b9c88c8aa7947c7b4/docs/engineering/hardening-appliance-hallway/earline-head-cr292-letter-i-worked.md) retain the original submitted wording. The alternate spelling audit found `cubicle` as the internal SeatedWedging producer/read key, with visible `ONE CUBICAL` in the corresponding aperture consumer and `CUBICAL Letter Cage` in the ordinary template. The internal key records existing producer–consumer identity. Visible wording found in the checked slice already reads CUBICAL.
+
+## U13 CENTER continuation
+
+[Signed U13 Plating](u13-course.svg) · [A/B source read and 17 prepared stations per chart](u13-replay.json) · [U13 Atlas section](index.html#u13-center)
+
+In the ordinary `/machine/at-rest` route, choose NINTH, Measuring Diorama and Card NINE. FROM the Horse Stanchion includes the civic and displayed ordinals, stable id, Letter boundaries and trial Bar coordinates. The signed winding selector checks 0° through 720° through the existing signed Card request. The same elected Cage remains in the Stanchion reading while the winding station changes. The Gallery can preview the exact available amount on its separately signed Road. The Fold's two-contact CSS separation and its explicit hold/release controls carry separate offices.
+
+The signed SVG preserves stock tines, fixed Table Camera and aimed rays. The trial world drawings and scalar b = s + .5 have separate scales. Independent installed optical visibility, receiver support and posed tines are pending. The U13 continuation preserves the assessed 320 response cells and 1,280 corner comparisons at the entering scope. The remaining source inventories and mounted passage are tracked independently.

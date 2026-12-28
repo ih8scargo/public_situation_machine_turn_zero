@@ -111,10 +111,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNext do
         samples_per_winding: @samples_per_winding,
         pitch: direction(reference.next_pitch, chart),
         axis: direction(unit(reference.next_pitch), chart),
+        height_axis: direction([0, 1, 0], chart),
+        signed_elevation: signed_elevation(reference, station, chart),
         radius: reference.radius,
         first_missing: :common_authored_five_installed_axis_phase_pitch_gauge_and_receiver
       }
     end
+  end
+
+  defp signed_elevation(reference, station, chart) do
+    axis = direction([0, 1, 0], chart)
+    origin = CardRelationings.point(hd(reference.stations).point, chart)
+    offset = sub(CardRelationings.point(station.point, chart), origin)
+    offset |> Enum.zip_with(axis, &Kernel.*/2) |> Enum.sum()
   end
 
   defp interval(stations, from, index, chart) do

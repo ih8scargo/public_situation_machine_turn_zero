@@ -5332,17 +5332,36 @@ class Aperture {
     const canvas = this.element("wobbling-diagram")
     const status = this.element("wobbling-contact")
     if (!canvas || !status) return
-    let contact = null
+    const contacts = new Map()
+    let startingSeparation = null
+    const readPosition = event => [event.clientX, event.clientY]
+    const separation = () => {
+      const [first, second] = contacts.values()
+      return Math.hypot(second[0] - first[0], second[1] - first[1])
+    }
+
     this.listen(canvas, "pointerdown", event => {
-      if (!event.isPrimary || event.button !== 0 || contact !== null) return
-      contact = event.pointerId
-      canvas.setPointerCapture(contact)
-      status.textContent = "Contact on the PRETEND view. Bar and Cross elections are separate."
+      if (event.button !== 0 || contacts.size >= 2 ||
+          (contacts.size === 1 && event.pointerType !== "touch")) return
+      contacts.set(event.pointerId, readPosition(event))
+      canvas.setPointerCapture(event.pointerId)
+
+      if (contacts.size === 2) startingSeparation = separation()
+      status.textContent = contacts.size === 2
+        ? `Two contacts · ${startingSeparation.toFixed(2)} CSS px apart. Compare squeeze or spread, then elect a prepared Fold.`
+        : "Contact on the PRETEND view. Use the Fold buttons to elect or release the pinch."
+    })
+    this.listen(canvas, "pointermove", event => {
+      if (!contacts.has(event.pointerId)) return
+      contacts.set(event.pointerId, readPosition(event))
+      if (startingSeparation === null) return
+      const delta = separation() - startingSeparation
+      status.textContent = `Two contacts · separation ${separation().toFixed(2)} CSS px · change ${delta.toFixed(2)} CSS px. The elected Fold is unchanged.`
     })
     for (const name of ["pointerup", "pointercancel", "lostpointercapture"]) {
       this.listen(canvas, name, event => {
-        if (contact !== event.pointerId) return
-        contact = null
+        if (!contacts.delete(event.pointerId)) return
+        startingSeparation = null
         status.textContent = name === "pointerup" ?
           "Contact lifted. The Human keeps their HALF." : "Contact ended. The Human keeps their HALF."
       })
