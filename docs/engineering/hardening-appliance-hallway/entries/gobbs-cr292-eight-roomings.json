@@ -1,0 +1,81 @@
+{
+  "office": "Gobbs FROM HERE · CR-292 EIGHT ROOMINGS",
+  "authority": {
+    "commit": "40f69f9602099a1d5dbadede5ea9f1f45012dc94",
+    "path": "docs/correspondencing/cr292-eight-roomings-poofing-repinning-j-footings-all-eight-2026-12-27.md",
+    "section": "SIX — All eight toward 32",
+    "sha256": "8f58ef26a40c0e7f4c5f19550251fcb23e3fe4da03e45d7585299b9bc7ad6cb3"
+  },
+  "antecedent": "800d15dd4be89f21187df59da326fce552234454",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "gobbs-cr292-eight-roomings"
+  },
+  "holds": [
+    "Keep the exact originating first receipt, FILE, TERM, TURN, original E and P, .01, Seat, Eye and earlier independent returns.",
+    "Keep recorded Wall and optical measurements as comparisons. Gallery input has no named Wall prerequisite or fixed count of screen views.",
+    "Preserve same-occurrence supported receiving mate, physical UPSTAGING, alternate Pocketing, general POOFING, finite last-edge and protected screen sweep, operative SOUNDING, material LOCK and acquisition as separate holds.",
+    "Preserve proposed Letter I language as proposal and preserve protection for all operative conditions.",
+    "Treat equal-unit 26/25 placement, maximum prospective amount, 360-degree dial and Grip as read-only comparisons until their distinct source, receiving support and execution qualify.",
+    "Retain the original P and occurrence; hold J repinning, physical second Pocketing support, fitted Footings and Class Bell SOUNDING until their signed witnesses qualify."
+  ],
+  "fitments": [
+    {
+      "id": "AC-01",
+      "affordmenting": "Carry the owning surveyed Door, exact first Pocketing and ordinary Return.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "affordmenting": "Carry the owning surveyed Door, exact first Pocketing and ordinary Return.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-31",
+      "affordmenting": "Carry the owning surveyed Door, exact first Pocketing and ordinary Return.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "affordmenting": "Carry the owning surveyed Door, exact first Pocketing and ordinary Return.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "plan": "carry"
+    }
+  ]
+}
