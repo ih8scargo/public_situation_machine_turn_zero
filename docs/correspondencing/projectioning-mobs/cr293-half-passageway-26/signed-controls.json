@@ -1,0 +1,4439 @@
+{
+  "source": {
+    "print": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1a7de88b57ed58891a81e1a41f127add5c999289/docs/correspondencing/cr293-half-passageway-one-purchasing-from-there-all-eight-2026-12-28.md",
+    "cut": "cea38e4369b313af2f4eaf72f8e05163a5827d22",
+    "seal": "4bd5d1048caa0d59bbfc2f31d2c9db1460865f8d",
+    "backout": "0f060a2fe4777e528f7a036c986ec5180991afe2",
+    "backoutSeal": "1a5fa45cc615029a5013615e4c091954829fb37b",
+    "files": {
+      "gobbs": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4bd5d1048caa0d59bbfc2f31d2c9db1460865f8d/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-drawbridge-return.md",
+      "xxvi": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8b5cf4e25e148e718ca5c2ab72e23c3d1bb3c8a7/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr293-drawbridge-return-xxvi.md",
+      "xxv": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b01b53d149f0c5f74c28dfed2453dd1bc49ad329/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr293-xxv-drawbridge-return.md",
+      "head": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ef4b2f75bfab5f670230d21ee6c16c72a22d83db/docs/engineering/hardening-appliance-hallway/earline-head-cr293-drawbridge-oag-delta.md",
+      "tail": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/142b4bbf0374d1d9a92cea40966dd24ddd635640/docs/engineering/hardening-appliance-hallway/earline-tail-cr293-drawbridge.md",
+      "inspect": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f4e3d0f4a8fd4981fcd7ac580f0618d65fbd853c/docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/drawbridge/README.md",
+      "it": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5390e6cee794836c2aff43ad08f631298929d870/docs/correspondencing/it-work-mobs-cr293-drawbridge-runtime-2026-12-28.md",
+      "flag": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/41d9cf0be8c35529c6d554a0e17324928f33a8d5/docs/correspondencing/receiving-medium-6b297397-cr293-flag.md",
+      "building": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cea38e4369b313af2f4eaf72f8e05163a5827d22/lib/public_situation_machine_turn_zero/workshop/co_building.ex",
+      "related": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cea38e4369b313af2f4eaf72f8e05163a5827d22/priv/grounding/twentieth/twentieth-c-relationings.json",
+      "five": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cea38e4369b313af2f4eaf72f8e05163a5827d22/lib/public_situation_machine_turn_zero/architecture/at_rest_five_stations.ex",
+      "frame": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cea38e4369b313af2f4eaf72f8e05163a5827d22/lib/public_situation_machine_turn_zero/architecture/at_rest_center_through.ex",
+      "draw": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cea38e4369b313af2f4eaf72f8e05163a5827d22/lib/public_situation_machine_turn_zero/architecture/at_rest_drawbridge.ex",
+      "oag": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cea38e4369b313af2f4eaf72f8e05163a5827d22/lib/public_situation_machine_turn_zero/architecture/at_rest_observationary_netting.ex",
+      "road": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cea38e4369b313af2f4eaf72f8e05163a5827d22/lib/public_situation_machine_turn_zero/architecture/at_rest_seventh_bridge.ex",
+      "world": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cea38e4369b313af2f4eaf72f8e05163a5827d22/docs/architecture/inspectioning/machine-atlas/source-world.json",
+      "round": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1b4a5ab2ad077ec459a7d266c8cbb75f12061a7c/docs/correspondencing/projectioning-mobs/cr293-roundabout-valve-collar-26/signed-controls.json",
+      "prior": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2e9e031a8aa3a8a722ec6f8bab0970bbdcc8e247/docs/correspondencing/projectioning-mobs/cr293-drawbridge-oag-new-step-26/signed-controls.json"
+    },
+    "crossChecks": {
+      "headA": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/56a9644d4b447f4fb2177b42670ada09a70203c3/docs/engineering/hardening-appliance-hallway/earline-head-cr293-half-passageway-delta.md",
+      "xxvi": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8161273560",
+      "gobbs": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8161147199",
+      "tailB": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31ada7e79ef612c50b454b488fb90525a2820f1c/docs/engineering/hardening-appliance-hallway/earline-tail-cr293-half-passageway.md"
+    }
+  },
+  "occurrenceIDs": {
+    "C0": "curved inherited start inside Monitor",
+    "J": "curved joint; inherited end and entering start",
+    "C2": "curved entering end",
+    "S0": "seated original FROM HERE",
+    "S1": "seated HALF joint",
+    "S2": "seated end",
+    "P": "detached control original origin",
+    "Q": "detached finite Cloth receipt and successor origin",
+    "R": "detached finite successor target",
+    "C3": "Head A detached Stitching face center",
+    "S3": "XXVI detached Stitching face center",
+    "C4": "end of filed SEAM continuation (sections 2 and 3), detached only"
+  },
+  "frame": {
+    "pointAB": [
+      "x+3",
+      "z+5.02",
+      ".4-y"
+    ],
+    "directionAB": [
+      "dx",
+      "dz",
+      "-dy"
+    ],
+    "inverseBA": [
+      "X-3",
+      ".4-Z",
+      "Y-5.02"
+    ],
+    "inverseDirectionBA": [
+      "dX",
+      "-dZ",
+      "dY"
+    ],
+    "maximumRoundTripError": 2.220446049250313e-16
+  },
+  "occurrence": {
+    "scope": "source-bound PRETEND /01 control [0,0] zero added bearing, TURN ZERO; no actual owner or native session used",
+    "identity": "detached /01 tangent fixture (unowned)",
+    "holding": null,
+    "first": null,
+    "authoredI": null,
+    "road": null,
+    "originalSeat": [
+      3,
+      1,
+      -3
+    ],
+    "eye": [
+      3,
+      1.63,
+      -3
+    ],
+    "preparedTip": [
+      3,
+      0.52,
+      -2.5
+    ],
+    "actualCOBMark": null,
+    "sourceToRoad": null
+  },
+  "paths": {
+    "curved": [
+      [
+        [
+          3,
+          2.4,
+          -1
+        ],
+        [
+          3,
+          2.315271903766348,
+          -1.0235600023617584
+        ],
+        [
+          3,
+          2.2318019007583025,
+          -1.0512490363012406
+        ],
+        [
+          3,
+          2.1497910775242173,
+          -1.0830003965104138
+        ],
+        [
+          3,
+          2.0694370053205637,
+          -1.1187375911814432
+        ],
+        [
+          3,
+          1.990933264145466,
+          -1.1583745262821576
+        ],
+        [
+          3,
+          1.9385156030822626,
+          -1.1881542504703533
+        ]
+      ],
+      [
+        [
+          3,
+          1.9385156030822626,
+          -1.1881542504703533
+        ],
+        [
+          3,
+          1.9144689763875302,
+          -1.2018157129641143
+        ],
+        [
+          3,
+          1.840228351213446,
+          -1.2489564976035976
+        ],
+        [
+          3,
+          1.7683902407919687,
+          -1.299683313921366
+        ],
+        [
+          3,
+          1.6991277094233785,
+          -1.3538739565737656
+        ],
+        [
+          3,
+          1.632607616612424,
+          -1.4113978755561072
+        ],
+        [
+          3,
+          1.5689902150891584,
+          -1.4721164907090616
+        ],
+        [
+          3,
+          1.5465197123293954,
+          -1.4957763820213803
+        ]
+      ]
+    ],
+    "curvedB": [
+      [
+        [
+          6,
+          4.02,
+          -2
+        ],
+        [
+          6,
+          3.996439997638241,
+          -1.9152719037663481
+        ],
+        [
+          6,
+          3.968750963698759,
+          -1.8318019007583026
+        ],
+        [
+          6,
+          3.9369996034895856,
+          -1.7497910775242174
+        ],
+        [
+          6,
+          3.9012624088185563,
+          -1.6694370053205638
+        ],
+        [
+          6,
+          3.861625473717842,
+          -1.590933264145466
+        ],
+        [
+          6,
+          3.8318457495296463,
+          -1.5385156030822627
+        ]
+      ],
+      [
+        [
+          6,
+          3.8318457495296463,
+          -1.5385156030822627
+        ],
+        [
+          6,
+          3.8181842870358853,
+          -1.5144689763875303
+        ],
+        [
+          6,
+          3.771043502396402,
+          -1.4402283512134462
+        ],
+        [
+          6,
+          3.7203166860786334,
+          -1.3683902407919688
+        ],
+        [
+          6,
+          3.666126043426234,
+          -1.2991277094233786
+        ],
+        [
+          6,
+          3.6086021244438924,
+          -1.232607616612424
+        ],
+        [
+          6,
+          3.547883509290938,
+          -1.1689902150891585
+        ],
+        [
+          6,
+          3.5242236179786195,
+          -1.1465197123293955
+        ]
+      ]
+    ],
+    "reverse": [
+      [
+        [
+          3,
+          1.5465197123293954,
+          -1.4957763820213803
+        ],
+        [
+          3,
+          1.5689902150891584,
+          -1.4721164907090616
+        ],
+        [
+          3,
+          1.632607616612424,
+          -1.4113978755561072
+        ],
+        [
+          3,
+          1.6991277094233785,
+          -1.3538739565737656
+        ],
+        [
+          3,
+          1.7683902407919687,
+          -1.299683313921366
+        ],
+        [
+          3,
+          1.840228351213446,
+          -1.2489564976035976
+        ],
+        [
+          3,
+          1.9144689763875302,
+          -1.2018157129641143
+        ],
+        [
+          3,
+          1.9385156030822626,
+          -1.1881542504703533
+        ]
+      ],
+      [
+        [
+          3,
+          1.9385156030822626,
+          -1.1881542504703533
+        ],
+        [
+          3,
+          1.990933264145466,
+          -1.1583745262821576
+        ],
+        [
+          3,
+          2.0694370053205637,
+          -1.1187375911814432
+        ],
+        [
+          3,
+          2.1497910775242173,
+          -1.0830003965104138
+        ],
+        [
+          3,
+          2.2318019007583025,
+          -1.0512490363012406
+        ],
+        [
+          3,
+          2.315271903766348,
+          -1.0235600023617584
+        ],
+        [
+          3,
+          2.4,
+          -1
+        ]
+      ]
+    ],
+    "lengths": [
+      0.5,
+      0.5
+    ],
+    "fullChord": 0.987027265283238,
+    "firstJoint": [
+      3,
+      1.9385156030822626,
+      -1.1881542504703533
+    ],
+    "inTangent": [
+      0,
+      -0.8694781997057643,
+      -0.49397131519595633
+    ],
+    "outTangent": [
+      0,
+      -0.688646456533651,
+      -0.7250972747870773
+    ],
+    "seated": [
+      [
+        3,
+        1,
+        -3
+      ],
+      [
+        3,
+        1,
+        -3.5
+      ],
+      [
+        3.5,
+        1,
+        -3.5
+      ]
+    ],
+    "seatedB": [
+      [
+        6,
+        2.0199999999999996,
+        -0.6
+      ],
+      [
+        6,
+        1.5199999999999996,
+        -0.6
+      ],
+      [
+        6.5,
+        1.5199999999999996,
+        -0.6
+      ]
+    ],
+    "seatedLengths": [
+      0.5,
+      0.5
+    ],
+    "seatedChord": 0.7071067811865476,
+    "jointGap": 2.4950836272251795,
+    "glassCrossings": [
+      {
+        "id": "Monitor HERE",
+        "from": [
+          3,
+          2.4,
+          -1
+        ],
+        "to": [
+          3,
+          2.315271903766348,
+          -1.0235600023617584
+        ],
+        "point": [
+          3,
+          2.36403731420198,
+          -1.01
+        ],
+        "B": [
+          6,
+          4.01,
+          -1.9640373142019802
+        ],
+        "developed": 0.03732713181865292,
+        "flippedT": 0.5755518252310705,
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "signedIncidence": 0.2679016445352188
+      },
+      {
+        "id": "Glass THERE",
+        "from": [
+          3,
+          2.315271903766348,
+          -1.0235600023617584
+        ],
+        "to": [
+          3,
+          2.2318019007583025,
+          -1.0512490363012406
+        ],
+        "point": [
+          3,
+          2.3109309575470505,
+          -1.025
+        ],
+        "B": [
+          6,
+          3.9949999999999997,
+          -1.9109309575470506
+        ],
+        "developed": 0.09251628659248695,
+        "flippedT": 0.9479939371886779,
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "signedIncidence": -0.31485301291901857
+      },
+      {
+        "id": "Glass HERE",
+        "from": [
+          3,
+          2.315271903766348,
+          -1.0235600023617584
+        ],
+        "to": [
+          3,
+          2.2318019007583025,
+          -1.0512490363012406
+        ],
+        "point": [
+          3,
+          2.2837999991786826,
+          -1.034
+        ],
+        "B": [
+          6,
+          3.9859999999999998,
+          -1.8837999991786827
+        ],
+        "developed": 0.12110105354948905,
+        "flippedT": 0.6229555115191245,
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "signedIncidence": 0.31485301291901857
+      }
+    ],
+    "originStock": "inside opaque Monitor stock",
+    "actualRoad": null
+  },
+  "station": {
+    "rows": [
+      {
+        "address": 24,
+        "sample": 48,
+        "bearing": 0,
+        "helicalUP": 0,
+        "trialUP": 0,
+        "civic": "inscription-letter-9",
+        "glyph": "C",
+        "civicOrdinal": 9,
+        "display": 10,
+        "returnIndex": 28,
+        "letterReceiver": null,
+        "ownerRooming": null,
+        "gaugeAddress": 0,
+        "t": 0,
+        "bearingFromPositiveZ": -90,
+        "drawbridge": 0,
+        "gap": 0,
+        "closest": {
+          "room": "ROOMING/08",
+          "yaw": -95.19442890773485,
+          "rev": true,
+          "delta": -5.194428907734846
+        },
+        "comparisons": [
+          {
+            "room": "ROOMING/08",
+            "yaw": -95.19442890773485,
+            "rev": true,
+            "delta": -5.194428907734846
+          },
+          {
+            "room": "ROOMING/04",
+            "yaw": -78.69006752597981,
+            "rev": false,
+            "delta": 11.30993247402023
+          },
+          {
+            "room": "ROOMING/07",
+            "yaw": -57.52880770915158,
+            "rev": true,
+            "delta": 32.47119229084842
+          },
+          {
+            "room": "ROOMING/01",
+            "yaw": -129.2894068625003,
+            "rev": true,
+            "delta": -39.2894068625003
+          },
+          {
+            "room": "ROOMING/05",
+            "yaw": -144.4623222080256,
+            "rev": false,
+            "delta": -54.462322208025626
+          },
+          {
+            "room": "ROOMING/03",
+            "yaw": -29.05460409907716,
+            "rev": false,
+            "delta": 60.94539590092279
+          },
+          {
+            "room": "ROOMING/06",
+            "yaw": -23.19859051364824,
+            "rev": true,
+            "delta": 66.80140948635176
+          },
+          {
+            "room": "ROOMING/02",
+            "yaw": -161.56505117707798,
+            "rev": true,
+            "delta": -71.56505117707798
+          },
+          {
+            "room": "ROOMING/02",
+            "yaw": 18.434948822921992,
+            "rev": false,
+            "delta": 108.43494882292202
+          },
+          {
+            "room": "ROOMING/06",
+            "yaw": 156.8014094863518,
+            "rev": false,
+            "delta": -113.19859051364824
+          },
+          {
+            "room": "ROOMING/03",
+            "yaw": 150.9453959009229,
+            "rev": true,
+            "delta": -119.0546040990771
+          },
+          {
+            "room": "ROOMING/05",
+            "yaw": 35.537677791974374,
+            "rev": true,
+            "delta": 125.53767779197437
+          },
+          {
+            "room": "ROOMING/01",
+            "yaw": 50.71059313749963,
+            "rev": false,
+            "delta": 140.7105931374997
+          },
+          {
+            "room": "ROOMING/07",
+            "yaw": 122.47119229084849,
+            "rev": false,
+            "delta": -147.52880770915158
+          },
+          {
+            "room": "ROOMING/04",
+            "yaw": 101.30993247402023,
+            "rev": true,
+            "delta": -168.69006752597977
+          },
+          {
+            "room": "ROOMING/08",
+            "yaw": 84.80557109226517,
+            "rev": false,
+            "delta": 174.80557109226515
+          }
+        ],
+        "sourceHolding": null,
+        "sourceCamera": null,
+        "pipePoint": [
+          1.7,
+          3.6,
+          -3.0000000000000004
+        ],
+        "B": [
+          4.7,
+          2.019999999999999,
+          -3.2
+        ]
+      },
+      {
+        "address": 25,
+        "sample": 45,
+        "bearing": 11.25,
+        "helicalUP": 0.03125,
+        "trialUP": 0.0375,
+        "civic": "inscription-letter-8",
+        "glyph": "I",
+        "civicOrdinal": 8,
+        "display": 9,
+        "returnIndex": 27,
+        "letterReceiver": null,
+        "ownerRooming": null,
+        "gaugeAddress": 3,
+        "t": 0.25,
+        "bearingFromPositiveZ": -78.75,
+        "drawbridge": 0.037500000000000006,
+        "gap": 0.006249999999999999,
+        "closest": {
+          "room": "ROOMING/04",
+          "yaw": -78.69006752597981,
+          "rev": false,
+          "delta": 0.059932474020229165
+        },
+        "comparisons": [
+          {
+            "room": "ROOMING/04",
+            "yaw": -78.69006752597981,
+            "rev": false,
+            "delta": 0.059932474020229165
+          },
+          {
+            "room": "ROOMING/08",
+            "yaw": -95.19442890773485,
+            "rev": true,
+            "delta": -16.444428907734846
+          },
+          {
+            "room": "ROOMING/07",
+            "yaw": -57.52880770915158,
+            "rev": true,
+            "delta": 21.22119229084842
+          },
+          {
+            "room": "ROOMING/03",
+            "yaw": -29.05460409907716,
+            "rev": false,
+            "delta": 49.69539590092279
+          },
+          {
+            "room": "ROOMING/01",
+            "yaw": -129.2894068625003,
+            "rev": true,
+            "delta": -50.5394068625003
+          },
+          {
+            "room": "ROOMING/06",
+            "yaw": -23.19859051364824,
+            "rev": true,
+            "delta": 55.55140948635176
+          },
+          {
+            "room": "ROOMING/05",
+            "yaw": -144.4623222080256,
+            "rev": false,
+            "delta": -65.71232220802563
+          },
+          {
+            "room": "ROOMING/02",
+            "yaw": -161.56505117707798,
+            "rev": true,
+            "delta": -82.81505117707798
+          },
+          {
+            "room": "ROOMING/02",
+            "yaw": 18.434948822921992,
+            "rev": false,
+            "delta": 97.18494882292202
+          },
+          {
+            "room": "ROOMING/05",
+            "yaw": 35.537677791974374,
+            "rev": true,
+            "delta": 114.28767779197437
+          },
+          {
+            "room": "ROOMING/06",
+            "yaw": 156.8014094863518,
+            "rev": false,
+            "delta": -124.44859051364824
+          },
+          {
+            "room": "ROOMING/01",
+            "yaw": 50.71059313749963,
+            "rev": false,
+            "delta": 129.4605931374997
+          },
+          {
+            "room": "ROOMING/03",
+            "yaw": 150.9453959009229,
+            "rev": true,
+            "delta": -130.3046040990771
+          },
+          {
+            "room": "ROOMING/07",
+            "yaw": 122.47119229084849,
+            "rev": false,
+            "delta": -158.77880770915158
+          },
+          {
+            "room": "ROOMING/08",
+            "yaw": 84.80557109226517,
+            "rev": false,
+            "delta": 163.55557109226515
+          },
+          {
+            "room": "ROOMING/04",
+            "yaw": 101.30993247402023,
+            "rev": true,
+            "delta": -179.94006752597977
+          }
+        ],
+        "sourceHolding": null,
+        "sourceCamera": null,
+        "pipePoint": [
+          1.7249791354758004,
+          3.6,
+          -2.746382581379033
+        ],
+        "B": [
+          4.724979135475801,
+          2.2736174186209666,
+          -3.2
+        ]
+      },
+      {
+        "address": 26,
+        "sample": 42,
+        "bearing": 22.5,
+        "helicalUP": 0.0625,
+        "trialUP": 0.05,
+        "civic": "inscription-letter-8",
+        "glyph": "I",
+        "civicOrdinal": 8,
+        "display": 9,
+        "returnIndex": 26,
+        "letterReceiver": null,
+        "ownerRooming": null,
+        "gaugeAddress": 6,
+        "t": 0.5,
+        "bearingFromPositiveZ": -67.5,
+        "drawbridge": 0.05,
+        "gap": -0.012499999999999997,
+        "closest": {
+          "room": "ROOMING/07",
+          "yaw": -57.52880770915158,
+          "rev": true,
+          "delta": 9.971192290848421
+        },
+        "comparisons": [
+          {
+            "room": "ROOMING/07",
+            "yaw": -57.52880770915158,
+            "rev": true,
+            "delta": 9.971192290848421
+          },
+          {
+            "room": "ROOMING/04",
+            "yaw": -78.69006752597981,
+            "rev": false,
+            "delta": -11.19006752597977
+          },
+          {
+            "room": "ROOMING/08",
+            "yaw": -95.19442890773485,
+            "rev": true,
+            "delta": -27.694428907734846
+          },
+          {
+            "room": "ROOMING/03",
+            "yaw": -29.05460409907716,
+            "rev": false,
+            "delta": 38.44539590092279
+          },
+          {
+            "room": "ROOMING/06",
+            "yaw": -23.19859051364824,
+            "rev": true,
+            "delta": 44.30140948635176
+          },
+          {
+            "room": "ROOMING/01",
+            "yaw": -129.2894068625003,
+            "rev": true,
+            "delta": -61.7894068625003
+          },
+          {
+            "room": "ROOMING/05",
+            "yaw": -144.4623222080256,
+            "rev": false,
+            "delta": -76.96232220802563
+          },
+          {
+            "room": "ROOMING/02",
+            "yaw": 18.434948822921992,
+            "rev": false,
+            "delta": 85.93494882292202
+          },
+          {
+            "room": "ROOMING/02",
+            "yaw": -161.56505117707798,
+            "rev": true,
+            "delta": -94.06505117707798
+          },
+          {
+            "room": "ROOMING/05",
+            "yaw": 35.537677791974374,
+            "rev": true,
+            "delta": 103.03767779197437
+          },
+          {
+            "room": "ROOMING/01",
+            "yaw": 50.71059313749963,
+            "rev": false,
+            "delta": 118.21059313749959
+          },
+          {
+            "room": "ROOMING/06",
+            "yaw": 156.8014094863518,
+            "rev": false,
+            "delta": -135.69859051364824
+          },
+          {
+            "room": "ROOMING/03",
+            "yaw": 150.9453959009229,
+            "rev": true,
+            "delta": -141.5546040990771
+          },
+          {
+            "room": "ROOMING/08",
+            "yaw": 84.80557109226517,
+            "rev": false,
+            "delta": 152.30557109226515
+          },
+          {
+            "room": "ROOMING/04",
+            "yaw": 101.30993247402023,
+            "rev": true,
+            "delta": 168.80993247402023
+          },
+          {
+            "room": "ROOMING/07",
+            "yaw": 122.47119229084849,
+            "rev": false,
+            "delta": -170.02880770915158
+          }
+        ],
+        "sourceHolding": null,
+        "sourceCamera": null,
+        "pipePoint": [
+          1.7989566077353274,
+          3.6,
+          -2.502511537925383
+        ],
+        "B": [
+          4.798956607735327,
+          2.5174884620746165,
+          -3.2
+        ]
+      },
+      {
+        "address": 27,
+        "sample": 39,
+        "bearing": 33.75,
+        "helicalUP": 0.09375,
+        "trialUP": 0.0375,
+        "civic": "inscription-letter-7",
+        "glyph": "L",
+        "civicOrdinal": 7,
+        "display": 8,
+        "returnIndex": 25,
+        "letterReceiver": null,
+        "ownerRooming": null,
+        "gaugeAddress": 9,
+        "t": 0.75,
+        "bearingFromPositiveZ": -56.25,
+        "drawbridge": 0.037500000000000006,
+        "gap": -0.05625,
+        "closest": {
+          "room": "ROOMING/07",
+          "yaw": -57.52880770915158,
+          "rev": true,
+          "delta": -1.2788077091515788
+        },
+        "comparisons": [
+          {
+            "room": "ROOMING/07",
+            "yaw": -57.52880770915158,
+            "rev": true,
+            "delta": -1.2788077091515788
+          },
+          {
+            "room": "ROOMING/04",
+            "yaw": -78.69006752597981,
+            "rev": false,
+            "delta": -22.44006752597977
+          },
+          {
+            "room": "ROOMING/03",
+            "yaw": -29.05460409907716,
+            "rev": false,
+            "delta": 27.19539590092279
+          },
+          {
+            "room": "ROOMING/06",
+            "yaw": -23.19859051364824,
+            "rev": true,
+            "delta": 33.05140948635176
+          },
+          {
+            "room": "ROOMING/08",
+            "yaw": -95.19442890773485,
+            "rev": true,
+            "delta": -38.944428907734846
+          },
+          {
+            "room": "ROOMING/01",
+            "yaw": -129.2894068625003,
+            "rev": true,
+            "delta": -73.0394068625003
+          },
+          {
+            "room": "ROOMING/02",
+            "yaw": 18.434948822921992,
+            "rev": false,
+            "delta": 74.68494882292202
+          },
+          {
+            "room": "ROOMING/05",
+            "yaw": -144.4623222080256,
+            "rev": false,
+            "delta": -88.21232220802563
+          },
+          {
+            "room": "ROOMING/05",
+            "yaw": 35.537677791974374,
+            "rev": true,
+            "delta": 91.78767779197437
+          },
+          {
+            "room": "ROOMING/02",
+            "yaw": -161.56505117707798,
+            "rev": true,
+            "delta": -105.31505117707798
+          },
+          {
+            "room": "ROOMING/01",
+            "yaw": 50.71059313749963,
+            "rev": false,
+            "delta": 106.96059313749959
+          },
+          {
+            "room": "ROOMING/08",
+            "yaw": 84.80557109226517,
+            "rev": false,
+            "delta": 141.05557109226515
+          },
+          {
+            "room": "ROOMING/06",
+            "yaw": 156.8014094863518,
+            "rev": false,
+            "delta": -146.94859051364824
+          },
+          {
+            "room": "ROOMING/03",
+            "yaw": 150.9453959009229,
+            "rev": true,
+            "delta": -152.8046040990771
+          },
+          {
+            "room": "ROOMING/04",
+            "yaw": 101.30993247402023,
+            "rev": true,
+            "delta": 157.55993247402023
+          },
+          {
+            "room": "ROOMING/07",
+            "yaw": 122.47119229084849,
+            "rev": false,
+            "delta": 178.72119229084842
+          }
+        ],
+        "sourceHolding": null,
+        "sourceCamera": null,
+        "pipePoint": [
+          1.9190895040066909,
+          3.6,
+          -2.2777586970745176
+        ],
+        "B": [
+          4.919089504006691,
+          2.742241302925482,
+          -3.2
+        ]
+      },
+      {
+        "address": 28,
+        "sample": 36,
+        "bearing": 45,
+        "helicalUP": 0.125,
+        "trialUP": 0,
+        "civic": "inscription-letter-7",
+        "glyph": "L",
+        "civicOrdinal": 7,
+        "display": 8,
+        "returnIndex": 24,
+        "letterReceiver": null,
+        "ownerRooming": null,
+        "gaugeAddress": 12,
+        "t": 1,
+        "bearingFromPositiveZ": -45,
+        "drawbridge": 0,
+        "gap": -0.125,
+        "closest": {
+          "room": "ROOMING/07",
+          "yaw": -57.52880770915158,
+          "rev": true,
+          "delta": -12.528807709151579
+        },
+        "comparisons": [
+          {
+            "room": "ROOMING/07",
+            "yaw": -57.52880770915158,
+            "rev": true,
+            "delta": -12.528807709151579
+          },
+          {
+            "room": "ROOMING/03",
+            "yaw": -29.05460409907716,
+            "rev": false,
+            "delta": 15.94539590092279
+          },
+          {
+            "room": "ROOMING/06",
+            "yaw": -23.19859051364824,
+            "rev": true,
+            "delta": 21.80140948635176
+          },
+          {
+            "room": "ROOMING/04",
+            "yaw": -78.69006752597981,
+            "rev": false,
+            "delta": -33.69006752597983
+          },
+          {
+            "room": "ROOMING/08",
+            "yaw": -95.19442890773485,
+            "rev": true,
+            "delta": -50.194428907734846
+          },
+          {
+            "room": "ROOMING/02",
+            "yaw": 18.434948822921992,
+            "rev": false,
+            "delta": 63.434948822922024
+          },
+          {
+            "room": "ROOMING/05",
+            "yaw": 35.537677791974374,
+            "rev": true,
+            "delta": 80.53767779197437
+          },
+          {
+            "room": "ROOMING/01",
+            "yaw": -129.2894068625003,
+            "rev": true,
+            "delta": -84.2894068625003
+          },
+          {
+            "room": "ROOMING/01",
+            "yaw": 50.71059313749963,
+            "rev": false,
+            "delta": 95.71059313749959
+          },
+          {
+            "room": "ROOMING/05",
+            "yaw": -144.4623222080256,
+            "rev": false,
+            "delta": -99.46232220802563
+          },
+          {
+            "room": "ROOMING/02",
+            "yaw": -161.56505117707798,
+            "rev": true,
+            "delta": -116.56505117707798
+          },
+          {
+            "room": "ROOMING/08",
+            "yaw": 84.80557109226517,
+            "rev": false,
+            "delta": 129.80557109226515
+          },
+          {
+            "room": "ROOMING/04",
+            "yaw": 101.30993247402023,
+            "rev": true,
+            "delta": 146.30993247402023
+          },
+          {
+            "room": "ROOMING/06",
+            "yaw": 156.8014094863518,
+            "rev": false,
+            "delta": -158.19859051364824
+          },
+          {
+            "room": "ROOMING/03",
+            "yaw": 150.9453959009229,
+            "rev": true,
+            "delta": -164.0546040990771
+          },
+          {
+            "room": "ROOMING/07",
+            "yaw": 122.47119229084849,
+            "rev": false,
+            "delta": 167.47119229084842
+          }
+        ],
+        "sourceHolding": null,
+        "sourceCamera": null,
+        "pipePoint": [
+          2.0807611844574883,
+          3.6,
+          -2.0807611844574883
+        ],
+        "B": [
+          5.080761184457488,
+          2.9392388155425113,
+          -3.2
+        ]
+      }
+    ],
+    "native27_28": {
+      "from": [
+        1.9190895040066909,
+        3.6,
+        -2.2777586970745176
+      ],
+      "to": [
+        2.0807611844574883,
+        3.6,
+        -2.0807611844574883
+      ],
+      "planChord": 0.25484456485685814,
+      "arc": 0.2552544031041707,
+      "direction": [
+        0.6343932841636455,
+        0,
+        0.7730104533627371
+      ],
+      "trialFrom": [
+        1.9190895040066909,
+        3.6375,
+        -2.2777586970745176
+      ],
+      "trialChord": 0.25758882397550054,
+      "surfaceReceipt": null
+    },
+    "midAt125": {
+      "t": 0.125,
+      "straight": 0.01875,
+      "quadratic": 0.021875,
+      "difference": 0.003125,
+      "observed": null
+    }
+  },
+  "receipt": {
+    "origin": [
+      2.0178128102390036,
+      1.385,
+      -1.6149713370771788
+    ],
+    "there": [
+      2.404791459840664,
+      1.385,
+      -1.2983524419485475
+    ],
+    "newTarget": [
+      3.023957299203321,
+      1.385,
+      -0.7917622097427374
+    ],
+    "oldFrame": {
+      "o": [
+        2.0178128102390036,
+        1.385,
+        -1.6149713370771788
+      ],
+      "u": [
+        0.6332377902572627,
+        0,
+        -0.7739572992033208
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "n": [
+        0.7739572992033208,
+        0,
+        0.6332377902572627
+      ],
+      "B": {
+        "o": [
+          5.017812810239004,
+          3.405028662922821,
+          -0.985
+        ],
+        "u": [
+          0.6332377902572627,
+          -0.7739572992033208,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          -1
+        ],
+        "n": [
+          0.7739572992033208,
+          0.6332377902572627,
+          0
+        ]
+      }
+    },
+    "newFrame": {
+      "o": [
+        2.404791459840664,
+        1.385,
+        -1.2983524419485475
+      ],
+      "u": [
+        0.6332377902572627,
+        0,
+        -0.7739572992033208
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "n": [
+        0.7739572992033208,
+        0,
+        0.6332377902572627
+      ],
+      "B": {
+        "o": [
+          5.404791459840665,
+          3.721647558051452,
+          -0.985
+        ],
+        "u": [
+          0.6332377902572627,
+          -0.7739572992033208,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          -1
+        ],
+        "n": [
+          0.7739572992033208,
+          0.6332377902572627,
+          0
+        ]
+      }
+    },
+    "thereInOld": [
+      1.1102230246251565e-16,
+      0,
+      0.49999999999999983
+    ],
+    "thereInNew": [
+      0,
+      0,
+      0
+    ],
+    "newTargetInOld": [
+      2.220446049250313e-16,
+      0,
+      1.2999999999999998
+    ],
+    "newTargetInNew": [
+      2.220446049250313e-16,
+      0,
+      0.7999999999999998
+    ],
+    "returns": {
+      "thereFromOld": [
+        2.404791459840664,
+        1.385,
+        -1.2983524419485477
+      ],
+      "originalFromThere": [
+        2.0178128102390036,
+        1.385,
+        -1.6149713370771785
+      ],
+      "fullInverse": [
+        [
+          3.023957299203321,
+          1.385,
+          -0.7917622097427374
+        ],
+        [
+          2.404791459840664,
+          1.385,
+          -1.2983524419485475
+        ],
+        [
+          2.0178128102390036,
+          1.385,
+          -1.6149713370771788
+        ]
+      ]
+    },
+    "cloth": [
+      [
+        2.100837320517178,
+        1.275,
+        -0.9268529383309537
+      ],
+      [
+        2.70874559916415,
+        1.275,
+        -1.6698519455661416
+      ],
+      [
+        2.70874559916415,
+        1.4949999999999997,
+        -1.6698519455661416
+      ],
+      [
+        2.100837320517178,
+        1.4949999999999997,
+        -0.9268529383309537
+      ]
+    ],
+    "clothB": [
+      [
+        5.1008373205171775,
+        4.093147061669046,
+        -0.8749999999999999
+      ],
+      [
+        5.70874559916415,
+        3.350148054433858,
+        -0.8749999999999999
+      ],
+      [
+        5.70874559916415,
+        3.350148054433858,
+        -1.0949999999999998
+      ],
+      [
+        5.1008373205171775,
+        4.093147061669046,
+        -1.0949999999999998
+      ]
+    ],
+    "futureFace": [
+      [
+        2.960633520177595,
+        1.285,
+        -0.7143664798224053
+      ],
+      [
+        3.087281078229047,
+        1.285,
+        -0.8691579396630694
+      ],
+      [
+        3.087281078229047,
+        1.485,
+        -0.8691579396630694
+      ],
+      [
+        2.960633520177595,
+        1.485,
+        -0.7143664798224053
+      ]
+    ],
+    "futureFaceB": [
+      [
+        5.960633520177595,
+        4.305633520177595,
+        -0.8849999999999999
+      ],
+      [
+        6.087281078229047,
+        4.15084206033693,
+        -0.8849999999999999
+      ],
+      [
+        6.087281078229047,
+        4.15084206033693,
+        -1.085
+      ],
+      [
+        5.960633520177595,
+        4.305633520177595,
+        -1.085
+      ]
+    ],
+    "detachedOnly": true,
+    "controls": {
+      "archived": {
+        "origin": [
+          3.18,
+          1.19,
+          -3.02
+        ],
+        "direction": [
+          0,
+          1,
+          0
+        ],
+        "denom": 0,
+        "travel": null,
+        "eligible": false,
+        "reason": "parallel"
+      },
+      "normal": {
+        "origin": [
+          3.18,
+          1.19,
+          -3.02
+        ],
+        "direction": [
+          0.7739572992033208,
+          0,
+          0.6332377902572627
+        ],
+        "denom": 0.9999999999999997,
+        "travel": 0.49023398720124517,
+        "point": [
+          3.559420172711951,
+          1.19,
+          -2.7095653132356765
+        ],
+        "B": [
+          6.559420172711951,
+          2.310434686764323,
+          -0.7899999999999999
+        ],
+        "coord": [
+          1.8233730371685515,
+          -0.19499999999999984,
+          -1.1102230246251565e-16
+        ],
+        "bounds": [
+          [
+            -0.47999999999999954,
+            0.47999999999999976
+          ],
+          [
+            -0.10999999999999988,
+            0.10999999999999988
+          ]
+        ],
+        "inside": false,
+        "eligible": false,
+        "reversibleOrigin": [
+          3.18,
+          1.19,
+          -3.02
+        ],
+        "limit": 0.5
+      },
+      "halfPositive": {
+        "origin": [
+          2.0178128102390036,
+          1.385,
+          -1.6149713370771788
+        ],
+        "direction": [
+          0.7739572992033208,
+          0,
+          0.6332377902572627
+        ],
+        "denom": 0.9999999999999997,
+        "travel": 0.4999999999999995,
+        "point": [
+          2.4047914598406637,
+          1.385,
+          -1.2983524419485477
+        ],
+        "B": [
+          5.404791459840664,
+          3.721647558051452,
+          -0.985
+        ],
+        "coord": [
+          0,
+          2.220446049250313e-16,
+          0
+        ],
+        "bounds": [
+          [
+            -0.47999999999999954,
+            0.47999999999999976
+          ],
+          [
+            -0.10999999999999988,
+            0.10999999999999988
+          ]
+        ],
+        "inside": true,
+        "eligible": true,
+        "reversibleOrigin": [
+          2.0178128102390036,
+          1.385,
+          -1.6149713370771788
+        ],
+        "limit": 0.5
+      },
+      "oneFromThere": {
+        "origin": [
+          2.404791459840664,
+          1.385,
+          -1.2983524419485475
+        ],
+        "direction": [
+          0.7739572992033208,
+          0,
+          0.6332377902572627
+        ],
+        "denom": 0.9999999999999997,
+        "travel": 0.8,
+        "point": [
+          3.023957299203321,
+          1.385,
+          -0.7917622097427374
+        ],
+        "B": [
+          6.023957299203321,
+          4.228237790257262,
+          -0.985
+        ],
+        "coord": [
+          0,
+          0,
+          0
+        ],
+        "bounds": [
+          [
+            -0.09999999999999988,
+            0.09999999999999988
+          ],
+          [
+            -0.10000000000000009,
+            0.10000000000000009
+          ]
+        ],
+        "inside": true,
+        "eligible": true,
+        "reversibleOrigin": [
+          2.4047914598406646,
+          1.385,
+          -1.2983524419485475
+        ],
+        "limit": 1
+      },
+      "wrongSign": {
+        "origin": [
+          2.404791459840664,
+          1.385,
+          -1.2983524419485475
+        ],
+        "direction": [
+          -0.7739572992033208,
+          0,
+          -0.6332377902572627
+        ],
+        "denom": -0.9999999999999997,
+        "travel": -0.8,
+        "point": [
+          3.023957299203321,
+          1.385,
+          -0.7917622097427374
+        ],
+        "B": [
+          6.023957299203321,
+          4.228237790257262,
+          -0.985
+        ],
+        "coord": [
+          0,
+          0,
+          0
+        ],
+        "bounds": [
+          [
+            -0.09999999999999988,
+            0.09999999999999988
+          ],
+          [
+            -0.10000000000000009,
+            0.10000000000000009
+          ]
+        ],
+        "inside": true,
+        "eligible": false,
+        "reversibleOrigin": [
+          2.4047914598406646,
+          1.385,
+          -1.2983524419485475
+        ],
+        "limit": 1
+      },
+      "originalOrigin": {
+        "origin": [
+          2.0178128102390036,
+          1.385,
+          -1.6149713370771788
+        ],
+        "direction": [
+          0.7739572992033208,
+          0,
+          0.6332377902572627
+        ],
+        "denom": 0.9999999999999997,
+        "travel": 1.3000000000000003,
+        "point": [
+          3.023957299203321,
+          1.385,
+          -0.7917622097427371
+        ],
+        "B": [
+          6.023957299203321,
+          4.228237790257262,
+          -0.985
+        ],
+        "coord": [
+          -1.7185304273044561e-16,
+          0,
+          1.4060703496127373e-16
+        ],
+        "bounds": [
+          [
+            -0.09999999999999988,
+            0.09999999999999988
+          ],
+          [
+            -0.10000000000000009,
+            0.10000000000000009
+          ]
+        ],
+        "inside": true,
+        "eligible": false,
+        "reversibleOrigin": [
+          2.017812810239004,
+          1.385,
+          -1.6149713370771788
+        ],
+        "limit": 1
+      }
+    },
+    "allowanceLeft": 0.19999999999999996,
+    "actualReceipt": null
+  },
+  "fixed": {
+    "valve": [
+      3.18,
+      1.19,
+      -3.02
+    ],
+    "facePoint": [
+      2.70874559916415,
+      1.275,
+      -1.6698519455661416
+    ],
+    "range": 1.4325520860334153,
+    "combinedBudget": 1.28,
+    "shortfall": 0.1525520860334153,
+    "after280": 1.1525520860334153,
+    "after500": 0.9325520860334153,
+    "finite": {
+      "lateral": 1.343373037168551,
+      "vertical": 0.08499999999999996,
+      "plane": -0.49023398720124534
+    },
+    "installedCloth": null
+  },
+  "bellows": {
+    "slices": [
+      {
+        "role": "Near actual elevation office",
+        "rolePairing": "ordered documentary side-by-side; signed incidence-to-owner office binding NIL",
+        "id": 0,
+        "angle": 0,
+        "section": [
+          [
+            2.69,
+            2.09,
+            -1.035
+          ],
+          [
+            3.31,
+            2.09,
+            -1.035
+          ],
+          [
+            3.31,
+            2.71,
+            -1.035
+          ],
+          [
+            2.69,
+            2.71,
+            -1.035
+          ],
+          [
+            2.69,
+            2.09,
+            -1.035
+          ]
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "sectionB": [
+          [
+            5.6899999999999995,
+            3.9849999999999994,
+            -1.69
+          ],
+          [
+            6.3100000000000005,
+            3.9849999999999994,
+            -1.69
+          ],
+          [
+            6.3100000000000005,
+            3.9849999999999994,
+            -2.31
+          ],
+          [
+            5.6899999999999995,
+            3.9849999999999994,
+            -2.31
+          ],
+          [
+            5.6899999999999995,
+            3.9849999999999994,
+            -1.69
+          ]
+        ],
+        "opening": [
+          [
+            2.91,
+            2.339796437659033,
+            -1.0100000000000002
+          ],
+          [
+            3.09,
+            2.339796437659033,
+            -1.0100000000000002
+          ],
+          [
+            3.09,
+            2.4797964376590325,
+            -1.0100000000000002
+          ],
+          [
+            2.91,
+            2.4797964376590325,
+            -1.0100000000000002
+          ],
+          [
+            2.91,
+            2.339796437659033,
+            -1.0100000000000002
+          ]
+        ],
+        "openingB": [
+          [
+            5.91,
+            4.01,
+            -1.9397964376590329
+          ],
+          [
+            6.09,
+            4.01,
+            -1.9397964376590329
+          ],
+          [
+            6.09,
+            4.01,
+            -2.0797964376590325
+          ],
+          [
+            5.91,
+            4.01,
+            -2.0797964376590325
+          ],
+          [
+            5.91,
+            4.01,
+            -1.9397964376590329
+          ]
+        ],
+        "native": {
+          "o": [
+            3,
+            1.63,
+            -3
+          ],
+          "target": [
+            3,
+            2.4,
+            -1.035
+          ],
+          "oB": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "targetB": [
+            6,
+            3.9849999999999994,
+            -2
+          ],
+          "direction": [
+            0,
+            0.3648459458403098,
+            0.9310679007483231
+          ],
+          "directionB": [
+            0,
+            0.9310679007483231,
+            -0.3648459458403098
+          ],
+          "elevation": 21.398102257410237,
+          "rise": 0.77,
+          "incidences": [
+            {
+              "face": "Glass NEAR",
+              "t": 1.0005089058524173,
+              "depth": 2.111553838790786,
+              "point": [
+                3,
+                2.400391857506361,
+                -1.034
+              ],
+              "B": [
+                6,
+                3.9859999999999998,
+                -2.000391857506361
+              ],
+              "reverseParameter": -0.0005089058524172518,
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "normalB": [
+                0,
+                -1,
+                0
+              ],
+              "signedIncidence": -0.9310679007483231,
+              "margin": 0.6496081424936389,
+              "reversedDirection": [
+                0,
+                -0.3648459458403098,
+                -0.9310679007483231
+              ],
+              "reverse": [
+                3,
+                2.4003918575063614,
+                -1.034
+              ]
+            },
+            {
+              "face": "Glass REAR",
+              "t": 1.005089058524173,
+              "depth": 2.121220158500408,
+              "point": [
+                3,
+                2.403918575063613,
+                -1.0250000000000001
+              ],
+              "B": [
+                6,
+                3.994999999999999,
+                -2.0039185750636133
+              ],
+              "reverseParameter": -0.0050890585241729624,
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "normalB": [
+                0,
+                1,
+                0
+              ],
+              "signedIncidence": 0.9310679007483231,
+              "margin": 0.6460814249363867,
+              "reversedDirection": [
+                0,
+                -0.3648459458403098,
+                -0.9310679007483231
+              ],
+              "reverse": [
+                3,
+                2.403918575063613,
+                -1.0250000000000001
+              ]
+            },
+            {
+              "face": "Monitor registered front",
+              "t": 1.0127226463104326,
+              "depth": 2.1373306913497783,
+              "point": [
+                3,
+                2.409796437659033,
+                -1.0099999999999998
+              ],
+              "B": [
+                6,
+                4.01,
+                -2.009796437659033
+              ],
+              "reverseParameter": -0.012722646310432628,
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "normalB": [
+                0,
+                -1,
+                0
+              ],
+              "signedIncidence": -0.9310679007483231,
+              "margin": 0.8902035623409668,
+              "reversedDirection": [
+                0,
+                -0.3648459458403098,
+                -0.9310679007483231
+              ],
+              "reverse": [
+                3,
+                2.409796437659033,
+                -1.0099999999999998
+              ]
+            }
+          ],
+          "window": {
+            "min": [
+              2.91,
+              2.339796437659033
+            ],
+            "max": [
+              3.09,
+              2.4797964376590325
+            ],
+            "inside": true,
+            "above": -0.0699999999999994,
+            "margin": 0.0699999999999994
+          }
+        },
+        "common": {
+          "o": [
+            3,
+            1.63,
+            -3
+          ],
+          "target": [
+            3,
+            2.4,
+            -1
+          ],
+          "oB": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "targetB": [
+            6,
+            4.02,
+            -2
+          ],
+          "direction": [
+            0,
+            0.35929173774214684,
+            0.933225292836745
+          ],
+          "directionB": [
+            0,
+            0.933225292836745,
+            -0.35929173774214684
+          ],
+          "elevation": 21.05670559070478,
+          "rise": 0.77,
+          "incidences": [
+            {
+              "face": "Glass NEAR",
+              "t": 0.983,
+              "depth": 2.1066724349314487,
+              "point": [
+                3,
+                2.38691,
+                -1.034
+              ],
+              "B": [
+                6,
+                3.9859999999999998,
+                -1.98691
+              ],
+              "reverseParameter": 0.017000000000000015,
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "normalB": [
+                0,
+                -1,
+                0
+              ],
+              "signedIncidence": -0.933225292836745,
+              "margin": 0.6369099999999999,
+              "reversedDirection": [
+                0,
+                -0.35929173774214684,
+                -0.933225292836745
+              ],
+              "reverse": [
+                3,
+                2.38691,
+                -1.034
+              ]
+            },
+            {
+              "face": "Glass REAR",
+              "t": 0.9875,
+              "depth": 2.116316408438256,
+              "point": [
+                3,
+                2.3903749999999997,
+                -1.025
+              ],
+              "B": [
+                6,
+                3.9949999999999997,
+                -1.9903749999999998
+              ],
+              "reverseParameter": 0.012499999999999956,
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "normalB": [
+                0,
+                1,
+                0
+              ],
+              "signedIncidence": 0.933225292836745,
+              "margin": 0.6403749999999997,
+              "reversedDirection": [
+                0,
+                -0.35929173774214684,
+                -0.933225292836745
+              ],
+              "reverse": [
+                3,
+                2.390375,
+                -1.025
+              ]
+            },
+            {
+              "face": "Monitor registered front",
+              "t": 0.995,
+              "depth": 2.132389697616268,
+              "point": [
+                3,
+                2.39615,
+                -1.01
+              ],
+              "B": [
+                6,
+                4.01,
+                -1.99615
+              ],
+              "reverseParameter": 0.0050000000000000044,
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "normalB": [
+                0,
+                -1,
+                0
+              ],
+              "signedIncidence": -0.933225292836745,
+              "margin": 0.89615,
+              "reversedDirection": [
+                0,
+                -0.35929173774214684,
+                -0.933225292836745
+              ],
+              "reverse": [
+                3,
+                2.39615,
+                -1.01
+              ]
+            }
+          ],
+          "window": {
+            "min": [
+              2.91,
+              2.339796437659033
+            ],
+            "max": [
+              3.09,
+              2.4797964376590325
+            ],
+            "inside": true,
+            "above": -0.08364643765903246,
+            "margin": 0.05635356234096722
+          }
+        },
+        "sectionParameter": 0.9825,
+        "returnSectionParameter": 0.01749999999999996,
+        "YTTrial": null,
+        "actualElevationReceipt": null,
+        "physicalFan": null
+      },
+      {
+        "role": "Down-under originating actual elevation office",
+        "rolePairing": "ordered documentary side-by-side; signed incidence-to-owner office binding NIL",
+        "id": 1,
+        "angle": 12,
+        "section": [
+          [
+            2.7164414031120954,
+            2.09,
+            -0.7834268541105112
+          ],
+          [
+            3.3228929155670546,
+            2.09,
+            -0.9123321024175219
+          ],
+          [
+            3.3228929155670546,
+            2.71,
+            -0.9123321024175219
+          ],
+          [
+            2.7164414031120954,
+            2.71,
+            -0.7834268541105112
+          ],
+          [
+            2.7164414031120954,
+            2.09,
+            -0.7834268541105112
+          ]
+        ],
+        "basis": [
+          [
+            0.9781476007338057,
+            0,
+            -0.20791169081775931
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.20791169081775931,
+            0,
+            0.9781476007338057
+          ]
+        ],
+        "sectionB": [
+          [
+            5.716441403112095,
+            4.236573145889489,
+            -1.69
+          ],
+          [
+            6.322892915567055,
+            4.107667897582478,
+            -1.69
+          ],
+          [
+            6.322892915567055,
+            4.107667897582478,
+            -2.31
+          ],
+          [
+            5.716441403112095,
+            4.236573145889489,
+            -2.31
+          ],
+          [
+            5.716441403112095,
+            4.236573145889489,
+            -1.69
+          ]
+        ],
+        "opening": [
+          [
+            2.9281856205033465,
+            2.271995441019255,
+            -1.01
+          ],
+          [
+            3.1081856205033462,
+            2.271995441019255,
+            -1.01
+          ],
+          [
+            3.1081856205033462,
+            2.4119954410192546,
+            -1.01
+          ],
+          [
+            2.9281856205033465,
+            2.4119954410192546,
+            -1.01
+          ],
+          [
+            2.9281856205033465,
+            2.271995441019255,
+            -1.01
+          ]
+        ],
+        "openingB": [
+          [
+            5.9281856205033465,
+            4.01,
+            -1.871995441019255
+          ],
+          [
+            6.108185620503346,
+            4.01,
+            -1.871995441019255
+          ],
+          [
+            6.108185620503346,
+            4.01,
+            -2.0119954410192546
+          ],
+          [
+            5.9281856205033465,
+            4.01,
+            -2.0119954410192546
+          ],
+          [
+            5.9281856205033465,
+            4.01,
+            -1.871995441019255
+          ]
+        ],
+        "native": {
+          "o": [
+            3,
+            1.63,
+            -3
+          ],
+          "target": [
+            3.019667159339575,
+            2.4,
+            -0.8478794782640166
+          ],
+          "oB": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "targetB": [
+            6.0196671593395745,
+            4.172120521735983,
+            -2
+          ],
+          "direction": [
+            0.008604036589075947,
+            0.3368614683594492,
+            0.9415149078421912
+          ],
+          "directionB": [
+            0.008604036589075947,
+            0.9415149078421912,
+            -0.3368614683594492
+          ],
+          "elevation": 19.68577269496139,
+          "rise": 0.77,
+          "incidences": [
+            {
+              "face": "Glass NEAR",
+              "t": 0.9135176121150262,
+              "depth": 2.0881241323154116,
+              "point": [
+                3.0179662964369744,
+                2.33340856132857,
+                -1.034
+              ],
+              "B": [
+                6.017966296436974,
+                3.9859999999999998,
+                -1.9334085613285703
+              ],
+              "reverseParameter": 0.08648238788497375,
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "normalB": [
+                0,
+                -1,
+                0
+              ],
+              "signedIncidence": -0.9415149078421912,
+              "margin": 0.5834085613285702,
+              "reversedDirection": [
+                -0.008604036589075947,
+                -0.3368614683594492,
+                -0.9415149078421912
+              ],
+              "reverse": [
+                3.0179662964369744,
+                2.33340856132857,
+                -1.034
+              ]
+            },
+            {
+              "face": "Glass REAR",
+              "t": 0.9176995340423078,
+              "depth": 2.0976831949760624,
+              "point": [
+                3.0180485429618638,
+                2.336628641212577,
+                -1.025
+              ],
+              "B": [
+                6.018048542961864,
+                3.9949999999999997,
+                -1.936628641212577
+              ],
+              "reverseParameter": 0.08230046595769225,
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "normalB": [
+                0,
+                1,
+                0
+              ],
+              "signedIncidence": 0.9415149078421912,
+              "margin": 0.586628641212577,
+              "reversedDirection": [
+                -0.008604036589075947,
+                -0.3368614683594492,
+                -0.9415149078421912
+              ],
+              "reverse": [
+                3.0180485429618638,
+                2.336628641212577,
+                -1.0249999999999997
+              ]
+            },
+            {
+              "face": "Monitor registered front",
+              "t": 0.92466940392111,
+              "depth": 2.113614966077146,
+              "point": [
+                3.0181856205033464,
+                2.3419954410192547,
+                -1.01
+              ],
+              "B": [
+                6.018185620503346,
+                4.01,
+                -1.9419954410192548
+              ],
+              "reverseParameter": 0.07533059607889003,
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "normalB": [
+                0,
+                -1,
+                0
+              ],
+              "signedIncidence": -0.9415149078421912,
+              "margin": 0.8419954410192547,
+              "reversedDirection": [
+                -0.008604036589075947,
+                -0.3368614683594492,
+                -0.9415149078421912
+              ],
+              "reverse": [
+                3.0181856205033464,
+                2.3419954410192547,
+                -1.01
+              ]
+            }
+          ],
+          "window": {
+            "min": [
+              2.9281856205033465,
+              2.271995441019255
+            ],
+            "max": [
+              3.1081856205033462,
+              2.4119954410192546
+            ],
+            "inside": true,
+            "above": -0.06999999999999984,
+            "margin": 0.06999999999999984
+          }
+        },
+        "common": {
+          "o": [
+            3,
+            1.63,
+            -3
+          ],
+          "target": [
+            3,
+            2.4,
+            -1
+          ],
+          "oB": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "targetB": [
+            6,
+            4.02,
+            -2
+          ],
+          "direction": [
+            0,
+            0.35929173774214684,
+            0.933225292836745
+          ],
+          "directionB": [
+            0,
+            0.933225292836745,
+            -0.35929173774214684
+          ],
+          "elevation": 21.05670559070478,
+          "rise": 0.77,
+          "incidences": [
+            {
+              "face": "Glass NEAR",
+              "t": 0.983,
+              "depth": 2.1066724349314487,
+              "point": [
+                3,
+                2.38691,
+                -1.034
+              ],
+              "B": [
+                6,
+                3.9859999999999998,
+                -1.98691
+              ],
+              "reverseParameter": 0.017000000000000015,
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "normalB": [
+                0,
+                -1,
+                0
+              ],
+              "signedIncidence": -0.933225292836745,
+              "margin": 0.6369099999999999,
+              "reversedDirection": [
+                0,
+                -0.35929173774214684,
+                -0.933225292836745
+              ],
+              "reverse": [
+                3,
+                2.38691,
+                -1.034
+              ]
+            },
+            {
+              "face": "Glass REAR",
+              "t": 0.9875,
+              "depth": 2.116316408438256,
+              "point": [
+                3,
+                2.3903749999999997,
+                -1.025
+              ],
+              "B": [
+                6,
+                3.9949999999999997,
+                -1.9903749999999998
+              ],
+              "reverseParameter": 0.012499999999999956,
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "normalB": [
+                0,
+                1,
+                0
+              ],
+              "signedIncidence": 0.933225292836745,
+              "margin": 0.6403749999999997,
+              "reversedDirection": [
+                0,
+                -0.35929173774214684,
+                -0.933225292836745
+              ],
+              "reverse": [
+                3,
+                2.390375,
+                -1.025
+              ]
+            },
+            {
+              "face": "Monitor registered front",
+              "t": 0.995,
+              "depth": 2.132389697616268,
+              "point": [
+                3,
+                2.39615,
+                -1.01
+              ],
+              "B": [
+                6,
+                4.01,
+                -1.99615
+              ],
+              "reverseParameter": 0.0050000000000000044,
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "normalB": [
+                0,
+                -1,
+                0
+              ],
+              "signedIncidence": -0.933225292836745,
+              "margin": 0.89615,
+              "reversedDirection": [
+                0,
+                -0.35929173774214684,
+                -0.933225292836745
+              ],
+              "reverse": [
+                3,
+                2.39615,
+                -1.01
+              ]
+            }
+          ],
+          "window": {
+            "min": [
+              2.9281856205033465,
+              2.271995441019255
+            ],
+            "max": [
+              3.1081856205033462,
+              2.4119954410192546
+            ],
+            "inside": true,
+            "above": -0.015845441019254558,
+            "margin": 0.015845441019254558
+          }
+        },
+        "sectionParameter": 1.0781504527515098,
+        "returnSectionParameter": -0.07815045275150978,
+        "YTTrial": null,
+        "actualElevationReceipt": null,
+        "physicalFan": null
+      },
+      {
+        "role": "Down-under upstanding actual elevation office",
+        "rolePairing": "ordered documentary side-by-side; signed incidence-to-owner office binding NIL",
+        "id": 2,
+        "angle": 24,
+        "section": [
+          [
+            2.794609996252453,
+            2.09,
+            -0.5428486618782817
+          ],
+          [
+            3.3610081799908653,
+            2.09,
+            -0.7950253805852778
+          ],
+          [
+            3.3610081799908653,
+            2.71,
+            -0.7950253805852778
+          ],
+          [
+            2.794609996252453,
+            2.71,
+            -0.5428486618782817
+          ],
+          [
+            2.794609996252453,
+            2.09,
+            -0.5428486618782817
+          ]
+        ],
+        "basis": [
+          [
+            0.9135454576426009,
+            0,
+            -0.40673664307580015
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.40673664307580015,
+            0,
+            0.9135454576426009
+          ]
+        ],
+        "sectionB": [
+          [
+            5.794609996252452,
+            4.477151338121718,
+            -1.69
+          ],
+          [
+            6.361008179990865,
+            4.224974619414722,
+            -1.69
+          ],
+          [
+            6.361008179990865,
+            4.224974619414722,
+            -2.31
+          ],
+          [
+            5.794609996252452,
+            4.477151338121718,
+            -2.31
+          ],
+          [
+            5.794609996252452,
+            4.477151338121718,
+            -1.69
+          ]
+        ],
+        "opening": [
+          [
+            2.976424668390522,
+            2.2173395974096324,
+            -1.01
+          ],
+          [
+            3.156424668390522,
+            2.2173395974096324,
+            -1.01
+          ],
+          [
+            3.156424668390522,
+            2.357339597409632,
+            -1.01
+          ],
+          [
+            2.976424668390522,
+            2.357339597409632,
+            -1.01
+          ],
+          [
+            2.976424668390522,
+            2.2173395974096324,
+            -1.01
+          ]
+        ],
+        "openingB": [
+          [
+            5.976424668390522,
+            4.01,
+            -1.8173395974096325
+          ],
+          [
+            6.156424668390522,
+            4.01,
+            -1.8173395974096325
+          ],
+          [
+            6.156424668390522,
+            4.01,
+            -1.9573395974096321
+          ],
+          [
+            5.976424668390522,
+            4.01,
+            -1.9573395974096321
+          ],
+          [
+            5.976424668390522,
+            4.01,
+            -1.8173395974096325
+          ]
+        ],
+        "native": {
+          "o": [
+            3,
+            1.63,
+            -3
+          ],
+          "target": [
+            3.077809088121659,
+            2.4,
+            -0.6689370212317798
+          ],
+          "oB": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "targetB": [
+            6.0778090881216595,
+            4.35106297876822,
+            -2
+          ],
+          "direction": [
+            0.03167893280171877,
+            0.31349523360541,
+            0.9490612117894365
+          ],
+          "directionB": [
+            0.03167893280171877,
+            0.9490612117894365,
+            -0.31349523360541
+          ],
+          "elevation": 18.269996299767293,
+          "rise": 0.77,
+          "incidences": [
+            {
+              "face": "Glass NEAR",
+              "t": 0.8433920567169202,
+              "depth": 2.0715207571207603,
+              "point": [
+                3.065623566862194,
+                2.2794118836720285,
+                -1.034
+              ],
+              "B": [
+                6.065623566862194,
+                3.9859999999999998,
+                -1.8794118836720286
+              ],
+              "reverseParameter": 0.1566079432830798,
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "normalB": [
+                0,
+                -1,
+                0
+              ],
+              "signedIncidence": -0.9490612117894365,
+              "margin": 0.5294118836720285,
+              "reversedDirection": [
+                -0.03167893280171877,
+                -0.31349523360541,
+                -0.9490612117894365
+              ],
+              "reverse": [
+                3.065623566862194,
+                2.2794118836720285,
+                -1.0340000000000003
+              ]
+            },
+            {
+              "face": "Glass REAR",
+              "t": 0.8472529562644545,
+              "depth": 2.0810038124687193,
+              "point": [
+                3.065923979935317,
+                2.28238477632363,
+                -1.025
+              ],
+              "B": [
+                6.065923979935317,
+                3.9949999999999997,
+                -1.8823847763236299
+              ],
+              "reverseParameter": 0.15274704373554548,
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "normalB": [
+                0,
+                1,
+                0
+              ],
+              "signedIncidence": 0.9490612117894365,
+              "margin": 0.5323847763236298,
+              "reversedDirection": [
+                -0.03167893280171877,
+                -0.31349523360541,
+                -0.9490612117894365
+              ],
+              "reverse": [
+                3.065923979935317,
+                2.28238477632363,
+                -1.0250000000000001
+              ]
+            },
+            {
+              "face": "Monitor registered front",
+              "t": 0.8536877888436781,
+              "depth": 2.096808904715317,
+              "point": [
+                3.066424668390522,
+                2.287339597409632,
+                -1.01
+              ],
+              "B": [
+                6.066424668390522,
+                4.01,
+                -1.8873395974096323
+              ],
+              "reverseParameter": 0.14631221115632187,
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "normalB": [
+                0,
+                -1,
+                0
+              ],
+              "signedIncidence": -0.9490612117894365,
+              "margin": 0.7873395974096322,
+              "reversedDirection": [
+                -0.03167893280171877,
+                -0.31349523360541,
+                -0.9490612117894365
+              ],
+              "reverse": [
+                3.066424668390522,
+                2.287339597409632,
+                -1.0100000000000002
+              ]
+            }
+          ],
+          "window": {
+            "min": [
+              2.976424668390522,
+              2.2173395974096324
+            ],
+            "max": [
+              3.156424668390522,
+              2.357339597409632
+            ],
+            "inside": true,
+            "above": -0.06999999999999984,
+            "margin": 0.06999999999999984
+          }
+        },
+        "common": {
+          "o": [
+            3,
+            1.63,
+            -3
+          ],
+          "target": [
+            3,
+            2.4,
+            -1
+          ],
+          "oB": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "targetB": [
+            6,
+            4.02,
+            -2
+          ],
+          "direction": [
+            0,
+            0.35929173774214684,
+            0.933225292836745
+          ],
+          "directionB": [
+            0,
+            0.933225292836745,
+            -0.35929173774214684
+          ],
+          "elevation": 21.05670559070478,
+          "rise": 0.77,
+          "incidences": [
+            {
+              "face": "Glass NEAR",
+              "t": 0.983,
+              "depth": 2.1066724349314487,
+              "point": [
+                3,
+                2.38691,
+                -1.034
+              ],
+              "B": [
+                6,
+                3.9859999999999998,
+                -1.98691
+              ],
+              "reverseParameter": 0.017000000000000015,
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "normalB": [
+                0,
+                -1,
+                0
+              ],
+              "signedIncidence": -0.933225292836745,
+              "margin": 0.6369099999999999,
+              "reversedDirection": [
+                0,
+                -0.35929173774214684,
+                -0.933225292836745
+              ],
+              "reverse": [
+                3,
+                2.38691,
+                -1.034
+              ]
+            },
+            {
+              "face": "Glass REAR",
+              "t": 0.9875,
+              "depth": 2.116316408438256,
+              "point": [
+                3,
+                2.3903749999999997,
+                -1.025
+              ],
+              "B": [
+                6,
+                3.9949999999999997,
+                -1.9903749999999998
+              ],
+              "reverseParameter": 0.012499999999999956,
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "normalB": [
+                0,
+                1,
+                0
+              ],
+              "signedIncidence": 0.933225292836745,
+              "margin": 0.6403749999999997,
+              "reversedDirection": [
+                0,
+                -0.35929173774214684,
+                -0.933225292836745
+              ],
+              "reverse": [
+                3,
+                2.390375,
+                -1.025
+              ]
+            },
+            {
+              "face": "Monitor registered front",
+              "t": 0.995,
+              "depth": 2.132389697616268,
+              "point": [
+                3,
+                2.39615,
+                -1.01
+              ],
+              "B": [
+                6,
+                4.01,
+                -1.99615
+              ],
+              "reverseParameter": 0.0050000000000000044,
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "normalB": [
+                0,
+                -1,
+                0
+              ],
+              "signedIncidence": -0.933225292836745,
+              "margin": 0.89615,
+              "reversedDirection": [
+                0,
+                -0.35929173774214684,
+                -0.933225292836745
+              ],
+              "reverse": [
+                3,
+                2.39615,
+                -1.01
+              ]
+            }
+          ],
+          "window": {
+            "min": [
+              2.976424668390522,
+              2.2173395974096324
+            ],
+            "max": [
+              3.156424668390522,
+              2.357339597409632
+            ],
+            "inside": false,
+            "above": 0.03881040259036794,
+            "margin": -0.03881040259036794
+          }
+        },
+        "sectionParameter": 1.1828529083888413,
+        "returnSectionParameter": -0.18285290838884127,
+        "YTTrial": null,
+        "actualElevationReceipt": null,
+        "physicalFan": null
+      },
+      {
+        "role": "YT PRETEND elevation office",
+        "rolePairing": "ordered documentary side-by-side; signed incidence-to-owner office binding NIL",
+        "id": 3,
+        "angle": 36,
+        "section": [
+          [
+            2.9210894368063136,
+            2.09,
+            -0.32377984472610744
+          ],
+          [
+            3.422679973318781,
+            2.09,
+            -0.6882067011474408
+          ],
+          [
+            3.422679973318781,
+            2.71,
+            -0.6882067011474408
+          ],
+          [
+            2.9210894368063136,
+            2.71,
+            -0.32377984472610744
+          ],
+          [
+            2.9210894368063136,
+            2.09,
+            -0.32377984472610744
+          ]
+        ],
+        "basis": [
+          [
+            0.8090169943749475,
+            0,
+            -0.5877852522924731
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.5877852522924731,
+            0,
+            0.8090169943749475
+          ]
+        ],
+        "sectionB": [
+          [
+            5.921089436806314,
+            4.696220155273892,
+            -1.69
+          ],
+          [
+            6.422679973318781,
+            4.331793298852559,
+            -1.69
+          ],
+          [
+            6.422679973318781,
+            4.331793298852559,
+            -2.31
+          ],
+          [
+            5.921089436806314,
+            4.696220155273892,
+            -2.31
+          ],
+          [
+            5.921089436806314,
+            4.696220155273892,
+            -1.69
+          ]
+        ],
+        "opening": [
+          [
+            3.0471490138189186,
+            2.1743928897113816,
+            -1.01
+          ],
+          [
+            3.2271490138189183,
+            2.1743928897113816,
+            -1.01
+          ],
+          [
+            3.2271490138189183,
+            2.3143928897113812,
+            -1.01
+          ],
+          [
+            3.0471490138189186,
+            2.3143928897113812,
+            -1.01
+          ],
+          [
+            3.0471490138189186,
+            2.1743928897113816,
+            -1.01
+          ]
+        ],
+        "openingB": [
+          [
+            6.047149013818919,
+            4.01,
+            -1.7743928897113816
+          ],
+          [
+            6.227149013818918,
+            4.01,
+            -1.7743928897113816
+          ],
+          [
+            6.227149013818918,
+            4.01,
+            -1.9143928897113813
+          ],
+          [
+            6.047149013818919,
+            4.01,
+            -1.9143928897113813
+          ],
+          [
+            6.047149013818919,
+            4.01,
+            -1.7743928897113816
+          ]
+        ],
+        "native": {
+          "o": [
+            3,
+            1.63,
+            -3
+          ],
+          "target": [
+            3.1718847050625474,
+            2.4,
+            -0.5059932729367741
+          ],
+          "oB": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "targetB": [
+            6.171884705062547,
+            4.514006727063226,
+            -2
+          ],
+          "direction": [
+            0.06570968555123632,
+            0.2943627698348166,
+            0.9534321144999954
+          ],
+          "directionB": [
+            0.06570968555123632,
+            0.9534321144999954,
+            -0.2943627698348166
+          ],
+          "elevation": 17.119330204043372,
+          "rise": 0.77,
+          "incidences": [
+            {
+              "face": "Glass NEAR",
+              "t": 0.7882897743082791,
+              "depth": 2.062024102293871,
+              "point": [
+                3.1354949553608007,
+                2.2369831262173747,
+                -1.034
+              ],
+              "B": [
+                6.135494955360801,
+                3.9859999999999998,
+                -1.8369831262173748
+              ],
+              "reverseParameter": 0.21171022569172093,
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "normalB": [
+                0,
+                -1,
+                0
+              ],
+              "signedIncidence": -0.9534321144999954,
+              "margin": 0.4869831262173747,
+              "reversedDirection": [
+                -0.06570968555123632,
+                -0.2943627698348166,
+                -0.9534321144999954
+              ],
+              "reverse": [
+                3.1354949553608007,
+                2.2369831262173747,
+                -1.0339999999999998
+              ]
+            },
+            {
+              "face": "Glass REAR",
+              "t": 0.791898425360555,
+              "depth": 2.0714636836370266,
+              "point": [
+                3.1361152272825947,
+                2.2397617875276272,
+                -1.0250000000000001
+              ],
+              "B": [
+                6.136115227282595,
+                3.994999999999999,
+                -1.8397617875276273
+              ],
+              "reverseParameter": 0.208101574639445,
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "normalB": [
+                0,
+                1,
+                0
+              ],
+              "signedIncidence": 0.9534321144999954,
+              "margin": 0.4897617875276272,
+              "reversedDirection": [
+                -0.06570968555123632,
+                -0.2943627698348166,
+                -0.9534321144999954
+              ],
+              "reverse": [
+                3.1361152272825947,
+                2.2397617875276272,
+                -1.025
+              ]
+            },
+            {
+              "face": "Monitor registered front",
+              "t": 0.7979128437810149,
+              "depth": 2.0871963192089535,
+              "point": [
+                3.1371490138189184,
+                2.2443928897113814,
+                -1.01
+              ],
+              "B": [
+                6.137149013818918,
+                4.01,
+                -1.8443928897113815
+              ],
+              "reverseParameter": 0.2020871562189851,
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "normalB": [
+                0,
+                -1,
+                0
+              ],
+              "signedIncidence": -0.9534321144999954,
+              "margin": 0.7443928897113814,
+              "reversedDirection": [
+                -0.06570968555123632,
+                -0.2943627698348166,
+                -0.9534321144999954
+              ],
+              "reverse": [
+                3.137149013818918,
+                2.2443928897113814,
+                -1.0099999999999998
+              ]
+            }
+          ],
+          "window": {
+            "min": [
+              3.0471490138189186,
+              2.1743928897113816
+            ],
+            "max": [
+              3.2271490138189183,
+              2.3143928897113812
+            ],
+            "inside": true,
+            "above": -0.06999999999999984,
+            "margin": 0.06999999999999984
+          }
+        },
+        "common": {
+          "o": [
+            3,
+            1.63,
+            -3
+          ],
+          "target": [
+            3,
+            2.4,
+            -1
+          ],
+          "oB": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "targetB": [
+            6,
+            4.02,
+            -2
+          ],
+          "direction": [
+            0,
+            0.35929173774214684,
+            0.933225292836745
+          ],
+          "directionB": [
+            0,
+            0.933225292836745,
+            -0.35929173774214684
+          ],
+          "elevation": 21.05670559070478,
+          "rise": 0.77,
+          "incidences": [
+            {
+              "face": "Glass NEAR",
+              "t": 0.983,
+              "depth": 2.1066724349314487,
+              "point": [
+                3,
+                2.38691,
+                -1.034
+              ],
+              "B": [
+                6,
+                3.9859999999999998,
+                -1.98691
+              ],
+              "reverseParameter": 0.017000000000000015,
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "normalB": [
+                0,
+                -1,
+                0
+              ],
+              "signedIncidence": -0.933225292836745,
+              "margin": 0.6369099999999999,
+              "reversedDirection": [
+                0,
+                -0.35929173774214684,
+                -0.933225292836745
+              ],
+              "reverse": [
+                3,
+                2.38691,
+                -1.034
+              ]
+            },
+            {
+              "face": "Glass REAR",
+              "t": 0.9875,
+              "depth": 2.116316408438256,
+              "point": [
+                3,
+                2.3903749999999997,
+                -1.025
+              ],
+              "B": [
+                6,
+                3.9949999999999997,
+                -1.9903749999999998
+              ],
+              "reverseParameter": 0.012499999999999956,
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "normalB": [
+                0,
+                1,
+                0
+              ],
+              "signedIncidence": 0.933225292836745,
+              "margin": 0.6403749999999997,
+              "reversedDirection": [
+                0,
+                -0.35929173774214684,
+                -0.933225292836745
+              ],
+              "reverse": [
+                3,
+                2.390375,
+                -1.025
+              ]
+            },
+            {
+              "face": "Monitor registered front",
+              "t": 0.995,
+              "depth": 2.132389697616268,
+              "point": [
+                3,
+                2.39615,
+                -1.01
+              ],
+              "B": [
+                6,
+                4.01,
+                -1.99615
+              ],
+              "reverseParameter": 0.0050000000000000044,
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "normalB": [
+                0,
+                -1,
+                0
+              ],
+              "signedIncidence": -0.933225292836745,
+              "margin": 0.89615,
+              "reversedDirection": [
+                0,
+                -0.35929173774214684,
+                -0.933225292836745
+              ],
+              "reverse": [
+                3,
+                2.39615,
+                -1.01
+              ]
+            }
+          ],
+          "window": {
+            "min": [
+              3.0471490138189186,
+              2.1743928897113816
+            ],
+            "max": [
+              3.2271490138189183,
+              2.3143928897113812
+            ],
+            "inside": false,
+            "above": 0.08175711028861876,
+            "margin": -0.08175711028861876
+          }
+        },
+        "sectionParameter": 1.3094441376024124,
+        "returnSectionParameter": -0.3094441376024124,
+        "YTTrial": {
+          "before": {
+            "o": [
+              3,
+              1.63,
+              -3
+            ],
+            "target": [
+              3.1718847050625474,
+              2.4,
+              -0.5059932729367741
+            ],
+            "oB": [
+              6,
+              2.0199999999999996,
+              -1.23
+            ],
+            "targetB": [
+              6.171884705062547,
+              4.514006727063226,
+              -2
+            ],
+            "direction": [
+              0.06570968555123632,
+              0.2943627698348166,
+              0.9534321144999954
+            ],
+            "directionB": [
+              0.06570968555123632,
+              0.9534321144999954,
+              -0.2943627698348166
+            ],
+            "elevation": 17.119330204043372,
+            "rise": 0.77,
+            "incidences": [
+              {
+                "face": "Glass NEAR",
+                "t": 0.7882897743082791,
+                "depth": 2.062024102293871,
+                "point": [
+                  3.1354949553608007,
+                  2.2369831262173747,
+                  -1.034
+                ],
+                "B": [
+                  6.135494955360801,
+                  3.9859999999999998,
+                  -1.8369831262173748
+                ],
+                "reverseParameter": 0.21171022569172093,
+                "normal": [
+                  0,
+                  0,
+                  -1
+                ],
+                "normalB": [
+                  0,
+                  -1,
+                  0
+                ],
+                "signedIncidence": -0.9534321144999954,
+                "margin": 0.4869831262173747,
+                "reversedDirection": [
+                  -0.06570968555123632,
+                  -0.2943627698348166,
+                  -0.9534321144999954
+                ],
+                "reverse": [
+                  3.1354949553608007,
+                  2.2369831262173747,
+                  -1.0339999999999998
+                ]
+              },
+              {
+                "face": "Glass REAR",
+                "t": 0.791898425360555,
+                "depth": 2.0714636836370266,
+                "point": [
+                  3.1361152272825947,
+                  2.2397617875276272,
+                  -1.0250000000000001
+                ],
+                "B": [
+                  6.136115227282595,
+                  3.994999999999999,
+                  -1.8397617875276273
+                ],
+                "reverseParameter": 0.208101574639445,
+                "normal": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "signedIncidence": 0.9534321144999954,
+                "margin": 0.4897617875276272,
+                "reversedDirection": [
+                  -0.06570968555123632,
+                  -0.2943627698348166,
+                  -0.9534321144999954
+                ],
+                "reverse": [
+                  3.1361152272825947,
+                  2.2397617875276272,
+                  -1.025
+                ]
+              },
+              {
+                "face": "Monitor registered front",
+                "t": 0.7979128437810149,
+                "depth": 2.0871963192089535,
+                "point": [
+                  3.1371490138189184,
+                  2.2443928897113814,
+                  -1.01
+                ],
+                "B": [
+                  6.137149013818918,
+                  4.01,
+                  -1.8443928897113815
+                ],
+                "reverseParameter": 0.2020871562189851,
+                "normal": [
+                  0,
+                  0,
+                  -1
+                ],
+                "normalB": [
+                  0,
+                  -1,
+                  0
+                ],
+                "signedIncidence": -0.9534321144999954,
+                "margin": 0.7443928897113814,
+                "reversedDirection": [
+                  -0.06570968555123632,
+                  -0.2943627698348166,
+                  -0.9534321144999954
+                ],
+                "reverse": [
+                  3.137149013818918,
+                  2.2443928897113814,
+                  -1.0099999999999998
+                ]
+              }
+            ],
+            "window": {
+              "min": [
+                3.0471490138189186,
+                2.1743928897113816
+              ],
+              "max": [
+                3.2271490138189183,
+                2.3143928897113812
+              ],
+              "inside": true,
+              "above": -0.06999999999999984,
+              "margin": 0.06999999999999984
+            }
+          },
+          "after": {
+            "o": [
+              3,
+              1.63,
+              -3
+            ],
+            "target": [
+              3.1718847050625474,
+              2.4499999999999997,
+              -0.5059932729367741
+            ],
+            "oB": [
+              6,
+              2.0199999999999996,
+              -1.23
+            ],
+            "targetB": [
+              6.171884705062547,
+              4.514006727063226,
+              -2.05
+            ],
+            "direction": [
+              0.0653312547840907,
+              0.3116718785622031,
+              0.9479411728909359
+            ],
+            "directionB": [
+              0.0653312547840907,
+              0.9479411728909359,
+              -0.3116718785622031
+            ],
+            "elevation": 18.1600145752002,
+            "rise": 0.8199999999999998,
+            "incidences": [
+              {
+                "face": "Glass NEAR",
+                "t": 0.7882897743082791,
+                "depth": 2.073968360298446,
+                "point": [
+                  3.1354949553608007,
+                  2.2763976149327885,
+                  -1.034
+                ],
+                "B": [
+                  6.135494955360801,
+                  3.9859999999999998,
+                  -1.8763976149327886
+                ],
+                "reverseParameter": 0.21171022569172093,
+                "normal": [
+                  0,
+                  0,
+                  -1
+                ],
+                "normalB": [
+                  0,
+                  -1,
+                  0
+                ],
+                "signedIncidence": -0.9479411728909359,
+                "margin": 0.5263976149327885,
+                "reversedDirection": [
+                  -0.0653312547840907,
+                  -0.3116718785622031,
+                  -0.9479411728909359
+                ],
+                "reverse": [
+                  3.1354949553608007,
+                  2.2763976149327885,
+                  -1.0339999999999998
+                ]
+              },
+              {
+                "face": "Glass REAR",
+                "t": 0.791898425360555,
+                "depth": 2.083462620340504,
+                "point": [
+                  3.1361152272825947,
+                  2.279356708795655,
+                  -1.0250000000000001
+                ],
+                "B": [
+                  6.136115227282595,
+                  3.994999999999999,
+                  -1.879356708795655
+                ],
+                "reverseParameter": 0.208101574639445,
+                "normal": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "signedIncidence": 0.9479411728909359,
+                "margin": 0.529356708795655,
+                "reversedDirection": [
+                  -0.0653312547840907,
+                  -0.3116718785622031,
+                  -0.9479411728909359
+                ],
+                "reverse": [
+                  3.1361152272825947,
+                  2.279356708795655,
+                  -1.025
+                ]
+              },
+              {
+                "face": "Monitor registered front",
+                "t": 0.7979128437810149,
+                "depth": 2.099286387077267,
+                "point": [
+                  3.1371490138189184,
+                  2.2842885319004322,
+                  -1.01
+                ],
+                "B": [
+                  6.137149013818918,
+                  4.01,
+                  -1.8842885319004323
+                ],
+                "reverseParameter": 0.2020871562189851,
+                "normal": [
+                  0,
+                  0,
+                  -1
+                ],
+                "normalB": [
+                  0,
+                  -1,
+                  0
+                ],
+                "signedIncidence": -0.9479411728909359,
+                "margin": 0.7842885319004322,
+                "reversedDirection": [
+                  -0.0653312547840907,
+                  -0.3116718785622031,
+                  -0.9479411728909359
+                ],
+                "reverse": [
+                  3.137149013818918,
+                  2.284288531900432,
+                  -1.0099999999999998
+                ]
+              }
+            ],
+            "window": {
+              "min": [
+                3.0471490138189186,
+                2.1743928897113816
+              ],
+              "max": [
+                3.2271490138189183,
+                2.3143928897113812
+              ],
+              "inside": true,
+              "above": -0.030104357810949,
+              "margin": 0.030104357810949
+            }
+          },
+          "detachedUP": 0.05,
+          "returnTarget": [
+            3.1718847050625474,
+            2.4,
+            -0.5059932729367741
+          ],
+          "actual": null
+        },
+        "actualElevationReceipt": null,
+        "physicalFan": null
+      }
+    ],
+    "knownPlanes": [
+      {
+        "id": "Glass NEAR",
+        "z": -1.034,
+        "x": [
+          2.2,
+          3.8
+        ],
+        "y": [
+          1.75,
+          3.05
+        ],
+        "n": [
+          0,
+          0,
+          -1
+        ]
+      },
+      {
+        "id": "Glass REAR",
+        "z": -1.025,
+        "x": [
+          2.2,
+          3.8
+        ],
+        "y": [
+          1.75,
+          3.05
+        ],
+        "n": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "Monitor registered front",
+        "z": -1.01,
+        "x": [
+          1.8,
+          4.2
+        ],
+        "y": [
+          1.5,
+          3.3
+        ],
+        "n": [
+          0,
+          0,
+          -1
+        ]
+      }
+    ],
+    "glassDifference": 0.009,
+    "earlierSignedIncidence": 0.009625,
+    "particularizing": 0.01,
+    "halves": [
+      0.005,
+      0.005
+    ],
+    "bumpAlternatives": [
+      {
+        "24": "BIG",
+        "36": "LITTLE"
+      },
+      {
+        "24": "LITTLE",
+        "36": "BIG"
+      }
+    ]
+  },
+  "drawbridge": {
+    "samples": [
+      {
+        "t": 0,
+        "h": 0,
+        "ordinalNative": true
+      },
+      {
+        "t": 0.125,
+        "h": 0.021875000000000002,
+        "ordinalNative": false
+      },
+      {
+        "t": 0.25,
+        "h": 0.037500000000000006,
+        "ordinalNative": true
+      },
+      {
+        "t": 0.375,
+        "h": 0.04687500000000001,
+        "ordinalNative": false
+      },
+      {
+        "t": 0.5,
+        "h": 0.05,
+        "ordinalNative": true
+      },
+      {
+        "t": 0.625,
+        "h": 0.046875,
+        "ordinalNative": false
+      },
+      {
+        "t": 0.75,
+        "h": 0.037500000000000006,
+        "ordinalNative": true
+      },
+      {
+        "t": 0.875,
+        "h": 0.021875000000000002,
+        "ordinalNative": false
+      },
+      {
+        "t": 1,
+        "h": 0,
+        "ordinalNative": true
+      }
+    ],
+    "sumInterior": 0.125,
+    "helix": 0.125,
+    "crest": 0.05,
+    "remaining": 0.025,
+    "verifiedContinuous": false,
+    "step": {
+      "min": 1.17,
+      "max": 1.32,
+      "sixth": 1.23,
+      "mid": 1.275,
+      "trialInterior": 1.29,
+      "flatPreparedMark": 1.23,
+      "actualMark": null,
+      "allowed": "inclusive prospective comparison only",
+      "travel": "choice−1.23 in local UP; B −Z′",
+      "checks": [
+        {
+          "y": 1.169,
+          "eligible": false,
+          "delta": null
+        },
+        {
+          "y": 1.17,
+          "eligible": true,
+          "delta": -0.06000000000000005
+        },
+        {
+          "y": 1.23,
+          "eligible": true,
+          "delta": 0
+        },
+        {
+          "y": 1.275,
+          "eligible": true,
+          "delta": 0.04499999999999993
+        },
+        {
+          "y": 1.29,
+          "eligible": true,
+          "delta": 0.06000000000000005
+        },
+        {
+          "y": 1.32,
+          "eligible": true,
+          "delta": 0.09000000000000008
+        },
+        {
+          "y": 1.321,
+          "eligible": false,
+          "delta": null
+        }
+      ]
+    }
+  },
+  "raw": {
+    "ALCOVE": null,
+    "GLASS": null,
+    "POINTING-BAR": null,
+    "JOINED-I": null,
+    "COB-RAIL": null,
+    "HALFReceipt": null,
+    "actualFromThere": null,
+    "purchasedStitching": null,
+    "actualStep": null
+  },
+  "crossChecks": {
+    "headA": {
+      "candidate": [
+        3,
+        1.5465197123293954,
+        -1.4957763820213803
+      ],
+      "target": [
+        3,
+        1.0300348699291573,
+        -2.0395993381116884
+      ],
+      "targetB": [
+        6,
+        2.980400661888311,
+        -0.6300348699291572
+      ],
+      "budget": 1,
+      "positive": 0.75,
+      "fixedOrigin": 1.697232279,
+      "side": "negative to positive, detached",
+      "face": [
+        0.1,
+        0.1
+      ],
+      "loadedRoad": null
+    },
+    "xxvi": {
+      "candidate": [
+        3.5,
+        1,
+        -3.5
+      ],
+      "candidateB": [
+        6.5,
+        1.5199999999999996,
+        -0.6
+      ],
+      "target": [
+        4.5,
+        1,
+        -3.5
+      ],
+      "targetB": [
+        7.5,
+        1.5199999999999996,
+        -0.6
+      ],
+      "positive": 1,
+      "generousFixedBudget": 1.5,
+      "fixedTangentialMiss": 0.5,
+      "wrongDepth": 0.01,
+      "loadedRoad": null
+    },
+    "tailB": {
+      "sections": [
+        [
+          [
+            3,
+            1.5465197123293954,
+            -1.4957763820213803
+          ],
+          [
+            3,
+            1.5084287647460777,
+            -1.5358835255704035
+          ],
+          [
+            3,
+            1.4510691634216148,
+            -1.602545359767819
+          ],
+          [
+            3,
+            1.3970495954194686,
+            -1.6719413991038392
+          ],
+          [
+            3,
+            1.346500198610511,
+            -1.743904462441329
+          ],
+          [
+            3,
+            1.2995427509192592,
+            -1.818261184457488
+          ],
+          [
+            3,
+            1.2562903769501883,
+            -1.8948324332960997
+          ],
+          [
+            3,
+            1.2540596878826673,
+            -1.8992776993539597
+          ]
+        ],
+        [
+          [
+            3,
+            1.2540596878826673,
+            -1.8992776993539597
+          ],
+          [
+            3,
+            1.2168472754606496,
+            -1.973433742111863
+          ],
+          [
+            3,
+            1.1813084683369401,
+            -2.053875753467179
+          ],
+          [
+            3,
+            1.1497595716782518,
+            -2.135964675510804
+          ],
+          [
+            3,
+            1.122276589539993,
+            -2.219502748839396
+          ],
+          [
+            3,
+            1.0989257308333593,
+            -2.3042887229172337
+          ],
+          [
+            3,
+            1.0847057747390347,
+            -2.36798054855777
+          ]
+        ]
+      ],
+      "sectionsB": [
+        [
+          [
+            6,
+            3.5242236179786195,
+            -1.1465197123293955
+          ],
+          [
+            6,
+            3.4841164744295963,
+            -1.1084287647460775
+          ],
+          [
+            6,
+            3.4174546402321804,
+            -1.051069163421615
+          ],
+          [
+            6,
+            3.3480586008961604,
+            -0.9970495954194686
+          ],
+          [
+            6,
+            3.2760955375586707,
+            -0.9465001986105109
+          ],
+          [
+            6,
+            3.2017388155425115,
+            -0.8995427509192592
+          ],
+          [
+            6,
+            3.1251675667039,
+            -0.8562903769501883
+          ],
+          [
+            6,
+            3.12072230064604,
+            -0.8540596878826673
+          ]
+        ],
+        [
+          [
+            6,
+            3.12072230064604,
+            -0.8540596878826673
+          ],
+          [
+            6,
+            3.0465662578881365,
+            -0.8168472754606496
+          ],
+          [
+            6,
+            2.9661242465328206,
+            -0.7813084683369401
+          ],
+          [
+            6,
+            2.8840353244891954,
+            -0.7497595716782518
+          ],
+          [
+            6,
+            2.8004972511606034,
+            -0.7222765895399931
+          ],
+          [
+            6,
+            2.715711277082766,
+            -0.6989257308333593
+          ],
+          [
+            6,
+            2.6520194514422295,
+            -0.6847057747390347
+          ]
+        ]
+      ],
+      "reverse": [
+        [
+          [
+            3,
+            1.0847057747390347,
+            -2.36798054855777
+          ],
+          [
+            3,
+            1.0989257308333593,
+            -2.3042887229172337
+          ],
+          [
+            3,
+            1.122276589539993,
+            -2.219502748839396
+          ],
+          [
+            3,
+            1.1497595716782518,
+            -2.135964675510804
+          ],
+          [
+            3,
+            1.1813084683369401,
+            -2.053875753467179
+          ],
+          [
+            3,
+            1.2168472754606496,
+            -1.973433742111863
+          ],
+          [
+            3,
+            1.2540596878826673,
+            -1.8992776993539597
+          ]
+        ],
+        [
+          [
+            3,
+            1.2540596878826673,
+            -1.8992776993539597
+          ],
+          [
+            3,
+            1.2562903769501883,
+            -1.8948324332960997
+          ],
+          [
+            3,
+            1.2995427509192592,
+            -1.818261184457488
+          ],
+          [
+            3,
+            1.346500198610511,
+            -1.743904462441329
+          ],
+          [
+            3,
+            1.3970495954194686,
+            -1.6719413991038392
+          ],
+          [
+            3,
+            1.4510691634216148,
+            -1.602545359767819
+          ],
+          [
+            3,
+            1.5084287647460777,
+            -1.5358835255704035
+          ],
+          [
+            3,
+            1.5465197123293954,
+            -1.4957763820213803
+          ]
+        ]
+      ],
+      "lengths": [
+        0.49999999999999983,
+        0.5000000000000002
+      ],
+      "endpoint": [
+        3,
+        1.0847057747390347,
+        -2.36798054855777
+      ],
+      "endpointB": [
+        6,
+        2.6520194514422295,
+        -0.6847057747390347
+      ],
+      "chord": 0.9869205748570409,
+      "initialTangentTrialMiss": 0.27035796502101084,
+      "signedParentOrigin": 1,
+      "extentGuard": [
+        1,
+        1.001
+      ],
+      "pipeEdge": {
+        "forwardT": 0.06666666666666667,
+        "reverseT": 0.9333333333333333,
+        "pointA": [
+          1.929867624,
+          3.635,
+          -2.26462553
+        ],
+        "faces": [
+          "cb:yt-pipe/cell/27/5/face/4",
+          "cb:yt-pipe/cell/27/6/face/4"
+        ],
+        "interiorMargin": 0,
+        "reverseIncidence": -0.134403734,
+        "forwardIncidence": 0.134403734
+      },
+      "loadedRoad": null
+    }
+  }
+}
