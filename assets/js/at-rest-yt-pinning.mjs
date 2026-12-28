@@ -60,8 +60,13 @@ export function ytPinning({tag, button, select, labeled, point}) {
       status.textContent = "Elect the exact File and enter a positive measure with its unit."
       return
     }
-    if (measures.get(key)?.binding && !current.file.marks) {
-      status.textContent = "Order withheld. The last qualified measure stays held."
+    const appointed = measures.get(key)
+    if (appointed?.binding) {
+      status.textContent = appointed.amount === amount && appointed.units === units && appointed.originName === originPick.value
+        ? "Original appointment retained. Road visit unchanged."
+        : "This election retains its original appointment. BACK to appointed measure restores the fields."
+      restoreFields()
+      renderMeasure()
       return
     }
     const origin = result?.original[originPick.value]
@@ -78,7 +83,14 @@ export function ytPinning({tag, button, select, labeled, point}) {
     reference = "Square Axle PRETEND · conversion NIL"
     renderMeasure()
   })
+  function restoreFields() {
+    const saved = measures.get(key)
+    measure.value = saved?.amount ?? ""
+    unit.value = saved?.units ?? ""
+    originPick.value = saved?.originName ?? "seat"
+  }
   const returnMeasure = button("BACK to appointed measure", () => {
+    restoreFields()
     reference = "originating reference"
     renderMeasure()
   })
@@ -354,8 +366,7 @@ export function ytPinning({tag, button, select, labeled, point}) {
         ring.style.display = displaced.style.display = "none"
         reference = "originating reference"
         key = identity
-        measure.value = measures.get(key)?.amount ?? ""
-        unit.value = measures.get(key)?.units ?? ""
+        restoreFields()
         if (reopen) queueMicrotask(() => { if (!result && host.open) previewAt() })
       }
       current = packet
