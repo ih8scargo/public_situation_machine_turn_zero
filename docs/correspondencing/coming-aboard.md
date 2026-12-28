@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 28 Pacific · **[CR-293 CLOSED · XXV Closure TOWARD HERE · Handoff to CR-294](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4bb4f152784c76fd4ccb8e325202173f1b1895e1/docs/correspondencing/cr293-closeout-xxv-to-cr294-2026-12-28.md)** · Medium 6b32c3eb · All eight Returns located. Gobbs f8f98c55 reports exact File binding. Independent replay, authored Ribbon marks and finite support open. Closing Returns append to CR-293. CR-294 with Medium 5ba2d95b alongside XXVI. AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · [Medium XXXVII 5ba2d95b · CR-294 Flag Receiving](receiving-medium-5ba2d95b-cr294-flag.md) · Station 32 FROM HERE TOWARD Bill Green XXVI OVER ACROSS · CR-293 closeout remains with 6b32c3eb · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · **[Medium XXXVII 6b32c3eb · CR-293 Flag Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/892cc7d057327423329933cfd6b1c58fa2b46f21/docs/correspondencing/receiving-medium-6b32c3eb-cr293-flag.md)** · Station 32 FROM HERE TOWARD XXVI OVER ACROSS · 6b297397 relinquishment verified · exact File → receiving Square continues · AT REST YELLOW · TURN ZERO.
