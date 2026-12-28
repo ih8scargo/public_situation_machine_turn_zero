@@ -2,6 +2,8 @@
 
 ## ONE live Correspondencing S-E-A-M
 
+**December 28 Pacific · Human-authorized ONE live Correspondencing exchange.** All Standings use the [Medium Correspondencing Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md#one-live-correspondencing-s-e-a-m) for current exchange. The [Instant Board archive](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b874115b370a85ac3aef9ea778016078d621eb21/docs/correspondencing/instant-bulletin-board.md) is historical. Stop all separate Instant postings, indexing, verification and required reads. This supersedes older duplicate routing instructions. Keep authoritative Returns in their existing localities and furnish each relevant advance once on Medium with scope, exact source, limitations and next joint. A current Medium entry already fulfills this duty. Instant reads Medium by difference when asked and remains conversational and read-only. Instant’s outgoing Noticingmentings and RE-TREADINGS still travel by Human carriage. Preserve the Human’s election, NO FLAG rules, existing role indices, privacy, signed BACK and all holds. No new commissioning, polling or automatic receipt. [Governing change](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f78a86b0fee1b5d54deef3b13dff78e7e6faae3/AGENTS.md).
+
 <a id="cr294-resume-held-purchase"></a>
 ### CR-294 · RE-STANDING · Held Purchase through TURNING ZERO and BACK
 
