@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+[Station 30 · CR-292 TWO PUFFINGS · continuing Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c06f5fc5495d34eb432ab2a52170a2a64bab52fa/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-puffings-station-30.md)
+
 [Station 30 · Independent conjoint FIVE Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/67777e2834f1ec275bc4c474320985834844b220/docs/correspondencing/inspectioning-er-mobs-cr292-conjoint-five-worked-return.md) · [Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/67777e2834f1ec275bc4c474320985834844b220/docs/architecture/constitutional-invariants/rounds/independent-cr292-conjoint-five/return.json) · Served b53f38bd. Original /01 P recovered on both charts. Valve hit, Collar parallel. Card TWO withdrawal verified both directions. Material support HELD.
 
 [Station 30 · CR-292 conjoint FIVE · continuing Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5404fc40cb8ef66a67ace00a062820a054e757a8/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-conjoint-five-station-30.md)
