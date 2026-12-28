@@ -235,7 +235,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoundaboutGallery do
     }
   end
 
-  defp collar(chart) do
+  def collar(chart) do
     [pocket | _] = CardThreshold.source()["pockets"]
     {:new, plane} = TraversalingPurchase.ordinary_projection(%{}, pocket, [0, 0], 0)
     reference = %{"plane" => plane}

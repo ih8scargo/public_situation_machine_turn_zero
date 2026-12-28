@@ -159,7 +159,9 @@ export function mountScoop(root,signal) {
   const output=find("output")
   const reading=find("[data-reading]")
   const choice = [trial, view, side, time]
-  let entering
+  const summary = find("summary")
+  const capture = () => choice.map(control => control.value)
+  let entering = capture()
   function render(returned = false) {
     if (!root.open) return
     const gap=trial.value==="cut"
@@ -184,16 +186,19 @@ export function mountScoop(root,signal) {
       signed(rimDistance-radius)+" at "+fixed(critical*180/PI)+"°. Ground +0.050000 at entry, Pan +0.200000 at finish. " +
       "The local sweep has its own Seat datum. The supporting ledge and the joint to the GAP remain held."
   }
+  summary.addEventListener("click", () => {
+    if (!root.open) entering = capture()
+  }, {signal})
   root.addEventListener("toggle", () => {
-    entering = root.open ? choice.map(control => control.value) : undefined
+    if (!root.open) entering = capture()
     render()
   }, {signal})
   root.addEventListener("input", () => render(), {signal})
   find("[data-scoop-return]").addEventListener("click", () => {
-    if (!entering) return
+    if (!root.open) return
     choice.forEach((control, index) => { control.value = entering[index] })
     render(true)
-    root.querySelector("summary").focus()
+    summary.focus()
   }, {signal})
   render()
 }

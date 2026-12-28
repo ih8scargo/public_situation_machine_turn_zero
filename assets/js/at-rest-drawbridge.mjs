@@ -40,6 +40,14 @@ export function drawbridgeCourse() {
   marks.dataset.drawbridgeMarks = ""
   const table = node("p")
   const halves = node("p")
+  const passage = node("div")
+  passage.dataset.halfPassageway = ""
+  const compareHalf = node("button", "Regard HALF from 27 → 28")
+  const returnHalf = node("button", "Return 28 → 27")
+  for (const button of [compareHalf, returnHalf]) button.type = "button"
+  returnHalf.disabled = true
+  compareHalf.onclick = () => request(packet?.choice ? "preview" : "read", false, true)
+  returnHalf.onclick = () => request(packet?.choice ? "preview" : "read", false, false)
   const filed = node("p")
   const glass = node("div")
 
@@ -58,7 +66,7 @@ export function drawbridgeCourse() {
   host.append(summary, station.label,
     node("p", "1.17 through 1.32 · SIXTH 1.23 · Collar midpoint 1.275 · SEVENTH 1.32."),
     row, table, position, direction.label, ...controls, status, marks,
-    node("h4", "HALF and prepared ONE"), halves,
+    node("h4", "HALF and prepared ONE"), halves, compareHalf, returnHalf, passage,
     node("h4", "Bellows Camera through finite Glass"), slice.label, filed, glass)
 
   let latest
@@ -67,9 +75,11 @@ export function drawbridgeCourse() {
   let pending
   let available = false
 
-  function request(operation, focus = false) {
+  function request(operation, focus = false, passageChange = null) {
     if (!available || pending || !host.open) return
-    if (operation === "preview" && !Number.isFinite(elevation.valueAsNumber)) {
+    const priorChoice = passageChange == null ? null : packet?.choice
+    const height = priorChoice?.elevation ?? elevation.valueAsNumber
+    if (operation === "preview" && !Number.isFinite(height)) {
       status.textContent = "Choose a finite elevation before PRETEND."
       return
     }
@@ -77,7 +87,9 @@ export function drawbridgeCourse() {
     const active = pending = {}
     const choice = {station:Number(station.field.value), operation, chart:latest.chart,
       holding:signed?.holding, occasion:signed?.occasion,
-      elevation:elevation.valueAsNumber || 0, direction:direction.field.value}
+      elevation:height || 0, direction:priorChoice?.direction ?? direction.field.value,
+      passage: passageChange ?? ((operation === "read" || operation === "preview") && Boolean(packet?.passage)),
+      passage_side:direction.field.value}
     latest.commands.drawbridge(choice, reply => {
       if (active !== pending) return
       pending = null
@@ -95,6 +107,13 @@ export function drawbridgeCourse() {
         return
       }
       render()
+      if (passageChange !== null) {
+        status.textContent = passageChange
+          ? "27 → 28 · detached HALF and ONE FROM THERE."
+          : "28 → 27 · original locality retained."
+        if (!passageChange) compareHalf.focus({preventScroll:true})
+        return
+      }
       const feedback = {
         preview: "PRETEND STEP · original COB mark retained.",
         withhold: "STEP withheld. Original comparison restored.",
@@ -116,7 +135,25 @@ export function drawbridgeCourse() {
     halves.textContent = h.offices.map(half =>
       `${half.office} ${half.extent} · ${half.endpoints.map(point).join(" → ")} · actual ${point(half.actual)}`).join(". ") +
       `. Shared ${point(h.shared)} · prepared ONE ${number(h.prepared_one)} · chord ${number(h.chord)} · inverse ${h.inverse?.map(point).join(" → ") ?? "NIL"}. Separate curved comparison · developed ${number(h.curved_comparison.developed)} · chord ${number(h.curved_comparison.chord)}. Entering HALF and Road receipt NIL. ${h.first_missing}`
+    renderPassage(packet.passage)
     renderSlice()
+  }
+
+  function renderPassage(reading) {
+    returnHalf.disabled = !reading
+    passage.replaceChildren()
+    if (!reading) return
+    const r = reading
+    const one = r.succeeding
+    const finite = hit => hit
+      ? `${hit.allowed ? "inside within ONE" : "refused"} · travel ${number(hit.parameter)} · signed incidence ${number(hit.signed)} · point ${point(hit.point)}`
+      : "refused · parallel"
+    passage.append(
+      node("p", `27 → 28 · FIRST TOUCH ${r.parent_occurred_at}. Station addresses ${r.stations.map(s => `${s.station} (${s.id})`).join(" → ")}. Curved source ${r.source} at ${point(r.original)} starts ${r.first_stock.state === "start_inside" ? "inside Monitor stock" : r.first_stock.state}. First stock boundary ${point(r.first_stock.events[0]?.point)}.`),
+      node("p", `Preceding filed SEAM HALF ${number(r.inherited.developed)} · chord ${number(r.inherited.chord)} · shared curved joint ${point(r.shared)}. Entering HALF ${number(r.entering.developed)} · chord ${number(r.entering.chord)} · terminal ${point(one.origin)} · signed terminal tangent ${point(r.terminal_tangent)}. Curved ONE chord ${number(r.chord)}. Seated joint ${point(r.seated_joint)} · separation ${number(r.joint_distance)}. Road receipt, operative Loop and supported side NIL. ${r.first_missing}`),
+      node("p", `PRETEND ONE FROM THERE · new origin ${point(one.origin)} · ${one.side === "here" ? "HERE" : "OVER ACROSS"} · direction ${point(one.direction)}. Finite trial face ${one.boundary.map(point).join(" → ")}. Positive control ${finite(one.positive)}. Reversed face ${finite(one.wrong_side)}. Fixed original origin ${finite(one.fixed_origin)}. Actual Stitching Purchase NIL.`),
+      node("p", `Archived Cloth ${r.cloth.archived} · gap ${number(r.cloth.separation)} · lateral ${number(r.cloth.lateral)} · vertical ${number(r.cloth.vertical)} · fixed-origin shortfall ${number(r.cloth.fixed_shortfall)}. Inverse 28 → 27 restores ${point(one.returned_start)} then ${point(one.inverse_parent)} from local parent ${point(one.parent_in_new_frame)}. The original FIRST TOUCH and COB mark are retained.`)
+    )
   }
 
   function renderSlice() {
@@ -136,6 +173,7 @@ export function drawbridgeCourse() {
     latest?.commands.paintDrawbridge(null)
     status.textContent = row.textContent = marks.textContent = ""
     table.textContent = halves.textContent = filed.textContent = glass.textContent = ""
+    renderPassage(null)
     host.open = false
   }
 
