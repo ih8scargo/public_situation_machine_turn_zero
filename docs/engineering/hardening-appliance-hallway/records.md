@@ -1849,3 +1849,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-292 · Station 29 · EARLINE FROM HERE, FROM HERE · Tail B.** [Human-appointed recovery Receiving](earline-tail-cr292-eye-recovery-receiving.md)
 - **CR-292 · Station 29 · Tail B.** [EYE BAR and reciprocal withdrawal Worked Return](earline-tail-cr292-eye-recovery-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-eye-recovery/return.json)
+
+- **Station 29 · CR-292 · Tail B** · [Five conjoint Relationings Receiving](earline-tail-cr292-conjoint-five-receiving.md)
