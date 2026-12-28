@@ -1726,3 +1726,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Bill Green XXVI · CR-292 · TWO PUFFINGS and SIXTEEN Relationings at Station 25
 
 [Receiving](bill-xxii-janusite-atlas/cr292-two-puffings-receiving-xxvi.md) · [Signed Return TOWARD Gobbs and 32](bill-xxii-janusite-atlas/cr292-two-puffings-signed-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-two-puffings/return.json). Signed first-touch HALFs, eight Roomings and Pocketing, six directed references, fixed Gallery comparison, sixteen transforms and the twenty native facings. Fresh mounted and connected operation remains HELD. 49 focused native tests passed on `6f27bdfb`.
+
+## Bill Green XXVI · CR-292 · Transverse Groundward line at Station 25
+
+[Human clarification and workshop readback](bill-xxii-janusite-atlas/cr292-transverse-groundward-edge-clarification-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-transverse-groundward-edge/return.json). Observationary Netting uses the elected Pocketing's re-referenceable transverse Groundward line. The whole Crossing Square stands FROM DOWN UNDER only when the last edge clears in the signed frame. Screen halfway is unnecessary. AT REST YELLOW · TURN ZERO.
