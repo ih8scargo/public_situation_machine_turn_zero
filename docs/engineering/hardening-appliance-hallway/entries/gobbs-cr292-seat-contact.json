@@ -1,0 +1,78 @@
+{
+  "office": "Gobbs FROM HERE · CR-292 Groundward SIX–FOUR–EIGHT",
+  "authority": {
+    "commit": "9687d4867c9a743ba311e3b2a8fca56ca9f638e6",
+    "path": "docs/correspondencing/cr292-two-seat-contact-squares-fifth-point-u13-horse-stanchion-all-eight-2026-12-27.md"
+  },
+  "antecedent": "3122a2a5c41c7707dcddc67299735ad03e3da595",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "gobbs-cr292-seat-contact"
+  },
+  "holds": [
+    "Keep the exact originating first receipt, FILE, TERM, TURN, original E and P, .01, Seat, Eye and earlier independent returns.",
+    "Keep recorded Wall and optical measurements as comparisons. Gallery input has no named Wall prerequisite or fixed count of screen views.",
+    "Preserve same-occurrence supported receiving mate, physical UPSTAGING, alternate Pocketing, general POOFING, finite last-edge and protected screen sweep, operative SOUNDING, material LOCK and acquisition as separate holds.",
+    "Preserve proposed Letter I language as proposal and preserve protection for all operative conditions.",
+    "Treat equal-unit 26/25 placement, maximum prospective amount, 360-degree dial and Grip as read-only comparisons until their distinct source, receiving support and execution qualify.",
+    "Retain the original P and occurrence; hold J repinning, physical second Pocketing support, fitted Footings and Class Bell SOUNDING until their signed witnesses qualify.",
+    "Keep the historical TWENTY-NINE count and fitted TENTH corner open independently while registering existing signed readback.",
+    "Four ordered CAP candidates and opposite envelope marks remain separate from appointed same-occurrence 1.750 pairs and fitted ROOMING/05 support.",
+    "Preserve archived contacts, opposite pitch, finite ROOMING trials and prepared U13 separately from each owner’s supported Fifth Point, W/M S-E-A-M, installed maximum, physical pressure and native B."
+  ],
+  "fitments": [
+    {
+      "id": "AC-01",
+      "affordmenting": "Read signed archived Seat contacts, prepared U13 and finite Door comparisons in inherited ordinary readers with exact Return and existing guards.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "affordmenting": "Read signed archived Seat contacts, prepared U13 and finite Door comparisons in inherited ordinary readers with exact Return and existing guards.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-31",
+      "affordmenting": "Read signed archived Seat contacts, prepared U13 and finite Door comparisons in inherited ordinary readers with exact Return and existing guards.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "affordmenting": "Read signed archived Seat contacts, prepared U13 and finite Door comparisons in inherited ordinary readers with exact Return and existing guards.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    }
+  ]
+}
