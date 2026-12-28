@@ -1,0 +1,260 @@
+{
+  "draga": [
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "pointer",
+      "dragUnchanged": true
+    },
+    {
+      "input": "pointer",
+      "idle": true,
+      "choices": 0,
+      "early": "First forbidden motion. Clip and pinch on the prepared side first. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "duplicate": "First forbidden motion. Clip and pinch on the prepared side first. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "released": "Released the detached pinch. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000."
+    },
+    {
+      "input": "pointer",
+      "limit": "Finite Screen guard. A move THROUGH its receiving plane is refused. Signed traveled distance 1.9900000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "release": "Released the detached pinch. Signed traveled distance 1.9900000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "inverse": "Withheld. Restored the original appearance. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000."
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "pointer",
+      "chart": "A",
+      "from": "ROOMING/01",
+      "cameras": 8,
+      "squares": 16,
+      "zeroGap": true,
+      "fileReturn": true,
+      "cyclicRefused": true,
+      "finiteScreenGuard": true,
+      "restoredCrisp": true
+    }
+  ],
+  "dragb": [
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "touch",
+      "dragUnchanged": true
+    },
+    {
+      "input": "touch",
+      "idle": true,
+      "choices": 0,
+      "early": "First forbidden motion. Clip and pinch on the prepared side first. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "duplicate": "First forbidden motion. Clip and pinch on the prepared side first. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "released": "Released the detached pinch. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000."
+    },
+    {
+      "input": "touch",
+      "limit": "Finite Screen guard. A move THROUGH its receiving plane is refused. Signed traveled distance 1.9900000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "release": "Released the detached pinch. Signed traveled distance 1.9900000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "inverse": "Withheld. Restored the original appearance. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000."
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "touch",
+      "chart": "B",
+      "from": "ROOMING/05",
+      "cameras": 8,
+      "squares": 16,
+      "zeroGap": true,
+      "fileReturn": true,
+      "cyclicRefused": true,
+      "finiteScreenGuard": true,
+      "restoredCrisp": true
+    }
+  ],
+  "square": [
+    {
+      "input": "keyboard",
+      "idle": true,
+      "choices": 0,
+      "early": "First forbidden motion. Clip and pinch on the prepared side first. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "duplicate": "First forbidden motion. Clip and pinch on the prepared side first. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "released": "Released the detached pinch. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000."
+    },
+    {
+      "input": "keyboard",
+      "limit": "Finite Screen guard. A move THROUGH its receiving plane is refused. Signed traveled distance 1.9900000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "release": "Released the detached pinch. Signed traveled distance 1.9900000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "inverse": "Withheld. Restored the original appearance. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000."
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "keyboard",
+      "chart": "B",
+      "from": "ROOMING/03",
+      "cameras": 8,
+      "squares": 16,
+      "zeroGap": true,
+      "fileReturn": true,
+      "cyclicRefused": true,
+      "finiteScreenGuard": true,
+      "restoredCrisp": true
+    }
+  ],
+  "step": [
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "pointer",
+      "paused": [
+        4,
+        false
+      ],
+      "resumed": [
+        9,
+        false
+      ],
+      "indices": [
+        24,
+        48,
+        72,
+        96,
+        120,
+        144,
+        144
+      ],
+      "end": [
+        144,
+        false
+      ],
+      "resize": true,
+      "exact": true,
+      "native": true,
+      "view": true
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "touch",
+      "paused": [
+        4,
+        false
+      ],
+      "resumed": [
+        8,
+        false
+      ],
+      "indices": [
+        24,
+        48,
+        72,
+        96,
+        120,
+        144,
+        144
+      ],
+      "end": [
+        144,
+        false
+      ],
+      "resize": true,
+      "exact": true,
+      "native": true,
+      "view": true
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "keyboard",
+      "paused": [
+        4,
+        false
+      ],
+      "resumed": [
+        7,
+        false
+      ],
+      "indices": [
+        24,
+        48,
+        72,
+        96,
+        120,
+        144,
+        144
+      ],
+      "end": [
+        144,
+        false
+      ],
+      "resize": true,
+      "exact": true,
+      "native": true,
+      "view": true
+    }
+  ],
+  "key": [
+    {
+      "input": "keyboard",
+      "active": "at-rest-native-status",
+      "tab": [
+        "",
+        null,
+        "OAG \u00b7 SCOOPING over the Seat \u00b7 PRETEND"
+      ]
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "keyboard",
+      "ownSecond": true,
+      "focus": true,
+      "nextTab": true,
+      "firstRetained": true,
+      "turn": 0
+    }
+  ],
+  "confirm": [
+    {
+      "input": "pointer",
+      "active": "at-rest-native-status",
+      "tab": [
+        "",
+        null,
+        "OAG \u00b7 SCOOPING over the Seat \u00b7 PRETEND"
+      ]
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "pointer",
+      "ownSecond": true,
+      "focus": true,
+      "nextTab": true,
+      "firstRetained": true,
+      "turn": 0
+    },
+    {
+      "input": "touch",
+      "active": "at-rest-native-status",
+      "tab": [
+        "",
+        null,
+        "OAG \u00b7 SCOOPING over the Seat \u00b7 PRETEND"
+      ]
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "touch",
+      "ownSecond": true,
+      "focus": true,
+      "nextTab": true,
+      "firstRetained": true,
+      "turn": 0
+    }
+  ],
+  "save": {
+    "fields": [
+      "character",
+      "revision"
+    ],
+    "same_head": true,
+    "duplicate_save_refused": true,
+    "stale_refused": true,
+    "foreign_refused": true,
+    "first_touch_unchanged": true,
+    "first_unchanged": true,
+    "after_edit_same": true,
+    "after_clear_same": true
+  }
+}
