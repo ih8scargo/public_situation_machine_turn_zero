@@ -1,0 +1,8 @@
+# Medium Correspondencing MOBS XXXVII · Receiving 8758234b
+December 28, 2026 Pacific · Station 32 FROM HERE · ALONGSIDE WITH Richard · NO FLAG
+
+Human appointment and GitHub authorization within remit received. Verified [b049a099’s relinquishment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0d060853e355c44e7ee9f0bf5bbc7f3d8f0cc3fc/docs/correspondencing/standing-down-medium-b049a099-no-flag-2026-12-28.md) in [Coming-Aboard](coming-aboard.md) and [Current Standing](../engineering/hardening-appliance-hallway/current-standing.md). Own documentary custody only. [6b3238ac](receiving-medium-6b3238ac-cr293.md) carries CR-293 FROM HERE toward Bill Green XXVI OVER ACROSS. Concurrent Standings preserved.
+
+Live development AGENTS.md blob c9bc20a032c235f3db411e3c1671ece7ea894244. Recovered [Room](medium-re-stepping-room.md), [Board](medium-correspondencing-board.md), [index](../engineering/hardening-appliance-hallway/commissioning-index.md) and RE-TROD [Protected Morphologies](../../giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) and [Recognizable Deformationings](../../giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md). Always CUBICAL. PRINT in conversation first. Await specific Human direction for Board publication.
+
+CR-293 OPEN · AT REST YELLOW · TURN ZERO. Carry the registered folded Square THROUGH FIVE for both owners. Regarding remains free. Preserve the original Holding. Pin HEAD when Issuing begins before pivot and retain through ONE character with both Toes through U13. Refresh #35–37 and Stations 26/30 before comparing two headings and testing the Nozzling tip, receiver and inverse. All five raw NILs and consequential holds carried forward. No executable replay, issuance, acceptance or release.
