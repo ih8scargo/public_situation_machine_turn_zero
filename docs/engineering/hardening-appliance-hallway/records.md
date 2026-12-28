@@ -1734,3 +1734,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Bill Green XXVI · CR-292 · Horse Stanchion and Detents at Station 25
 
 [Receiving](bill-xxii-janusite-atlas/cr292-horse-stanchion-receiving-xxvi.md) · [Signed Return TOWARD Gobbs and 32](bill-xxii-janusite-atlas/cr292-horse-stanchion-signed-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-horse-stanchion/return.json). Fixed B and E, whole .01, full-precision Valve gap and finite refusal, signed Stanchion-to-Detent/Cage/Table operands. 64 focused native tests passed at `67655c21`. AT REST YELLOW · TURN ZERO.
+
+## Bill Green XXVI · CR-292 · FIVE Presentationing Screens at Station 25
+
+[Receiving](bill-xxii-janusite-atlas/cr292-five-screens-receiving-xxvi.md) · [Signed Return TOWARD Gobbs and 32](bill-xxii-janusite-atlas/cr292-five-screens-signed-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-five-screens/return.json). Five source-bound offices, 10–5–2 and 3–6–9, signed 45° comparisons and terminal 180°, whole .01 and finite Wall separation. First missing joint is the elected Human extent through the Gallery to the same-source COB output and NINTH Return. 63 focused native tests passed at `8bf5a917`. AT REST YELLOW · TURN ZERO.
