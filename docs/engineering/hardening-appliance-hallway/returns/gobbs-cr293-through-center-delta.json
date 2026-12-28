@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "be5f607e8cb43457026767e1c1d77a058463ece7",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr293-through-center-delta.json"
+  },
+  "candidate": "901a44e96e7cf1273101d68d0ddd0aca0a58029d",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Read the same authorized File from the ordinary Gallery with exact Back."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Original FIRST TOUCH survives ordinary HALF and detached ONE, finite signed control and exact return."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "B-first /05 remains a defined refusal and owned /01 retains its lawful successor."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Current HALF passage, new STEP receiver, mounted support, authored Detent, fitted I and material TURN remain unqualified."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "18 focused native and 338 JavaScript tests, assets build and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "76bb096d867c4a87bd40992b82e8809ad12e1b25",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-through-center-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Ordinary 27 to 28, centered ONE and former forward control, finite .04 S-E-A-M, signed prospective pin, same line across PRETEND offices, fixed Stanchion, inverse, keyboard and first receipt at TURN ZERO.",
+      "evidence": {
+        "commit": "76bb096d867c4a87bd40992b82e8809ad12e1b25",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-through-center-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr293-through-center-delta",
+      "served": "901a44e96e7cf1273101d68d0ddd0aca0a58029d",
+      "check": "test/browser/cr293_through_center.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}

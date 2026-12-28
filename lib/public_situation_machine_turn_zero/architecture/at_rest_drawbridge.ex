@@ -34,7 +34,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDrawbridge do
          station when is_integer(station) and station in 24..28 <- params["station"],
          %{door: door} <- gallery,
          {:ok, choice} <- choice(params),
-         {:ok, passage} <- AtRestHalfPassageway.read(touch, chart, params) do
+         {:ok, passage} <- AtRestHalfPassageway.read(touch, chart, params, choice) do
       mark = AtRestStagePlate.standing_cob(cards, "A")
       sign = &CardRelationings.point(&1, chart)
       slice_offset = if choice, do: choice.elevation - @midpoint, else: 0
