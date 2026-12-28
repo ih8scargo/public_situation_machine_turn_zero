@@ -113,6 +113,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryCourse do
         ),
       separation: norm(sub(two.center, one.center)),
       table: table_read(table),
+      table_pockets: Enum.map([one, two], &table_read(&1.table_camera[chart])),
       local_first:
         if(own == gallery.door, do: List.first(InauguralComingAboard.pockets(gallery.door))),
       acquired_receiver: nil

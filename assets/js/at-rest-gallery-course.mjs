@@ -68,11 +68,11 @@ function mount(host, binding) {
     const view = latest.commands.camera()
     const row = packet.charts.A.tuple[latest.door]
     const expected = view.table
-      ? (view.pocket === "0" ? row.table.forward : null)
+      ? (view.pocket === "0" ? row.table.forward : row.table_pockets[Number(view.pocket) - 1]?.forward)
       : (view.pocket === "0" ? row.eye_target_direction : row.bearing)
     const measured = expected && Math.hypot(...view.forward.map((x, i) => x - expected[i]))
     sample.textContent = `Live A ${view.table ? "Table" : "seated"} Camera · origin (${point(view.position)}) · forward (${point(view.forward)}) · up (${point(view.up)}) · target (${point(view.target)}). ` +
-      `Forward vector residual ${measured === null ? "NIL for this target" : number(measured)}. Chart selection keeps this Camera.`
+      `Forward vector residual ${measured == null ? "NIL for this target" : number(measured)}. Chart selection keeps this Camera.`
   })
   const controls = [start, next, withhold, back, sampleCamera]
   box.replaceChildren(...controls, status, sample, report, residuals, detail)

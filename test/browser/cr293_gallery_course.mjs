@@ -159,6 +159,19 @@ try {
       assert.match(await five.textContent(), /Actual receiver and independent OUTSTANDING mark NIL/)
       await press(section.getByRole("button", {name:"Read current Camera"}))
       assert.match(await section.locator("[data-gallery-course-camera]").textContent(), /Live A seated Camera/)
+      await press(action("rooming-camera"))
+      await page.locator("#at-rest-rooming-pocketing").selectOption("2")
+      await page.waitForFunction(() => {
+        const node = document.querySelector("#at-rest-hook")
+        const app = window.liveSocket.owner(node).getHook(node).appliance
+        const active = app.roomingRegard
+        const exact = active.reading.gallery.pockets[1].table_camera.A.aimed.render
+        return app.camera.position.toArray().every((v, i) => Math.abs(v - exact.origin[i]) < 1e-8)
+          && app.camera.up.lengthSq() > 0
+      })
+      await press(section.getByRole("button", {name:"Read current Camera"}))
+      assert.match(await section.locator("[data-gallery-course-camera]").textContent(), /Live A Table Camera/)
+      assert.match(await section.locator("[data-gallery-course-camera]").textContent(), /Forward vector residual 0\./)
       const deflection = agar.locator("[data-deflectioning]")
       assert.equal(await deflection.count(), 1)
       const beforeResize = await five.textContent()
