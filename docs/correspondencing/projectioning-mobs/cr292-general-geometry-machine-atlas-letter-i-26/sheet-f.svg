@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="752" viewBox="0 0 1240 752" role="img" aria-labelledby="title desc">
+<title id="title">F · Held Square · Fold, XT/YT and .005 controls</title><desc id="desc">Local plan, fold-depth section and display distances</desc><style>
+text{font-family:system-ui,sans-serif;fill:#15283b}.title{font-size:29px;font-weight:700}.head{font-size:18px;font-weight:660}.label{font-size:15px}.small{font-size:13px}.mono{font-family:monospace;font-size:14px}.muted{font-size:13px;fill:#445b70}.panel{fill:#fff;stroke:#a3b5c5}.line,.dash,.green,.warm,.grid,.fine{fill:none;stroke-linejoin:round}.line{stroke:#205d92;stroke-width:2.1}.dash{stroke:#875711;stroke-width:2;stroke-dasharray:7 4}.green{stroke:#246c52;stroke-width:2}.warm{stroke:#9c3b44;stroke-width:2}.grid{stroke:#b3c2cf;stroke-width:1}.fine{stroke:#6b5198;stroke-width:1.6;stroke-dasharray:3 3}.mark{fill:#15283b}.gold{fill:#9a5621}
+</style><rect width="1240" height="752" fill="#f2f6fa"/>
+<text x="28" y="43" class="title">F · Held Square · Fold, XT/YT and .005 controls</text>
+<text x="29" y="70" class="muted">Machine Atlas · CR-292 · Station 26 · Local plan, fold-depth section and display distances</text>
+<rect x="28" y="91" width="581" height="421" rx="10" class="panel"/>
+<rect x="631" y="91" width="581" height="421" rx="10" class="panel"/>
+<text x="48" y="121" class="head">A square local plan · u / v</text>
+<text x="651" y="121" class="head">Fold section and five-step display comparison</text>
+<polyline class="line" points="147,436 443,436 443,176 147,176 147,436"/>
+<polyline class="dash" points="147,176 443,436"/>
+<polyline class="grid" points="147,436 443,176"/>
+<circle cx="295" cy="306" r="4" class="mark"/><text x="307" y="297" class="small">one center</text>
+<circle cx="147" cy="436" r="4" class="mark"/><text x="142" y="454" class="small">XT lower-left</text>
+<circle cx="443" cy="176" r="4" class="mark"/><text x="340" y="167" class="small">YT upper-right</text>
+<circle cx="335.05" cy="221.07" r="4" class="mark"/><text x="344.0485114108186" y="210.07340728303552" class="small">22.5° lever tip</text>
+<text x="48" y="476" class="muted">74 u and 65 v drawing units per underlying EX-TENT.</text>
+<polyline class="warm" points="747,258 864.59,310"/>
+<polyline class="grid" points="747,258 864.59,258"/>
+<polyline class="green" points="747,258 864.59,206"/>
+<text x="651" y="152" class="muted">Depth section enlarged: 5200 per local normal EX-TENT.</text>
+<text x="653" y="316" class="mono">ZERO   native 0.037831865   canvas 1.324398 px</text>
+<text x="653" y="340" class="mono">HALF   native 0.037703606   canvas 1.336899 px</text>
+<text x="653" y="364" class="mono">ONE   native 0.037606339   canvas 1.350093 px</text>
+<text x="653" y="388" class="mono">HALF   native 0.037703606   canvas 1.336899 px</text>
+<text x="653" y="412" class="mono">ZERO   native 0.037831865   canvas 1.324398 px</text>
+<text x="651" y="472" class="muted">Projected distance uses continuous coordinates before rasterization.</text>
+<rect x="28" y="527" width="1184" height="166" rx="10" class="panel"/>
+<text x="48" y="557" class="head">Independent trials, retained center and reversing fold</text>
+<text x="48" y="584" class="label">P held at (.0375,−.020), Q begins (.075,−.025). O→P 1.232135 px and initial P→Q 1.324398 px.</text>
+<text x="48" y="611" class="label">The direction of the moving-side bend is ±.438527193°. XT fixed and YT moving follow the trial's local sign rule.</text>
+<text x="48" y="638" class="label">.005 Across maps to (.070,−.135) logical px. .005 normal depth maps to (0,−.700) logical px.</text>
+<text x="48" y="665" class="label">Original .01 stays reserved. Owner/face contact and Pointing Bar endpoint continuity require their own occurrence.</text>
+<text x="29" y="726" class="muted">A→B point (x+3, z+5.02, .40−y) · B→A (X′−3, .40−Z′, Y′−5.02) · both signed registrations · AT REST YELLOW</text>
+<a href="return.md#sheet-f"><text x="1018" y="726" class="muted">Source and table →</text></a>
+</svg>
