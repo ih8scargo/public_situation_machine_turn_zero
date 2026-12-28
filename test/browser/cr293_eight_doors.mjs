@@ -331,6 +331,10 @@ try {
       if (index === first) {
         await testU13()
         await testCameraCourses()
+        const yt = nav.locator("[data-yt-pinning]")
+        await reveal(yt, yt.getByRole("button", {name:"Preview Netting"}))
+        await yt.getByText(/3 feet.*source TABLE/).waitFor()
+        await press(yt.getByRole("button", {name:"BACK from U13 Netting"}))
       }
       if (index === 1) {
         const accepted = await fileRead.textContent()

@@ -8,8 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestYtPinning do
     Computatorium,
     InscriptionResolution,
     ProjectioningLaw,
-    ProjectioningLawU13,
-    ProjectioningManifold
+    ProjectioningLawU13
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,

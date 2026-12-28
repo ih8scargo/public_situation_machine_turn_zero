@@ -63,7 +63,7 @@ export function ytPinning({tag, button, select, labeled, point}) {
       status.textContent = "Recover the original signed origin before retaining the measure."
       return
     }
-    measures.set(key, {amount, units, origin, originName: originPick.value, bearing:current.bearing, chart:current.chart})
+    measures.set(key, {amount, units, origin, originName: originPick.value, pointer:current.first.center, bearing:current.bearing, chart:current.chart})
     reference = "originating reference"
     renderMeasure()
   })
@@ -153,7 +153,7 @@ export function ytPinning({tag, button, select, labeled, point}) {
   function renderMeasure() {
     const saved = measures.get(key)
     answer.textContent = saved
-      ? `${saved.amount} ${saved.units} · ${reference} · source ${saved.originName === "table" ? "TABLE" : "Seat"} ${saved.chart} ${point(saved.origin)} · bearing ${saved.bearing}° · exact File and retained ONE.`
+      ? `${saved.amount} ${saved.units} · ${reference} · source ${saved.originName === "table" ? "TABLE" : "Seat"} ${saved.chart} ${point(saved.origin)} · bearing ${saved.bearing}° · retained ONE pointer ${point(saved.pointer)}.`
       : ""
   }
 
