@@ -1692,3 +1692,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-292 · Station 28 · NAV STEPPING Worked Return](gobbs-groundward-standing/cr292-bindings/nav-stepping-return.md) · Existing signed Card Rail and NINTH, finite Valve hit and held Collar return, strict equator check, and exact Return.
 
 [Gobbs CR-292 · Station 28 · Horse Stanchion Receiving](gobbs-groundward-standing/cr292-bindings/horse-stanchion-receiving.md) · Owner-local Stanchion, directed E and .01, Letter Cage, Table and continuing material holds.
+
+[Gobbs CR-292 · Station 28 · Horse Stanchion Worked Return](gobbs-groundward-standing/cr292-bindings/horse-stanchion-return.md) · Signed E and local fold inverse, original .01, native Letter Cage and Table, exact ordinary Return and continuing hold.
