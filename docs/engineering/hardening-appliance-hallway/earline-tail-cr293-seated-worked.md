@@ -1,0 +1,62 @@
+# 29 · EARLINE FROM HERE, FROM HERE · Tail B · CR-293
+## From the seated EYE toward 28 and 32
+
+**Regard /05 from B, inspect, Withhold and BACK.** I can now inspect its threshold, compare the Table view and leave with my original Standing. I cannot make /05 my new FROM. Its positive jamb margin has no owner-local FIRST. Keep the selection available after refusal.
+
+[Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3bb117d496d71438c4bf3351f5bb816193b2b24b/docs/correspondencing/cr293-opening-eight-roomings-seated-eye-pocketing-2026-12-27.md) · [Receiving](earline-tail-cr293-seated-receiving.md) · [inherited closing evidence and A–R](earline-tail-cr292-closing-worked.md) · [Station 28 seal](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/18ecfa322c9cb8560ed03774bddddffa25ed1008). Local served marker `a010b4bb70c6eff0a57090b5d9be7e40f13acf9a`. Rollback `df435de849e13ad25c157e3036e46a9eb4acf018`. Entering delta includes the Closing Register and focus repairs. 39d2cda517b49c146a1d2fab28f38b362cdad84c adds receipt with no new executable at this cut. This is an independent Return. Station 28 retains integration.
+
+### What moved
+
+I used a recognized synthetic B profile at 390×844 with touch, submitting swirl samples to the connected handler. I checked 36 visits, each before selection, selected, Gallery, TABLE Camera, direct Door preview, Withhold and BACK. Route 5 → 1…8 → 7…1 → 5 → 1 → 2 → 6 → 2 → 3 → 7 → 3 → 4 → 8 → 4 → 5 → 6 → 7 → 8 → 1 → 2 → 3 → 4 → 5. Every BACK restored entering center and Standing with native prospect empty. The direct preview is a view, separate from native purchase.
+
+On /05 selection the native view center stayed (4.5,4,−2.5), yaw −.358771 rad. Gallery aimed at (1.256285,1.63,−5.441200), yaw +.620249. TABLE aimed at (.326304,1.025,−6.743174), yaw +.874490. Direct preview and Withhold kept the Door center with entering yaw. Focus went Hold → next Tab Withhold, then Withhold → next Tab BACK. BACK restored center and yaw. These are view targets. The fixed survey Camera in B is (9,3.02,−5.6).
+
+[Parent operation](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/lib/public_situation_machine_turn_zero/architecture/card_threshold.ex#L92) · [Survey](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex) · [Door order and finite points](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/priv/grounding/eighteenth/responsive-registration.json). Each row starts geometrically FROM /01 first B (7.160936,2.969857,−1.23), regardless of preceding UI selection. TOWARD each surveyed first, rotate about Seat B (6,2.02,−.60) on −Z′ by θ. Then add d=Rθ d₁ to compare SECOND. B chart (x+3,z+5.02,.4−y) has UP −Z′. H bearings in native degrees. Offsets in B X′,Y′ with ΔZ′=0. Margin is the separate T opposite trial. Undo by subtracting d then rotating by −θ. Wrong column leaves d₁ unrotated. Exact inverses checked within 1e−12.
+
+|Toward|H°|θ°|d|Margin|Pocket|Undo °|Wrong distance|
+|---|---:|---:|---|---:|---|---:|---:|
+| /05 | -144.462322 | +164.827085 | -1.004400, -1.406160 | +0.338959 | No FIRST | -164.827085 | 3.425818 |
+| /01 | +50.710593 | +0.000000 | +1.337425, +1.094257 | -0.259684 | FIRST → eligible SECOND | +0.000000 | 0.000000 |
+| /02 | +18.434949 | -32.275644 | +0.546453, +1.639358 | +0.292519 | No FIRST | +32.275644 | 0.960611 |
+| /03 | -29.054604 | -79.765197 | -0.839208, +1.510574 | +0.122880 | No FIRST | +79.765197 | 2.216090 |
+| /04 | -78.690068 | -129.400661 | -1.694478, +0.338896 | -0.187553 | No FIRST | +129.400661 | 3.124581 |
+| /06 | +156.801409 | +106.090816 | +0.680706, -1.588315 | -0.284101 | No FIRST | -106.090816 | 2.761788 |
+| /07 | +122.471192 | +71.760599 | +1.457877, -0.927740 | -0.620923 | No FIRST | -71.760599 | 2.025581 |
+| /08 | +84.805571 | +34.094978 | +1.720938, +0.156449 | +0.146613 | No FIRST | -34.094978 | 1.013196 |
+
+On /05 the intermediate first is (5.128143,.799400,−1.23), proposed second (4.123743,−.606760,−1.23). /04 also loses .678525 at the second shell. /02 and /03 retain contrary Light signs. No further receiver. Every row keeps the Post, Seat, common Eye and world fixed in the calculation. No Body yaw or new occupation follows from selecting a chart. No new joined Head, Sacral, Pan, fixed Bar, XT cylinder, YT, Ribbon or COB motion was measured by this view trace. Keep these unmeasured deltas distinct from measured zero. EYE governs Regarding. Capital I at Ribbon entry, Tail +, O/0 and I/1 stay distinct. Physical pin, directed YT wobble and screen legibility await their own witnesses.
+
+### B Hip pair and support
+
+[Named Hip source](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex#L35) · [contact](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/lib/public_situation_machine_turn_zero/architecture/at_rest_seat_contact.ex) · [continuity](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/lib/public_situation_machine_turn_zero/architecture/at_rest_framing_read.ex#L394). Native patch centers L/R (3.175 or 2.825,1.10,−3.09). Each uses ordered X,Z offsets (−.06,−.06),(+.06,−.06),(+.06,+.06),(−.06,+.06). Three .04 intervals per side. B centers (6.175 or 5.825,1.93,−.70). Archive ascent to Hip uses Z′ −.70 → −.74 → −.78. Descent reverses both .04s. The trial middle Y=1.14 has no filed face or HALF owner.
+
+|Named side|Civic Hip B|Native displacement from patch center|Plan|Length|
+|---|---|---|---:|---:|
+|L|6.187101452,1.898320228,−.78|+.012101452,+.08,−.031679772|.033912433|.086891042|
+|R|5.842418738,1.959097090,−.78|+.017418738,+.08,+.029097090|.033912433|.086891042|
+
+Both project inside their own patch. **Two straight .04 lengths cannot span .086891042 even with a bend.** Equal straight halves require .043445521 apiece. The vertical split works only as projection or on the archive line. Left/right follows source names. No XT lower or YT higher assignment follows from equal civic heights. Retain W/M five endpoints and pin NIL. The separate [commissioned partition](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/lib/public_situation_machine_turn_zero/architecture/computatorium.ex#L359) advances .5 on YT then .5 on XT from Seat. Its owner File, TERM, TURN and PIN to TAIL addresses are missing.
+
+Active +X about P=(3,1.10,−3.175) maps relative y,z to cy−sz,sy+cz. I tested 0°, ±.01° and ±45° before 0° and 180° Seat yaw. Undo yaw then pitch. Each moving archived HALF projects .04 cosθ onto fixed Pan UP and shifts .04 sinθ along local Z. Corner gap = −(.025 or .145)sinθ. At −.01° gaps +.000004363 and +.000025307 already separate. −45° gives +.017677670 and +.102530483, archive lift-positive +45°. Opposite pitch interferes. Yaw preserves height. All point inverses within 1e−12. No load inferred. Keep .039459640 thigh difference and .000540360 remainder, 29 keys, 31 references, 15 segments, four Hand trials, seven Head keys and separate raw NIL joins. No use of Ribbon, Post, .04 stock, normalized span or .01 and either .005 control to fill the gap.
+
+### Two floors and returning Light
+
+[Closing geometry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/lib/public_situation_machine_turn_zero/architecture/at_rest_closing_register.ex#L20) · [CAP and ordered rises](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/lib/public_situation_machine_turn_zero/architecture/at_rest_groundward_reciprocal.ex#L28). In B the adjacent trial SIX plans span X′ 3…9 and Y′ −.98…5.02…11.02. I start OVER ACROSS with ordered FOUR corners (4,6.02),(8,6.02),(8,10.02),(4,10.02). HERE uses (4,.02),(8,.02),(8,4.02),(4,4.02). Joint Y′ 5.02 leaves ONE each. Undo by (X′−3,.4−Z′,Y′−5.02). Native fixed SIX X 1.5…7.5, Z −5.5….5 leaves .5 of each trial FOUR beyond its low X and 4.5 of the across depth beyond high Z.
+
+At all eight corners trial ground Z′ .40 → internal −1.35 → enclosing −5.60. These are comparison rises. First unsupported mate is across corner (4,6.02,.40) to its own appointed Post. Computatorium and RE-STEPPING floors and ceilings lack separate supported assignments here. Ground Post B (6,2.02,.40) through Seat ONE to (6,2.02,−5.60) differs from joint (6,5.02,.40). CAP depth Y′ 1.62…1.68, inclined FOUR center 2.9325, Glass 3.986 and 3.995, joint 5.02. CAP stock starts at native 1.10. Its ground extension is a trial.
+
+From E=(6,2.02,−1.23) toward joint Fifth (6,5.02,−1.35), Glass misses .041360 and .041000. Monitor misses .040. Adding .04 uniformly still leaves .001360 and .001000 at Glass and moves the original Eye. Keep U13 at the Bar, civic 13/display 14, .50 and prepared 720° separate from the unsupported mounted maximum.
+
+From /05 prepared first Q back along modeled projection toward L=(6,4.02,−3.23), closest parameter (E−Q)·(L−Q)/|L−Q|²=.310010319. Miss .892008667, angular difference 36.489285°. /01 control misses 1.493645983. Actual receiver, incident face and directed path back to original P/TERM remain absent.
+
+### Four reversals and the actual approach
+
+[Native inscription](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/docs/architecture/constitutional-invariants/native-inscription.json) · [Cage references](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/priv/grounding/eighteenth/configurationings.json) · [Approaching](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/lib/public_situation_machine_turn_zero/architecture/at_rest_framing_read.ex#L338). I traced +1,+2,+3,+4 and −4,−3,−2,−1 as comparisons. Each forward SITUATION follows 9→10…18, S10 to N18, from (1.6,0,1.6) to (1.6,1.6,3.2) in the source trial arc. Each reverse follows N18 O17 I16 T15 A14 U13 T12 I11 S10 back to boundary 9. Internal endpoints match. Repeating unchanged leaves (0,−1.6,−1.6) to restart, length 2.262742. Bookshelf and Gardening reuse the Cage IDs. Neither supplies four placed occurrences. Actual approach needs matching preceding index and prepared plane with File, TERM, Pocket and address. No such join from these repeated glyphs to any surveyed Door. Preserve N18 toward M19 and the uncertain spoken ending.
+
+### Disposition
+
+**GREEN within scope.** Local gate through Eighteenth. 9 binding, closing and contact tests, 7 helical, 6 detached and related cases, 6 Rooming cases including an added duplicate request check passed. SECOND as FIRST, relabelled, stale, foreign and duplicate requests refused. Separate browser profiles cancelled and confirmed eligible /01 SECOND [.12,−.08], preserving FIRST and TURN ZERO. Measuring → Registered Body → Closing Register and Common Diorama → Motor Cards → across NINE → here NINE → Previous EIGHT → Return restored invoking focus on touch 390×844, keyboard 900² and pointer 1440×900. Common next Tab reached framing-corner 3. This resolves my df435de8 focus objection locally. Hosted untested.
+
+**YELLOW toward 28 and 32.** Keep /01 working and expose the seven absent initializers. For 29 the next evidence is B’s own ordered supported endpoints and same-occurrence receiving face. [RE-SOUNDING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a010b4bb70c6eff0a57090b5d9be7e40f13acf9a/lib/public_situation_machine_turn_zero/architecture/resounding_readiness.ex) still requires preceding same-ship Horn, retained reciprocalSuccession priorEyeToTail through Glass, centered receiver and successive Cup/Collar Cloth support. Signed Hailing → Lanterning Bugs → eligible Bell remains conditional. ONE Rod held. Preserve original E/P, Human election, dry RE-CLASPING, both gauge marks, Withhold, Wall, REAL Line, mounted reception, SOUNDING, material LOCK, consequential TURN, acceptance and release.
+
+**CR-293 OPEN · CR-292 closed · AT REST YELLOW · TURN ZERO.**
