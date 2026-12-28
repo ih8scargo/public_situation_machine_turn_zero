@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Folded Square · 6d966a38 replay and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fcbd70970fdcc47bc2082b773b00ce50726de181/docs/correspondencing/it-work-mobs-cr293-folded-square-runtime-2026-12-28.md). Two headings yielded identical firstHead. Old occasion refused. Directed SQUEEZE and pre-pivot capture remain open. SOUNDING held.
+
 December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Water Table · 6d966a38 compared with 7a75a51b](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9fad0a0187835d9d733ef04ac6099a91fa455fd1/docs/correspondencing/it-work-mobs-cr293-water-table-runtime-2026-12-28.md). SECOND focus restored. Pinch guard verified. Two initial timeouts, isolated replays passed. Directed SQUEEZE choices remain open. SOUNDING held.
 
 December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 First Pinning · 7a75a51b baseline and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/046fc1379600f0c31e2f54115f58f09a306e5611/docs/correspondencing/it-work-mobs-cr293-first-pinning-runtime-2026-12-28.md). No successor identified on Gobbs integration branch. Pause and Return verified. Issuing capture open. SECOND focus still BODY. SOUNDING held.
