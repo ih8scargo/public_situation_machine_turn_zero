@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "727c459c7a2a2001f16926714a2c10107b9fbf4b",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-sixteen-relationings.json"
+  },
+  "candidate": "ff95b6e60e148cb696867a2755bf6cabf083072b",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The ordinary authorized signed Card entrance furnished the comparison and exact Return."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "All sixteen directed Square pairs carry four corners in each signed chart."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The appointed signed ordinate now reads beside the separate native framing in Prepared Station."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Material remains held. A below-equator qualifier and prepared alternate Pocket receivers are outstanding."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "failed",
+      "account": "The focused native groups passed 82 tests in total, and all 355 JavaScript tests passed. Warnings-as-errors builds, assets, exact preflight with 137 dependencies and Eighteenth local Invariants conformity passed. The focused inherited signed SOUNDING Return again failed because `assets/js/app.js` was unavailable to that check. This cut used focused native groups and the inherited SOUNDING control.",
+      "evidence": {
+        "commit": "9d6c875966b932485abd726ce6d0d98110d3645d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/sixteen-relationings-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Isolated Chromium served the changed executable on `/machine/at-rest`. Two authenticated phase-bound test profiles covered ten retained Cards and twenty signed facings each, with pointer A→B→A and touch B→A→B. Both exercised C→F and Reverse, all four corner rows with inverses, prepared Station 26 Framing and SHAKING OFF back to the entering view. Material effect was `none`. The replay used read-ready standing fixtures and ordinary controls. Targeted probes used the connected harness and ordinary controls. Fresh mobile touch replay used crossing, no-cross, wrong-way and cancellation controls. Issued token count stayed zero and TURN ZERO held. This exercise witnessed withholding without eligibility.",
+      "evidence": {
+        "commit": "9d6c875966b932485abd726ce6d0d98110d3645d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/sixteen-relationings-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr292-sixteen-relationings",
+      "served": "ff95b6e60e148cb696867a2755bf6cabf083072b",
+      "check": "test/browser/cr288_cob_recognition.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "entry": {
+    "commit": "727c459c7a2a2001f16926714a2c10107b9fbf4b",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr292-sixteen-relationings/entry.json"
+  },
+  "candidate": "ff95b6e60e148cb696867a2755bf6cabf083072b",
+  "executable": {
+    "commit": "ff95b6e60e148cb696867a2755bf6cabf083072b",
+    "profile": "gobbs-cr292-sixteen-relationings"
+  },
+  "register": {
+    "commit": "ff95b6e60e148cb696867a2755bf6cabf083072b",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/appliance-encompassing-cards.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr292-sixteen-relationings/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-sixteen-relationings.json",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint_diorama.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_five_seven.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_five_stations.ex",
+    "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex",
+    "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+    "test/public_situation_machine_turn_zero/architecture/at_rest_conjoint_diorama_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "The exact historical sources and signed original remain authoritative."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The current signed chart and serving revision still gate the read."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Native Framing, its prepared rise, the appointed ordinate and the filed Bump retain separate references."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Prepared Station rise keeps its native signed axis and inverse."
+    },
+    "CI-018": {
+      "standing": "integrated",
+      "account": "The separately appointed Framing reaches the existing prepared Station reader in both charts."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Prepared Eye references remain in their native offices."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The Card election and both signed contexts remain checked by the existing reader."
+    },
+    "CI-044": {
+      "standing": "integrated",
+      "account": "Both signed facings return through the ordinary reader to the entering view."
+    },
+    "CI-105": {
+      "standing": "integrated",
+      "account": "Pointer and touch exercised all ten Cards, both signed orders and square reversal."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "The entering scope witnessed supplier withdrawal, and its owner, locality, Turn and revision paths carry forward."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "The mounted supported receiver and occupied passage boundaries remain held."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted readback follows publication."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent Returns retain their own published source and prior cut ordinary scopes."
+    },
+    "local": {
+      "result": "failed",
+      "account": "The focused native groups passed 82 tests in total, and all 355 JavaScript tests passed. Warnings-as-errors builds, assets, exact preflight with 137 dependencies and Eighteenth local Invariants conformity passed. The focused inherited signed SOUNDING Return again failed because `assets/js/app.js` was unavailable to that check. This cut used focused native groups and the inherited SOUNDING control.",
+      "evidence": {
+        "commit": "9d6c875966b932485abd726ce6d0d98110d3645d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/sixteen-relationings-return.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Isolated Chromium served the changed executable on `/machine/at-rest`. Two authenticated phase-bound test profiles covered ten retained Cards and twenty signed facings each, with pointer A→B→A and touch B→A→B. Both exercised C→F and Reverse, all four corner rows with inverses, prepared Station 26 Framing and SHAKING OFF back to the entering view. Material effect was `none`. The replay used read-ready standing fixtures and ordinary controls. In fresh Chromium, the signed route began AT REST with two .500 prepared HALFs and eight surveyed Doors. FIRST TOUCH entered the prepared /01 course. A circular sample submitted to the existing `swirl` handler read within. /02 refused because its Door had no directed receiver for ordinary inaugural ROOMING. /01 rejected an out-of-bounds point, accepted `[0,0]` for a signed PRETEND preview and returned through BACK HERE at TURN ZERO. The circular sample witnessed the ordinary handler, with the independently chosen second Puffing still HELD. Fresh mobile touch replay used crossing, no-cross, wrong-way and cancellation controls. Issued token count stayed zero and TURN ZERO held. This exercise witnessed withholding without eligibility.",
+      "evidence": {
+        "commit": "9d6c875966b932485abd726ce6d0d98110d3645d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/sixteen-relationings-return.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Active Register, exact entry and dependency closure passed local verification. The inherited SOUNDING failure is recorded in the local witness.",
+      "evidence": {
+        "commit": "9d6c875966b932485abd726ce6d0d98110d3645d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/sixteen-relationings-return.md"
+      }
+    }
+  },
+  "holds": [
+    "The signed actual chart, awaited owner election and material receiver are separate. The sixteen frame comparisons issue no move, receipt, acquisition or release.",
+    "Preserve the exact original, Card TWO withdrawal, three material joints and the 24–28 Framing, native ring and Bump as separate references.",
+    "FIRST TOUCH, Door, signed Pocket preparation and historical POOF toward TWO keep distinct scopes. Independently qualified POOFING selection, mounted two-cylinder actuation, material RE-STEP and operative SOUNDING remain held."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr292-sixteen-relationings.json"
+}
