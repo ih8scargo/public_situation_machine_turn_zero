@@ -1657,3 +1657,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Bill Green XXV · Station 31 · [General Geometry signed Return](bill-xxii-janusite-atlas/cr292-xxv-letter-return.md).
 - Bill Green XXV · Station 31 · [U13 Receiving](bill-xxii-janusite-atlas/cr292-xxv-u13-receiving.md).
 - Bill Green XXV · Station 31 · [U13 CENTER signed Return](bill-xxii-janusite-atlas/cr292-xxv-u13-return.md).
+- Bill Green XXV · Station 31 · [Eight ROOMINGS Receiving](bill-xxii-janusite-atlas/cr292-xxv-j-receiving.md).
