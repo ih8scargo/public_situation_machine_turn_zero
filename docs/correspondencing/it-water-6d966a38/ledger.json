@@ -1,0 +1,625 @@
+{
+  "base": [
+    {
+      "input": "pointer",
+      "id": "ROOMING/01",
+      "chart": "A",
+      "label": "Chart A",
+      "selected": "A"
+    },
+    {
+      "input": "pointer",
+      "directedChoices": 0,
+      "pinch": 0
+    },
+    {
+      "input": "pointer",
+      "scroll": 5695,
+      "visible": true
+    },
+    {
+      "route": "File",
+      "input": "pointer",
+      "invoker": "at-rest-rooming-agar-file",
+      "returned": [
+        "BUTTON",
+        "at-rest-rooming-agar-file",
+        null,
+        null,
+        null,
+        "Open Groundward File"
+      ],
+      "next": [
+        "SUMMARY",
+        "",
+        null,
+        null,
+        null,
+        "Five missing source joins in this Standing"
+      ]
+    },
+    {
+      "input": "pointer",
+      "id": "ROOMING/02",
+      "chart": "A",
+      "label": "Chart A",
+      "selected": "A"
+    },
+    {
+      "input": "pointer",
+      "id": "ROOMING/03",
+      "chart": "A",
+      "label": "Chart A",
+      "selected": "A"
+    },
+    {
+      "input": "pointer",
+      "id": "ROOMING/04",
+      "chart": "A",
+      "label": "Chart A",
+      "selected": "A"
+    },
+    {
+      "input": "pointer",
+      "id": "ROOMING/05",
+      "chart": "A",
+      "label": "Chart A",
+      "selected": "A"
+    },
+    {
+      "input": "pointer",
+      "id": "ROOMING/06",
+      "chart": "A",
+      "label": "Chart A",
+      "selected": "A"
+    },
+    {
+      "input": "pointer",
+      "id": "ROOMING/07",
+      "chart": "A",
+      "label": "Chart A",
+      "selected": "A"
+    },
+    {
+      "input": "pointer",
+      "id": "ROOMING/08",
+      "chart": "A",
+      "label": "Chart A",
+      "selected": "A"
+    },
+    {
+      "route": "Closing",
+      "input": "pointer",
+      "invoker": "ninth-course-agar-file",
+      "returned": [
+        "BUTTON",
+        "ninth-course-agar-file",
+        null,
+        null,
+        null,
+        "Open Groundward File"
+      ],
+      "next": [
+        "SUMMARY",
+        "",
+        null,
+        null,
+        null,
+        "Five missing source joins"
+      ]
+    },
+    {
+      "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+      "input": "pointer",
+      "chart": "A",
+      "start": "ROOMING/01",
+      "routes": 8,
+      "realFile": true,
+      "exactReturn": true,
+      "eligible": false,
+      "adverse": [
+        "missing",
+        "stale revision",
+        "stale step",
+        "foreign",
+        "wrong Holding"
+      ],
+      "detachedOnly": true,
+      "closingRegister": true
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/05",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "input": "touch",
+      "directedChoices": 0,
+      "pinch": 0
+    },
+    {
+      "input": "touch",
+      "scroll": 3399,
+      "visible": true
+    },
+    {
+      "route": "File",
+      "input": "touch",
+      "invoker": "at-rest-rooming-agar-file",
+      "returned": [
+        "BUTTON",
+        "at-rest-rooming-agar-file",
+        null,
+        null,
+        null,
+        "Open Groundward File"
+      ],
+      "next": [
+        "SUMMARY",
+        "",
+        null,
+        null,
+        null,
+        "Five missing source joins in this Standing"
+      ]
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/06",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/07",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/08",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/01",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/02",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/03",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/04",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "route": "Closing",
+      "input": "touch",
+      "invoker": "ninth-course-agar-file",
+      "returned": [
+        "BUTTON",
+        "ninth-course-agar-file",
+        null,
+        null,
+        null,
+        "Open Groundward File"
+      ],
+      "next": [
+        "SUMMARY",
+        "",
+        null,
+        null,
+        null,
+        "Five missing source joins"
+      ]
+    },
+    {
+      "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+      "input": "touch",
+      "chart": "B",
+      "start": "ROOMING/05",
+      "routes": 8,
+      "realFile": true,
+      "exactReturn": true,
+      "eligible": false,
+      "adverse": [
+        "missing",
+        "stale revision",
+        "stale step",
+        "foreign",
+        "wrong Holding"
+      ],
+      "detachedOnly": true,
+      "closingRegister": true
+    },
+    {
+      "input": "keyboard",
+      "id": "ROOMING/03",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "input": "keyboard",
+      "directedChoices": 0,
+      "pinch": 0
+    },
+    {
+      "input": "keyboard",
+      "scroll": 5715,
+      "visible": true
+    },
+    {
+      "route": "File",
+      "input": "keyboard",
+      "invoker": "at-rest-rooming-agar-file",
+      "returned": [
+        "BUTTON",
+        "at-rest-rooming-agar-file",
+        null,
+        null,
+        null,
+        "Open Groundward File"
+      ],
+      "next": [
+        "SUMMARY",
+        "",
+        null,
+        null,
+        null,
+        "Five missing source joins in this Standing"
+      ]
+    },
+    {
+      "input": "keyboard",
+      "id": "ROOMING/04",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "input": "keyboard",
+      "id": "ROOMING/05",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "input": "keyboard",
+      "id": "ROOMING/06",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "input": "keyboard",
+      "id": "ROOMING/07",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "input": "keyboard",
+      "id": "ROOMING/08",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "input": "keyboard",
+      "id": "ROOMING/01",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "input": "keyboard",
+      "id": "ROOMING/02",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "route": "Closing",
+      "input": "keyboard",
+      "invoker": "ninth-course-agar-file",
+      "returned": [
+        "BUTTON",
+        "ninth-course-agar-file",
+        null,
+        null,
+        null,
+        "Open Groundward File"
+      ],
+      "next": [
+        "SUMMARY",
+        "",
+        null,
+        null,
+        null,
+        "Five missing source joins"
+      ]
+    },
+    {
+      "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+      "input": "keyboard",
+      "chart": "B",
+      "start": "ROOMING/03",
+      "routes": 8,
+      "realFile": true,
+      "exactReturn": true,
+      "eligible": false,
+      "adverse": [
+        "missing",
+        "stale revision",
+        "stale step",
+        "foreign",
+        "wrong Holding"
+      ],
+      "detachedOnly": true,
+      "closingRegister": true
+    }
+  ],
+  "old": [
+    {
+      "cancel": true,
+      "firstRetained": true
+    },
+    {
+      "route": "SECOND",
+      "input": "pointer",
+      "invoker": "confirm",
+      "returned": [
+        "BODY",
+        "",
+        null,
+        null,
+        null,
+        ""
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "return",
+        null,
+        null,
+        "Return to prior view"
+      ]
+    },
+    {
+      "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+      "ordinaryOwnSuccessor": true,
+      "firstReceiptRetained": true,
+      "turn": 0
+    },
+    {
+      "cancel": true,
+      "firstRetained": true
+    },
+    {
+      "route": "SECOND",
+      "input": "touch",
+      "invoker": "confirm",
+      "returned": [
+        "BODY",
+        "",
+        null,
+        null,
+        null,
+        ""
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "return",
+        null,
+        null,
+        "Return to prior view"
+      ]
+    },
+    {
+      "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+      "ordinaryOwnSuccessor": true,
+      "firstReceiptRetained": true,
+      "turn": 0
+    },
+    {
+      "cancel": true,
+      "firstRetained": true
+    },
+    {
+      "route": "SECOND",
+      "input": "keyboard",
+      "invoker": "confirm",
+      "returned": [
+        "BODY",
+        "",
+        null,
+        null,
+        null,
+        ""
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "return",
+        null,
+        null,
+        "Return to prior view"
+      ]
+    },
+    {
+      "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+      "ordinaryOwnSuccessor": true,
+      "firstReceiptRetained": true,
+      "turn": 0
+    }
+  ],
+  "a": [
+    {
+      "input": "pointer",
+      "idle": true,
+      "choices": 0,
+      "early": "First forbidden motion. Clip and pinch on the prepared side first. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "duplicate": "First forbidden motion. Clip and pinch on the prepared side first. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "released": "Released the detached pinch. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000."
+    },
+    {
+      "input": "pointer",
+      "limit": "Finite Screen guard. A move THROUGH its receiving plane is refused. Signed traveled distance 1.9900000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "release": "Released the detached pinch. Signed traveled distance 1.9900000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "inverse": "Withheld. Restored the original appearance. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000."
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "pointer",
+      "chart": "A",
+      "from": "ROOMING/01",
+      "cameras": 8,
+      "squares": 16,
+      "zeroGap": true,
+      "fileReturn": true,
+      "cyclicRefused": true,
+      "finiteScreenGuard": true,
+      "restoredCrisp": true
+    }
+  ],
+  "b": [
+    {
+      "input": "touch",
+      "idle": true,
+      "choices": 0,
+      "early": "First forbidden motion. Clip and pinch on the prepared side first. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "duplicate": "First forbidden motion. Clip and pinch on the prepared side first. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "released": "Released the detached pinch. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000."
+    },
+    {
+      "input": "touch",
+      "limit": "Finite Screen guard. A move THROUGH its receiving plane is refused. Signed traveled distance 1.9900000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "release": "Released the detached pinch. Signed traveled distance 1.9900000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "inverse": "Withheld. Restored the original appearance. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000."
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "touch",
+      "chart": "B",
+      "from": "ROOMING/05",
+      "cameras": 8,
+      "squares": 16,
+      "zeroGap": true,
+      "fileReturn": true,
+      "cyclicRefused": true,
+      "finiteScreenGuard": true,
+      "restoredCrisp": true
+    }
+  ],
+  "c": [
+    {
+      "input": "keyboard",
+      "idle": true,
+      "choices": 0,
+      "early": "First forbidden motion. Clip and pinch on the prepared side first. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "duplicate": "First forbidden motion. Clip and pinch on the prepared side first. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "released": "Released the detached pinch. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000."
+    },
+    {
+      "input": "keyboard",
+      "limit": "Finite Screen guard. A move THROUGH its receiving plane is refused. Signed traveled distance 1.9900000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "release": "Released the detached pinch. Signed traveled distance 1.9900000 \u00b7 detached EYE BAR Screen limit 1.9900000.",
+      "inverse": "Withheld. Restored the original appearance. Signed traveled distance 0.0000000 \u00b7 detached EYE BAR Screen limit 1.9900000."
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "keyboard",
+      "chart": "B",
+      "from": "ROOMING/03",
+      "cameras": 8,
+      "squares": 16,
+      "zeroGap": true,
+      "fileReturn": true,
+      "cyclicRefused": true,
+      "finiteScreenGuard": true,
+      "restoredCrisp": true
+    }
+  ],
+  "confirm": [
+    {
+      "input": "pointer",
+      "active": "at-rest-native-status",
+      "tab": [
+        "",
+        null,
+        "OAG \u00b7 SCOOPING over the Seat \u00b7 PRETEND"
+      ]
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "pointer",
+      "ownSecond": true,
+      "focus": true,
+      "nextTab": true,
+      "firstRetained": true,
+      "turn": 0
+    },
+    {
+      "input": "touch",
+      "active": "at-rest-native-status",
+      "tab": [
+        "",
+        null,
+        "OAG \u00b7 SCOOPING over the Seat \u00b7 PRETEND"
+      ]
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "touch",
+      "ownSecond": true,
+      "focus": true,
+      "nextTab": true,
+      "firstRetained": true,
+      "turn": 0
+    }
+  ],
+  "key2": [
+    {
+      "input": "keyboard",
+      "active": "at-rest-native-status",
+      "tab": [
+        "",
+        null,
+        "OAG \u00b7 SCOOPING over the Seat \u00b7 PRETEND"
+      ]
+    },
+    {
+      "build": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "input": "keyboard",
+      "ownSecond": true,
+      "focus": true,
+      "nextTab": true,
+      "firstRetained": true,
+      "turn": 0
+    }
+  ]
+}
