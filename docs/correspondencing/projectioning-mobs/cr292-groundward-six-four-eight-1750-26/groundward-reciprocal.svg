@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="855" viewBox="0 0 1280 855" role="img" aria-labelledby="title desc"><title id="title">Groundward SIX + SIX, fixed FOUR/SIX/EIGHT and ROOMING ONE/FIVE</title><desc id="desc">Signed plans · candidate, native and reciprocal registration</desc><style>
+text{font-family:system-ui,sans-serif;fill:#183651}.title{font-size:30px;font-weight:700}.head{font-size:18px;font-weight:680}.body{font-size:15px}.small{font-size:12px}.mono{font:14px monospace}.muted{font-size:13px;fill:#476178}.panel{fill:#fff;stroke:#aebfcb}.blue,.green,.purple,.red,.brown,.gray,.dash,.fine{fill:none;stroke-linejoin:round}.blue{stroke:#24649a;stroke-width:2.3}.green{stroke:#27745e;stroke-width:2.2}.purple{stroke:#775590;stroke-width:1.8}.red{stroke:#a74249;stroke-width:2}.brown{stroke:#87632c;stroke-width:2.1}.gray{stroke:#a5b8c7;stroke-width:1.15}.dash{stroke:#8c754d;stroke-width:1.7;stroke-dasharray:7 4}.fine{stroke:#3b827b;stroke-width:1.5;stroke-dasharray:4 4}.dot{fill:#224c71}.warn{fill:#aa4550}
+</style><rect width="1280" height="855" fill="#f1f6fa"/>
+<text x="34" y="47" class="title">Groundward SIX + SIX, fixed FOUR/SIX/EIGHT and ROOMING ONE/FIVE</text>
+<text x="34" y="72" class="muted">CR-292 · Station 26 · Signed plans · candidate, native and reciprocal registration</text>
+<rect x="30" y="93" width="556" height="591" rx="10" class="panel"/>
+<rect x="604" y="93" width="645" height="591" rx="10" class="panel"/>
+<text x="49" y="125" class="head">A plan · groundward HERE/NEXT plus native envelopes</text>
+<text x="623" y="125" class="head">A plan detail · reciprocal bearings and ROOMING rays</text>
+<polyline class="blue" points="105.00,649.00 315.00,649.00 315.00,415.00 105.00,415.00 105.00,649.00"/>
+<polyline class="blue" points="105.00,415.00 315.00,415.00 315.00,181.00 105.00,181.00 105.00,415.00"/>
+<polyline class="green" points="262.50,532.00 261.49,520.59 258.50,509.61 253.65,499.50 247.12,490.63 239.17,483.36 230.09,477.95 220.24,474.62 210.00,473.50 199.76,474.62 189.91,477.95 180.83,483.36 172.88,490.63 166.35,499.50 161.50,509.61 158.51,520.59 157.50,532.00 158.51,543.41 161.50,554.39 166.35,564.50 172.88,573.37 180.83,580.64 189.91,586.05 199.76,589.38 210.00,590.50 220.24,589.38 230.09,586.05 239.17,580.64 247.12,573.37 253.65,564.50 258.50,554.39 261.49,543.41 262.50,532.00"/>
+<polyline class="purple" points="140.00,454.00 280.00,454.00 280.00,610.00 140.00,610.00 140.00,454.00"/>
+<polyline class="fine" points="157.50,629.50 367.50,629.50 367.50,395.50 157.50,395.50 157.50,629.50"/>
+<polyline class="gray" points="122.50,668.50 402.50,668.50 402.50,356.50 122.50,356.50 122.50,668.50"/>
+<polyline class="brown" points="210.00,571.00 210.00,337.00"/>
+<circle cx="210.00" cy="532.00" r="4" class="dot"/><text x="187" y="550" class="small">H / Groundward</text>
+<circle cx="262.50" cy="512.50" r="4" class="dot"/><text x="270.5" y="501.5" class="small">M</text>
+<circle cx="210.00" cy="415.00" r="4" class="dot"/><text x="220" y="401" class="small">candidate common I</text>
+<text x="135" y="198" class="body">NEXT · Z 0…6</text>
+<text x="135" y="606" class="body">HERE · Z −6…0</text>
+<text x="48" y="643" class="muted">Blue: candidate SIX + SIX · Purple: Groundward FOUR</text>
+<text x="48" y="665" class="muted">Dashed: fixed SIX · Gray: EIGHT · Brown: flat SIX along Z</text>
+<polyline class="gray" points="686.50,580.50 1142.50,580.50 1142.50,236.50 686.50,236.50 686.50,580.50"/>
+<polyline class="fine" points="686.50,580.50 1142.50,236.50"/>
+<polyline class="blue" points="829.00,430.00 1031.93,304.75"/>
+<polyline class="blue" points="829.00,430.00 676.60,590.96"/>
+<polyline class="red" points="829.00,430.00 986.91,263.23"/>
+<polyline class="red" points="1000.00,387.00 1056.46,327.37"/>
+<polyline class="dash" points="1000.00,387.00 1056.46,327.37"/>
+<polyline class="green" points="1000.00,387.00 1031.93,304.75"/>
+<circle cx="1031.93" cy="304.75" r="4" class="dot"/><text x="1039.9316038511106" y="324.74556508711345" class="small">actual /01</text>
+<circle cx="676.60" cy="590.96" r="4" class="dot"/><text x="686.5993456068529" y="605.9564806046922" class="small">actual /05</text>
+<circle cx="1152.40" cy="226.04" r="4" class="dot"/><text x="1159.400654393147" y="216.04351939530784" class="small">M-turned /05</text>
+<circle cx="829.00" cy="430.00" r="4" class="dot"/><text x="814" y="446" class="small">H</text>
+<circle cx="914.50" cy="408.50" r="4" class="dot"/><text x="922.5" y="401.5" class="small">M</text>
+<circle cx="1000.00" cy="387.00" r="4" class="dot"/><text x="1014" y="399" class="small">T plan</text>
+<circle cx="986.91" cy="263.23" r="4" class="warn"/><text x="934.9051771106485" y="254.22997084103434" class="small">H miss</text>
+<circle cx="1056.46" cy="327.37" r="4" class="warn"/><text x="1004.4644991445468" y="358.3655640613733" class="small">T-plan miss</text>
+<text x="623" y="625" class="body">M swaps the EIGHT marks exactly. Door centers miss by 2.795849474.</text>
+<text x="623" y="649" class="muted">Red: reversed /05 at two origins. Green: true aim, Table occluded.</text>
+<text x="623" y="671" class="muted">Camera and T-plan share X/Z. The Camera remains at Y=6.</text>
+<rect x="30" y="701" width="1219" height="95" rx="10" class="panel"/>
+<text x="49" y="732" class="head">Plan scales and vertical distinction</text>
+<text x="49" y="759" class="body">Left X 35 / Z 39; right X 57 / Z 43 drawing units per EX-TENT. Angles and UV are calculated in native coordinates.</text>
+<text x="49" y="781" class="muted">H→T under the M half-turn is a geometric image. The fixed Seat and independent Camera are retained.</text>
+<text x="35" y="826" class="muted">A→B point (x+3,z+5.02,.40−y) · inverse (X′−3,.40−Z′,Y′−5.02) · vectors (x,z,−y) · AT REST YELLOW</text>
+<a href="return.md"><text x="1128" y="826" class="muted">Worked Return →</text></a>
+</svg>
