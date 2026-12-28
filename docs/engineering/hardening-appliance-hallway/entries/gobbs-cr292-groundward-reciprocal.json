@@ -1,0 +1,79 @@
+{
+  "office": "Gobbs FROM HERE · CR-292 Groundward SIX–FOUR–EIGHT",
+  "authority": {
+    "commit": "f5769be696278f50bed5d8adefc77f069a66765f",
+    "path": "docs/correspondencing/cr292-recommissioning-groundward-six-four-eight-1750-reciprocal-rooming-all-eight-2026-12-27.md",
+    "section": "28 — Gobbs · sole integrated Constructioning",
+    "sha256": "1a31e0ee6ff388f79b56c63bdf4648fd31b75084cb3bec2adc48fdfcd3090a4f"
+  },
+  "antecedent": "8e084c710d17b3de43e6b2ee7aebd5147dbc389a",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "gobbs-cr292-groundward-reciprocal"
+  },
+  "holds": [
+    "Keep the exact originating first receipt, FILE, TERM, TURN, original E and P, .01, Seat, Eye and earlier independent returns.",
+    "Keep recorded Wall and optical measurements as comparisons. Gallery input has no named Wall prerequisite or fixed count of screen views.",
+    "Preserve same-occurrence supported receiving mate, physical UPSTAGING, alternate Pocketing, general POOFING, finite last-edge and protected screen sweep, operative SOUNDING, material LOCK and acquisition as separate holds.",
+    "Preserve proposed Letter I language as proposal and preserve protection for all operative conditions.",
+    "Treat equal-unit 26/25 placement, maximum prospective amount, 360-degree dial and Grip as read-only comparisons until their distinct source, receiving support and execution qualify.",
+    "Retain the original P and occurrence; hold J repinning, physical second Pocketing support, fitted Footings and Class Bell SOUNDING until their signed witnesses qualify.",
+    "Keep the historical TWENTY-NINE count and fitted TENTH corner open independently while registering existing signed readback.",
+    "Four ordered CAP candidates and opposite envelope marks remain separate from appointed same-occurrence 1.750 pairs and fitted ROOMING/05 support."
+  ],
+  "fitments": [
+    {
+      "id": "AC-01",
+      "affordmenting": "Read the native Groundward, four candidate CAP rises and reciprocal Gate. Recover entering focus, view and Standing.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "affordmenting": "Read the native Groundward, four candidate CAP rises and reciprocal Gate. Recover entering focus, view and Standing.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-31",
+      "affordmenting": "Read the native Groundward, four candidate CAP rises and reciprocal Gate. Recover entering focus, view and Standing.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "affordmenting": "Read the native Groundward, four candidate CAP rises and reciprocal Gate. Recover entering focus, view and Standing.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    }
+  ]
+}
