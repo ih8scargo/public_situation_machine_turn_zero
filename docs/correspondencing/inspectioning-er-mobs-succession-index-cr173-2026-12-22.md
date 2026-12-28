@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+[Station 30 · SIX Framing Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0a5b7c0d1c65497c1fe1d96ad587719191742dd4/docs/correspondencing/inspectioning-er-mobs-cr292-six-framing-worked-return.md) · [Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0a5b7c0d1c65497c1fe1d96ad587719191742dd4/docs/architecture/constitutional-invariants/rounds/independent-cr292-six-framing/return.json) · dc28ce6d signed Gallery amount and reciprocal Return verified. Off-face wording and equal-endpoint difference recorded. Mounted mate held.
+
 [Station 30 · SIX Framing Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f986b4de309a44f24b9513367c7574dd939e1752/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-six-framing-station-30.md) · inspecting Gobbs dc28ce6d from b7e45528.
 
 [Station 30 · FIVE Screens Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b475ec0409e426e5634d8272e67ca8994273e12b/docs/correspondencing/inspectioning-er-mobs-cr292-five-screens-worked-return.md) · [Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b475ec0409e426e5634d8272e67ca8994273e12b/docs/architecture/constitutional-invariants/rounds/independent-cr292-five-screens/return.json) · 8bf5a917 Stage and Flat restored. Signed Gallery proposal through COB to TWO remains held. AT REST YELLOW · TURN ZERO · CR-292 OPEN.
