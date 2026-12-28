@@ -4622,7 +4622,7 @@ class Aperture {
       drawbridge: (data, callback) => this.sendPreference("at-rest-drawbridge", {
         ...data, rooming: reading.room.id, source: this.context?.selected?.source
       }, callback),
-      paintDrawbridge: (mark, centered) => {
+      paintDrawbridge: (mark, centered, readiness) => {
         const group = this.roomingRegard?.drawbridgeDrawing
         if (!group) return
         for (const child of [...group.children]) {
@@ -4638,6 +4638,9 @@ class Aperture {
             stroke(centered.line, 0x82cbbf), stroke(centered.stanchion, 0xf9bc79))
           for (const face of centered.faces) group.add(stroke(face, 0xf9bc79, {closed: true, dashed: true}))
           if (centered.pin) group.add(marker(centered.pin, 0xdbb5ff))
+        }
+        for (const face of readiness?.faces ?? []) {
+          group.add(stroke(face, 0x8ad4ff, {closed: true, dashed: true}))
         }
         this.invalidate()
       },

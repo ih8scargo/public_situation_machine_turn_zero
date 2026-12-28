@@ -1760,3 +1760,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-293 · Station 28 · HALF FOR Passageway](gobbs-groundward-standing/cr293-half-passageway-return.md) · Ordinary 27→28→27, detached ONE FROM THERE and finite control, Road receipt held, repaired early and settled SCOOPING Return at TURN ZERO.
 
 [Gobbs CR-293 · Station 28 · THROUGH CENTER](gobbs-groundward-standing/cr293-through-center-return.md) · Centered ONE, finite .04 S-E-A-M, bounded pin and same PRETEND line with fixed Horse Stanchion at TURN ZERO.
+
+[Gobbs CR-293 · Station 28 · .01 WITHIN and ALONG WITH](gobbs-groundward-standing/cr293-bodily-readiness-return.md) · Direct PRETEND Regardings through TWO, one prepared .01, signed finite incidence and bodily δ at material TURN ZERO.

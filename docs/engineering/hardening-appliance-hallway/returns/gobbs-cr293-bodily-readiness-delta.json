@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "8a1291ba6bec4920c8f52cf4a44ea02da7d92ee0",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr293-bodily-readiness-delta.json"
+  },
+  "candidate": "ba8366d145a20feb4776ec14920b58aa657522e7",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Read the same authorized File from the ordinary Gallery with exact Back."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Original FIRST TOUCH survives ordinary HALF and detached ONE, finite signed control and exact return."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "B-first /05 remains a defined refusal and owned /01 retains its lawful successor."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Current HALF passage, new STEP receiver, mounted support, authored Detent, fitted I and material TURN remain unqualified."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "21 focused native and 338 JavaScript tests, assets build and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "eab1cac3140390172d466aada6478f897031cbe7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-bodily-readiness-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Ordinary direct prospective ZERO, WITHIN and ALONG WITH with one shared .01, finite curved faces, independent native bodily comparisons, bounded pin refusal, first receipt intact and material TURN ZERO.",
+      "evidence": {
+        "commit": "eab1cac3140390172d466aada6478f897031cbe7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-bodily-readiness-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr293-bodily-readiness-delta",
+      "served": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "check": "test/browser/cr293_bodily_readiness.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
