@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+- [Station 30 · REGISTER WHAT STANDS Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/940903a37531b1424bda559d3cb876ec5e4a3690/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-register-standing-station-30.md) · independent ce71f06b replay and B census.
+
 - [Station 30 EIGHT ROOMINGS Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d4075d56b4399e6ad83c6a965b3ce57c262c41cc/docs/correspondencing/inspectioning-er-mobs-cr292-eight-roomings-worked-return.md) · [signed plan](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d4075d56b4399e6ad83c6a965b3ce57c262c41cc/docs/correspondencing/inspectioning-er-mobs-cr292-eight-roomings/plan.svg) · [Invariants](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d4075d56b4399e6ad83c6a965b3ce57c262c41cc/docs/architecture/constitutional-invariants/rounds/independent-cr292-eight-roomings/return.json) · CR-292 · Eight Direct Doors, one signed opening room. Detached inaugural order adverse, directed failures 2/3, shell overrun 4 and endpoint split. AT REST YELLOW · TURN ZERO.
 
 - [Station 30 · EIGHT ROOMINGS Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/67408f886ba7d95862b9f2035b5de7d7107874ed/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-eight-roomings-station-30.md) · fixed Seat, owner and pin challenges. No Constructioning.
