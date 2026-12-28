@@ -1,0 +1,1480 @@
+{
+  "hold": [
+    {
+      "build": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+      "input": "pointer",
+      "chart": "A",
+      "mode": "pointer-control",
+      "paired": true,
+      "retained": true,
+      "released": true,
+      "returned": true,
+      "turn": 0
+    },
+    {
+      "build": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+      "input": "touch",
+      "chart": "B",
+      "mode": "touch-control",
+      "paired": true,
+      "retained": true,
+      "released": true,
+      "returned": true,
+      "turn": 0
+    },
+    {
+      "build": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+      "input": "keyboard",
+      "chart": "B",
+      "mode": "keyboard-or-assistive",
+      "paired": true,
+      "retained": true,
+      "released": true,
+      "returned": true,
+      "turn": 0
+    }
+  ],
+  "resume": [
+    {
+      "input": "pointer",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    },
+    {
+      "input": "touch",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    },
+    {
+      "input": "keyboard",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    }
+  ],
+  "cycle": [
+    {
+      "build": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+      "input": "pointer",
+      "chart": "A",
+      "stops": [
+        {
+          "door": "ROOMING/02",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.31622776601683805,
+            0,
+            -0.9486832980505138,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 18.43494882292202,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 3.474342 · 1.63 · -1.576975.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 4.020794 · 1.63 · 0.062383.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame."
+        },
+        {
+          "door": "ROOMING/03",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.4856429311786321,
+            0,
+            0.8741572761215382
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.8741572761215382,
+            0,
+            -0.4856429311786321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.4856429311786321,
+            0,
+            -0.8741572761215382,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -29.054604099077142,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 2.271536 · 1.63 · -1.688764.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 1.432328 · 1.63 · -0.17819.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame."
+        },
+        {
+          "door": "ROOMING/04",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "ray": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.98058067569092,
+            0,
+            -0.19611613513818393,
+            0,
+            3,
+            1.63,
+            -3.0000000000000004,
+            1
+          ],
+          "bearing": -78.69006752597979,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 1.529129 · 1.63 · -2.705826.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A -0.165349 · 1.63 · -2.36693.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame."
+        },
+        {
+          "door": "ROOMING/05",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.813733471206735,
+            0,
+            -0.5812381937190965,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.5812381937190965,
+            0,
+            0.813733471206735,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -144.46232220802563,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true,
+          "resized": [
+            240,
+            240
+          ],
+          "restored": [
+            240,
+            240
+          ],
+          "delta": 0,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 2.128143 · 1.63 · -4.2206.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 1.123743 · 1.63 · -5.62676.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame."
+        },
+        {
+          "door": "ROOMING/06",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "ray": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.3939192985791677,
+            0,
+            0.9191450300180579,
+            0,
+            3,
+            1.63,
+            -2.9999999999999996,
+            1
+          ],
+          "bearing": 156.80140948635182,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 3.590879 · 1.63 · -4.378718.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 4.271585 · 1.63 · -5.967032.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame."
+        },
+        {
+          "door": "ROOMING/07",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.8436614877321076,
+            0,
+            -0.5368754921931593
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.5368754921931593,
+            0,
+            0.8436614877321076,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.8436614877321076,
+            0,
+            0.5368754921931593,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 122.47119229084849,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 4.265492 · 1.63 · -3.805313.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 5.723369 · 1.63 · -4.733053.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame."
+        },
+        {
+          "door": "ROOMING/08",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.995893206467704,
+            0,
+            -0.09053574604251846,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 84.80557109226521,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 4.49384 · 1.63 · -2.864196.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 6.214778 · 1.63 · -2.707747.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame."
+        },
+        {
+          "door": "ROOMING/01",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.773957299203321,
+            0,
+            -0.6332377902572628,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 50.710593137499636,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed A 4.160936 · 1.63 · -2.050143.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed A 5.498361 · 1.63 · -0.955886.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame."
+        },
+        {
+          "door": "ROOMING/02",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.31622776601683805,
+            0,
+            -0.9486832980505138,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 18.43494882292202,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true
+        }
+      ]
+    },
+    {
+      "route": "Gallery",
+      "input": "pointer",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 2"
+      ]
+    },
+    {
+      "build": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+      "input": "touch",
+      "chart": "B",
+      "stops": [
+        {
+          "door": "ROOMING/02",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.31622776601683805,
+            0,
+            -0.9486832980505138,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 18.43494882292202,
+          "glass": [
+            366,
+            366
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 6.474342 · 3.443025 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 7.020794 · 5.082383 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame."
+        },
+        {
+          "door": "ROOMING/03",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.4856429311786321,
+            0,
+            0.8741572761215382
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.8741572761215382,
+            0,
+            -0.4856429311786321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.4856429311786321,
+            0,
+            -0.8741572761215382,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -29.054604099077142,
+          "glass": [
+            366,
+            366
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 5.271536 · 3.331236 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 4.432328 · 4.84181 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame."
+        },
+        {
+          "door": "ROOMING/04",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "ray": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.98058067569092,
+            0,
+            -0.19611613513818393,
+            0,
+            3,
+            1.63,
+            -3.0000000000000004,
+            1
+          ],
+          "bearing": -78.69006752597979,
+          "glass": [
+            366,
+            366
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 4.529129 · 2.314174 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 2.834651 · 2.65307 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame."
+        },
+        {
+          "door": "ROOMING/05",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.813733471206735,
+            0,
+            -0.5812381937190965,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.5812381937190965,
+            0,
+            0.813733471206735,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -144.46232220802563,
+          "glass": [
+            366,
+            366
+          ],
+          "detentEmpty": true,
+          "resized": [
+            384,
+            384
+          ],
+          "restored": [
+            366,
+            366
+          ],
+          "delta": 0,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 5.128143 · 0.7994 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 4.123743 · -0.60676 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame."
+        },
+        {
+          "door": "ROOMING/06",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "ray": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.3939192985791677,
+            0,
+            0.9191450300180579,
+            0,
+            3,
+            1.63,
+            -2.9999999999999996,
+            1
+          ],
+          "bearing": 156.80140948635182,
+          "glass": [
+            366,
+            366
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 6.590879 · 0.641282 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 7.271585 · -0.947032 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame."
+        },
+        {
+          "door": "ROOMING/07",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.8436614877321076,
+            0,
+            -0.5368754921931593
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.5368754921931593,
+            0,
+            0.8436614877321076,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.8436614877321076,
+            0,
+            0.5368754921931593,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 122.47119229084849,
+          "glass": [
+            366,
+            366
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.265492 · 1.214687 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 8.723369 · 0.286947 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame."
+        },
+        {
+          "door": "ROOMING/08",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.995893206467704,
+            0,
+            -0.09053574604251846,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 84.80557109226521,
+          "glass": [
+            366,
+            366
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.49384 · 2.155804 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 9.214778 · 2.312253 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame."
+        },
+        {
+          "door": "ROOMING/01",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.773957299203321,
+            0,
+            -0.6332377902572628,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 50.710593137499636,
+          "glass": [
+            366,
+            366
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.160936 · 2.969857 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 8.498361 · 4.064114 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame."
+        },
+        {
+          "door": "ROOMING/02",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.31622776601683805,
+            0,
+            -0.9486832980505138,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 18.43494882292202,
+          "glass": [
+            366,
+            366
+          ],
+          "detentEmpty": true
+        }
+      ]
+    },
+    {
+      "route": "Gallery",
+      "input": "touch",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 2"
+      ]
+    },
+    {
+      "pending": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "build": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+      "input": "keyboard",
+      "chart": "B",
+      "stops": [
+        {
+          "door": "ROOMING/02",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.31622776601683805,
+            0,
+            -0.9486832980505138,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 18.43494882292202,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 6.474342 · 3.443025 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 7.020794 · 5.082383 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame."
+        },
+        {
+          "door": "ROOMING/03",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.4856429311786321,
+            0,
+            0.8741572761215382
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.8741572761215382,
+            0,
+            -0.4856429311786321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.4856429311786321,
+            0,
+            -0.8741572761215382,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -29.054604099077142,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 5.271536 · 3.331236 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 4.432328 · 4.84181 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame."
+        },
+        {
+          "door": "ROOMING/04",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "ray": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.98058067569092,
+            0,
+            -0.19611613513818393,
+            0,
+            3,
+            1.63,
+            -3.0000000000000004,
+            1
+          ],
+          "bearing": -78.69006752597979,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 4.529129 · 2.314174 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 2.834651 · 2.65307 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame."
+        },
+        {
+          "door": "ROOMING/05",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.813733471206735,
+            0,
+            -0.5812381937190965,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.5812381937190965,
+            0,
+            0.813733471206735,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": -144.46232220802563,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true,
+          "resized": [
+            240,
+            240
+          ],
+          "restored": [
+            240,
+            240
+          ],
+          "delta": 0,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 5.128143 · 0.7994 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 4.123743 · -0.60676 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame."
+        },
+        {
+          "door": "ROOMING/06",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "ray": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.3939192985791677,
+            0,
+            0.9191450300180579,
+            0,
+            3,
+            1.63,
+            -2.9999999999999996,
+            1
+          ],
+          "bearing": 156.80140948635182,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 6.590879 · 0.641282 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 7.271585 · -0.947032 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame · TWO in frame."
+        },
+        {
+          "door": "ROOMING/07",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.8436614877321076,
+            0,
+            -0.5368754921931593
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            0.5368754921931593,
+            0,
+            0.8436614877321076,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.8436614877321076,
+            0,
+            0.5368754921931593,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 122.47119229084849,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.265492 · 1.214687 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 8.723369 · 0.286947 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame."
+        },
+        {
+          "door": "ROOMING/08",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.995893206467704,
+            0,
+            -0.09053574604251846,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 84.80557109226521,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.49384 · 2.155804 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 9.214778 · 2.312253 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame."
+        },
+        {
+          "door": "ROOMING/01",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.773957299203321,
+            0,
+            -0.6332377902572628,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 50.710593137499636,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true,
+          "one": "Selected ONE · 1.500000000 EX-TENTS from the seated Eye · signed B 7.160936 · 2.969857 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame.",
+          "two": "Selected TWO · 3.228035085 EX-TENTS from the seated Eye · signed B 8.498361 · 4.064114 · -1.23.\nONE to TWO in world space · 1.728035085 EX-TENTS. Current view: ONE in frame · TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped · TWO in frame."
+        },
+        {
+          "door": "ROOMING/02",
+          "source": "ROOMING/02",
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "ray": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "matrix": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.31622776601683805,
+            0,
+            -0.9486832980505138,
+            0,
+            3,
+            1.63,
+            -3,
+            1
+          ],
+          "bearing": 18.43494882292202,
+          "glass": [
+            240,
+            240
+          ],
+          "detentEmpty": true
+        }
+      ]
+    },
+    {
+      "route": "Gallery",
+      "input": "keyboard",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 2"
+      ]
+    }
+  ],
+  "track": [
+    {
+      "input": "pointer",
+      "stations": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120
+      ],
+      "count": 169,
+      "door": "gallery-door:1",
+      "clear": true,
+      "noReceipt": true,
+      "depth": 0.009000000000000119,
+      "finite": false,
+      "detent": false
+    },
+    {
+      "input": "pointer",
+      "sameView": true,
+      "sameTouch": true,
+      "turn": 0
+    },
+    {
+      "input": "touch",
+      "stations": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120
+      ],
+      "count": 169,
+      "door": "gallery-door:1",
+      "clear": true,
+      "noReceipt": true,
+      "depth": 0.009000000000000119,
+      "finite": false,
+      "detent": false
+    },
+    {
+      "input": "touch",
+      "sameView": true,
+      "sameTouch": true,
+      "turn": 0
+    },
+    {
+      "input": "keyboard",
+      "stations": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120
+      ],
+      "count": 169,
+      "door": "gallery-door:1",
+      "clear": true,
+      "noReceipt": true,
+      "depth": 0.009000000000000119,
+      "finite": false,
+      "detent": false
+    },
+    {
+      "input": "keyboard",
+      "sameView": true,
+      "sameTouch": true,
+      "turn": 0
+    }
+  ]
+}
