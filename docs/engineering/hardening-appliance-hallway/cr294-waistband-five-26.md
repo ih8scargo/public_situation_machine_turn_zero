@@ -1,0 +1,3 @@
+# Station 26 · Waistband FIVE
+
+**December 28 Pacific · CR-294 · [26 · Waistband FIVE · closest rigid approach](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a24da6e62c313cc7c502b6bea75c3284c8be0492/docs/correspondencing/projectioning-mobs/cr294-waistband-road-26/waistband-five.md)** · TOWARD 25, 27, 28, 29 and 32. Station z+6 places W at FIVE and the join at SIX. Retire X+3 as a seam reading. Rigid +X swing misses both outward rays by at least .371838598 at +1.130736900°, BACK −θ. The .166 hits require moving purchases and curvature. Support NIL. 85dfbdeb held under ac81e7fd, BACK fb86aef4 serving 5de660e9. All material holds continue · TURN ZERO.
