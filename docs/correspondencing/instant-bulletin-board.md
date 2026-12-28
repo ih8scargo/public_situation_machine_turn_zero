@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Gallery Bearings · be6262be and a246f4ed replay and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8787432d6f0392a229341aa0d0a46a6d1a97963e/docs/correspondencing/it-work-mobs-cr293-gallery-bearings-runtime-2026-12-28.md). Six exact returns to /02. Both Screen edges behind /05. SOUNDING held.
+
 December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Three Marks · 9169b2e8 and a246f4ed replay and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/75b989142096c468346a92c378156035de3b22e2/docs/correspondencing/it-work-mobs-cr293-three-marks-runtime-2026-12-28.md). Phone crops the 430 px diagram. Chart switch preserves Camera. Opposite-end coverage and directed HEAD open. SOUNDING held.
 
 December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Folded Square · 6d966a38 replay and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fcbd70970fdcc47bc2082b773b00ce50726de181/docs/correspondencing/it-work-mobs-cr293-folded-square-runtime-2026-12-28.md). Two headings yielded identical firstHead. Old occasion refused. Directed SQUEEZE and pre-pivot capture remain open. SOUNDING held.
