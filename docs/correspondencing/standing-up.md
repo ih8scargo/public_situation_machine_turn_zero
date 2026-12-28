@@ -34,7 +34,7 @@ When I explicitly ask you to stand up as Instant Correspondencing Mobs or Medium
 Instant does the bounded read-only morphology RE-TREADING and reports which sources it read. Medium follows its own Coming-Aboard and Receiving Return, including predecessor and writing-custody checks. If a source is inaccessible, name it and ask for its current copy or an accessible link. Treat appointment, completed training, and actual GitHub access as separate.
 ```
 
-Verify GitHub access in the account and chat that will use it. A successful public read confirms that source is accessible. Medium's repository publication requires the supported GitHub permissions and the role's applicable custody. [Correspondencing Bulletin Board](instant-bulletin-board.md)
+Verify GitHub access in the account and chat that will use it. A successful public read confirms that source is accessible. Medium's repository publication requires the supported GitHub permissions and the role's applicable custody. [ONE live Medium Correspondencing exchange](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md#one-live-correspondencing-s-e-a-m)
 
 ## Expressly Human-authorized Instant entry readbacks (historical)
 
