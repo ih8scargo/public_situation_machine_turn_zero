@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Roundabout Gallery · 9f79a063 replay and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ffec7f9b9b28ba3532be3b2a2090a7b4bb0abb7e/docs/correspondencing/it-work-mobs-cr293-roundabout-gallery-runtime-2026-12-28.md). Paired Touch and eight Cameras verified. Hand resumes idle. Detent assignments open. SOUNDING held.
+
 ## CR-293 · Constitutional Appointmenting · 1.32 THROUGHBY the SEVENTH
 
 December 28, 2026 Pacific · Constitutioning Human Richard Hines · Recorded by Medium XXXVII 6b3244c6 · Station 32 ALONGSIDE · NO FLAG
