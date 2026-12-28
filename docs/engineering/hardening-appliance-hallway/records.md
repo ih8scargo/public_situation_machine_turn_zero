@@ -2002,3 +2002,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **Station 29 · CR-293 · Tail B** · [File to receiving Square](earline-tail-cr293-file-square.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-file-square/return.json)
 - **Station 29 · CR-294 · Tail B** · [Receiving Floor and reciprocal return](earline-tail-cr294-nav-step.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr294-nav-step/return.json)
 - **Station 29 · CR-294 · Tail B** · [Bellows Camera and reciprocal courses](earline-tail-cr294-bellows.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr294-bellows/return.json)
+- **Station 29 · CR-294 · Tail B** · [YT receiving end, U13 and gold ring](earline-tail-cr294-yt-u13.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr294-yt-u13/return.json)
