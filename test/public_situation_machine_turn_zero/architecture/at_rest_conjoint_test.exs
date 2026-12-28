@@ -896,6 +896,62 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     assert {:error, _} = HelicalNext.onward(second)
   end
 
+  test "ordinary conjoint read keeps the five appointed comparisons signed and their receivers held" do
+    cards = CardMotor.initial()
+    a = read(cards, "A").tupleship.five_seven.five_relationings
+    b = read(cards, "B").tupleship.five_seven.five_relationings
+
+    assert a.hip.seat == [3, 1, -3]
+    assert b.hip.seat == CardRelationings.point(a.hip.seat, "B")
+
+    for {left, right} <- Enum.zip(a.hip.trials, b.hip.trials) do
+      expected = Enum.map(left.out_reading.after, &CardRelationings.point(&1, "B"))
+
+      for {point, signed} <- Enum.zip(expected, right.out_reading.after),
+          {coordinate, reciprocal} <- Enum.zip(point, signed),
+          do: assert_in_delta(coordinate, reciprocal, 1.0e-9)
+
+      for trial <- [left, right],
+          {before, returned} <- Enum.zip(trial.out_reading.before, trial.returned),
+          {coordinate, inverse} <- Enum.zip(before, returned),
+          do: assert_in_delta(coordinate, inverse, 1.0e-9)
+
+      assert_in_delta left.relative_height, right.relative_height, 1.0e-9
+      assert_in_delta left.relative_height, -left.pitch / 45 * 0.042975731, 1.0e-9
+      assert left.physical_turn == nil and right.physical_turn == nil
+    end
+
+    assert Enum.map(a.framing.rows, & &1.station) == Enum.to_list(24..28)
+    assert Enum.map(a.framing.rows, & &1.ordinate) == [1.205, 1.305, 1.405, 1.505, 1.605]
+    assert a.framing.axis == "Y" and b.framing.axis == "Z"
+
+    for {left, right} <- Enum.zip(a.framing.rows, b.framing.rows) do
+      assert_in_delta right.ordinate, 0.4 - left.ordinate, 1.0e-9
+      refute left.ordinate == Enum.at(left.native, 1)
+    end
+
+    for reading <- [a, b] do
+      assert reading.framing.committed_extent == nil
+
+      assert Enum.map(reading.recupping.intervals, &Float.round(&1.extent, 2)) == [
+               0.06,
+               0.04,
+               0.06
+             ]
+
+      refute reading.recupping.native_station_24["occupiedPassageAvailable"]
+      assert reading.recupping.matched_attachment == nil
+      assert reading.recupping.mounted_opening == nil
+      assert length(reading.recupping.transfer["purchases"]) == 4
+      assert reading.recupping.transfer["inverseResidual"] < 1.0e-9
+      assert reading.faces.names == ~w(NEAR REAR REAR NEAR)
+      assert reading.faces.centered == reading.faces.exact_return
+      refute reading.faces.face_origin == reading.faces.centered
+      assert reading.faces.mounted_joint == nil
+      assert reading.faces.first_missing == :owner_local_elected_face_assignment
+    end
+  end
+
   defp read(cards, chart, reuse \\ false, groundward \\ %{folder: nil, file: nil}) do
     scene = AtRestScene.read()
     sources = Map.new(scene.things, &{&1.id, &1})

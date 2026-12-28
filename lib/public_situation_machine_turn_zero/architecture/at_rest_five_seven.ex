@@ -2,11 +2,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
   @moduledoc "Read-only territory and authored-address comparisons in the ordinary TupleShip."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestBendingableOne,
+    AtRestCenteredCourse,
+    AtRestReadiness,
     AtRestRegarding,
     AtRestStorybooking,
     AtRestTableGauge,
     CardRelationings,
     CardThreshold,
+    ClaspedSections,
     EmbodiedRegarding,
     FurnishingSurface,
     SameMaterialSource
@@ -16,6 +20,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
     only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @authority "92de1c5fecdccedb211f8785d73479e91eeb56f0"
+  @framing_authority "30b48560173fe5d985ff79b326ec81511291a046 · FIVE Relationings § THREE"
   @tolerance 1.0e-9
 
   def read(reading, tuple, cards) do
@@ -40,6 +45,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
       authority: @authority,
       chart: chart,
       sacral_comparison: sacral_comparison(chart),
+      five_relationings: five_relationings(reading.collar, tuple.state, chart),
       diameter: %{
         source: "AtRestTableGauge.table_reference/3 · table-left → table-right",
         center: CardRelationings.point(center, chart),
@@ -98,6 +104,71 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
         displaced_control: displacement(allocations.here, origin, axes)
       },
       authored: authored(tuple, cards)
+    }
+  end
+
+  defp five_relationings(collar, state, chart) do
+    %{hips: hips, sections: sections} = AtRestBendingableOne.references(chart)
+    [xt, yt] = hips.points
+    three = %{points: [xt, hips.sacral, yt]}
+    scope = Map.take(state, [:geometry_revision, :turn, :card])
+    landing = ClaspedSections.landing_section(chart)
+    apertures = sections.pretend
+
+    %{
+      hip: %{
+        source: "civic-registration.json#/registration · AtRestCenteredCourse.hip_trial/4",
+        seat: hips.seat,
+        trials: Enum.map([0, 45, -45], &AtRestCenteredCourse.hip_trial(three, &1, scope, chart)),
+        mounted_strokes: hips.mounted_strokes
+      },
+      framing: framing(chart),
+      recupping: %{
+        intervals: landing.intervals,
+        native_station_24: landing.boundary["nativeStation24"],
+        transfer: collar["cupToCollar"],
+        matched_attachment: collar["valve"]["matchedAttachment"],
+        mounted_opening: landing.mounted_opening
+      },
+      faces: %{
+        names: ~w(NEAR REAR REAR NEAR),
+        face_origin: Enum.take_every(apertures.after, 2),
+        centered: Enum.take_every(apertures.before, 2),
+        exact_return: Enum.take_every(apertures.exact_return, 2),
+        normal: ClaspedSections.vector([0, 0, 1], chart),
+        glass: sections.glass,
+        monitor: sections.monitor,
+        mounted_joint: apertures.mounted_joint,
+        first_missing: :owner_local_elected_face_assignment
+      }
+    }
+  end
+
+  defp framing(chart) do
+    %{source: native_source, points: native_points} = AtRestReadiness.framing(chart)
+    native_by_station = Map.new(native_points, &{&1.address, &1.point})
+    ordinate = if chart == "A", do: 1, else: 2
+
+    rows =
+      Enum.with_index([1.205, 1.305, 1.405, 1.505, 1.605], 24)
+      |> Enum.map(fn {height, station} ->
+        signed = CardRelationings.point([0, height, 0], chart)
+
+        %{
+          station: station,
+          ordinate: Enum.at(signed, ordinate),
+          native: native_by_station[station]
+        }
+      end)
+
+    %{
+      source: @framing_authority,
+      native_source: native_source,
+      axis: if(chart == "A", do: "Y", else: "Z"),
+      rows: rows,
+      qualification: :prospective_framing,
+      committed_extent: nil,
+      first_missing: :directed_supported_receiver_and_eligible_lock
     }
   end
 

@@ -802,7 +802,7 @@ export class AtRestConjoint {
       {...view, center: view.center.toArray()},
       {yaw: view.yaw + Math.PI / 12, elevation: Math.min(view.elevation + Math.PI / 36, Math.PI / 2 - .03)}
     )
-    const {frame: {origin, axes}, five_seven: {oag, sacral_comparison: sacral}} =
+    const {frame: {origin, axes}, five_seven: {oag, sacral_comparison: sacral, five_relationings: relations}} =
       this.measurement.tupleship
     const signed = (v, base) => axes.reduce((point, axis, i) =>
       point.map((coordinate, j) => coordinate + v[i] * axis[j]), base)
@@ -816,10 +816,36 @@ export class AtRestConjoint {
         `${label} · Eye ${format(signed(pose.eye, origin))} · Eye travel ${travel(pose.eye)} · target ${format(signed(pose.target, origin))} · direction ${format(signed(pose.direction, [0, 0, 0]))} · yaw ${pose.yaw.toFixed(6)} rad · elevation ${pose.elevation.toFixed(6)} rad · range ${pose.range.toFixed(6)} · zoom ${pose.zoom.toFixed(6)}.`),
       `Orbital OAG PRETENDING · signed reference ${format(oag.origin)} · East / North / UP ${oag.axes.map(format).join(" / ")} · target ${format(oag.here.toward)}. Invariant ${oag.here.invariant.toFixed(2)} · apparent ${oag.here.trials.map(row => row.apparent.toFixed(2)).join(" / ")} EX-TENTS. Displaced reference ${format(oag.displaced_control.displaced)} · reference travel ${travelFrom(oag.origin, oag.displaced_control.displaced)} · fixed-origin inverse residual ${oag.displaced_control.wrong_fixed_origin_residual.toFixed(6)}.`,
       `EYE BAR FOR REGARDING · reliable seated Eye ${format(bar.origin)} · source tip ${format(bar.tip)} · direction ${format(bar.direction)} · length ${bar.length.toFixed(2)} ${bar.units}. Independent bar motion ${bar.independentMotion} · needs an appointed axis, signed travel and finite support. ${bar.source}.`,
-      `Embodied Sacral PRETENDING · pivot ${format(sacral.turned.sacral)} · signed axis ${format(sacral.turned.axis)} · Eye ${format(sacral.neutral.eye.origin)} toward ${format(sacral.turned.eye.origin)} · direction after rotation ${format(sacral.turned.eye.direction)} · Eye travel ${sacral.eye_travel.toFixed(9)}. Seat ${format(sacral.turned.seat)}, Main Projectioning Light ${format(sacral.turned.light.origin)} and TABLE Camera ${format(sacral.turned.camera)} stay fixed at ${sacral.turned.degrees}°. ${sacral.source}.`
+      `Embodied Sacral PRETENDING · pivot ${format(sacral.turned.sacral)} · signed axis ${format(sacral.turned.axis)} · Eye ${format(sacral.neutral.eye.origin)} toward ${format(sacral.turned.eye.origin)} · direction after rotation ${format(sacral.turned.eye.direction)} · Eye travel ${sacral.eye_travel.toFixed(9)}. Seat ${format(sacral.turned.seat)}, Main Projectioning Light ${format(sacral.turned.light.origin)} and TABLE Camera ${format(sacral.turned.camera)} stay fixed at ${sacral.turned.degrees}°. ${sacral.source}.`,
+      ...this.fiveRelationingsText(relations, format)
     ].join("\n")
     this.yawReading.hidden = false
     this.yawStatus.textContent = "Signed comparison ready. The seated locality and live view stand."
+  }
+
+  fiveRelationingsText({hip, framing, recupping, faces}, point) {
+    const course = points => points.map(value => `(${point(value)})`).join(" → ")
+    const transfer = recupping.transfer
+    return [
+      `Hip–Sacral–Hip PRETEND · fixed Seat (${point(hip.seat)}) · mounted strokes HELD. ${hip.source}.`,
+      ...hip.trials.map(trial =>
+        `${trial.pitch}° about (${point(trial.axis)}) · ${course(trial.out_reading.after)} · YT−XT physical UP ${trial.relative_height.toFixed(9)} EX-TENT · inverse ${course(trial.returned)}.`),
+      `Prospective Framing · signed ${framing.axis} in EX-TENTS. ${framing.source}.`,
+      ...framing.rows.map(row =>
+        `Station ${row.station} · appointed ${row.ordinate.toFixed(3)} · native ${framing.native_source} reference ${row.native ? `(${point(row.native)})` : "unavailable"}.`),
+      "HOLDING IN STANDING FROM DOWN UNDER · committed extent HELD. Needs a directed supported receiver and eligible LOCK. The filed Bump has its own comparison.",
+      ...recupping.intervals.map(interval =>
+        `${interval.office} · ${course([interval.from, interval.toward])} · extent ${interval.extent.toFixed(2)} EX-TENT.`),
+      `Station 24 · occupied passage REFUSED · signed margin ${recupping.native_station_24.margin.toFixed(6)} EX-TENT. ${recupping.native_station_24.source}.`,
+      ...(transfer ? [
+        `Cup–Collar PRETEND · ${transfer.cupSource} → ${transfer.collarSource} · signed rotation ${transfer.signedDegrees.toFixed(6)}° · inverse residual ${transfer.inverseResidual.toExponential(3)} EX-TENT.`,
+        ...transfer.purchases.map((purchase, i) =>
+          `Sail Cloth purchase ${i + 1} · ${course([purchase, transfer.transported[i]])} · inverse (${point(transfer.recovered[i])}).`)
+      ] : ["Cup–Collar transfer unavailable in this read."]),
+      "RE-CUPPING HELD · requires the same-occurrence supported attachment.",
+      `Four .02s · ${faces.names.join(" — ")} · signed normal (${point(faces.normal)}). Face-origin comparison ${course(faces.face_origin)} · centered comparison ${course(faces.centered)} · Return ${course(faces.exact_return)}.`,
+      `Finite Glass ${faces.glass.extent.toFixed(3)} EX-TENT · opaque Monitor ${faces.monitor.extent.toFixed(3)} EX-TENT. Binding the four names to owner-local finite faces and receivers remains HELD.`
+    ]
   }
 
   clearInspectionViews() {
