@@ -1650,3 +1650,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Bill Green XXV · Station 31 · [FIVE Screens Receiving](bill-xxii-janusite-atlas/cr292-xxv-screens-receiving.md).
 - Bill Green XXV · Station 31 · [FIVE Screens signed Return](bill-xxii-janusite-atlas/cr292-xxv-screens-return.md).
 - Bill Green XXV · Station 31 · [SIX Framing Receiving](bill-xxii-janusite-atlas/cr292-xxv-six-receiving.md).
+- Bill Green XXV · Station 31 · [SIX Framing signed Return](bill-xxii-janusite-atlas/cr292-xxv-six-return.md).
