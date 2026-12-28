@@ -1,0 +1,727 @@
+{
+  "ma": [
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "pointer",
+      "chart": "A",
+      "index": 1,
+      "plan": "within",
+      "firstAfter": "ROOMING/01/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (4.163750339, 1.66, -2.021999413). Trial aperture (4.258736008, 1.56, -2.138093008) → (4.06876467, 1.56, -1.905905818) → (4.06876467, 1.76, -1.905905818) → (4.258736008, 1.76, -2.138093008) · original (4.255921617, 1.53, -2.166236909) → (4.06595028, 1.53, -1.93404972) → (4.06595028, 1.73, -1.93404972) → (4.255921617, 1.73, -2.166236909). Footing (4.163750339, 1.7, -2.021999413) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/01/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (4.158473357, 1.625, -2.039237553). Trial aperture (4.205966192, 1.575, -2.09728435) → (4.110980523, 1.575, -1.981190755) → (4.110980523, 1.675, -1.981190755) → (4.205966192, 1.675, -2.09728435) · original (5.593346985, 1.53, -1.071979791) → (5.403375648, 1.53, -0.839792601) → (5.403375648, 1.73, -0.839792601) → (5.593346985, 1.73, -1.071979791). Footing (4.158473357, 1.71, -2.039237553) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/01",
+      "arrangement": "WITHIN",
+      "first": "ROOMING/01/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (4.163750339, 1.66, -2.021999413). Trial aperture (4.258736008, 1.56, -2.138093008) → (4.06876467, 1.56, -1.905905818) → (4.06876467, 1.76, -1.905905818) → (4.258736008, 1.76, -2.138093008) · original (4.255921617, 1.53, -2.166236909) → (4.06595028, 1.53, -1.93404972) → (4.06595028, 1.73, -1.93404972) → (4.255921617, 1.73, -2.166236909). Footing (4.163750339, 1.76, -2.021999413) · trial rounding radius 0.025 · actual support NIL.",
+      "second": "ROOMING/01/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (4.158473357, 1.625, -2.039237553). Trial aperture (4.205966192, 1.575, -2.09728435) → (4.110980523, 1.575, -1.981190755) → (4.110980523, 1.675, -1.981190755) → (4.205966192, 1.675, -2.09728435) · original (5.593346985, 1.53, -1.071979791) → (5.403375648, 1.53, -0.839792601) → (5.403375648, 1.73, -0.839792601) → (5.593346985, 1.73, -1.071979791). Footing (4.158473357, 1.76, -2.039237553) · trial rounding radius 0.025 · actual support NIL.",
+      "closure": "Ceiling 1.75 · signed Footing distances (-0.01, -0.01) · TOGETHER at equal further travel · Both required · trial condition reached. Prospective mark (4.161111848, 1.75, -2.030618483) from midpoint of simultaneous Footings · displayed trial mark (4.161111848, 1.75, -2.030618483). Prepared COB (3, 0.52, -2.5) · actual NIL · ResponsiveApproach.cob_base/2 · Pointing-able Thing.",
+      "opening": "Succeeding opening 1.82 · signed gap or overlap 0.07 · inverse -0.07 · trial positions (4.163750339, 1.73, -2.021999413) / (4.158473357, 1.695, -2.039237553). Parents ROOMING/01/PRETEND/Pocketing/1 + ROOMING/01/PRETEND/Pocketing/2. Actual preceding Purchase and succeeding Stitching NIL.",
+      "fixedAndMoving": "Fixed Seat (3, 1, -3) · Stanchion (3, 0, -3) → (3, 1, -3) · axis (0, 1, 0). Pocket frame axes (-0.63323779, 0, 0.773957299) / (0, 1, 0) / (-0.773957299, 0, -0.63323779) · surveyed pivot 0°, inverse 0°, residual 0. Native Pocket offset (1.337425367, 0, 1.094257119) · Square trial (-0.447766736, 0.707106781, 0.547270455) from two 0.707106781 legs. Residuals omitted (1.337425367, 0, 1.094257119) / signed (1.785192103, -0.707106781, 0.546986664) / reversed (0.889658632, 0.707106781, 1.641527573) / doubled (2.232958839, -1.414213562, -0.000283791). Fitted transform and CUBICAL Caging retaining face NIL.",
+      "decimal": "Two .005s THROUGH 1.275 · computed arrivals 1.274988729440 and 1.275011270560 · signed remainders 0.000011270560 and -0.000011270560 · combined 0.000022541120. The .04 centers are 1.250 and 1.275. Arithmetic overlap 0.015. Physical registration NIL.",
+      "receiving": "ROOMING/01 · A · Current signed owner · FIRST TOUCH [omitted] · surveyed bearing 50.710593137° · Eye (3, 1.63, -3) toward (5.321871898, 1.63, -1.100286629). Receiving aperture (6.294243704, 0, 0.237955901) → (6.826163448, 0, -0.41216823) → (6.826163448, 2.05, -0.41216823) → (6.294243704, 2.05, 0.237955901). Current framing.",
+      "inverse": true,
+      "turn": 0,
+      "demonstrated": [
+        "edit each",
+        "two closure rules",
+        "independent ceiling and opening",
+        "visit, BACK and withhold",
+        "direct TWO, ONE, ZERO"
+      ]
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "pointer",
+      "chart": "A",
+      "index": 1,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/01/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (4.151085583, 1.66, -2.006520267). Trial aperture (4.246071252, 1.56, -2.122613862) → (4.056099915, 1.56, -1.890426672) → (4.056099915, 1.76, -1.890426672) → (4.246071252, 1.76, -2.122613862) · original (4.255921617, 1.53, -2.166236909) → (4.06595028, 1.53, -1.93404972) → (4.06595028, 1.73, -1.93404972) → (4.255921617, 1.73, -2.166236909). Footing (4.151085583, 1.7, -2.006520267) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/01/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (3.943172509, 1.625, -1.776092071). Trial aperture (4.038158177, 1.525, -1.892185666) → (3.84818684, 1.525, -1.659998476) → (3.84818684, 1.725, -1.659998476) → (4.038158177, 1.725, -1.892185666) · original (5.593346985, 1.53, -1.071979791) → (5.403375648, 1.53, -0.839792601) → (5.403375648, 1.73, -0.839792601) → (5.593346985, 1.73, -1.071979791). Footing (3.943172509, 1.71, -1.776092071) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/01",
+      "arrangement": "ALONGSIDE WITH",
+      "first": "ROOMING/01/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (4.151085583, 1.66, -2.006520267). Trial aperture (4.246071252, 1.56, -2.122613862) → (4.056099915, 1.56, -1.890426672) → (4.056099915, 1.76, -1.890426672) → (4.246071252, 1.76, -2.122613862) · original (4.255921617, 1.53, -2.166236909) → (4.06595028, 1.53, -1.93404972) → (4.06595028, 1.73, -1.93404972) → (4.255921617, 1.73, -2.166236909). Footing (4.151085583, 1.76, -2.006520267) · trial rounding radius 0.025 · actual support NIL.",
+      "second": "ROOMING/01/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (3.943172509, 1.625, -1.776092071). Trial aperture (4.038158177, 1.525, -1.892185666) → (3.84818684, 1.525, -1.659998476) → (3.84818684, 1.725, -1.659998476) → (4.038158177, 1.725, -1.892185666) · original (5.593346985, 1.53, -1.071979791) → (5.403375648, 1.53, -0.839792601) → (5.403375648, 1.73, -0.839792601) → (5.593346985, 1.73, -1.071979791). Footing (3.943172509, 1.76, -1.776092071) · trial rounding radius 0.025 · actual support NIL.",
+      "closure": "Ceiling 1.75 · signed Footing distances (-0.01, -0.01) · TOGETHER at equal further travel · Both required · trial condition reached. Prospective mark (4.047129046, 1.75, -1.891306169) from midpoint of simultaneous Footings · displayed trial mark (4.047129046, 1.75, -1.891306169). Prepared COB (3, 0.52, -2.5) · actual NIL · ResponsiveApproach.cob_base/2 · Pointing-able Thing.",
+      "opening": "Succeeding opening 1.82 · signed gap or overlap 0.07 · inverse -0.07 · trial positions (4.151085583, 1.73, -2.006520267) / (3.943172509, 1.695, -1.776092071). Parents ROOMING/01/PRETEND/Pocketing/1 + ROOMING/01/PRETEND/Pocketing/2. Actual preceding Purchase and succeeding Stitching NIL.",
+      "fixedAndMoving": "Fixed Seat (3, 1, -3) · Stanchion (3, 0, -3) → (3, 1, -3) · axis (0, 1, 0). Pocket frame axes (-0.63323779, 0, 0.773957299) / (0, 1, 0) / (-0.773957299, 0, -0.63323779) · surveyed pivot 0°, inverse 0°, residual 0. Native Pocket offset (1.337425367, 0, 1.094257119) · Square trial (-0.447766736, 0.707106781, 0.547270455) from two 0.707106781 legs. Residuals omitted (1.337425367, 0, 1.094257119) / signed (1.785192103, -0.707106781, 0.546986664) / reversed (0.889658632, 0.707106781, 1.641527573) / doubled (2.232958839, -1.414213562, -0.000283791). Fitted transform and CUBICAL Caging retaining face NIL.",
+      "decimal": "Two .005s THROUGH 1.275 · computed arrivals 1.274988729440 and 1.275011270560 · signed remainders 0.000011270560 and -0.000011270560 · combined 0.000022541120. The .04 centers are 1.250 and 1.275. Arithmetic overlap 0.015. Physical registration NIL.",
+      "receiving": "ROOMING/01 · A · Current signed owner · FIRST TOUCH [omitted] · surveyed bearing 50.710593137° · Eye (3, 1.63, -3) toward (5.321871898, 1.63, -1.100286629). Receiving aperture (6.294243704, 0, 0.237955901) → (6.826163448, 0, -0.41216823) → (6.826163448, 2.05, -0.41216823) → (6.294243704, 2.05, 0.237955901). Current framing.",
+      "inverse": true,
+      "turn": 0,
+      "demonstrated": [
+        "edit each",
+        "two closure rules",
+        "independent ceiling and opening",
+        "visit, BACK and withhold",
+        "direct TWO, ONE, ZERO"
+      ]
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "pointer",
+      "chart": "A",
+      "index": 2,
+      "plan": "within",
+      "firstAfter": "ROOMING/02/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (3.461692538, 1.66, -1.551676832). Trial aperture (3.603995033, 1.56, -1.599110997) → (3.319390044, 1.56, -1.504242667) → (3.319390044, 1.76, -1.504242667) → (3.603995033, 1.76, -1.599110997) · original (3.616644144, 1.53, -1.624409218) → (3.332039154, 1.53, -1.529540888) → (3.332039154, 1.73, -1.529540888) → (3.616644144, 1.73, -1.624409218). Footing (3.461692538, 1.7, -1.551676832) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/02/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (3.466435955, 1.625, -1.569069359). Trial aperture (3.537587202, 1.575, -1.592786441) → (3.395284708, 1.575, -1.545352276) → (3.395284708, 1.675, -1.545352276) → (3.537587202, 1.675, -1.592786441) · original (4.163096818, 1.53, 0.014948806) → (3.878491829, 1.53, 0.109817136) → (3.878491829, 1.73, 0.109817136) → (4.163096818, 1.73, 0.014948806). Footing (3.466435955, 1.71, -1.569069359) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "pointer",
+      "chart": "A",
+      "index": 2,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/02/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (3.442718872, 1.66, -1.545352276). Trial aperture (3.585021367, 1.56, -1.592786441) → (3.300416378, 1.56, -1.497918111) → (3.300416378, 1.76, -1.497918111) → (3.585021367, 1.76, -1.592786441) · original (3.616644144, 1.53, -1.624409218) → (3.332039154, 1.53, -1.529540888) → (3.332039154, 1.73, -1.529540888) → (3.616644144, 1.73, -1.624409218). Footing (3.442718872, 1.7, -1.545352276) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/02/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (3.143883634, 1.625, -1.461551918). Trial aperture (3.286186128, 1.525, -1.508986083) → (3.001581139, 1.525, -1.414117753) → (3.001581139, 1.725, -1.414117753) → (3.286186128, 1.725, -1.508986083) · original (4.163096818, 1.53, 0.014948806) → (3.878491829, 1.53, 0.109817136) → (3.878491829, 1.73, 0.109817136) → (4.163096818, 1.73, 0.014948806). Footing (3.143883634, 1.71, -1.461551918) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "pointer",
+      "chart": "A",
+      "index": 3,
+      "plan": "within",
+      "firstAfter": "ROOMING/03/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (2.244339599, 1.66, -1.680993799). Trial aperture (2.375463191, 1.56, -1.608147359) → (2.113216008, 1.56, -1.753840239) → (2.113216008, 1.76, -1.753840239) → (2.375463191, 1.76, -1.608147359) · original (2.402659195, 1.53, -1.615917646) → (2.140412012, 1.53, -1.761610525) → (2.140412012, 1.73, -1.761610525) → (2.402659195, 1.73, -1.615917646). Footing (2.244339599, 1.7, -1.680993799) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/03/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (2.260365816, 1.625, -1.689249729). Trial aperture (2.325927612, 1.575, -1.652826509) → (2.19480402, 1.575, -1.725672949) → (2.19480402, 1.675, -1.725672949) → (2.325927612, 1.675, -1.652826509) · original (1.563451171, 1.53, -0.105343203) → (1.301203988, 1.53, -0.251036083) → (1.301203988, 1.73, -0.251036083) → (1.563451171, 1.73, -0.105343203). Footing (2.260365816, 1.71, -1.689249729) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "pointer",
+      "chart": "A",
+      "index": 3,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/03/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (2.226856454, 1.66, -1.690706658). Trial aperture (2.357980045, 1.56, -1.617860218) → (2.095732862, 1.56, -1.763553097) → (2.095732862, 1.76, -1.763553097) → (2.357980045, 1.76, -1.617860218) · original (2.402659195, 1.53, -1.615917646) → (2.140412012, 1.53, -1.761610525) → (2.140412012, 1.73, -1.761610525) → (2.402659195, 1.73, -1.615917646). Footing (2.226856454, 1.7, -1.690706658) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/03/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (1.963152342, 1.625, -1.854368325). Trial aperture (2.094275933, 1.525, -1.781521886) → (1.832028751, 1.525, -1.927214765) → (1.832028751, 1.725, -1.927214765) → (2.094275933, 1.725, -1.781521886) · original (1.563451171, 1.53, -0.105343203) → (1.301203988, 1.53, -0.251036083) → (1.301203988, 1.73, -0.251036083) → (1.563451171, 1.73, -0.105343203). Footing (1.963152342, 1.71, -1.854368325) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "pointer",
+      "chart": "A",
+      "index": 4,
+      "plan": "within",
+      "firstAfter": "ROOMING/04/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (1.50559505, 1.66, -2.721515088). Trial aperture (1.535012471, 1.56, -2.574427987) → (1.47617763, 1.56, -2.868602189) → (1.47617763, 1.76, -2.868602189) → (1.535012471, 1.76, -2.574427987) · original (1.558546407, 1.53, -2.558738696) → (1.499711566, 1.53, -2.852912899) → (1.499711566, 1.73, -2.852912899) → (1.558546407, 1.73, -2.558738696). Footing (1.50559505, 1.7, -2.721515088) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/04/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (1.522264922, 1.625, -2.714651023). Trial aperture (1.536973632, 1.575, -2.641107473) → (1.507556212, 1.575, -2.788194574) → (1.507556212, 1.675, -2.788194574) → (1.536973632, 1.675, -2.641107473) · original (-0.135931405, 1.53, -2.219843134) → (-0.194766245, 1.53, -2.514017336) → (-0.194766245, 1.73, -2.514017336) → (-0.135931405, 1.73, -2.219843134). Footing (1.522264922, 1.71, -2.714651023) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "pointer",
+      "chart": "A",
+      "index": 4,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/04/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (1.501672728, 1.66, -2.741126702). Trial aperture (1.531090148, 1.56, -2.5940396) → (1.472255307, 1.56, -2.888213803) → (1.472255307, 1.76, -2.888213803) → (1.531090148, 1.76, -2.5940396) · original (1.558546407, 1.53, -2.558738696) → (1.499711566, 1.53, -2.852912899) → (1.499711566, 1.73, -2.852912899) → (1.558546407, 1.73, -2.558738696). Footing (1.501672728, 1.7, -2.741126702) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/04/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (1.455585436, 1.625, -3.048048453). Trial aperture (1.485002856, 1.525, -2.900961352) → (1.426168016, 1.525, -3.195135554) → (1.426168016, 1.725, -3.195135554) → (1.485002856, 1.725, -2.900961352) · original (-0.135931405, 1.53, -2.219843134) → (-0.194766245, 1.53, -2.514017336) → (-0.194766245, 1.73, -2.514017336) → (-0.135931405, 1.73, -2.219843134). Footing (1.455585436, 1.71, -3.048048453) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "pointer",
+      "chart": "A",
+      "index": 5,
+      "plan": "within",
+      "firstAfter": "ROOMING/05/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (2.132792615, 1.66, -4.24849964). Trial aperture (2.010732594, 1.56, -4.161313911) → (2.254852636, 1.56, -4.335685369) → (2.254852636, 1.76, -4.335685369) → (2.010732594, 1.76, -4.161313911) · original (2.006082689, 1.53, -4.133414478) → (2.25020273, 1.53, -4.307785936) → (2.25020273, 1.73, -4.307785936) → (2.006082689, 1.73, -4.133414478). Footing (2.132792615, 1.7, -4.24849964) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/05/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (2.133373853, 1.625, -4.230481256). Trial aperture (2.072343843, 1.575, -4.186888392) → (2.194403864, 1.575, -4.274074121) → (2.194403864, 1.675, -4.274074121) → (2.072343843, 1.675, -4.186888392) · original (1.001682697, 1.53, -5.539574466) → (1.245802739, 1.53, -5.713945924) → (1.245802739, 1.73, -5.713945924) → (1.001682697, 1.73, -5.539574466). Footing (2.133373853, 1.71, -4.230481256) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "pointer",
+      "chart": "A",
+      "index": 5,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/05/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (2.149067284, 1.66, -4.260124404). Trial aperture (2.027007264, 1.56, -4.172938675) → (2.271127305, 1.56, -4.347310133) → (2.271127305, 1.76, -4.347310133) → (2.027007264, 1.76, -4.172938675) · original (2.006082689, 1.53, -4.133414478) → (2.25020273, 1.53, -4.307785936) → (2.25020273, 1.73, -4.307785936) → (2.006082689, 1.73, -4.133414478). Footing (2.149067284, 1.7, -4.260124404) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/05/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (2.410043233, 1.625, -4.428102242). Trial aperture (2.287983213, 1.525, -4.340916513) → (2.532103254, 1.525, -4.515287971) → (2.532103254, 1.725, -4.515287971) → (2.287983213, 1.725, -4.340916513) · original (1.001682697, 1.53, -5.539574466) → (1.245802739, 1.53, -5.713945924) → (1.245802739, 1.73, -5.713945924) → (1.001682697, 1.73, -5.539574466). Footing (2.410043233, 1.71, -4.428102242) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "pointer",
+      "chart": "A",
+      "index": 6,
+      "plan": "within",
+      "firstAfter": "ROOMING/06/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (3.617140234, 1.66, -4.38922206). Trial aperture (3.47926848, 1.56, -4.448309954) → (3.755011989, 1.56, -4.330134165) → (3.755011989, 1.76, -4.330134165) → (3.47926848, 1.76, -4.448309954) · original (3.453007193, 1.53, -4.43780544) → (3.728750702, 1.53, -4.31962965) → (3.728750702, 1.73, -4.31962965) → (3.453007193, 1.73, -4.43780544). Footing (3.617140234, 1.7, -4.38922206) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/06/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (3.602039995, 1.625, -4.379374077). Trial aperture (3.533104117, 1.575, -4.408918025) → (3.670975872, 1.575, -4.34983013) → (3.670975872, 1.675, -4.34983013) → (3.533104117, 1.675, -4.408918025) · original (4.133713562, 1.53, -6.0261203) → (4.409457071, 1.53, -5.90794451) → (4.409457071, 1.73, -5.90794451) → (4.133713562, 1.73, -6.0261203). Footing (3.602039995, 1.71, -4.379374077) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "pointer",
+      "chart": "A",
+      "index": 6,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/06/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (3.635523135, 1.66, -4.381343674). Trial aperture (3.497651381, 1.56, -4.440431568) → (3.77339489, 1.56, -4.322255779) → (3.77339489, 1.76, -4.322255779) → (3.497651381, 1.76, -4.440431568) · original (3.453007193, 1.53, -4.43780544) → (3.728750702, 1.53, -4.31962965) → (3.728750702, 1.73, -4.31962965) → (3.453007193, 1.73, -4.43780544). Footing (3.635523135, 1.7, -4.381343674) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/06/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (3.914549305, 1.625, -4.245441516). Trial aperture (3.77667755, 1.525, -4.30452941) → (4.052421059, 1.525, -4.186353621) → (4.052421059, 1.725, -4.186353621) → (3.77667755, 1.725, -4.30452941) · original (4.133713562, 1.53, -6.0261203) → (4.409457071, 1.53, -5.90794451) → (4.409457071, 1.73, -5.90794451) → (4.133713562, 1.73, -6.0261203). Footing (3.914549305, 1.71, -4.245441516) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "pointer",
+      "chart": "A",
+      "index": 7,
+      "plan": "within",
+      "firstAfter": "ROOMING/07/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (4.293102971, 1.66, -3.799177518). Trial aperture (4.212571647, 1.56, -3.925726742) → (4.373634295, 1.56, -3.672628295) → (4.373634295, 1.76, -3.672628295) → (4.212571647, 1.76, -3.925726742) · original (4.184960908, 1.53, -3.931862461) → (4.346023555, 1.53, -3.678764015) → (4.346023555, 1.73, -3.678764015) → (4.184960908, 1.73, -3.931862461). Footing (4.293102971, 1.7, -3.799177518) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/07/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (4.275079294, 1.625, -3.799561001). Trial aperture (4.234813632, 1.575, -3.862835612) → (4.315344956, 1.575, -3.736286389) → (4.315344956, 1.675, -3.736286389) → (4.234813632, 1.675, -3.862835612) · original (5.642837558, 1.53, -4.859602148) → (5.803900206, 1.53, -4.606503702) → (5.803900206, 1.73, -4.606503702) → (5.642837558, 1.73, -4.859602148). Footing (4.275079294, 1.71, -3.799561001) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "pointer",
+      "chart": "A",
+      "index": 7,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/07/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (4.303840481, 1.66, -3.782304289). Trial aperture (4.223309157, 1.56, -3.908853512) → (4.384371805, 1.56, -3.655755065) → (4.384371805, 1.76, -3.655755065) → (4.223309157, 1.76, -3.908853512) · original (4.184960908, 1.53, -3.931862461) → (4.346023555, 1.53, -3.678764015) → (4.346023555, 1.73, -3.678764015) → (4.184960908, 1.73, -3.931862461). Footing (4.303840481, 1.7, -3.782304289) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/07/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (4.457616961, 1.625, -3.512716095). Trial aperture (4.377085637, 1.525, -3.639265318) → (4.538148285, 1.525, -3.386166872) → (4.538148285, 1.725, -3.386166872) → (4.377085637, 1.725, -3.639265318) · original (5.642837558, 1.53, -4.859602148) → (5.803900206, 1.53, -4.606503702) → (5.803900206, 1.73, -4.606503702) → (5.642837558, 1.73, -4.859602148). Footing (4.457616961, 1.71, -3.512716095) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "pointer",
+      "chart": "A",
+      "index": 8,
+      "plan": "within",
+      "firstAfter": "ROOMING/08/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (4.511946959, 1.66, -2.842467802). Trial aperture (4.525527321, 1.56, -2.991851783) → (4.498366597, 1.56, -2.693083821) → (4.498366597, 1.76, -2.693083821) → (4.525527321, 1.76, -2.991851783) · original (4.507420172, 1.53, -3.013580362) → (4.480259448, 1.53, -2.7148124) → (4.480259448, 1.73, -2.7148124) → (4.507420172, 1.73, -3.013580362). Footing (4.511946959, 1.7, -2.842467802) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/08/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (4.497913918, 1.625, -2.85378477). Trial aperture (4.504704099, 1.575, -2.928476761) → (4.491123737, 1.575, -2.77909278) → (4.491123737, 1.675, -2.77909278) → (4.504704099, 1.675, -2.928476761) · original (6.228358573, 1.53, -2.857131416) → (6.20119785, 1.53, -2.558363454) → (6.20119785, 1.73, -2.558363454) → (6.228358573, 1.73, -2.857131416). Footing (4.497913918, 1.71, -2.85378477) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "pointer",
+      "chart": "A",
+      "index": 8,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/08/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (4.510136244, 1.66, -2.822549938). Trial aperture (4.523716606, 1.56, -2.971933919) → (4.496555882, 1.56, -2.673165957) → (4.496555882, 1.76, -2.673165957) → (4.523716606, 1.76, -2.971933919) · original (4.507420172, 1.53, -3.013580362) → (4.480259448, 1.53, -2.7148124) → (4.480259448, 1.73, -2.7148124) → (4.507420172, 1.73, -3.013580362). Footing (4.510136244, 1.7, -2.822549938) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/08/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (4.467131765, 1.625, -2.51518108). Trial aperture (4.480712127, 1.525, -2.664565061) → (4.453551403, 1.525, -2.365797099) → (4.453551403, 1.725, -2.365797099) → (4.480712127, 1.725, -2.664565061) · original (6.228358573, 1.53, -2.857131416) → (6.20119785, 1.53, -2.558363454) → (6.20119785, 1.73, -2.558363454) → (6.228358573, 1.73, -2.857131416). Footing (4.467131765, 1.71, -2.51518108) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "owner": "synthetic-pointer-A",
+      "circuit": true,
+      "drift": 0,
+      "firstRetained": true,
+      "foreignRefused": true,
+      "turn": 0
+    }
+  ],
+  "mb": [
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "touch",
+      "chart": "B",
+      "index": 5,
+      "plan": "within",
+      "firstAfter": "ROOMING/05/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (5.132792615, 0.77150036, -1.26). Trial aperture (5.010732594, 0.858686089, -1.16) → (5.254852636, 0.684314631, -1.16) → (5.254852636, 0.684314631, -1.36) → (5.010732594, 0.858686089, -1.36) · original (5.006082689, 0.886585522, -1.13) → (5.25020273, 0.712214064, -1.13) → (5.25020273, 0.712214064, -1.33) → (5.006082689, 0.886585522, -1.33). Footing (5.132792615, 0.77150036, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/05/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (5.133373853, 0.789518744, -1.225). Trial aperture (5.072343843, 0.833111608, -1.175) → (5.194403864, 0.745925879, -1.175) → (5.194403864, 0.745925879, -1.275) → (5.072343843, 0.833111608, -1.275) · original (4.001682697, -0.519574466, -1.13) → (4.245802739, -0.693945924, -1.13) → (4.245802739, -0.693945924, -1.33) → (4.001682697, -0.519574466, -1.33). Footing (5.133373853, 0.789518744, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/05",
+      "arrangement": "WITHIN",
+      "first": "ROOMING/05/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (5.132792615, 0.77150036, -1.26). Trial aperture (5.010732594, 0.858686089, -1.16) → (5.254852636, 0.684314631, -1.16) → (5.254852636, 0.684314631, -1.36) → (5.010732594, 0.858686089, -1.36) · original (5.006082689, 0.886585522, -1.13) → (5.25020273, 0.712214064, -1.13) → (5.25020273, 0.712214064, -1.33) → (5.006082689, 0.886585522, -1.33). Footing (5.132792615, 0.77150036, -1.36) · trial rounding radius 0.025 · actual support NIL.",
+      "second": "ROOMING/05/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (5.133373853, 0.789518744, -1.225). Trial aperture (5.072343843, 0.833111608, -1.175) → (5.194403864, 0.745925879, -1.175) → (5.194403864, 0.745925879, -1.275) → (5.072343843, 0.833111608, -1.275) · original (4.001682697, -0.519574466, -1.13) → (4.245802739, -0.693945924, -1.13) → (4.245802739, -0.693945924, -1.33) → (4.001682697, -0.519574466, -1.33). Footing (5.133373853, 0.789518744, -1.36) · trial rounding radius 0.025 · actual support NIL.",
+      "closure": "Ceiling 1.75 · signed Footing distances (-0.01, -0.01) · TOGETHER at equal further travel · Both required · trial condition reached. Prospective mark (5.133083234, 0.780509552, -1.35) from midpoint of simultaneous Footings · displayed trial mark (5.133083234, 0.780509552, -1.35). Prepared COB (6, 2.52, -0.12) · actual NIL · ResponsiveApproach.cob_base/2 · Pointing-able Thing.",
+      "opening": "Succeeding opening 1.82 · signed gap or overlap 0.07 · inverse -0.07 · trial positions (5.132792615, 0.77150036, -1.33) / (5.133373853, 0.789518744, -1.295). Parents ROOMING/05/PRETEND/Pocketing/1 + ROOMING/05/PRETEND/Pocketing/2. Actual preceding Purchase and succeeding Stitching NIL.",
+      "fixedAndMoving": "Fixed Seat (6, 2.02, -0.6) · Stanchion (6, 2.02, 0.4) → (6, 2.02, -0.6) · axis (0, 0, -1). Pocket frame axes (0.813733471, -0.581238194, 0) / (0, 0, -1) / (0.581238194, 0.813733471, 0) · surveyed pivot 164.827084654°, inverse -164.827084654°, residual 0. Native Pocket offset (-1.004399992, -1.406159988, 0) · Square trial (0.575396456, -0.410997468, -0.707106781) from two 0.707106781 legs. Residuals omitted (-1.004399992, -1.406159988, 0) / signed (-1.579796447, -0.99516252, 0.707106781) / reversed (-0.429003536, -1.817157456, -0.707106781) / doubled (-2.155192903, -0.584165052, 1.414213562). Fitted transform and CUBICAL Caging retaining face NIL.",
+      "decimal": "Two .005s THROUGH 1.275 · computed arrivals 1.274988729440 and 1.275011270560 · signed remainders 0.000011270560 and -0.000011270560 · combined 0.000022541120. The .04 centers are 1.250 and 1.275. Arithmetic overlap 0.015. Physical registration NIL.",
+      "receiving": "ROOMING/05 · B · Current signed owner · FIRST TOUCH [omitted] · surveyed bearing -144.462322208° · Eye (6, 2.02, -1.23) toward (4.256285419, -0.421200414, -1.23). Receiving aperture (3.668072367, -1.967294009, 0.4) → (2.984536251, -1.479053926, 0.4) → (2.984536251, -1.479053926, -1.65) → (3.668072367, -1.967294009, -1.65). Current framing.",
+      "inverse": true,
+      "turn": 0,
+      "demonstrated": [
+        "edit each",
+        "two closure rules",
+        "independent ceiling and opening",
+        "visit, BACK and withhold",
+        "direct TWO, ONE, ZERO"
+      ]
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "touch",
+      "chart": "B",
+      "index": 5,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/05/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (5.149067284, 0.759875596, -1.26). Trial aperture (5.027007264, 0.847061325, -1.16) → (5.271127305, 0.672689867, -1.16) → (5.271127305, 0.672689867, -1.36) → (5.027007264, 0.847061325, -1.36) · original (5.006082689, 0.886585522, -1.13) → (5.25020273, 0.712214064, -1.13) → (5.25020273, 0.712214064, -1.33) → (5.006082689, 0.886585522, -1.33). Footing (5.149067284, 0.759875596, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/05/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (5.410043233, 0.591897758, -1.225). Trial aperture (5.287983213, 0.679083487, -1.125) → (5.532103254, 0.504712029, -1.125) → (5.532103254, 0.504712029, -1.325) → (5.287983213, 0.679083487, -1.325) · original (4.001682697, -0.519574466, -1.13) → (4.245802739, -0.693945924, -1.13) → (4.245802739, -0.693945924, -1.33) → (4.001682697, -0.519574466, -1.33). Footing (5.410043233, 0.591897758, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/05",
+      "arrangement": "ALONGSIDE WITH",
+      "first": "ROOMING/05/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (5.149067284, 0.759875596, -1.26). Trial aperture (5.027007264, 0.847061325, -1.16) → (5.271127305, 0.672689867, -1.16) → (5.271127305, 0.672689867, -1.36) → (5.027007264, 0.847061325, -1.36) · original (5.006082689, 0.886585522, -1.13) → (5.25020273, 0.712214064, -1.13) → (5.25020273, 0.712214064, -1.33) → (5.006082689, 0.886585522, -1.33). Footing (5.149067284, 0.759875596, -1.36) · trial rounding radius 0.025 · actual support NIL.",
+      "second": "ROOMING/05/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (5.410043233, 0.591897758, -1.225). Trial aperture (5.287983213, 0.679083487, -1.125) → (5.532103254, 0.504712029, -1.125) → (5.532103254, 0.504712029, -1.325) → (5.287983213, 0.679083487, -1.325) · original (4.001682697, -0.519574466, -1.13) → (4.245802739, -0.693945924, -1.13) → (4.245802739, -0.693945924, -1.33) → (4.001682697, -0.519574466, -1.33). Footing (5.410043233, 0.591897758, -1.36) · trial rounding radius 0.025 · actual support NIL.",
+      "closure": "Ceiling 1.75 · signed Footing distances (-0.01, -0.01) · TOGETHER at equal further travel · Both required · trial condition reached. Prospective mark (5.279555259, 0.675886677, -1.35) from midpoint of simultaneous Footings · displayed trial mark (5.279555259, 0.675886677, -1.35). Prepared COB (6, 2.52, -0.12) · actual NIL · ResponsiveApproach.cob_base/2 · Pointing-able Thing.",
+      "opening": "Succeeding opening 1.82 · signed gap or overlap 0.07 · inverse -0.07 · trial positions (5.149067284, 0.759875596, -1.33) / (5.410043233, 0.591897758, -1.295). Parents ROOMING/05/PRETEND/Pocketing/1 + ROOMING/05/PRETEND/Pocketing/2. Actual preceding Purchase and succeeding Stitching NIL.",
+      "fixedAndMoving": "Fixed Seat (6, 2.02, -0.6) · Stanchion (6, 2.02, 0.4) → (6, 2.02, -0.6) · axis (0, 0, -1). Pocket frame axes (0.813733471, -0.581238194, 0) / (0, 0, -1) / (0.581238194, 0.813733471, 0) · surveyed pivot 164.827084654°, inverse -164.827084654°, residual 0. Native Pocket offset (-1.004399992, -1.406159988, 0) · Square trial (0.575396456, -0.410997468, -0.707106781) from two 0.707106781 legs. Residuals omitted (-1.004399992, -1.406159988, 0) / signed (-1.579796447, -0.99516252, 0.707106781) / reversed (-0.429003536, -1.817157456, -0.707106781) / doubled (-2.155192903, -0.584165052, 1.414213562). Fitted transform and CUBICAL Caging retaining face NIL.",
+      "decimal": "Two .005s THROUGH 1.275 · computed arrivals 1.274988729440 and 1.275011270560 · signed remainders 0.000011270560 and -0.000011270560 · combined 0.000022541120. The .04 centers are 1.250 and 1.275. Arithmetic overlap 0.015. Physical registration NIL.",
+      "receiving": "ROOMING/05 · B · Current signed owner · FIRST TOUCH [omitted] · surveyed bearing -144.462322208° · Eye (6, 2.02, -1.23) toward (4.256285419, -0.421200414, -1.23). Receiving aperture (3.668072367, -1.967294009, 0.4) → (2.984536251, -1.479053926, 0.4) → (2.984536251, -1.479053926, -1.65) → (3.668072367, -1.967294009, -1.65). Current framing.",
+      "inverse": true,
+      "turn": 0,
+      "demonstrated": [
+        "edit each",
+        "two closure rules",
+        "independent ceiling and opening",
+        "visit, BACK and withhold",
+        "direct TWO, ONE, ZERO"
+      ]
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "touch",
+      "chart": "B",
+      "index": 4,
+      "plan": "within",
+      "firstAfter": "ROOMING/04/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (4.50559505, 2.298484912, -1.26). Trial aperture (4.535012471, 2.445572013, -1.16) → (4.47617763, 2.151397811, -1.16) → (4.47617763, 2.151397811, -1.36) → (4.535012471, 2.445572013, -1.36) · original (4.558546407, 2.461261304, -1.13) → (4.499711566, 2.167087101, -1.13) → (4.499711566, 2.167087101, -1.33) → (4.558546407, 2.461261304, -1.33). Footing (4.50559505, 2.298484912, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/04/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (4.522264922, 2.305348977, -1.225). Trial aperture (4.536973632, 2.378892527, -1.175) → (4.507556212, 2.231805426, -1.175) → (4.507556212, 2.231805426, -1.275) → (4.536973632, 2.378892527, -1.275) · original (2.864068595, 2.800156866, -1.13) → (2.805233755, 2.505982664, -1.13) → (2.805233755, 2.505982664, -1.33) → (2.864068595, 2.800156866, -1.33). Footing (4.522264922, 2.305348977, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "touch",
+      "chart": "B",
+      "index": 4,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/04/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (4.501672728, 2.278873298, -1.26). Trial aperture (4.531090148, 2.4259604, -1.16) → (4.472255307, 2.131786197, -1.16) → (4.472255307, 2.131786197, -1.36) → (4.531090148, 2.4259604, -1.36) · original (4.558546407, 2.461261304, -1.13) → (4.499711566, 2.167087101, -1.13) → (4.499711566, 2.167087101, -1.33) → (4.558546407, 2.461261304, -1.33). Footing (4.501672728, 2.278873298, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/04/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (4.455585436, 1.971951547, -1.225). Trial aperture (4.485002856, 2.119038648, -1.125) → (4.426168016, 1.824864446, -1.125) → (4.426168016, 1.824864446, -1.325) → (4.485002856, 2.119038648, -1.325) · original (2.864068595, 2.800156866, -1.13) → (2.805233755, 2.505982664, -1.13) → (2.805233755, 2.505982664, -1.33) → (2.864068595, 2.800156866, -1.33). Footing (4.455585436, 1.971951547, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "touch",
+      "chart": "B",
+      "index": 3,
+      "plan": "within",
+      "firstAfter": "ROOMING/03/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (5.244339599, 3.339006201, -1.26). Trial aperture (5.375463191, 3.411852641, -1.16) → (5.113216008, 3.266159761, -1.16) → (5.113216008, 3.266159761, -1.36) → (5.375463191, 3.411852641, -1.36) · original (5.402659195, 3.404082354, -1.13) → (5.140412012, 3.258389475, -1.13) → (5.140412012, 3.258389475, -1.33) → (5.402659195, 3.404082354, -1.33). Footing (5.244339599, 3.339006201, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/03/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (5.260365816, 3.330750271, -1.225). Trial aperture (5.325927612, 3.367173491, -1.175) → (5.19480402, 3.294327051, -1.175) → (5.19480402, 3.294327051, -1.275) → (5.325927612, 3.367173491, -1.275) · original (4.563451171, 4.914656797, -1.13) → (4.301203988, 4.768963917, -1.13) → (4.301203988, 4.768963917, -1.33) → (4.563451171, 4.914656797, -1.33). Footing (5.260365816, 3.330750271, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "touch",
+      "chart": "B",
+      "index": 3,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/03/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (5.226856454, 3.329293342, -1.26). Trial aperture (5.357980045, 3.402139782, -1.16) → (5.095732862, 3.256446903, -1.16) → (5.095732862, 3.256446903, -1.36) → (5.357980045, 3.402139782, -1.36) · original (5.402659195, 3.404082354, -1.13) → (5.140412012, 3.258389475, -1.13) → (5.140412012, 3.258389475, -1.33) → (5.402659195, 3.404082354, -1.33). Footing (5.226856454, 3.329293342, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/03/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (4.963152342, 3.165631675, -1.225). Trial aperture (5.094275933, 3.238478114, -1.125) → (4.832028751, 3.092785235, -1.125) → (4.832028751, 3.092785235, -1.325) → (5.094275933, 3.238478114, -1.325) · original (4.563451171, 4.914656797, -1.13) → (4.301203988, 4.768963917, -1.13) → (4.301203988, 4.768963917, -1.33) → (4.563451171, 4.914656797, -1.33). Footing (4.963152342, 3.165631675, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "touch",
+      "chart": "B",
+      "index": 2,
+      "plan": "within",
+      "firstAfter": "ROOMING/02/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (6.461692538, 3.468323168, -1.26). Trial aperture (6.603995033, 3.420889003, -1.16) → (6.319390044, 3.515757333, -1.16) → (6.319390044, 3.515757333, -1.36) → (6.603995033, 3.420889003, -1.36) · original (6.616644144, 3.395590782, -1.13) → (6.332039154, 3.490459112, -1.13) → (6.332039154, 3.490459112, -1.33) → (6.616644144, 3.395590782, -1.33). Footing (6.461692538, 3.468323168, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/02/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (6.466435955, 3.450930641, -1.225). Trial aperture (6.537587202, 3.427213559, -1.175) → (6.395284708, 3.474647724, -1.175) → (6.395284708, 3.474647724, -1.275) → (6.537587202, 3.427213559, -1.275) · original (7.163096818, 5.034948806, -1.13) → (6.878491829, 5.129817136, -1.13) → (6.878491829, 5.129817136, -1.33) → (7.163096818, 5.034948806, -1.33). Footing (6.466435955, 3.450930641, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "touch",
+      "chart": "B",
+      "index": 2,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/02/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (6.442718872, 3.474647724, -1.26). Trial aperture (6.585021367, 3.427213559, -1.16) → (6.300416378, 3.522081889, -1.16) → (6.300416378, 3.522081889, -1.36) → (6.585021367, 3.427213559, -1.36) · original (6.616644144, 3.395590782, -1.13) → (6.332039154, 3.490459112, -1.13) → (6.332039154, 3.490459112, -1.33) → (6.616644144, 3.395590782, -1.33). Footing (6.442718872, 3.474647724, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/02/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (6.143883634, 3.558448082, -1.225). Trial aperture (6.286186128, 3.511013917, -1.125) → (6.001581139, 3.605882247, -1.125) → (6.001581139, 3.605882247, -1.325) → (6.286186128, 3.511013917, -1.325) · original (7.163096818, 5.034948806, -1.13) → (6.878491829, 5.129817136, -1.13) → (6.878491829, 5.129817136, -1.33) → (7.163096818, 5.034948806, -1.33). Footing (6.143883634, 3.558448082, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "touch",
+      "chart": "B",
+      "index": 1,
+      "plan": "within",
+      "firstAfter": "ROOMING/01/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (7.163750339, 2.998000587, -1.26). Trial aperture (7.258736008, 2.881906992, -1.16) → (7.06876467, 3.114094182, -1.16) → (7.06876467, 3.114094182, -1.36) → (7.258736008, 2.881906992, -1.36) · original (7.255921617, 2.853763091, -1.13) → (7.06595028, 3.08595028, -1.13) → (7.06595028, 3.08595028, -1.33) → (7.255921617, 2.853763091, -1.33). Footing (7.163750339, 2.998000587, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/01/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (7.158473357, 2.980762447, -1.225). Trial aperture (7.205966192, 2.92271565, -1.175) → (7.110980523, 3.038809245, -1.175) → (7.110980523, 3.038809245, -1.275) → (7.205966192, 2.92271565, -1.275) · original (8.593346985, 3.948020209, -1.13) → (8.403375648, 4.180207399, -1.13) → (8.403375648, 4.180207399, -1.33) → (8.593346985, 3.948020209, -1.33). Footing (7.158473357, 2.980762447, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "touch",
+      "chart": "B",
+      "index": 1,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/01/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (7.151085583, 3.013479733, -1.26). Trial aperture (7.246071252, 2.897386138, -1.16) → (7.056099915, 3.129573328, -1.16) → (7.056099915, 3.129573328, -1.36) → (7.246071252, 2.897386138, -1.36) · original (7.255921617, 2.853763091, -1.13) → (7.06595028, 3.08595028, -1.13) → (7.06595028, 3.08595028, -1.33) → (7.255921617, 2.853763091, -1.33). Footing (7.151085583, 3.013479733, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/01/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (6.943172509, 3.243907929, -1.225). Trial aperture (7.038158177, 3.127814334, -1.125) → (6.84818684, 3.360001524, -1.125) → (6.84818684, 3.360001524, -1.325) → (7.038158177, 3.127814334, -1.325) · original (8.593346985, 3.948020209, -1.13) → (8.403375648, 4.180207399, -1.13) → (8.403375648, 4.180207399, -1.33) → (8.593346985, 3.948020209, -1.33). Footing (6.943172509, 3.243907929, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "touch",
+      "chart": "B",
+      "index": 8,
+      "plan": "within",
+      "firstAfter": "ROOMING/08/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (7.511946959, 2.177532198, -1.26). Trial aperture (7.525527321, 2.028148217, -1.16) → (7.498366597, 2.326916179, -1.16) → (7.498366597, 2.326916179, -1.36) → (7.525527321, 2.028148217, -1.36) · original (7.507420172, 2.006419638, -1.13) → (7.480259448, 2.3051876, -1.13) → (7.480259448, 2.3051876, -1.33) → (7.507420172, 2.006419638, -1.33). Footing (7.511946959, 2.177532198, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/08/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (7.497913918, 2.16621523, -1.225). Trial aperture (7.504704099, 2.091523239, -1.175) → (7.491123737, 2.24090722, -1.175) → (7.491123737, 2.24090722, -1.275) → (7.504704099, 2.091523239, -1.275) · original (9.228358573, 2.162868584, -1.13) → (9.20119785, 2.461636546, -1.13) → (9.20119785, 2.461636546, -1.33) → (9.228358573, 2.162868584, -1.33). Footing (7.497913918, 2.16621523, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "touch",
+      "chart": "B",
+      "index": 8,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/08/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (7.510136244, 2.197450062, -1.26). Trial aperture (7.523716606, 2.048066081, -1.16) → (7.496555882, 2.346834043, -1.16) → (7.496555882, 2.346834043, -1.36) → (7.523716606, 2.048066081, -1.36) · original (7.507420172, 2.006419638, -1.13) → (7.480259448, 2.3051876, -1.13) → (7.480259448, 2.3051876, -1.33) → (7.507420172, 2.006419638, -1.33). Footing (7.510136244, 2.197450062, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/08/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (7.467131765, 2.50481892, -1.225). Trial aperture (7.480712127, 2.355434939, -1.125) → (7.453551403, 2.654202901, -1.125) → (7.453551403, 2.654202901, -1.325) → (7.480712127, 2.355434939, -1.325) · original (9.228358573, 2.162868584, -1.13) → (9.20119785, 2.461636546, -1.13) → (9.20119785, 2.461636546, -1.33) → (9.228358573, 2.162868584, -1.33). Footing (7.467131765, 2.50481892, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "touch",
+      "chart": "B",
+      "index": 7,
+      "plan": "within",
+      "firstAfter": "ROOMING/07/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (7.293102971, 1.220822482, -1.26). Trial aperture (7.212571647, 1.094273258, -1.16) → (7.373634295, 1.347371705, -1.16) → (7.373634295, 1.347371705, -1.36) → (7.212571647, 1.094273258, -1.36) · original (7.184960908, 1.088137539, -1.13) → (7.346023555, 1.341235985, -1.13) → (7.346023555, 1.341235985, -1.33) → (7.184960908, 1.088137539, -1.33). Footing (7.293102971, 1.220822482, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/07/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (7.275079294, 1.220438999, -1.225). Trial aperture (7.234813632, 1.157164388, -1.175) → (7.315344956, 1.283713611, -1.175) → (7.315344956, 1.283713611, -1.275) → (7.234813632, 1.157164388, -1.275) · original (8.642837558, 0.160397852, -1.13) → (8.803900206, 0.413496298, -1.13) → (8.803900206, 0.413496298, -1.33) → (8.642837558, 0.160397852, -1.33). Footing (7.275079294, 1.220438999, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "touch",
+      "chart": "B",
+      "index": 7,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/07/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (7.303840481, 1.237695711, -1.26). Trial aperture (7.223309157, 1.111146488, -1.16) → (7.384371805, 1.364244935, -1.16) → (7.384371805, 1.364244935, -1.36) → (7.223309157, 1.111146488, -1.36) · original (7.184960908, 1.088137539, -1.13) → (7.346023555, 1.341235985, -1.13) → (7.346023555, 1.341235985, -1.33) → (7.184960908, 1.088137539, -1.33). Footing (7.303840481, 1.237695711, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/07/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (7.457616961, 1.507283905, -1.225). Trial aperture (7.377085637, 1.380734682, -1.125) → (7.538148285, 1.633833128, -1.125) → (7.538148285, 1.633833128, -1.325) → (7.377085637, 1.380734682, -1.325) · original (8.642837558, 0.160397852, -1.13) → (8.803900206, 0.413496298, -1.13) → (8.803900206, 0.413496298, -1.33) → (8.642837558, 0.160397852, -1.33). Footing (7.457616961, 1.507283905, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "touch",
+      "chart": "B",
+      "index": 6,
+      "plan": "within",
+      "firstAfter": "ROOMING/06/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (6.617140234, 0.63077794, -1.26). Trial aperture (6.47926848, 0.571690046, -1.16) → (6.755011989, 0.689865835, -1.16) → (6.755011989, 0.689865835, -1.36) → (6.47926848, 0.571690046, -1.36) · original (6.453007193, 0.58219456, -1.13) → (6.728750702, 0.70037035, -1.13) → (6.728750702, 0.70037035, -1.33) → (6.453007193, 0.58219456, -1.33). Footing (6.617140234, 0.63077794, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/06/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (6.602039995, 0.640625923, -1.225). Trial aperture (6.533104117, 0.611081975, -1.175) → (6.670975872, 0.67016987, -1.175) → (6.670975872, 0.67016987, -1.275) → (6.533104117, 0.611081975, -1.275) · original (7.133713562, -1.0061203, -1.13) → (7.409457071, -0.88794451, -1.13) → (7.409457071, -0.88794451, -1.33) → (7.133713562, -1.0061203, -1.33). Footing (6.602039995, 0.640625923, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "touch",
+      "chart": "B",
+      "index": 6,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/06/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (6.635523135, 0.638656326, -1.26). Trial aperture (6.497651381, 0.579568432, -1.16) → (6.77339489, 0.697744221, -1.16) → (6.77339489, 0.697744221, -1.36) → (6.497651381, 0.579568432, -1.36) · original (6.453007193, 0.58219456, -1.13) → (6.728750702, 0.70037035, -1.13) → (6.728750702, 0.70037035, -1.33) → (6.453007193, 0.58219456, -1.33). Footing (6.635523135, 0.638656326, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/06/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (6.914549305, 0.774558484, -1.225). Trial aperture (6.77667755, 0.71547059, -1.125) → (7.052421059, 0.833646379, -1.125) → (7.052421059, 0.833646379, -1.325) → (6.77667755, 0.71547059, -1.325) · original (7.133713562, -1.0061203, -1.13) → (7.409457071, -0.88794451, -1.13) → (7.409457071, -0.88794451, -1.33) → (7.133713562, -1.0061203, -1.33). Footing (6.914549305, 0.774558484, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "owner": "synthetic-touch-B",
+      "circuit": true,
+      "drift": 0,
+      "firstRetained": true,
+      "foreignRefused": true,
+      "turn": 0
+    }
+  ],
+  "mc": [
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "keyboard",
+      "chart": "B",
+      "index": 3,
+      "plan": "within",
+      "firstAfter": "ROOMING/03/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (5.244339599, 3.339006201, -1.26). Trial aperture (5.375463191, 3.411852641, -1.16) → (5.113216008, 3.266159761, -1.16) → (5.113216008, 3.266159761, -1.36) → (5.375463191, 3.411852641, -1.36) · original (5.402659195, 3.404082354, -1.13) → (5.140412012, 3.258389475, -1.13) → (5.140412012, 3.258389475, -1.33) → (5.402659195, 3.404082354, -1.33). Footing (5.244339599, 3.339006201, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/03/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (5.260365816, 3.330750271, -1.225). Trial aperture (5.325927612, 3.367173491, -1.175) → (5.19480402, 3.294327051, -1.175) → (5.19480402, 3.294327051, -1.275) → (5.325927612, 3.367173491, -1.275) · original (4.563451171, 4.914656797, -1.13) → (4.301203988, 4.768963917, -1.13) → (4.301203988, 4.768963917, -1.33) → (4.563451171, 4.914656797, -1.33). Footing (5.260365816, 3.330750271, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "owner": "synthetic-keyboard-B",
+      "door": "ROOMING/03",
+      "arrangement": "WITHIN",
+      "first": "ROOMING/03/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (5.244339599, 3.339006201, -1.26). Trial aperture (5.375463191, 3.411852641, -1.16) → (5.113216008, 3.266159761, -1.16) → (5.113216008, 3.266159761, -1.36) → (5.375463191, 3.411852641, -1.36) · original (5.402659195, 3.404082354, -1.13) → (5.140412012, 3.258389475, -1.13) → (5.140412012, 3.258389475, -1.33) → (5.402659195, 3.404082354, -1.33). Footing (5.244339599, 3.339006201, -1.36) · trial rounding radius 0.025 · actual support NIL.",
+      "second": "ROOMING/03/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (5.260365816, 3.330750271, -1.225). Trial aperture (5.325927612, 3.367173491, -1.175) → (5.19480402, 3.294327051, -1.175) → (5.19480402, 3.294327051, -1.275) → (5.325927612, 3.367173491, -1.275) · original (4.563451171, 4.914656797, -1.13) → (4.301203988, 4.768963917, -1.13) → (4.301203988, 4.768963917, -1.33) → (4.563451171, 4.914656797, -1.33). Footing (5.260365816, 3.330750271, -1.36) · trial rounding radius 0.025 · actual support NIL.",
+      "closure": "Ceiling 1.75 · signed Footing distances (-0.01, -0.01) · TOGETHER at equal further travel · Both required · trial condition reached. Prospective mark (5.252352707, 3.334878236, -1.35) from midpoint of simultaneous Footings · displayed trial mark (5.252352707, 3.334878236, -1.35). Prepared COB (6, 2.52, -0.12) · actual NIL · ResponsiveApproach.cob_base/2 · Pointing-able Thing.",
+      "opening": "Succeeding opening 1.82 · signed gap or overlap 0.07 · inverse -0.07 · trial positions (5.244339599, 3.339006201, -1.33) / (5.260365816, 3.330750271, -1.295). Parents ROOMING/03/PRETEND/Pocketing/1 + ROOMING/03/PRETEND/Pocketing/2. Actual preceding Purchase and succeeding Stitching NIL.",
+      "fixedAndMoving": "Fixed Seat (6, 2.02, -0.6) · Stanchion (6, 2.02, 0.4) → (6, 2.02, -0.6) · axis (0, 0, -1). Pocket frame axes (-0.874157276, -0.485642931, 0) / (0, 0, -1) / (0.485642931, -0.874157276, 0) · surveyed pivot -79.765197237°, inverse 79.765197237°, residual 0. Native Pocket offset (-0.839208024, 1.510574443, 0) · Square trial (-0.618122538, -0.34340141, -0.707106781) from two 0.707106781 legs. Residuals omitted (-0.839208024, 1.510574443, 0) / signed (-0.221085486, 1.853975853, 0.707106781) / reversed (-1.457330562, 1.167173033, -0.707106781) / doubled (0.397037052, 2.197377263, 1.414213562). Fitted transform and CUBICAL Caging retaining face NIL.",
+      "decimal": "Two .005s THROUGH 1.275 · computed arrivals 1.274988729440 and 1.275011270560 · signed remainders 0.000011270560 and -0.000011270560 · combined 0.000022541120. The .04 centers are 1.250 and 1.275. Arithmetic overlap 0.015. Physical registration NIL.",
+      "receiving": "ROOMING/03 · B · Current signed owner · FIRST TOUCH [omitted] · surveyed bearing -29.054604099° · Eye (6, 2.02, -1.23) toward (4.543071206, 4.642471828, -1.23). Receiving aperture (3.398896461, 5.837153439, 0.4) → (4.133188573, 6.245093501, 0.4) → (4.133188573, 6.245093501, -1.65) → (3.398896461, 5.837153439, -1.65). Current framing.",
+      "inverse": true,
+      "turn": 0,
+      "demonstrated": [
+        "edit each",
+        "two closure rules",
+        "independent ceiling and opening",
+        "visit, BACK and withhold",
+        "direct TWO, ONE, ZERO"
+      ]
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "keyboard",
+      "chart": "B",
+      "index": 3,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/03/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (5.226856454, 3.329293342, -1.26). Trial aperture (5.357980045, 3.402139782, -1.16) → (5.095732862, 3.256446903, -1.16) → (5.095732862, 3.256446903, -1.36) → (5.357980045, 3.402139782, -1.36) · original (5.402659195, 3.404082354, -1.13) → (5.140412012, 3.258389475, -1.13) → (5.140412012, 3.258389475, -1.33) → (5.402659195, 3.404082354, -1.33). Footing (5.226856454, 3.329293342, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/03/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (4.963152342, 3.165631675, -1.225). Trial aperture (5.094275933, 3.238478114, -1.125) → (4.832028751, 3.092785235, -1.125) → (4.832028751, 3.092785235, -1.325) → (5.094275933, 3.238478114, -1.325) · original (4.563451171, 4.914656797, -1.13) → (4.301203988, 4.768963917, -1.13) → (4.301203988, 4.768963917, -1.33) → (4.563451171, 4.914656797, -1.33). Footing (4.963152342, 3.165631675, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "owner": "synthetic-keyboard-B",
+      "door": "ROOMING/03",
+      "arrangement": "ALONGSIDE WITH",
+      "first": "ROOMING/03/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (5.226856454, 3.329293342, -1.26). Trial aperture (5.357980045, 3.402139782, -1.16) → (5.095732862, 3.256446903, -1.16) → (5.095732862, 3.256446903, -1.36) → (5.357980045, 3.402139782, -1.36) · original (5.402659195, 3.404082354, -1.13) → (5.140412012, 3.258389475, -1.13) → (5.140412012, 3.258389475, -1.33) → (5.402659195, 3.404082354, -1.33). Footing (5.226856454, 3.329293342, -1.36) · trial rounding radius 0.025 · actual support NIL.",
+      "second": "ROOMING/03/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (4.963152342, 3.165631675, -1.225). Trial aperture (5.094275933, 3.238478114, -1.125) → (4.832028751, 3.092785235, -1.125) → (4.832028751, 3.092785235, -1.325) → (5.094275933, 3.238478114, -1.325) · original (4.563451171, 4.914656797, -1.13) → (4.301203988, 4.768963917, -1.13) → (4.301203988, 4.768963917, -1.33) → (4.563451171, 4.914656797, -1.33). Footing (4.963152342, 3.165631675, -1.36) · trial rounding radius 0.025 · actual support NIL.",
+      "closure": "Ceiling 1.75 · signed Footing distances (-0.01, -0.01) · TOGETHER at equal further travel · Both required · trial condition reached. Prospective mark (5.095004398, 3.247462509, -1.35) from midpoint of simultaneous Footings · displayed trial mark (5.095004398, 3.247462509, -1.35). Prepared COB (6, 2.52, -0.12) · actual NIL · ResponsiveApproach.cob_base/2 · Pointing-able Thing.",
+      "opening": "Succeeding opening 1.82 · signed gap or overlap 0.07 · inverse -0.07 · trial positions (5.226856454, 3.329293342, -1.33) / (4.963152342, 3.165631675, -1.295). Parents ROOMING/03/PRETEND/Pocketing/1 + ROOMING/03/PRETEND/Pocketing/2. Actual preceding Purchase and succeeding Stitching NIL.",
+      "fixedAndMoving": "Fixed Seat (6, 2.02, -0.6) · Stanchion (6, 2.02, 0.4) → (6, 2.02, -0.6) · axis (0, 0, -1). Pocket frame axes (-0.874157276, -0.485642931, 0) / (0, 0, -1) / (0.485642931, -0.874157276, 0) · surveyed pivot -79.765197237°, inverse 79.765197237°, residual 0. Native Pocket offset (-0.839208024, 1.510574443, 0) · Square trial (-0.618122538, -0.34340141, -0.707106781) from two 0.707106781 legs. Residuals omitted (-0.839208024, 1.510574443, 0) / signed (-0.221085486, 1.853975853, 0.707106781) / reversed (-1.457330562, 1.167173033, -0.707106781) / doubled (0.397037052, 2.197377263, 1.414213562). Fitted transform and CUBICAL Caging retaining face NIL.",
+      "decimal": "Two .005s THROUGH 1.275 · computed arrivals 1.274988729440 and 1.275011270560 · signed remainders 0.000011270560 and -0.000011270560 · combined 0.000022541120. The .04 centers are 1.250 and 1.275. Arithmetic overlap 0.015. Physical registration NIL.",
+      "receiving": "ROOMING/03 · B · Current signed owner · FIRST TOUCH [omitted] · surveyed bearing -29.054604099° · Eye (6, 2.02, -1.23) toward (4.543071206, 4.642471828, -1.23). Receiving aperture (3.398896461, 5.837153439, 0.4) → (4.133188573, 6.245093501, 0.4) → (4.133188573, 6.245093501, -1.65) → (3.398896461, 5.837153439, -1.65). Current framing.",
+      "inverse": true,
+      "turn": 0,
+      "demonstrated": [
+        "edit each",
+        "two closure rules",
+        "independent ceiling and opening",
+        "visit, BACK and withhold",
+        "direct TWO, ONE, ZERO"
+      ]
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "keyboard",
+      "chart": "B",
+      "index": 2,
+      "plan": "within",
+      "firstAfter": "ROOMING/02/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (6.461692538, 3.468323168, -1.26). Trial aperture (6.603995033, 3.420889003, -1.16) → (6.319390044, 3.515757333, -1.16) → (6.319390044, 3.515757333, -1.36) → (6.603995033, 3.420889003, -1.36) · original (6.616644144, 3.395590782, -1.13) → (6.332039154, 3.490459112, -1.13) → (6.332039154, 3.490459112, -1.33) → (6.616644144, 3.395590782, -1.33). Footing (6.461692538, 3.468323168, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/02/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (6.466435955, 3.450930641, -1.225). Trial aperture (6.537587202, 3.427213559, -1.175) → (6.395284708, 3.474647724, -1.175) → (6.395284708, 3.474647724, -1.275) → (6.537587202, 3.427213559, -1.275) · original (7.163096818, 5.034948806, -1.13) → (6.878491829, 5.129817136, -1.13) → (6.878491829, 5.129817136, -1.33) → (7.163096818, 5.034948806, -1.33). Footing (6.466435955, 3.450930641, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "input": "keyboard",
+      "chart": "B",
+      "index": 2,
+      "plan": "alongside",
+      "firstAfter": "ROOMING/02/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (6.442718872, 3.474647724, -1.26). Trial aperture (6.585021367, 3.427213559, -1.16) → (6.300416378, 3.522081889, -1.16) → (6.300416378, 3.522081889, -1.36) → (6.585021367, 3.427213559, -1.36) · original (6.616644144, 3.395590782, -1.13) → (6.332039154, 3.490459112, -1.13) → (6.332039154, 3.490459112, -1.33) → (6.616644144, 3.395590782, -1.33). Footing (6.442718872, 3.474647724, -1.3) · trial rounding radius 0.025 · actual support NIL.",
+      "coords": "ROOMING/02/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (6.143883634, 3.558448082, -1.225). Trial aperture (6.286186128, 3.511013917, -1.125) → (6.001581139, 3.605882247, -1.125) → (6.001581139, 3.605882247, -1.325) → (6.286186128, 3.511013917, -1.325) · original (7.163096818, 5.034948806, -1.13) → (6.878491829, 5.129817136, -1.13) → (6.878491829, 5.129817136, -1.33) → (7.163096818, 5.034948806, -1.33). Footing (6.143883634, 3.558448082, -1.31) · trial rounding radius 0.025 · actual support NIL.",
+      "unchanged": true
+    },
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "owner": "synthetic-keyboard-B",
+      "circuit": true,
+      "drift": 0,
+      "firstRetained": true,
+      "foreignRefused": true,
+      "turn": 0
+    }
+  ],
+  "detail": [
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "initialOne": "ROOMING/01/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (4.160935949, 1.63, -2.050143315). Trial aperture (4.255921617, 1.53, -2.166236909) → (4.06595028, 1.53, -1.93404972) → (4.06595028, 1.73, -1.93404972) → (4.255921617, 1.73, -2.166236909) · original (4.255921617, 1.53, -2.166236909) → (4.06595028, 1.53, -1.93404972) → (4.06595028, 1.73, -1.93404972) → (4.255921617, 1.73, -2.166236909). Footing (4.160935949, 1.7, -2.050143315) · trial rounding radius 0.025 · actual support NIL.",
+      "placed": "ROOMING/01/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (4.125756072, 1.66, -1.975561975). Trial aperture (4.22074174, 1.56, -2.09165557) → (4.030770403, 1.56, -1.85946838) → (4.030770403, 1.76, -1.85946838) → (4.22074174, 1.76, -2.09165557) · original (4.255921617, 1.53, -2.166236909) → (4.06595028, 1.53, -1.93404972) → (4.06595028, 1.73, -1.93404972) → (4.255921617, 1.73, -2.166236909). Footing (4.125756072, 1.7, -1.975561975) · trial rounding radius 0.025 · actual support NIL.",
+      "staleRevisionRefused": true,
+      "foreignRefused": true,
+      "revisionPresent": true,
+      "refusal": "A loaded or acquired Footing needs this Door’s signed receiving Square, two supported native Footings and one owner-local occurrence."
+    },
+    {
+      "style": "within",
+      "two": "ROOMING/01/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (4.122941681, 1.7, -2.003705877). Trial aperture (4.170434516, 1.65, -2.061752674) → (4.075448847, 1.65, -1.945659079) → (4.075448847, 1.75, -1.945659079) → (4.170434516, 1.75, -2.061752674) · original (5.593346985, 1.53, -1.071979791) → (5.403375648, 1.53, -0.839792601) → (5.403375648, 1.73, -0.839792601) → (5.593346985, 1.73, -1.071979791). Footing (4.122941681, 1.73, -2.003705877) · trial rounding radius 0.025 · actual support NIL.",
+      "oneEqual": true,
+      "firstEqual": true
+    },
+    {
+      "style": "alongside",
+      "two": "ROOMING/01/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (3.844317054, 1.7, -1.663164665). Trial aperture (3.939302722, 1.6, -1.77925826) → (3.749331385, 1.6, -1.54707107) → (3.749331385, 1.8, -1.54707107) → (3.939302722, 1.8, -1.77925826) · original (5.593346985, 1.53, -1.071979791) → (5.403375648, 1.53, -0.839792601) → (5.403375648, 1.73, -0.839792601) → (5.593346985, 1.73, -1.071979791). Footing (3.844317054, 1.73, -1.663164665) · trial rounding radius 0.025 · actual support NIL.",
+      "oneEqual": true,
+      "firstEqual": true
+    },
+    {
+      "innerBack": true,
+      "outerFocus": true,
+      "refusedOutside": true,
+      "reopenedPlaced": true,
+      "reopenedDefault": false
+    },
+    {
+      "sameRevision": true,
+      "reconnect": "within",
+      "turn": 0,
+      "sameFirst": true,
+      "hand": "idle"
+    }
+  ],
+  "reload": [
+    {
+      "build": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "initialOne": "ROOMING/01/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (4.160935949, 1.63, -2.050143315). Trial aperture (4.255921617, 1.53, -2.166236909) → (4.06595028, 1.53, -1.93404972) → (4.06595028, 1.73, -1.93404972) → (4.255921617, 1.73, -2.166236909) · original (4.255921617, 1.53, -2.166236909) → (4.06595028, 1.53, -1.93404972) → (4.06595028, 1.73, -1.93404972) → (4.255921617, 1.73, -2.166236909). Footing (4.160935949, 1.7, -2.050143315) · trial rounding radius 0.025 · actual support NIL.",
+      "placed": "ROOMING/01/PRETEND/Pocketing/1 · filed source rooming:pretend/01/pocketing/01 · trial center (4.125756072, 1.66, -1.975561975). Trial aperture (4.22074174, 1.56, -2.09165557) → (4.030770403, 1.56, -1.85946838) → (4.030770403, 1.76, -1.85946838) → (4.22074174, 1.76, -2.09165557) · original (4.255921617, 1.53, -2.166236909) → (4.06595028, 1.53, -1.93404972) → (4.06595028, 1.73, -1.93404972) → (4.255921617, 1.73, -2.166236909). Footing (4.125756072, 1.7, -1.975561975) · trial rounding radius 0.025 · actual support NIL.",
+      "staleRevisionRefused": true,
+      "foreignRefused": true,
+      "revisionPresent": true,
+      "refusal": "A loaded or acquired Footing needs this Door’s signed receiving Square, two supported native Footings and one owner-local occurrence."
+    },
+    {
+      "style": "within",
+      "two": "ROOMING/01/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (4.122941681, 1.7, -2.003705877). Trial aperture (4.170434516, 1.65, -2.061752674) → (4.075448847, 1.65, -1.945659079) → (4.075448847, 1.75, -1.945659079) → (4.170434516, 1.75, -2.061752674) · original (5.593346985, 1.53, -1.071979791) → (5.403375648, 1.53, -0.839792601) → (5.403375648, 1.73, -0.839792601) → (5.593346985, 1.73, -1.071979791). Footing (4.122941681, 1.73, -2.003705877) · trial rounding radius 0.025 · actual support NIL.",
+      "oneEqual": true,
+      "firstEqual": true
+    },
+    {
+      "style": "alongside",
+      "two": "ROOMING/01/PRETEND/Pocketing/2 · filed source rooming:pretend/01/pocketing/02 · trial center (3.844317054, 1.7, -1.663164665). Trial aperture (3.939302722, 1.6, -1.77925826) → (3.749331385, 1.6, -1.54707107) → (3.749331385, 1.8, -1.54707107) → (3.939302722, 1.8, -1.77925826) · original (5.593346985, 1.53, -1.071979791) → (5.403375648, 1.53, -0.839792601) → (5.403375648, 1.73, -0.839792601) → (5.593346985, 1.73, -1.071979791). Footing (3.844317054, 1.73, -1.663164665) · trial rounding radius 0.025 · actual support NIL.",
+      "oneEqual": true,
+      "firstEqual": true
+    },
+    {
+      "innerBack": true,
+      "outerFocus": true,
+      "refusedOutside": true,
+      "reopenedPlaced": true,
+      "reopenedDefault": false
+    },
+    {
+      "sameRevision": true,
+      "reconnect": "within",
+      "turn": 0,
+      "sameFirst": true,
+      "hand": "idle"
+    },
+    {
+      "restoredSource": true,
+      "placedPersisted": false,
+      "staleRefused": true,
+      "swappedRefused": false,
+      "swappedPreview": "ROOMING/02",
+      "extraFieldsRefused": false,
+      "extraFieldsPreview": true,
+      "turn": 0
+    }
+  ],
+  "settled": [
+    {
+      "input": "pointer",
+      "chart": "A",
+      "start": [
+        "500",
+        "A · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "lo": [
+        "0",
+        "A · Volume · 0.0% · (3.000000, 0.240000, -2.350000) · Pan margin +0.664400. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "hi": [
+        "1000",
+        "A · Volume · 100.0% · (3.000000, 1.490000, -3.000000) · Pan margin +0.200000. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "end": [
+        "500",
+        "A · Entering trial restored · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "summaryFocus": true,
+      "same": true,
+      "turn": 0
+    },
+    {
+      "input": "pointer",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    },
+    {
+      "input": "touch",
+      "chart": "B",
+      "start": [
+        "500",
+        "A · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "lo": [
+        "0",
+        "B · Volume · 0.0% · (6.000000, 2.670000, 0.160000) · Pan margin +0.664400. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "hi": [
+        "1000",
+        "B · Volume · 100.0% · (6.000000, 2.020000, -1.090000) · Pan margin +0.200000. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "end": [
+        "500",
+        "A · Entering trial restored · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "summaryFocus": true,
+      "same": true,
+      "turn": 0
+    },
+    {
+      "input": "touch",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    },
+    {
+      "input": "keyboard",
+      "chart": "B",
+      "start": [
+        "500",
+        "A · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "lo": [
+        "0",
+        "B · Volume · 0.0% · (6.000000, 2.670000, 0.160000) · Pan margin +0.664400. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "hi": [
+        "1000",
+        "B · Volume · 100.0% · (6.000000, 2.020000, -1.090000) · Pan margin +0.200000. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "end": [
+        "500",
+        "A · Entering trial restored · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "summaryFocus": true,
+      "same": true,
+      "turn": 0
+    },
+    {
+      "input": "keyboard",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    }
+  ]
+}
