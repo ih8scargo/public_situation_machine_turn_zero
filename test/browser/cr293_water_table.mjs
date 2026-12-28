@@ -156,7 +156,7 @@ try {
     await fileWater.getByText(/Available FOR Regarding · File/).waitFor()
     assert.match(await fileWater.textContent(), /Idle HERE · no Issuing/)
     const operate = name => press(fileWater.getByRole("button", {name, exact:true}))
-    const status = fileWater.getByRole("status")
+    const status = fileWater.locator("p[role=status]")
     await operate("SQUEEZE TOWARD HERE")
     assert.match(await status.textContent(), /refused/)
     await operate("Take hold")
