@@ -1,8 +1,8 @@
 {
-  "id": "bill-xxv-cr292-ground",
+  "id": "bill-xxv-cr292-seat",
   "agent": "Bill Green XXV",
-  "scope": "CR-292 Station 31 f5769be6 Groundward SIX, B-first four 1.750 comparisons, Door FIVE to ONE, transverse twist and support review.",
-  "baseline": "7c1c9b7fdfb82a677f94cc67a19f7b6e4b6ff202",
+  "scope": "Station 31 CR292 9687d486 Seat contact, B inverse, FIFTH, U13, W/M, support, articulation, signed Doors and guards.",
+  "baseline": "2c979a5a90c827ad0993be7784704c3e404ebbca",
   "authority": {
     "commit": "6255a055f6c6ac164bc69edf0d96ed1db3347788",
     "path": "AGENTS.md",
@@ -10,11 +10,11 @@
     "sha256": "b63937621eba7f5056ff4c1e635d2437b0d25fe3f34a62d261cd56cc90e9b98e"
   },
   "executable": {
-    "commit": "7c1c9b7fdfb82a677f94cc67a19f7b6e4b6ff202",
-    "profile": "XXV review only. External Gobbs 3d464d8e3239814985663b174ef20276610223fc and applicable changed cuts, native, connected and detached comparisons."
+    "commit": "2c979a5a90c827ad0993be7784704c3e404ebbca",
+    "profile": "XXV review only. External Gobbs c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5 and applicable changed cuts, native, connected and detached comparisons."
   },
   "register": {
-    "commit": "7c1c9b7fdfb82a677f94cc67a19f7b6e4b6ff202",
+    "commit": "2c979a5a90c827ad0993be7784704c3e404ebbca",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -188,16 +188,16 @@
     "CI-145"
   ],
   "permittedPaths": [
-    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr292-ground/entry.json",
-    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr292-ground/return.json",
-    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-ground-receiving.md",
-    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-ground-return.md",
-    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-ground.py",
+    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr292-seat/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr292-seat/return.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-seat-receiving.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-seat-return.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-seat.py",
     "docs/engineering/hardening-appliance-hallway/records.md",
-    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-ground.html",
-    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-ground.csv",
-    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-ground.svg",
-    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-ground-capture.py"
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-seat.html",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-seat.csv",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-seat.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-seat-capture.py"
   ],
   "witnesses": {
     "local": "Read exact source and run detached signed comparisons.",
