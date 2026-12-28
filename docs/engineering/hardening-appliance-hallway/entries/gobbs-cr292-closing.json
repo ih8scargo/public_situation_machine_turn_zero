@@ -1,0 +1,79 @@
+{
+  "office": "Gobbs FROM HERE · CR-292 Groundward SIX–FOUR–EIGHT",
+  "authority": {
+    "commit": "37af75ebac94e0fb1be1d264daa3441fb231368d",
+    "path": "docs/correspondencing/cr292-closing-commissioning-register-what-stands-all-eight-2026-12-27.md"
+  },
+  "antecedent": "8cb4501bea81d483dc6003a1ad799f93262dc218",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "gobbs-cr292-closing"
+  },
+  "holds": [
+    "Keep the exact originating first receipt, FILE, TERM, TURN, original E and P, .01, Seat, Eye and earlier independent returns.",
+    "Keep recorded Wall and optical measurements as comparisons. Gallery input has no named Wall prerequisite or fixed count of screen views.",
+    "Preserve same-occurrence supported receiving mate, physical UPSTAGING, alternate Pocketing, general POOFING, finite last-edge and protected screen sweep, operative SOUNDING, material LOCK and acquisition as separate holds.",
+    "Preserve proposed Letter I language as proposal and preserve protection for all operative conditions.",
+    "Treat equal-unit 26/25 placement, maximum prospective amount, 360-degree dial and Grip as read-only comparisons until their distinct source, receiving support and execution qualify.",
+    "Retain the original P and occurrence; hold J repinning, physical second Pocketing support, fitted Footings and Class Bell SOUNDING until their signed witnesses qualify.",
+    "Keep the historical TWENTY-NINE count and fitted TENTH corner open independently while registering existing signed readback.",
+    "Four ordered CAP candidates and opposite envelope marks remain separate from appointed same-occurrence 1.750 pairs and fitted ROOMING/05 support.",
+    "Preserve archived contacts, opposite pitch, finite ROOMING trials and prepared U13 separately from each owner’s supported Fifth Point, W/M S-E-A-M, installed maximum, physical pressure and native B.",
+    "Keep both candidate CUBICAL frames, shared face, ceiling, projected Fifth Point and adverse ray separate from each owner’s mounted support and returning Light. CR-293 remains unopened."
+  ],
+  "fitments": [
+    {
+      "id": "AC-01",
+      "affordmenting": "Return exact focus from the Common Diorama and expose sourced Post and closing comparisons with existing read-only and directed-receiver guards.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "affordmenting": "Return exact focus from the Common Diorama and expose sourced Post and closing comparisons with existing read-only and directed-receiver guards.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-31",
+      "affordmenting": "Return exact focus from the Common Diorama and expose sourced Post and closing comparisons with existing read-only and directed-receiver guards.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "affordmenting": "Return exact focus from the Common Diorama and expose sourced Post and closing comparisons with existing read-only and directed-receiver guards.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    }
+  ]
+}
