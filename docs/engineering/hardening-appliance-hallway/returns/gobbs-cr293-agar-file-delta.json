@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "2608ba5b672c829349426e649aa5853a07883b03",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr293-agar-file-delta.json"
+  },
+  "candidate": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Read the same authorized File from the ordinary Gallery and Closing Register with exact Back."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Signed section, seat support triangle, separate stock and detached positive/inverse detent preserved."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "B-first /05 remains a defined refusal and owned /01 retains its lawful successor."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Physical mounting, loaded support, file-to-angle registration, directed receivers and returning Light remain unqualified."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "36 focused native and 355 JavaScript tests, assets build and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "da230b8bf431d430a8355cca331d5f3fcfe2121b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-agar-file-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Connected Gallery and Closing Register File walk, across all eight from A and B with exact Return, unsupported-reference controls and the separate owned /01 SECOND replay.",
+      "evidence": {
+        "commit": "da230b8bf431d430a8355cca331d5f3fcfe2121b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-agar-file-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr293-agar-file-delta",
+      "served": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+      "check": "test/browser/cr293_agar_file.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
