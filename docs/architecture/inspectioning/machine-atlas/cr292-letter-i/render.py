@@ -380,6 +380,80 @@ plate_body.extend([
 ])
 (HERE / "standing-geometry.svg").write_text("".join(plate_body) + "\n")
 
+ground_a = standing["charts"]["A"]["groundward_reciprocal"]
+ground_b = standing["charts"]["B"]["groundward_reciprocal"]
+reciprocal = standing["reciprocal_roomings"]
+adjustments = reciprocal["adjustments"]
+room_a = reciprocal["charts"]["A"]
+material = standing["material_comparison"]
+ground_table = table(("Source comparison", "Read", "Required joint"), [
+    ("Candidate SIX + SIX", f'Joined edge centered at {signed(ground_a["groundward"]["common_center"])}. Eye projection {signed(ground_a["groundward"]["eye_projection"])}.',
+     "Common I through the joined center needs its own actual fitted axis."),
+    ("Native SIX and transverse trial", "H-centered width overhangs fixed SIX by 1.50. M-centered offsets from H are −1.50 and +4.50. Groundward FOUR diagonal is 4√2.",
+     "The elected transverse face needs an ordered support intersection."),
+    ("ROOMING/01 ↔ /05", f'M exchanges shell cuts with residual {num(adjustments["shell_residual"])}. Centers miss by {num(adjustments["door_center_residual"])}. Local H adjustment is {num(adjustments["local_adjustment"])}°.',
+     "ROOMING/05 needs its own directed source and then its own successor."),
+    ("Eye-height rays", f'Jamb misses {num(-room_a["reversed_five_from_h"]["jamb_margin"])} from H and {num(-room_a["reversed_five_from_turned_h"]["jamb_margin"])} from turned H.',
+     f'The fixed Camera trial cuts outside at UV {signed(room_a["turned_five_camera_aim"]["uv"])}.'),
+    ("Assembly Ribbon 24 → 27 → 30", f'Plan separation about H {num(material["plan_separation_about_h_from_positive_x"])}° from +X toward +Z; Seat yaw of 24 misses 30 by {num(material["mismatch_to_30"])}.',
+     "Same-course section rotation requires a qualified receiver. Its axis is separate from Seat yaw, chart C, plan M, local H surveying and Camera aim.")
+])
+cap_table = table(("CAP pair", "Groundward → top A", "Groundward → top B", "Native ordinate"), [
+    (e(a["id"] + " ↔ " + b["id"]), e(" → ".join(map(signed, a["forward"]))),
+     e(" → ".join(map(signed, b["forward"]))), e(f'{a["extent"]:.3f}'))
+    for a, b in zip(ground_a["cap"]["columns"], ground_b["cap"]["columns"])
+])
+landmark_table = table(("Archived ID", "Elevation", "A point", "A yaw R", "B point C", "B yaw C ∘ R"), [
+    (e(key), e(num(a["groundward_elevation"])), e(signed(a["signed"])),
+     e(signed(a["signed_yaw"])), e(signed(b["signed"])), e(signed(b["signed_yaw"])))
+    for key, a in ground_a["historical_body"]["landmarks"].items()
+    for b in [ground_b["historical_body"]["landmarks"][key]]
+])
+ground_svg = [
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" role="img" aria-labelledby="ground-title">',
+    '<title id="ground-title">Groundward candidate plan and native finite Door comparisons</title>',
+    '<style>text{font:13px system-ui;fill:#183833}.title{font-size:20px;font-weight:700}</style>',
+    '<rect width="720" height="370" rx="6" fill="#fcfbf4"/>',
+    '<text x="22" y="32" class="title">Groundward SIX + SIX · fixed envelopes · reciprocal Doors</text>',
+    '<text x="22" y="53">Native A plan · +X right · +Z down · 20 px per EX-TENT</text>'
+]
+
+
+def ground_point(p):
+    return f"{110+20*p[0]:.3f},{207+20*p[2]:.3f}"
+
+
+def ground_line(points, stroke, dash=""):
+    points_svg = " ".join(map(ground_point, points))
+    ground_svg.append(f'<polyline points="{points_svg}" fill="none" stroke="{stroke}" stroke-width="2" stroke-dasharray="{dash}"/>')
+
+
+for name, color in [("here", "#257564"), ("next", "#257564"), ("four", "#ae752a")]:
+    corners = ground_a["groundward"][name]["corners"]
+    ground_line(corners + corners[:1], color)
+for name, color in [("native_six", "#695186"), ("native_eight", "#52666b")]:
+    (x0, _, z0), (x1, _, z1) = ground_a["groundward"][name]
+    ground_line([[x0, 0, z0], [x1, 0, z0], [x1, 0, z1], [x0, 0, z1], [x0, 0, z0]], color, "4 3")
+ground_line(room_a["shell_cuts"], "#52666b", "2 4")
+ground_line(room_a["door_centers"], "#933b52", "2 4")
+for face in room_a["faces"]:
+    ground_line(face["corners"], "#933b52")
+for label, coord in [("H", adjustments["h"]), ("M", adjustments["m"]), ("T", adjustments["t"]),
+                     ("Common center", ground_a["groundward"]["common_center"])]:
+    x, y = map(float, ground_point(coord).split(","))
+    ground_svg.append(f'<circle cx="{x}" cy="{y}" r="3" fill="#183833"/><text x="{x+7}" y="{y-7}">{label}</text>')
+ground_svg.extend([
+    '<text x="350" y="108" fill="#257564">Green · candidate HERE and NEXT</text>',
+    '<text x="350" y="133" fill="#ae752a">Ochre · Groundward FOUR</text>',
+    '<text x="350" y="158">Dashed purple / grey · fixed native SIX / EIGHT</text>',
+    '<text x="350" y="183">Red · the two finite Door traces in plan</text>',
+    '<text x="350" y="231">H · Horse Stanchion</text>',
+    '<text x="350" y="256">M · native envelope center</text>',
+    '<text x="350" y="281">T · Table Camera plan</text>',
+    '<text x="22" y="353">The M half-turn exchanges shell cuts. The red Door traces require their own finite incidence.</text></svg>'
+])
+(HERE / "groundward-reciprocal.svg").write_text("".join(ground_svg) + "\n")
+
 page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Machine Atlas · CR-292 Letter I</title><style>
@@ -394,10 +468,17 @@ details.cells {{display:none}}}} </style></head><body id="top">
 <header><p>Gobbs FROM HERE · Station 28 · AT REST YELLOW · TURN ZERO</p>
 <h1>Machine Atlas · Letter I</h1><p>Integrated executive source and ordinary readback at <code>{BASE}</code>.</p>
 <p><a href="{PRINT}">Human PRINT</a> · <a href="{OLD}">Retained earlier Atlas</a> · <a href="plates.svg">SVG sheets</a> ·
-<a href="atlas.json">Machine-readable operands and 320 cells</a> · <a href="#standing-geometry">Standing Body and TWO–FIVE–TEN</a> · <a href="#eight-roomings">Eight ROOMINGS, J and Footings</a> · <a href="#u13-center">U13 Center and prepared dial</a> · <a href="#letter-i">Exact Letter I boundary</a> · <a href="#events">Executive events</a></p></header>
+<a href="atlas.json">Machine-readable operands and 320 cells</a> · <a href="#groundward-reciprocal">Groundward and ROOMING/01–/05</a> · <a href="#standing-geometry">Standing Body and TWO–FIVE–TEN</a> · <a href="#eight-roomings">Eight ROOMINGS, J and Footings</a> · <a href="#u13-center">U13 Center and prepared dial</a> · <a href="#letter-i">Exact Letter I boundary</a> · <a href="#events">Executive events</a></p></header>
 <nav aria-label="A through R">{nav}</nav>
 <p class="scope">The assessed denominator covers 10 Cards, 20 signed faces, 16 unique ordered Square comparisons, and 320 response cells. The whole-Machine denominator and cross-office reconciliation remain unassessed. Index-only sheets mark geometry still due.</p>
 <section><h2>Platings A–R</h2><div class="two">{''.join(plates_html)}</div></section>
+<section id="groundward-reciprocal"><h2>Groundward, Seat-back CAP and ROOMING/01–/05</h2>
+<p>From NINTH → Motor Cards, elect TWO, FIVE or NINE and unfold Registered Body. From the Gallery, regard ROOMING/01 or /05 and elect signed A/B. <a href="standing-geometry.json">Signed operands, both senses, finite rays and inverse</a> · <a href="groundward-reciprocal.svg">Native plan plate</a></p>
+{ground_table}
+<p>CAP top has four native corner elevations, 1.750 each, with independently addressable signed coordinates. A UP is +Y and B UP is −Z′. The inclined FOUR center shares that elevation and has a distinct depth. The four appointed roles and owner-local mates remain raw NIL.</p>
+{cap_table}
+<details><summary>29 historical landmark elevations and signed yaw</summary>{landmark_table}</details>
+<p>Return to <a href="#plate-C">Groundward and Seat</a>, <a href="#plate-H">SIX</a>, <a href="#plate-I">Letter I</a>, <a href="#plate-M">Gallery</a>, <a href="#plate-N">Motor Cards</a>, <a href="#plate-O">NINTH and TENTH</a> or <a href="#eight-roomings">all eight ROOMINGS</a>.</p></section>
 <section id="standing-geometry"><h2>Standing Body · signed A/B and TWO–FIVE–TEN</h2>
 <p>The recognized ordinary Measuring Diorama exposes this source readback on Card TWO, FIVE and NINE through the existing signed Card event. Chart B is a signed view of the shared Body. Independent B point authorship remains unset. The recovered archival TWENTY-NINE landmarks carry the earlier same-Seat yaw. The JSON lists all 29 IDs and both coordinates with exact-coordinate candidates. Their association to the current signed Body and the actuarial occurrences remains unset. The native body stock has 15 segments, 30 endpoint instances and 20 unique exact coordinates. Readable offices below have their own sources.</p>
 {body_table}

@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoomingSurvey do
   @moduledoc "Signed surveyed ROOMING readback and source-local Pocketing availability."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestGroundwardReciprocal,
     AtRestQuadrangling,
     CardRelationings,
     InauguralComingAboard,
@@ -35,6 +36,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoomingSurvey do
     %{
       door: door,
       source: plan.source,
+      reciprocal:
+        if(door in ~w(ROOMING/01 ROOMING/05), do: AtRestGroundwardReciprocal.roomings(plan)),
       opening: first,
       native_receivers: native_pair,
       survey: %{

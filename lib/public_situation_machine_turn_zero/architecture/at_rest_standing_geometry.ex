@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStandingGeometry do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestCenteredCourse,
     AtRestGlass,
+    AtRestGroundwardReciprocal,
     AtRestStanchion,
     ClaspedSections,
     CardRelationings,
@@ -38,23 +39,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStandingGeometry do
       {"table-camera", optics.invariant_camera, optics.source}
     ]
 
+    readings =
+      Enum.map(points, fn {id, point, source} ->
+        signed = sign.(point)
+        inverse = CardRelationings.native_point(signed, chart)
+
+        %{
+          id: id,
+          native: point,
+          signed: signed,
+          inverse: inverse,
+          inverse_residual: norm(sub(inverse, point)),
+          source: source
+        }
+      end)
+
     %{
       chart: chart,
+      groundward_reciprocal: AtRestGroundwardReciprocal.read(chart, readings),
       body: %{
-        points:
-          Enum.map(points, fn {id, point, source} ->
-            signed = sign.(point)
-            inverse = CardRelationings.native_point(signed, chart)
-
-            %{
-              id: id,
-              native: point,
-              signed: signed,
-              inverse: inverse,
-              inverse_residual: norm(sub(inverse, point)),
-              source: source
-            }
-          end),
+        points: readings,
         fixed_eye_bar: body["eyeBar"],
         light: body["light"],
         yaw:

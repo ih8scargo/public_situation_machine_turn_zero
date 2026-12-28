@@ -40,3 +40,7 @@ The existing Gallery Regard reads all eight surveyed Door addresses from a fixed
 [Signed Body and TWO–FIVE–TEN plate](standing-geometry.svg) · [Native source read and inverse](standing-geometry.json) · [Standing Geometry section](index.html#standing-geometry)
 
 Select Card TWO, FIVE or NINE in the ordinary Measuring Diorama and open **Registered Body and TWO–FIVE–TEN**. The new view composes the existing native Body, signed glass incidence, Table and Card Reference. It pairs physical geometry with the registered readout and gives each unset receiving joint its missing operand. The source counts, historical TWENTY-NINE inquiry, and Station 25 occurrence rows retain their scopes.
+
+## Groundward reciprocal continuation
+
+The [Groundward and ROOMING/01–/05 section](index.html#groundward-reciprocal) extends the same A–R Atlas and signed Card and Gallery controls. The [plan plate](groundward-reciprocal.svg) locates the candidates, independent native envelopes and reciprocal Door comparison. The [machine-readable ledger](standing-geometry.json) gives ordered CAP corners, signed endpoint pairs and inverse, the 29 historical landmarks and finite ROOMING trials. Appointed extent roles, independent B filings, the Common I fitted axis, the supported transverse face and the ROOMING/05 receiver remain NIL.

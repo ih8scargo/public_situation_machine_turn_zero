@@ -4963,7 +4963,22 @@ class Aperture {
       }
       const survey = regarding.reading.survey
       const signedSurvey = survey.charts[chart]
-      const {pair, repinning} = survey
+      const {pair, repinning, reciprocal} = survey
+      const reciprocalRows = []
+      if (reciprocal) {
+        const a = reciprocal.adjustments
+        const signed = reciprocal.charts[chart]
+        const decimal = value => value.toFixed(9)
+        const fromH = signed.reversed_five_from_h
+        const fromTurnedH = signed.reversed_five_from_turned_h
+        const aim = signed.turned_five_camera_aim
+        reciprocalRows.push(
+          `ROOMING/01 ↔ /05 · M half-turn exchanges shell cuts (residual ${decimal(a.shell_residual)}). Door center residual ${decimal(a.door_center_residual)} EX-TENTS · corners ${a.corner_residuals.map(decimal).join(", ")}.`,
+          `H reversal of /05 ${decimal(a.reversed_five_bearing)}° · ${decimal(a.local_adjustment)}° toward /01. Eye-height jamb misses ${decimal(-fromH.jamb_margin)} from H and ${decimal(-fromTurnedH.jamb_margin)} from turned H.`,
+          `Signed Eye ${formatValue(signed.eye)} · turned H at Eye height ${formatValue(signed.turned_h_at_eye_height)} · fixed Camera ${formatValue(signed.camera)}, DOWN ${formatValue(signed.camera_down)}.`,
+          `Fixed Camera aim at M-turned /05 misses finite /01 at UV ${formatValue(aim.uv)} · returned Camera ${formatValue(aim.returned)}. /01 opening ${reciprocal.first} · /05 opening unset. ${reciprocal.trigger}`
+        )
+      }
       const trialPin = repinning.prepared[chart]
       const points = values => values.map(formatValue).join(" → ")
       this.element("rooming-registration").textContent = [
@@ -4977,7 +4992,8 @@ class Aperture {
         "Two compatible Pocketings are required for the next Framing. Further Pocketings require a new placed receiver and predecessor.",
         `Common FOUR comparison · terminal/origin ${formatValue(trialPin.trial_terminal)} · UV ${formatValue(trialPin.uv)} · ` +
           `normal ${formatValue(trialPin.normal)} · residual ${trialPin.residual} EX-TENT. This circuit carries no ROOMING occurrence.`,
-        `Originating J pin unset. ${repinning.trigger} ${repinning.evidence}`
+        `Originating J pin unset. ${repinning.trigger} ${repinning.evidence}`,
+        ...reciprocalRows
       ].join("\n")
       const plan = gallery.plan
       const signed = plan.charts[chart]

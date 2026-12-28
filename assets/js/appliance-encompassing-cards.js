@@ -173,8 +173,7 @@ export class EncompassingCards {
       this.item("center").hidden = false
       on("center", "click", () => { this.restoreApproach(); this.view.center(this.reading.measuring.native.perimeter) })
     }
-    on("open", "pointerdown", () => { this.focusBeforeOpen = document.activeElement })
-    on("open", "click", () => this.entry ? this.close() : this.open())
+    on("open", "click", event => this.entry ? this.close() : this.open(event.currentTarget))
     on("back", "click", () => this.elect({ordinal: this.state.ordinal - 1, travel: "down"}))
     on("next", "click", () => this.elect({ordinal: this.state.ordinal + 1, travel: "up"}))
     on("mode", "click", () => this.elect({mode: this.state.mode === "thing" ? "pretending" : "thing"}))
@@ -236,10 +235,8 @@ export class EncompassingCards {
     }, {once: true})
   }
 
-  open() {
-    const focus = this.focusBeforeOpen || document.activeElement
-    this.focusBeforeOpen = null
-    this.entry = {focus, top: this.scroll.scrollTop, left: this.scroll.scrollLeft, view: this.view?.capture()}
+  open(opener) {
+    this.entry = {opener, top: this.scroll.scrollTop, left: this.scroll.scrollLeft, view: this.view?.capture()}
     const ordinal = Number(this.selected())
     this.state = {ordinal: this.cards[ordinal] ? ordinal : 0, chart: this.chart(), mode: this.root.dataset.startMode}
     this.electedMeasure = "developed"
@@ -261,7 +258,8 @@ export class EncompassingCards {
     this.item("winding").value = "0"
     this.item("bearings").open = false
     this.item("conjoint").open = false
-    this.item("standing-geometry").open = false
+    for (const section of ["standing-geometry", "groundward-geometry", "historical-body"])
+      this.item(section).open = false
     this.item("stanchion").open = false
     this.item("stanchion-letter").replaceChildren()
     this.bearing = null
@@ -276,12 +274,12 @@ export class EncompassingCards {
     this.priorCorrection = null
     this.correctionChange = null
     this.clearReading()
-    const {focus, top, left, view} = this.entry
+    const {opener, top, left, view} = this.entry
     if (view) this.view.restore(view)
     this.entry = null
     this.state = null
-    if (focus?.isConnected && focus !== document.body) focus.focus({preventScroll: true})
-    else this.item("open").focus({preventScroll: true})
+    const control = opener.isConnected ? opener : this.item("open")
+    control.focus({preventScroll: true})
     this.scroll.scrollTop = top
     this.scroll.scrollLeft = left
   }
@@ -579,7 +577,7 @@ export class EncompassingCards {
     const panel = this.item("standing-geometry")
     panel.hidden = !read
     if (!read) return
-    const {body, two, five, tenth, native_stock: stock} = read
+    const {body, two, five, tenth, native_stock: stock, groundward_reciprocal: reciprocal} = read
     const course = points => points.map(point).join(" → ")
     this.item("geometry-provenance").textContent =
       `View ${read.chart} · ${read.chart === "A" ? "native A" : "signed B from shared geometry"}. ` +
@@ -596,6 +594,26 @@ export class EncompassingCards {
       `Native Seat-back ${point(stock.seat_back.dimensions)} and Glass ${point(stock.glass.dimensions)} EX-TENTS. ` +
         `Seat-back front normal ${point(stock.seat_back.faces[1].basis.normal)}. The PRETEND Square has its own appointment.`
     ])
+    const {groundward: ground, cap, historical_body: historical} = reciprocal
+    this.localityValues("geometry-groundward", [
+      `Candidate HERE ${course(ground.here.corners)} · center ${point(ground.here_center)}. NEXT ${course(ground.next.corners)} · center ${point(ground.next_center)}. ${ground.length} overall.`,
+      `Common edge ${course(ground.common_edge)} · center ${point(ground.common_center)} · Eye projection ${point(ground.eye_projection)}.`,
+      `Common I needs its own fitted axis through this center. Groundward FOUR ${course(ground.four.corners)} · diagonal ${extent(ground.four_diagonal)} · margins ${point(ground.four_margins)}.`,
+      `Human circle center ${point(ground.circle.center)} · radius ${ground.circle.radius}. Fixed SIX ${course(ground.native_six)} · EIGHT ${course(ground.native_eight)}.`,
+      `Flat SIX ${course(ground.native_flat_six)} · two ONEs ${course(ground.reference_ones.forward)} · inverse ${course(ground.reference_ones.inverse)}.`,
+      `Transverse SIX from H ${course(ground.transverse.h)} · overhang ${extent(ground.transverse.h_overhang)}. From M ${course(ground.transverse.m)} · offsets from H ${point(ground.transverse.m_from_h)}. ${ground.transverse.trigger}`,
+      `Native CAP ordered top ${course(cap.face.corners)} · normal ${point(cap.face.basis.normal)} · signed UP ${point(reciprocal.up)}.`,
+      ...cap.columns.map(row => `${row.id} · ${extent(row.extent)} elevation ${course(row.forward)} · inverse ${course(row.inverse)} · ${row.reciprocal_coordinate_id} is the shared-coordinate comparison.`),
+      `Inclined FOUR center ${point(cap.inclined_center)} · corners ${course(cap.inclined_four.corners)} · CAP depth gap ${point(cap.depth_gap)}.`,
+      `Appointed extents and independent B filing unset. ${cap.trigger}`
+    ])
+    this.item("geometry-archive").textContent =
+      `${historical.source} · ${historical.count} original IDs. Signed point and signed Seat yaw use the same chart. Active Body and actuarial identities remain unset.`
+    this.localityValues("geometry-landmarks", Object.entries(historical.landmarks).sort().map(([id, row]) =>
+      `${id} · elevation ${extent(row.groundward_elevation)} · signed ${point(row.signed)} · yaw ${point(row.signed_yaw)} · ` +
+      `from Groundward ${point(row.from_groundward)} · from Seat ${point(row.from_seat)} · from Sacral ${point(row.from_sacral)} · ` +
+      `left/right Hip offsets ${point(row.from_left_hip)} / ${point(row.from_right_hip)} · native inverse ${point(row.inverse)}.`
+    ))
     this.localityValues("geometry-route", [
       `TWO · Eye to Cross ${course(two.forward)} · Return ${course(two.inverse)} · signed direction ${point(two.direction)}.`,
       ...two.faces.map(face => {
