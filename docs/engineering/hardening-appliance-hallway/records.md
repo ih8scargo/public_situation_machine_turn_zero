@@ -1710,3 +1710,9 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Bill Green XXV · [CR-294 Bellows and both courses Return](bill-xxii-janusite-atlas/cr294-xxv-bellows-return.md).
 - Bill Green XXV · [CR-294 YT PINNING Receiving](bill-xxii-janusite-atlas/cr294-xxv-ytpin-receiving.md).
 - Bill Green XXV · [CR-294 YT PINNING Return](bill-xxii-janusite-atlas/cr294-xxv-ytpin-return.md).
+
+## Station 31 · Bill Green XXV · Direct furnishing from Human Regarding
+
+December 28 Pacific · CR-294 · Continuing and successor threads follow [Station 31’s standing instruction](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4ad5443b5d45e711b4168e207649c628cfba9598/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-xxv-continuing-closure.md#standing-instruction-for-continuing-and-successor-station-31-threads). File directed proposals here in the Atlas and furnish them by subject through the [live Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md#one-live-correspondencing-s-e-a-m) and Bill Archway #36 at the same checkpoint.
+
+[Ordered authored marks on ONE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1b7e95d8fa51e17d89289b2f23298d57eef3dc35/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-xxv-ordered-authored-marks-on-one.md) TOWARD Gobbs 28 and Medium 32 · FOR Regarding. Original FIRST, occurrence and TURN through BACK remain to be demonstrated. No new charge or runtime witness.
