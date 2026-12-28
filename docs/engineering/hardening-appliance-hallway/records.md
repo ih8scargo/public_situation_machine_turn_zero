@@ -1722,3 +1722,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Bill Green XXVI · CR-292 · Five conjoint Relationings at Station 25
 
 [Receiving](bill-xxii-janusite-atlas/cr292-five-relationings-receiving-xxvi.md) · [Signed Return TOWARD Gobbs and 32](bill-xxii-janusite-atlas/cr292-five-relationings-signed-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-five-relationings/return.json). A-first, signed hip and Seat/Eye, prospective framing versus native ring, finite Valve→Collar refusal and four owner-local .02 operands. 51 focused native tests passed at `425c4705`. AT REST YELLOW · TURN ZERO.
+
+## Bill Green XXVI · CR-292 · TWO PUFFINGS and SIXTEEN Relationings at Station 25
+
+[Receiving](bill-xxii-janusite-atlas/cr292-two-puffings-receiving-xxvi.md) · [Signed Return TOWARD Gobbs and 32](bill-xxii-janusite-atlas/cr292-two-puffings-signed-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-two-puffings/return.json). Signed first-touch HALFs, eight Roomings and Pocketing, six directed references, fixed Gallery comparison, sixteen transforms and the twenty native facings. Fresh mounted and connected operation remains HELD. 49 focused native tests passed on `6f27bdfb`.
