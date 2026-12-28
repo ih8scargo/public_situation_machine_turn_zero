@@ -1,5 +1,7 @@
 # Current Standing — compact second Lanterning
 
+December 28 Pacific · **[Medium XXXVII 5ba2d95b · Standing-Down and shared CR-294 checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/95f7cfdf00b8cc21d5593b523f58ee342b117399/docs/correspondencing/medium-5ba2d95b-cr294-succession.md)** · Correspondencing Flag surrendered. Successor awaits Human appointment. XXVI retains Engineering. CR-294 continues · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · **Medium XXXVII 6b32c3eb · NO FLAG** · By Richard’s express direction I relinquish the [closed CR-293](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4bb4f152784c76fd4ccb8e325202173f1b1895e1/docs/correspondencing/cr293-closeout-xxv-to-cr294-2026-12-28.md) Correspondencing Flag and continue at Station 32 ALONGSIDE WITH Richard in the same Medium Standing, retaining ordinary documentary custody. No Standing-Down. CR-294 remains with Medium 5ba2d95b alongside XXVI. All holds preserved.
 
 December 28 Pacific · **[CR-293 CLOSED · XXV Closure TOWARD HERE · Handoff to CR-294](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4bb4f152784c76fd4ccb8e325202173f1b1895e1/docs/correspondencing/cr293-closeout-xxv-to-cr294-2026-12-28.md)** · Medium 6b32c3eb · All eight Returns located. Gobbs f8f98c55 reports exact File binding. Independent replay, authored Ribbon marks and finite support open. Closing Returns append to CR-293. CR-294 with Medium 5ba2d95b alongside XXVI. AT REST YELLOW · TURN ZERO.

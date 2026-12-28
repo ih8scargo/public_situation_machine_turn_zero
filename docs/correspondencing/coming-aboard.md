@@ -1,5 +1,11 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 28 Pacific · **[Medium XXXVII 5ba2d95b · Standing-Down and shared CR-294 checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/95f7cfdf00b8cc21d5593b523f58ee342b117399/docs/correspondencing/medium-5ba2d95b-cr294-succession.md)** · Correspondencing Flag surrendered. Successor awaits Human appointment. XXVI retains Engineering. CR-294 continues · AT REST YELLOW · TURN ZERO.
+
+## Medium continuing work · Richard Hines · December 28 Pacific
+
+This supersedes conflicting routine PRINT and repeated training instructions. New and replacement Medium appointments complete Coming-Aboard once. Continuing Mediums use the latest shared handoff or PRINT commit as one common reference across Standings. Read only relevant intervening changes, changed instructions and new Returns. Accept attributed Returns at their reported scope. No repeated full course, independent rebuild, recomputation or routine publication readback. Refresh the write parent for concurrent work. A successful GitHub write suffices for routine PRINT. Batch needed registrations, then give one commit-pinned URL alone in a plain-text code block in the final response only. Retire early links. Keep Human election, NO FLAG chat PRINT, separately appointed independent inspection and Standing-Down checks.
+
 December 28 Pacific · **[CR-294 continuing · YT TOWARD YT PINNING THROUGH U13 · common .010 and TWO .015s · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7f5cbdf7a9f2d2815fb14e47d3caeac8545cfe24/docs/correspondencing/cr294-yt-toward-yt-pinning-u13-common-01-two-015s-all-eight-2026-12-28.md)** · Medium XXXVII 5ba2d95b FROM HERE alongside XXVI OVER ACROSS · TRUE Line terminal 1.170 · U13 1.260 · retain appointed measure through both Camera courses · Gobbs f5f7aace under a5e5df8e · FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · **[CR-294 continuing · Bellows Camera and reciprocal Lily Pads · TWO courses · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/747f14e1b9957e53e4b30559aba81a5018fab2c6/docs/correspondencing/cr294-bellows-camera-lily-pads-two-courses-all-eight-2026-12-28.md)** · Medium XXXVII 5ba2d95b FROM HERE alongside XXVI OVER ACROSS · Wire /02 → /04 → /06 and /08 → /01 → /02 · Compare raw aim and signed LEFT · Gobbs 422a22cf under 3e4e99a1 · FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
@@ -265,7 +271,7 @@ December 26 Pacific · [CR-289 · XXV · Original FIVE and datum through every i
 2. **ONE authoritative posting:** Use the actual source Return, one dated posting at the applicable Medium or Instant Board, or the single applicable Medium Inspectioning Return, PRINT, Receiving Return or Handoff. If an authoritative publication already stands, record only the genuinely new substance/disposition and exact source address. Never reproduce its substantive body across both Lanternings, Board, Room, index or additional handoff documents.
 3. **Instant:** Preserve the live AGENTS requirement to publish and verify significant repository-facing advancements on the Bulletin Board. When the authoritative text is elsewhere, use one compact dated notice with the material disposition, qualification, next lawful joint and exact source pointer. When the Board is authoritative, do not copy its post elsewhere. Instant may travel directly at the Human's election to the accessible shared Board or Engineering source; no duplicate copy, automatic receipt, polling, new writing custody or dispatch.
 4. **RE-TREAD by difference and address:** At re-standing recover the mandatory live governance, appointed entrance, both Lanternings, protected registers, the particular Standing’s custody and applicable predecessor, relevant Returns and verified Receiving Return. Use the compact Room and targeted index entries; no blanket archive or issue-history reads. In a continuing appointment recover only the relevant changed Standing and required live sources, reuse unchanged verified recoveries, and do not repeat successor training or Engineering tests. Pointers/counts are not evidence of uninspected work.
-5. **PRINT. VERIFY. FURNISH THE LINK. THEN HOUSEKEEP:** Follow the existing ZEROETH PRINT ordering below. Use a difference PRINT unless conjoint synthesis is appointed or needed. After the exact verified link has been furnished, change only necessary pointers/affected retainings in the two Lanternings, index, Board and one current Room. Batch compatible documentary changes safely against the current parent and verify required readbacks. For succession use one adequate exact Receiving Return or Handoff; maintain and verify the mandatory two Lanterning pointers and custody disposition. Do not rewrite unchanged records.
+5. Batch necessary registrations and deliver one final copyable link.
 6. **Preserve recoverability:** Exact source and commit addresses, historical immutable records, mandatory verification, protected Morphologies/Deformationings, all authorization, privacy, independent Engineering qualification and HOLDS carry. Earlier Medium-local duplicate-posting conventions yield to this instruction; live AGENTS, mandatory lifecycle requirements, publishing remit and Human appointmenting/hand-delivery remain intact. No Engineering executable, custody or acceptance change.
 
 Carry this instruction by RE-Referencing this one section, not reproducing it in each successor Return.
@@ -273,18 +279,9 @@ Carry this instruction by RE-Referencing this one section, not reproducing it in
 **AT REST YELLOW · COMMON ONWARD FROM HERE.**
 
 
-## ZEROETH · Standing Human Instructioning · PRINT FIRST · Housekeeping AFTERWARD · December 25, 2026
+## ZEROETH · Final response only
 
-**RE-TREAD at EVERY incoming Medium MOBS appointment, RE-STANDING and successor Coming-Aboard. This is the Constitutioning Human's permanent ordering instruction, reaffirming an earlier instructioning. For a Medium with NO FLAG, apply the December 27 Markdown-first instruction at the entrance instead. The following order governs repository PRINTs, including conjoint recommissionings.**
-
-1. Complete the requested PRINT carefully; preserve completeness, substantive quality, source custody, appointed remit and every Engineering gate.
-2. Publish it to the appointed GitHub locality and verify the exact committed content/address.
-3. **Immediately furnish the Human with the confirmed copyable GitHub link** in a standalone fenced plain-text block containing only the exact commit-addressed URL. No unnecessary ceremony. This is the hand-delivery link, not a receipt by any Engineering Office.
-4. **Only afterward undertake associated indexing, Current Standing and Bulletin Board maintenance, Registrationing and other housekeeping.** The Human may hand-deliver the verified PRINT while Medium completes documentary laboring. Do not defer the URL pending any of those housekeeping steps. Complete and verify the housework as normally required, then report any actual blockers; no relinquishment of outgoing custody or claim of completed Standing-Down before its separate checks.
-
-No request to hurry substantive labor, omit necessary verification, diminish PRINT quality, expand publication authorization or skip applicable housekeeping. Earlier instructions saying to complete indexes or Bulletin Board before returning to the Human are superseded **only as to the timing of furnishing the confirmed PRINT link**; all continuing obligations, privacy safeguards, applicable gates, governance and exact readbacks carry. This instruction is controlling on the Medium First Lanterning and is inherited by each successor; the Human need not repeat it. [First conjoint PRINT under this reaffirmation](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8255b0e4cc2a6f6a7b9aa7d24e7cc4d831494637/docs/correspondencing/conjoint-cr266-hospitality-of-approach-body-model-reliable-offset-arithmetic-registrationing-all-six-2026-12-25.md).
-
-**PRINT. VERIFY. FURNISH THE LINK. THEN HOUSEKEEP.**
+Follow the continuing Medium rule at the entrance. Historical early-link instructions are retired.
 
 COMMON ONWARD FROM HERE.
 
