@@ -1,0 +1,3357 @@
+{
+  "schema": "cr293-station26-agar-diagonal-a/v1",
+  "print": {
+    "path": "docs/correspondencing/cr293-agar-horse-file-xt-yt-diagonal-a-all-eight-2026-12-28.md",
+    "ref": "49117dd21bdc3c9891442ec12fdfc71291a889df"
+  },
+  "executable": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+  "seal": "85eeadb63aa0653251b0197c686ddd566180fb27",
+  "sources": {
+    "gov": {
+      "path": "AGENTS.md",
+      "ref": "development",
+      "blob": "c9bc20a032c235f3db411e3c1671ece7ea894244"
+    },
+    "seal": {
+      "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-rooming-return.md",
+      "ref": "85eeadb63aa0653251b0197c686ddd566180fb27",
+      "blob": "ea3623e210eb0502f48f83c00d396c330d4c2be3"
+    },
+    "xxvi": {
+      "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr293-eight-roomings-signed-return-xxvi.md",
+      "ref": "4b1c05c1ff2c4caca07fbad7972750fa17d34e40",
+      "blob": "5c44335be6aa693bf77a5289d15f0a02346a639c"
+    },
+    "head": {
+      "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr293-source-joins-delta.md",
+      "ref": "c3cb75ebc03719b0a11fa23bb5f8f6b1d0d1863d",
+      "blob": "fafb091260fd49c900619c193a7c0ded918b82d0"
+    },
+    "tail": {
+      "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr293-five-joins.md",
+      "ref": "eb18b944f1f3cb0158e79570ef2240594cc48dfb",
+      "blob": "55bef295353627536bd26fd5bb5344f6bfbcfa25"
+    },
+    "xxv": {
+      "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr293-xxv-joins-return.md",
+      "ref": "aedf6e9dbd7c31d9451c21e2b38df0f8accbdf52",
+      "blob": "ce324d868646d62174c87c4d6641186946c33a58"
+    },
+    "ins30": {
+      "path": "docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/five-joins/README.md",
+      "ref": "28428da630ee73cf02403aea74da1ed56aaed5e9",
+      "blob": "927b27774333f9b2cec16415446a221e9c91c292"
+    },
+    "agar": {
+      "path": "docs/correspondencing/conjoint-cr190-at-rest-agar-seated-ribbon-pinning-e-u-five-six-seven-2026-12-23.md",
+      "ref": "b4ccae405cb47d6d9fcc8080404231d32e90d815",
+      "blob": "fa76801a0371d736db44029c76bdb576e586f085"
+    },
+    "file": {
+      "path": "docs/correspondencing/conjoint-cr217-there-here-engagingmenting-down-under-detent-netting-groundward-2026-12-24.md",
+      "ref": "543498efb6ac94180fe04d7902edc2bb62f66748",
+      "blob": "c04fb48808e92cabf33a72da361629ca947ec94e"
+    },
+    "diag": {
+      "path": "docs/architecture/geometry/diagonals-pillar.md",
+      "ref": "6fc5197ba499f32f7ed1cd6316623bd145c18786",
+      "blob": "47c853d427477c08f5e4420a09137660bd679dff"
+    },
+    "zero": {
+      "path": "docs/correspondencing/conjoint-cr232-zero-cut-u13-uppointing-45-through-ninth-diagonal-a-b-sixteen-both-tuple-ships-2026-12-24.md",
+      "ref": "1f6b25d83e60b6d9c659c9ef38a2e717d13a4781",
+      "blob": "4e2dc3749981f5c7ec872c390a7e0d42e240b542"
+    },
+    "f02": {
+      "path": "docs/correspondencing/cr292-conjoint-sacral-hip-reliable-eye-suspended-framing-re-cupping-four-02s-all-eight-2026-12-27.md",
+      "ref": "30b48560173fe5d985ff79b326ec81511291a046",
+      "blob": "7f4e46b960e3c5a3119ef95cf71503eae4078567"
+    },
+    "previous": {
+      "path": "docs/correspondencing/projectioning-mobs/cr293-five-source-joins-floors-ceilings-26/return.md",
+      "ref": "47a2f3be779ad8071ef84e56a724236174f01e55",
+      "blob": "ce8e2dd187474bd71c2ae5b2b138e9223b623a2f"
+    },
+    "stanchion": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "89734850b5dab6cd66951ea1489d09d5e2960d0b"
+    },
+    "plane": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "582a3bd71f31ab9459fdb2f1bee63501f9637e8c"
+    },
+    "card": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "c7423ebcbdf9e9ff39e46cfc587debcb42e42c22"
+    },
+    "inherit": {
+      "path": "docs/architecture/geometry/six-extent-framing.md",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "8e2c601ebbcac4beb39cbbca2ce3952edc1eb96e"
+    },
+    "reSteps": {
+      "path": "docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "bfd452046f3b3a2fb036615a4d3f171f9ac84861"
+    },
+    "floor": {
+      "path": "docs/correspondencing/conjoint-cr282-eight-computatorium-zero-one-ribbon-passageway-helical-re-stringing-registered-joints-all-six-2026-12-25.md",
+      "ref": "c3d2901350f3da9d0640679559bec4607feb5f7d",
+      "blob": "3041236107d0b6e1866a0b6d40e664a63694d19f"
+    },
+    "act": {
+      "path": "docs/architecture/inspectioning/machine-atlas/cr290/general-geometry/actuarial.json",
+      "ref": "54afa481a6b149b140632a47db18a5ed8d7311e4",
+      "blob": "9a992fef9efee628ae7dd4d948cd3d1f5055fd07"
+    },
+    "world": {
+      "path": "docs/architecture/inspectioning/machine-atlas/source-world.json",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "a1bfedda6a77c9a31a4fc0fce150b416ad99fecd"
+    },
+    "atlas": {
+      "path": "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/standing-geometry.json",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "362fe787c6c31dd5aedf51b081481cc27148b276"
+    },
+    "law": {
+      "path": "priv/grounding/twentieth/lawful-relationings.json",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "66eb4f7e4ba19db65c4302a5916aa5e442dfdc9b"
+    },
+    "gl": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "364f09bff0ba9917d3f10c862b7583e274b9d307"
+    },
+    "threshold": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "10496b5330a132093981c5cdc3536ca40edc4b63"
+    },
+    "net": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_observationary_netting.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "5a585a30ceed253f867068fccb395488f2e7a13e"
+    },
+    "wobble": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_wobbling_square.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "ee518fc6a47ed2ec0306bebb12682e174a355858"
+    },
+    "mix": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "2bedfae9cb16366fadb2310f5fa0213e87b36078"
+    },
+    "ground": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_bendingable_one.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "e645fc2b40d7b2ffc8b2265b51de6ae845e9d41e"
+    },
+    "clasp": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "e821a44f05beef69c434998f95827c96adfbada1"
+    },
+    "helix": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/helical_next.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "b26ce4096010b1eed9e9761a4cd2b8a0bd98ca63"
+    },
+    "reg": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_ribbon_registration.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "45b77074f07275a950d356eed8c72951cccaf3f0"
+    },
+    "scene": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "acc86ed86d77e69b041f041ca5df083fab09c7e2"
+    },
+    "fold": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_centered_course.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "23a460279bb2f26aa4b86c944b17687dbb736124"
+    },
+    "center": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_center_through.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "2c3ed09df8ad5ea6679f83e801ef29e2346ad531"
+    },
+    "there": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/there_here_regard.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "a7e31375e46054a8d037f7b4a207e27bbf9ba10d"
+    },
+    "native": {
+      "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "451553fd55fab09bf028649cbb13012104b6a7d2"
+    },
+    "cdata": {
+      "path": "priv/grounding/twentieth/twentieth-c-relationings.json",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "aa66ac5263747d44d61c8ad3b3c708b31c84cc2d"
+    },
+    "geom": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "21cee80c2129e7d0a679e9bc394a8f9434b66699"
+    },
+    "inc": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_incidence_plate.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "67dd1385e74ea1f1a29de87c16b6176583f004e0"
+    },
+    "turn": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/traversal_course.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "192a5ab1d5fca129cde6343fe400200c1a0c625a"
+    },
+    "trans": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "2a2e86bdf84c6334e862f4307cbed95ab160cd0d"
+    },
+    "hr": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_hairpin.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "2b60fc17e08206a3eca9de82f9fe4aaa18481a48"
+    },
+    "u": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "02d1fd881a57b3e7462b7d6462d2dbce11ac3328"
+    },
+    "sweep": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_netting_sweep.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "15e3bf0f2c7eb902b7903422bc5eedc5bceb0567"
+    },
+    "planeReg": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_plane_register.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "af5b3db828fa1a1386dc5603b3ea5bd67842d937"
+    },
+    "nativeJs": {
+      "path": "assets/js/at-rest-door-regard.js",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "4622766f8cdc49114881394e9b39dd29afc0d199"
+    },
+    "clear": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/continuity_production.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "09ba9b262e2e3adbe0d3b76ef6d55868cb249538"
+    },
+    "view": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_closing_register.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "dda14f7ab22279ad1227c3def382a28a87a417b6"
+    },
+    "quad": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_quadrangling.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "182daa40f365a52acf94ee1d773121f5a2b16241"
+    },
+    "pointer": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/two_zero_localities.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "442751b5ef5b250db84037f55e2121c552b6b983"
+    },
+    "sequence": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_sequence.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "423f13c1ccab5553e000b6d8b2a1365395d334be"
+    },
+    "resources": {
+      "path": "lib/public_situation_machine_turn_zero/grounding/resources.ex",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "5629c0b849262f32f3e8e80f64e55fdb558c493e"
+    },
+    "civic": {
+      "path": "priv/grounding/eighteenth/civic-registration.json",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "5da5984a43350802814d26c028a3c80aaa719daa"
+    },
+    "ribbon": {
+      "path": "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "1196d15d06b3f5737da3b34137fed6743d51021d"
+    },
+    "body": {
+      "path": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json",
+      "ref": "3741d99dd6620172c760b007066afe7a3e867e93",
+      "blob": "e9e8e9e24aa0cda27cd2ef91c0837f94087c4a24"
+    },
+    "runtime": {
+      "path": "test/browser/cr293_roomings.mjs",
+      "ref": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "blob": "bac440711e382e227b47accc1b518a19bb7c4be6"
+    }
+  },
+  "methods": {
+    "charts": "C(x,y,z)=(x+3,z+5.02,.4-y), inverse (X-3,.4-Z,Y-5.02); vectors (x,z,-y)",
+    "perpendicular": "Agar comparison source vertices use ordered lower-left, lower-right, upper-right, upper-left; spin at the native shared seam about +X. Exact second mounted frame absent. Prepared ground-versus-HERE comparison is separate.",
+    "detent": "Existing prepared ±9° Table-bearing addresses with center fixed. Radius marker and rigid overlay on reliable FOUR are Station 26 detached comparisons. No actual XT-to-YT bearing receipt is inferred.",
+    "glass": "Finite rectangular plane intersection. Distinguish on segment from inside stock. Four signed .02 trial increments are a geometric out/back control. The four Human-appointed owner/face bindings remain raw NIL.",
+    "file": "Inspection of existing guarded handler source and public fixture descriptor. No private File, fixture election or callable execution occurred."
+  },
+  "data": {
+    "before": {
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "seatBack": [
+        [
+          2.65,
+          1.1,
+          -3.4
+        ],
+        [
+          3.35,
+          1.75,
+          -3.34
+        ]
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bar": [
+        [
+          3,
+          1.63,
+          -3
+        ],
+        [
+          3,
+          1.63,
+          -1.7
+        ]
+      ],
+      "ground": [
+        3,
+        0,
+        -3
+      ],
+      "hipXT": [
+        3.187101451878825,
+        1.18,
+        -3.121679772085675
+      ],
+      "hipYT": [
+        2.842418738324553,
+        1.18,
+        -3.0609029099022496
+      ],
+      "sacral": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "axle": [
+        [
+          2.94,
+          0,
+          -3.06
+        ],
+        [
+          3.06,
+          0.94,
+          -2.94
+        ]
+      ],
+      "nativePost": [
+        [
+          3,
+          0,
+          -3
+        ],
+        [
+          3,
+          6,
+          -3
+        ]
+      ],
+      "monitor": [
+        [
+          1.8,
+          1.5,
+          -1.01
+        ],
+        [
+          4.2,
+          3.3,
+          -0.99
+        ]
+      ],
+      "glass": [
+        [
+          2.2,
+          1.75,
+          -1.034
+        ],
+        [
+          3.8,
+          3.05,
+          -1.025
+        ]
+      ],
+      "actualMountedAxis": null,
+      "sharedAperture": null,
+      "physicalPinnings": null
+    },
+    "triangle": {
+      "ordered": [
+        [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        [
+          3.187101451878825,
+          1.18,
+          -3.121679772085675
+        ],
+        [
+          2.842418738324553,
+          1.18,
+          -3.0609029099022496
+        ]
+      ],
+      "charted": [
+        [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        [
+          6.187101451878825,
+          1.8983202279143248,
+          -0.7799999999999999
+        ],
+        [
+          5.842418738324553,
+          1.95909709009775,
+          -0.7799999999999999
+        ]
+      ],
+      "normal": [
+        0.1190123310194605,
+        -0.7281999926928023,
+        0.6749524692209941
+      ],
+      "normalB": [
+        0.1190123310194605,
+        0.6749524692209941,
+        0.7281999926928023
+      ],
+      "area": 0.02042708067737528,
+      "orientation": "Sacral, XT, YT",
+      "apex": null,
+      "seatTrial": {
+        "point": [
+          3,
+          1,
+          -3
+        ],
+        "planeSignedDistance": 0.19093668138295397,
+        "hypotheticalVolume": 0.0013000929982933001,
+        "mounted": false
+      }
+    },
+    "hipComparison": {
+      "axis": "XT→YT civic Hip chord; candidate YT horizontal bearing only",
+      "length": 0.3499999999999994,
+      "axisA": [
+        -0.984807753012208,
+        0,
+        0.17364817766692958
+      ],
+      "axisB": [
+        -0.984807753012208,
+        0.17364817766692958,
+        0
+      ],
+      "againstPost": {
+        "candidateAxis": [
+          3,
+          0,
+          -3
+        ],
+        "hipParameter": 0.586824088833465,
+        "nearestHip": [
+          2.9848333325606933,
+          1.18,
+          -3.0860144453127294
+        ],
+        "nearestVertical": [
+          3,
+          1.18,
+          -3
+        ],
+        "axisSeparation": 0.08734135677713646,
+        "angle": 90,
+        "B": [
+          5.984833332560694,
+          1.9339855546872702,
+          -0.7799999999999999
+        ]
+      },
+      "againstSacralVertical": {
+        "candidateAxis": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "hipParameter": 0.5000000000000001,
+        "nearestHip": [
+          3.014760095101689,
+          1.18,
+          -3.091291340993962
+        ],
+        "nearestVertical": [
+          3,
+          1.18,
+          -3.175
+        ],
+        "axisSeparation": 0.08500000000000017,
+        "angle": 90,
+        "B": [
+          6.014760095101689,
+          1.9287086590060376,
+          -0.7799999999999999
+        ]
+      },
+      "mountedXT": null,
+      "mountedYT": null,
+      "radiusXT": null,
+      "radiusYT": null
+    },
+    "orthogonals": {
+      "horseLine": [
+        [
+          3,
+          0,
+          -3
+        ],
+        [
+          3,
+          1,
+          -3
+        ]
+      ],
+      "horseUp": [
+        0,
+        1,
+        0
+      ],
+      "monitorRegard": [
+        0,
+        0,
+        1
+      ],
+      "monitorLineOrigin": [
+        3,
+        1.63,
+        -3
+      ],
+      "angle": 90,
+      "finiteHorseEyeGap": 0.63,
+      "eyeToMonitorPlaneZ": 1.99,
+      "eyeToMonitorActualNear": 1.99,
+      "diags": {
+        "here": {
+          "p": [
+            [
+              1,
+              2.4,
+              -1
+            ],
+            [
+              5,
+              2.4,
+              -1
+            ],
+            [
+              5,
+              2.4,
+              -5
+            ],
+            [
+              1,
+              2.4,
+              -5
+            ]
+          ],
+          "chart": [
+            [
+              4,
+              4.02,
+              -2
+            ],
+            [
+              8,
+              4.02,
+              -2
+            ],
+            [
+              8,
+              0.019999999999999574,
+              -2
+            ],
+            [
+              4,
+              0.019999999999999574,
+              -2
+            ]
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "normalB": [
+            0,
+            0,
+            -1
+          ],
+          "inverse": [
+            [
+              1,
+              2.4,
+              -1
+            ],
+            [
+              5,
+              2.4,
+              -1
+            ],
+            [
+              5,
+              2.4,
+              -5
+            ],
+            [
+              1,
+              2.4,
+              -5
+            ]
+          ]
+        },
+        "monitor": {
+          "p": [
+            [
+              1,
+              2.4,
+              -1
+            ],
+            [
+              5,
+              2.4,
+              -1
+            ],
+            [
+              5,
+              -1.6,
+              -1
+            ],
+            [
+              1,
+              -1.6,
+              -1
+            ]
+          ],
+          "chart": [
+            [
+              4,
+              4.02,
+              -2
+            ],
+            [
+              8,
+              4.02,
+              -2
+            ],
+            [
+              8,
+              4.02,
+              2
+            ],
+            [
+              4,
+              4.02,
+              2
+            ]
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "normalB": [
+            0,
+            -1,
+            0
+          ],
+          "inverse": [
+            [
+              1,
+              2.4,
+              -1
+            ],
+            [
+              5,
+              2.4,
+              -1
+            ],
+            [
+              5,
+              -1.6,
+              -1
+            ],
+            [
+              1,
+              -1.6,
+              -1
+            ]
+          ]
+        },
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "axisB": [
+          1,
+          0,
+          0
+        ],
+        "pivot": [
+          1,
+          2.4,
+          -1
+        ],
+        "sharedEdge": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -1
+          ]
+        ],
+        "rotation": -90,
+        "cornerResiduals": [
+          0,
+          0,
+          2.220446049250313e-16,
+          2.220446049250313e-16
+        ],
+        "restored": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -5
+          ],
+          [
+            1,
+            2.4,
+            -5
+          ]
+        ],
+        "normalDot": 0
+      },
+      "desc": {
+        "origin": [
+          3,
+          0,
+          -3
+        ],
+        "proposedReceivingOrigin": null,
+        "preparedHereCenter": [
+          3,
+          2.4,
+          -3
+        ],
+        "preparedPlaneDifference": 2.4,
+        "preparedAngle": 0,
+        "originToSeam": [
+          0,
+          2.4,
+          2
+        ],
+        "originToSeamB": [
+          0,
+          2,
+          -2.4
+        ],
+        "finiteSeparation": 2.4,
+        "reference": {
+          "grounded": {
+            "p": [
+              [
+                1,
+                0,
+                -1
+              ],
+              [
+                5,
+                0,
+                -1
+              ],
+              [
+                5,
+                0,
+                -5
+              ],
+              [
+                1,
+                0,
+                -5
+              ]
+            ],
+            "chart": [
+              [
+                4,
+                4.02,
+                0.4
+              ],
+              [
+                8,
+                4.02,
+                0.4
+              ],
+              [
+                8,
+                0.019999999999999574,
+                0.4
+              ],
+              [
+                4,
+                0.019999999999999574,
+                0.4
+              ]
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "normalB": [
+              0,
+              0,
+              -1
+            ],
+            "inverse": [
+              [
+                1,
+                0,
+                -1
+              ],
+              [
+                5,
+                0,
+                -1
+              ],
+              [
+                5,
+                0,
+                -5
+              ],
+              [
+                1,
+                0,
+                -5
+              ]
+            ]
+          },
+          "above": {
+            "p": [
+              [
+                1,
+                2.4,
+                -1
+              ],
+              [
+                5,
+                2.4,
+                -1
+              ],
+              [
+                5,
+                2.4,
+                -5
+              ],
+              [
+                1,
+                2.4,
+                -5
+              ]
+            ],
+            "chart": [
+              [
+                4,
+                4.02,
+                -2
+              ],
+              [
+                8,
+                4.02,
+                -2
+              ],
+              [
+                8,
+                0.019999999999999574,
+                -2
+              ],
+              [
+                4,
+                0.019999999999999574,
+                -2
+              ]
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "normalB": [
+              0,
+              0,
+              -1
+            ],
+            "inverse": [
+              [
+                1,
+                2.4,
+                -1
+              ],
+              [
+                5,
+                2.4,
+                -1
+              ],
+              [
+                5,
+                2.4,
+                -5
+              ],
+              [
+                1,
+                2.4,
+                -5
+              ]
+            ]
+          }
+        },
+        "actualAxis": null,
+        "actualAngle": null,
+        "actualResidualTo90": null
+      },
+      "order": "apply the signed HERE→Monitor comparison before the missing owner-local second mount transfer; inverse after evidence in opposite order",
+      "groundActualRestep": {
+        "wallFloorSupportingFace": null,
+        "fiveReceivingCeilingFace": null,
+        "commonMount": null,
+        "nativePointAtCeiling": [
+          3,
+          1.75,
+          0
+        ],
+        "B": [
+          6,
+          5.02,
+          -1.35
+        ],
+        "localFourInclination": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ]
+        ]
+      },
+      "detachedOrderingControl": {
+        "point": [
+          1,
+          2.4,
+          -5
+        ],
+        "hereMonitorThenPreview": [
+          1.231680777755562,
+          -1.6,
+          -0.2312166044016335
+        ],
+        "previewThenHereMonitor": [
+          0.6059429175946383,
+          -0.7819699667821838,
+          -1.0000000000000002
+        ],
+        "miss": 1.285203841510314,
+        "reverse": [
+          0.9999999999999991,
+          2.4,
+          -5
+        ],
+        "actualSecondRelation": null
+      }
+    },
+    "phase": [
+      {
+        "n": 0,
+        "angle": 0,
+        "center": [
+          6,
+          1.75,
+          -2.0875
+        ],
+        "centerB": [
+          9,
+          2.9324999999999997,
+          -1.35
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "axisB": [
+          0,
+          0,
+          -1
+        ],
+        "radius": 1.5,
+        "localPoint": [
+          1.5,
+          0,
+          0
+        ],
+        "worldPoint": [
+          7.5,
+          1.75,
+          -2.0875
+        ],
+        "B": [
+          10.5,
+          2.9324999999999997,
+          -1.35
+        ],
+        "worldDelta": [
+          0,
+          0,
+          0
+        ],
+        "planeResidual": 0,
+        "radiusResidual": 0,
+        "localRecovered": [
+          1.5,
+          0,
+          0
+        ],
+        "axisOriginInvariant": 0,
+        "centerIssueDirection": [
+          1,
+          0,
+          0
+        ],
+        "centerIssueDirectionB": [
+          1,
+          0,
+          0
+        ],
+        "eccentricIssueOrigin": [
+          7.5,
+          1.75,
+          -2.0875
+        ],
+        "transformedFace": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -5
+          ],
+          [
+            1,
+            2.4,
+            -5
+          ]
+        ],
+        "transformedFaceB": [
+          [
+            4,
+            4.02,
+            -2
+          ],
+          [
+            8,
+            4.02,
+            -2
+          ],
+          [
+            8,
+            0.019999999999999574,
+            -2
+          ],
+          [
+            4,
+            0.019999999999999574,
+            -2
+          ]
+        ],
+        "transformedFaceInverse": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -5
+          ],
+          [
+            1,
+            2.4,
+            -5
+          ]
+        ],
+        "diagonalA": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -5
+          ]
+        ],
+        "reciprocal": [
+          [
+            5,
+            2.4,
+            -5
+          ],
+          [
+            1,
+            2.4,
+            -1
+          ]
+        ],
+        "diagonalAFromEye": [
+          {
+            "t": 0.983,
+            "point": [
+              1.034,
+              2.38691,
+              -1.034
+            ],
+            "chart": [
+              4.034,
+              3.9859999999999998,
+              -1.98691
+            ],
+            "uv": [
+              -0.72875,
+              0.4899307692307691
+            ],
+            "onSegment": true,
+            "inside": false,
+            "signedUnit": 0.6822760348235104,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "lowerMargin": 0.6369099999999999,
+            "firstFinite": false
+          },
+          {
+            "t": 0.9875,
+            "point": [
+              1.025,
+              2.3903749999999997,
+              -1.025
+            ],
+            "chart": [
+              4.025,
+              3.9949999999999997,
+              -1.9903749999999998
+            ],
+            "uv": [
+              -0.7343750000000001,
+              0.4925961538461536
+            ],
+            "onSegment": true,
+            "inside": false,
+            "signedUnit": 0.6822760348235104,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "lowerMargin": 0.6403749999999997,
+            "firstFinite": false
+          }
+        ],
+        "terminal": [
+          5,
+          2.4,
+          -5
+        ],
+        "proposedNextOrigin": [
+          5,
+          2.4,
+          -5
+        ],
+        "gap": 0,
+        "actualNewOccurrence": null,
+        "mountedYT": null
+      },
+      {
+        "n": 1,
+        "angle": 9,
+        "center": [
+          6,
+          1.75,
+          -2.0875
+        ],
+        "centerB": [
+          9,
+          2.9324999999999997,
+          -1.35
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "axisB": [
+          0,
+          0,
+          -1
+        ],
+        "radius": 1.5,
+        "localPoint": [
+          1.5,
+          0,
+          0
+        ],
+        "worldPoint": [
+          7.481532510892706,
+          1.75,
+          -2.3221516975603462
+        ],
+        "B": [
+          10.481532510892706,
+          2.6978483024396533,
+          -1.35
+        ],
+        "worldDelta": [
+          -0.018467489107293567,
+          0,
+          -0.23465169756034632
+        ],
+        "planeResidual": 0,
+        "radiusResidual": -2.220446049250313e-16,
+        "localRecovered": [
+          1.4999999999999998,
+          0,
+          -5.551115123125783e-17
+        ],
+        "axisOriginInvariant": 0,
+        "centerIssueDirection": [
+          0.9876883405951378,
+          0,
+          -0.15643446504023087
+        ],
+        "centerIssueDirectionB": [
+          0.9876883405951378,
+          -0.15643446504023087,
+          0
+        ],
+        "eccentricIssueOrigin": [
+          7.481532510892706,
+          1.75,
+          -2.3221516975603462
+        ],
+        "transformedFace": [
+          [
+            1.231680777755562,
+            2.4,
+            -0.23121660440163327
+          ],
+          [
+            5.182434140136113,
+            2.4,
+            -0.8569544645625566
+          ],
+          [
+            4.55669627997519,
+            2.4,
+            -4.807707826943108
+          ],
+          [
+            0.6059429175946383,
+            2.4,
+            -4.181969966782184
+          ]
+        ],
+        "transformedFaceB": [
+          [
+            4.231680777755562,
+            4.788783395598366,
+            -2
+          ],
+          [
+            8.182434140136113,
+            4.163045535437443,
+            -2
+          ],
+          [
+            7.55669627997519,
+            0.2122921730568912,
+            -2
+          ],
+          [
+            3.6059429175946383,
+            0.8380300332178159,
+            -2
+          ]
+        ],
+        "transformedFaceInverse": [
+          [
+            0.9999999999999991,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -0.9999999999999998
+          ],
+          [
+            5,
+            2.4,
+            -5
+          ],
+          [
+            0.9999999999999991,
+            2.4,
+            -5
+          ]
+        ],
+        "diagonalA": [
+          [
+            1.231680777755562,
+            2.4,
+            -0.23121660440163327
+          ],
+          [
+            4.55669627997519,
+            2.4,
+            -4.807707826943108
+          ]
+        ],
+        "reciprocal": [
+          [
+            4.55669627997519,
+            2.4,
+            -4.807707826943108
+          ],
+          [
+            1.231680777755562,
+            2.4,
+            -0.23121660440163327
+          ]
+        ],
+        "diagonalAFromEye": [
+          {
+            "t": 0.7100591556296604,
+            "point": [
+              1.7443887461694167,
+              2.1767455498348385,
+              -1.034
+            ],
+            "chart": [
+              4.744388746169417,
+              3.9859999999999998,
+              -1.7767455498348386
+            ],
+            "uv": [
+              -0.28475703364411464,
+              0.32826580756526036
+            ],
+            "onSegment": true,
+            "inside": false,
+            "signedUnit": 0.8205463503608931,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "lowerMargin": 0.4267455498348385,
+            "firstFinite": false
+          },
+          {
+            "t": 0.7133096807571614,
+            "point": [
+              1.738640780104068,
+              2.179248454183014,
+              -1.025
+            ],
+            "chart": [
+              4.738640780104068,
+              3.9949999999999997,
+              -1.7792484541830142
+            ],
+            "uv": [
+              -0.2883495124349576,
+              0.3301911186023186
+            ],
+            "onSegment": true,
+            "inside": false,
+            "signedUnit": 0.8205463503608931,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "lowerMargin": 0.42924845418301416,
+            "firstFinite": false
+          }
+        ],
+        "terminal": [
+          4.55669627997519,
+          2.4,
+          -4.807707826943108
+        ],
+        "proposedNextOrigin": [
+          4.55669627997519,
+          2.4,
+          -4.807707826943108
+        ],
+        "gap": 0,
+        "actualNewOccurrence": null,
+        "mountedYT": null
+      },
+      {
+        "n": 2,
+        "angle": 0,
+        "center": [
+          6,
+          1.75,
+          -2.0875
+        ],
+        "centerB": [
+          9,
+          2.9324999999999997,
+          -1.35
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "axisB": [
+          0,
+          0,
+          -1
+        ],
+        "radius": 1.5,
+        "localPoint": [
+          1.5,
+          0,
+          0
+        ],
+        "worldPoint": [
+          7.5,
+          1.75,
+          -2.0875
+        ],
+        "B": [
+          10.5,
+          2.9324999999999997,
+          -1.35
+        ],
+        "worldDelta": [
+          0,
+          0,
+          0
+        ],
+        "planeResidual": 0,
+        "radiusResidual": 0,
+        "localRecovered": [
+          1.5,
+          0,
+          0
+        ],
+        "axisOriginInvariant": 0,
+        "centerIssueDirection": [
+          1,
+          0,
+          0
+        ],
+        "centerIssueDirectionB": [
+          1,
+          0,
+          0
+        ],
+        "eccentricIssueOrigin": [
+          7.5,
+          1.75,
+          -2.0875
+        ],
+        "transformedFace": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -5
+          ],
+          [
+            1,
+            2.4,
+            -5
+          ]
+        ],
+        "transformedFaceB": [
+          [
+            4,
+            4.02,
+            -2
+          ],
+          [
+            8,
+            4.02,
+            -2
+          ],
+          [
+            8,
+            0.019999999999999574,
+            -2
+          ],
+          [
+            4,
+            0.019999999999999574,
+            -2
+          ]
+        ],
+        "transformedFaceInverse": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -5
+          ],
+          [
+            1,
+            2.4,
+            -5
+          ]
+        ],
+        "diagonalA": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -5
+          ]
+        ],
+        "reciprocal": [
+          [
+            5,
+            2.4,
+            -5
+          ],
+          [
+            1,
+            2.4,
+            -1
+          ]
+        ],
+        "diagonalAFromEye": [
+          {
+            "t": 0.983,
+            "point": [
+              1.034,
+              2.38691,
+              -1.034
+            ],
+            "chart": [
+              4.034,
+              3.9859999999999998,
+              -1.98691
+            ],
+            "uv": [
+              -0.72875,
+              0.4899307692307691
+            ],
+            "onSegment": true,
+            "inside": false,
+            "signedUnit": 0.6822760348235104,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "lowerMargin": 0.6369099999999999,
+            "firstFinite": false
+          },
+          {
+            "t": 0.9875,
+            "point": [
+              1.025,
+              2.3903749999999997,
+              -1.025
+            ],
+            "chart": [
+              4.025,
+              3.9949999999999997,
+              -1.9903749999999998
+            ],
+            "uv": [
+              -0.7343750000000001,
+              0.4925961538461536
+            ],
+            "onSegment": true,
+            "inside": false,
+            "signedUnit": 0.6822760348235104,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "lowerMargin": 0.6403749999999997,
+            "firstFinite": false
+          }
+        ],
+        "terminal": [
+          5,
+          2.4,
+          -5
+        ],
+        "proposedNextOrigin": [
+          5,
+          2.4,
+          -5
+        ],
+        "gap": 0,
+        "actualNewOccurrence": null,
+        "mountedYT": null
+      },
+      {
+        "n": 3,
+        "angle": -9,
+        "center": [
+          6,
+          1.75,
+          -2.0875
+        ],
+        "centerB": [
+          9,
+          2.9324999999999997,
+          -1.35
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "axisB": [
+          0,
+          0,
+          -1
+        ],
+        "radius": 1.5,
+        "localPoint": [
+          1.5,
+          0,
+          0
+        ],
+        "worldPoint": [
+          7.481532510892706,
+          1.75,
+          -1.8528483024396536
+        ],
+        "B": [
+          10.481532510892706,
+          3.167151697560346,
+          -1.35
+        ],
+        "worldDelta": [
+          -0.018467489107293567,
+          0,
+          0.23465169756034632
+        ],
+        "planeResidual": 0,
+        "radiusResidual": -2.220446049250313e-16,
+        "localRecovered": [
+          1.4999999999999998,
+          0,
+          5.551115123125783e-17
+        ],
+        "axisOriginInvariant": 0,
+        "centerIssueDirection": [
+          0.9876883405951378,
+          0,
+          0.15643446504023087
+        ],
+        "centerIssueDirectionB": [
+          0.9876883405951378,
+          0.15643446504023087,
+          0
+        ],
+        "eccentricIssueOrigin": [
+          7.481532510892706,
+          1.75,
+          -1.8528483024396536
+        ],
+        "transformedFace": [
+          [
+            0.8914358162930593,
+            2.4,
+            -1.795561254803942
+          ],
+          [
+            4.842189178673611,
+            2.4,
+            -1.1698233946430183
+          ],
+          [
+            5.467927038834535,
+            2.4,
+            -5.120576757023569
+          ],
+          [
+            1.5171736764539832,
+            2.4,
+            -5.746314617184494
+          ]
+        ],
+        "transformedFaceB": [
+          [
+            3.8914358162930593,
+            3.224438745196058,
+            -2
+          ],
+          [
+            7.842189178673611,
+            3.8501766053569813,
+            -2
+          ],
+          [
+            8.467927038834535,
+            -0.10057675702356939,
+            -2
+          ],
+          [
+            4.517173676453983,
+            -0.7263146171844941,
+            -2
+          ]
+        ],
+        "transformedFaceInverse": [
+          [
+            0.9999999999999982,
+            2.4,
+            -0.9999999999999996
+          ],
+          [
+            5,
+            2.4,
+            -0.9999999999999996
+          ],
+          [
+            5,
+            2.4,
+            -5
+          ],
+          [
+            0.9999999999999991,
+            2.4,
+            -5
+          ]
+        ],
+        "diagonalA": [
+          [
+            0.8914358162930593,
+            2.4,
+            -1.795561254803942
+          ],
+          [
+            5.467927038834535,
+            2.4,
+            -5.120576757023569
+          ]
+        ],
+        "reciprocal": [
+          [
+            5.467927038834535,
+            2.4,
+            -5.120576757023569
+          ],
+          [
+            0.8914358162930593,
+            2.4,
+            -1.795561254803942
+          ]
+        ],
+        "diagonalAFromEye": [
+          {
+            "t": 1.632295546653122,
+            "point": [
+              -0.44179992689711467,
+              2.886867570922904,
+              -1.034
+            ],
+            "chart": [
+              2.5582000731028853,
+              3.9859999999999998,
+              -2.4868675709229042
+            ],
+            "uv": [
+              -1.6511249543106967,
+              0.8745135160945416
+            ],
+            "onSegment": false,
+            "inside": false,
+            "signedUnit": 0.472797564812366,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "lowerMargin": 1.1368675709229041,
+            "firstFinite": false
+          },
+          {
+            "t": 1.6397679067344437,
+            "point": [
+              -0.45755587773235096,
+              2.8926212881855218,
+              -1.0249999999999997
+            ],
+            "chart": [
+              2.542444122267649,
+              3.995,
+              -2.492621288185522
+            ],
+            "uv": [
+              -1.6609724235827195,
+              0.8789394524504013
+            ],
+            "onSegment": false,
+            "inside": false,
+            "signedUnit": 0.472797564812366,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "lowerMargin": 1.1426212881855218,
+            "firstFinite": false
+          }
+        ],
+        "terminal": [
+          5.467927038834535,
+          2.4,
+          -5.120576757023569
+        ],
+        "proposedNextOrigin": [
+          5.467927038834535,
+          2.4,
+          -5.120576757023569
+        ],
+        "gap": 0,
+        "actualNewOccurrence": null,
+        "mountedYT": null
+      },
+      {
+        "n": 4,
+        "angle": 0,
+        "center": [
+          6,
+          1.75,
+          -2.0875
+        ],
+        "centerB": [
+          9,
+          2.9324999999999997,
+          -1.35
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "axisB": [
+          0,
+          0,
+          -1
+        ],
+        "radius": 1.5,
+        "localPoint": [
+          1.5,
+          0,
+          0
+        ],
+        "worldPoint": [
+          7.5,
+          1.75,
+          -2.0875
+        ],
+        "B": [
+          10.5,
+          2.9324999999999997,
+          -1.35
+        ],
+        "worldDelta": [
+          0,
+          0,
+          0
+        ],
+        "planeResidual": 0,
+        "radiusResidual": 0,
+        "localRecovered": [
+          1.5,
+          0,
+          0
+        ],
+        "axisOriginInvariant": 0,
+        "centerIssueDirection": [
+          1,
+          0,
+          0
+        ],
+        "centerIssueDirectionB": [
+          1,
+          0,
+          0
+        ],
+        "eccentricIssueOrigin": [
+          7.5,
+          1.75,
+          -2.0875
+        ],
+        "transformedFace": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -5
+          ],
+          [
+            1,
+            2.4,
+            -5
+          ]
+        ],
+        "transformedFaceB": [
+          [
+            4,
+            4.02,
+            -2
+          ],
+          [
+            8,
+            4.02,
+            -2
+          ],
+          [
+            8,
+            0.019999999999999574,
+            -2
+          ],
+          [
+            4,
+            0.019999999999999574,
+            -2
+          ]
+        ],
+        "transformedFaceInverse": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -5
+          ],
+          [
+            1,
+            2.4,
+            -5
+          ]
+        ],
+        "diagonalA": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -5
+          ]
+        ],
+        "reciprocal": [
+          [
+            5,
+            2.4,
+            -5
+          ],
+          [
+            1,
+            2.4,
+            -1
+          ]
+        ],
+        "diagonalAFromEye": [
+          {
+            "t": 0.983,
+            "point": [
+              1.034,
+              2.38691,
+              -1.034
+            ],
+            "chart": [
+              4.034,
+              3.9859999999999998,
+              -1.98691
+            ],
+            "uv": [
+              -0.72875,
+              0.4899307692307691
+            ],
+            "onSegment": true,
+            "inside": false,
+            "signedUnit": 0.6822760348235104,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "lowerMargin": 0.6369099999999999,
+            "firstFinite": false
+          },
+          {
+            "t": 0.9875,
+            "point": [
+              1.025,
+              2.3903749999999997,
+              -1.025
+            ],
+            "chart": [
+              4.025,
+              3.9949999999999997,
+              -1.9903749999999998
+            ],
+            "uv": [
+              -0.7343750000000001,
+              0.4925961538461536
+            ],
+            "onSegment": true,
+            "inside": false,
+            "signedUnit": 0.6822760348235104,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "lowerMargin": 0.6403749999999997,
+            "firstFinite": false
+          }
+        ],
+        "terminal": [
+          5,
+          2.4,
+          -5
+        ],
+        "proposedNextOrigin": [
+          5,
+          2.4,
+          -5
+        ],
+        "gap": 0,
+        "actualNewOccurrence": null,
+        "mountedYT": null
+      }
+    ],
+    "diagonals": {
+      "frame": {
+        "origin": [
+          1,
+          2.4,
+          -1
+        ],
+        "u": [
+          1,
+          0,
+          0
+        ],
+        "v": [
+          0,
+          0,
+          -1
+        ],
+        "n": [
+          0,
+          1,
+          0
+        ]
+      },
+      "corners": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          4,
+          4,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ]
+      ],
+      "A": [
+        [
+          1,
+          2.4,
+          -1
+        ],
+        [
+          5,
+          2.4,
+          -5
+        ]
+      ],
+      "B": [
+        [
+          1,
+          2.4,
+          -5
+        ],
+        [
+          5,
+          2.4,
+          -1
+        ]
+      ],
+      "Ainverse": [
+        [
+          5,
+          2.4,
+          -5
+        ],
+        [
+          1,
+          2.4,
+          -1
+        ]
+      ],
+      "Binverse": [
+        [
+          5,
+          2.4,
+          -1
+        ],
+        [
+          1,
+          2.4,
+          -5
+        ]
+      ],
+      "A_B": [
+        [
+          4,
+          4.02,
+          -2
+        ],
+        [
+          8,
+          0.019999999999999574,
+          -2
+        ]
+      ],
+      "B_B": [
+        [
+          4,
+          0.019999999999999574,
+          -2
+        ],
+        [
+          8,
+          4.02,
+          -2
+        ]
+      ],
+      "center": [
+        3,
+        2.4,
+        -3
+      ],
+      "lengthA": 5.656854249492381,
+      "lengthB": 5.656854249492381,
+      "nativeCrossingAliases": {
+        "A": "lower-left to upper-right",
+        "B": "upper-left to lower-right"
+      },
+      "nativeQuadranglingAliases": {
+        "ascending_b": "lower-left to upper-right",
+        "descending_a": "upper-left to lower-right"
+      },
+      "installedCommonBinding": null,
+      "zeroCutU13Distinct": true
+    },
+    "band": {
+      "spans": [
+        4,
+        5,
+        6
+      ],
+      "radii": [
+        2,
+        2.5,
+        3
+      ],
+      "halfBand": [
+        2,
+        3
+      ],
+      "wholeBand": 2,
+      "halfWidth": 1,
+      "groundCenteredMargins": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "nativeSixGroundOffsets": [
+        -0.5,
+        2.5,
+        0.5,
+        1.5
+      ],
+      "nativeCenter": [
+        4.5,
+        0,
+        -2.5
+      ],
+      "originGround": [
+        3,
+        0,
+        -3
+      ],
+      "offset": [
+        1.5,
+        0,
+        0.5
+      ],
+      "aRe": [
+        [
+          1.5,
+          0,
+          -5.5
+        ],
+        [
+          7.5,
+          6,
+          0.5
+        ]
+      ],
+      "threeRoles": null,
+      "squareCandidates": [
+        {
+          "id": "grounded-HERE",
+          "center": [
+            3,
+            0,
+            -3
+          ],
+          "office": "FROM OUT OF THE GROUND FROM HERE",
+          "boundary": [
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              5,
+              0,
+              -1
+            ],
+            [
+              5,
+              0,
+              -5
+            ],
+            [
+              1,
+              0,
+              -5
+            ],
+            [
+              1,
+              0,
+              -1
+            ]
+          ],
+          "chart": [
+            [
+              4,
+              4.02,
+              0.4
+            ],
+            [
+              8,
+              4.02,
+              0.4
+            ],
+            [
+              8,
+              0.019999999999999574,
+              0.4
+            ],
+            [
+              4,
+              0.019999999999999574,
+              0.4
+            ],
+            [
+              4,
+              4.02,
+              0.4
+            ]
+          ]
+        },
+        {
+          "id": "constitutional:HERE",
+          "center": [
+            3,
+            1.75,
+            -2.0875
+          ],
+          "office": "UP OVER ACROSS FROM HERE",
+          "boundary": [
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ]
+          ],
+          "chart": [
+            [
+              4,
+              1.215775503697917,
+              -0.3239117953136975
+            ],
+            [
+              8,
+              1.215775503697917,
+              -0.3239117953136975
+            ],
+            [
+              8,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              4,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              4,
+              1.215775503697917,
+              -0.3239117953136975
+            ]
+          ]
+        },
+        {
+          "id": "monitor-FOUR-projected-HERE",
+          "center": [
+            3,
+            2.4,
+            -1
+          ],
+          "office": "HERE HERE · transverse purchase",
+          "boundary": [
+            [
+              1,
+              0.3999999999999999,
+              -1
+            ],
+            [
+              5,
+              0.3999999999999999,
+              -1
+            ],
+            [
+              5,
+              4.4,
+              -1
+            ],
+            [
+              1,
+              4.4,
+              -1
+            ],
+            [
+              1,
+              0.3999999999999999,
+              -1
+            ]
+          ],
+          "chart": [
+            [
+              4,
+              4.02,
+              1.1102230246251565e-16
+            ],
+            [
+              8,
+              4.02,
+              1.1102230246251565e-16
+            ],
+            [
+              8,
+              4.02,
+              -4
+            ],
+            [
+              4,
+              4.02,
+              -4
+            ],
+            [
+              4,
+              4.02,
+              1.1102230246251565e-16
+            ]
+          ]
+        },
+        {
+          "id": "field-side",
+          "center": [
+            6,
+            3.9324999999999997,
+            -2.35
+          ],
+          "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+          "boundary": [
+            [
+              4,
+              2.906411795313697,
+              -4.066724496302083
+            ],
+            [
+              8,
+              2.906411795313697,
+              -4.066724496302083
+            ],
+            [
+              8,
+              4.958588204686302,
+              -0.6332755036979174
+            ],
+            [
+              4,
+              4.958588204686302,
+              -0.6332755036979174
+            ],
+            [
+              4,
+              2.906411795313697,
+              -4.066724496302083
+            ]
+          ],
+          "chart": [
+            [
+              7,
+              0.9532755036979168,
+              -2.506411795313697
+            ],
+            [
+              11,
+              0.9532755036979168,
+              -2.506411795313697
+            ],
+            [
+              11,
+              4.386724496302082,
+              -4.558588204686302
+            ],
+            [
+              7,
+              4.386724496302082,
+              -4.558588204686302
+            ],
+            [
+              7,
+              0.9532755036979168,
+              -2.506411795313697
+            ]
+          ]
+        }
+      ]
+    },
+    "glass": {
+      "direct": [
+        {
+          "t": 0.6553333333333333,
+          "point": [
+            3,
+            1.70864,
+            -1.034
+          ],
+          "chart": [
+            6,
+            3.9859999999999998,
+            -1.30864
+          ],
+          "uv": [
+            0.4999999999999999,
+            -0.03181538461538466
+          ],
+          "onSegment": true,
+          "inside": false,
+          "signedUnit": 0.9992009587217894,
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "normalB": [
+            0,
+            1,
+            0
+          ],
+          "lowerMargin": -0.04136000000000006,
+          "firstFinite": false
+        },
+        {
+          "t": 0.6583333333333333,
+          "point": [
+            3,
+            1.709,
+            -1.025
+          ],
+          "chart": [
+            6,
+            3.9949999999999997,
+            -1.3090000000000002
+          ],
+          "uv": [
+            0.4999999999999999,
+            -0.03153846153846148
+          ],
+          "onSegment": true,
+          "inside": false,
+          "signedUnit": 0.9992009587217894,
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "normalB": [
+            0,
+            1,
+            0
+          ],
+          "lowerMargin": -0.040999999999999925,
+          "firstFinite": false
+        }
+      ],
+      "directReturn": [
+        {
+          "t": 0.3416666666666666,
+          "point": [
+            3,
+            1.709,
+            -1.025
+          ],
+          "chart": [
+            6,
+            3.9949999999999997,
+            -1.3090000000000002
+          ],
+          "uv": [
+            0.4999999999999999,
+            -0.03153846153846148
+          ],
+          "onSegment": true,
+          "inside": false,
+          "signedUnit": -0.9992009587217894,
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "normalB": [
+            0,
+            1,
+            0
+          ],
+          "lowerMargin": -0.040999999999999925,
+          "firstFinite": false
+        },
+        {
+          "t": 0.3446666666666667,
+          "point": [
+            3,
+            1.70864,
+            -1.034
+          ],
+          "chart": [
+            6,
+            3.9859999999999998,
+            -1.30864
+          ],
+          "uv": [
+            0.4999999999999999,
+            -0.03181538461538466
+          ],
+          "onSegment": true,
+          "inside": false,
+          "signedUnit": -0.9992009587217894,
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "normalB": [
+            0,
+            1,
+            0
+          ],
+          "lowerMargin": -0.04136000000000006,
+          "firstFinite": false
+        }
+      ],
+      "bar": [
+        {
+          "t": 1.5123076923076921,
+          "point": [
+            3,
+            1.63,
+            -1.0340000000000003
+          ],
+          "chart": [
+            6,
+            3.9859999999999993,
+            -1.23
+          ],
+          "uv": [
+            0.4999999999999999,
+            -0.09230769230769238
+          ],
+          "onSegment": false,
+          "inside": false,
+          "signedUnit": 1,
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "normalB": [
+            0,
+            1,
+            0
+          ],
+          "lowerMargin": -0.1200000000000001,
+          "firstFinite": false
+        },
+        {
+          "t": 1.5192307692307692,
+          "point": [
+            3,
+            1.63,
+            -1.025
+          ],
+          "chart": [
+            6,
+            3.9949999999999997,
+            -1.23
+          ],
+          "uv": [
+            0.4999999999999999,
+            -0.09230769230769238
+          ],
+          "onSegment": false,
+          "inside": false,
+          "signedUnit": 1,
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "normalB": [
+            0,
+            1,
+            0
+          ],
+          "lowerMargin": -0.1200000000000001,
+          "firstFinite": false
+        }
+      ],
+      "cross": [
+        {
+          "t": 0.983,
+          "point": [
+            3,
+            2.38691,
+            -1.034
+          ],
+          "chart": [
+            6,
+            3.9859999999999998,
+            -1.98691
+          ],
+          "uv": [
+            0.4999999999999999,
+            0.4899307692307691
+          ],
+          "onSegment": true,
+          "inside": true,
+          "signedUnit": 0.933225292836745,
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "normalB": [
+            0,
+            1,
+            0
+          ],
+          "lowerMargin": 0.6369099999999999,
+          "firstFinite": true
+        },
+        {
+          "t": 0.9875,
+          "point": [
+            3,
+            2.3903749999999997,
+            -1.025
+          ],
+          "chart": [
+            6,
+            3.9949999999999997,
+            -1.9903749999999998
+          ],
+          "uv": [
+            0.4999999999999999,
+            0.4925961538461536
+          ],
+          "onSegment": true,
+          "inside": true,
+          "signedUnit": 0.933225292836745,
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "normalB": [
+            0,
+            1,
+            0
+          ],
+          "lowerMargin": 0.6403749999999997,
+          "firstFinite": true
+        }
+      ],
+      "faceOrigin": {
+        "points": [
+          [
+            3,
+            1.75,
+            -1.01
+          ],
+          [
+            3,
+            1.75,
+            -0.99
+          ],
+          [
+            3,
+            1.75,
+            -0.97
+          ]
+        ],
+        "chart": [
+          [
+            6,
+            4.01,
+            -1.35
+          ],
+          [
+            6,
+            4.029999999999999,
+            -1.35
+          ],
+          [
+            6,
+            4.05,
+            -1.35
+          ]
+        ],
+        "signedSpans": [
+          0.020000000000000018,
+          0.020000000000000018
+        ],
+        "return": [
+          -0.97,
+          -0.99,
+          -1.01
+        ]
+      },
+      "centered": {
+        "points": [
+          [
+            3,
+            1.75,
+            -1.02
+          ],
+          [
+            3,
+            1.75,
+            -1
+          ],
+          [
+            3,
+            1.75,
+            -0.98
+          ]
+        ],
+        "chart": [
+          [
+            6,
+            3.9999999999999996,
+            -1.35
+          ],
+          [
+            6,
+            4.02,
+            -1.35
+          ],
+          [
+            6,
+            4.039999999999999,
+            -1.35
+          ]
+        ],
+        "signedSpans": [
+          0.020000000000000018,
+          0.020000000000000018
+        ],
+        "return": [
+          -0.98,
+          -1,
+          -1.02
+        ]
+      },
+      "trialCouple": {
+        "points": [
+          [
+            3,
+            1.75,
+            -1.01
+          ],
+          [
+            3,
+            1.75,
+            -0.99
+          ],
+          [
+            3,
+            1.75,
+            -0.97
+          ],
+          [
+            3,
+            1.75,
+            -0.99
+          ],
+          [
+            3,
+            1.75,
+            -1.01
+          ]
+        ],
+        "chart": [
+          [
+            6,
+            4.01,
+            -1.35
+          ],
+          [
+            6,
+            4.029999999999999,
+            -1.35
+          ],
+          [
+            6,
+            4.05,
+            -1.35
+          ],
+          [
+            6,
+            4.029999999999999,
+            -1.35
+          ],
+          [
+            6,
+            4.01,
+            -1.35
+          ]
+        ],
+        "signedSpans": [
+          0.020000000000000018,
+          0.020000000000000018,
+          -0.020000000000000018,
+          -0.020000000000000018
+        ],
+        "return": [
+          -1.01,
+          -0.99,
+          -0.97,
+          -0.99,
+          -1.01
+        ]
+      },
+      "ordered": [
+        {
+          "id": "NEAR",
+          "ordinal": 1,
+          "magnitude": 0.02,
+          "actualOwner": null,
+          "actualStartFace": null,
+          "actualStop": null,
+          "actualDirection": null,
+          "actualIncidence": null
+        },
+        {
+          "id": "REAR",
+          "ordinal": 2,
+          "magnitude": 0.02,
+          "actualOwner": null,
+          "actualStartFace": null,
+          "actualStop": null,
+          "actualDirection": null,
+          "actualIncidence": null
+        },
+        {
+          "id": "REAR",
+          "ordinal": 3,
+          "magnitude": 0.02,
+          "actualOwner": null,
+          "actualStartFace": null,
+          "actualStop": null,
+          "actualDirection": null,
+          "actualIncidence": null
+        },
+        {
+          "id": "NEAR",
+          "ordinal": 4,
+          "magnitude": 0.02,
+          "actualOwner": null,
+          "actualStartFace": null,
+          "actualStop": null,
+          "actualDirection": null,
+          "actualIncidence": null
+        }
+      ],
+      "possibleNetSigned": [
+        "−.080",
+        "−.040",
+        "0",
+        "+.040",
+        "+.080"
+      ],
+      "physicalNet": null,
+      "hold": ".009 Glass stock and .020 opaque Monitor are separate physical depth addresses"
+    },
+    "ordinary": {
+      "sourceRoute": [
+        "at-rest-groundward:open",
+        "folder",
+        "file",
+        "Grounding.ordinary_resources/6",
+        "TwoZeroLocalities.pointer/1",
+        "return"
+      ],
+      "fixtureId": "work-instructions",
+      "fixturePath": [
+        "accounting"
+      ],
+      "fixtureKind": "text",
+      "actualOwner": null,
+      "actualTerm": null,
+      "actualRevision": null,
+      "actualAngleMapping": null,
+      "routeOpticalReceiver": null,
+      "fixtureRepositorySource": "priv/grounding/work-instructions.txt",
+      "privateFileRead": false
+    },
+    "atlasMark": {
+      "catalogue_e": [
+        {
+          "id": "inscription-letter-3",
+          "index": 3,
+          "letter": "E",
+          "word": "THE"
+        },
+        {
+          "id": "inscription-letter-25",
+          "index": 25,
+          "letter": "E",
+          "word": "MACHINE"
+        }
+      ],
+      "catalogue_tail": {
+        "frame": "filed civic glyph sample",
+        "id": "inscription-letter-16",
+        "point": [
+          1.6,
+          0.9238107812148808,
+          3.0500924592586403
+        ]
+      },
+      "direction_word_join": null,
+      "emerging_line_source": "EmergingLine.reference/0 · NINTH signed Letter course",
+      "eye": {
+        "label": "EYE BAR FOR REGARDING",
+        "source": "EmbodiedRegarding.read/4 · fixed Eye Bar"
+      },
+      "installed_e": null,
+      "offices": [
+        {
+          "codepoint": "U+004F",
+          "endpoint": 0,
+          "eye": "I26",
+          "glyph": "O",
+          "id": "string-head",
+          "letter": "I11",
+          "office": "LETTER O · Head of String"
+        },
+        {
+          "codepoint": "U+0030",
+          "glyph": "0",
+          "id": "zero-for-head",
+          "office": "Numeral ZERO FOR the Head",
+          "reference": "string-head"
+        },
+        {
+          "codepoint": "U+0049",
+          "endpoint": 1,
+          "eye": "I27",
+          "glyph": "I",
+          "id": "string-tail",
+          "letter": "I16",
+          "office": "LETTER I · Interim Interim Tail of String"
+        },
+        {
+          "codepoint": "U+0031",
+          "glyph": "1",
+          "id": "one-for-tail",
+          "office": "Numeral ONE FOR the Tail",
+          "passage": "ribbon-passageway",
+          "reference": "string-tail"
+        },
+        {
+          "codepoint": "U+002B",
+          "glyph": "+",
+          "id": "projectioning-crossing",
+          "office": "PLUS · Projectioning Crossing"
+        }
+      ],
+      "prepared_ribbon_receiver": {
+        "actual_i_pin": null,
+        "point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "source": "priv/at_rest/ribbon_comparison.json#/two/centerOfFront",
+        "verified_ribbon_entry": null
+      },
+      "situation": {
+        "forward": [
+          {
+            "id": "inscription-letter-10",
+            "index": 10,
+            "letter": "S"
+          },
+          {
+            "id": "inscription-letter-11",
+            "index": 11,
+            "letter": "I"
+          },
+          {
+            "id": "inscription-letter-12",
+            "index": 12,
+            "letter": "T"
+          },
+          {
+            "id": "inscription-letter-13",
+            "index": 13,
+            "letter": "U"
+          },
+          {
+            "id": "inscription-letter-14",
+            "index": 14,
+            "letter": "A"
+          },
+          {
+            "id": "inscription-letter-15",
+            "index": 15,
+            "letter": "T"
+          },
+          {
+            "id": "inscription-letter-16",
+            "index": 16,
+            "letter": "I"
+          },
+          {
+            "id": "inscription-letter-17",
+            "index": 17,
+            "letter": "O"
+          },
+          {
+            "id": "inscription-letter-18",
+            "index": 18,
+            "letter": "N"
+          }
+        ],
+        "inverse": [
+          {
+            "id": "inscription-letter-18",
+            "index": 18,
+            "letter": "N"
+          },
+          {
+            "id": "inscription-letter-17",
+            "index": 17,
+            "letter": "O"
+          },
+          {
+            "id": "inscription-letter-16",
+            "index": 16,
+            "letter": "I"
+          },
+          {
+            "id": "inscription-letter-15",
+            "index": 15,
+            "letter": "T"
+          },
+          {
+            "id": "inscription-letter-14",
+            "index": 14,
+            "letter": "A"
+          },
+          {
+            "id": "inscription-letter-13",
+            "index": 13,
+            "letter": "U"
+          },
+          {
+            "id": "inscription-letter-12",
+            "index": 12,
+            "letter": "T"
+          },
+          {
+            "id": "inscription-letter-11",
+            "index": 11,
+            "letter": "I"
+          },
+          {
+            "id": "inscription-letter-10",
+            "index": 10,
+            "letter": "S"
+          }
+        ],
+        "rooming_occurrences": null,
+        "source": "InscriptionResolution.letters/0 · filed civic catalogue"
+      },
+      "terminal_to_next_origin": null
+    },
+    "mountedYTIssuer": null,
+    "actualReturningLight": null
+  }
+}
