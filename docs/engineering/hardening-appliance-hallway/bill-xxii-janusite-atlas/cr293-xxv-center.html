@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>31 · THROUGH CENTER</title>
+<style>
+*{box-sizing:border-box}body{max-width:970px;margin:auto;background:#f8f7f1;color:#142e44;padding:20px;font:16px/1.5 system-ui;font-variant-numeric:tabular-nums}small,strong{color:#006354}h1{font-size:30px;line-height:1.2;margin:7px 0}p{margin:7px 0}button,select{font:inherit;color:inherit;background:white;border:1px solid #8da9a5;padding:8px 10px;border-radius:5px;margin:3px 2px}button{cursor:pointer}button:disabled{opacity:.45}button[aria-pressed=true]{background:#006354;color:white}svg{background:white;display:block;width:100%;fill:#142e44;font:16px system-ui}section{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:13px 0}input{width:100%;accent-color:#006354}output{display:block;color:#963518;min-height:48px}footer{padding-top:10px;border-top:1px solid #abbcb9}table{border-collapse:collapse;width:100%;text-align:right}th,td{padding:5px;border-bottom:1px solid #ccd5d2}th:first-child,td:first-child{text-align:left} @media(max-width:690px){section{grid-template-columns:1fr}body{padding:11px;font-size:14px}svg{font-size:17px}}
+</style>
+<small>STATION 31 &nbsp; / &nbsp; ROOMING 05 &nbsp; / &nbsp; TURN ZERO</small>
+<h1>ONE THROUGH CENTER</h1>
+<strong>THE LAWFUL QUADRANGLING MENTING</strong>
+<p>Detached PRETEND · Station 27 → 28 · FIRST 1. No material STEP or Road receipt.</p>
+<button id="curve">Curved terminal</button><button id="seat">Seated comparison</button>
+<label>Read in <select id="chart"><option>A</option><option>B</option></select></label>
+<section>
+<svg id="plot" viewBox="0 0 460 355" role="img" aria-label="Signed address along the inherited direction"></svg>
+<div><strong id="office"></strong>
+<table><thead><tr><th>Mark</th><th>X</th><th>Y</th><th>Z</th></tr></thead><tbody id="coords"></tbody></table>
+<p id="hit"></p><small id="post"></small></div>
+</section>
+<!-- Signed faces -->
+<details><summary>Inspect both S-E-A-M faces · curved comparison</summary>
+<section>
+<svg viewBox="0 0 430 230" role="img" aria-label="Ordered .20 square faces separated by .04 along d">
+<path d="M86 53H242V209H86Z" stroke="#183248" fill="#d2dfec" fill-opacity=".35" stroke-width="2"/>
+<path d="M86 53l22 -22M242 53l22 -22M242 209l22 -22M86 209l22 -22" stroke="#006354" stroke-width="2"/>
+<path d="M108 31H264V187H108Z" fill="#eff7ed" fill-opacity=".6" stroke="#006354" stroke-width="2"/>
+<path d="M164 131l22 -22" stroke="#963518" stroke-width="3"/>
+<circle cx="175" cy="120" r="5" fill="#963518"/>
+<text x="184" y="138">P</text><text x="92" y="26">4</text><text x="268" y="26">3</text><text x="91" y="184">1</text><text x="268" y="184">2</text>
+<text x="289" y="54">+.020</text><text x="290" y="209">−.020</text>
+<text x="121" y="225">.20 edge</text></svg>
+<p>Oblique view, looking toward the HERE side. Each ordered square reads 1 → 2 → 3 → 4 about +d. At the HERE face the outward normal is −d. The ACROSS face points +d. These planes are centered on P ± .020 d. Preserve the original corners and bearing. The source does not bind this comparison to a mounted Square.</p>
+</section></details>
+<strong>Prospective elevation in A</strong>
+<input id="level" aria-label="Elevation in thousandths" type="range" min="1169" max="1321" value="1320">
+<div id="pins"></div><output id="info" aria-live="polite"></output>
+<footer><button id="step">Isolated RE-STEP</button><button id="hold">Withhold</button><button id="clasp">Dry re-clasp</button><button id="back">BACK</button>
+<p>Switching office preserves all coordinates, ordered corners and the Horse Stanchion. The .04 S-E-A-M lies inside ONE. Its two faces use the source control’s .20 square as a detached comparison.</p>
+<small>Prepared COB tip A (3, .52, −2.5). The OAG preview uses X 3, Z −2.5. Actual mark NIL. A pin on the centered line uses its own signed address.</small></footer>
+<script>
+const $=id=>document.getElementById(id)
+const curves=[[3,1.5465197123293954,-1.4957763820213803],[0,-.688646456533651,-.7250972747870773]]
+let seated=false,down=false,held=true
+const fmt=x=>x.toFixed(6),x=s=>150+260*s
+const chart=q=>$('chart').value==='A'?q:[q[0]+3,q[2]+5.02,.4-q[1]]
+for(const y of [1169,1170,1230,1275,1300,1320,1321]){
+ let b=document.createElement('button');b.textContent=(y/1000).toFixed(3);b.onclick=()=>{$('level').value=y;draw()};$('pins').append(b)
+}
+function draw(){
+ const [P,d]=seated?[[3.5,1,-3.5],[1,0,0]]:curves
+ const point=s=>P.map((p,i)=>p+s*d[i])
+ const at=seated?.70613946:.7310097320694,overlap=seated?.5:.03262995481436
+ const y=+$('level').value/1000,s=seated?null:(y-P[1])/d[1]
+ const allowed=y>=1.17&&y<=1.32,inside=!seated&&Math.abs(s)<=.5
+ const pin=held&&allowed&&inside
+ let svg=''
+ function label(a,b,msg,color='#142e44'){svg+='<text x="'+a+'" y="'+b+'" fill="'+color+'">'+msg+'</text>'}
+ function line(a,b,h,c,w){svg+='<path d="M'+x(a)+' '+h+'H'+x(b)+'" stroke="'+c+'" stroke-width="'+w+'"/>'}
+ label(15,27,'Directed address  /  HERE → OVER ACROSS')
+ label(15,64,'Previous ONE · P at start','#526580');line(0,1,79,'#8293a6',5)
+ label(15,118,'Centered ONE · P at midpoint','#006354');line(-.5,.5,140,'#006354',8)
+ line(-.02,.02,140,'#dea133',25)
+ for(const [t,msg] of [[-.5,'−.5'],[0,'P'],[.5,'+.5'],[1,'+1']])label(x(t)-9,176,msg)
+ svg+='<path d="M150 70V164" stroke="#142e44" stroke-dasharray="3 4"/>'
+ label(15,212,'Entering HALF · overlap '+fmt(overlap));line(-overlap,0,227,'#137679',6)
+ label(15,265,'Cloth plane at +'+fmt(at)+' · finite MISS','#9d3a20')
+ line(.5,at,282,'#9d3a20',2);line(at-.007,at+.007,282,'#9d3a20',14)
+ if(pin)svg+='<circle cx="'+x(s)+'" cy="140" r="6" fill="#9d3a20"/>'
+ label(15,326,'Gold · .04 S-E-A-M  /  rust · pin or miss')
+ $('plot').innerHTML=svg
+ $('coords').innerHTML=[[-.5,'HERE'],[-.02,'−.02'],[0,'P'],[.02,'+.02'],[.5,'ACROSS']].map(([a,n])=>'<tr><td>'+n+'</td>'+chart(point(a)).map(q=>'<td>'+fmt(q)+'</td>').join('')+'</tr>').join('')
+ $('post').textContent='Fixed Stanchion '+[[3,0,-3],[3,1,-3]].map(p=>'('+chart(p).map(v=>+v.toFixed(3)).join(', ')+')').join(' → ')
+ $('office').textContent=!held?'WITHHELD':down?'FROM DOWN UNDER · PRETEND':'UP FOR PRETENDING FROM THERE'
+ $('hit').textContent=seated?'Cloth incidence +.773957 · margin −2.364663':'Cloth incidence −.459159 · margin −.459945'
+ $('info').textContent=!held?'Withheld. Original reference retained.':y.toFixed(3)+'  /  '+(!allowed?'Outside the STEP band.':seated?'Seated line stays at Y = 1.000.':!inside?'Within the band, beyond +.500 at +'+fmt(s):'Address +'+fmt(s)+' · '+$('chart').value+' ('+chart(point(s)).map(fmt).join(', ')+')')
+ $('step').disabled=!held;$('clasp').disabled=held;$('hold').disabled=!held
+ $('curve').setAttribute('aria-pressed',!seated);$('seat').setAttribute('aria-pressed',seated)
+}
+$('curve').onclick=()=>{seated=false;down=false;draw()};$('seat').onclick=()=>{seated=true;down=false;draw()}
+$('chart').onchange=$('level').oninput=draw
+$('step').onclick=()=>{down=!down;draw()};$('hold').onclick=()=>{held=down=false;draw()};$('clasp').onclick=()=>{held=true;draw()}
+$('back').onclick=()=>{seated=down=false;held=true;$('chart').value='A';$('level').value=1320;draw();$('curve').focus()};draw()
+</script></html>
