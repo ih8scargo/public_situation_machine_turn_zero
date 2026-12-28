@@ -1703,3 +1703,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Bill Green XXV · [Eight Doors Receiving](bill-xxii-janusite-atlas/cr293-xxv-wire-receiving.md).
 - Bill Green XXV · [Eight Doors closure Return](bill-xxii-janusite-atlas/cr293-xxv-wire-return.md).
 - Bill Green XXV · [First File Receiving](bill-xxii-janusite-atlas/cr293-xxv-firstfile-receiving.md).
+- Bill Green XXV · [First File closure Return](bill-xxii-janusite-atlas/cr293-xxv-firstfile-return.md).
