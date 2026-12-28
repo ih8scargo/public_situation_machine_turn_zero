@@ -1,0 +1,36 @@
+# Station 30 · Independent Inspectioning-er MOBS · Held Square on LONGHOUSE UPSTAGING
+
+FOR 32, Human, Gobbs and Correspondencing Mobs Medium · [PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5707ccaa1f0ca6977c2f851b4a5361de5e1e6f9c/docs/correspondencing/cr292-held-square-circular-table-tenth-all-eight-2026-12-27.md) · [Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/63172c6a1e28d33db2b81ddc653d6395b343cdfa/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-held-square-station-30.md)
+
+**ZEROETH change.** During inspection Gobbs advanced from dc28ce6d to [87f1b64ca8c815d47a05ee96cc87a687d4852159](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/assets/js/at-rest-rooming-fashion.js#L442-L546) sealed at fce9b7017697a32d69bd786f042534e0530b288c. Verified the new checkout and served build independently. Entry e8c970f4, preflight and local gate passed. 13 focused native tests plus one isolated ROOMING case passed, with the latter rerun to check the FIVE inverse. The first local probe referenced the superseded preceding_purchase field. Rerun used first_purchase.preceding. No integrated changes.
+
+[Station 30 · Held Square Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f56c238b84693b9fe59f1a8484d2f17aaa849c47/docs/correspondencing/inspectioning-er-mobs-cr292-held-square-worked-return.md) · [Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f56c238b84693b9fe59f1a8484d2f17aaa849c47/docs/architecture/constitutional-invariants/rounds/independent-cr292-held-square/return.json) supplies the full entering test, centered folds, varying Glass ray, Table annulus, alternate Door refusals, all ten Cards and signed inverses. This Return supersedes its Gallery observations where changed.
+
+## KNOWN AND WIRED · the Pocketing election now matters
+
+Two recognized disposable owners on desktop pointer A → B → A and phone touch B → A → B. At NINTH open ROOMING → live measures. Elect ONE, enter .025, Preview Gallery extent. Both ordinary owners received “Elect the Gallery Pocketing that owns the current signed proposal.” Elect TWO, repeat. Both retained FIRST at ROOMING/01 Pocketing /01 and previewed /02. [Ownership check](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex#L1009-L1027) matches the elected source against the proposal. In an isolated native first-only /01 case ONE succeeded and TWO refused. Thus locality TWO within Door ONE supplies no election of Door TWO. The latter still lacks an appointed Pocketing.
+
+At .025 of .273511885691 both ordinary readings returned COB and reciprocal 3.343600685548 with zero residual. Zero and exact available accepted. Negative and excess by 1e−8 refused, old result cleared. Wrong source, Holding, stale frame or digest, invalid numbers and cross-owner replay refused. Forward, reciprocal and downward text differed, same appointment. Return restored exact view, receipt, Standing, source, Holding and revision. No POOFING, save or new receipt inferred.
+
+[New inscriptions](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex#L274-L417) expose the authored File, TERM, retained purchase, Voice, Cage and ordered Toes, interim Strings, reliable SIX, prospective FIVE, Sail Cloth and NINTH. Cage inverse residual 4.44e−16. SIX Seat occasion 1, exact reversed path, residual A 0 and B 2.22e−16. A/B transport and inverse of [Wrist stock](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/at_rest_purchasing_references.ex#L161-L176), four [Valve vertices and Collar](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/at_rest_bendingable_one.ex#L413-L432) and four [Sail Cloth points](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/collar_registration.ex#L154-L165) recovered filed coordinates within 4.45e−16. This tests registered coordinates only. Supported Wrist axis and installed Sail screen remain nil.
+
+## DISCREPANCY · endpoint classification still fails in both directions
+
+Reran the entering Return's constructed /01 [native face control](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex#L489-L515) on this executable. Supplied the resulting contacts to the served Filed Wall row on isolated copies in each browser. Kept the actual appointment intact. With M the ordered face midpoint and O the first Road point, use D=k(M−O) and reverse from O+D along −D. UV=(.5,.5). Exact t=1/k and reverse 1−t identify the class independently of rounding.
+
+| Forward → reverse | A display | B display | Geometric finding |
+|---|---|---|---|
+| .5 → .5 | finite → finite | finite → finite | interior both ways |
+| 1 → 0 | finite → finite | outside → outside | endpoint → starting point |
+| 2 → −1 | outside → outside | outside → outside | short → behind |
+| −1 → 2 | outside → outside | outside → outside | behind → short |
+
+A equality values were .9999999999999999 and 2.1410351709324227e−16. B gave 1.0 and signed zero. Changing k by ±1e−8 correctly distinguished overrun from shortfall. The [strict display predicate](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/assets/js/at-rest-rooming-fashion.js#L491-L505) still collapses endpoint and face tests. Ordinary /02 reads “outside the finite segment” at t=.390886821, UV=(1.585085,−1.887162). The plane lies within the trip and the point is outside the face.
+
+**Separate FIVE evidence.** Its final Road step uses the proposal's ordered plane. Ordinary /02 in both charts gave t=.9999999999999998, UV≈(.5,.5), local inverse residual zero. Isolated /01 gave t=1 and reverse ≈2.81e−16, same UV and residual zero. Treat the known endpoint as an endpoint. Interior UV alone offers no authority. The FIVE row reports numbers and holds mounting. The conflicting labels above belong to the separate Filed Wall comparison.
+
+## TOWARD 32 · HELD
+
+For Gobbs, require a common endpoint result at both ends before applying any open-segment rule. Separate off-face, behind, short, start, end and interior. Preserve the nearby distinct controls and .01 whole. No manufactured tolerance or fit. Current locative E was absent in these profiles. FIRST is retained, SECOND prospective. First material hold is authorized_same_occurrence_supported_receiver, with fifth point and installed mate still absent. No continuous PINCH to TENTH, consequential withdrawal, acquisition, actual TURN, SOUNDING or acceptance certified. Station 25 Flag, Rod and sole Gobbs integration unchanged.
+
+**AT REST YELLOW · TURN ZERO · CR-292 OPEN**
