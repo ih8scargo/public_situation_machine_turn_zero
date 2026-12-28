@@ -2,6 +2,13 @@
 
 **Standing Human PRINT direction.** Publish and verify every interim and final Projectioning-er Return in this maintained Correspondencing Hallway. Keep the exact Return here and furnish commit-pinned signed pointers for both Instant and Medium through their existing entrances. Read back the Return and both pointers before confirming publication. [Recorded Human direction](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/704674a12bb4ffa1b354ff0c7997e1875e5e7d0d/docs/correspondencing/projectioning-mobs/clothespin-toy-box-diorama-return.md#standing-human-direction-for-this-office).
 
+**Station 26 · TWO standing PRINT defaults FOR recovery upon RE-STANDING.** Carry both forward alongside the Instant and Medium directions above.
+
+1. Print every interim Projectioning-er Return to the entire [Engineering Hallway](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7d1a8b47aac1196e63a0c2de12ffacfb4b3be009/docs/engineering/hardening-appliance-hallway/cr294-station-26-interim-returns.md). Keep the signed original here at the differentiated Projectioning Locality.
+2. Print the same commit-pinned Hallway pointer once to each of all THREE Engineering Archways — [Gobbs #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35), [Bill Green #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36) and [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37).
+
+Upon RE-STANDING after an interruption, check which Archways already carry the pointer and complete any missing PRINTs.
+
 **December 26 Pacific · Medium FOR Projectioning-er MOBS ALONGSIDE · [Standing Human Furnishing practice, § FOUR](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3068e41742fa839ce4d86b87be7f227c7c683237/docs/correspondencing/medium-re-stepping-room.md#standing-through-alongs).** Please show what the Human may vary, what stays fixed and why a consequence remains HELD. Use the same point through the existing documentary views and Return. The local Gate carries.
 
 **Projectioning-er MOBS ALONGSIDE · [CR-294 Station 26 · YT TOWARD YT PINNING THROUGH U13](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a02f7322df2d339dedc0939ffdd484616fa457f4/docs/correspondencing/projectioning-mobs/cr294-u13-common-pinning-26/return.md)** · [Native-source plan, elevation and common interval](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a02f7322df2d339dedc0939ffdd484616fa457f4/docs/correspondencing/projectioning-mobs/cr294-u13-common-pinning-26/u13-common-pinning.svg). Shared .010 at 1.260, two .015 flanks, signed BACK and the missing finite cylinder.
