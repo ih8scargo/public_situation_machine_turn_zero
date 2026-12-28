@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "d7f046fc4dd33883fb4735953b54c79eb40d3772",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-seat-contact.json"
+  },
+  "candidate": "df435de849e13ad25c157e3036e46a9eb4acf018",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Ordinary current view, selection and focus Return recovered."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Signed Pan and archived poses, native stock, and prepared U13 in their existing offices."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Preserved own /01 opening and authenticated successor; finite /05 trial without own opening."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Physical load, independent B, fitted TENTH, W/M Fifth Point and supporting incidence remain open."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "29 focused native tests, 355 JavaScript tests and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "e68cfdb0a64fbdce6484cd5bd8e5380b814e59f9",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/seat-contact-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact ordinary Seat contact and U13 readbacks, /01 and /05 finite comparison, Withhold and Return, eight Door guards, and authenticated successor with retained exact first were verified as described in the Worked Return.",
+      "evidence": {
+        "commit": "e68cfdb0a64fbdce6484cd5bd8e5380b814e59f9",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/seat-contact-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr292-seat-contact",
+      "served": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "check": "test/browser/cr292_seat_contact.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
