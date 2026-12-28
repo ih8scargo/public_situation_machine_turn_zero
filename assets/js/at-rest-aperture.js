@@ -795,6 +795,7 @@ class Aperture {
     if (trace) {
       this.element("groundward-agar-trace").textContent = [
         `Groundward EN-STANDING-MENTING Folder File · ${this.groundward.folder.label}`,
+        `Grounding EN-Standing-Menting Folder registration · ${trace.grounding_folder ?? "NIL"}`,
         `File File ${trace.file.id} · source ${trace.file.source} · revision ${trace.file.revision}`,
         `Holding revision ${trace.holding_revision} · owner scope ${trace.owner_scope ?? "NIL"} · TERM ${trace.term ?? "NIL"} · TURN ${trace.turn}`,
         `${trace.handler} → ${trace.target}`,

@@ -1484,6 +1484,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                   %{
                     file: Map.take(resource, ~w(id folder kind source revision label)),
                     owner_scope: registration && registration.owner_scope,
+                    grounding_folder: registration && registration.folder,
                     term: registration && registration.term,
                     holding_revision: context.standing.revision,
                     turn: context.standing.turn,

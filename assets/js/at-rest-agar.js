@@ -105,7 +105,7 @@ function render(view) {
 
   assembly.setAttribute("aria-label", `Chart ${g.chart} ${orientation.selectedOptions[0].text} of the Seat, Hip triangle, Horse, stock Axle, Monitor, Glass, Groundward, RE-STEPPING frame and prepared Ribbon`)
   draw(assembly, g.chart, chosen, [
-    {points: g.triangle, closed: true, stroke: "#ebbd82"},
+    {points: g.body.triangle, closed: true, stroke: "#ebbd82"},
     {points: [g.body.eye], mark: "Eye"},
     {points: g.horse, stroke: "#ebbd82", mark: "Horse"},
     {points: g.post, stroke: "#ab98d2"},
@@ -141,7 +141,7 @@ function render(view) {
   view.status.textContent = [
     phase === "withheld" ? "Withheld. Returned to the original detent." : `Detached XT detent ${advanced ? 1 : 0} · ${advanced ? d.angular_addresses[1] : 0}°.`,
     `Face basis ${d.basis.map(signed).join(" / ")} · unit normal ${signed(d.normal)}. Center ${signed(center)} · radius ${d.radius.toFixed(6)}. Plane/radius residuals ${d.plane_residual.toFixed(9)}/${d.radius_residual.toFixed(9)}.`,
-    `Axial YT direction ${signed(direction)} from retained center. Eccentric outlet ${signed(outlet)}. Terminal-to-center vector at the next detent ${signed(d.terminal_to_center)}. Authorized continuation NIL.`,
+    `Axial YT direction ${signed(direction)} from retained center. Eccentric outlet ${signed(outlet)}. Detached B terminal ${signed(advanced ? d.turned_terminal : d.original_terminal)}. At the next detent, B terminal to center is ${signed(d.terminal_to_center)}. Authorized continuation and phase NIL.`,
     `A lower-left → upper-right, reciprocal upper-right → lower-left. B carries the current trial length ${d.b_length.toFixed(6)}. Inverse residual ${d.inverse_residual.toFixed(9)}. Detached signed seat translation after turn: inverse residual ${order.inverse_residual.toFixed(9)}, wrong order ${order.wrong_order_residual.toFixed(9)}.`
   ].join("\n")
 }

@@ -120,6 +120,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAgar do
     radians = degrees * :math.pi() / 180
     forward = &rotate(&1, center, radians)
     turned = forward.(corner)
+    terminal = List.last(measure.points)
+    turned_terminal = forward.(terminal)
     inverse = rotate(turned, center, -radians)
     relative = sub(corner, center)
     direction = [0, 1, 0]
@@ -158,7 +160,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAgar do
         turned_origin: sign.(turned),
         displacement: vector.(shift)
       },
-      terminal_to_center: vector.(sub(center, turned)),
+      original_terminal: sign.(terminal),
+      turned_terminal: sign.(turned_terminal),
+      terminal_to_center: vector.(sub(center, turned_terminal)),
       same_occurrence_join: nil,
       ordered_comparison: %{
         from: sign.(corner),
