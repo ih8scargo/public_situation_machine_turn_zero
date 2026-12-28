@@ -1857,6 +1857,8 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-292 Held Square, Circular Table and TENTH · EARLINE FROM HERE · Head A · Station 27.** [Worked Return](earline-head-cr292-held-square-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-held-square-worked/return.json).
 
+- **CR-292 Machine Atlas Letter I · EARLINE FROM HERE · Head A · Station 27.** [Worked Return](earline-head-cr292-letter-i-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-letter-i-worked/return.json) · [Clause account](earline-head-cr292-letter-i-account.json).
+
 - **CR-292 Machine Atlas Letter I · EARLINE FROM HERE · Head A · Station 27.** [Receiving](earline-head-cr292-letter-i-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-letter-i-receiving/return.json).
 
 - **CR-292 Held Square, Circular Table and TENTH · EARLINE FROM HERE · Head A · Station 27.** [Receiving](earline-head-cr292-held-square-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-held-square-receiving/return.json).

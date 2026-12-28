@@ -1,0 +1,416 @@
+{
+  "commission": "CR-292",
+  "station": 27,
+  "executable": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+  "scope": "Head A clause subset, beyond the subset coverage is unassessed",
+  "print": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8546a78f65be33b3d2b2b75afe1bba437a362430/docs/correspondencing/cr292-general-geometry-machine-atlas-letter-i-all-eight-2026-12-27.md",
+  "coverage": {
+    "uniqueReviewedRows": 9,
+    "applicableWithinSubset": 9,
+    "classificationCountsOverlap": {
+      "BANKED": 9,
+      "AWAITING APPOINTMENTING / INHERITANCE": 7,
+      "UNMOUNTED": 4
+    },
+    "atlasCandidateCells": 320,
+    "atlasCellsReconciledByThisSubset": null,
+    "excludedFromThisSubset": [
+      "Full A–R plates and all-Card/Relationing census",
+      "Road change/RE-Scrolling replay",
+      "Cross-owner or installed material replay"
+    ]
+  },
+  "rows": [
+    {
+      "id": "CR292-I-01",
+      "clause": "The E-MERGING-MENTING Line stands through this opening.",
+      "classification": [
+        "BANKED",
+        "AWAITING APPOINTMENTING / INHERITANCE",
+        "UNMOUNTED"
+      ],
+      "sources": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/at_rest_oag_regarding.ex#L71-L137",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L872-L906"
+      ],
+      "frame": "A/B ordered Near → Far, reciprocal reversed",
+      "event": "Qualify the same Head/Tail and open incoming FIVE",
+      "owner": null,
+      "turn": 0,
+      "phase": "reference",
+      "direction": "A/B ordered Near → Far, reciprocal reversed",
+      "units": "Native EX-TENT for Near/Far. Appointed CUBICAL axis units for .04.",
+      "expected": null,
+      "observed": {
+        "endpoints": null,
+        "receiver": null,
+        "lockReceipt": null,
+        "nearFar": 0.12,
+        "appointedCubeEdges": [
+          0.04,
+          0.04,
+          0.04
+        ]
+      },
+      "predecessor": null,
+      "consumer": "renderZeroI",
+      "firstMissing": "Authorized same-occurrence Head and ordered Road Tail pair",
+      "visibleResultAndReturn": "Incoming FIVE hidden in the current fixture; native reversed order requires endpoints.",
+      "authority": "Human PRINT for review; existing native guards for execution",
+      "disposition": "Submit wording. Preserve distinct source apertures and the appointed CUBICAL comparison.",
+      "accountableStanding": "27 · EARLINE Head A, with integrated producer disposition toward 28"
+    },
+    {
+      "id": "CR292-I-02",
+      "clause": "This COB stands out by 1 by one extent for my regarding from here up upon the 9th perch from here.",
+      "classification": [
+        "BANKED",
+        "AWAITING APPOINTMENTING / INHERITANCE"
+      ],
+      "sources": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex#L276-L324",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/assets/js/at-rest-rooming-fashion.js#L497-L543"
+      ],
+      "frame": "A source with B reciprocal NINTH read",
+      "event": "Eligible Locality ONE Gallery appointment",
+      "owner": "A",
+      "turn": 0,
+      "phase": "prospective",
+      "direction": "A source with B reciprocal NINTH read",
+      "units": "Gallery projectioning EX-TENT; appointed ONE has its own scale.",
+      "expected": {
+        "amount": 0.041,
+        "turn": 0
+      },
+      "observed": {
+        "amount": 0.041,
+        "available": 0.13896390092121758,
+        "output": {
+          "return": 1.7270901518009054,
+          "projected": 1.7270901518009054,
+          "inverse_residual": 0,
+          "remaining": 0.09796390092121757,
+          "particular": 0.041
+        },
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "address": [
+          0,
+          0
+        ],
+        "exactCameraReturn": true,
+        "appointedOne": {
+          "expression": "1.10(1-1/√2)",
+          "value": 0.3221825406947978
+        },
+        "wrongLocality": "Elect the Gallery Pocketing that owns the current signed proposal.",
+        "overLimit": "The EX-TENT must be within the available signed Road projectioning extent."
+      },
+      "predecessor": "Owner A first locative receipt and eligible retained TERM",
+      "consumer": "AtRestRoomingFashion.galleryRows",
+      "firstMissing": "Same-occurrence held origin, issuing direction and qualified endpoint for narrated COB OUT by ONE",
+      "visibleResultAndReturn": "Signed reciprocal reading and exact NINTH camera returned.",
+      "authority": "Human PRINT for review; existing native guards for execution",
+      "disposition": "Submit wording. Preserve the scoped preview and both observed refusals.",
+      "accountableStanding": "27 · EARLINE Head A, with integrated producer disposition toward 28"
+    },
+    {
+      "id": "CR292-I-03",
+      "clause": "The Letter I COB stands up upon the table by 1 extent from here",
+      "classification": [
+        "BANKED",
+        "UNMOUNTED"
+      ],
+      "sources": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex#L89-L145",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/docs/architecture/inspectioning/one-working-machine/fountain-geometry-sources.json#L83-L195"
+      ],
+      "frame": "A World and signed B TENTH references",
+      "event": "Read TENTH datum from NINTH",
+      "owner": null,
+      "turn": 0,
+      "phase": "reference",
+      "direction": "A World and signed B TENTH references",
+      "units": "Native world coordinates",
+      "expected": null,
+      "observed": {
+        "throughA": [
+          [
+            4.5,
+            4,
+            -2
+          ],
+          [
+            6,
+            4,
+            -2
+          ],
+          [
+            7.5,
+            4,
+            -2
+          ]
+        ],
+        "throughB": [
+          [
+            7.5,
+            3.0199999999999996,
+            -3.6
+          ],
+          [
+            9,
+            3.0199999999999996,
+            -3.6
+          ],
+          [
+            10.5,
+            3.0199999999999996,
+            -3.6
+          ]
+        ],
+        "structuralCenter": [
+          6,
+          3,
+          -2
+        ],
+        "finishedCenter": [
+          6,
+          3.02,
+          -2
+        ],
+        "deltaY": [
+          1,
+          0.98
+        ],
+        "installedMount": null
+      },
+      "predecessor": null,
+      "consumer": "NINTH Card datum read",
+      "firstMissing": "Authorized I occurrence and finite supported Table recipient",
+      "visibleResultAndReturn": "TENTH read available alongside ZERO–NINE; Exact Return to NINTH.",
+      "authority": "Human PRINT for review; existing native guards for execution",
+      "disposition": "Submit the complete Human clause in the Markdown Return. Preserve both Table heights.",
+      "accountableStanding": "27 · EARLINE Head A, with integrated producer disposition toward 28"
+    },
+    {
+      "id": "CR292-I-04",
+      "clause": "standing up in-stringing-mentings throughby this quilling stitching needle standing up my very own words and their signs from here",
+      "classification": [
+        "BANKED",
+        "AWAITING APPOINTMENTING / INHERITANCE"
+      ],
+      "sources": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/docs/architecture/inspectioning/one-working-machine/engineering-storybooking/README.md#L33-L47",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/stringing-joint/README.md"
+      ],
+      "frame": "Synthetic profile A, authored descriptor and Locality ONE signed frame",
+      "event": "Preview retained synthetic I",
+      "owner": "A",
+      "turn": 0,
+      "phase": "prospective",
+      "direction": "Synthetic profile A, authored descriptor and Locality ONE signed frame",
+      "units": null,
+      "expected": null,
+      "observed": {
+        "text": "I",
+        "term": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c",
+        "sameTerm": true,
+        "actualStitching": null,
+        "roadChangeReplayed": false
+      },
+      "predecessor": null,
+      "consumer": "Gallery Human Consoling and COB reads",
+      "firstMissing": "Same-occurrence retained String through changed Road and RE-Scrolling, followed by qualified Needle transfer",
+      "visibleResultAndReturn": "Authored TERM read at Gallery; exact NINTH Return.",
+      "authority": "Human PRINT for review; existing native guards for execution",
+      "disposition": "Submit the complete Human clause. Preserve differentiated Human, Doll and COB offices.",
+      "accountableStanding": "27 · EARLINE Head A, with integrated producer disposition toward 28"
+    },
+    {
+      "id": "CR292-I-05",
+      "clause": "steady + steady means ready for ready from here.",
+      "classification": [
+        "BANKED",
+        "AWAITING APPOINTMENTING / INHERITANCE"
+      ],
+      "sources": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex#L1069-L1086"
+      ],
+      "frame": "Civic viewer; own Holding condition",
+      "event": "View Civic status before or after a signed Holding",
+      "owner": null,
+      "turn": 0,
+      "phase": "reference",
+      "direction": "Civic viewer; own Holding condition",
+      "units": null,
+      "expected": null,
+      "observed": {
+        "sourceDefault": "STEADY + STEADY · COB at rest",
+        "runtimeReplayed": false,
+        "transitionGuardForCandidate": null
+      },
+      "predecessor": null,
+      "consumer": "Civic OUT-Reading-Menting",
+      "firstMissing": "Human constitutional disposition and actual event/guard for the candidate readiness relation",
+      "visibleResultAndReturn": "Current source conditions retained.",
+      "authority": "Human PRINT for review; existing native guards for execution",
+      "disposition": "Submit Human wording. Source read only in this round.",
+      "accountableStanding": "27 · EARLINE Head A, with integrated producer disposition toward 28"
+    },
+    {
+      "id": "CR292-I-06",
+      "clause": "this one quiet alcove stands from 0 from here.",
+      "classification": [
+        "BANKED",
+        "AWAITING APPOINTMENTING / INHERITANCE"
+      ],
+      "sources": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex#L881-L889",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/docs/architecture/inspectioning/one-working-machine/engineering-storybooking/frozen-poses.md#L121-L136"
+      ],
+      "frame": "Civic introductory within; separate AT REST Storybooking pose",
+      "event": "Elect Alcove within the applicable route",
+      "owner": null,
+      "turn": 0,
+      "phase": "reference",
+      "direction": "Civic introductory within; separate AT REST Storybooking pose",
+      "units": null,
+      "expected": null,
+      "observed": {
+        "introductoryWithinGuard": true,
+        "sameZeroOccurrence": null,
+        "runtimeReplayed": false
+      },
+      "predecessor": null,
+      "consumer": "Civic inaugural Alcove",
+      "firstMissing": "Same ZERO-origin event on the ordinary route under inspection",
+      "visibleResultAndReturn": "Frozen Storybooking source and return remain addressable.",
+      "authority": "Human PRINT for review; existing native guards for execution",
+      "disposition": "Submit wording; retain both source scopes.",
+      "accountableStanding": "27 · EARLINE Head A, with integrated producer disposition toward 28"
+    },
+    {
+      "id": "CR292-I-07",
+      "clause": "this one groundward square standing down here for standing up seated upon from here stands as the floor here, standing down under from here by one from here.",
+      "classification": [
+        "BANKED",
+        "UNMOUNTED"
+      ],
+      "sources": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/seated_wedging.ex#L383-L416",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex#L89-L145"
+      ],
+      "frame": "A Seat → Groundward, signed independent B",
+      "event": "Read TENTH and compare the registered floor",
+      "owner": null,
+      "turn": 0,
+      "phase": "reference",
+      "direction": "A Seat → Groundward, signed independent B",
+      "units": "Native world coordinates",
+      "expected": null,
+      "observed": {
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "groundward": [
+          3,
+          0,
+          -3
+        ],
+        "down": [
+          0,
+          -1,
+          0
+        ],
+        "floorMount": null
+      },
+      "predecessor": null,
+      "consumer": "TENTH datum and Seated WEDGING",
+      "firstMissing": "Installed floor and eligible Sittinging-In Room occurrence",
+      "visibleResultAndReturn": "Signed TENTH reference and exact NINTH camera Return.",
+      "authority": "Human PRINT for review; existing native guards for execution",
+      "disposition": "Submit wording; keep the world arithmetic and appointed extent distinct.",
+      "accountableStanding": "27 · EARLINE Head A, with integrated producer disposition toward 28"
+    },
+    {
+      "id": "CR292-I-08",
+      "clause": "Sittinging-In Room within the lawful quadrangling CUBICAL",
+      "classification": [
+        "BANKED",
+        "AWAITING APPOINTMENTING / INHERITANCE"
+      ],
+      "sources": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/seated_wedging.ex#L199-L215",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/assets/js/at-rest-aperture.js#L4704-L4731"
+      ],
+      "frame": "Tracked lib, assets/js and priv at exact checked cut",
+      "event": "Inspect active payload, template and rendering paths",
+      "owner": null,
+      "turn": 0,
+      "phase": "reference",
+      "direction": "Tracked lib, assets/js and priv at exact checked cut",
+      "units": null,
+      "expected": null,
+      "observed": {
+        "caseInsensitiveExactTokenLines": 4,
+        "internalLines": 4,
+        "label": "ONE CUBICAL",
+        "panelVisible": false
+      },
+      "predecessor": null,
+      "consumer": "renderSeatedWedging",
+      "firstMissing": "Independent live seated-WEDGING output witness and any API-key disposition under Gobbs",
+      "visibleResultAndReturn": "No visible CUBICLE observed in the current NINTH fixture.",
+      "authority": "Human PRINT for review; existing native guards for execution",
+      "disposition": "Submit current Human-facing spelling; historical quotations and field identity carry their own scope.",
+      "accountableStanding": "27 · EARLINE Head A, with integrated producer disposition toward 28"
+    },
+    {
+      "id": "CR292-I-09",
+      "clause": "Common U13 with ordered Toe placements",
+      "classification": [
+        "BANKED",
+        "UNMOUNTED",
+        "AWAITING APPOINTMENTING / INHERITANCE"
+      ],
+      "sources": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/at_rest_oag_regarding.ex#L72-L133"
+      ],
+      "frame": "Native filed lexical reference, A and B",
+      "event": "Compare I11, U13 and I16 under the existing O/I reader",
+      "owner": null,
+      "turn": 0,
+      "phase": "reference",
+      "direction": "Native filed lexical reference, A and B",
+      "units": "Normalized lexical coordinate",
+      "expected": null,
+      "observed": {
+        "i11": [
+          0.4,
+          0.44
+        ],
+        "u13": [
+          0.48,
+          0.52
+        ],
+        "i16": [
+          0.6,
+          0.64
+        ],
+        "boundaryMidpoint": 0.5,
+        "centerMidpoint": 0.52,
+        "difference": 0.02,
+        "orderedToes": null,
+        "currentCommonU13": null
+      },
+      "predecessor": null,
+      "consumer": "O/I filed comparisons",
+      "firstMissing": "Authorized current endpoints, ordered Toe placements and common U13 frame",
+      "visibleResultAndReturn": "Filed A/B basis read returned with residual ≤ 4.58e-16.",
+      "authority": "Human PRINT for review; existing native guards for execution",
+      "disposition": "Retain the independent filed-toe and current-placement offices.",
+      "accountableStanding": "27 · EARLINE Head A, with integrated producer disposition toward 28"
+    }
+  ]
+}
