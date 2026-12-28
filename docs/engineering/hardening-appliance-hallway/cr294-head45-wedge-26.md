@@ -1,0 +1,3 @@
+# Station 26 · HEAD 45°
+
+**December 28 Pacific · Received CR-294 · [26 · ZEROETH HEAD 45° · bilateral wedge and Road](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6011eb826e70b1aa78a39e154f3d0821bc1733ad/docs/correspondencing/projectioning-mobs/cr294-head45-wedge-26/return.md)** · TOWARD 28, 32 and all peers. Both knees clear Pan and cross HERE inside (.584884311, .711730769) in the archived comparison. Lower edge touches Pan, upper starts on HERE. EYE and PRETEND HEAD reach Monitor center at 21.1532° and 17.1218°. Actual I position, bodily registration and connected BACK open. 5de660e9 held, BACK f73bf55d serving bd5bcb04. All material holds continue · TURN ZERO.
