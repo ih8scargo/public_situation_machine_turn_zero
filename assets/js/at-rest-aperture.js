@@ -354,6 +354,29 @@ class Aperture {
     this.abort = new AbortController()
     const scoop = this.element("scoop")
     if (scoop) mountScoop(scoop, this.abort.signal)
+    this.listen(this.element("rooming-route-door"), "change", event => this.readRooming(event.target.value, event.target))
+    for (const name of ["previous", "next", "opposite"]) {
+      const button = this.element(`rooming-route-${name}`)
+      this.listen(button, "click", () => this.readRooming(this.roomingRegard?.reading.route[name], button))
+    }
+    this.listen(this.element("rooming-route-withhold"), "click", () => {
+      const regard = this.roomingRegard
+      if (!regard) return
+      this.restoreRoomingRay(false)
+      regard.withheld = true
+      regard.closure = null
+      this.updateRoomingView()
+    })
+    this.listen(this.element("rooming-route-elect"), "click", () => {
+      const regard = this.roomingRegard
+      if (!regard?.reading.route.available.opening || this.native.phase !== "within" || this.native.token) return
+      const door = regard.reading.room.id
+      this.backToGallery()
+      this.select(door, false, () => {
+        if (this.selected !== door) return
+        this.element("native-iii").querySelector('[data-native-iii="door"]:not([hidden])')?.focus({preventScroll: true})
+      })
+    })
     this.listen(this.element("rooming-pocketing"), "change", () => {
       if (this.roomingRegard?.virtual || this.roomingRegard?.inspectionRequest) this.inspectRoomingRay()
       else this.updateRoomingView()
@@ -4402,15 +4425,7 @@ class Aperture {
       return
     }
     if (action === "back-gallery" || (action === "return" && this.roomingRegard)) {
-      const previous = this.roomingRegard
-      this.roomingRegard = this.roomingRequest = null
-      if (!previous) return
-      previous.drawing.removeFromParent()
-      discard(previous.drawing)
-      this.model.view = previous.view
-      this.invalidate()
-      this.renderNative()
-      previous.focus.focus({preventScroll: true})
+      this.backToGallery()
       return
     }
     if (this.roomingRegard) return
@@ -4517,25 +4532,45 @@ class Aperture {
     })
   }
 
-  readRooming() {
-    if (this.roomingRegard || this.roomingRequest || !this.context?.selected) return
+  backToGallery() {
+    const previous = this.roomingRegard
+    this.roomingRegard = this.roomingRequest = null
+    if (!previous) return
+    previous.drawing.removeFromParent()
+    discard(previous.drawing)
+    this.model.view = previous.view
+    this.invalidate()
+    this.renderNative()
+    previous.focus.focus({preventScroll: true})
+  }
+
+  readRooming(target, control) {
+    const prior = this.roomingRegard
+    if (this.roomingRequest || !this.context?.selected || (prior && (!target || target === prior.reading.room.id))) return
     const context = this.context
     const view = this.model.view
     const request = {
-      view: {...view, center: view.center.clone()},
-      focus: this.element("native-iii").querySelector('[data-native-iii="regard-rooming"]')
+      view: prior?.view ?? {...view, center: view.center.clone()},
+      focus: prior?.focus ?? this.element("native-iii").querySelector('[data-native-iii="regard-rooming"]')
     }
+    const previousDoor = prior?.reading.room.id ?? context.selected.id
     this.roomingRequest = request
+    request.binding = JSON.stringify([context.scope, context.geometry_revision, context.receiver_revision])
 
     this.sendPreference("at-rest-native-iii", {
-      action: "regard-rooming", source: context.selected.source
+      action: "regard-rooming", source: context.selected.source, ...(target ? {rooming: target} : {})
     }, ({rooming_regard: reading, refusal}) => {
       if (this.roomingRequest !== request) return
       this.roomingRequest = null
       if (context !== this.context) return
       if (!reading) {
         this.element("native-status").textContent = refusal
+        if (prior) this.element("rooming-route-door").value = prior.reading.room.id
         return
+      }
+      if (prior) {
+        prior.drawing.removeFromParent()
+        discard(prior.drawing)
       }
       const {pivot, pockets} = reading.gallery
       const drawing = new THREE.Group()
@@ -4561,7 +4596,7 @@ class Aperture {
       const capDrawing = new THREE.Group()
       drawing.add(comparison, virtualDrawing, capDrawing)
       this.scene.add(drawing)
-      this.roomingRegard = {...request, reading, drawing, cameraDrawings, comparison, virtualDrawing, capDrawing, tableCamera: false}
+      this.roomingRegard = {...request, reading, drawing, cameraDrawings, comparison, virtualDrawing, capDrawing, previousDoor, tableCamera: false}
       this.element("rooming-virtual").open = false
       this.element("rooming-closure").open = false
       this.element("rooming-closure-mode").value = "bearing"
@@ -4583,7 +4618,9 @@ class Aperture {
         if (["linear", "angular"].includes(option.value)) option.disabled = !reading.gallery.selected_plan.half
       }
       this.updateRoomingView()
-      this.element("native-iii").querySelector('[data-native-iii="back-gallery"]').focus({preventScroll: true})
+      this.element("rooming-route-door").value = reading.room.id
+      const returnFocus = control ?? this.element("native-iii").querySelector('[data-native-iii="back-gallery"]')
+      returnFocus.focus({preventScroll: true})
     })
   }
 
@@ -4672,6 +4709,7 @@ class Aperture {
     regard.inspectionRequest = request
     this.sendPreference("at-rest-native-iii", {
       action: "inspect-rooming-ray",
+      rooming: regard.reading.room.id,
       source: this.context.selected.source,
       target: Number(this.element("rooming-pocketing").value),
       pitch, yaw: yaw % 360, offset
@@ -4854,7 +4892,17 @@ class Aperture {
     visible["material-lock"] = Boolean(restep?.prepared && !restep.token)
     visible["material-unlock"] = visible["restep-accessible"] = Boolean(restep?.token)
     visible["reclasp-unstaged"] = Boolean(restep && !restep.token && !restep.prepared && this.context.standing.holding)
-    const regarding = this.roomingRegard
+    let regarding = this.roomingRegard
+    if (regarding && regarding.binding !== JSON.stringify([
+      this.context.scope, this.context.geometry_revision, this.context.receiver_revision
+    ])) {
+      this.roomingRegard = this.roomingRequest = null
+      regarding.drawing.removeFromParent()
+      discard(regarding.drawing)
+      this.model.view = regarding.view
+      this.invalidate()
+      regarding = null
+    }
     if (regarding) {
       for (const office of Object.keys(visible)) visible[office] = false
     }
@@ -4970,6 +5018,25 @@ class Aperture {
       }
       const survey = regarding.reading.survey
       const signedSurvey = survey.charts[chart]
+      const route = regarding.reading.route
+      const routeChart = route.charts[chart]
+      const mark = regarding.reading.marks[chart]
+      const jumpAllowed = this.context.standing.identity === "recognized" &&
+        ["within", "rooming", "confirmed"].includes(native.phase)
+      this.element("rooming-route").hidden = !jumpAllowed
+      const electDoor = this.element("rooming-route-elect")
+      electDoor.hidden = native.phase !== "within" || !route.available.opening || Boolean(native.token)
+      this.element("rooming-route-reading").textContent = [
+        `FROM ${regarding.previousDoor} · TOWARD ${room.id} · entering selected Thing ${route.from}.`,
+        `View ${chart} · seated Eye ${formatValue(routeChart.regard_origin)} · toward ${formatValue(routeChart.regard_toward)} · ray ${formatValue(routeChart.direction)}.`,
+        `Fixed Seat ${formatValue(routeChart.fixed.seat)} · Sacral ${formatValue(routeChart.fixed.sacral)} · Eye Bar ${formatValue(routeChart.fixed.eye_bar)} · invariant Camera ${formatValue(routeChart.fixed.camera)}.`,
+        `XT Table ${formatValue(routeChart.fixed.xt_table)} · prepared Ribbon face ${formatValue(routeChart.fixed.prepared_ribbon_face)}. Supported YT offset and new occupation unset.`,
+        `${mark ? "Standing COB mark " + formatValue(mark.point) : "Standing COB mark unavailable"} · ${regarding.withheld ? "Withheld proposed mark" : "Surveyed proposed mark"} ${formatValue(routeChart.proposed_mark)}.`,
+        route.available.opening
+          ? `Own opening ${route.available.opening.receiver}. ${route.available.successor ? "Pocketing TWO needs the authenticated FIRST and its own successor controls." : "Further receiver unset."}`
+          : route.available.refusal,
+        "Back to Gallery restores the entering view and Standing."
+      ].join("\n")
       const {pair, repinning, reciprocal, door_height_trial: heightTrial} = survey
       const trialRay = heightTrial.charts[chart]
       const reciprocalRows = []

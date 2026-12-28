@@ -362,6 +362,20 @@
           </button>
           <fieldset id="at-rest-rooming-options" hidden>
             <legend>Gallery Regard</legend>
+            <div class="at-rest-native-doors" id="at-rest-rooming-route" hidden>
+              <label>
+                ROOMING to regard
+                <select id="at-rest-rooming-route-door">
+                  <option :for={ordinal <- 1..8} value={"ROOMING/0#{ordinal}"}>/0{ordinal}</option>
+                </select>
+              </label>
+              <button type="button" id="at-rest-rooming-route-previous">Previous ROOMING</button>
+              <button type="button" id="at-rest-rooming-route-next">Next ROOMING</button>
+              <button type="button" id="at-rest-rooming-route-opposite">Opposite ROOMING</button>
+              <button type="button" id="at-rest-rooming-route-withhold">Withhold ROOMING prospect</button>
+              <button type="button" id="at-rest-rooming-route-elect" hidden>Select this Door for Pocketing</button>
+            </div>
+            <p id="at-rest-rooming-route-reading" class="whitespace-pre-line text-sm"></p>
             <p id="at-rest-rooming-registration" class="whitespace-pre-line text-sm"></p>
             <label>
               Target

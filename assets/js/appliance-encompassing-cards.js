@@ -258,7 +258,7 @@ export class EncompassingCards {
     this.item("winding").value = "0"
     this.item("bearings").open = false
     this.item("conjoint").open = false
-    for (const section of ["standing-geometry", "groundward-geometry", "historical-body", "seat-contact", "closing-register"])
+    for (const section of ["standing-geometry", "groundward-geometry", "historical-body", "seat-contact", "closing-register", "rooming-witness"])
       this.item(section).open = false
     this.item("stanchion").open = false
     this.item("stanchion-letter").replaceChildren()
@@ -616,6 +616,7 @@ export class EncompassingCards {
     ))
     this.showSeatContact(read.seat_contact)
     this.showClosingRegister(read.closing_register)
+    this.showRoomingWitness(read.rooming_floor_trials, read.rooming_marks, read.seat_contact.hip_halves)
     this.localityValues("geometry-route", [
       `TWO · Eye to Cross ${course(two.forward)} · Return ${course(two.inverse)} · signed direction ${point(two.direction)}.`,
       ...two.faces.map(face => {
@@ -631,6 +632,33 @@ export class EncompassingCards {
       tenth.filed && `TENTH · native ZERO ${point(tenth.filed.zero)} · through ${course(tenth.filed.through)}. ${tenth.source}.`,
       `Fitted TENTH corners unset. ${tenth.required}`
     ])
+  }
+
+  showRoomingWitness(floor, marks, hips) {
+    const chain = values => values.map(point).join(" → ")
+    const occurrence = rows => rows.map(row => row.letter).join("")
+    this.localityValues("rooming-witness-values", [
+      `Grounded HERE FOUR ${chain(floor.here)}. OVER ACROSS FOUR trial ${chain(floor.over_across_trial)} · reverse ${chain(floor.inverse)}.`,
+      `Common joint center ${point(floor.shared_floor_center)} · internal level ${extent(floor.appointed_internal_level)}. Independent B support and ceiling unset.`,
+      ...hips.flatMap(row => [
+        `${row.side} Hip · archived contact → midpoint → Hip ${chain(row.levels)} · signed rises ${chain(row.ascending)} · descent ${chain(row.descending)}.`,
+        `${row.side} civic Hip ${point(row.civic)} · plan residual ${extent(row.civic_plan_residual)} · vertical ${extent(row.civic_vertical)} · length ${extent(row.civic_true_length)}. Owner-local HALF offices unset.`
+      ]),
+      `Prepared Ribbon receiver ${point(marks.prepared_ribbon_receiver.point)}. Physical I Pin and actual directed entry unset.`,
+      `Filed ${occurrence(marks.situation.forward)} · reversed ${occurrence(marks.situation.inverse)}. Four forward and four reciprocal ROOMING joins require their own sources.`,
+      "The EYE BAR FOR REGARDING retains its optical office. Installed E and the terminal joined to the next origin remain unset."
+    ])
+    const rows = [...marks.offices, {glyph:"E", codepoint:"U+0045", office:"LETTER E · E-MERGING-MENTING line"}]
+    const fields = rows.flatMap(row => {
+      const key = document.createElement("dt")
+      key.style.fontSize = "1.5rem"
+      key.textContent = row.glyph
+      const value = document.createElement("dd")
+      value.textContent = `${row.office} · ${row.codepoint}.` +
+        (row.glyph === "E" ? ` Filed E IDs ${marks.catalogue_e.map(letter => letter.id).join(", ")}.` : "")
+      return [key, value]
+    })
+    this.item("rooming-glyphs").replaceChildren(...fields)
   }
 
   showClosingRegister({floor, post, ceiling, measures}) {

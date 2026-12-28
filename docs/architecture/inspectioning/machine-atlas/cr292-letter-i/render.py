@@ -423,6 +423,14 @@ seat_door_table = table(("Elected ROOMING", "Reversed bearing", "Jamb margin", "
 seat_max = seat_a["prepared"]["maximum"]
 
 closing_a, closing_b = (standing["charts"][chart]["closing_register"] for chart in ["A", "B"])
+seated_routes = table(("FROM", "TOWARD", "Parent turn", "Signed A local offset", "Own opening", "Inverse residual"), [
+    (e(row["from"].replace("_", " ")), e(row["toward"]),
+     e(num(row["charts"]["A"]["ordered"]["parent_degrees"])),
+     e(signed(row["charts"]["A"]["ordered"]["local_offset"])),
+     e(row["available"]["opening"]["receiver"] if row["available"]["opening"] else row["available"]["refusal"]),
+     e(num(row["charts"]["A"]["ordered"]["inverse_residual"])))
+    for row in standing["seated_rooming_routes"]
+])
 closing_glass = table(("Native Glass Z", "Signed A cut", "Signed B cut", "Vertical shortfall"), [
     (e(num(a["native_z"])), e(signed(a["cut"]["point"])), e(signed(b["cut"]["point"])), e(num(a["shortfall"])))
     for a, b in zip(closing_a["ceiling"]["glass"], closing_b["ceiling"]["glass"])
@@ -492,10 +500,14 @@ details.cells {{display:none}}}} </style></head><body id="top">
 <header><p>Gobbs FROM HERE · Station 28 · AT REST YELLOW · TURN ZERO</p>
 <h1>Machine Atlas · Letter I</h1><p>Integrated executive source and ordinary readback at <code>{BASE}</code>.</p>
 <p><a href="{PRINT}">Human PRINT</a> · <a href="{OLD}">Retained earlier Atlas</a> · <a href="plates.svg">SVG sheets</a> ·
-<a href="atlas.json">Machine-readable operands and 320 cells</a> · <a href="#closing-register">CR-292 Closing Register</a> · <a href="#seat-contact">Seat contact and Fifth Point</a> · <a href="#groundward-reciprocal">Groundward and ROOMING/01–/05</a> · <a href="#standing-geometry">Standing Body and TWO–FIVE–TEN</a> · <a href="#eight-roomings">Eight ROOMINGS, J and Footings</a> · <a href="#u13-center">U13 Center and prepared dial</a> · <a href="#letter-i">Exact Letter I boundary</a> · <a href="#events">Executive events</a></p></header>
+<a href="atlas.json">Machine-readable operands and 320 cells</a> · <a href="#seated-rooming-paths">CR-293 seated ROOMING paths</a> · <a href="#closing-register">CR-292 Closing Register</a> · <a href="#seat-contact">Seat contact and Fifth Point</a> · <a href="#groundward-reciprocal">Groundward and ROOMING/01–/05</a> · <a href="#standing-geometry">Standing Body and TWO–FIVE–TEN</a> · <a href="#eight-roomings">Eight ROOMINGS, J and Footings</a> · <a href="#u13-center">U13 Center and prepared dial</a> · <a href="#letter-i">Exact Letter I boundary</a> · <a href="#events">Executive events</a></p></header>
 <nav aria-label="A through R">{nav}</nav>
 <p class="scope">The assessed denominator covers 10 Cards, 20 signed faces, 16 unique ordered Square comparisons, and 320 response cells. The whole-Machine denominator and cross-office reconciliation remain unassessed. Index-only sheets mark geometry still due.</p>
 <section><h2>Platings A–R</h2><div class="two">{''.join(plates_html)}</div></section>
+<section id="seated-rooming-paths"><h2>CR-293 · Eight ROOMINGS from the seated Eye</h2>
+<p>From WITHIN, choose a Door and use <strong>Regard ROOMING FROM WITHIN</strong>. Previous, Next and Opposite move through the surveyed read from the fixed Seat, Eye Bar, Sacral and Camera references. Withhold retains the proposed geometry for comparison. BACK recovers the entering selection and view. Select an eligible Door separately for Pocketing.</p>
+{seated_routes}
+<p>The <a href="standing-geometry.json">signed ledger</a> retains both chart readings, ordered rotation and displacement, the fixed references, finite Door, proposed mark, wrong-order inverse and missing physical YT offset. The ordinary Card shows the paired Hip .04 rises and separate civic displacement, paired Flooring candidates, and letter I, numeral 1, letter O, numeral 0, + and E in their registered offices. The physical Ribbon pin and the supported returning Light remain open.</p></section>
 <section id="closing-register"><h2>CR-292 Closing Register · two CUBICAL frames</h2>
 <p>The two candidate SIX frames share the ordered face at Z=0. The geometric ledger distinguishes its four candidate edges from the native Post foot and roof and the fixed native SIX envelope. The upper candidate center is (3,1.750,0). The direct Eye line misses both finite Glass faces; reversing its coordinates only recovers the reference line. Actual returning Light needs its own measured, supported receiver and origin. <a href="standing-geometry.json">Signed exact coordinates and inverse</a> · <a href="#plate-C">Groundward and Seat</a> · <a href="#plate-E">Glass</a> · <a href="#plate-M">Gallery</a> · <a href="#plate-N">Motor Cards</a></p>
 {closing_glass}
