@@ -1,0 +1,76 @@
+{
+  "office": "Gobbs FROM HERE · CR-292 U13 CENTER",
+  "authority": {
+    "commit": "3d95ebaecccdcea6a15af3e402ea19dd275c739c",
+    "path": "docs/correspondencing/cr292-u13-center-26-over-25-globular-purchase-all-eight-2026-12-27.md",
+    "section": "FIVE — Differentiated labor toward 32",
+    "sha256": "70e0edbc5b409e393f00b7d0be66cc4c5417471019b39e2f24a51fde31c151b5"
+  },
+  "antecedent": "4008d213b8dcc57dc8b7f6db80160fa9c246a64d",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "gobbs-cr292-u13-center"
+  },
+  "holds": [
+    "Keep the exact originating first receipt, FILE, TERM, TURN, original E and P, .01, Seat, Eye and earlier independent returns.",
+    "Keep recorded Wall and optical measurements as comparisons. Gallery input has no named Wall prerequisite or fixed count of screen views.",
+    "Preserve same-occurrence supported receiving mate, physical UPSTAGING, alternate Pocketing, general POOFING, finite last-edge and protected screen sweep, operative SOUNDING, material LOCK and acquisition as separate holds.",
+    "Preserve proposed Letter I language as proposal and preserve protection for all operative conditions.",
+    "Treat equal-unit 26/25 placement, maximum prospective amount, 360-degree dial and Grip as read-only comparisons until their distinct source, receiving support and execution qualify."
+  ],
+  "fitments": [
+    {
+      "id": "AC-01",
+      "affordmenting": "Carry the signed NINTH and preserve read-only civic and prospective projectioning offices.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "affordmenting": "Carry the signed NINTH and preserve read-only civic and prospective projectioning offices.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-31",
+      "affordmenting": "Carry the signed NINTH and preserve read-only civic and prospective projectioning offices.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "affordmenting": "Carry the signed NINTH and preserve read-only civic and prospective projectioning offices.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    }
+  ]
+}
