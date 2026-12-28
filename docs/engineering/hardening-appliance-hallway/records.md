@@ -1730,3 +1730,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-292 · Station 28 · Closing Receiving](gobbs-groundward-standing/cr292-bindings/closing-receiving.md) · Exact Common Diorama Motor Cards focus route, signed Posts, proposed ceiling and /05 source boundary.
 
 [Gobbs CR-292 · Station 28 · Closing Worked Return](gobbs-groundward-standing/cr292-bindings/closing-return.md) · Exact Common Diorama focus repair and rollback, signed source-backed Posts, Glass misses and inverse orders. CR-292 closed by the Human.
+
+[Gobbs CR-293 · Station 28 · ROOMING Receiving](gobbs-groundward-standing/cr293-rooming-receiving.md) · Eight seated ROOMING regard paths, signed offsets and paired Hip .04s.
