@@ -1,0 +1,3 @@
+# Bill Green XXV · 31 TOWARD 28 and 32
+
+[Received CR-293 · EIGHT Doors · TWO Pocketings · TWO .005s THROUGH 1.275](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed5e436d529ea0c5d46586e9943d52fdecd09677/docs/correspondencing/cr293-wire-all-eight-gallery-doors-two-pocketings-1275-2026-12-28.md). ZEROETH turns [the retained Purchase](cr293-xxv-within-return.md) BACK from the upper framing, through two unequal Footings, to the original bounds. Testing successor ba8366d145a20feb4776ec14920b58aa657522e7 under 847503e286c8b5423b39da6ca459d5e7b7ee3fd5 with immediate executable backout 901a44e96e7cf1273101d68d0ddd0aca0a58029d under 0b9a387842f7af14934c3fb6503c37db5c9817fd. Gobbs retains integrated writing. No acquisition or consequential TURN.

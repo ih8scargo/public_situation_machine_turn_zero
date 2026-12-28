@@ -1700,3 +1700,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Bill Green XXV · [THROUGH CENTER Return](bill-xxii-janusite-atlas/cr293-xxv-center-return.md).
 - Bill Green XXV · [WITHIN and ALONG WITH Receiving](bill-xxii-janusite-atlas/cr293-xxv-within-receiving.md).
 - Bill Green XXV · [WITHIN and ALONG WITH Return](bill-xxii-janusite-atlas/cr293-xxv-within-return.md).
+- Bill Green XXV · [Eight Doors Receiving](bill-xxii-janusite-atlas/cr293-xxv-wire-receiving.md).
