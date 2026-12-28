@@ -1,0 +1,1396 @@
+{
+  "file": [
+    {
+      "input": "pointer",
+      "id": "ROOMING/01",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE clipped",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "pointer",
+      "scroll": 3006,
+      "visible": true
+    },
+    {
+      "route": "File",
+      "input": "pointer",
+      "invoker": "at-rest-rooming-agar-file",
+      "returned": [
+        "BUTTON",
+        "at-rest-rooming-agar-file",
+        null,
+        null,
+        null,
+        "Open Groundward File"
+      ],
+      "next": [
+        "SUMMARY",
+        "",
+        null,
+        null,
+        null,
+        "Five missing source joins in this Standing"
+      ]
+    },
+    {
+      "input": "pointer",
+      "id": "ROOMING/02",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE clipped",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "pointer",
+      "id": "ROOMING/03",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE in frame",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "pointer",
+      "id": "ROOMING/04",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE in frame",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "pointer",
+      "id": "ROOMING/05",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE in frame",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "pointer",
+      "id": "ROOMING/06",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE in frame",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "pointer",
+      "id": "ROOMING/07",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE clipped",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "pointer",
+      "id": "ROOMING/08",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE clipped",
+        "TWO in frame"
+      ]
+    },
+    {
+      "route": "Closing",
+      "input": "pointer",
+      "invoker": "ninth-course-agar-file",
+      "returned": [
+        "BUTTON",
+        "ninth-course-agar-file",
+        null,
+        null,
+        null,
+        "Open Groundward File"
+      ],
+      "next": [
+        "SUMMARY",
+        "",
+        null,
+        null,
+        null,
+        "Five missing source joins"
+      ]
+    },
+    {
+      "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+      "input": "pointer",
+      "chart": "A",
+      "start": "ROOMING/01",
+      "routes": 8,
+      "realFile": true,
+      "exactReturn": true,
+      "adverse": [
+        "missing",
+        "stale",
+        "foreign",
+        "wrong Holding"
+      ],
+      "detachedOnly": true,
+      "closingRegister": true
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/05",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE in frame",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "touch",
+      "scroll": 1751,
+      "visible": true
+    },
+    {
+      "route": "File",
+      "input": "touch",
+      "invoker": "at-rest-rooming-agar-file",
+      "returned": [
+        "BUTTON",
+        "at-rest-rooming-agar-file",
+        null,
+        null,
+        null,
+        "Open Groundward File"
+      ],
+      "next": [
+        "SUMMARY",
+        "",
+        null,
+        null,
+        null,
+        "Five missing source joins in this Standing"
+      ]
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/06",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE in frame",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/07",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE clipped",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/08",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE clipped",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/01",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE clipped",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/02",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE clipped",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/03",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE in frame",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/04",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE in frame",
+        "TWO in frame"
+      ]
+    },
+    {
+      "route": "Closing",
+      "input": "touch",
+      "invoker": "ninth-course-agar-file",
+      "returned": [
+        "BUTTON",
+        "ninth-course-agar-file",
+        null,
+        null,
+        null,
+        "Open Groundward File"
+      ],
+      "next": [
+        "SUMMARY",
+        "",
+        null,
+        null,
+        null,
+        "Five missing source joins"
+      ]
+    },
+    {
+      "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+      "input": "touch",
+      "chart": "B",
+      "start": "ROOMING/05",
+      "routes": 8,
+      "realFile": true,
+      "exactReturn": true,
+      "adverse": [
+        "missing",
+        "stale",
+        "foreign",
+        "wrong Holding"
+      ],
+      "detachedOnly": true,
+      "closingRegister": true
+    },
+    {
+      "input": "keyboard",
+      "id": "ROOMING/03",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE in frame",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "keyboard",
+      "scroll": 3046,
+      "visible": true
+    },
+    {
+      "route": "File",
+      "input": "keyboard",
+      "invoker": "at-rest-rooming-agar-file",
+      "returned": [
+        "BUTTON",
+        "at-rest-rooming-agar-file",
+        null,
+        null,
+        null,
+        "Open Groundward File"
+      ],
+      "next": [
+        "SUMMARY",
+        "",
+        null,
+        null,
+        null,
+        "Five missing source joins in this Standing"
+      ]
+    },
+    {
+      "input": "keyboard",
+      "id": "ROOMING/04",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE in frame",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "keyboard",
+      "id": "ROOMING/05",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE in frame",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "keyboard",
+      "id": "ROOMING/06",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE in frame",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "keyboard",
+      "id": "ROOMING/07",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE clipped",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "keyboard",
+      "id": "ROOMING/08",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE clipped",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "keyboard",
+      "id": "ROOMING/01",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE clipped",
+        "TWO in frame"
+      ]
+    },
+    {
+      "input": "keyboard",
+      "id": "ROOMING/02",
+      "depth": [
+        "ONE in frame",
+        "TWO in frame",
+        "ONE clipped",
+        "TWO in frame"
+      ]
+    },
+    {
+      "route": "Closing",
+      "input": "keyboard",
+      "invoker": "ninth-course-agar-file",
+      "returned": [
+        "BUTTON",
+        "ninth-course-agar-file",
+        null,
+        null,
+        null,
+        "Open Groundward File"
+      ],
+      "next": [
+        "SUMMARY",
+        "",
+        null,
+        null,
+        null,
+        "Five missing source joins"
+      ]
+    },
+    {
+      "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+      "input": "keyboard",
+      "chart": "B",
+      "start": "ROOMING/03",
+      "routes": 8,
+      "realFile": true,
+      "exactReturn": true,
+      "adverse": [
+        "missing",
+        "stale",
+        "foreign",
+        "wrong Holding"
+      ],
+      "detachedOnly": true,
+      "closingRegister": true
+    }
+  ],
+  "rooms": [
+    {
+      "route": "Gallery",
+      "input": "pointer",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 1"
+      ]
+    },
+    {
+      "route": "Measuring",
+      "input": "pointer",
+      "invoker": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null,
+        null,
+        "Measuring Diorama \u00b7 TEN Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null,
+        null,
+        "Regard one station left"
+      ]
+    },
+    {
+      "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+      "input": "pointer",
+      "chart": "A",
+      "start": "ROOMING/01",
+      "routes": [
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04",
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08"
+      ],
+      "reciprocalJumps": 4,
+      "exactReturn": true,
+      "withheldFive": true,
+      "staleAndForeignRefused": true,
+      "glyphAndHipWitnesses": true,
+      "depthSequenceAllEight": true,
+      "greenSourceJoins": 0
+    },
+    {
+      "route": "Gallery",
+      "input": "touch",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 5"
+      ]
+    },
+    {
+      "pending": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "route": "Measuring",
+      "input": "touch",
+      "invoker": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null,
+        null,
+        "Measuring Diorama \u00b7 TEN Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null,
+        null,
+        "Regard one station left"
+      ]
+    },
+    {
+      "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+      "input": "touch",
+      "chart": "B",
+      "start": "ROOMING/05",
+      "routes": [
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08",
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04"
+      ],
+      "reciprocalJumps": 4,
+      "exactReturn": true,
+      "withheldFive": true,
+      "staleAndForeignRefused": true,
+      "glyphAndHipWitnesses": true,
+      "depthSequenceAllEight": true,
+      "greenSourceJoins": 0
+    },
+    {
+      "route": "Gallery",
+      "input": "keyboard",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 3"
+      ]
+    },
+    {
+      "route": "Measuring",
+      "input": "keyboard",
+      "invoker": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null,
+        null,
+        "Measuring Diorama \u00b7 TEN Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null,
+        null,
+        "Regard one station left"
+      ]
+    },
+    {
+      "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+      "input": "keyboard",
+      "chart": "B",
+      "start": "ROOMING/03",
+      "routes": [
+        "ROOMING/03",
+        "ROOMING/04",
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08",
+        "ROOMING/01",
+        "ROOMING/02"
+      ],
+      "reciprocalJumps": 4,
+      "exactReturn": true,
+      "withheldFive": true,
+      "staleAndForeignRefused": true,
+      "glyphAndHipWitnesses": true,
+      "depthSequenceAllEight": true,
+      "greenSourceJoins": 0
+    }
+  ],
+  "brooms": [
+    {
+      "route": "Gallery",
+      "input": "pointer",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 1"
+      ]
+    },
+    {
+      "route": "Measuring",
+      "input": "pointer",
+      "invoker": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null,
+        null,
+        "Measuring Diorama \u00b7 TEN Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null,
+        null,
+        "Regard one station left"
+      ]
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "pointer",
+      "chart": "A",
+      "start": "ROOMING/01",
+      "routes": [
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04",
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08"
+      ],
+      "reciprocalJumps": 4,
+      "exactReturn": true,
+      "withheldFive": true,
+      "staleAndForeignRefused": true,
+      "glyphAndHipWitnesses": true,
+      "depthSequenceAllEight": true,
+      "greenSourceJoins": 0
+    },
+    {
+      "route": "Gallery",
+      "input": "touch",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 5"
+      ]
+    },
+    {
+      "pending": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "route": "Measuring",
+      "input": "touch",
+      "invoker": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null,
+        null,
+        "Measuring Diorama \u00b7 TEN Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null,
+        null,
+        "Regard one station left"
+      ]
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "touch",
+      "chart": "B",
+      "start": "ROOMING/05",
+      "routes": [
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08",
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04"
+      ],
+      "reciprocalJumps": 4,
+      "exactReturn": true,
+      "withheldFive": true,
+      "staleAndForeignRefused": true,
+      "glyphAndHipWitnesses": true,
+      "depthSequenceAllEight": true,
+      "greenSourceJoins": 0
+    },
+    {
+      "route": "Gallery",
+      "input": "keyboard",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 3"
+      ]
+    },
+    {
+      "route": "Measuring",
+      "input": "keyboard",
+      "invoker": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null,
+        null,
+        "Measuring Diorama \u00b7 TEN Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null,
+        null,
+        "Regard one station left"
+      ]
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "input": "keyboard",
+      "chart": "B",
+      "start": "ROOMING/03",
+      "routes": [
+        "ROOMING/03",
+        "ROOMING/04",
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08",
+        "ROOMING/01",
+        "ROOMING/02"
+      ],
+      "reciprocalJumps": 4,
+      "exactReturn": true,
+      "withheldFive": true,
+      "staleAndForeignRefused": true,
+      "glyphAndHipWitnesses": true,
+      "depthSequenceAllEight": true,
+      "greenSourceJoins": 0
+    }
+  ],
+  "second": [
+    {
+      "cancel": true,
+      "firstRetained": true
+    },
+    {
+      "route": "SECOND",
+      "input": "pointer",
+      "invoker": "confirm",
+      "returned": [
+        "BODY",
+        "",
+        null,
+        null,
+        null,
+        ""
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "return",
+        null,
+        null,
+        "Return to prior view"
+      ]
+    },
+    {
+      "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+      "ordinaryOwnSuccessor": true,
+      "firstReceiptRetained": true,
+      "turn": 0
+    },
+    {
+      "cancel": true,
+      "firstRetained": true
+    },
+    {
+      "route": "SECOND",
+      "input": "touch",
+      "invoker": "confirm",
+      "returned": [
+        "BODY",
+        "",
+        null,
+        null,
+        null,
+        ""
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "return",
+        null,
+        null,
+        "Return to prior view"
+      ]
+    },
+    {
+      "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+      "ordinaryOwnSuccessor": true,
+      "firstReceiptRetained": true,
+      "turn": 0
+    },
+    {
+      "cancel": true,
+      "firstRetained": true
+    },
+    {
+      "route": "SECOND",
+      "input": "keyboard",
+      "invoker": "confirm",
+      "returned": [
+        "BODY",
+        "",
+        null,
+        null,
+        null,
+        ""
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "return",
+        null,
+        null,
+        "Return to prior view"
+      ]
+    },
+    {
+      "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+      "ordinaryOwnSuccessor": true,
+      "firstReceiptRetained": true,
+      "turn": 0
+    }
+  ],
+  "bsecond": [
+    {
+      "cancel": true,
+      "firstRetained": true
+    },
+    {
+      "route": "SECOND",
+      "input": "pointer",
+      "invoker": "confirm",
+      "returned": [
+        "BODY",
+        "",
+        null,
+        null,
+        null,
+        ""
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "return",
+        null,
+        null,
+        "Return to prior view"
+      ]
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "ordinaryOwnSuccessor": true,
+      "firstReceiptRetained": true,
+      "turn": 0
+    },
+    {
+      "cancel": true,
+      "firstRetained": true
+    },
+    {
+      "route": "SECOND",
+      "input": "touch",
+      "invoker": "confirm",
+      "returned": [
+        "BODY",
+        "",
+        null,
+        null,
+        null,
+        ""
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "return",
+        null,
+        null,
+        "Return to prior view"
+      ]
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "ordinaryOwnSuccessor": true,
+      "firstReceiptRetained": true,
+      "turn": 0
+    },
+    {
+      "cancel": true,
+      "firstRetained": true
+    },
+    {
+      "route": "SECOND",
+      "input": "keyboard",
+      "invoker": "confirm",
+      "returned": [
+        "BODY",
+        "",
+        null,
+        null,
+        null,
+        ""
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "return",
+        null,
+        null,
+        "Return to prior view"
+      ]
+    },
+    {
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "ordinaryOwnSuccessor": true,
+      "firstReceiptRetained": true,
+      "turn": 0
+    }
+  ],
+  "finalfive": [
+    {
+      "input": "pointer",
+      "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+      "held": false,
+      "visible": true,
+      "unavailable": true
+    },
+    {
+      "input": "touch",
+      "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+      "held": false,
+      "visible": true,
+      "unavailable": true
+    },
+    {
+      "input": "keyboard",
+      "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+      "held": false,
+      "visible": true,
+      "unavailable": true
+    }
+  ],
+  "bfive": [
+    {
+      "input": "pointer",
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "held": false,
+      "visible": true,
+      "unavailable": true
+    },
+    {
+      "input": "touch",
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "held": false,
+      "visible": true,
+      "unavailable": true
+    },
+    {
+      "input": "keyboard",
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "held": false,
+      "visible": true,
+      "unavailable": true
+    }
+  ],
+  "test": [
+    {
+      "input": "pointer",
+      "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+      "held": true,
+      "arms": [
+        5,
+        5
+      ],
+      "targets": 5,
+      "visible": true,
+      "unavailable": false
+    },
+    {
+      "input": "pointer",
+      "view": "flat",
+      "path": [
+        "1.324398 canvas px",
+        "1.336899 canvas px",
+        "1.350093 canvas px",
+        "1.336899 canvas px",
+        "1.324398 canvas px"
+      ],
+      "scale": "display scale 1.000",
+      "inside": true
+    },
+    {
+      "input": "pointer",
+      "view": "folded",
+      "path": [
+        "1.324398 canvas px",
+        "1.336899 canvas px",
+        "1.350093 canvas px",
+        "1.336899 canvas px",
+        "1.324398 canvas px"
+      ],
+      "scale": "display scale 1.000",
+      "inside": true
+    },
+    {
+      "input": "pointer",
+      "fixed": true
+    },
+    {
+      "input": "touch",
+      "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+      "held": true,
+      "arms": [
+        5,
+        5
+      ],
+      "targets": 5,
+      "visible": true,
+      "unavailable": false
+    },
+    {
+      "input": "touch",
+      "view": "flat",
+      "path": [
+        "1.324398 canvas px",
+        "1.336899 canvas px",
+        "1.350093 canvas px",
+        "1.336899 canvas px",
+        "1.324398 canvas px"
+      ],
+      "scale": "display scale 0.554",
+      "inside": true
+    },
+    {
+      "input": "touch",
+      "view": "folded",
+      "path": [
+        "1.324398 canvas px",
+        "1.336899 canvas px",
+        "1.350093 canvas px",
+        "1.336899 canvas px",
+        "1.324398 canvas px"
+      ],
+      "scale": "display scale 0.554",
+      "inside": true
+    },
+    {
+      "input": "touch",
+      "fixed": true
+    }
+  ],
+  "btest": [
+    {
+      "input": "pointer",
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "held": true,
+      "arms": [
+        5,
+        5
+      ],
+      "targets": 5,
+      "visible": true,
+      "unavailable": false
+    },
+    {
+      "input": "pointer",
+      "view": "flat",
+      "path": [
+        "1.324398 canvas px",
+        "1.336899 canvas px",
+        "1.350093 canvas px",
+        "1.336899 canvas px",
+        "1.324398 canvas px"
+      ],
+      "scale": "display scale 1.000",
+      "inside": true
+    },
+    {
+      "input": "pointer",
+      "view": "folded",
+      "path": [
+        "1.324398 canvas px",
+        "1.336899 canvas px",
+        "1.350093 canvas px",
+        "1.336899 canvas px",
+        "1.324398 canvas px"
+      ],
+      "scale": "display scale 1.000",
+      "inside": true
+    },
+    {
+      "input": "pointer",
+      "fixed": true
+    },
+    {
+      "input": "touch",
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "held": true,
+      "arms": [
+        5,
+        5
+      ],
+      "targets": 5,
+      "visible": true,
+      "unavailable": false
+    },
+    {
+      "input": "touch",
+      "view": "flat",
+      "path": [
+        "1.324398 canvas px",
+        "1.336899 canvas px",
+        "1.350093 canvas px",
+        "1.336899 canvas px",
+        "1.324398 canvas px"
+      ],
+      "scale": "display scale 0.554",
+      "inside": true
+    },
+    {
+      "input": "touch",
+      "view": "folded",
+      "path": [
+        "1.324398 canvas px",
+        "1.336899 canvas px",
+        "1.350093 canvas px",
+        "1.336899 canvas px",
+        "1.324398 canvas px"
+      ],
+      "scale": "display scale 0.554",
+      "inside": true
+    },
+    {
+      "input": "touch",
+      "fixed": true
+    }
+  ],
+  "k": [
+    {
+      "input": "keyboard",
+      "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+      "held": true,
+      "arms": [
+        5,
+        5
+      ],
+      "targets": 5,
+      "visible": true,
+      "unavailable": false
+    },
+    {
+      "input": "keyboard",
+      "view": "flat",
+      "path": [
+        "1.324398 canvas px",
+        "1.336899 canvas px",
+        "1.350093 canvas px",
+        "1.336899 canvas px",
+        "1.324398 canvas px"
+      ],
+      "scale": "display scale 1.000",
+      "inside": true
+    },
+    {
+      "input": "keyboard",
+      "view": "folded",
+      "path": [
+        "1.324398 canvas px",
+        "1.336899 canvas px",
+        "1.350093 canvas px",
+        "1.336899 canvas px",
+        "1.324398 canvas px"
+      ],
+      "scale": "display scale 1.000",
+      "inside": true
+    },
+    {
+      "input": "keyboard",
+      "fixed": true
+    }
+  ],
+  "bk": [
+    {
+      "input": "keyboard",
+      "build": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "held": true,
+      "arms": [
+        5,
+        5
+      ],
+      "targets": 5,
+      "visible": true,
+      "unavailable": false
+    },
+    {
+      "input": "keyboard",
+      "view": "flat",
+      "path": [
+        "1.324398 canvas px",
+        "1.336899 canvas px",
+        "1.350093 canvas px",
+        "1.336899 canvas px",
+        "1.324398 canvas px"
+      ],
+      "scale": "display scale 1.000",
+      "inside": true
+    },
+    {
+      "input": "keyboard",
+      "view": "folded",
+      "path": [
+        "1.324398 canvas px",
+        "1.336899 canvas px",
+        "1.350093 canvas px",
+        "1.336899 canvas px",
+        "1.324398 canvas px"
+      ],
+      "scale": "display scale 1.000",
+      "inside": true
+    },
+    {
+      "input": "keyboard",
+      "fixed": true
+    }
+  ]
+}
