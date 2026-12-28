@@ -1720,3 +1720,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-292 · Station 28 · Register What Stands Worked Return](gobbs-groundward-standing/cr292-bindings/register-standing-return.md) · First-opening and successor guards, existing Body and TWO–FIVE–TEN in the ordinary Card and continuing Atlas.
 
 [Gobbs CR-292 · Station 28 · Groundward SIX–FOUR–EIGHT Receiving](gobbs-groundward-standing/cr292-bindings/groundward-reciprocal-receiving.md) · Groundward, reciprocal ROOMING, four CAP candidates and exact focus Return.
+
+[Gobbs CR-292 · Station 28 · Groundward SIX–FOUR–EIGHT Worked Return](gobbs-groundward-standing/cr292-bindings/groundward-reciprocal-return.md) · Signed Groundward and CAP, 29 historical landmarks, reciprocal finite Door comparisons and exact Motor Cards focus Return.
