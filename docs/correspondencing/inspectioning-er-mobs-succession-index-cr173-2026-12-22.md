@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+- [Station 30 · EIGHT ROOMINGS Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/67408f886ba7d95862b9f2035b5de7d7107874ed/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-eight-roomings-station-30.md) · fixed Seat, owner and pin challenges. No Constructioning.
+
 - [Station 30 U13 Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b8ab7d3bebc561da307b8d745d2f223644f11ab9/docs/correspondencing/inspectioning-er-mobs-cr292-u13-center-worked-return.md) · [Invariants](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b8ab7d3bebc561da307b8d745d2f223644f11ab9/docs/architecture/constitutional-invariants/rounds/independent-cr292-u13-center/return.json) · CR-292 · All 25 A/B, +1 retained, signed limits and I → J → II → I with separate fixed-String Road trials. Installed transfer held. AT REST YELLOW · TURN ZERO.
 
 [Station 30 · U13 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5fc0ef01a6a68c8fb21c2d544a2896a4a65f21fe/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-u13-center-station-30.md) · Retain +1 for boundary review.
