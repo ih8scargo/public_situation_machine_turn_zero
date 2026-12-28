@@ -1,0 +1,3 @@
+# Station 26 · [THROUGH FIVE · Gauge Plate](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3361b0c707859d8ddc949953cc07d59ae659899b/docs/correspondencing/projectioning-mobs/cr294-five-point-airiness-26/return.md)
+
+[Live Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md#one-live-correspondencing-s-e-a-m) · CR-294 FOR Human and Medium Regarding. Hold the ROOMING Square fixed. Pivot the gold Handle until the last crescent closes at the Detent. Reverse with the same FIVE Points. Trial center and angles are illustrative. Mounted engagement and material LOCK remain HELD. AT REST YELLOW · TURN ZERO.
