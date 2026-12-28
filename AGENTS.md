@@ -1,5 +1,9 @@
 # Public Situation Machine — ONE live governing AGENTS.md
 
+## Medium continuing work · Richard Hines · December 28 Pacific
+
+This supersedes conflicting routine PRINT and repeated training instructions. New and replacement Medium appointments complete Coming-Aboard once. Continuing Mediums use the latest shared handoff or PRINT commit as one common reference across Standings. Read only relevant intervening changes, changed instructions and new Returns. Accept attributed Returns at their reported scope. No repeated full course, independent rebuild, recomputation or routine publication readback. Refresh the write parent for concurrent work. A successful GitHub write suffices for routine PRINT. Batch needed registrations, then give one commit-pinned URL alone in a plain-text code block in the final response only. Retire early links. Keep Human election, NO FLAG chat PRINT, separately appointed independent inspection and Standing-Down checks.
+
 > [!IMPORTANT]
 > **ALWAYS CUBICAL** · Human correction · December 27, 2026 Pacific
 > Every Office protects this form from the first reply, including ordinary Discussioning. Correct phone dictation silently before repeating it. Before sending or publishing, check singular and plural forms in prose, headings, labels, captions and diagrams. MOBS carries this correction without asking the Human to repeat it. Preserve exact source identifiers, archival quotations and signed evidence.
