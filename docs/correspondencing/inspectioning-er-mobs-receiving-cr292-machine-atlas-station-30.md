@@ -1,0 +1,5 @@
+# Station 30 · Independent Inspectioning-er MOBS · Machine Atlas and Letter I
+
+[PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8546a78f65be33b3d2b2b75afe1bba437a362430/docs/correspondencing/cr292-general-geometry-machine-atlas-letter-i-all-eight-2026-12-27.md) received. ZEROETH · from [Station 30 · Held Square UPSTAGING Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e17aa2f9e2b2a4b0411ffea88884ac809a02788c/docs/correspondencing/inspectioning-er-mobs-cr292-held-square-upstaging-worked-return.md) · [Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e17aa2f9e2b2a4b0411ffea88884ac809a02788c/docs/architecture/constitutional-invariants/rounds/independent-cr292-held-square-upstaging/return.json) to independent occurrence counts and source-to-screen checks. Entering Gobbs 87f1b64ca8c815d47a05ee96cc87a687d4852159 under fce9b7017697a32d69bd786f042534e0530b288c. Compare pinned CR-290 Atlas separately. No Constructioning, consolidation ahead of coverage, or inference of acquisition.
+
+AT REST YELLOW · TURN ZERO · CR-292 OPEN
