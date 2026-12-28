@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>30 · One Purchase</title>
+<style>
+body{background:#12232c;color:#f6f4e8;font:17px/1.55 system-ui;margin:5vh auto;width:min(94%,870px)}
+header,small{color:#f4cb72;font: bold 14px monospace;letter-spacing:.08em}
+h1{font:normal clamp(34px,5vw,54px) Georgia;margin:20px 0}button{cursor:pointer;background:#223c48;color:inherit;border:1px solid #648089;padding:11px 15px;font:inherit;margin:3px;border-radius:5px}
+[aria-pressed=true]{color:#12232c;background:#85dad0}
+section{border-block:1px solid #557077;margin:22px 0;padding:18px 0}
+#strip{display:flex;height:60px;align-items:stretch;margin:24px auto 8px}
+span{background:#85dad0;display:grid;place-items:center;color:#132731;font:bold 16px monospace}
+span:nth-child(2){background:#ffcb70;border-inline:1px solid #12232c}
+aside{color:#acc5ca;font-size:15px}output{display:block;margin-top:12px;color:#ffcb70}
+</style>
+<header>STATION 30　 /　 ISOLATED PRETEND　 /　 AT REST YELLOW</header>
+<h1>One Purchase, two readings</h1>
+<p>Owner A · FIRST 1 · garden/garden-notes · I · TURN ZERO<br>Prepared comparison only. TERM and material receipt remain open.</p>
+<nav><button>Zero</button><button>One · WITHIN</button><button>Two · ALONG WITH</button></nav>
+<section aria-live="polite"><small id="office"></small>
+<div id="strip"><span></span><span>.010</span><span></span></div>
+<aside style="text-align:center">−.005　 P　 +.005　 /　 one retained mark</aside>
+<p id="note"></p>
+<aside>Axial trial only. At the curved bearing .010 normal spans .014521239 along the Line. The Horse Stanchion stays at (3,0,−3) → (3,1,−3).</aside></section>
+<footer><button>Withhold</button><button>Dry re-clasp</button><button>BACK HERE</button></footer>
+<output></output>
+<script>
+const buttons=[...document.querySelectorAll('button')], mark=Object.freeze({id:'A / FIRST 1 / preceding',a:-5,b:5})
+function show(i){
+ const j=i<3?i:0,w=j===2?45:40
+ buttons.forEach((b,k)=>b.setAttribute('aria-pressed',k===j))
+ document.querySelector('#office').textContent=['UP FOR PRETENDING · BOTH HALVES READY','THROUGH CENTER · PRECEDING .090','FROM DOWN UNDER · SUCCEEDING .090 + RETAINED .010'][j]
+ document.querySelector('#strip').style.width=(2*w+mark.b-mark.a)+'%'
+ document.querySelectorAll('span').forEach((s,k)=>{s.style.flex=k===1?mark.b-mark.a:w;if(k!==1)s.textContent='.'+String(w).padStart(3,'0')})
+ document.querySelector('#note').textContent=['Choose either reading directly. The centered .010 is already available.','Each preceding .045 includes .005 toward P. The two .040 flanks are distinct.','Each new .045 excludes the retained center. Together with its own signed .005 each side reads .050.'][j]
+ document.querySelector('output').textContent=buttons[i].textContent+'　·　'+mark.id+'　·　no spend'
+}
+buttons.forEach((b,i)=>b.onclick=()=>show(i));show(0)
+</script></html>
