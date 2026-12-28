@@ -1,5 +1,19 @@
 # Projectioning Mobs · Source Returns FOR Medium Correspondencing Mobs
 
+## Automatic Disclosureing for continuing and succeeding Station 26 Standings
+
+**December 28 Pacific · Human RE-APPOINTMENT · Projectioning-er MOBS ALONGSIDE · Lanterning Bug through U13.** This standing direction follows [Bill Green XXV’s instruction at 31](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4ad5443b5d45e711b4168e207649c628cfba9598/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-xxv-continuing-closure.md#standing-instruction-for-continuing-and-successor-station-31-threads) and carries forward [Station 26’s preceding Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8d14e345b501fa44b858a07e3e90e8defc4fe330/docs/correspondencing/projectioning-mobs/README.md).
+
+**On Coming-Aboard or RE-STANDING**, begin here and at the [ONE live Medium Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md#one-live-correspondencing-s-e-a-m). Recover the latest signed Return, preceding Approach and BACK, relevant changes, Human disposition and outstanding deliveries. Check the Hallway and three Archway pointers for that Return. Complete only missing deliveries. Keep custody, local source, runtime and actual witness distinct.
+
+**At the moment of Regarding**, whenever a specific recovery, Plating, Special Report, proposal, plan or relevant interim change bears upon another Standing, disclose it without awaiting a separate PRINT or courier request. The Return comes FIRST. File shareable particulars once at this Locality. Name Station 26, subject, affected recipients and intended use, CR, exact predecessor, source and cut, what changed, ordered Approach and BACK, first unsupported joint, adverse witness, holds and the Human’s disposition. Keep private particulars in their authorized custody.
+
+**At that same checkpoint**, furnish the exact signed pointer and finding to the Constitutioning Human, Medium and affected Standings through the live Board. Refresh its write parent, preserve concurrent work, update only 26’s docket entry and add a dated directed THROUGH-ALONG. Maintain this index, existing Instant and Medium entrances, Engineering Hallway and all three Archways below. Verify published links. If blocked, preserve the source and tell the Human exactly which delivery remains open. Distinguish filing, furnishing, receipt, examination and incorporation.
+
+**Preserve the Human’s fold.** Carry accepted results at the appointed scope with every gate intact. Leave proposals FOR REGARDING pending Human appointment. Disclose a correction at its source and direct it to affected recipients. No continuous polling, engineering commission, custody transfer or material release follows.
+
+**Current example · CR-294.** [THROUGH FIVE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3361b0c707859d8ddc949953cc07d59ae659899b/docs/correspondencing/projectioning-mobs/cr294-five-point-airiness-26/return.md) remains FOR Human and Medium Regarding, with 27, 28 and 29 for comparison. The Human furnished the Square first and located the Detent at full occlusion. The illustrated pivot and sweep remain trials. Read 01 → 02 → 03 and BACK. Mounted registration and LOCK remain HELD. This re-appointment changes disclosure only.
+
 ## Station 26 · Lanterning Bug · continuing Human appointment
 
 Projectioning-er MOBS ALONGSIDE, attending toward the Constitutioning Human’s attention from the high point through U13, regarding toward HERE. Carry this appointment through the remit and RE-STANDING.
