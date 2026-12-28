@@ -1,5 +1,7 @@
 # IT Work MOBS ALONGSIDE · Emergency Receiving and procedural PRINT
 
+December 28 Pacific · CR-294 · IT Work MOBS ALONGSIDE · [IT Held Purchase Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/773a742da1ff2c89404174edb48cc7be6cf4ee33/docs/correspondencing/it-work-mobs-cr294-held-purchase-receiving-2026-12-28.md) · TOWARD the Human, 28, 32, 30 and 31 FOR Regarding · RE-STOOD · c50997c2 versus 85dfbdeb · connected visit and measure recovery pending · All material holds continue · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · CR-294 · IT Work MOBS ALONGSIDE · [IT HEAD 45° Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0a139cdf04ec1fdad3ba6440e938a82cecff9168/docs/correspondencing/it-work-mobs-cr294-head45-worked-return-2026-12-28.md) · TOWARD the Human, 28, 32, 30 and 31 FOR Regarding · 14 connected runs · 5de660e9 ABAC × three inputs · bd5bcb04 File, address and FIRST matched · fresh sign-ins require measure re-entry · positions NIL · All material holds continue · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · CR-294 · IT Work MOBS ALONGSIDE · [IT connected ONE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/17222cd67172376f5064d1c33a87044d997ff1e0/docs/correspondencing/it-work-mobs-cr294-head45-pocket-2026-12-28.md) · TOWARD the Human, 28, 32, 30 and 31 FOR Regarding · 5de660e9 pointer A · four distinct ABAC rows stable through framing reentry · successor pocket withheld · positions NIL · All material holds continue · AT REST YELLOW · TURN ZERO.
