@@ -139,7 +139,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryFramingTest d
   test "ceiling furnishes a translated finite Floor trial before either NAV-STEP", c do
     for chart <- ~w(A B) do
       assert {:ok, frame} = read(c, "ROOMING/01", %{"chart" => chart})
-      draft = put_in(frame.draft["opening"], 1.82)
+      draft = Map.put(frame.draft, "opening", 1.82)
       assert {:ok, placed} = read(c, "ROOMING/01", %{"chart" => chart, "draft" => draft})
       file = %{refusal: "exact File missing"}
       before = AtRestGalleryNav.read(c.cards, placed, file, "zero", 0)
