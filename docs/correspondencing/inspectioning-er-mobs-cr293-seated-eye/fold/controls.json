@@ -1,0 +1,5069 @@
+{
+ "PREPARED": {
+  "character": "I",
+  "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+ },
+ "ROW": [
+  {
+   "text": "",
+   "head": null,
+   "stage": "before",
+   "turn": 0,
+   "sequence": 5,
+   "marks": null,
+   "firstEqual": true,
+   "touchEqual": true
+  },
+  {
+   "text": " ",
+   "head": null,
+   "stage": "blank",
+   "turn": 0,
+   "sequence": 5,
+   "marks": 1,
+   "firstEqual": true,
+   "touchEqual": true
+  },
+  {
+   "text": " I",
+   "head": {
+    "character": " ",
+    "revision": "c4dff3e2ed6977e1b8ea1d1e9e76155155d6182f99617db7db552ca20a195657"
+   },
+   "stage": "lead",
+   "turn": 0,
+   "sequence": 5,
+   "marks": 2,
+   "firstEqual": true,
+   "touchEqual": true
+  },
+  {
+   "text": "I",
+   "head": {
+    "character": "I",
+    "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+   },
+   "stage": "beta",
+   "turn": 0,
+   "sequence": 5,
+   "marks": 1,
+   "firstEqual": true,
+   "touchEqual": true
+  },
+  {
+   "text": "I",
+   "head": {
+    "character": "I",
+    "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+   },
+   "stage": "alpha",
+   "turn": 0,
+   "sequence": 5,
+   "marks": 1,
+   "firstEqual": true,
+   "touchEqual": true
+  },
+  {
+   "text": "I",
+   "head": {
+    "character": "I",
+    "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+   },
+   "stage": "duplicate",
+   "turn": 0,
+   "sequence": 5,
+   "marks": 1,
+   "firstEqual": true,
+   "touchEqual": true
+  },
+  {
+   "text": "I\u0301",
+   "head": {
+    "character": "I",
+    "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+   },
+   "stage": "combining",
+   "turn": 0,
+   "sequence": 5,
+   "marks": 1,
+   "firstEqual": true,
+   "touchEqual": true
+  },
+  {
+   "text": "",
+   "head": {
+    "character": "I",
+    "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+   },
+   "stage": "erase",
+   "turn": 0,
+   "sequence": 5,
+   "marks": 0,
+   "firstEqual": true,
+   "touchEqual": true
+  },
+  {
+   "text": "J",
+   "head": {
+    "character": "I",
+    "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+   },
+   "stage": "next",
+   "turn": 0,
+   "sequence": 5,
+   "marks": 1,
+   "firstEqual": true,
+   "touchEqual": true
+  }
+ ],
+ "SAVES": [
+  {
+   "head": {
+    "character": "I",
+    "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+   },
+   "bearing": -5.71059313749964,
+   "sequence": 5,
+   "restored": true
+  },
+  {
+   "head": {
+    "character": "I",
+    "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+   },
+   "bearing": 26.56505117707799,
+   "sequence": 5,
+   "restored": true
+  },
+  {
+   "head": {
+    "character": "I",
+    "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+   },
+   "bearing": null,
+   "sequence": 5,
+   "restored": true
+  }
+ ],
+ "A": {
+  "circuit": [
+   {
+    "address": 0,
+    "point": [
+     1.0,
+     0.7239117953136975,
+     -3.8042244963020826
+    ]
+   },
+   {
+    "address": 1,
+    "point": [
+     1.0,
+     1.2369558976568487,
+     -2.945862248151041
+    ]
+   },
+   {
+    "address": 2,
+    "point": [
+     1.0,
+     1.7499999999999998,
+     -2.0875
+    ]
+   },
+   {
+    "address": 3,
+    "point": [
+     1.0,
+     2.2630441023431507,
+     -1.2291377518489588
+    ]
+   },
+   {
+    "address": 4,
+    "point": [
+     1.0,
+     2.7760882046863022,
+     -0.37077550369791723
+    ]
+   },
+   {
+    "address": 5,
+    "point": [
+     2.0,
+     2.7760882046863022,
+     -0.37077550369791723
+    ]
+   },
+   {
+    "address": 6,
+    "point": [
+     3.0,
+     2.7760882046863022,
+     -0.37077550369791723
+    ]
+   },
+   {
+    "address": 7,
+    "point": [
+     4.0,
+     2.7760882046863022,
+     -0.37077550369791723
+    ]
+   },
+   {
+    "address": 8,
+    "point": [
+     5.0,
+     2.7760882046863022,
+     -0.37077550369791723
+    ]
+   },
+   {
+    "address": 9,
+    "point": [
+     5.0,
+     2.263044102343151,
+     -1.2291377518489586
+    ]
+   },
+   {
+    "address": 10,
+    "point": [
+     5.0,
+     1.75,
+     -2.0875
+    ]
+   },
+   {
+    "address": 11,
+    "point": [
+     5.0,
+     1.2369558976568489,
+     -2.945862248151041
+    ]
+   },
+   {
+    "address": 12,
+    "point": [
+     5.0,
+     0.7239117953136975,
+     -3.8042244963020826
+    ]
+   },
+   {
+    "address": 13,
+    "point": [
+     4.0,
+     0.7239117953136975,
+     -3.8042244963020826
+    ]
+   },
+   {
+    "address": 14,
+    "point": [
+     3.0,
+     0.7239117953136975,
+     -3.8042244963020826
+    ]
+   },
+   {
+    "address": 15,
+    "point": [
+     2.0,
+     0.7239117953136975,
+     -3.8042244963020826
+    ]
+   },
+   {
+    "address": 16,
+    "point": [
+     1.0,
+     0.7239117953136975,
+     -3.8042244963020826
+    ]
+   }
+  ],
+  "center": [
+   3,
+   1.75,
+   -2.0875
+  ],
+  "face": {
+   "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+   "receiver": null,
+   "corners": [
+    [
+     1.0,
+     0.7239117953136975,
+     -3.8042244963020826
+    ],
+    [
+     5.0,
+     0.7239117953136975,
+     -3.8042244963020826
+    ],
+    [
+     5.0,
+     2.7760882046863022,
+     -0.37077550369791723
+    ],
+    [
+     1.0,
+     2.7760882046863022,
+     -0.37077550369791723
+    ]
+   ]
+  },
+  "detent": {
+   "tail": [
+    0.0375,
+    -0.02,
+    0
+   ],
+   "samples": [
+    {
+     "head": [
+      0.075,
+      -0.025,
+      0
+     ],
+     "fraction": 0,
+     "separation": 0.03783186487605389,
+     "bisector": 23.253717879387487,
+     "edge_correction": -0.03,
+     "folded_head": [
+      2.0749992677562297,
+      1.9749992677562291,
+      0.0002705980500730996
+     ]
+    },
+    {
+     "head": [
+      0.075,
+      -0.02391304347826087,
+      0
+     ],
+     "fraction": 0.5,
+     "separation": 0.03770360605118243,
+     "bisector": 22.878439481205355,
+     "edge_correction": -0.03217391304347826,
+     "folded_head": [
+      2.0749992518378866,
+      1.9760862083596256,
+      0.00027648061637903707
+     ]
+    },
+    {
+     "head": [
+      0.075,
+      -0.02282608695652174,
+      0
+     ],
+     "fraction": 1,
+     "separation": 0.037606339458737835,
+     "bisector": 22.5,
+     "edge_correction": -0.03434782608695652,
+     "folded_head": [
+      2.074999235919544,
+      1.977173148963022,
+      0.00028236318268497283
+     ]
+    }
+   ],
+   "folded_tail": [
+    2.0374997437146805,
+    1.9799997437146803,
+    9.47093175255853e-05
+   ],
+   "sense": 1
+  },
+  "owners": [
+   {
+    "role": "receiving",
+    "purchasing": null,
+    "halves": [
+     {
+      "office": "HALF FOR HERE TOWARD CENTER",
+      "first_missing": "Acquired previous TOWARD to successor FROM, ordered PIN/TAIL and Road support.",
+      "endpoints": null,
+      "support": null
+     },
+     {
+      "office": "HALF FOR OVER ACROSS FROM CENTER",
+      "first_missing": "Acquired previous TOWARD to successor FROM, ordered PIN/TAIL and Road support.",
+      "endpoints": null,
+      "support": null
+     }
+    ],
+    "cob_count": 1,
+    "toes": [
+     {
+      "office": "Leading Toe",
+      "point": null,
+      "first_missing": "Owner-local ordered Toe source and supported contact on the same occurrence.",
+      "support": null
+     },
+     {
+      "office": "Trailing Toe",
+      "point": null,
+      "first_missing": "Owner-local ordered Toe source and supported contact on the same occurrence.",
+      "support": null
+     }
+    ]
+   },
+   {
+    "role": "reciprocal",
+    "purchasing": null,
+    "halves": [
+     {
+      "office": "HALF FOR HERE TOWARD CENTER",
+      "first_missing": "Acquired previous TOWARD to successor FROM, ordered PIN/TAIL and Road support.",
+      "endpoints": null,
+      "support": null
+     },
+     {
+      "office": "HALF FOR OVER ACROSS FROM CENTER",
+      "first_missing": "Acquired previous TOWARD to successor FROM, ordered PIN/TAIL and Road support.",
+      "endpoints": null,
+      "support": null
+     }
+    ],
+    "cob_count": 1,
+    "toes": [
+     {
+      "office": "Leading Toe",
+      "point": null,
+      "first_missing": "Owner-local ordered Toe source and supported contact on the same occurrence.",
+      "support": null
+     },
+     {
+      "office": "Trailing Toe",
+      "point": null,
+      "first_missing": "Owner-local ordered Toe source and supported contact on the same occurrence.",
+      "support": null
+     }
+    ]
+   }
+  ],
+  "squares": [
+   {
+    "id": "grounded-HERE",
+    "source": "lawful-relationings.json#/squares",
+    "office": "FROM OUT OF THE GROUND FROM HERE",
+    "corners": [
+     [
+      1,
+      0,
+      -1
+     ],
+     [
+      5,
+      0,
+      -1
+     ],
+     [
+      5,
+      0,
+      -5
+     ],
+     [
+      1,
+      0,
+      -5
+     ]
+    ]
+   },
+   {
+    "id": "constitutional:HERE",
+    "source": "lawful-relationings.json#/squares",
+    "office": "UP OVER ACROSS FROM HERE",
+    "corners": [
+     [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     [
+      5,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ]
+    ]
+   },
+   {
+    "id": "monitor-FOUR-projected-HERE",
+    "source": "lawful-relationings.json#/squares",
+    "office": "HERE HERE \u00b7 transverse purchase",
+    "corners": [
+     [
+      1,
+      0.3999999999999999,
+      -1
+     ],
+     [
+      5,
+      0.3999999999999999,
+      -1
+     ],
+     [
+      5,
+      4.4,
+      -1
+     ],
+     [
+      1,
+      4.4,
+      -1
+     ]
+    ]
+   },
+   {
+    "id": "field-side",
+    "source": "lawful-relationings.json#/squares",
+    "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+    "corners": [
+     [
+      1,
+      4.466724496302083,
+      -2.1135882046863026
+     ],
+     [
+      5,
+      4.466724496302083,
+      -2.1135882046863026
+     ],
+     [
+      5,
+      1.0332755036979173,
+      -0.06141179531369745
+     ],
+     [
+      1,
+      1.0332755036979173,
+      -0.06141179531369745
+     ]
+    ]
+   }
+  ],
+  "rail": [
+   {
+    "total": 6,
+    "path": [
+     [
+      3,
+      1.0999999999999999,
+      -3.175
+     ],
+     [
+      3.380393222300872,
+      1.4441458618106275,
+      -2.863769181753831
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     0,
+     0.6
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      1.97,
+      3.91,
+      -1.0
+     ],
+     "direction": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "toward": [
+      3,
+      0,
+      -3
+     ],
+     "away": [
+      3,
+      1.63,
+      -3
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/here/0",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      3.380393222300872,
+      1.4441458618106275,
+      -2.863769181753831
+     ],
+     [
+      3.7607864446017443,
+      1.788291723621255,
+      -2.552538363507663
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     0.6,
+     1.2
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      1.97,
+      3.91,
+      -1.0
+     ],
+     "direction": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "toward": [
+      3,
+      0,
+      -3
+     ],
+     "away": [
+      3,
+      1.63,
+      -3
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/here/1",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      3.7607864446017443,
+      1.788291723621255,
+      -2.552538363507663
+     ],
+     [
+      4.141179666902617,
+      2.132437585431883,
+      -2.241307545261494
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     1.2,
+     1.8
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      1.97,
+      3.91,
+      -1.0
+     ],
+     "direction": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "toward": [
+      3,
+      0,
+      -3
+     ],
+     "away": [
+      3,
+      1.63,
+      -3
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/here/2",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      4.141179666902617,
+      2.132437585431883,
+      -2.241307545261494
+     ],
+     [
+      4.5215728892034885,
+      2.4765834472425103,
+      -1.9300767270153258
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     1.8,
+     2.4
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      1.97,
+      3.91,
+      -1.0
+     ],
+     "direction": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "toward": [
+      3,
+      0,
+      -3
+     ],
+     "away": [
+      3,
+      1.63,
+      -3
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/here/3",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      4.5215728892034885,
+      2.4765834472425103,
+      -1.9300767270153258
+     ],
+     [
+      4.901966111504361,
+      2.820729309053138,
+      -1.6188459087691571
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     2.4,
+     3
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      1.97,
+      3.91,
+      -1.0
+     ],
+     "direction": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "toward": [
+      3,
+      0,
+      -3
+     ],
+     "away": [
+      3,
+      1.63,
+      -3
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/here/4",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      4.901966111504361,
+      2.820729309053138,
+      -1.6188459087691571
+     ],
+     [
+      5.282359333805234,
+      3.164875170863766,
+      -1.3076150905229886
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     3,
+     3.6
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      1.97,
+      3.91,
+      -1.0
+     ],
+     "direction": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "toward": [
+      3,
+      0,
+      -3
+     ],
+     "away": [
+      3,
+      1.63,
+      -3
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/here/5",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      5.282359333805234,
+      3.164875170863766,
+      -1.3076150905229886
+     ],
+     [
+      5.662752556106106,
+      3.5090210326743936,
+      -0.9963842722768201
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     3.6,
+     4.2
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      1.97,
+      3.91,
+      -1.0
+     ],
+     "direction": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "toward": [
+      3,
+      0,
+      -3
+     ],
+     "away": [
+      3,
+      1.63,
+      -3
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/here/6",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      5.662752556106106,
+      3.5090210326743936,
+      -0.9963842722768201
+     ],
+     [
+      6.043145778406978,
+      3.853166894485021,
+      -0.6851534540306519
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     4.2,
+     4.8
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      1.97,
+      3.91,
+      -1.0
+     ],
+     "direction": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "toward": [
+      3,
+      0,
+      -3
+     ],
+     "away": [
+      3,
+      1.63,
+      -3
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/here/7",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      6.043145778406978,
+      3.853166894485021,
+      -0.6851534540306519
+     ],
+     [
+      6.4235390007078506,
+      4.1973127562956485,
+      -0.37392263578448315
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     4.8,
+     5.4
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      1.97,
+      3.91,
+      -1.0
+     ],
+     "direction": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "toward": [
+      3,
+      0,
+      -3
+     ],
+     "away": [
+      3,
+      1.63,
+      -3
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/here/8",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      6.4235390007078506,
+      4.1973127562956485,
+      -0.37392263578448315
+     ],
+     [
+      6.803932223008722,
+      4.541458618106276,
+      -0.06269181753831443
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     5.4,
+     6
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      1.97,
+      3.91,
+      -1.0
+     ],
+     "direction": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "toward": [
+      3,
+      0,
+      -3
+     ],
+     "away": [
+      3,
+      1.63,
+      -3
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/here/9",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   }
+  ],
+  "folds": [
+   {
+    "after": [
+     [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     [
+      5.0,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ]
+    ],
+    "basis": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0.5130441023431512,
+      0.8583622481510413
+     ],
+     [
+      0,
+      -0.8583622481510413,
+      0.5130441023431512
+     ]
+    ],
+    "upper_right": {
+     "local": [
+      4.0,
+      4.0,
+      0.0
+     ],
+     "signed": [
+      5.0,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "departure": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "local_departure": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "inverse_residual": 1.3506446028928519e-15,
+    "material_effect": "none",
+    "mounted_hinge": null,
+    "squares": [
+     {
+      "id": "square/0/0",
+      "side": "fixed",
+      "center": [
+       1.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/1/0",
+      "side": "fixed",
+      "center": [
+       2.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/2/0",
+      "side": "fixed",
+      "center": [
+       3.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/3/0",
+      "side": "split",
+      "center": [
+       4.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/0/1",
+      "side": "fixed",
+      "center": [
+       1.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/1/1",
+      "side": "fixed",
+      "center": [
+       2.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/2/1",
+      "side": "split",
+      "center": [
+       3.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/3/1",
+      "side": "moving",
+      "center": [
+       4.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/0/2",
+      "side": "fixed",
+      "center": [
+       1.5,
+       2.006522051171576,
+       -1.6583188759244791
+      ]
+     },
+     {
+      "id": "square/1/2",
+      "side": "split",
+      "center": [
+       2.5,
+       2.006522051171576,
+       -1.6583188759244791
+      ]
+     },
+     {
+      "id": "square/2/2",
+      "side": "moving",
+      "center": [
+       3.5,
+       2.006522051171576,
+       -1.6583188759244794
+      ]
+     },
+     {
+      "id": "square/3/2",
+      "side": "moving",
+      "center": [
+       4.5,
+       2.006522051171576,
+       -1.6583188759244794
+      ]
+     },
+     {
+      "id": "square/0/3",
+      "side": "split",
+      "center": [
+       1.5,
+       2.519566153514727,
+       -0.799956627773438
+      ]
+     },
+     {
+      "id": "square/1/3",
+      "side": "moving",
+      "center": [
+       2.5,
+       2.519566153514727,
+       -0.799956627773438
+      ]
+     },
+     {
+      "id": "square/2/3",
+      "side": "moving",
+      "center": [
+       3.5,
+       2.519566153514727,
+       -0.799956627773438
+      ]
+     },
+     {
+      "id": "square/3/3",
+      "side": "moving",
+      "center": [
+       4.5,
+       2.519566153514727,
+       -0.799956627773438
+      ]
+     }
+    ],
+    "acquired_face": null,
+    "angle": 0
+   },
+   {
+    "after": [
+     [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     [
+      4.732050807568877,
+      1.4247109190176424,
+      0.12478095272586298
+     ],
+     [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ]
+    ],
+    "basis": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0.5130441023431512,
+      0.8583622481510413
+     ],
+     [
+      0,
+      -0.8583622481510413,
+      0.5130441023431512
+     ]
+    ],
+    "upper_right": {
+     "local": [
+      3.732050807568877,
+      3.7320508075688776,
+      1.4142135623730947
+     ],
+     "signed": [
+      4.732050807568877,
+      1.4247109190176424,
+      0.12478095272586298
+     ],
+     "departure": [
+      -0.26794919243112325,
+      -1.3513772856686599,
+      0.4955564564237802
+     ],
+     "local_departure": [
+      -0.2679491924311228,
+      -0.26794919243112236,
+      1.4142135623730947
+     ]
+    },
+    "inverse_residual": 1.4217791915866692e-15,
+    "material_effect": "none",
+    "mounted_hinge": null,
+    "squares": [
+     {
+      "id": "square/0/0",
+      "side": "fixed",
+      "center": [
+       1.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/1/0",
+      "side": "fixed",
+      "center": [
+       2.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/2/0",
+      "side": "fixed",
+      "center": [
+       3.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/3/0",
+      "side": "split",
+      "center": [
+       4.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/0/1",
+      "side": "fixed",
+      "center": [
+       1.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/1/1",
+      "side": "fixed",
+      "center": [
+       2.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/2/1",
+      "side": "split",
+      "center": [
+       3.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/3/1",
+      "side": "moving",
+      "center": [
+       4.433012701892219,
+       1.1556336274112593,
+       -2.3927920099695754
+      ]
+     },
+     {
+      "id": "square/0/2",
+      "side": "fixed",
+      "center": [
+       1.5,
+       2.006522051171576,
+       -1.6583188759244791
+      ]
+     },
+     {
+      "id": "square/1/2",
+      "side": "split",
+      "center": [
+       2.5,
+       2.006522051171576,
+       -1.6583188759244791
+      ]
+     },
+     {
+      "id": "square/2/2",
+      "side": "moving",
+      "center": [
+       3.4330127018922196,
+       1.6686777297544109,
+       -1.5344297618185343
+      ]
+     },
+     {
+      "id": "square/3/2",
+      "side": "moving",
+      "center": [
+       4.366025403784439,
+       1.3308334083372455,
+       -1.410540647712589
+      ]
+     },
+     {
+      "id": "square/0/3",
+      "side": "split",
+      "center": [
+       1.5,
+       2.519566153514727,
+       -0.799956627773438
+      ]
+     },
+     {
+      "id": "square/1/3",
+      "side": "moving",
+      "center": [
+       2.4330127018922196,
+       2.181721832097562,
+       -0.676067513667493
+      ]
+     },
+     {
+      "id": "square/2/3",
+      "side": "moving",
+      "center": [
+       3.3660254037844384,
+       1.8438775106803968,
+       -0.5521783995615477
+      ]
+     },
+     {
+      "id": "square/3/3",
+      "side": "moving",
+      "center": [
+       4.299038105676658,
+       1.506033189263232,
+       -0.42828928545560296
+      ]
+     }
+    ],
+    "acquired_face": null,
+    "angle": 30
+   },
+   {
+    "after": [
+     [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     [
+      4.414213562373095,
+      0.7588294313271327,
+      0.15249573745056555
+     ],
+     [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ]
+    ],
+    "basis": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0.5130441023431512,
+      0.8583622481510413
+     ],
+     [
+      0,
+      -0.8583622481510413,
+      0.5130441023431512
+     ]
+    ],
+    "upper_right": {
+     "local": [
+      3.414213562373095,
+      3.4142135623730954,
+      1.9999999999999996
+     ],
+     "signed": [
+      4.414213562373095,
+      0.7588294313271327,
+      0.15249573745056555
+     ],
+     "departure": [
+      -0.5857864376269051,
+      -2.0172587733591696,
+      0.5232712411484828
+     ],
+     "local_departure": [
+      -0.5857864376269051,
+      -0.5857864376269046,
+      1.9999999999999996
+     ]
+    },
+    "inverse_residual": 1.4432899320127035e-15,
+    "material_effect": "none",
+    "mounted_hinge": null,
+    "squares": [
+     {
+      "id": "square/0/0",
+      "side": "fixed",
+      "center": [
+       1.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/1/0",
+      "side": "fixed",
+      "center": [
+       2.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/2/0",
+      "side": "fixed",
+      "center": [
+       3.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/3/0",
+      "side": "split",
+      "center": [
+       4.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/0/1",
+      "side": "fixed",
+      "center": [
+       1.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/1/1",
+      "side": "fixed",
+      "center": [
+       2.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/2/1",
+      "side": "split",
+      "center": [
+       3.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/3/1",
+      "side": "moving",
+      "center": [
+       4.353553390593273,
+       0.989163255488632,
+       -2.3858633137883998
+      ]
+     },
+     {
+      "id": "square/0/2",
+      "side": "fixed",
+      "center": [
+       1.5,
+       2.006522051171576,
+       -1.6583188759244791
+      ]
+     },
+     {
+      "id": "square/1/2",
+      "side": "split",
+      "center": [
+       2.5,
+       2.006522051171576,
+       -1.6583188759244791
+      ]
+     },
+     {
+      "id": "square/2/2",
+      "side": "moving",
+      "center": [
+       3.353553390593274,
+       1.5022073578317832,
+       -1.5275010656373584
+      ]
+     },
+     {
+      "id": "square/3/2",
+      "side": "moving",
+      "center": [
+       4.207106781186548,
+       0.9978926644919908,
+       -1.3966832553502375
+      ]
+     },
+     {
+      "id": "square/0/3",
+      "side": "split",
+      "center": [
+       1.5,
+       2.519566153514727,
+       -0.799956627773438
+      ]
+     },
+     {
+      "id": "square/1/3",
+      "side": "moving",
+      "center": [
+       2.353553390593274,
+       2.0152514601749347,
+       -0.6691388174863171
+      ]
+     },
+     {
+      "id": "square/2/3",
+      "side": "moving",
+      "center": [
+       3.2071067811865475,
+       1.5109367668351419,
+       -0.5383210071991966
+      ]
+     },
+     {
+      "id": "square/3/3",
+      "side": "moving",
+      "center": [
+       4.060660171779821,
+       1.0066220734953493,
+       -0.4075031969120759
+      ]
+     }
+    ],
+    "acquired_face": null,
+    "angle": 45
+   },
+   {
+    "after": [
+     [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     [
+      4.0,
+      0.16049457990486715,
+      0.027558514435993553
+     ],
+     [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ]
+    ],
+    "basis": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0.5130441023431512,
+      0.8583622481510413
+     ],
+     [
+      0,
+      -0.8583622481510413,
+      0.5130441023431512
+     ]
+    ],
+    "upper_right": {
+     "local": [
+      3.0,
+      3.0000000000000004,
+      2.449489742783178
+     ],
+     "signed": [
+      4.0,
+      0.16049457990486715,
+      0.027558514435993553
+     ],
+     "departure": [
+      -1.0,
+      -2.615593624781435,
+      0.3983340181339108
+     ],
+     "local_departure": [
+      -1.0,
+      -0.9999999999999996,
+      2.449489742783178
+     ]
+    },
+    "inverse_residual": 1.6354606405429e-15,
+    "material_effect": "none",
+    "mounted_hinge": null,
+    "squares": [
+     {
+      "id": "square/0/0",
+      "side": "fixed",
+      "center": [
+       1.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/1/0",
+      "side": "fixed",
+      "center": [
+       2.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/2/0",
+      "side": "fixed",
+      "center": [
+       3.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/3/0",
+      "side": "split",
+      "center": [
+       4.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/0/1",
+      "side": "fixed",
+      "center": [
+       1.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/1/1",
+      "side": "fixed",
+      "center": [
+       2.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/2/1",
+      "side": "split",
+      "center": [
+       3.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/3/1",
+      "side": "moving",
+      "center": [
+       4.25,
+       0.8395795426330656,
+       -2.4170976195420426
+      ]
+     },
+     {
+      "id": "square/0/2",
+      "side": "fixed",
+      "center": [
+       1.5,
+       2.006522051171576,
+       -1.6583188759244791
+      ]
+     },
+     {
+      "id": "square/1/2",
+      "side": "split",
+      "center": [
+       2.5,
+       2.006522051171576,
+       -1.6583188759244791
+      ]
+     },
+     {
+      "id": "square/2/2",
+      "side": "moving",
+      "center": [
+       3.25,
+       1.3526236449762168,
+       -1.5587353713910015
+      ]
+     },
+     {
+      "id": "square/3/2",
+      "side": "moving",
+      "center": [
+       4.0,
+       0.698725238780858,
+       -1.4591518668575236
+      ]
+     },
+     {
+      "id": "square/0/3",
+      "side": "split",
+      "center": [
+       1.5,
+       2.519566153514727,
+       -0.799956627773438
+      ]
+     },
+     {
+      "id": "square/1/3",
+      "side": "moving",
+      "center": [
+       2.25,
+       1.865667747319368,
+       -0.7003731232399601
+      ]
+     },
+     {
+      "id": "square/2/3",
+      "side": "moving",
+      "center": [
+       3.0,
+       1.2117693411240091,
+       -0.6007896187064825
+      ]
+     },
+     {
+      "id": "square/3/3",
+      "side": "moving",
+      "center": [
+       3.75,
+       0.5578709349286505,
+       -0.5012061141730046
+      ]
+     }
+    ],
+    "acquired_face": null,
+    "angle": 60
+   },
+   {
+    "after": [
+     [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     [
+      2.9999999999999996,
+      -0.6778150655285251,
+      -0.6363921447415704
+     ],
+     [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ]
+    ],
+    "basis": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0.5130441023431512,
+      0.8583622481510413
+     ],
+     [
+      0,
+      -0.8583622481510413,
+      0.5130441023431512
+     ]
+    ],
+    "upper_right": {
+     "local": [
+      1.9999999999999996,
+      2.000000000000001,
+      2.82842712474619
+     ],
+     "signed": [
+      2.9999999999999996,
+      -0.6778150655285251,
+      -0.6363921447415704
+     ],
+     "departure": [
+      -2.0000000000000004,
+      -3.4539032702148273,
+      -0.2656166410436531
+     ],
+     "local_departure": [
+      -2.0000000000000004,
+      -1.9999999999999991,
+      2.82842712474619
+     ]
+    },
+    "inverse_residual": 3.4687178473246793e-15,
+    "material_effect": "none",
+    "mounted_hinge": null,
+    "squares": [
+     {
+      "id": "square/0/0",
+      "side": "fixed",
+      "center": [
+       1.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/1/0",
+      "side": "fixed",
+      "center": [
+       2.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/2/0",
+      "side": "fixed",
+      "center": [
+       3.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/3/0",
+      "side": "split",
+      "center": [
+       4.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/0/1",
+      "side": "fixed",
+      "center": [
+       1.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/1/1",
+      "side": "fixed",
+      "center": [
+       2.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/2/1",
+      "side": "split",
+      "center": [
+       3.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/3/1",
+      "side": "moving",
+      "center": [
+       3.9999999999999987,
+       0.630002131274718,
+       -2.5830852843364327
+      ]
+     },
+     {
+      "id": "square/0/2",
+      "side": "fixed",
+      "center": [
+       1.5,
+       2.006522051171576,
+       -1.6583188759244791
+      ]
+     },
+     {
+      "id": "square/1/2",
+      "side": "split",
+      "center": [
+       2.5,
+       2.006522051171576,
+       -1.6583188759244791
+      ]
+     },
+     {
+      "id": "square/2/2",
+      "side": "moving",
+      "center": [
+       2.999999999999999,
+       1.143046233617869,
+       -1.724723036185392
+      ]
+     },
+     {
+      "id": "square/3/2",
+      "side": "moving",
+      "center": [
+       3.499999999999999,
+       0.2795704160641621,
+       -1.7911271964463054
+      ]
+     },
+     {
+      "id": "square/0/3",
+      "side": "split",
+      "center": [
+       1.5,
+       2.519566153514727,
+       -0.799956627773438
+      ]
+     },
+     {
+      "id": "square/1/3",
+      "side": "moving",
+      "center": [
+       1.9999999999999998,
+       1.65609033596102,
+       -0.8663607880343511
+      ]
+     },
+     {
+      "id": "square/2/3",
+      "side": "moving",
+      "center": [
+       2.4999999999999996,
+       0.7926145184073132,
+       -0.9327649482952645
+      ]
+     },
+     {
+      "id": "square/3/3",
+      "side": "moving",
+      "center": [
+       2.9999999999999996,
+       -0.07086129914639361,
+       -0.9991691085561774
+      ]
+     }
+    ],
+    "acquired_face": null,
+    "angle": 90
+   },
+   {
+    "after": [
+     [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     [
+      2.9999999999999996,
+      4.1778150655285256,
+      -3.5386078552584284
+     ],
+     [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ]
+    ],
+    "basis": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0.5130441023431512,
+      0.8583622481510413
+     ],
+     [
+      0,
+      -0.8583622481510413,
+      0.5130441023431512
+     ]
+    ],
+    "upper_right": {
+     "local": [
+      1.9999999999999996,
+      2.000000000000001,
+      -2.82842712474619
+     ],
+     "signed": [
+      2.9999999999999996,
+      4.1778150655285256,
+      -3.5386078552584284
+     ],
+     "departure": [
+      -2.0000000000000004,
+      1.4017268608422233,
+      -3.167832351560511
+     ],
+     "local_departure": [
+      -2.0000000000000004,
+      -1.9999999999999991,
+      -2.82842712474619
+     ]
+    },
+    "inverse_residual": 3.4687178473246793e-15,
+    "material_effect": "none",
+    "mounted_hinge": null,
+    "squares": [
+     {
+      "id": "square/0/0",
+      "side": "fixed",
+      "center": [
+       1.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/1/0",
+      "side": "fixed",
+      "center": [
+       2.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/2/0",
+      "side": "fixed",
+      "center": [
+       3.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/3/0",
+      "side": "split",
+      "center": [
+       4.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/0/1",
+      "side": "fixed",
+      "center": [
+       1.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/1/1",
+      "side": "fixed",
+      "center": [
+       2.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/2/1",
+      "side": "split",
+      "center": [
+       3.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/3/1",
+      "side": "moving",
+      "center": [
+       3.9999999999999987,
+       1.8439096640389807,
+       -3.3086392119656476
+      ]
+     },
+     {
+      "id": "square/0/2",
+      "side": "fixed",
+      "center": [
+       1.5,
+       2.006522051171576,
+       -1.6583188759244791
+      ]
+     },
+     {
+      "id": "square/1/2",
+      "side": "split",
+      "center": [
+       2.5,
+       2.006522051171576,
+       -1.6583188759244791
+      ]
+     },
+     {
+      "id": "square/2/2",
+      "side": "moving",
+      "center": [
+       2.999999999999999,
+       2.356953766382132,
+       -2.4502769638146065
+      ]
+     },
+     {
+      "id": "square/3/2",
+      "side": "moving",
+      "center": [
+       3.499999999999999,
+       2.707385481592688,
+       -3.2422350517047342
+      ]
+     },
+     {
+      "id": "square/0/3",
+      "side": "split",
+      "center": [
+       1.5,
+       2.519566153514727,
+       -0.799956627773438
+      ]
+     },
+     {
+      "id": "square/1/3",
+      "side": "moving",
+      "center": [
+       1.9999999999999998,
+       2.8699978687252825,
+       -1.5919147156635658
+      ]
+     },
+     {
+      "id": "square/2/3",
+      "side": "moving",
+      "center": [
+       2.4999999999999996,
+       3.2204295839358386,
+       -2.383872803553693
+      ]
+     },
+     {
+      "id": "square/3/3",
+      "side": "moving",
+      "center": [
+       2.9999999999999996,
+       3.570861299146394,
+       -3.1758308914438214
+      ]
+     }
+    ],
+    "acquired_face": null,
+    "angle": -90
+   },
+   {
+    "after": [
+     [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+     ],
+     [
+      5.0,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+     ]
+    ],
+    "basis": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0.5130441023431512,
+      0.8583622481510413
+     ],
+     [
+      0,
+      -0.8583622481510413,
+      0.5130441023431512
+     ]
+    ],
+    "upper_right": {
+     "local": [
+      4.0,
+      4.0,
+      0.0
+     ],
+     "signed": [
+      5.0,
+      2.7760882046863022,
+      -0.37077550369791723
+     ],
+     "departure": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "local_departure": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "inverse_residual": 1.3506446028928519e-15,
+    "material_effect": "none",
+    "mounted_hinge": null,
+    "squares": [
+     {
+      "id": "square/0/0",
+      "side": "fixed",
+      "center": [
+       1.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/1/0",
+      "side": "fixed",
+      "center": [
+       2.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/2/0",
+      "side": "fixed",
+      "center": [
+       3.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/3/0",
+      "side": "split",
+      "center": [
+       4.5,
+       0.9804338464852731,
+       -3.375043372226562
+      ]
+     },
+     {
+      "id": "square/0/1",
+      "side": "fixed",
+      "center": [
+       1.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/1/1",
+      "side": "fixed",
+      "center": [
+       2.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/2/1",
+      "side": "split",
+      "center": [
+       3.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/3/1",
+      "side": "moving",
+      "center": [
+       4.5,
+       1.4934779488284244,
+       -2.5166811240755207
+      ]
+     },
+     {
+      "id": "square/0/2",
+      "side": "fixed",
+      "center": [
+       1.5,
+       2.006522051171576,
+       -1.6583188759244791
+      ]
+     },
+     {
+      "id": "square/1/2",
+      "side": "split",
+      "center": [
+       2.5,
+       2.006522051171576,
+       -1.6583188759244791
+      ]
+     },
+     {
+      "id": "square/2/2",
+      "side": "moving",
+      "center": [
+       3.5,
+       2.006522051171576,
+       -1.6583188759244794
+      ]
+     },
+     {
+      "id": "square/3/2",
+      "side": "moving",
+      "center": [
+       4.5,
+       2.006522051171576,
+       -1.6583188759244794
+      ]
+     },
+     {
+      "id": "square/0/3",
+      "side": "split",
+      "center": [
+       1.5,
+       2.519566153514727,
+       -0.799956627773438
+      ]
+     },
+     {
+      "id": "square/1/3",
+      "side": "moving",
+      "center": [
+       2.5,
+       2.519566153514727,
+       -0.799956627773438
+      ]
+     },
+     {
+      "id": "square/2/3",
+      "side": "moving",
+      "center": [
+       3.5,
+       2.519566153514727,
+       -0.799956627773438
+      ]
+     },
+     {
+      "id": "square/3/3",
+      "side": "moving",
+      "center": [
+       4.5,
+       2.519566153514727,
+       -0.799956627773438
+      ]
+     }
+    ],
+    "acquired_face": null,
+    "angle": 0
+   }
+  ],
+  "mounted": null,
+  "transverse": {
+   "offices": [
+    "Outer supporting U",
+    "Middle curved Regarding U",
+    "Within-U straight carrier"
+   ],
+   "actual_return": null,
+   "common_mount": null,
+   "half_turn": 180,
+   "phases": [
+    "Before RE-STEPPING \u00b7 Valve Collar",
+    "After RE-STEPPING \u00b7 Seat-back / Sounding Cup"
+   ],
+   "pretend_region": 45,
+   "real_return_bearing": 135
+  }
+ },
+ "B": {
+  "circuit": [
+   {
+    "address": 0,
+    "point": [
+     4.0,
+     1.215775503697917,
+     -0.3239117953136976
+    ]
+   },
+   {
+    "address": 1,
+    "point": [
+     4.0,
+     2.0741377518489585,
+     -0.8369558976568487
+    ]
+   },
+   {
+    "address": 2,
+    "point": [
+     4.0,
+     2.9324999999999997,
+     -1.3499999999999999
+    ]
+   },
+   {
+    "address": 3,
+    "point": [
+     4.0,
+     3.790862248151041,
+     -1.863044102343151
+    ]
+   },
+   {
+    "address": 4,
+    "point": [
+     4.0,
+     4.649224496302082,
+     -2.3760882046863023
+    ]
+   },
+   {
+    "address": 5,
+    "point": [
+     5.0,
+     4.649224496302082,
+     -2.3760882046863023
+    ]
+   },
+   {
+    "address": 6,
+    "point": [
+     6.0,
+     4.649224496302082,
+     -2.3760882046863023
+    ]
+   },
+   {
+    "address": 7,
+    "point": [
+     7.0,
+     4.649224496302082,
+     -2.3760882046863023
+    ]
+   },
+   {
+    "address": 8,
+    "point": [
+     8.0,
+     4.649224496302082,
+     -2.3760882046863023
+    ]
+   },
+   {
+    "address": 9,
+    "point": [
+     8.0,
+     3.790862248151041,
+     -1.8630441023431512
+    ]
+   },
+   {
+    "address": 10,
+    "point": [
+     8.0,
+     2.9324999999999997,
+     -1.35
+    ]
+   },
+   {
+    "address": 11,
+    "point": [
+     8.0,
+     2.0741377518489585,
+     -0.836955897656849
+    ]
+   },
+   {
+    "address": 12,
+    "point": [
+     8.0,
+     1.215775503697917,
+     -0.3239117953136976
+    ]
+   },
+   {
+    "address": 13,
+    "point": [
+     7.0,
+     1.215775503697917,
+     -0.3239117953136976
+    ]
+   },
+   {
+    "address": 14,
+    "point": [
+     6.0,
+     1.215775503697917,
+     -0.3239117953136976
+    ]
+   },
+   {
+    "address": 15,
+    "point": [
+     5.0,
+     1.215775503697917,
+     -0.3239117953136976
+    ]
+   },
+   {
+    "address": 16,
+    "point": [
+     4.0,
+     1.215775503697917,
+     -0.3239117953136976
+    ]
+   }
+  ],
+  "center": [
+   6.0,
+   2.9324999999999997,
+   -1.35
+  ],
+  "face": {
+   "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+   "receiver": null,
+   "corners": [
+    [
+     4.0,
+     1.215775503697917,
+     -0.3239117953136976
+    ],
+    [
+     8.0,
+     1.215775503697917,
+     -0.3239117953136976
+    ],
+    [
+     8.0,
+     4.649224496302082,
+     -2.3760882046863023
+    ],
+    [
+     4.0,
+     4.649224496302082,
+     -2.3760882046863023
+    ]
+   ]
+  },
+  "detent": {
+   "tail": [
+    0.0375,
+    -0.02,
+    0
+   ],
+   "samples": [
+    {
+     "head": [
+      0.075,
+      -0.025,
+      0
+     ],
+     "fraction": 0,
+     "separation": 0.03783186487605389,
+     "bisector": 23.253717879387487,
+     "edge_correction": -0.03,
+     "folded_head": [
+      2.0749992677562297,
+      1.9749992677562291,
+      0.0002705980500730996
+     ]
+    },
+    {
+     "head": [
+      0.075,
+      -0.02391304347826087,
+      0
+     ],
+     "fraction": 0.5,
+     "separation": 0.03770360605118243,
+     "bisector": 22.878439481205355,
+     "edge_correction": -0.03217391304347826,
+     "folded_head": [
+      2.0749992518378866,
+      1.9760862083596256,
+      0.00027648061637903707
+     ]
+    },
+    {
+     "head": [
+      0.075,
+      -0.02282608695652174,
+      0
+     ],
+     "fraction": 1,
+     "separation": 0.037606339458737835,
+     "bisector": 22.5,
+     "edge_correction": -0.03434782608695652,
+     "folded_head": [
+      2.074999235919544,
+      1.977173148963022,
+      0.00028236318268497283
+     ]
+    }
+   ],
+   "folded_tail": [
+    2.0374997437146805,
+    1.9799997437146803,
+    9.47093175255853e-05
+   ],
+   "sense": 1
+  },
+  "owners": [
+   {
+    "role": "receiving",
+    "purchasing": null,
+    "halves": [
+     {
+      "office": "HALF FOR HERE TOWARD CENTER",
+      "first_missing": "Acquired previous TOWARD to successor FROM, ordered PIN/TAIL and Road support.",
+      "endpoints": null,
+      "support": null
+     },
+     {
+      "office": "HALF FOR OVER ACROSS FROM CENTER",
+      "first_missing": "Acquired previous TOWARD to successor FROM, ordered PIN/TAIL and Road support.",
+      "endpoints": null,
+      "support": null
+     }
+    ],
+    "cob_count": 1,
+    "toes": [
+     {
+      "office": "Leading Toe",
+      "point": null,
+      "first_missing": "Owner-local ordered Toe source and supported contact on the same occurrence.",
+      "support": null
+     },
+     {
+      "office": "Trailing Toe",
+      "point": null,
+      "first_missing": "Owner-local ordered Toe source and supported contact on the same occurrence.",
+      "support": null
+     }
+    ]
+   },
+   {
+    "role": "reciprocal",
+    "purchasing": null,
+    "halves": [
+     {
+      "office": "HALF FOR HERE TOWARD CENTER",
+      "first_missing": "Acquired previous TOWARD to successor FROM, ordered PIN/TAIL and Road support.",
+      "endpoints": null,
+      "support": null
+     },
+     {
+      "office": "HALF FOR OVER ACROSS FROM CENTER",
+      "first_missing": "Acquired previous TOWARD to successor FROM, ordered PIN/TAIL and Road support.",
+      "endpoints": null,
+      "support": null
+     }
+    ],
+    "cob_count": 1,
+    "toes": [
+     {
+      "office": "Leading Toe",
+      "point": null,
+      "first_missing": "Owner-local ordered Toe source and supported contact on the same occurrence.",
+      "support": null
+     },
+     {
+      "office": "Trailing Toe",
+      "point": null,
+      "first_missing": "Owner-local ordered Toe source and supported contact on the same occurrence.",
+      "support": null
+     }
+    ]
+   }
+  ],
+  "squares": [
+   {
+    "id": "grounded-HERE",
+    "source": "lawful-relationings.json#/squares",
+    "office": "FROM OUT OF THE GROUND FROM HERE",
+    "corners": [
+     [
+      4.0,
+      4.02,
+      0.3999999999999999
+     ],
+     [
+      8.0,
+      4.02,
+      0.3999999999999999
+     ],
+     [
+      8.0,
+      0.019999999999999574,
+      0.3999999999999999
+     ],
+     [
+      4.0,
+      0.019999999999999574,
+      0.3999999999999999
+     ]
+    ]
+   },
+   {
+    "id": "constitutional:HERE",
+    "source": "lawful-relationings.json#/squares",
+    "office": "UP OVER ACROSS FROM HERE",
+    "corners": [
+     [
+      4.0,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     [
+      8.0,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     [
+      8.0,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     [
+      4.0,
+      4.649224496302082,
+      -2.3760882046863023
+     ]
+    ]
+   },
+   {
+    "id": "monitor-FOUR-projected-HERE",
+    "source": "lawful-relationings.json#/squares",
+    "office": "HERE HERE \u00b7 transverse purchase",
+    "corners": [
+     [
+      4.0,
+      4.02,
+      0.0
+     ],
+     [
+      8.0,
+      4.02,
+      0.0
+     ],
+     [
+      8.0,
+      4.02,
+      -4.0
+     ],
+     [
+      4.0,
+      4.02,
+      -4.0
+     ]
+    ]
+   },
+   {
+    "id": "field-side",
+    "source": "lawful-relationings.json#/squares",
+    "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+    "corners": [
+     [
+      4.0,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     [
+      8.0,
+      2.906411795313697,
+      -4.066724496302083
+     ],
+     [
+      8.0,
+      4.958588204686302,
+      -0.6332755036979174
+     ],
+     [
+      4.0,
+      4.958588204686302,
+      -0.6332755036979174
+     ]
+    ]
+   }
+  ],
+  "rail": [
+   {
+    "total": 6,
+    "path": [
+     [
+      6.0,
+      1.8449999999999998,
+      -0.7
+     ],
+     [
+      6.380393222300873,
+      2.1562308182461685,
+      -1.0441458618106276
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     0,
+     0.6
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      4.97,
+      4.02,
+      -3.5100000000000002
+     ],
+     "direction": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "toward": [
+      6.0,
+      2.0199999999999996,
+      0.3999999999999999
+     ],
+     "away": [
+      6.0,
+      2.0199999999999996,
+      -1.23
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/across/0",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      6.380393222300873,
+      2.1562308182461685,
+      -1.0441458618106276
+     ],
+     [
+      6.760786444601744,
+      2.4674616364923367,
+      -1.388291723621255
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     0.6,
+     1.2
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      4.97,
+      4.02,
+      -3.5100000000000002
+     ],
+     "direction": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "toward": [
+      6.0,
+      2.0199999999999996,
+      0.3999999999999999
+     ],
+     "away": [
+      6.0,
+      2.0199999999999996,
+      -1.23
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/across/1",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      6.760786444601744,
+      2.4674616364923367,
+      -1.388291723621255
+     ],
+     [
+      7.141179666902617,
+      2.7786924547385055,
+      -1.732437585431883
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     1.2,
+     1.8
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      4.97,
+      4.02,
+      -3.5100000000000002
+     ],
+     "direction": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "toward": [
+      6.0,
+      2.0199999999999996,
+      0.3999999999999999
+     ],
+     "away": [
+      6.0,
+      2.0199999999999996,
+      -1.23
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/across/2",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      7.141179666902617,
+      2.7786924547385055,
+      -1.732437585431883
+     ],
+     [
+      7.5215728892034885,
+      3.0899232729846737,
+      -2.0765834472425104
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     1.8,
+     2.4
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      4.97,
+      4.02,
+      -3.5100000000000002
+     ],
+     "direction": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "toward": [
+      6.0,
+      2.0199999999999996,
+      0.3999999999999999
+     ],
+     "away": [
+      6.0,
+      2.0199999999999996,
+      -1.23
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/across/3",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      7.5215728892034885,
+      3.0899232729846737,
+      -2.0765834472425104
+     ],
+     [
+      7.901966111504361,
+      3.4011540912308424,
+      -2.420729309053138
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     2.4,
+     3
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      4.97,
+      4.02,
+      -3.5100000000000002
+     ],
+     "direction": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "toward": [
+      6.0,
+      2.0199999999999996,
+      0.3999999999999999
+     ],
+     "away": [
+      6.0,
+      2.0199999999999996,
+      -1.23
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/across/4",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      7.901966111504361,
+      3.4011540912308424,
+      -2.420729309053138
+     ],
+     [
+      8.282359333805234,
+      3.712384909477011,
+      -2.764875170863766
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     3,
+     3.6
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      4.97,
+      4.02,
+      -3.5100000000000002
+     ],
+     "direction": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "toward": [
+      6.0,
+      2.0199999999999996,
+      0.3999999999999999
+     ],
+     "away": [
+      6.0,
+      2.0199999999999996,
+      -1.23
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/across/5",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      8.282359333805234,
+      3.712384909477011,
+      -2.764875170863766
+     ],
+     [
+      8.662752556106106,
+      4.023615727723179,
+      -3.1090210326743937
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     3.6,
+     4.2
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      4.97,
+      4.02,
+      -3.5100000000000002
+     ],
+     "direction": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "toward": [
+      6.0,
+      2.0199999999999996,
+      0.3999999999999999
+     ],
+     "away": [
+      6.0,
+      2.0199999999999996,
+      -1.23
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/across/6",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      8.662752556106106,
+      4.023615727723179,
+      -3.1090210326743937
+     ],
+     [
+      9.043145778406977,
+      4.334846545969348,
+      -3.453166894485021
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     4.2,
+     4.8
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      4.97,
+      4.02,
+      -3.5100000000000002
+     ],
+     "direction": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "toward": [
+      6.0,
+      2.0199999999999996,
+      0.3999999999999999
+     ],
+     "away": [
+      6.0,
+      2.0199999999999996,
+      -1.23
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/across/7",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      9.043145778406977,
+      4.334846545969348,
+      -3.453166894485021
+     ],
+     [
+      9.423539000707851,
+      4.646077364215516,
+      -3.7973127562956486
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     4.8,
+     5.4
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      4.97,
+      4.02,
+      -3.5100000000000002
+     ],
+     "direction": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "toward": [
+      6.0,
+      2.0199999999999996,
+      0.3999999999999999
+     ],
+     "away": [
+      6.0,
+      2.0199999999999996,
+      -1.23
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/across/8",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   },
+   {
+    "total": 6,
+    "path": [
+     [
+      9.423539000707851,
+      4.646077364215516,
+      -3.7973127562956486
+     ],
+     [
+      9.803932223008722,
+      4.957308182461685,
+      -4.141458618106276
+     ]
+    ],
+    "source": {
+     "entry": "20 signed Configurationings",
+     "path": "priv/grounding/eighteenth/configurationings.json",
+     "revision": "eighteenth:configurationings/1"
+    },
+    "interval": [
+     5.4,
+     6
+    ],
+    "ninth": {
+     "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+     "from": [
+      4.97,
+      4.02,
+      -3.5100000000000002
+     ],
+     "direction": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "toward": [
+      6.0,
+      2.0199999999999996,
+      0.3999999999999999
+     ],
+     "away": [
+      6.0,
+      2.0199999999999996,
+      -1.23
+     ]
+    },
+    "cob_course": null,
+    "card": "eighteenth:configuration/across/9",
+    "permanent_stock_length": null,
+    "anchored_turn_index": null,
+    "cob_refusal": "An ordered COB course needs its own signed endpoints and common receiver."
+   }
+  ],
+  "folds": [
+   {
+    "after": [
+     [
+      4.0,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     [
+      8.0,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     [
+      8.0,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     [
+      4.0,
+      4.649224496302082,
+      -2.3760882046863023
+     ]
+    ],
+    "basis": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.8583622481510416,
+      -0.5130441023431511
+     ],
+     [
+      0.0,
+      0.5130441023431516,
+      0.8583622481510411
+     ]
+    ],
+    "upper_right": {
+     "local": [
+      4.0,
+      4.0,
+      0.0
+     ],
+     "signed": [
+      8.0,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "departure": [
+      0.0,
+      0.0,
+      4.440892098500626e-16
+     ],
+     "local_departure": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "inverse_residual": 1.3506446028928519e-15,
+    "material_effect": "none",
+    "mounted_hinge": null,
+    "squares": [
+     {
+      "id": "square/0/0",
+      "side": "fixed",
+      "center": [
+       4.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/1/0",
+      "side": "fixed",
+      "center": [
+       5.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/2/0",
+      "side": "fixed",
+      "center": [
+       6.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/3/0",
+      "side": "split",
+      "center": [
+       7.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/0/1",
+      "side": "fixed",
+      "center": [
+       4.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/1/1",
+      "side": "fixed",
+      "center": [
+       5.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/2/1",
+      "side": "split",
+      "center": [
+       6.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/3/1",
+      "side": "moving",
+      "center": [
+       7.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/0/2",
+      "side": "fixed",
+      "center": [
+       4.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/1/2",
+      "side": "split",
+      "center": [
+       5.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/2/2",
+      "side": "moving",
+      "center": [
+       6.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/3/2",
+      "side": "moving",
+      "center": [
+       7.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/0/3",
+      "side": "split",
+      "center": [
+       4.5,
+       4.220043372226561,
+       -2.119566153514727
+      ]
+     },
+     {
+      "id": "square/1/3",
+      "side": "moving",
+      "center": [
+       5.5,
+       4.220043372226561,
+       -2.119566153514727
+      ]
+     },
+     {
+      "id": "square/2/3",
+      "side": "moving",
+      "center": [
+       6.5,
+       4.220043372226561,
+       -2.119566153514727
+      ]
+     },
+     {
+      "id": "square/3/3",
+      "side": "moving",
+      "center": [
+       7.5,
+       4.220043372226561,
+       -2.119566153514727
+      ]
+     }
+    ],
+    "acquired_face": null,
+    "angle": 0
+   },
+   {
+    "after": [
+     [
+      4.0,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     [
+      8.0,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     [
+      7.732050807568877,
+      5.1447809527258626,
+      -1.0247109190176424
+     ],
+     [
+      4.0,
+      4.649224496302082,
+      -2.3760882046863023
+     ]
+    ],
+    "basis": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.8583622481510416,
+      -0.5130441023431511
+     ],
+     [
+      0.0,
+      0.5130441023431516,
+      0.8583622481510411
+     ]
+    ],
+    "upper_right": {
+     "local": [
+      3.732050807568877,
+      3.7320508075688776,
+      1.4142135623730947
+     ],
+     "signed": [
+      7.732050807568877,
+      5.1447809527258626,
+      -1.0247109190176424
+     ],
+     "departure": [
+      -0.26794919243112325,
+      0.4955564564237802,
+      1.3513772856686603
+     ],
+     "local_departure": [
+      -0.2679491924311228,
+      -0.26794919243112236,
+      1.4142135623730947
+     ]
+    },
+    "inverse_residual": 1.4217791915866692e-15,
+    "material_effect": "none",
+    "mounted_hinge": null,
+    "squares": [
+     {
+      "id": "square/0/0",
+      "side": "fixed",
+      "center": [
+       4.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/1/0",
+      "side": "fixed",
+      "center": [
+       5.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/2/0",
+      "side": "fixed",
+      "center": [
+       6.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/3/0",
+      "side": "split",
+      "center": [
+       7.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/0/1",
+      "side": "fixed",
+      "center": [
+       4.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/1/1",
+      "side": "fixed",
+      "center": [
+       5.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/2/1",
+      "side": "split",
+      "center": [
+       6.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/3/1",
+      "side": "moving",
+      "center": [
+       7.433012701892219,
+       2.627207990030424,
+       -0.7556336274112595
+      ]
+     },
+     {
+      "id": "square/0/2",
+      "side": "fixed",
+      "center": [
+       4.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/1/2",
+      "side": "split",
+      "center": [
+       5.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/2/2",
+      "side": "moving",
+      "center": [
+       6.433012701892219,
+       3.4855702381814653,
+       -1.268677729754411
+      ]
+     },
+     {
+      "id": "square/3/2",
+      "side": "moving",
+      "center": [
+       7.366025403784439,
+       3.6094593522874105,
+       -0.9308334083372456
+      ]
+     },
+     {
+      "id": "square/0/3",
+      "side": "split",
+      "center": [
+       4.5,
+       4.220043372226561,
+       -2.119566153514727
+      ]
+     },
+     {
+      "id": "square/1/3",
+      "side": "moving",
+      "center": [
+       5.433012701892219,
+       4.343932486332507,
+       -1.781721832097562
+      ]
+     },
+     {
+      "id": "square/2/3",
+      "side": "moving",
+      "center": [
+       6.366025403784438,
+       4.467821600438452,
+       -1.443877510680397
+      ]
+     },
+     {
+      "id": "square/3/3",
+      "side": "moving",
+      "center": [
+       7.299038105676658,
+       4.591710714544396,
+       -1.106033189263232
+      ]
+     }
+    ],
+    "acquired_face": null,
+    "angle": 30
+   },
+   {
+    "after": [
+     [
+      4.0,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     [
+      8.0,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     [
+      7.414213562373095,
+      5.172495737450565,
+      -0.35882943132713274
+     ],
+     [
+      4.0,
+      4.649224496302082,
+      -2.3760882046863023
+     ]
+    ],
+    "basis": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.8583622481510416,
+      -0.5130441023431511
+     ],
+     [
+      0.0,
+      0.5130441023431516,
+      0.8583622481510411
+     ]
+    ],
+    "upper_right": {
+     "local": [
+      3.414213562373095,
+      3.4142135623730954,
+      1.9999999999999996
+     ],
+     "signed": [
+      7.414213562373095,
+      5.172495737450565,
+      -0.35882943132713274
+     ],
+     "departure": [
+      -0.5857864376269051,
+      0.5232712411484828,
+      2.01725877335917
+     ],
+     "local_departure": [
+      -0.5857864376269051,
+      -0.5857864376269046,
+      1.9999999999999996
+     ]
+    },
+    "inverse_residual": 1.790180836524724e-15,
+    "material_effect": "none",
+    "mounted_hinge": null,
+    "squares": [
+     {
+      "id": "square/0/0",
+      "side": "fixed",
+      "center": [
+       4.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/1/0",
+      "side": "fixed",
+      "center": [
+       5.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/2/0",
+      "side": "fixed",
+      "center": [
+       6.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/3/0",
+      "side": "split",
+      "center": [
+       7.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/0/1",
+      "side": "fixed",
+      "center": [
+       4.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/1/1",
+      "side": "fixed",
+      "center": [
+       5.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/2/1",
+      "side": "split",
+      "center": [
+       6.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/3/1",
+      "side": "moving",
+      "center": [
+       7.353553390593273,
+       2.6341366862116,
+       -0.5891632554886321
+      ]
+     },
+     {
+      "id": "square/0/2",
+      "side": "fixed",
+      "center": [
+       4.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/1/2",
+      "side": "split",
+      "center": [
+       5.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/2/2",
+      "side": "moving",
+      "center": [
+       6.353553390593274,
+       3.4924989343626414,
+       -1.1022073578317833
+      ]
+     },
+     {
+      "id": "square/3/2",
+      "side": "moving",
+      "center": [
+       7.207106781186548,
+       3.6233167446497623,
+       -0.5978926644919909
+      ]
+     },
+     {
+      "id": "square/0/3",
+      "side": "split",
+      "center": [
+       4.5,
+       4.220043372226561,
+       -2.119566153514727
+      ]
+     },
+     {
+      "id": "square/1/3",
+      "side": "moving",
+      "center": [
+       5.353553390593274,
+       4.3508611825136825,
+       -1.6152514601749348
+      ]
+     },
+     {
+      "id": "square/2/3",
+      "side": "moving",
+      "center": [
+       6.207106781186548,
+       4.481678992800803,
+       -1.110936766835142
+      ]
+     },
+     {
+      "id": "square/3/3",
+      "side": "moving",
+      "center": [
+       7.060660171779821,
+       4.612496803087923,
+       -0.6066220734953494
+      ]
+     }
+    ],
+    "acquired_face": null,
+    "angle": 45
+   },
+   {
+    "after": [
+     [
+      4.0,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     [
+      8.0,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     [
+      7.0,
+      5.047558514435993,
+      0.23950542009513276
+     ],
+     [
+      4.0,
+      4.649224496302082,
+      -2.3760882046863023
+     ]
+    ],
+    "basis": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.8583622481510416,
+      -0.5130441023431511
+     ],
+     [
+      0.0,
+      0.5130441023431516,
+      0.8583622481510411
+     ]
+    ],
+    "upper_right": {
+     "local": [
+      3.0,
+      3.0000000000000004,
+      2.449489742783178
+     ],
+     "signed": [
+      7.0,
+      5.047558514435993,
+      0.23950542009513276
+     ],
+     "departure": [
+      -1.0,
+      0.39833401813391056,
+      2.6155936247814355
+     ],
+     "local_departure": [
+      -1.0,
+      -0.9999999999999996,
+      2.449489742783178
+     ]
+    },
+    "inverse_residual": 1.6354606405429e-15,
+    "material_effect": "none",
+    "mounted_hinge": null,
+    "squares": [
+     {
+      "id": "square/0/0",
+      "side": "fixed",
+      "center": [
+       4.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/1/0",
+      "side": "fixed",
+      "center": [
+       5.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/2/0",
+      "side": "fixed",
+      "center": [
+       6.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/3/0",
+      "side": "split",
+      "center": [
+       7.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/0/1",
+      "side": "fixed",
+      "center": [
+       4.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/1/1",
+      "side": "fixed",
+      "center": [
+       5.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/2/1",
+      "side": "split",
+      "center": [
+       6.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/3/1",
+      "side": "moving",
+      "center": [
+       7.25,
+       2.602902380457957,
+       -0.43957954263306565
+      ]
+     },
+     {
+      "id": "square/0/2",
+      "side": "fixed",
+      "center": [
+       4.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/1/2",
+      "side": "split",
+      "center": [
+       5.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/2/2",
+      "side": "moving",
+      "center": [
+       6.25,
+       3.461264628608998,
+       -0.9526236449762169
+      ]
+     },
+     {
+      "id": "square/3/2",
+      "side": "moving",
+      "center": [
+       7.0,
+       3.5608481331424757,
+       -0.2987252387808581
+      ]
+     },
+     {
+      "id": "square/0/3",
+      "side": "split",
+      "center": [
+       4.5,
+       4.220043372226561,
+       -2.119566153514727
+      ]
+     },
+     {
+      "id": "square/1/3",
+      "side": "moving",
+      "center": [
+       5.25,
+       4.31962687676004,
+       -1.465667747319368
+      ]
+     },
+     {
+      "id": "square/2/3",
+      "side": "moving",
+      "center": [
+       6.0,
+       4.419210381293517,
+       -0.8117693411240092
+      ]
+     },
+     {
+      "id": "square/3/3",
+      "side": "moving",
+      "center": [
+       6.75,
+       4.5187938858269945,
+       -0.15787093492865067
+      ]
+     }
+    ],
+    "acquired_face": null,
+    "angle": 60
+   },
+   {
+    "after": [
+     [
+      4.0,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     [
+      8.0,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     [
+      6.0,
+      4.383607855258429,
+      1.077815065528525
+     ],
+     [
+      4.0,
+      4.649224496302082,
+      -2.3760882046863023
+     ]
+    ],
+    "basis": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.8583622481510416,
+      -0.5130441023431511
+     ],
+     [
+      0.0,
+      0.5130441023431516,
+      0.8583622481510411
+     ]
+    ],
+    "upper_right": {
+     "local": [
+      1.9999999999999996,
+      2.000000000000001,
+      2.82842712474619
+     ],
+     "signed": [
+      6.0,
+      4.383607855258429,
+      1.077815065528525
+     ],
+     "departure": [
+      -2.0,
+      -0.26561664104365335,
+      3.453903270214828
+     ],
+     "local_departure": [
+      -2.0000000000000004,
+      -1.9999999999999991,
+      2.82842712474619
+     ]
+    },
+    "inverse_residual": 3.4687178473246793e-15,
+    "material_effect": "none",
+    "mounted_hinge": null,
+    "squares": [
+     {
+      "id": "square/0/0",
+      "side": "fixed",
+      "center": [
+       4.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/1/0",
+      "side": "fixed",
+      "center": [
+       5.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/2/0",
+      "side": "fixed",
+      "center": [
+       6.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/3/0",
+      "side": "split",
+      "center": [
+       7.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/0/1",
+      "side": "fixed",
+      "center": [
+       4.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/1/1",
+      "side": "fixed",
+      "center": [
+       5.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/2/1",
+      "side": "split",
+      "center": [
+       6.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/3/1",
+      "side": "moving",
+      "center": [
+       6.999999999999998,
+       2.436914715663567,
+       -0.23000213127471814
+      ]
+     },
+     {
+      "id": "square/0/2",
+      "side": "fixed",
+      "center": [
+       4.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/1/2",
+      "side": "split",
+      "center": [
+       5.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/2/2",
+      "side": "moving",
+      "center": [
+       6.0,
+       3.295276963814608,
+       -0.743046233617869
+      ]
+     },
+     {
+      "id": "square/3/2",
+      "side": "moving",
+      "center": [
+       6.5,
+       3.228872803553694,
+       0.1204295839358378
+      ]
+     },
+     {
+      "id": "square/0/3",
+      "side": "split",
+      "center": [
+       4.5,
+       4.220043372226561,
+       -2.119566153514727
+      ]
+     },
+     {
+      "id": "square/1/3",
+      "side": "moving",
+      "center": [
+       5.0,
+       4.153639211965649,
+       -1.25609033596102
+      ]
+     },
+     {
+      "id": "square/2/3",
+      "side": "moving",
+      "center": [
+       5.5,
+       4.087235051704735,
+       -0.3926145184073133
+      ]
+     },
+     {
+      "id": "square/3/3",
+      "side": "moving",
+      "center": [
+       6.0,
+       4.020830891443822,
+       0.47086129914639363
+      ]
+     }
+    ],
+    "acquired_face": null,
+    "angle": 90
+   },
+   {
+    "after": [
+     [
+      4.0,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     [
+      8.0,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     [
+      6.0,
+      1.4813921447415712,
+      -3.7778150655285256
+     ],
+     [
+      4.0,
+      4.649224496302082,
+      -2.3760882046863023
+     ]
+    ],
+    "basis": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.8583622481510416,
+      -0.5130441023431511
+     ],
+     [
+      0.0,
+      0.5130441023431516,
+      0.8583622481510411
+     ]
+    ],
+    "upper_right": {
+     "local": [
+      1.9999999999999996,
+      2.000000000000001,
+      -2.82842712474619
+     ],
+     "signed": [
+      6.0,
+      1.4813921447415712,
+      -3.7778150655285256
+     ],
+     "departure": [
+      -2.0,
+      -3.167832351560511,
+      -1.4017268608422229
+     ],
+     "local_departure": [
+      -2.0000000000000004,
+      -1.9999999999999991,
+      -2.82842712474619
+     ]
+    },
+    "inverse_residual": 3.4687178473246793e-15,
+    "material_effect": "none",
+    "mounted_hinge": null,
+    "squares": [
+     {
+      "id": "square/0/0",
+      "side": "fixed",
+      "center": [
+       4.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/1/0",
+      "side": "fixed",
+      "center": [
+       5.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/2/0",
+      "side": "fixed",
+      "center": [
+       6.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/3/0",
+      "side": "split",
+      "center": [
+       7.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/0/1",
+      "side": "fixed",
+      "center": [
+       4.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/1/1",
+      "side": "fixed",
+      "center": [
+       5.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/2/1",
+      "side": "split",
+      "center": [
+       6.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/3/1",
+      "side": "moving",
+      "center": [
+       6.999999999999998,
+       1.711360788034352,
+       -1.4439096640389808
+      ]
+     },
+     {
+      "id": "square/0/2",
+      "side": "fixed",
+      "center": [
+       4.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/1/2",
+      "side": "split",
+      "center": [
+       5.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/2/2",
+      "side": "moving",
+      "center": [
+       6.0,
+       2.569723036185393,
+       -1.9569537663821317
+      ]
+     },
+     {
+      "id": "square/3/2",
+      "side": "moving",
+      "center": [
+       6.5,
+       1.7777649482952653,
+       -2.3073854815926875
+      ]
+     },
+     {
+      "id": "square/0/3",
+      "side": "split",
+      "center": [
+       4.5,
+       4.220043372226561,
+       -2.119566153514727
+      ]
+     },
+     {
+      "id": "square/1/3",
+      "side": "moving",
+      "center": [
+       5.0,
+       3.428085284336434,
+       -2.469997868725283
+      ]
+     },
+     {
+      "id": "square/2/3",
+      "side": "moving",
+      "center": [
+       5.5,
+       2.6361271964463064,
+       -2.820429583935839
+      ]
+     },
+     {
+      "id": "square/3/3",
+      "side": "moving",
+      "center": [
+       6.0,
+       1.8441691085561784,
+       -3.1708612991463943
+      ]
+     }
+    ],
+    "acquired_face": null,
+    "angle": -90
+   },
+   {
+    "after": [
+     [
+      4.0,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     [
+      8.0,
+      1.215775503697917,
+      -0.3239117953136976
+     ],
+     [
+      8.0,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     [
+      4.0,
+      4.649224496302082,
+      -2.3760882046863023
+     ]
+    ],
+    "basis": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.8583622481510416,
+      -0.5130441023431511
+     ],
+     [
+      0.0,
+      0.5130441023431516,
+      0.8583622481510411
+     ]
+    ],
+    "upper_right": {
+     "local": [
+      4.0,
+      4.0,
+      0.0
+     ],
+     "signed": [
+      8.0,
+      4.649224496302082,
+      -2.3760882046863023
+     ],
+     "departure": [
+      0.0,
+      0.0,
+      4.440892098500626e-16
+     ],
+     "local_departure": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "inverse_residual": 1.3506446028928519e-15,
+    "material_effect": "none",
+    "mounted_hinge": null,
+    "squares": [
+     {
+      "id": "square/0/0",
+      "side": "fixed",
+      "center": [
+       4.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/1/0",
+      "side": "fixed",
+      "center": [
+       5.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/2/0",
+      "side": "fixed",
+      "center": [
+       6.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/3/0",
+      "side": "split",
+      "center": [
+       7.5,
+       1.6449566277734378,
+       -0.5804338464852732
+      ]
+     },
+     {
+      "id": "square/0/1",
+      "side": "fixed",
+      "center": [
+       4.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/1/1",
+      "side": "fixed",
+      "center": [
+       5.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/2/1",
+      "side": "split",
+      "center": [
+       6.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/3/1",
+      "side": "moving",
+      "center": [
+       7.5,
+       2.503318875924479,
+       -1.0934779488284245
+      ]
+     },
+     {
+      "id": "square/0/2",
+      "side": "fixed",
+      "center": [
+       4.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/1/2",
+      "side": "split",
+      "center": [
+       5.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/2/2",
+      "side": "moving",
+      "center": [
+       6.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/3/2",
+      "side": "moving",
+      "center": [
+       7.5,
+       3.3616811240755204,
+       -1.6065220511715759
+      ]
+     },
+     {
+      "id": "square/0/3",
+      "side": "split",
+      "center": [
+       4.5,
+       4.220043372226561,
+       -2.119566153514727
+      ]
+     },
+     {
+      "id": "square/1/3",
+      "side": "moving",
+      "center": [
+       5.5,
+       4.220043372226561,
+       -2.119566153514727
+      ]
+     },
+     {
+      "id": "square/2/3",
+      "side": "moving",
+      "center": [
+       6.5,
+       4.220043372226561,
+       -2.119566153514727
+      ]
+     },
+     {
+      "id": "square/3/3",
+      "side": "moving",
+      "center": [
+       7.5,
+       4.220043372226561,
+       -2.119566153514727
+      ]
+     }
+    ],
+    "acquired_face": null,
+    "angle": 0
+   }
+  ],
+  "mounted": null,
+  "transverse": {
+   "offices": [
+    "Outer supporting U",
+    "Middle curved Regarding U",
+    "Within-U straight carrier"
+   ],
+   "actual_return": null,
+   "common_mount": null,
+   "half_turn": 180,
+   "phases": [
+    "Before RE-STEPPING \u00b7 Valve Collar",
+    "After RE-STEPPING \u00b7 Seat-back / Sounding Cup"
+   ],
+   "pretend_region": 45,
+   "real_return_bearing": 135
+  }
+ },
+ "U13": {
+  "center": [
+   15,
+   3,
+   0
+  ],
+  "receipt": null,
+  "lead": [
+   1.1,
+   0.21435935394489808,
+   2.4000000000000004
+  ],
+  "trail": [
+   1.1,
+   0.3743288910096352,
+   2.628460175498463
+  ],
+  "stitch": null
+ }
+}
