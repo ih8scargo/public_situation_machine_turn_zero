@@ -1,0 +1,3489 @@
+{
+  "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+  "owner": "synthetic B /05 occasion 1",
+  "parent": "Centered .01 on the original FIRST TOUCH 1 \u00b7 current signed owner \u00b7 P (6, 3.524223618, -1.146519712) \u00b7 d (0, -0.725097275, 0.688646457) \u00b7 Square normal (0, 0, -1) \u00b7 native inverse (3, 1.546519712, -1.495776382). The signed .005 references are -0.005 and 0.005. Road, File/TERM continuation and Caging receiver NIL.",
+  "footingReferences": [
+    [
+      "snail-radial-arc-v1/12",
+      12,
+      [
+        0.6010407640085654,
+        -0.675,
+        0.6010407640085653
+      ],
+      false
+    ],
+    [
+      "snail-radial-arc-v1/24",
+      24,
+      [
+        5.204748896376251e-17,
+        -0.8,
+        0.85
+      ],
+      false
+    ]
+  ],
+  "drift": [
+    0.0,
+    0.0
+  ],
+  "rows": [
+    {
+      "door": "ROOMING/05",
+      "order": "forward",
+      "requested": "WITHIN",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        -0.5812381937190966,
+        -0.8137334712067349,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          3.6680723667989854,
+          -1.9672940089130009,
+          0.3999999999999999
+        ],
+        [
+          2.984536250985328,
+          -1.4790539261889606,
+          0.3999999999999999
+        ],
+        [
+          2.984536250985328,
+          -1.4790539261889606,
+          -1.65
+        ],
+        [
+          3.6680723667989854,
+          -1.9672940089130009,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          5.128142709421355,
+          0.7993997931898971,
+          -1.23
+        ],
+        [
+          4.123742717921205,
+          -0.6067601949103114,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198267,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999977,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999997,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 3.326304 \u00b7 -1.723174 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          5.579886659703326,
+          0.9299811099505533,
+          -0.0
+        ],
+        "reversed": [
+          11.159773319406652,
+          1.8599622199011066,
+          -0.0
+        ],
+        "double": [
+          -5.579886659703326,
+          -0.9299811099505533,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/05",
+      "order": "forward",
+      "requested": "ALONGSIDE WITH",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        -0.5812381937190966,
+        -0.8137334712067349,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          3.6680723667989854,
+          -1.9672940089130009,
+          0.3999999999999999
+        ],
+        [
+          2.984536250985328,
+          -1.4790539261889606,
+          0.3999999999999999
+        ],
+        [
+          2.984536250985328,
+          -1.4790539261889606,
+          -1.65
+        ],
+        [
+          3.6680723667989854,
+          -1.9672940089130009,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          5.128142709421355,
+          0.7993997931898971,
+          -1.23
+        ],
+        [
+          4.123742717921205,
+          -0.6067601949103114,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198267,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999977,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999997,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 3.326304 \u00b7 -1.723174 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          5.579886659703326,
+          0.9299811099505533,
+          -0.0
+        ],
+        "reversed": [
+          11.159773319406652,
+          1.8599622199011066,
+          -0.0
+        ],
+        "double": [
+          -5.579886659703326,
+          -0.9299811099505533,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/06",
+      "order": "forward",
+      "requested": "WITHIN",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.3939192985791682,
+        -0.9191450300180576,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          8.198069686071754,
+          -2.042621032679815,
+          0.3999999999999999
+        ],
+        [
+          7.425987860856586,
+          -2.3735132434863164,
+          0.3999999999999999
+        ],
+        [
+          7.425987860856586,
+          -2.3735132434863164,
+          -1.65
+        ],
+        [
+          8.198069686071754,
+          -2.042621032679815,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          6.590878947868752,
+          0.641282454972913,
+          -1.23
+        ],
+        [
+          7.271585316479955,
+          -0.9470324051198933,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198272,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999984,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.269999999999999,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 7.812029 \u00b7 -2.208067 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          2.1009029257555576,
+          5.252257314388903,
+          -0.0
+        ],
+        "reversed": [
+          4.201805851511115,
+          10.504514628777805,
+          -0.0
+        ],
+        "double": [
+          -2.1009029257555576,
+          -5.252257314388903,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/06",
+      "order": "forward",
+      "requested": "ALONGSIDE WITH",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.3939192985791682,
+        -0.9191450300180576,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          8.198069686071754,
+          -2.042621032679815,
+          0.3999999999999999
+        ],
+        [
+          7.425987860856586,
+          -2.3735132434863164,
+          0.3999999999999999
+        ],
+        [
+          7.425987860856586,
+          -2.3735132434863164,
+          -1.65
+        ],
+        [
+          8.198069686071754,
+          -2.042621032679815,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          6.590878947868752,
+          0.641282454972913,
+          -1.23
+        ],
+        [
+          7.271585316479955,
+          -0.9470324051198933,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198272,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999984,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.269999999999999,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 7.812029 \u00b7 -2.208067 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          2.1009029257555576,
+          5.252257314388903,
+          -0.0
+        ],
+        "reversed": [
+          4.201805851511115,
+          10.504514628777805,
+          -0.0
+        ],
+        "double": [
+          -2.1009029257555576,
+          -5.252257314388903,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/07",
+      "order": "forward",
+      "requested": "WITHIN",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.8436614877321075,
+        -0.5368754921931593,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          10.10633055028882,
+          -0.09528943924104727,
+          0.3999999999999999
+        ],
+        [
+          9.655355136846566,
+          -0.8039650889360184,
+          0.3999999999999999
+        ],
+        [
+          9.655355136846566,
+          -0.8039650889360184,
+          -1.65
+        ],
+        [
+          10.10633055028882,
+          -0.09528943924104727,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          7.265492231598161,
+          1.2146867617102606,
+          -1.23
+        ],
+        [
+          8.723368882279267,
+          0.2869470749131935,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198267,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.27000000000000035,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999998,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 9.880843 \u00b7 -0.449627 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -1.2271439821557926,
+          5.522147919701068,
+          -0.0
+        ],
+        "reversed": [
+          -2.454287964311585,
+          11.044295839402135,
+          -0.0
+        ],
+        "double": [
+          1.2271439821557926,
+          -5.522147919701068,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/07",
+      "order": "forward",
+      "requested": "ALONGSIDE WITH",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.8436614877321075,
+        -0.5368754921931593,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          10.10633055028882,
+          -0.09528943924104727,
+          0.3999999999999999
+        ],
+        [
+          9.655355136846566,
+          -0.8039650889360184,
+          0.3999999999999999
+        ],
+        [
+          9.655355136846566,
+          -0.8039650889360184,
+          -1.65
+        ],
+        [
+          10.10633055028882,
+          -0.09528943924104727,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          7.265492231598161,
+          1.2146867617102606,
+          -1.23
+        ],
+        [
+          8.723368882279267,
+          0.2869470749131935,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198267,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.27000000000000035,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999998,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 9.880843 \u00b7 -0.449627 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -1.2271439821557926,
+          5.522147919701068,
+          -0.0
+        ],
+        "reversed": [
+          -2.454287964311585,
+          11.044295839402135,
+          -0.0
+        ],
+        "double": [
+          1.2271439821557926,
+          -5.522147919701068,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/08",
+      "order": "forward",
+      "requested": "WITHIN",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.9958932064677039,
+        0.09053574604251874,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          10.543083736413578,
+          2.854739578512021,
+          0.3999999999999999
+        ],
+        [
+          10.619133763089295,
+          2.018189285079149,
+          0.3999999999999999
+        ],
+        [
+          10.619133763089295,
+          2.018189285079149,
+          -1.65
+        ],
+        [
+          10.543083736413578,
+          2.854739578512021,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          7.493839809701556,
+          2.1558036190637777,
+          -1.23
+        ],
+        [
+          9.214778211410643,
+          2.3122525646736944,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.728035085019827,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.26999999999999835,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999998,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 10.581109 \u00b7 2.436464 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -4.345715810040891,
+          3.6214298417007402,
+          -0.0
+        ],
+        "reversed": [
+          -8.691431620081781,
+          7.2428596834014805,
+          -0.0
+        ],
+        "double": [
+          4.345715810040891,
+          -3.6214298417007402,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/08",
+      "order": "forward",
+      "requested": "ALONGSIDE WITH",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.9958932064677039,
+        0.09053574604251874,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          10.543083736413578,
+          2.854739578512021,
+          0.3999999999999999
+        ],
+        [
+          10.619133763089295,
+          2.018189285079149,
+          0.3999999999999999
+        ],
+        [
+          10.619133763089295,
+          2.018189285079149,
+          -1.65
+        ],
+        [
+          10.543083736413578,
+          2.854739578512021,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          7.493839809701556,
+          2.1558036190637777,
+          -1.23
+        ],
+        [
+          9.214778211410643,
+          2.3122525646736944,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.728035085019827,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.26999999999999835,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999998,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 10.581109 \u00b7 2.436464 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -4.345715810040891,
+          3.6214298417007402,
+          -0.0
+        ],
+        "reversed": [
+          -8.691431620081781,
+          7.2428596834014805,
+          -0.0
+        ],
+        "double": [
+          4.345715810040891,
+          -3.6214298417007402,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/01",
+      "order": "forward",
+      "requested": "WITHIN",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.7739572992033209,
+        0.6332377902572628,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          9.294243704427226,
+          5.257955900848803,
+          0.3999999999999999
+        ],
+        [
+          9.826163448243326,
+          4.607831769518013,
+          0.3999999999999999
+        ],
+        [
+          9.826163448243326,
+          4.607831769518013,
+          -1.65
+        ],
+        [
+          9.294243704427226,
+          5.257955900848803,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.728035085019827,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.26999999999999974,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.26999999999999996,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": "rooming:pretend/01/pocketing/02",
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 9.560204 \u00b7 4.932894 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "POOF ONE available, editable pair absent",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -5.628780357842334,
+          0.5628780357842325,
+          -0.0
+        ],
+        "reversed": [
+          -11.257560715684669,
+          1.125756071568465,
+          -0.0
+        ],
+        "double": [
+          5.628780357842334,
+          -0.5628780357842325,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/01",
+      "order": "forward",
+      "requested": "ALONGSIDE WITH",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.7739572992033209,
+        0.6332377902572628,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          9.294243704427226,
+          5.257955900848803,
+          0.3999999999999999
+        ],
+        [
+          9.826163448243326,
+          4.607831769518013,
+          0.3999999999999999
+        ],
+        [
+          9.826163448243326,
+          4.607831769518013,
+          -1.65
+        ],
+        [
+          9.294243704427226,
+          5.257955900848803,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.728035085019827,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.26999999999999974,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.26999999999999996,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": "rooming:pretend/01/pocketing/02",
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 9.560204 \u00b7 4.932894 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "POOF ONE available, editable pair absent",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -5.628780357842334,
+          0.5628780357842325,
+          -0.0
+        ],
+        "reversed": [
+          -11.257560715684669,
+          1.125756071568465,
+          -0.0
+        ],
+        "double": [
+          5.628780357842334,
+          -0.5628780357842325,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/02",
+      "order": "forward",
+      "requested": "WITHIN",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.31622776601683766,
+        0.9486832980505139,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          7.056200738496239,
+          6.516758832759435,
+          0.3999999999999999
+        ],
+        [
+          7.85309470885867,
+          6.251127509305291,
+          0.3999999999999999
+        ],
+        [
+          7.85309470885867,
+          6.251127509305291,
+          -1.65
+        ],
+        [
+          7.056200738496239,
+          6.516758832759435,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          6.4743416490252566,
+          3.4430249470757706,
+          -1.23
+        ],
+        [
+          7.020794323559794,
+          5.0823829706793795,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198267,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999997,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2700000000000002,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 7.454648 \u00b7 6.383943 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -5.059644256269406,
+          -2.529822128134705,
+          -0.0
+        ],
+        "reversed": [
+          -10.119288512538812,
+          -5.05964425626941,
+          -0.0
+        ],
+        "double": [
+          5.059644256269406,
+          2.529822128134705,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/02",
+      "order": "forward",
+      "requested": "ALONGSIDE WITH",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.31622776601683766,
+        0.9486832980505139,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          7.056200738496239,
+          6.516758832759435,
+          0.3999999999999999
+        ],
+        [
+          7.85309470885867,
+          6.251127509305291,
+          0.3999999999999999
+        ],
+        [
+          7.85309470885867,
+          6.251127509305291,
+          -1.65
+        ],
+        [
+          7.056200738496239,
+          6.516758832759435,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          6.4743416490252566,
+          3.4430249470757706,
+          -1.23
+        ],
+        [
+          7.020794323559794,
+          5.0823829706793795,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198267,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999997,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2700000000000002,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 7.454648 \u00b7 6.383943 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -5.059644256269406,
+          -2.529822128134705,
+          -0.0
+        ],
+        "reversed": [
+          -10.119288512538812,
+          -5.05964425626941,
+          -0.0
+        ],
+        "double": [
+          5.059644256269406,
+          2.529822128134705,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/03",
+      "order": "forward",
+      "requested": "WITHIN",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        -0.48564293117863255,
+        0.8741572761215377,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          3.3988964606072467,
+          5.837153439064047,
+          0.3999999999999999
+        ],
+        [
+          4.133188572549338,
+          6.245093501254098,
+          0.3999999999999999
+        ],
+        [
+          4.133188572549338,
+          6.245093501254098,
+          -1.65
+        ],
+        [
+          3.3988964606072467,
+          5.837153439064047,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          5.271535603232051,
+          3.3312359141823062,
+          -1.23
+        ],
+        [
+          4.4323275793635055,
+          4.841810357145688,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198267,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999998,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999998,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 3.766043 \u00b7 6.041123 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -1.5540573797716206,
+          -5.439200829200681,
+          -0.0
+        ],
+        "reversed": [
+          -3.1081147595432412,
+          -10.878401658401362,
+          -0.0
+        ],
+        "double": [
+          1.5540573797716206,
+          5.439200829200681,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/03",
+      "order": "forward",
+      "requested": "ALONGSIDE WITH",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        -0.48564293117863255,
+        0.8741572761215377,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          3.3988964606072467,
+          5.837153439064047,
+          0.3999999999999999
+        ],
+        [
+          4.133188572549338,
+          6.245093501254098,
+          0.3999999999999999
+        ],
+        [
+          4.133188572549338,
+          6.245093501254098,
+          -1.65
+        ],
+        [
+          3.3988964606072467,
+          5.837153439064047,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          5.271535603232051,
+          3.3312359141823062,
+          -1.23
+        ],
+        [
+          4.4323275793635055,
+          4.841810357145688,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198267,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999998,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999998,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 3.766043 \u00b7 6.041123 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -1.5540573797716206,
+          -5.439200829200681,
+          -0.0
+        ],
+        "reversed": [
+          -3.1081147595432412,
+          -10.878401658401362,
+          -0.0
+        ],
+        "double": [
+          1.5540573797716206,
+          5.439200829200681,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/04",
+      "order": "forward",
+      "requested": "WITHIN",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        -0.9805806756909202,
+        0.1961161351381839,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          1.4069601150637299,
+          2.5102903378454595,
+          0.3999999999999999
+        ],
+        [
+          1.5716976685798043,
+          3.3339781054258326,
+          0.3999999999999999
+        ],
+        [
+          1.5716976685798043,
+          3.3339781054258326,
+          -1.65
+        ],
+        [
+          1.4069601150637299,
+          2.5102903378454595,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          4.52912898646362,
+          2.3141742027072754,
+          -1.23
+        ],
+        [
+          2.834651175177261,
+          2.653069764964547,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198274,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999994,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999993,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 1.489329 \u00b7 2.922134 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          3.137858162210945,
+          -4.706787243316416,
+          -0.0
+        ],
+        "reversed": [
+          6.27571632442189,
+          -9.413574486632832,
+          -0.0
+        ],
+        "double": [
+          -3.137858162210945,
+          4.706787243316416,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/04",
+      "order": "forward",
+      "requested": "ALONGSIDE WITH",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        -0.9805806756909202,
+        0.1961161351381839,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          1.4069601150637299,
+          2.5102903378454595,
+          0.3999999999999999
+        ],
+        [
+          1.5716976685798043,
+          3.3339781054258326,
+          0.3999999999999999
+        ],
+        [
+          1.5716976685798043,
+          3.3339781054258326,
+          -1.65
+        ],
+        [
+          1.4069601150637299,
+          2.5102903378454595,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          4.52912898646362,
+          2.3141742027072754,
+          -1.23
+        ],
+        [
+          2.834651175177261,
+          2.653069764964547,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198274,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999994,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999993,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 1.489329 \u00b7 2.922134 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          3.137858162210945,
+          -4.706787243316416,
+          -0.0
+        ],
+        "reversed": [
+          6.27571632442189,
+          -9.413574486632832,
+          -0.0
+        ],
+        "double": [
+          -3.137858162210945,
+          4.706787243316416,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/05",
+      "order": "reverse",
+      "requested": "ALONGSIDE WITH",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        -0.5812381937190966,
+        -0.8137334712067349,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          3.6680723667989854,
+          -1.9672940089130009,
+          0.3999999999999999
+        ],
+        [
+          2.984536250985328,
+          -1.4790539261889606,
+          0.3999999999999999
+        ],
+        [
+          2.984536250985328,
+          -1.4790539261889606,
+          -1.65
+        ],
+        [
+          3.6680723667989854,
+          -1.9672940089130009,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          5.128142709421355,
+          0.7993997931898971,
+          -1.23
+        ],
+        [
+          4.123742717921205,
+          -0.6067601949103114,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198267,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999977,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999997,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 3.326304 \u00b7 -1.723174 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          5.579886659703326,
+          0.9299811099505533,
+          -0.0
+        ],
+        "reversed": [
+          11.159773319406652,
+          1.8599622199011066,
+          -0.0
+        ],
+        "double": [
+          -5.579886659703326,
+          -0.9299811099505533,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/05",
+      "order": "reverse",
+      "requested": "WITHIN",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        -0.5812381937190966,
+        -0.8137334712067349,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          3.6680723667989854,
+          -1.9672940089130009,
+          0.3999999999999999
+        ],
+        [
+          2.984536250985328,
+          -1.4790539261889606,
+          0.3999999999999999
+        ],
+        [
+          2.984536250985328,
+          -1.4790539261889606,
+          -1.65
+        ],
+        [
+          3.6680723667989854,
+          -1.9672940089130009,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          5.128142709421355,
+          0.7993997931898971,
+          -1.23
+        ],
+        [
+          4.123742717921205,
+          -0.6067601949103114,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198267,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999977,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999997,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 3.326304 \u00b7 -1.723174 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          5.579886659703326,
+          0.9299811099505533,
+          -0.0
+        ],
+        "reversed": [
+          11.159773319406652,
+          1.8599622199011066,
+          -0.0
+        ],
+        "double": [
+          -5.579886659703326,
+          -0.9299811099505533,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/04",
+      "order": "reverse",
+      "requested": "ALONGSIDE WITH",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        -0.9805806756909202,
+        0.1961161351381839,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          1.4069601150637299,
+          2.5102903378454595,
+          0.3999999999999999
+        ],
+        [
+          1.5716976685798043,
+          3.3339781054258326,
+          0.3999999999999999
+        ],
+        [
+          1.5716976685798043,
+          3.3339781054258326,
+          -1.65
+        ],
+        [
+          1.4069601150637299,
+          2.5102903378454595,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          4.52912898646362,
+          2.3141742027072754,
+          -1.23
+        ],
+        [
+          2.834651175177261,
+          2.653069764964547,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198274,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999994,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999993,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 1.489329 \u00b7 2.922134 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          3.137858162210945,
+          -4.706787243316416,
+          -0.0
+        ],
+        "reversed": [
+          6.27571632442189,
+          -9.413574486632832,
+          -0.0
+        ],
+        "double": [
+          -3.137858162210945,
+          4.706787243316416,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/04",
+      "order": "reverse",
+      "requested": "WITHIN",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        -0.9805806756909202,
+        0.1961161351381839,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          1.4069601150637299,
+          2.5102903378454595,
+          0.3999999999999999
+        ],
+        [
+          1.5716976685798043,
+          3.3339781054258326,
+          0.3999999999999999
+        ],
+        [
+          1.5716976685798043,
+          3.3339781054258326,
+          -1.65
+        ],
+        [
+          1.4069601150637299,
+          2.5102903378454595,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          4.52912898646362,
+          2.3141742027072754,
+          -1.23
+        ],
+        [
+          2.834651175177261,
+          2.653069764964547,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198274,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999994,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999993,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 1.489329 \u00b7 2.922134 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          3.137858162210945,
+          -4.706787243316416,
+          -0.0
+        ],
+        "reversed": [
+          6.27571632442189,
+          -9.413574486632832,
+          -0.0
+        ],
+        "double": [
+          -3.137858162210945,
+          4.706787243316416,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/03",
+      "order": "reverse",
+      "requested": "ALONGSIDE WITH",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        -0.48564293117863255,
+        0.8741572761215377,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          3.3988964606072467,
+          5.837153439064047,
+          0.3999999999999999
+        ],
+        [
+          4.133188572549338,
+          6.245093501254098,
+          0.3999999999999999
+        ],
+        [
+          4.133188572549338,
+          6.245093501254098,
+          -1.65
+        ],
+        [
+          3.3988964606072467,
+          5.837153439064047,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          5.271535603232051,
+          3.3312359141823062,
+          -1.23
+        ],
+        [
+          4.4323275793635055,
+          4.841810357145688,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198267,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999998,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999998,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 3.766043 \u00b7 6.041123 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -1.5540573797716206,
+          -5.439200829200681,
+          -0.0
+        ],
+        "reversed": [
+          -3.1081147595432412,
+          -10.878401658401362,
+          -0.0
+        ],
+        "double": [
+          1.5540573797716206,
+          5.439200829200681,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/03",
+      "order": "reverse",
+      "requested": "WITHIN",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        -0.48564293117863255,
+        0.8741572761215377,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          3.3988964606072467,
+          5.837153439064047,
+          0.3999999999999999
+        ],
+        [
+          4.133188572549338,
+          6.245093501254098,
+          0.3999999999999999
+        ],
+        [
+          4.133188572549338,
+          6.245093501254098,
+          -1.65
+        ],
+        [
+          3.3988964606072467,
+          5.837153439064047,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          5.271535603232051,
+          3.3312359141823062,
+          -1.23
+        ],
+        [
+          4.4323275793635055,
+          4.841810357145688,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198267,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999998,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999998,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 3.766043 \u00b7 6.041123 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -1.5540573797716206,
+          -5.439200829200681,
+          -0.0
+        ],
+        "reversed": [
+          -3.1081147595432412,
+          -10.878401658401362,
+          -0.0
+        ],
+        "double": [
+          1.5540573797716206,
+          5.439200829200681,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/02",
+      "order": "reverse",
+      "requested": "ALONGSIDE WITH",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.31622776601683766,
+        0.9486832980505139,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          7.056200738496239,
+          6.516758832759435,
+          0.3999999999999999
+        ],
+        [
+          7.85309470885867,
+          6.251127509305291,
+          0.3999999999999999
+        ],
+        [
+          7.85309470885867,
+          6.251127509305291,
+          -1.65
+        ],
+        [
+          7.056200738496239,
+          6.516758832759435,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          6.4743416490252566,
+          3.4430249470757706,
+          -1.23
+        ],
+        [
+          7.020794323559794,
+          5.0823829706793795,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198267,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999997,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2700000000000002,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 7.454648 \u00b7 6.383943 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -5.059644256269406,
+          -2.529822128134705,
+          -0.0
+        ],
+        "reversed": [
+          -10.119288512538812,
+          -5.05964425626941,
+          -0.0
+        ],
+        "double": [
+          5.059644256269406,
+          2.529822128134705,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/02",
+      "order": "reverse",
+      "requested": "WITHIN",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.31622776601683766,
+        0.9486832980505139,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          7.056200738496239,
+          6.516758832759435,
+          0.3999999999999999
+        ],
+        [
+          7.85309470885867,
+          6.251127509305291,
+          0.3999999999999999
+        ],
+        [
+          7.85309470885867,
+          6.251127509305291,
+          -1.65
+        ],
+        [
+          7.056200738496239,
+          6.516758832759435,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          6.4743416490252566,
+          3.4430249470757706,
+          -1.23
+        ],
+        [
+          7.020794323559794,
+          5.0823829706793795,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198267,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999997,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2700000000000002,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 7.454648 \u00b7 6.383943 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -5.059644256269406,
+          -2.529822128134705,
+          -0.0
+        ],
+        "reversed": [
+          -10.119288512538812,
+          -5.05964425626941,
+          -0.0
+        ],
+        "double": [
+          5.059644256269406,
+          2.529822128134705,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/01",
+      "order": "reverse",
+      "requested": "ALONGSIDE WITH",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.7739572992033209,
+        0.6332377902572628,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          9.294243704427226,
+          5.257955900848803,
+          0.3999999999999999
+        ],
+        [
+          9.826163448243326,
+          4.607831769518013,
+          0.3999999999999999
+        ],
+        [
+          9.826163448243326,
+          4.607831769518013,
+          -1.65
+        ],
+        [
+          9.294243704427226,
+          5.257955900848803,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.728035085019827,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.26999999999999974,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.26999999999999996,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": "rooming:pretend/01/pocketing/02",
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 9.560204 \u00b7 4.932894 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "POOF ONE available, editable pair absent",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -5.628780357842334,
+          0.5628780357842325,
+          -0.0
+        ],
+        "reversed": [
+          -11.257560715684669,
+          1.125756071568465,
+          -0.0
+        ],
+        "double": [
+          5.628780357842334,
+          -0.5628780357842325,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/01",
+      "order": "reverse",
+      "requested": "WITHIN",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.7739572992033209,
+        0.6332377902572628,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          9.294243704427226,
+          5.257955900848803,
+          0.3999999999999999
+        ],
+        [
+          9.826163448243326,
+          4.607831769518013,
+          0.3999999999999999
+        ],
+        [
+          9.826163448243326,
+          4.607831769518013,
+          -1.65
+        ],
+        [
+          9.294243704427226,
+          5.257955900848803,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.728035085019827,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.26999999999999974,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.26999999999999996,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": "rooming:pretend/01/pocketing/02",
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 9.560204 \u00b7 4.932894 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "POOF ONE available, editable pair absent",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -5.628780357842334,
+          0.5628780357842325,
+          -0.0
+        ],
+        "reversed": [
+          -11.257560715684669,
+          1.125756071568465,
+          -0.0
+        ],
+        "double": [
+          5.628780357842334,
+          -0.5628780357842325,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/08",
+      "order": "reverse",
+      "requested": "ALONGSIDE WITH",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.9958932064677039,
+        0.09053574604251874,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          10.543083736413578,
+          2.854739578512021,
+          0.3999999999999999
+        ],
+        [
+          10.619133763089295,
+          2.018189285079149,
+          0.3999999999999999
+        ],
+        [
+          10.619133763089295,
+          2.018189285079149,
+          -1.65
+        ],
+        [
+          10.543083736413578,
+          2.854739578512021,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          7.493839809701556,
+          2.1558036190637777,
+          -1.23
+        ],
+        [
+          9.214778211410643,
+          2.3122525646736944,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.728035085019827,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.26999999999999835,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999998,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 10.581109 \u00b7 2.436464 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -4.345715810040891,
+          3.6214298417007402,
+          -0.0
+        ],
+        "reversed": [
+          -8.691431620081781,
+          7.2428596834014805,
+          -0.0
+        ],
+        "double": [
+          4.345715810040891,
+          -3.6214298417007402,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/08",
+      "order": "reverse",
+      "requested": "WITHIN",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.9958932064677039,
+        0.09053574604251874,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          10.543083736413578,
+          2.854739578512021,
+          0.3999999999999999
+        ],
+        [
+          10.619133763089295,
+          2.018189285079149,
+          0.3999999999999999
+        ],
+        [
+          10.619133763089295,
+          2.018189285079149,
+          -1.65
+        ],
+        [
+          10.543083736413578,
+          2.854739578512021,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          7.493839809701556,
+          2.1558036190637777,
+          -1.23
+        ],
+        [
+          9.214778211410643,
+          2.3122525646736944,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.728035085019827,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.26999999999999835,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999998,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 10.581109 \u00b7 2.436464 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -4.345715810040891,
+          3.6214298417007402,
+          -0.0
+        ],
+        "reversed": [
+          -8.691431620081781,
+          7.2428596834014805,
+          -0.0
+        ],
+        "double": [
+          4.345715810040891,
+          -3.6214298417007402,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/07",
+      "order": "reverse",
+      "requested": "ALONGSIDE WITH",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.8436614877321075,
+        -0.5368754921931593,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          10.10633055028882,
+          -0.09528943924104727,
+          0.3999999999999999
+        ],
+        [
+          9.655355136846566,
+          -0.8039650889360184,
+          0.3999999999999999
+        ],
+        [
+          9.655355136846566,
+          -0.8039650889360184,
+          -1.65
+        ],
+        [
+          10.10633055028882,
+          -0.09528943924104727,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          7.265492231598161,
+          1.2146867617102606,
+          -1.23
+        ],
+        [
+          8.723368882279267,
+          0.2869470749131935,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198267,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.27000000000000035,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999998,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 9.880843 \u00b7 -0.449627 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -1.2271439821557926,
+          5.522147919701068,
+          -0.0
+        ],
+        "reversed": [
+          -2.454287964311585,
+          11.044295839402135,
+          -0.0
+        ],
+        "double": [
+          1.2271439821557926,
+          -5.522147919701068,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/07",
+      "order": "reverse",
+      "requested": "WITHIN",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.8436614877321075,
+        -0.5368754921931593,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          10.10633055028882,
+          -0.09528943924104727,
+          0.3999999999999999
+        ],
+        [
+          9.655355136846566,
+          -0.8039650889360184,
+          0.3999999999999999
+        ],
+        [
+          9.655355136846566,
+          -0.8039650889360184,
+          -1.65
+        ],
+        [
+          10.10633055028882,
+          -0.09528943924104727,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          7.265492231598161,
+          1.2146867617102606,
+          -1.23
+        ],
+        [
+          8.723368882279267,
+          0.2869470749131935,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198267,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.27000000000000035,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999998,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 9.880843 \u00b7 -0.449627 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          -1.2271439821557926,
+          5.522147919701068,
+          -0.0
+        ],
+        "reversed": [
+          -2.454287964311585,
+          11.044295839402135,
+          -0.0
+        ],
+        "double": [
+          1.2271439821557926,
+          -5.522147919701068,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/06",
+      "order": "reverse",
+      "requested": "ALONGSIDE WITH",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.3939192985791682,
+        -0.9191450300180576,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          8.198069686071754,
+          -2.042621032679815,
+          0.3999999999999999
+        ],
+        [
+          7.425987860856586,
+          -2.3735132434863164,
+          0.3999999999999999
+        ],
+        [
+          7.425987860856586,
+          -2.3735132434863164,
+          -1.65
+        ],
+        [
+          8.198069686071754,
+          -2.042621032679815,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          6.590878947868752,
+          0.641282454972913,
+          -1.23
+        ],
+        [
+          7.271585316479955,
+          -0.9470324051198933,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198272,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999984,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.269999999999999,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 7.812029 \u00b7 -2.208067 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          2.1009029257555576,
+          5.252257314388903,
+          -0.0
+        ],
+        "reversed": [
+          4.201805851511115,
+          10.504514628777805,
+          -0.0
+        ],
+        "double": [
+          -2.1009029257555576,
+          -5.252257314388903,
+          0.0
+        ]
+      }
+    },
+    {
+      "door": "ROOMING/06",
+      "order": "reverse",
+      "requested": "WITHIN",
+      "owner": "synthetic B /05 occasion 1",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "Beye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "Bforward": [
+        0.3939192985791682,
+        -0.9191450300180576,
+        0.0
+      ],
+      "finiteDoor": [
+        [
+          8.198069686071754,
+          -2.042621032679815,
+          0.3999999999999999
+        ],
+        [
+          7.425987860856586,
+          -2.3735132434863164,
+          0.3999999999999999
+        ],
+        [
+          7.425987860856586,
+          -2.3735132434863164,
+          -1.65
+        ],
+        [
+          8.198069686071754,
+          -2.042621032679815,
+          -1.65
+        ]
+      ],
+      "pockets": [
+        [
+          6.590878947868752,
+          0.641282454972913,
+          -1.23
+        ],
+        [
+          7.271585316479955,
+          -0.9470324051198933,
+          -1.23
+        ]
+      ],
+      "source": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "depth": 1.7280350850198272,
+      "margins": [
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.2699999999999984,
+          "top": 0.31999999999999984
+        },
+        {
+          "bottom": 1.5299999999999998,
+          "lateral": 0.269999999999999,
+          "top": 0.31999999999999984
+        }
+      ],
+      "available": [
+        2,
+        1,
+        0
+      ],
+      "receiver": null,
+      "footingCeilingDistances": [
+        null,
+        null
+      ],
+      "closure": null,
+      "opening": null,
+      "markReadback": "Standing COB mark 6 \u00b7 2.02 \u00b7 -0.12 \u00b7 Surveyed proposed mark 7.812029 \u00b7 -2.208067 \u00b7 -0.625.",
+      "actualMark": null,
+      "observed": "FROM WITHIN this ROOMING. Own directed FIRST NIL. Acquired Pocket receiver and transverse ALONGSIDE remain NIL.",
+      "inverse": "targets restored, FIRST equal",
+      "failure": "no directed opening initializer",
+      "arrangementDemonstrated": false,
+      "diagonalControl": {
+        "existingFit": null,
+        "omitted": [
+          2.1009029257555576,
+          5.252257314388903,
+          -0.0
+        ],
+        "reversed": [
+          4.201805851511115,
+          10.504514628777805,
+          -0.0
+        ],
+        "double": [
+          -2.1009029257555576,
+          -5.252257314388903,
+          0.0
+        ]
+      }
+    }
+  ],
+  "recovery": {
+    "delta": 0.0024768584451633907,
+    "rise": 0.04297573138914024,
+    "tenfold": 0.004988729439768455,
+    "remaining": [
+      1.1270560231545039e-05,
+      -1.1270560231545039e-05
+    ],
+    "gap": 2.2541120463090078e-05,
+    "arrivals": [
+      1.2749887294397684,
+      1.2750112705602317
+    ],
+    "displayGap": 2.254112e-05
+  },
+  "trialB": [
+    [
+      6,
+      3.5242236179786195,
+      -0.8749887294397684
+    ],
+    [
+      6,
+      3.5242236179786195,
+      -0.8750112705602316
+    ]
+  ],
+  "detachedOnly": {
+    "gaps": "ceiling minus trial height",
+    "alternatives": [
+      {
+        "signedGaps": [
+          0.005,
+          0.005
+        ],
+        "anyReached": false,
+        "bothReached": false,
+        "bothExact": false,
+        "overshoot": false
+      },
+      {
+        "signedGaps": [
+          0.005,
+          -0.0
+        ],
+        "anyReached": true,
+        "bothReached": false,
+        "bothExact": false,
+        "overshoot": false
+      },
+      {
+        "signedGaps": [
+          0.005,
+          -0.005
+        ],
+        "anyReached": true,
+        "bothReached": false,
+        "bothExact": false,
+        "overshoot": true
+      },
+      {
+        "signedGaps": [
+          -0.0,
+          0.005
+        ],
+        "anyReached": true,
+        "bothReached": false,
+        "bothExact": false,
+        "overshoot": false
+      },
+      {
+        "signedGaps": [
+          -0.0,
+          -0.0
+        ],
+        "anyReached": true,
+        "bothReached": true,
+        "bothExact": true,
+        "overshoot": false
+      },
+      {
+        "signedGaps": [
+          -0.0,
+          -0.005
+        ],
+        "anyReached": true,
+        "bothReached": true,
+        "bothExact": false,
+        "overshoot": true
+      },
+      {
+        "signedGaps": [
+          -0.005,
+          0.005
+        ],
+        "anyReached": true,
+        "bothReached": false,
+        "bothExact": false,
+        "overshoot": true
+      },
+      {
+        "signedGaps": [
+          -0.005,
+          -0.0
+        ],
+        "anyReached": true,
+        "bothReached": true,
+        "bothExact": false,
+        "overshoot": true
+      },
+      {
+        "signedGaps": [
+          -0.005,
+          -0.005
+        ],
+        "anyReached": true,
+        "bothReached": true,
+        "bothExact": false,
+        "overshoot": true
+      }
+    ],
+    "openingMinusClosure": [
+      -0.005,
+      0,
+      0.005
+    ],
+    "selectedRule": null
+  }
+}
