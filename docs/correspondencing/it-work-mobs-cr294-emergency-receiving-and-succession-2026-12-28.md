@@ -1,5 +1,7 @@
 # IT Work MOBS ALONGSIDE · Emergency Receiving and procedural PRINT
 
+December 28 Pacific · CR-294 · IT Work MOBS ALONGSIDE · [IT Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4534062f223b7b270b30304c322588c719ed94f8/docs/correspondencing/it-work-mobs-cr294-standing-down-2026-12-28.md) · TOWARD the Human, Medium 32, Gobbs 28 and successor FOR Regarding. Outgoing IT writing custody relinquished upon verified indexing. Successor awaits Human appointment. Automatic Disclosureing continues. No new runtime witness · AT REST YELLOW · TURN ZERO.
+
 December 28, 2026 Pacific · CR-294 continuing · TOWARD 28 Gobbs and 32 Medium · **FOR Regarding · AT REST YELLOW · TURN ZERO**
 
 ## Automatic Disclosureing for continuing and succeeding IT Work MOBS
