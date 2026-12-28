@@ -225,6 +225,14 @@ try {
         await framing.getByLabel("Closure rule").selectOption("both")
         await press(applyClosure)
         await closure.getByText(/TOGETHER.*Both required · trial condition reached/).waitFor()
+        const inheritedOpening = await frameOpening.getByText(/Succeeding opening/).textContent()
+        await framing.getByLabel("Closure ceiling").fill("1.76")
+        await press(applyClosure)
+        await closure.getByText(/Ceiling 1.76.*distances \(0, 0\).*TOGETHER/).waitFor()
+        assert.equal((await frameOpening.textContent()).split(" · ")[0], inheritedOpening.split(" · ")[0])
+        await framing.getByLabel("Closure ceiling").fill("1.75")
+        await press(applyClosure)
+        await closure.getByText(/Ceiling 1.75.*TOGETHER.*Both required/).waitFor()
         const closed = await closure.textContent()
         await framing.getByLabel("Succeeding opening elevation").fill("1.82")
         await press(applyOpening)
@@ -236,6 +244,11 @@ try {
         await identity.getByText(/Succeeding framing/).waitFor()
         assert.notDeepEqual((await read()).view, before.view)
         await press(framing.getByRole("button", {name:"BACK to current framing"}))
+        await identity.getByText(/Current framing/).waitFor()
+        assert.deepEqual((await read()).view, before.view)
+        await press(framing.getByRole("button", {name:"Visit succeeding framing UP OVER"}))
+        await identity.getByText(/Succeeding framing/).waitFor()
+        await press(framing.getByRole("button", {name:"Withhold framing"}))
         await identity.getByText(/Current framing/).waitFor()
         assert.deepEqual((await read()).view, before.view)
         for (const [name, mode] of [["Regard TURN TWO · ALONG WITH","along"],["Regard TURN ONE · WITHIN","within"],["Regard TURN ZERO","zero"]]) {
@@ -254,7 +267,7 @@ try {
           decimal:await framing.locator("[data-framing-midpoint]").textContent(),
           receiving:await identity.textContent(), inverse:true,
           firstFailure:"Physical loaded Footings and fitted same-occurrence receiving Square NIL",
-          turn:0, demonstrated:["edit each","two closure rules","opening","visit and BACK","direct TWO, ONE, ZERO"]
+          turn:0, demonstrated:["edit each","two closure rules","independent ceiling and opening","visit, BACK and withhold","direct TWO, ONE, ZERO"]
         }))
       }
     }

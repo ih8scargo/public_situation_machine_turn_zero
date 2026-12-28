@@ -72,6 +72,8 @@ export function galleryFraming(regard) {
   closure.dataset.framingClosure = ""
   const next = tag("p")
   next.dataset.framingOpening = ""
+  const refusal = tag("p")
+  refusal.dataset.framingRefusal = ""
   const diagonal = tag("p")
   diagonal.dataset.framingDiagonal = ""
   const midpoint = tag("p")
@@ -99,7 +101,7 @@ export function galleryFraming(regard) {
     button("Set closure Conditioning", () => edit({ceiling:ceiling.valueAsNumber, rule:rule.value}, "Closure Conditioning compared.")),
     closure, labeled("Succeeding opening elevation", opening),
     button("Set succeeding opening Conditioning", () => edit({opening:opening.valueAsNumber}, "Opening Conditioning compared.")),
-    next, visit, back, diagonal, midpoint,
+    next, visit, back, diagonal, midpoint, refusal,
     ...[["zero", "Regard TURN ZERO"], ["within", "Regard TURN ONE · WITHIN"], ["along", "Regard TURN TWO · ALONG WITH"]].map(
       ([mode, label]) => button(label, () => regard(mode))),
     button("Withhold framing", () => {
@@ -107,10 +109,12 @@ export function galleryFraming(regard) {
       if (savedView) latest.commands.restore(savedView)
       savedView = null
       frameView = "current"
+      if (packet) {
+        packet = {...packet, view:"current"}
+        render(false)
+      }
       latest.commands.paintFraming(null)
       status.textContent = "Withheld at the retained Door. Earlier draft retained."
-      visit.disabled = false
-      back.disabled = true
     }),
     button("Re-clasp prepared framing", () => {
       if (pending) return
@@ -171,7 +175,7 @@ export function galleryFraming(regard) {
     opening.value = d.opening
   }
 
-  function render() {
+  function render(paint = true) {
     const r = packet
     work.hidden = !r
     if (!r) {
@@ -190,9 +194,10 @@ export function galleryFraming(regard) {
     next.textContent = `Succeeding opening ${number(o.elevation)} · signed gap or overlap ${number(o.gap)} · inverse ${number(o.inverse)} · trial positions ${o.next_centers.map(point).join(" / ")}. Parents ${o.parents.join(" + ")}. Actual preceding Purchase and succeeding Stitching NIL.`
     diagonal.textContent = `Fixed Seat ${point(r.local_seat)} · Stanchion ${r.fixed_stanchion.map(point).join(" → ")} · axis ${point(r.fixed_axis)}. Pocket frame axes ${r.axes.map(point).join(" / ")} · surveyed pivot ${number(r.pivot_degrees)}°, inverse ${number(r.inverse_degrees)}°, residual ${number(r.pivot_inverse)}. Native Pocket offset ${point(r.diagonal.measured)} · Square trial ${point(r.diagonal.proposal)} from two ${number(r.diagonal.leg)} legs. Residuals ${r.diagonal.controls.map(item => `${item.kind} ${point(item.residual)}`).join(" / ")}. Fitted transform and CUBICAL Caging retaining face NIL.`
     midpoint.textContent = `Two .005s THROUGH 1.275 · computed arrivals ${m.below.toFixed(12)} and ${m.above.toFixed(12)} · signed remainders ${m.remaining_here.toFixed(12)} and ${m.remaining_across.toFixed(12)} · combined ${m.remaining_total.toFixed(12)}. The .04 centers are 1.250 and 1.275. Arithmetic overlap ${m.seam_overlap}. Physical registration NIL.`
+    refusal.textContent = r.first_refusal
     visit.disabled = r.view === "succeeding"
     back.disabled = r.view === "current"
-    latest.commands.paintFraming(r.render)
+    if (paint) latest.commands.paintFraming(r.render)
   }
 
   function close() {
