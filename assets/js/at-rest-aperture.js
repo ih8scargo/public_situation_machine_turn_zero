@@ -4457,7 +4457,14 @@ class Aperture {
         origin: purchase.origin, ray: purchase.direction
       } : {mode}
     }
-    if (action === "pocket") params.address = [0, 0]
+    if (action === "pocket") {
+      const opening = this.native.opening_pocketing
+      if (!opening || opening.door !== this.native.door?.id) return
+      Object.assign(params, {
+        action: "poof-opening", source: this.context.selected.source,
+        door: opening.door, receiver: opening.receiver, address: [0, 0]
+      })
+    }
     if (action === "successor" && this.native.successor) {
       const address = ["successor-u", "successor-v"].map(id => this.element(id).valueAsNumber)
       if (!address.every(Number.isFinite)) {
@@ -4555,6 +4562,14 @@ class Aperture {
       this.element("rooming-pitch").value = "0"
       for (const axis of ["x", "y", "z"]) this.element(`rooming-offset-${axis}`).value = "0"
       this.element("rooming-pocketing").value = "0"
+      for (const option of this.element("rooming-pocketing").options) {
+        const ordinal = Number(option.value)
+        if (ordinal) {
+          option.textContent = reading.survey.native_receivers[ordinal - 1]
+            ? `Filed Pocketing ${ordinal} comparison`
+            : `Transported Pocketing ${ordinal} comparison`
+        }
+      }
       const ray = this.element("rooming-ray")
       ray.value = "own"
       for (const option of ray.options) {
@@ -4805,7 +4820,8 @@ class Aperture {
     const visible = {touch: native.phase === "rest" && this.context?.standing.identity !== "return_required",
       "approach-roundabout": native.phase === "seated" && Boolean(this.roundabout) && !this.reciprocalNinth,
       door: within && selectedDoor,
-      pocket: rooming && !native.token,
+      pocket: rooming && !native.token && this.selected === native.door?.id &&
+        this.selected === native.opening_pocketing?.door && this.context?.standing.identity === "recognized",
       successor: Boolean(native.successor) && !native.successor_pending &&
         [native.successor?.door, "ninth-perch"].includes(this.selected),
       lock: (rooming || native.successor_pending) && Boolean(native.prospect) && !native.token,
@@ -4945,6 +4961,24 @@ class Aperture {
       } else if (chart === "B") {
         account = `View B · Horse Stanchion Seat ${formatValue(gallery.plan.charts.B.seat)}. ${seated}`
       }
+      const survey = regarding.reading.survey
+      const signedSurvey = survey.charts[chart]
+      const {pair, repinning} = survey
+      const trialPin = repinning.prepared[chart]
+      const points = values => values.map(formatValue).join(" → ")
+      this.element("rooming-registration").textContent = [
+        survey.opening
+          ? `Opening ONE · ${survey.opening.receiver}. From the elected signed ROOMING, POOF previews this receiver.`
+          : `${room.id} · Opening Pocketing unset. Furnish a native directed receiver for this surveyed Door. Rotated stock remains a comparison.`,
+        `H ${survey.survey.from_h.toFixed(6)}° · M ${survey.survey.from_m.toFixed(6)}° · first approach, threshold, Door center ${points(signedSurvey.first_threshold_center)}.`,
+        `Parent offset ${formatValue(signedSurvey.parent_offset)} · local offset ${formatValue(signedSurvey.local_offset)} · inverse ${points(signedSurvey.inverse)} EX-TENTS.`,
+        `Second space · normal gap ${pair.face_clearance.toFixed(9)} EX-TENT · opening / shell evidence below. ` +
+          (pair.next_receiver ? `Filed ${pair.next_receiver}; occupation needs the signed successor.` : "Second native receiver unset."),
+        "Two compatible Pocketings are required for the next Framing. Further Pocketings require a new placed receiver and predecessor.",
+        `Common FOUR comparison · terminal/origin ${formatValue(trialPin.trial_terminal)} · UV ${formatValue(trialPin.uv)} · ` +
+          `normal ${formatValue(trialPin.normal)} · residual ${trialPin.residual} EX-TENT. This circuit carries no ROOMING occurrence.`,
+        `Originating J pin unset. ${repinning.trigger} ${repinning.evidence}`
+      ].join("\n")
       const plan = gallery.plan
       const signed = plan.charts[chart]
       const selected = gallery.selected_plan
@@ -5150,7 +5184,8 @@ class Aperture {
         `YT to E · plane station ${path.developed_to_e.toFixed(6)} · lifted chord ${path.lifted_chord_to_e.toFixed(6)} EX-TENT.`,
         `Incoming tangent ${point(path.incoming_tangent)} · outgoing tangent ${point(path.outgoing_tangent)}.`,
         `Filed upright axle · ${bar.comparison.upright_axle.endpoints.map(point).join(" → ")} · ${bar.comparison.upright_axle.extent.toFixed(2)} EX-TENT.`,
-        "E is a prepared crease. Detent, inherited pin and succeeding XT require separate evidence."
+        "E is a prepared crease. For J, retain the exact XT→YT terminal P with its occurrence and signed receiver.",
+        "The four prepared intervals share comparison endpoints. A signed originating YT→YT pin, same-occurrence U13 swing, support and finite HERE Return remain held."
       ].join("\n")
     } else {
       reading.textContent = available ?

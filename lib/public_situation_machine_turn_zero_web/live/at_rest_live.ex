@@ -45,6 +45,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestInheritedOffices,
     AtRestInscriptioning,
     AtRestNativeIII,
+    AtRestRoomingSurvey,
     AtRestOnOn,
     AtRestScore,
     AtRestRecursive,
@@ -1152,6 +1153,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         office: "ROOMING Regard FROM WITHIN",
         room: Map.take(room, ~w(id thresholdSource floorSource tableSource)),
         gallery: gallery,
+        survey: AtRestRoomingSurvey.read(gallery),
         eye: regarding.eye,
         toward: regarding.toward
       }
@@ -1238,13 +1240,19 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   def handle_event("at-rest-native-iii", params, socket) when is_map(params) do
     bar? = AtRestCobRecognition.bar_action?(params["action"])
-    socket = if bar?, do: refresh_context(socket), else: socket
+    poof? = params["action"] == "poof-opening"
+    socket = if bar? or poof?, do: refresh_context(socket), else: socket
 
     if current_packet?(socket, params) do
       %{owner: owner, cards: cards, native_iii: local, address: selected} = socket.assigns
 
       result =
         cond do
+          poof? &&
+              (socket.assigns.identity != :recognized ||
+                 params["source"] != get_in(socket.assigns.context, [:selected, :source])) ->
+            {:error, "Recover the recognized owner and current signed Door before POOFING."}
+
           bar? && socket.assigns.identity != :recognized ->
             {:error, "Return as the owner of this Bar appointment."}
 

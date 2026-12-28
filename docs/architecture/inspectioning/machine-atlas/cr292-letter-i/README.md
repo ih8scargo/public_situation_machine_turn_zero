@@ -28,3 +28,9 @@ The [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zer
 In the ordinary `/machine/at-rest` route, choose NINTH, Measuring Diorama and Card NINE. FROM the Horse Stanchion includes the civic and displayed ordinals, stable id, Letter boundaries and trial Bar coordinates. The signed winding selector checks 0° through 720° through the existing signed Card request. The same elected Cage remains in the Stanchion reading while the winding station changes. The Gallery can preview the exact available amount on its separately signed Road. The Fold's two-contact CSS separation and its explicit hold/release controls carry separate offices.
 
 The signed SVG preserves stock tines, fixed Table Camera and aimed rays. The trial world drawings and scalar b = s + .5 have separate scales. Independent installed optical visibility, receiver support and posed tines are pending. The U13 continuation preserves the assessed 320 response cells and 1,280 corner comparisons at the entering scope. The remaining source inventories and mounted passage are tracked independently.
+
+## Eight ROOMINGS continuation
+
+[Signed Gallery plan](roomings.svg) · [Full-precision A/B read and composed inverse](roomings.json) · [Eight ROOMINGS Atlas section](index.html#eight-roomings)
+
+The existing Gallery Regard reads all eight surveyed Door addresses from a fixed Seat and Table Camera. ROOMING/01 has two native prepared receivers. The other seven have transported stock for comparison and await a native opening initializer. Ordinary POOFING is a separate owner-local request to the elected Door's own opening receiver. Its preview carries no confirmation, material receipt or LOCK. The second prepared receiver and supported ROUNDING Footings remain separate. See the [Worked Return](../../../../engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/eight-roomings-return.md).

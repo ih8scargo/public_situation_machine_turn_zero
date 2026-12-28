@@ -287,6 +287,48 @@ u13_framing = table(("Station", "A signed Y", "B signed Z", "Gauge", "Normalized
     for a, b in zip(u13["A"]["center"]["framing"]["rows"], u13["B"]["center"]["framing"]["rows"])
 ])
 
+eight = json.loads((HERE / "roomings.json").read_text())
+rooms = eight["rooms"]
+door_table = table(("ROOMING", "H bearing", "M bearing", "Door distance", "Opening Pocketing"), [
+    (r["door"], f'{r["survey"]["from_h"]:.6f}°', f'{r["survey"]["from_m"]:.6f}°',
+     f'{r["survey"]["door_distance"]:.2f}', e(r["opening"]["receiver"] if r["opening"] else "Unset · no native receiver"))
+    for r in rooms
+])
+
+def room_plan(point):
+    return f"{350 + 30 * (point[0] - 3):.4f},{210 - 30 * (point[2] + 3):.4f}"
+
+room_svg = [
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" role="img" aria-labelledby="room-title">',
+    '<title id="room-title">Eight surveyed ROOMINGS and the native opening</title>',
+    '<style>text{font:14px system-ui;fill:#172d2a}.rt{font-size:21px;font-weight:700}</style>',
+    '<rect width="700" height="470" fill="#fcfbf4"/>',
+    '<text class="rt" x="28" y="34">Eight surveyed ROOMINGS · Gallery plan</text>',
+    '<text x="28" y="57">Native A plan · +X right, +Z up · 30 pixels per EX-TENT</text>',
+]
+for r in rooms:
+    read = r["survey"]
+    fore, threshold, door = map(room_plan, [read["first"], read["threshold"], read["center"]])
+    bx, by = room_plan(r["boundary"]).split(",")
+    dx, dy = door.split(",")
+    room_svg.append(f'<path d="M350 210L{door}" stroke="#77908a"/>')
+    room_svg.append(f'<path d="M395 195L{bx},{by}" stroke="#9d7940" stroke-dasharray="4 3"/>')
+    for point, color in ((fore, "#1b604e"), (threshold, "#89a7a0"), (door, "#534a2f")):
+        x, y = point.split(",")
+        room_svg.append(f'<circle cx="{x}" cy="{y}" r="3.5" fill="{color}"/>')
+    room_svg.append(f'<text x="{float(dx)+8}" y="{float(dy)+4}">{r["door"][-2:]}</text>')
+    if r["opening"]:
+        for stock in r["stock"]:
+            a, b, _, _ = stock["footprint"]
+            room_svg.append(f'<path d="M{room_plan(a)}L{room_plan(b)}" stroke="#22765d" stroke-width="4"/>')
+room_svg += [
+    '<text x="332" y="231">H</text><text x="400" y="187">M</text>',
+    '<text x="28" y="402">Dark, pale and brown points · first approach 1.50, threshold 3.00, Door 4.60.</text>',
+    '<text x="28" y="426">Solid · surveyed ray from H. Dashed · from M to the same EIGHT boundary mark.</text>',
+    '<text x="28" y="450">Heavy green · filed ROOMING/01 prepared receiver planes. Physical support is unset.</text></svg>'
+]
+(HERE / "roomings.svg").write_text("".join(room_svg) + "\n")
+
 page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Machine Atlas · CR-292 Letter I</title><style>
@@ -301,10 +343,15 @@ details.cells {{display:none}}}} </style></head><body id="top">
 <header><p>Gobbs FROM HERE · Station 28 · AT REST YELLOW · TURN ZERO</p>
 <h1>Machine Atlas · Letter I</h1><p>Integrated executive source and ordinary readback at <code>{BASE}</code>.</p>
 <p><a href="{PRINT}">Human PRINT</a> · <a href="{OLD}">Retained earlier Atlas</a> · <a href="plates.svg">SVG sheets</a> ·
-<a href="atlas.json">Machine-readable operands and 320 cells</a> · <a href="#u13-center">U13 Center and prepared dial</a> · <a href="#letter-i">Exact Letter I boundary</a> · <a href="#events">Executive events</a></p></header>
+<a href="atlas.json">Machine-readable operands and 320 cells</a> · <a href="#eight-roomings">Eight ROOMINGS, J and Footings</a> · <a href="#u13-center">U13 Center and prepared dial</a> · <a href="#letter-i">Exact Letter I boundary</a> · <a href="#events">Executive events</a></p></header>
 <nav aria-label="A through R">{nav}</nav>
 <p class="scope">The assessed denominator covers 10 Cards, 20 signed faces, 16 unique ordered Square comparisons, and 320 response cells. The whole-Machine denominator and cross-office reconciliation remain unassessed. Index-only sheets mark geometry still due.</p>
 <section><h2>Platings A–R</h2><div class="two">{''.join(plates_html)}</div></section>
+<section id="eight-roomings"><h2>Eight ROOMINGS · signed Door survey</h2>
+{door_table}
+<p><a href="roomings.svg">Plan SVG</a> · <a href="roomings.json">Full-precision survey, signed source frames and composed inverse</a> · <a href="#plate-M">Return to Gallery Plate M</a></p>
+<p>On the ordinary Gallery view, regard any surveyed Door from the fixed seated reference or fixed Table Camera. A separate signed POOFING uses the elected Door’s own registered first receiver. Seven opening initializers are unset. Their carried stock remains a transported comparison. ROOMING/01’s second receiver is filed separately from its current occupation. No third receiver was found; further capacity requires its own finite placement and predecessor.</p>
+<p>The inverse removes the local slot displacement before undoing the parent ROOMING rotation. The source table retains both the via-TWO and direct paths to THREE. The exact J pin stays unset until the same signed XT→YT terminal P, ordered receiver, U13 swing and finite HERE accept. The protected Bell and SOUNDING sequence has its separate guards.</p></section>
 <section id="u13-center"><h2>U13 CENTER · 26/25 continuation</h2>
 <p>Station 28 reads civic U13 with displayed ordinal 14. The +1 names the succeeding one-based boundary in the display convention. The same glyph ID addresses the original Cage. The appointed centers share .50, while the equal-unit placement and two end HALFs are a scalar trial. The installed ordered signed measure remains unset. Furnish the signed Bar and Letter endpoints, unit calibration, perpendicular Square axes, held center, finite incidence and same receiver through an eligible signed request.</p>
 <p><a href="u13-course.svg">Signed SVG with fixed Camera and aimed trial Rays</a> · <a href="u13-replay.json">U13 machine-readable source read</a> · <a href="#plate-I">Return to Plate I</a></p>

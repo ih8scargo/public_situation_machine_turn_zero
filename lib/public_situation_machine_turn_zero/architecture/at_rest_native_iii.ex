@@ -38,6 +38,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
       first_touch: touch,
       holding_release: get_in(cards, ~w(inaugural_coming_aboard firstTouchRelease)),
       holding_release_challenge: holding_release_challenge(cards, owner),
+      opening_pocketing:
+        PublicSituationMachineTurnZero.Architecture.AtRestRoomingSurvey.opening(selected),
       bar_available: AtRestCobRecognition.available?(cards, owner, selected),
       bar: bar,
       bar_cross: cross,
@@ -332,17 +334,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
   def operate(owner, cards, _local, %{"action" => "close"}, _selected),
     do: advance(owner, cards, "inaugural_rooming_close", %{})
 
+  def operate(owner, cards, local, %{"action" => "poof-opening"} = params, selected) do
+    with %{door: ^selected, receiver: receiver} <-
+           PublicSituationMachineTurnZero.Architecture.AtRestRoomingSurvey.opening(selected),
+         %{"door" => ^selected, "receiver" => ^receiver, "address" => address} <- params do
+      operate(owner, cards, local, %{"action" => "pocket", "address" => address}, selected)
+    else
+      _ ->
+        {:error, "POOFING requires the elected Door's own registered opening Pocketing."}
+    end
+  end
+
   def operate(_owner, _cards, %{lock: %{}}, %{"action" => "pocket"}, _selected),
     do:
       {:error, "Unlock the current signed Cross before selecting a different Pocketing address."}
 
-  def operate(_owner, cards, local, %{"action" => "pocket", "address" => address}, _selected) do
+  def operate(_owner, cards, local, %{"action" => "pocket", "address" => address}, selected) do
     with "within" <- InauguralComingAboard.phase(cards),
-         %{"id" => door} <- InauguralComingAboard.elected_rooming(cards),
-         [pocket | _] <- InauguralComingAboard.pockets(door),
+         %{"id" => ^selected} <- InauguralComingAboard.elected_rooming(cards),
+         [pocket | _] <- InauguralComingAboard.pockets(selected),
          {:ok, prospect} <-
            InauguralComingAboard.prospect(
-             door,
+             selected,
              pocket["key"],
              address,
              ResponsiveApproach.initial()
