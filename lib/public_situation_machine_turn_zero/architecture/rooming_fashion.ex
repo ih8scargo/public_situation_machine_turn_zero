@@ -365,10 +365,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
   end
 
   defp gallery_six(froms, chart) do
-    case get_in(froms, [:charts, chart, :seat]) do
-      %{from: signed_seat, occasion: occasion} ->
-        seat = CardRelationings.native_point(signed_seat, chart)
-
+    case get_in(froms, [:charts, "A", :seat]) do
+      %{from: seat, occasion: occasion} ->
         if reference = AtRestReceivingCourse.tongue_reference(seat, chart),
           do: Map.put(reference, :seat_occasion, occasion)
 

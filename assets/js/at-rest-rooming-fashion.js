@@ -513,6 +513,7 @@ export class AtRestRoomingFashion {
         `${five.source} · receiver origin ${point(five.origin)} · normal ${point(five.basis[2])} · ` +
         `local ${point(five.local)} · return ${point(five.return)} · residual ${extent(five.inverse_residual)}. ` +
         `${five.finite ? `Plane t=${extent(five.finite.parameter)} · UV ${point(five.finite.uv)}.` : "No directed plane intersection."} ` +
+        `Structural FIVE ${point(five.structural.point)} · axis ${point(five.structural.axis)}. ` +
         "The authorized same-occurrence supported receiving mate is HELD."],
       ["Ordered Sail Cloth purchases",
         `${upstaging.sail.source} · ${pair(upstaging.sail.purchases)}. Paired loaded support HELD.`],

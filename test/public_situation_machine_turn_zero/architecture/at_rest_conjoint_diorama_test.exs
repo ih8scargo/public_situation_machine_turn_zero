@@ -63,6 +63,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDioramaTest 
     assert_in_delta a.developed, b.developed, 1.0e-12
     assert a.inverse_residual < 1.0e-12 and b.inverse_residual < 1.0e-12
     assert a.engagement == nil and b.engagement == nil
+    [x, y, z] = seat
+    assert AtRestReceivingCourse.tongue_reference([x * 1.0, y, z], "B") == b
     assert AtRestReceivingCourse.tongue_reference([99, 0, 0], "A") == nil
   end
 

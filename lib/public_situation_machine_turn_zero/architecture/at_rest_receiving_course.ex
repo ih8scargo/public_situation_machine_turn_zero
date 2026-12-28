@@ -209,13 +209,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   def turn_zero_closure(_, _, _), do: %{status: :held, operation: :none}
 
   @doc "Read the ordered native SIX from a qualifying signed Seat."
-  def tongue_reference([x, _, _] = seat, chart) when chart in ~w(A B) do
+  def tongue_reference([x, y, z] = seat, chart) when chart in ~w(A B) do
     [%{"path" => [[seam_x, _, _] = seam | _]} | _] =
       CardThreshold.source()["seam"]["halfSections"]
 
     # The existing transport is defined in the native Y/Z section.
     if x == seam_x and norm(sub(seat, seam)) > 1.0e-9 do
-      comparison = AtRestConjoint.reliable_six(seat)
+      comparison = AtRestConjoint.reliable_six([seam_x, y, z])
       path = signed(comparison["path"], chart)
       return = Enum.reverse(path)
 
