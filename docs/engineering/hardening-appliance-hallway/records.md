@@ -1924,3 +1924,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **Station 29 · CR-292 · Tail B** · [Register What Stands Worked Return](earline-tail-cr292-body-b-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-body-b/return.json)
 - **29 · EARLINE Tail B** · [Groundward Receiving](earline-tail-cr292-groundward-b-receiving.md)
 - **Station 29 · CR-292 · Tail B** · [Groundward Worked Return](earline-tail-cr292-groundward-b-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-groundward-b/return.json)
+- **29 · EARLINE Tail B** · [TWO Seat contacts Receiving](earline-tail-cr292-seat-contact-receiving.md)
