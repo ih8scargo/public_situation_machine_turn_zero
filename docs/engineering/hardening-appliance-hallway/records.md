@@ -1887,6 +1887,8 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-294 Preceding Ceiling → succeeding Floor · EARLINE FROM HERE · Head A · Station 27.** [Supplemental Return](earline-head-cr294-ceiling-floor-delta.md) · [Signed operands](earline-head-cr294-ceiling-floor-operands.json).
 
+- **CR-294 Bellows Camera and reciprocal Lily Pads · EARLINE FROM HERE · Head A · Station 27.** [Supplemental Return](earline-head-cr294-bellows-lily-delta.md) · [Signed operands](earline-head-cr294-bellows-lily-operands.json).
+
 - **CR-293 Inaugural Holding · EARLINE FROM HERE · Head A · Station 27.** [Supplemental Return](earline-head-cr293-inaugural-holding-delta.md) · [Signed operands](earline-head-cr293-inaugural-holding-operands.json).
 
 - **CR-293 1.750 Elevationings · EARLINE FROM HERE · Head A · Station 27.** [Supplemental Return](earline-head-cr293-1750-elevations-delta.md) · [Signed operands](earline-head-cr293-1750-elevations-operands.json).
