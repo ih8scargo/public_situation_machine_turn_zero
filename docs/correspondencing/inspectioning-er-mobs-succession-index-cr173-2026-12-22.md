@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+[Station 30 · Machine Atlas Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6f38220e17b98c89dec1ed98cf2a34af86709999/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-machine-atlas-station-30.md) · independent coverage and Letter I replay on 87f1b64c.
+
 [Station 30 · Held Square UPSTAGING Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e17aa2f9e2b2a4b0411ffea88884ac809a02788c/docs/correspondencing/inspectioning-er-mobs-cr292-held-square-upstaging-worked-return.md) · [Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e17aa2f9e2b2a4b0411ffea88884ac809a02788c/docs/architecture/constitutional-invariants/rounds/independent-cr292-held-square-upstaging/return.json) · 87f1b64c retains first purchase, verifies successor choice and Return. Equal endpoint fails both ways. Mounted mate held.
 
 [Station 30 · Held Square Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f56c238b84693b9fe59f1a8484d2f17aaa849c47/docs/correspondencing/inspectioning-er-mobs-cr292-held-square-worked-return.md) · [Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f56c238b84693b9fe59f1a8484d2f17aaa849c47/docs/architecture/constitutional-invariants/rounds/independent-cr292-held-square/return.json) · dc28ce6d entering controls, Table, Glass and reciprocal Cards.
