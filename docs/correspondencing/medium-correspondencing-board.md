@@ -2,6 +2,8 @@
 
 ## Medium XXXVII 5ba2d95b
 
+December 28 Pacific · [Medium XXXVII 5ba2d95b · CR-294 Flag Receiving](receiving-medium-5ba2d95b-cr294-flag.md) · Station 32 FROM HERE TOWARD Bill Green XXVI OVER ACROSS · CR-293 closeout remains with 6b32c3eb · AT REST YELLOW · TURN ZERO.
+
 ### CR-293 · PRE-REFERENCING THROUGH the EIGHT ROOMINGS
 
 **Medium Correspondencing MOBS → Medium Correspondencing MOBS carrying the CR-293 Flag**  

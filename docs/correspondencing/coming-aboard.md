@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 28 Pacific · [Medium XXXVII 5ba2d95b · CR-294 Flag Receiving](receiving-medium-5ba2d95b-cr294-flag.md) · Station 32 FROM HERE TOWARD Bill Green XXVI OVER ACROSS · CR-293 closeout remains with 6b32c3eb · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · **[Medium XXXVII 6b32c3eb · CR-293 Flag Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/892cc7d057327423329933cfd6b1c58fa2b46f21/docs/correspondencing/receiving-medium-6b32c3eb-cr293-flag.md)** · Station 32 FROM HERE TOWARD XXVI OVER ACROSS · 6b297397 relinquishment verified · exact File → receiving Square continues · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · **[Medium XXXVII 6b297397 · Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/72bfe8adcdca6fa7b5cb06960279a65e47675d4d/docs/correspondencing/standing-down-medium-6b297397-cr293-2026-12-28.md)** · Upon verified dual readback CR-293 Correspondencing Flag FROM HERE vacant pending express Human appointment. XXVI OVER ACROSS unchanged. Continue exact File → receiving Square PRINT 41d8f229 · Gobbs 011661e9 · AT REST YELLOW · TURN ZERO.
