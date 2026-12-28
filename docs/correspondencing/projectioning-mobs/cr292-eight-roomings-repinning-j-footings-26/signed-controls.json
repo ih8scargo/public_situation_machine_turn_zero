@@ -216,7 +216,7 @@
           "slot": 1,
           "source": "rooming:pretend/01/pocketing/01",
           "trialAddress": "ROOMING/01/PRETEND/Pocketing/1",
-          "installed": "eligible source under own authorization",
+          "installed": null,
           "p": [
             4.1609359488049815,
             1.63,
@@ -345,13 +345,14 @@
             "inside": false,
             "inverse": 0
           },
-          "inverse": 0
+          "inverse": 0,
+          "nativeEligibleSource": "rooming:pretend/01/pocketing/01"
         },
         {
           "slot": 2,
           "source": "rooming:pretend/01/pocketing/02",
           "trialAddress": "ROOMING/01/PRETEND/Pocketing/2",
-          "installed": "eligible source under own authorization",
+          "installed": null,
           "p": [
             5.498361316135508,
             1.63,
@@ -480,7 +481,8 @@
             "inside": false,
             "inverse": 0
           },
-          "inverse": 0
+          "inverse": 0,
+          "nativeEligibleSource": "rooming:pretend/01/pocketing/02"
         }
       ],
       "pin": {
@@ -962,7 +964,8 @@
             "inside": false,
             "inverse": 0
           },
-          "inverse": 0
+          "inverse": 0,
+          "nativeEligibleSource": null
         },
         {
           "slot": 2,
@@ -1097,7 +1100,8 @@
             "inside": false,
             "inverse": 0
           },
-          "inverse": 0
+          "inverse": 0,
+          "nativeEligibleSource": null
         }
       ],
       "pin": {
@@ -1573,7 +1577,8 @@
             "inside": false,
             "inverse": 0
           },
-          "inverse": 0
+          "inverse": 0,
+          "nativeEligibleSource": null
         },
         {
           "slot": 2,
@@ -1708,7 +1713,8 @@
             "inside": false,
             "inverse": 0
           },
-          "inverse": 0
+          "inverse": 0,
+          "nativeEligibleSource": null
         }
       ],
       "pin": {
@@ -2178,7 +2184,8 @@
             "inside": false,
             "inverse": 0
           },
-          "inverse": 0
+          "inverse": 0,
+          "nativeEligibleSource": null
         },
         {
           "slot": 2,
@@ -2307,7 +2314,8 @@
             "inside": true,
             "inverse": 0
           },
-          "inverse": 0
+          "inverse": 0,
+          "nativeEligibleSource": null
         }
       ],
       "pin": {
@@ -2789,7 +2797,8 @@
             "inside": false,
             "inverse": 0
           },
-          "inverse": 4.440892098500626e-16
+          "inverse": 4.440892098500626e-16,
+          "nativeEligibleSource": null
         },
         {
           "slot": 2,
@@ -2924,7 +2933,8 @@
             "inside": false,
             "inverse": 0
           },
-          "inverse": 4.440892098500626e-16
+          "inverse": 4.440892098500626e-16,
+          "nativeEligibleSource": null
         }
       ],
       "pin": {
@@ -3406,7 +3416,8 @@
             "inside": false,
             "inverse": 0
           },
-          "inverse": 0
+          "inverse": 0,
+          "nativeEligibleSource": null
         },
         {
           "slot": 2,
@@ -3541,7 +3552,8 @@
             "inside": false,
             "inverse": 0
           },
-          "inverse": 0
+          "inverse": 0,
+          "nativeEligibleSource": null
         }
       ],
       "pin": {
@@ -4011,7 +4023,8 @@
             "inside": false,
             "inverse": 0
           },
-          "inverse": 4.440892098500626e-16
+          "inverse": 4.440892098500626e-16,
+          "nativeEligibleSource": null
         },
         {
           "slot": 2,
@@ -4140,7 +4153,8 @@
             "inside": false,
             "inverse": 4.440892098500626e-16
           },
-          "inverse": 4.440892098500626e-16
+          "inverse": 4.440892098500626e-16,
+          "nativeEligibleSource": null
         }
       ],
       "pin": {
@@ -4622,7 +4636,8 @@
             "inside": false,
             "inverse": 0
           },
-          "inverse": 0
+          "inverse": 0,
+          "nativeEligibleSource": null
         },
         {
           "slot": 2,
@@ -4757,7 +4772,8 @@
             "inside": false,
             "inverse": 0
           },
-          "inverse": 0
+          "inverse": 0,
+          "nativeEligibleSource": null
         }
       ],
       "pin": {
@@ -5456,7 +5472,6 @@
     "surveyDoors": 8,
     "modeledPocketFaces": 16,
     "nativeOrdinarySourceDoorCount": 1,
-    "nativeOrdinaryInitializerWithoutObservedAuthForThisTurn": 0,
     "station26ConnectedDoorTests": 0,
     "priorReadOnlyCells": 320,
     "priorCornerComparisons": 1280,
