@@ -1742,3 +1742,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-293 · Station 28 · EYE BAR, Glass Return and Groundward PITTONING File](gobbs-groundward-standing/cr293-glass-return.md) · Ordinary split and zero-gap Camera bearings, sixteen-square corner detail, finite Glass comparison, Folder placement controls and focus after SECOND.
 
 [Gobbs CR-293 · Station 28 · Water Table and FIRST PINNING Worked Return](gobbs-groundward-standing/cr293-water-table-return.md) · Scoped mounting section, idle HERE, signed surveyed inverse, same-I entering counterexample, two detached HEADs and reversible SQUEEZE controls.
+
+[Gobbs CR-293 · Station 28 · folded Square THROUGH FIVE](gobbs-groundward-standing/cr293-folded-square-return.md) · Exact Glass same-I replay, paired ordinary Square at the common Screen CENTER, sixteen signed Relationings, ten Card refusals and retained SECOND focus.
