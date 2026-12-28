@@ -1,0 +1,445 @@
+{
+  "step": [
+    {
+      "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+      "input": "pointer",
+      "paused": [
+        4,
+        false
+      ],
+      "resumed": [
+        8,
+        false
+      ],
+      "indices": [
+        24,
+        48,
+        72,
+        96,
+        120,
+        144,
+        144
+      ],
+      "end": [
+        144,
+        false
+      ],
+      "resize": true,
+      "exact": true,
+      "native": true,
+      "view": true
+    },
+    {
+      "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+      "input": "touch",
+      "paused": [
+        4,
+        false
+      ],
+      "resumed": [
+        8,
+        false
+      ],
+      "indices": [
+        24,
+        48,
+        72,
+        96,
+        120,
+        144,
+        144
+      ],
+      "end": [
+        144,
+        false
+      ],
+      "resize": true,
+      "exact": true,
+      "native": true,
+      "view": true
+    },
+    {
+      "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+      "input": "keyboard",
+      "paused": [
+        4,
+        false
+      ],
+      "resumed": [
+        7,
+        false
+      ],
+      "indices": [
+        24,
+        48,
+        72,
+        96,
+        120,
+        144,
+        144
+      ],
+      "end": [
+        144,
+        false
+      ],
+      "resize": true,
+      "exact": true,
+      "native": true,
+      "view": true
+    }
+  ],
+  "wrap": [
+    {
+      "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+      "input": "pointer",
+      "trace": [
+        [
+          48,
+          "180.00\u00b0"
+        ],
+        [
+          72,
+          "270.00\u00b0"
+        ],
+        [
+          96,
+          "360.00\u00b0"
+        ],
+        [
+          120,
+          "450.00\u00b0"
+        ],
+        [
+          96,
+          "360.00\u00b0"
+        ],
+        [
+          72,
+          "270.00\u00b0"
+        ]
+      ],
+      "escape": true
+    }
+  ],
+  "race": [
+    {
+      "route": "Gallery",
+      "input": "touch",
+      "invoker": "regard-rooming",
+      "returned": [
+        "BUTTON",
+        "",
+        "regard-rooming",
+        null,
+        null,
+        "Regard ROOMING FROM WITHIN"
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "door",
+        null,
+        null,
+        "Open ROOMING 5"
+      ]
+    },
+    {
+      "pending": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "route": "Measuring",
+      "input": "touch",
+      "invoker": "ninth-course-open",
+      "returned": [
+        "BUTTON",
+        "ninth-course-open",
+        null,
+        null,
+        null,
+        "Measuring Diorama \u00b7 TEN Motor Cards"
+      ],
+      "next": [
+        "BUTTON",
+        "at-rest-regard-bar--1",
+        null,
+        null,
+        null,
+        "Regard one station left"
+      ]
+    },
+    {
+      "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+      "input": "touch",
+      "chart": "B",
+      "start": "ROOMING/05",
+      "routes": [
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08",
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04"
+      ],
+      "reciprocalJumps": 4,
+      "exactReturn": true,
+      "withheldFive": true,
+      "staleAndForeignRefused": true,
+      "glyphAndHipWitnesses": true,
+      "depthSequenceAllEight": true,
+      "greenSourceJoins": 0
+    }
+  ],
+  "file": [
+    {
+      "input": "touch",
+      "id": "ROOMING/05",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "id": "ROOMING/05",
+      "input": "touch",
+      "chart": "B",
+      "projection": "chart B"
+    },
+    {
+      "id": "ROOMING/05",
+      "scale": ".5",
+      "gap": "P\u2192Q 0.662199 intrinsic"
+    },
+    {
+      "id": "ROOMING/05",
+      "scale": "2",
+      "gap": "P\u2192Q 2.648797 intrinsic"
+    },
+    {
+      "id": "ROOMING/05",
+      "scale": "1",
+      "gap": "P\u2192Q 1.324398 intrinsic"
+    },
+    {
+      "input": "touch",
+      "scroll": 3459,
+      "visible": true
+    },
+    {
+      "route": "File",
+      "input": "touch",
+      "invoker": "at-rest-rooming-agar-file",
+      "returned": [
+        "BUTTON",
+        "at-rest-rooming-agar-file",
+        null,
+        null,
+        null,
+        "Open Groundward File"
+      ],
+      "next": [
+        "SUMMARY",
+        "",
+        null,
+        null,
+        null,
+        "Five missing source joins in this Standing"
+      ]
+    },
+    {
+      "input": "touch",
+      "id": "ROOMING/01",
+      "chart": "B",
+      "label": "Chart B",
+      "selected": "B"
+    },
+    {
+      "id": "ROOMING/01",
+      "input": "touch",
+      "chart": "B",
+      "projection": "chart B"
+    },
+    {
+      "id": "ROOMING/01",
+      "scale": ".5",
+      "gap": "P\u2192Q 0.662199 intrinsic"
+    },
+    {
+      "id": "ROOMING/01",
+      "scale": "2",
+      "gap": "P\u2192Q 2.648797 intrinsic"
+    },
+    {
+      "id": "ROOMING/01",
+      "scale": "1",
+      "gap": "P\u2192Q 1.324398 intrinsic"
+    },
+    {
+      "route": "Closing",
+      "input": "touch",
+      "invoker": "ninth-course-agar-file",
+      "returned": [
+        "BUTTON",
+        "ninth-course-agar-file",
+        null,
+        null,
+        null,
+        "Open Groundward File"
+      ],
+      "next": [
+        "SUMMARY",
+        "",
+        null,
+        null,
+        null,
+        "Five missing source joins"
+      ]
+    },
+    {
+      "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+      "input": "touch",
+      "chart": "B",
+      "start": "ROOMING/05",
+      "routes": 2,
+      "realFile": true,
+      "exactReturn": true,
+      "eligible": true,
+      "adverse": [
+        "missing",
+        "stale revision",
+        "stale step",
+        "foreign",
+        "wrong Holding"
+      ],
+      "detachedOnly": true,
+      "closingRegister": true
+    }
+  ],
+  "second": [
+    {
+      "cancel": true,
+      "firstRetained": true
+    },
+    {
+      "route": "SECOND",
+      "input": "pointer",
+      "invoker": "confirm",
+      "returned": [
+        "BODY",
+        "",
+        null,
+        null,
+        null,
+        ""
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "return",
+        null,
+        null,
+        "Return to prior view"
+      ]
+    },
+    {
+      "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+      "ordinaryOwnSuccessor": true,
+      "firstReceiptRetained": true,
+      "turn": 0
+    },
+    {
+      "cancel": true,
+      "firstRetained": true
+    },
+    {
+      "route": "SECOND",
+      "input": "touch",
+      "invoker": "confirm",
+      "returned": [
+        "BODY",
+        "",
+        null,
+        null,
+        null,
+        ""
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "return",
+        null,
+        null,
+        "Return to prior view"
+      ]
+    },
+    {
+      "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+      "ordinaryOwnSuccessor": true,
+      "firstReceiptRetained": true,
+      "turn": 0
+    },
+    {
+      "cancel": true,
+      "firstRetained": true
+    },
+    {
+      "route": "SECOND",
+      "input": "keyboard",
+      "invoker": "confirm",
+      "returned": [
+        "BODY",
+        "",
+        null,
+        null,
+        null,
+        ""
+      ],
+      "next": [
+        "BUTTON",
+        "",
+        "return",
+        null,
+        null,
+        "Return to prior view"
+      ]
+    },
+    {
+      "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+      "ordinaryOwnSuccessor": true,
+      "firstReceiptRetained": true,
+      "turn": 0
+    }
+  ]
+}
