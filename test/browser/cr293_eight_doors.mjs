@@ -264,6 +264,61 @@ try {
         sameTwoArrival:true,firstRetained:true,drift:0,turn:0}))
     }
 
+    async function testU13() {
+      const yt = nav.locator("[data-yt-pinning]")
+      const preview = yt.getByRole("button", {name:"Preview Netting"})
+      const address = yt.getByLabel("Groundward address")
+      const window = yt.locator("[data-yt-window]")
+      const addressRead = yt.locator("[data-yt-address]")
+      const original = await read()
+      const source = await fileRead.textContent()
+      await reveal(nav, onward)
+      await reveal(yt, preview)
+      await addressRead.getByText(/PRETEND 1\.260 .*from TRUE Line 0\.090 .*from 1\.320 0\.060/).waitFor()
+      await window.getByText(/0° .*HIT .*0\.05635/).waitFor()
+      const held = (await window.textContent()).match(/held point (.*?) · /)[1]
+      await yt.getByLabel("Bellows window for held point").selectOption("12")
+      await window.getByText(/12° .*HIT .*0\.01585/).waitFor()
+      await yt.getByLabel("Bellows window for held point").selectOption("24")
+      await window.getByText(/24° .*MISS high/).waitFor()
+      const trial = yt.getByLabel("Show .045 Monitor-plane trial")
+      await trial.check()
+      await window.getByText(/24° .*MISS high.*Monitor-plane trial HIT .*0\.00619/).waitFor()
+      await yt.getByLabel("Bellows window for held point").selectOption("36")
+      await window.getByText(/36° .*MISS left and high.*Monitor-plane trial MISS left and high/).waitFor()
+      assert.equal((await window.textContent()).match(/held point (.*?) · /)[1], held)
+      await yt.getByLabel("Measure origin").selectOption("table")
+      await yt.getByLabel("Appointed measure").fill("3")
+      await yt.getByLabel("Measure unit").fill("feet")
+      await press(yt.getByRole("button",{name:"Retain PRETEND measure"}))
+      await yt.getByText(/3 feet.*source TABLE/).waitFor()
+      await press(yt.getByRole("button",{name:"Try Square Axle reference"}))
+      await yt.getByText(/3 feet.*Square Axle PRETEND.*conversion NIL/).waitFor()
+      await press(yt.getByRole("button",{name:"BACK to appointed measure"}))
+      await yt.getByText(/3 feet.*originating reference/).waitFor()
+      for (const tested of ["1.170","1.190","1.230","1.240","1.245","1.247","1.255","1.265","1.273","1.275","1.280","1.320"]) {
+        await address.fill(tested)
+        await press(preview)
+        await addressRead.getByText(`PRETEND ${tested}`,{exact:false}).waitFor()
+      }
+      await yt.getByLabel("Netting approach").selectOption("across")
+      await press(preview)
+      await addressRead.getByText(/1\.320.*OVER ACROSS.*0\.150.*0\.000/).waitFor()
+      await address.fill("1.321")
+      await press(preview)
+      await yt.getByText(/Elect an address from TRUE Line/).waitFor()
+      await press(yt.getByRole("button",{name:"Withhold Netting"}))
+      await window.getByText(/0° .*HIT .*0\.05635/).waitFor()
+      assert.equal((await window.textContent()).match(/held point (.*?) · /)[1], held)
+      await press(yt.getByRole("button",{name:"BACK from U13 Netting"}))
+      assert.ok(await yt.locator("summary").evaluate(el => el === document.activeElement))
+      assert.deepEqual((await read()).native.first_touch, original.native.first_touch)
+      assert.deepEqual((await read()).view, original.view)
+      assert.equal(await fileRead.textContent(), source)
+      console.log(JSON.stringify({build,owner,u13:true,common:[1255,1265],branches:[0,12,24,36],
+        observedOutside:true,keptMeasure:"3 feet",heldPointRetained:true,turn:0}))
+    }
+
     for (const index of targets) {
       await go(index)
       await fileRead.getByText(/Elect the exact File/).waitFor()
@@ -273,7 +328,10 @@ try {
       await press(bind)
       await fileRead.getByText(/Antecedent File.*revision sha256:.*authorized parent/).waitFor()
       await addressRead.getByText(/PRETEND address/).waitFor()
-      if (index === first) await testCameraCourses()
+      if (index === first) {
+        await testU13()
+        await testCameraCourses()
+      }
       if (index === 1) {
         const accepted = await fileRead.textContent()
         await press(browse)

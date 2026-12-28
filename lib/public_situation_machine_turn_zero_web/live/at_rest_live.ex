@@ -12,6 +12,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestGalleryCourse,
     AtRestGalleryFile,
     AtRestGalleryFraming,
+    AtRestYtPinning,
     AtRestGalleryNav,
     AtRestElevationings,
     AtRestInauguralHolding,
@@ -1208,7 +1209,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           socket.assigns.context.standing.turn
         )
       camera = AtRestGalleryCameraCourse.editable(frame)
-      {:reply, %{framing: Map.merge(frame, %{file: file, nav: nav, editable_camera: camera})}, socket}
+      with {:ok, pinning} <- gallery_pinning(frame, file, params["yt"]) do
+        reply = Map.merge(frame, %{file: file, nav: nav, editable_camera: camera, yt: pinning})
+        {:reply, %{framing: reply}, socket}
+      else
+        {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
+      end
     else
       {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
       _ -> {:reply, %{refusal: "Recover the signed Door and current Holding."}, socket}
@@ -4883,6 +4889,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     do: %{"descriptor" => Map.delete(file, "preview"), "path" => path}
 
   defp gallery_file_election(_, _), do: nil
+
+  defp gallery_pinning(_frame, _file, nil), do: {:ok, nil}
+  defp gallery_pinning(frame, file, request), do: AtRestYtPinning.read(frame, file, request)
 
   defp gallery_file_read(socket, frame, gallery, source, retained) do
     %{owner: owner, holding: holding, context: context} = socket.assigns

@@ -1,3 +1,4 @@
+import {ytPinning} from "./at-rest-yt-pinning.mjs"
 import {galleryCameraCourse} from "./at-rest-gallery-camera-course.mjs"
 
 const doors = Array.from({length:8}, (_, i) => `ROOMING/0${i + 1}`)
@@ -104,6 +105,7 @@ export function galleryFraming(regard) {
     })
   })
   const cameraCourse = galleryCameraCourse({tag, button, select, labeled, point, number})
+  const pinning = ytPinning({tag, button, select, labeled, point})
   const nav = tag("details")
   nav.dataset.galleryNav = ""
   const navGeometry = tag("p")
@@ -126,7 +128,7 @@ export function galleryFraming(regard) {
       request(packet.draft, frameView, "", false,
         result => status.textContent = "ONWARD held. " + result.nav.first_refusal)
     }),
-    navStatus, cameraCourse.host)
+    navStatus, cameraCourse.host, pinning.host)
   const work = tag("div")
   work.hidden = true
   const visit = button("Visit succeeding framing UP OVER", () => {
@@ -209,15 +211,16 @@ export function galleryFraming(regard) {
     }, null, "zero")
   }
 
-  function request(draft, view = "current", feedback = "", sync = false, apply, fileAction, mode) {
+  function request(draft, view = "current", feedback = "", sync = false, apply, fileAction, mode, yt, reject) {
     if (!latest?.commands.touch || pending || latest.commands.pending() || !host.open) return
     const active = pending = {}
     const {holding, occasion} = latest.commands.touch
-    latest.commands.frame({draft, view, holding, occasion, chart:latest.chart, file_action:fileAction, nav_mode:mode ?? (view === "current" ? "zero" : navMode)}, reply => {
+    latest.commands.frame({draft, view, holding, occasion, chart:latest.chart, file_action:fileAction, yt, nav_mode:mode ?? (view === "current" ? "zero" : navMode)}, reply => {
       if (pending !== active) return
       pending = null
       if (reply.refusal) {
         status.textContent = reply.refusal
+        reject?.(reply.refusal)
         return
       }
       packet = reply.framing
@@ -250,6 +253,8 @@ export function galleryFraming(regard) {
     }
     renderNav(r.nav, r.file)
     cameraCourse.update(latest, r)
+    pinning.update(r, (requestYt, accept, reject) =>
+      request(r.draft, frameView, "", false, accept, null, null, requestYt, reject))
     const c = r.closure
     const o = r.opening
     const q = r.relation
@@ -301,6 +306,7 @@ export function galleryFraming(regard) {
 
   function close() {
     cameraCourse.close()
+    pinning.close()
     if (savedView) latest?.commands.restore(savedView)
     pending = packet = savedView = null
     frameView = "current"
