@@ -1734,3 +1734,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-293 · Station 28 · ROOMING Receiving](gobbs-groundward-standing/cr293-rooming-receiving.md) · Eight seated ROOMING regard paths, signed offsets and paired Hip .04s.
 
 [Gobbs CR-293 · Station 28 · Eight Seated ROOMINGS and Five Source Joins Worked Return](gobbs-groundward-standing/cr293-rooming-return.md) · Eight Gallery routes and witnessed depth return, exact old and new markers, corrected EIGHT floors and five raw NIL source joins.
+
+[Gobbs CR-293 · Station 28 · Agar Horse File Worked Return](gobbs-groundward-standing/cr293-agar-file-return.md) · Authorized File walk and retained Holding, signed AT REST cutaway, detached XT detent and YT issue, exact Return and held physical joins.
