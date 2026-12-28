@@ -1738,3 +1738,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Bill Green XXVI · CR-292 · FIVE Presentationing Screens at Station 25
 
 [Receiving](bill-xxii-janusite-atlas/cr292-five-screens-receiving-xxvi.md) · [Signed Return TOWARD Gobbs and 32](bill-xxii-janusite-atlas/cr292-five-screens-signed-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-five-screens/return.json). Five source-bound offices, 10–5–2 and 3–6–9, signed 45° comparisons and terminal 180°, whole .01 and finite Wall separation. First missing joint is the elected Human extent through the Gallery to the same-source COB output and NINTH Return. 63 focused native tests passed at `8bf5a917`. AT REST YELLOW · TURN ZERO.
+
+## Bill Green XXVI · CR-292 · SIX Framing, FIVE Purchasing and LONGHOUSE UPSTAGING at Station 25
+
+[Receiving](bill-xxii-janusite-atlas/cr292-six-framing-five-purchasing-receiving-xxvi.md) · [Signed Return TOWARD Gobbs and 32](bill-xxii-janusite-atlas/cr292-six-framing-five-purchasing-signed-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-six-framing-five-purchasing/return.json). R62 FOUR–FIVE–SIX, TWO PURCHASES, Voice/Cage through native SIX and UPSTAGING, existing Gallery proposal and Exact Return. The ordered installed continuation and authorized same-occurrence Door mate remain held at their own boundaries. 52 focused native tests passed on `dc28ce6d`. AT REST YELLOW · TURN ZERO.
