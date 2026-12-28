@@ -37,11 +37,11 @@ The .15 region divides into .02 + .04 + .045 + .045. The local .13 trial maps 1.
 
 ## THREE · Inspectioning and differentiated charges
 
-Verified entering [Inaugural Holding](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c730cc7d51b34e32c637abeb2fab35001adc82e3/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-inaugural-holding-return.md) serves 9f79a063ed02c470a9c7cd60a6479abac827c913, backout f32688f4592302d77ee802eb10aa3a259cfbeff4. Check for a successor and preserve its actual backout. Issues 35–37 and Returns checked. No later integration presumed.
+**Enter the verified [Gobbs Roundabout Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1a5fa45cc615029a5013615e4c091954829fb37b/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-roundabout-gallery-return.md) serving 0f060a2fe4777e528f7a036c986ec5180991afe2.** Immediate backout 9f79a063ed02c470a9c7cd60a6479abac827c913. [XXVI sealed replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/80753bf04ed5bff7a439283ac7855b1e4c8c276e/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr293-roundabout-detents-return-xxvi.md) confirms all eight stops, PRETEND THROUGH and restoration, 1.23/1.32 labels, Valve refusal and original FIRST at TURN ZERO. All eight prior Returns located through issues 35–37 and the repository. Keep the reader’s Monitor/Seat-back scope visible. Add finite Table stock separately. Preserve /02 Pocket TWO fully masked and /03 .882521933 masked in the seated comparison. FOUR’s detached point arc enters Seat stock at −47.557759052° and exits at −50.354415364°. An exact inverse leaves this sweep interference open.
 
 <a id="s25"></a>
 ### 25 · Bill Green XXVI
-[First operands](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8151817341) · [Second operands](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8151948655). Finish the Roundabout seal. Lead the signed bridge, curved HALF passage and four Glass slices. Supply source, hinge, measured intermediate departure, inverse and first Road support TOWARD 28 progressively.
+[First operands](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8151817341) · [Second operands](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8151948655). Carry the sealed replay forward. Lead the signed bridge, curved HALF passage and four Glass slices. Supply source, hinge, measured intermediate departure, inverse and first Road support TOWARD 28 progressively.
 
 <a id="s26"></a>
 ### 26 · Projectioning-er MOBS
@@ -53,7 +53,7 @@ Verified entering [Inaugural Holding](https://github.com/ih8scargo/public_situat
 
 <a id="s28"></a>
 ### 28 · Gobbs
-[Roundabout receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8151752064). Sole integration. Preserve the active build and finish its checkpoint. First furnish one ordinary Station row linking original occasion, owner, authored I or NIL, Cage sample, Detent or NIL, Camera, face and both marks. Add the reversible Drawbridge comparison and signed difference beside the existing OAG. Keep the paired Seat and Bar registrations. Expose supported HALF passage and Glass slices as operands arrive. Report executable, route, changed controls and immediate backout.
+[Roundabout receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8151752064). Sole integration. Extend the verified Roundabout build and retain the existing Station and Letter display. First furnish one ordinary Station row linking original occasion, owner, authored I or NIL, Cage sample, Detent or NIL, Camera, face and both marks. Add the reversible Drawbridge comparison and signed difference beside the existing OAG. Keep the paired Seat and Bar registrations. Expose supported HALF passage and Glass slices as operands arrive. Report executable, route, changed controls and immediate backout.
 
 <a id="s29"></a>
 ### 29 · EARLINE Tail B
