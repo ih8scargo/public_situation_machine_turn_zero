@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestDeflectioning,
     AtRestDrawbridge,
     AtRestGalleryCourse,
+    AtRestGalleryFile,
     AtRestGalleryFraming,
     AtRestElevationings,
     AtRestInauguralHolding,
@@ -1192,8 +1193,14 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     with :recognized <- socket.assigns.identity,
          %{} = gallery <- seated_rooming(socket, params),
          {:ok, frame} <-
-           AtRestGalleryFraming.read(socket.assigns.cards, socket.assigns.holding, gallery, params) do
-      {:reply, %{framing: frame}, socket}
+           AtRestGalleryFraming.read(
+             socket.assigns.cards,
+             socket.assigns.holding,
+             gallery,
+             params
+           ) do
+      {file, socket} = gallery_file(socket, frame, gallery, params["file_action"])
+      {:reply, %{framing: Map.put(frame, :file, file)}, socket}
     else
       {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
       _ -> {:reply, %{refusal: "Recover the signed Door and current Holding."}, socket}
@@ -1219,7 +1226,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          %{} = square <- AtRestFoldedSquare.read(socket.assigns.cards, door, degrees) do
       {:reply, %{square: square}, socket}
     else
-      _ -> {:reply, %{refusal: "Recover the signed ROOMING and a bounded ROUNDABOUT address."}, socket}
+      _ ->
+        {:reply, %{refusal: "Recover the signed ROOMING and a bounded ROUNDABOUT address."},
+         socket}
     end
   end
 
@@ -4822,6 +4831,104 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       end
     end
   end
+
+  defp gallery_file(socket, frame, gallery, action) do
+    %{owner: owner, holding: holding, groundward_reading: reading} = socket.assigns
+    key = {owner, holding, frame.occasion, frame.door}
+    bindings = Map.get(socket.assigns, :gallery_files, %{})
+    retained = bindings[key]
+    elected = gallery_file_election(reading, frame.door)
+
+    case {action, retained, elected} do
+      {"clear", _, _} ->
+        {gallery_file_refusal(
+           "Elect the exact File in this Door’s authorized Groundward Folder."
+         ), assign(socket, :gallery_files, Map.delete(bindings, key))}
+
+      {"bind", nil, %{} = source} ->
+        case gallery_file_read(socket, frame, gallery, source, nil) do
+          %{placement: %{source: registered}} = result ->
+            next = Map.put(bindings, key, {source, registered})
+            {result, assign(socket, :gallery_files, next)}
+
+          refusal ->
+            {refusal, socket}
+        end
+
+      {_, {source, _}, %{} = selected} when source != selected ->
+        {gallery_file_refusal(
+           "The active File differs from retained ONE in identity, revision or parent. Return to the retained File or clear the binding.",
+           true
+         ), socket}
+
+      {_, {source, registered}, _} ->
+        {gallery_file_read(socket, frame, gallery, source, registered), socket}
+
+      _ ->
+        {gallery_file_refusal(
+           "Elect the exact File in this Door’s authorized Groundward Folder."
+         ), socket}
+    end
+  end
+
+  defp gallery_file_election(%{agar_rooming: door, file: %{} = file, path: path}, door),
+    do: %{"descriptor" => Map.delete(file, "preview"), "path" => path}
+
+  defp gallery_file_election(_, _), do: nil
+
+  defp gallery_file_read(socket, frame, gallery, source, retained) do
+    %{owner: owner, holding: holding, context: context} = socket.assigns
+
+    with %{files: %{comparison: %{status: "registered"} = exact}} <-
+           current_groundward_registration(socket, source),
+         true <- is_nil(retained) or exact == retained,
+         %{} = placement <- AtRestGalleryFile.placement(frame, gallery, exact) do
+      filing =
+        case Grounding.pocketing_offer(
+               owner,
+               holding,
+               source["path"],
+               source["descriptor"],
+               Enum.take(context.receiver_revision, 3)
+             ) do
+          {:ok, _offer} -> "The native workshop has a separate offer. This PRETEND address issues no child."
+          {:error, reason} -> reason
+        end
+
+      %{
+        placement: placement,
+        label: source["descriptor"]["label"],
+        retained: true,
+        issuing: "NIL. This proposed address has no qualified native Issuing receipt.",
+        confirmation: gallery_confirmation(socket.assigns, frame, placement),
+        filing: filing
+      }
+    else
+      _ ->
+        gallery_file_refusal(
+          "Recover the exact authorized File revision, parent ancestry and signed receiving Square.",
+          not is_nil(retained)
+        )
+    end
+  end
+
+  defp gallery_confirmation(%{native_iii: local, cards: %{"sequence" => sequence} = cards}, frame, placement) do
+    point = CardRelationings.native_point(placement.original_point, frame.chart)
+
+    with "ROOMING/01" <- frame.door,
+         %{sequence: ^sequence} <- local.lock,
+         %{"door" => "ROOMING/01", "reference" => %{"point" => native}} = prospect <- local.prospect,
+         true <- Enum.zip_with(point, native, &abs(&1 - &2)) |> Enum.all?(&(&1 < 1.0e-9)),
+         {:ok, _, _, _} <- InauguralComingAboard.confirm(cards, prospect) do
+      "Current native LOCK passes its address guard. Qualified Issuing remains required."
+    else
+      {:error, reason} -> reason
+      _ -> "Held for /01 registered opening ONE and its exact current native prospective LOCK."
+    end
+  end
+
+  defp gallery_file_refusal(reason, retained \\ false),
+    do: %{refusal: reason, retained: retained}
 
   defp seated_rooming(socket, params) do
     %{address: selected, context: context, identity: identity} = socket.assigns

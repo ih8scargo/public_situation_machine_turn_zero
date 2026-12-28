@@ -187,8 +187,41 @@ try {
       await identity.getByText(new RegExp(address + " · " + chart)).waitFor()
     }
 
+    const fileRead = framing.locator("[data-framing-file]")
+    const addressRead = framing.locator("[data-framing-receiving]")
+    const groundwardEntries = page.locator("#at-rest-groundward-entries")
+    const browse = framing.getByRole("button", {name:"Choose Groundward File for ONE"})
+    const bind = page.getByRole("button", {name:"Use this exact File for ONE"})
+    const pickFile = id => press(groundwardEntries.locator(`[data-id="${id}"]`))
+
     for (const index of targets) {
       await go(index)
+      await fileRead.getByText(/Elect the exact File/).waitFor()
+      await press(browse)
+      await pickFile("garden")
+      await pickFile("garden-notes")
+      await press(bind)
+      await fileRead.getByText(/Antecedent File.*revision sha256:.*authorized parent/).waitFor()
+      await addressRead.getByText(/PRETEND address/).waitFor()
+      if (index === 1) {
+        const accepted = await fileRead.textContent()
+        await press(browse)
+        await pickFile("garden")
+        await pickFile("plans")
+        const wrong = await send("file", {id:"garden-log", revision:"wrong-revision"}, "at-rest-groundward")
+        assert.match(wrong.refusal, /exact source revision/)
+        await pickFile("garden-log")
+        await press(bind)
+        await fileRead.getByText(/active File differs from retained ONE/).waitFor()
+        await press(page.locator("#at-rest-groundward-return"))
+        const touch = initial.native.first_touch
+        const stale = await send(null, {rooming:room(index), chart, view:"current", holding:touch.holding, occasion:"stale"}, "at-rest-gallery-framing")
+        assert.match(stale.refusal, /original FIRST TOUCH/)
+        await framing.getByLabel("Across ONE").fill("0.02")
+        await press(firstPlace)
+        await fileRead.getByText(/Antecedent File/).waitFor()
+        assert.equal(await fileRead.textContent(), accepted)
+      }
       for (const [plan, label] of [["within","WITHIN"],["alongside","ALONGSIDE WITH"]]) {
         await arrangement.selectOption(plan)
         await framing.locator("[data-framing-relation]").getByText(new RegExp("^" + label + " ·")).waitFor()
@@ -197,11 +230,17 @@ try {
         await press(firstPlace)
         await framing.getByText("Pocketing ONE placed in PRETEND.",{exact:true}).waitFor()
         const firstAfter = await firstReading.textContent()
+        const fileAfter = await fileRead.textContent()
+        const addressAfter = await addressRead.textContent()
         await framing.getByLabel("Across TWO").fill(plan === "within" ? "-0.01" : "-0.04")
+        await framing.getByLabel("Up TWO").fill(plan === "within" ? "0.02" : "0.06")
+        await framing.getByLabel("Depth TWO").fill(plan === "within" ? "0.01" : "-0.03")
         await framing.getByLabel("Footing TWO elevation").fill("1.71")
         await press(secondPlace)
         await framing.getByText("Pocketing TWO placed in PRETEND.",{exact:true}).waitFor()
         assert.equal(await firstReading.textContent(), firstAfter)
+        assert.equal(await fileRead.textContent(), fileAfter)
+        assert.equal(await addressRead.textContent(), addressAfter)
         await framing.getByLabel("Closure ceiling").fill("1.75")
         await framing.getByLabel("Closure rule").selectOption("both")
         await press(applyClosure)
@@ -243,7 +282,10 @@ try {
         await press(framing.getByRole("button", {name:"Visit succeeding framing UP OVER"}))
         await identity.getByText(/Succeeding framing/).waitFor()
         assert.notDeepEqual((await read()).view, before.view)
-        await press(framing.getByRole("button", {name:"BACK to current framing"}))
+        const addressBeforeBack = await addressRead.textContent()
+        await press(framing.getByRole("button", {name:"BACK to retained ONE"}))
+        await framing.getByText("Returned to retained ONE.", {exact:true}).waitFor()
+        assert.equal(await addressRead.textContent(), addressBeforeBack)
         await identity.getByText(/Current framing/).waitFor()
         assert.deepEqual((await read()).view, before.view)
         await press(framing.getByRole("button", {name:"Visit succeeding framing UP OVER"}))
@@ -266,6 +308,7 @@ try {
           fixedAndMoving:await framing.locator("[data-framing-diagonal]").textContent(),
           decimal:await framing.locator("[data-framing-midpoint]").textContent(),
           receiving:await identity.textContent(), inverse:true,
+          fileRetained: true, signedAddress:(await addressRead.textContent()).split(" · veiling NIL")[0],
           firstFailure:"Physical loaded Footings and fitted same-occurrence receiving Square NIL",
           turn:0, demonstrated:["edit each","two closure rules","independent ceiling and opening","visit, BACK and withhold","direct TWO, ONE, ZERO"]
         }))
@@ -287,6 +330,9 @@ try {
     await framing.getByText(/Prepared framing re-clasped/).waitFor()
     await press(framing.getByRole("button",{name:"BACK to Gallery bearings"}))
     await page.locator("[data-gallery-framing]:not([open]) > summary:focus").waitFor()
+    await reveal(framing, firstPlace)
+    await fileRead.getByText(/Antecedent File/).waitFor()
+    assert.deepEqual((await read()).native.first_touch, initial.native.first_touch)
     console.log(JSON.stringify({build, owner, circuit:true, drift:0, firstRetained:true, foreignRefused:true, turn:0}))
     await ctx.close()
   }
