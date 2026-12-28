@@ -12,7 +12,7 @@ Hold the Seat, Eye and Horse Stanchion still while changing the Door bearing. Tr
 | --- | --- |
 | [Signed eight-Rooming plan and Camera section](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/201f4572670f84b10046baec4d49819c755d17e5/docs/correspondencing/projectioning-mobs/cr292-eight-roomings-repinning-j-footings-26/eight-roomings.svg) | H and M rays, three distances, finite Door comparison and Camera occlusion. |
 | [Signed RE-PINNING, J and Footing section](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6622b5f5ceac42d93ceaed69cda5554a9b16f874/docs/correspondencing/projectioning-mobs/cr292-eight-roomings-repinning-j-footings-26/repinning-j-footings.svg) | Fixed-pin requirement, detached J inverse and first material refusals, Hip–Sacral and R12 comparison. |
-| [Signed source and controls](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/780e89c50d7b316d3da4c0d2c8c3cd18b32a62e0/docs/correspondencing/projectioning-mobs/cr292-eight-roomings-repinning-j-footings-26/signed-controls.json) | A/B points and directions, Door/camera frame axes, both rotated Pocketing faces, UV, normal, offsets, inverse, proposed P(n), and missing fields. |
+| [Signed source and controls](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/13dffcd26eb11e6ea72cc86192693e03255f560f/docs/correspondencing/projectioning-mobs/cr292-eight-roomings-repinning-j-footings-26/signed-controls.json) | A/B points and directions, Door/camera frame axes, both rotated Pocketing faces, UV, normal, offsets, inverse, proposed P(n), and missing fields. |
 
 ## ONE · Camera → Door in both signed frames
 
