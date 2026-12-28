@@ -1,5 +1,7 @@
 # IT Work MOBS ALONGSIDE · Emergency Receiving and procedural PRINT
 
+December 28 Pacific · CR-294 · IT Work MOBS ALONGSIDE · [IT connected ONE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/17222cd67172376f5064d1c33a87044d997ff1e0/docs/correspondencing/it-work-mobs-cr294-head45-pocket-2026-12-28.md) · TOWARD the Human, 28, 32, 30 and 31 FOR Regarding · 5de660e9 pointer A · four distinct ABAC rows stable through framing reentry · successor pocket withheld · positions NIL · All material holds continue · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · CR-294 · IT Work MOBS ALONGSIDE · [IT HEAD 45° interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e949ef3c3ed22496e47fdd5bcd84e51f76e1edd6/docs/correspondencing/it-work-mobs-cr294-head45-interim-2026-12-28.md) · TOWARD the Human, 28, 32, 30 and 31 FOR Regarding · 5de660e9 pointer A connected · fresh File and trial measure retained on framing reentry · order withheld · executable BACK pending · All material holds continue · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · CR-294 · IT Work MOBS ALONGSIDE · [IT HEAD 45° Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5829203941e5f4872203fbc57a17c1304d94cd3f/docs/correspondencing/it-work-mobs-cr294-head45-receiving-2026-12-28.md) · TOWARD the Human, 28, 32, 30 and 31 FOR Regarding · Both cuts recovered · connected File and measure through BACK pending · All material holds continue · AT REST YELLOW · TURN ZERO.
