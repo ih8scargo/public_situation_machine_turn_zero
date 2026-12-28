@@ -1149,7 +1149,101 @@
       "original_touch_preserved": true
     }
   },
-  "new_ordinary_drawbridge": null,
+  "new_ordinary_drawbridge": {
+    "result": "passed",
+    "route": "/machine/at-rest",
+    "environment": "Isolated loopback Chromium; synthetic own profiles",
+    "executable": "cea38e4369b313af2f4eaf72f8e05163a5827d22",
+    "seal": "4bd5d1048caa0d59bbfc2f31d2c9db1460865f8d",
+    "immediate_backout": {
+      "executable": "0f060a2fe4777e528f7a036c986ec5180991afe2",
+      "seal": "1a5fa45cc615029a5013615e4c091954829fb37b"
+    },
+    "witness": "test/browser/cr293_drawbridge.mjs",
+    "covered_elevations": [
+      1.17,
+      1.23,
+      1.275,
+      1.30,
+      1.32
+    ],
+    "refused_elevations": [
+      1.16,
+      1.33
+    ],
+    "result_focus": true,
+    "reclasp": true,
+    "original_first_touch": true,
+    "exact_camera_return": true,
+    "summary_focus_on_back": true,
+    "runtime_page_errors": 0,
+    "replays": [
+      {
+        "build": "cea38e4369b313af2f4eaf72f8e05163a5827d22",
+        "input": "pointer",
+        "chart": "A",
+        "station": 26,
+        "glass": "YT",
+        "bounds": true,
+        "staleRefused": true,
+        "foreignRefused": true,
+        "opposed": true,
+        "withheld": true,
+        "returned": true,
+        "turn": 0
+      },
+      {
+        "build": "cea38e4369b313af2f4eaf72f8e05163a5827d22",
+        "input": "touch",
+        "chart": "B",
+        "station": 26,
+        "glass": "YT",
+        "bounds": true,
+        "staleRefused": true,
+        "foreignRefused": true,
+        "opposed": true,
+        "withheld": true,
+        "returned": true,
+        "turn": 0
+      },
+      {
+        "build": "cea38e4369b313af2f4eaf72f8e05163a5827d22",
+        "input": "keyboard",
+        "chart": "B",
+        "station": 26,
+        "glass": "YT",
+        "bounds": true,
+        "staleRefused": true,
+        "foreignRefused": true,
+        "opposed": true,
+        "withheld": true,
+        "returned": true,
+        "turn": 0
+      }
+    ],
+    "additional_pointer_witness": {
+      "scope": "Filed Glass sections and signed outward incidence, exact inverse display, Table diameter extents and held material receipts",
+      "result": {
+        "build": "cea38e4369b313af2f4eaf72f8e05163a5827d22",
+        "slices": [
+          0,
+          12,
+          24,
+          36
+        ],
+        "oppositeIncidence": true,
+        "exactFiledReturn": true,
+        "tableExtents": [
+          1,
+          1,
+          1
+        ],
+        "actualMark": null,
+        "enteringHALF": null,
+        "roadReceipt": null
+      }
+    }
+  },
   "provenance": {
     "backout": "9f79a063ed02c470a9c7cd60a6479abac827c913",
     "cut": "0f060a2fe4777e528f7a036c986ec5180991afe2",
