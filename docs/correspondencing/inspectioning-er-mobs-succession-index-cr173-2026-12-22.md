@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+[30 · Closing Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/13f92afbca9022b0ce1d82b989b3567b5ec363e0/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-closing-register-station-30.md) · CR-292 closed by commissioning. Replaying df435de8 from the preserved c68ef19f witness. CR-293 unopened.
+
 **30 · TWO Seat contact Squares and FIFTH POINT · Worked Return** · [Station 30 Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/620d2d62a4c18ddd0281d802991e51713838149d/docs/correspondencing/inspectioning-er-mobs-cr292-seat-contact-worked-return.md) · [signed plate](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/620d2d62a4c18ddd0281d802991e51713838149d/docs/correspondencing/inspectioning-er-mobs-cr292-seat-contact/plan.svg) · [Invariants](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/620d2d62a4c18ddd0281d802991e51713838149d/docs/architecture/constitutional-invariants/rounds/independent-cr292-seat-contact/return.json) · c68ef19f replayed. Four finite hits including /05. Only /01 owns ONE. Release and Return withheld TWO, separate linked confirmation passed. AT REST YELLOW · TURN ZERO.
 
 - [Station 30 · TWO Seat contact Squares Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d4897df20a73c0ec5cbf1333eb86f01a433c8bcc/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-seat-contact-station-30.md) · c68ef19f, 15 segment and eight Door challenges.
