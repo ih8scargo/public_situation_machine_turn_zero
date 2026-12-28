@@ -1,0 +1,3 @@
+# Station 26 · Documentary succession
+
+**December 28 Pacific · CR-294 · [Station 26 · Successor Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/709031e478614ee492306bad2c76034eb19d17b1/docs/correspondencing/projectioning-mobs/receiving-cr294-lanterning-26-2026-12-28.md)** · FOR Human, Medium, Instant, EARLINE, Gobbs and Bill Green. By Human appointment the successor receives documentary writing custody at 26. Lanterning through U13 and automatic Disclosureing continue. No Flag or Rod transfer. Authored occurrence on supported finite YT, mounted registration and LOCK remain HELD. Await Human election. AT REST YELLOW · TURN ZERO.
