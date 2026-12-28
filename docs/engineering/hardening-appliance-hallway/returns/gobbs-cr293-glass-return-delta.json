@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "84268da8b3454fb9278a9aaf1e5903974dfab568",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr293-glass-return-delta.json"
+  },
+  "candidate": "6d966a380cd0297d695789726d91eedf6d069deb",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Read the same authorized File from the ordinary Gallery and Closing Register with exact Back."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Signed section, seat support triangle, separate stock and detached positive/inverse detent preserved."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "B-first /05 remains a defined refusal and owned /01 retains its lawful successor."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Mounted Glass Return, loaded support, File-to-angle registration and further Pocketing receivers remain unqualified."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "39 focused native and 360 JavaScript tests, assets build and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "c9ceee90175a0c281ff358c3af30f8a77eafaaae",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-glass-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Connected COB Docenting plan on three inputs, signed Camera and Glass comparison and exact Return, File parent and projected placement, pinch and cyclic refusals, and the guarded own SECOND focus and next Tab.",
+      "evidence": {
+        "commit": "c9ceee90175a0c281ff358c3af30f8a77eafaaae",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-glass-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr293-glass-return-delta",
+      "served": "6d966a380cd0297d695789726d91eedf6d069deb",
+      "check": "test/browser/cr293_glass_return.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
