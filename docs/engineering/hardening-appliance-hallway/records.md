@@ -1718,3 +1718,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Bill Green XXVI · CR-292 · EYE BAR FOR REGARDING at Station 25
 
 [Receiving](bill-xxii-janusite-atlas/cr292-eye-bar-receiving-xxvi.md) · [Signed Return TOWARD Gobbs and 32](bill-xxii-janusite-atlas/cr292-eye-bar-signed-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-eye-bar/return.json). Fixed Eye and moving bodily pose, reciprocal A/B and finite Pan/Axle refusal on detached `425c4705`. Seventeen focused native tests passed. AT REST YELLOW · TURN ZERO.
+
+## Bill Green XXVI · CR-292 · Five conjoint Relationings at Station 25
+
+[Receiving](bill-xxii-janusite-atlas/cr292-five-relationings-receiving-xxvi.md) · [Signed Return TOWARD Gobbs and 32](bill-xxii-janusite-atlas/cr292-five-relationings-signed-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-five-relationings/return.json). A-first, signed hip and Seat/Eye, prospective framing versus native ring, finite Valve→Collar refusal and four owner-local .02 operands. 51 focused native tests passed at `425c4705`. AT REST YELLOW · TURN ZERO.
