@@ -55,7 +55,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
         reference_extent: ResponsiveApproach.source()["pointer"]["extent"],
         first_touch_binding: nil
       },
-      gallery: if(phase in ["seated", "within"], do: gallery()),
+      gallery: if(phase in ["seated", "within"], do: gallery(selected)),
       door: room && Map.take(room, ~w(id floorSource thresholdSource tableSource)),
       prospect:
         cond do
@@ -114,19 +114,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
   defp lock_token(%{sequence: sequence, token: token}, sequence, _), do: token
   defp lock_token(_, _, _), do: nil
 
-  defp gallery do
+  defp gallery(selected) do
     id = InauguralComingAboard.prepared()
     [pocket | _] = InauguralComingAboard.pockets(id)
 
-    %{
-      doors: length(ResponsiveApproach.source()["doors"]),
-      prepared: %{
-        door: id,
-        pocket: pocket["key"],
-        center: pocket["center"],
-        footprint: pocket["footprint"]
-      }
-    }
+    prepared =
+      unless is_binary(selected) && String.starts_with?(selected, "ROOMING/") && selected != id do
+        %{
+          door: id,
+          pocket: pocket["key"],
+          center: pocket["center"],
+          footprint: pocket["footprint"]
+        }
+      end
+
+    %{doors: length(ResponsiveApproach.source()["doors"]), prepared: prepared}
   end
 
   defp preparation("seated") do

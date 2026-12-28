@@ -128,12 +128,17 @@ try {
       }
       const filed = id === ids[0]
       assert.equal(Boolean(survey.opening),filed)
+      assert.equal(Boolean(before.native.gallery?.prepared), filed)
+      const galleryStatus = page.locator("#at-rest-gallery-plan [data-plan-readout]")
+      if (await galleryStatus.isVisible()) {
+        assert.match(await galleryStatus.textContent(), filed ? /Door preview · rooming:pretend\/01/ : /Door preview · none/)
+      }
       const options = page.locator("#at-rest-rooming-pocketing option")
       assert.match(await options.nth(1).textContent(), filed ? /Filed/ : /Transported/)
       if (filed) await surveyOutput.getByText(/Opening ONE/).waitFor()
       else await surveyOutput.getByText(/Opening Pocketing unset/).waitFor()
       if (captures && [ids[0], ids[5]].includes(id)) {
-        await surveyOutput.scrollIntoViewIfNeeded()
+        await surveyOutput.evaluate(node => node.scrollIntoView({block:"start"}))
         await page.screenshot({path:`${captures}/${key}-${id.replace("/","-")}.png`})
       }
       await press(action("rooming-camera"))
