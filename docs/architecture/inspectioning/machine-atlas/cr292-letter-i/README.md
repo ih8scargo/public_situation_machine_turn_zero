@@ -34,3 +34,9 @@ The signed SVG preserves stock tines, fixed Table Camera and aimed rays. The tri
 [Signed Gallery plan](roomings.svg) · [Full-precision A/B read and composed inverse](roomings.json) · [Eight ROOMINGS Atlas section](index.html#eight-roomings)
 
 The existing Gallery Regard reads all eight surveyed Door addresses from a fixed Seat and Table Camera. ROOMING/01 has two native prepared receivers. The other seven have transported stock for comparison and await a native opening initializer. Ordinary POOFING is a separate owner-local request to the elected Door's own opening receiver. Its preview carries no confirmation, material receipt or LOCK. The second prepared receiver and supported ROUNDING Footings remain separate. See the [Worked Return](../../../../engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/eight-roomings-return.md).
+
+## Register What Stands continuation
+
+[Signed Body and TWO–FIVE–TEN plate](standing-geometry.svg) · [Native source read and inverse](standing-geometry.json) · [Standing Geometry section](index.html#standing-geometry)
+
+Select Card TWO, FIVE or NINE in the ordinary Measuring Diorama and open **Registered Body and TWO–FIVE–TEN**. The new view composes the existing native Body, signed glass incidence, Table and Card Reference. It pairs physical geometry with the registered readout and gives each unset receiving joint its missing operand. The source counts, historical TWENTY-NINE inquiry, and Station 25 occurrence rows retain their scopes.

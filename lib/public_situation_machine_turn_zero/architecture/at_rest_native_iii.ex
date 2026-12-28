@@ -28,6 +28,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
     approach = InauguralComingAboard.approach(cards)
 
     successor = InauguralComingAboard.successor_candidate(cards)
+    successor = if successor, do: Map.delete(successor, "ownerScope")
     receipts = locative_receipts(cards)
     bar = AtRestCobRecognition.bar(cards, owner, selected, local[:bar])
     cross = bar_cross(local, cards, owner, bar)
@@ -370,7 +371,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
   end
 
   def operate(
-        _owner,
+        owner,
         cards,
         local,
         %{
@@ -383,13 +384,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
         selected
       )
       when selected in ["ROOMING/01", "ninth-perch"] do
-    with {:ok, prospect} <-
-           InauguralComingAboard.successor_prospect(cards, %{
-             "door" => door,
-             "source" => source,
-             "placement" => placement,
-             "address" => address
-           }) do
+    with {:ok, scope} <- Grounding.locative_owner_scope(owner),
+         {:ok, prospect} <-
+           InauguralComingAboard.successor_prospect(
+             cards,
+             %{
+               "door" => door,
+               "source" => source,
+               "placement" => placement,
+               "address" => address
+             },
+             scope
+           ) do
       {:ok, %{local | prospect: prospect, lock: nil}}
     end
   end
@@ -404,17 +410,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
       do: {:ok, initial()}
 
   def operate(
-        _owner,
+        owner,
         cards,
         %{prospect: %{"predecessor" => _} = prospect} = local,
         %{"action" => "lock"},
         selected
       )
       when selected in ["ROOMING/01", "ninth-perch"] do
-    case InauguralComingAboard.successor_prospect(cards, prospect) do
-      {:ok, ^prospect} ->
-        {:ok, %{local | lock: %{token: Ecto.UUID.generate(), sequence: cards["sequence"]}}}
-
+    with {:ok, scope} <- Grounding.locative_owner_scope(owner),
+         {:ok, ^prospect} <- InauguralComingAboard.successor_prospect(cards, prospect, scope) do
+      {:ok, %{local | lock: %{token: Ecto.UUID.generate(), sequence: cards["sequence"]}}}
+    else
       _ ->
         {:error, "Recover the same first Pocketing and succeeding receiver before LOCK."}
     end

@@ -1,0 +1,3462 @@
+{
+  "charts": {
+    "A": {
+      "body": {
+        "fixed_eye_bar": {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "independentMotion": "HELD",
+          "length": 1.3,
+          "origin": [
+            3,
+            1.63,
+            -3
+          ],
+          "poseOffset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source": "TraversalingPurchase.medium/0#/machinePiece/fittings/human-bearing/0",
+          "tip": [
+            3,
+            1.63,
+            -1.7
+          ],
+          "units": "EX-TENT"
+        },
+        "hip_pitch": [
+          {
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "original_relative_height": 0.0,
+            "out_reading": {
+              "after": [
+                [
+                  3.187101451878825,
+                  1.1942716372275552,
+                  -3.1938654477622923
+                ],
+                [
+                  3.0,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                [
+                  2.842418738324553,
+                  1.2372473686166954,
+                  -3.150889716373152
+                ]
+              ],
+              "before": [
+                [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ]
+              ],
+              "chart": "A",
+              "disposition": {
+                "consequence": "none",
+                "knowledge": "known",
+                "qualification": "source_bound_read",
+                "registration": "registered"
+              },
+              "effect": "none",
+              "offsets": [
+                {
+                  "extent": 0.07358295592081598,
+                  "from": [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ],
+                  "inverse_residual": 0.0,
+                  "reciprocal": [
+                    0.0,
+                    -0.014271637227555312,
+                    0.07218567567661749
+                  ],
+                  "toward": [
+                    3.187101451878825,
+                    1.1942716372275552,
+                    -3.1938654477622923
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    0.014271637227555312,
+                    -0.07218567567661749
+                  ]
+                },
+                {
+                  "extent": 0.0,
+                  "from": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ],
+                  "inverse_residual": 0.0,
+                  "reciprocal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "toward": [
+                    3.0,
+                    1.0999999999999999,
+                    -3.175
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "extent": 0.10665311318647706,
+                  "from": [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ],
+                  "inverse_residual": 0.0,
+                  "reciprocal": [
+                    0.0,
+                    -0.05724736861669544,
+                    0.08998680647090262
+                  ],
+                  "toward": [
+                    2.842418738324553,
+                    1.2372473686166954,
+                    -3.150889716373152
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    0.05724736861669544,
+                    -0.08998680647090262
+                  ]
+                }
+              ],
+              "operation": "prepared_hip_pitch",
+              "return": [
+                [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ]
+              ],
+              "scope": {
+                "office": "signed_body_read",
+                "source": "Gobbs CR-213 · held sacral, native upper X and counter-pitch"
+              },
+              "status": "read_only"
+            },
+            "physical_turn": null,
+            "pitch": -45,
+            "relative_height": 0.042975731389140126,
+            "returned": [
+              [
+                3.187101451878825,
+                1.1800000000000002,
+                -3.121679772085675
+              ],
+              [
+                3.0,
+                1.0999999999999999,
+                -3.175
+              ],
+              [
+                2.842418738324553,
+                1.1800000000000002,
+                -3.0609029099022496
+              ]
+            ],
+            "sacral": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "source": "Gobbs CR-213 · held sacral, native upper X and counter-pitch"
+          },
+          {
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "original_relative_height": 0.0,
+            "out_reading": {
+              "after": [
+                [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                [
+                  3.0,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ]
+              ],
+              "before": [
+                [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ]
+              ],
+              "chart": "A",
+              "disposition": {
+                "consequence": "none",
+                "knowledge": "known",
+                "qualification": "source_bound_read",
+                "registration": "registered"
+              },
+              "effect": "none",
+              "offsets": [
+                {
+                  "extent": 0.0,
+                  "from": [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ],
+                  "inverse_residual": 0.0,
+                  "reciprocal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "toward": [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "extent": 0.0,
+                  "from": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ],
+                  "inverse_residual": 0.0,
+                  "reciprocal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "toward": [
+                    3.0,
+                    1.0999999999999999,
+                    -3.175
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "extent": 0.0,
+                  "from": [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ],
+                  "inverse_residual": 0.0,
+                  "reciprocal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "toward": [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              "operation": "prepared_hip_pitch",
+              "return": [
+                [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ]
+              ],
+              "scope": {
+                "office": "signed_body_read",
+                "source": "Gobbs CR-213 · held sacral, native upper X and counter-pitch"
+              },
+              "status": "read_only"
+            },
+            "physical_turn": null,
+            "pitch": 0,
+            "relative_height": 0.0,
+            "returned": [
+              [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              [
+                3.0,
+                1.0999999999999999,
+                -3.175
+              ],
+              [
+                2.842418738324553,
+                1.18,
+                -3.0609029099022496
+              ]
+            ],
+            "sacral": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "source": "Gobbs CR-213 · held sacral, native upper X and counter-pitch"
+          },
+          {
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "original_relative_height": 0.0,
+            "out_reading": {
+              "after": [
+                [
+                  3.187101451878825,
+                  1.1188654477622924,
+                  -3.0807283627724447
+                ],
+                [
+                  3.0,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                [
+                  2.842418738324553,
+                  1.075889716373152,
+                  -3.037752631383304
+                ]
+              ],
+              "before": [
+                [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ]
+              ],
+              "chart": "A",
+              "disposition": {
+                "consequence": "none",
+                "knowledge": "known",
+                "qualification": "source_bound_read",
+                "registration": "registered"
+              },
+              "effect": "none",
+              "offsets": [
+                {
+                  "extent": 0.07358295592081573,
+                  "from": [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ],
+                  "inverse_residual": 0.0,
+                  "reciprocal": [
+                    0.0,
+                    0.061134552237707585,
+                    -0.04095140931323016
+                  ],
+                  "toward": [
+                    3.187101451878825,
+                    1.1188654477622924,
+                    -3.0807283627724447
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    -0.061134552237707585,
+                    0.04095140931323016
+                  ]
+                },
+                {
+                  "extent": 0.0,
+                  "from": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ],
+                  "inverse_residual": 0.0,
+                  "reciprocal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "toward": [
+                    3.0,
+                    1.0999999999999999,
+                    -3.175
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "extent": 0.10665311318647697,
+                  "from": [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ],
+                  "inverse_residual": 0.0,
+                  "reciprocal": [
+                    0.0,
+                    0.10411028362684793,
+                    -0.023150278518945466
+                  ],
+                  "toward": [
+                    2.842418738324553,
+                    1.075889716373152,
+                    -3.037752631383304
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    -0.10411028362684793,
+                    0.023150278518945466
+                  ]
+                }
+              ],
+              "operation": "prepared_hip_pitch",
+              "return": [
+                [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ]
+              ],
+              "scope": {
+                "office": "signed_body_read",
+                "source": "Gobbs CR-213 · held sacral, native upper X and counter-pitch"
+              },
+              "status": "read_only"
+            },
+            "physical_turn": null,
+            "pitch": 45,
+            "relative_height": -0.04297573138914035,
+            "returned": [
+              [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              [
+                3.0,
+                1.0999999999999999,
+                -3.175
+              ],
+              [
+                2.842418738324553,
+                1.1800000000000002,
+                -3.0609029099022496
+              ]
+            ],
+            "sacral": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "source": "Gobbs CR-213 · held sacral, native upper X and counter-pitch"
+          }
+        ],
+        "independently_filed_b": null,
+        "inventory": {
+          "endpoint_instances": 30,
+          "historical_twenty_nine_association": null,
+          "required": "Compare the archived landmark IDs with the active source roles before registering an association.",
+          "segments": 15,
+          "unique_exact_coordinates": 20
+        },
+        "light": {
+          "direction": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "origin": [
+            3,
+            3.63,
+            -1
+          ]
+        },
+        "points": [
+          {
+            "id": "groundward",
+            "inverse": [
+              3,
+              0,
+              -3
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              3,
+              0,
+              -3
+            ],
+            "signed": [
+              3,
+              0,
+              -3
+            ],
+            "source": "TraversalingPurchase.medium/0 · groundward"
+          },
+          {
+            "id": "seat",
+            "inverse": [
+              3,
+              1,
+              -3
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              3,
+              1,
+              -3
+            ],
+            "signed": [
+              3,
+              1,
+              -3
+            ],
+            "source": "TraversalingPurchase.medium/0 · seat"
+          },
+          {
+            "id": "sacral",
+            "inverse": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "signed": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "source": "EmbodiedRegarding.read/4 · sacral"
+          },
+          {
+            "id": "left-hip",
+            "inverse": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            "signed": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            "source": "EmbodiedRegarding.read/4 · hips/left"
+          },
+          {
+            "id": "right-hip",
+            "inverse": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            "signed": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            "source": "EmbodiedRegarding.read/4 · hips/right"
+          },
+          {
+            "id": "seated-eye",
+            "inverse": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "signed": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "source": "EmbodiedRegarding.read/4 · eye/origin"
+          },
+          {
+            "id": "fixed-eye-bar-tip",
+            "inverse": [
+              3,
+              1.63,
+              -1.7
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              3,
+              1.63,
+              -1.7
+            ],
+            "signed": [
+              3,
+              1.63,
+              -1.7
+            ],
+            "source": "TraversalingPurchase.medium/0#/machinePiece/fittings/human-bearing/0"
+          },
+          {
+            "id": "sound-cup",
+            "inverse": [
+              3.0,
+              1.81,
+              -3.69
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              3.0,
+              1.81,
+              -3.69
+            ],
+            "signed": [
+              3.0,
+              1.81,
+              -3.69
+            ],
+            "source": "EmbodiedRegarding.read/4 · hipRegistration/cup"
+          },
+          {
+            "id": "table-camera",
+            "inverse": [
+              6,
+              6,
+              -2
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              6,
+              6,
+              -2
+            ],
+            "signed": [
+              6,
+              6,
+              -2
+            ],
+            "source": "twentieth-c-relationings.json#/tongue/cup/centers"
+          }
+        ],
+        "representation": "native_a",
+        "yaw": [
+          {
+            "axis": [
+              0,
+              -1,
+              0
+            ],
+            "degrees": -45,
+            "eye": {
+              "direction": [
+                0.7071067811865475,
+                0.0,
+                0.7071067811865476
+              ],
+              "origin": [
+                3.1237436867076456,
+                1.63,
+                -3.0512563132923542
+              ]
+            },
+            "hips": {
+              "left": [
+                3.1700038001259974,
+                1.18,
+                -3.269597610660734
+              ],
+              "right": [
+                2.969252047403131,
+                1.18,
+                -2.9828943951595877
+              ]
+            },
+            "sacral": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "seat": [
+              3,
+              1,
+              -3
+            ]
+          },
+          {
+            "axis": [
+              0,
+              -1,
+              0
+            ],
+            "degrees": 0,
+            "eye": {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "origin": [
+                3.0,
+                1.63,
+                -3.0
+              ]
+            },
+            "hips": {
+              "left": [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              "right": [
+                2.842418738324553,
+                1.18,
+                -3.0609029099022496
+              ]
+            },
+            "sacral": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "seat": [
+              3,
+              1,
+              -3
+            ]
+          },
+          {
+            "axis": [
+              0,
+              -1,
+              0
+            ],
+            "degrees": 45,
+            "eye": {
+              "direction": [
+                -0.7071067811865475,
+                0.0,
+                0.7071067811865476
+              ],
+              "origin": [
+                2.8762563132923544,
+                1.63,
+                -3.0512563132923542
+              ]
+            },
+            "hips": {
+              "left": [
+                3.0945976106607342,
+                1.18,
+                -3.0049961998740025
+              ],
+              "right": [
+                2.807894395159588,
+                1.18,
+                -3.2057479525968686
+              ]
+            },
+            "sacral": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "seat": [
+              3,
+              1,
+              -3
+            ]
+          }
+        ]
+      },
+      "chart": "A",
+      "five": {
+        "bore": 0.32,
+        "camera": [
+          6,
+          6,
+          -2
+        ],
+        "cross_to_finished": [
+          [
+            3,
+            2.4,
+            -1
+          ],
+          [
+            6,
+            3.02,
+            -2
+          ]
+        ],
+        "finished": [
+          6,
+          3.02,
+          -2
+        ],
+        "mounted": null,
+        "radius": 1.5,
+        "source": "twentieth-c-relationings.json#/tongue/cup/centers",
+        "structural": [
+          6,
+          3,
+          -2
+        ]
+      },
+      "native_stock": {
+        "glass": {
+          "dimensions": [
+            1.5999999999999996,
+            1.2999999999999998,
+            0.009000000000000119
+          ],
+          "faces": [
+            {
+              "basis": {
+                "normal": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "u": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "v": [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              },
+              "corners": [
+                [
+                  2.2,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  3.8,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  3.8,
+                  3.05,
+                  -1.034
+                ],
+                [
+                  2.2,
+                  3.05,
+                  -1.034
+                ]
+              ]
+            },
+            {
+              "basis": {
+                "normal": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "u": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "v": [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              },
+              "corners": [
+                [
+                  2.2,
+                  1.75,
+                  -1.025
+                ],
+                [
+                  3.8,
+                  1.75,
+                  -1.025
+                ],
+                [
+                  3.8,
+                  3.05,
+                  -1.025
+                ],
+                [
+                  2.2,
+                  3.05,
+                  -1.025
+                ]
+              ]
+            }
+          ],
+          "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161"
+        },
+        "seat_back": {
+          "dimensions": [
+            0.7000000000000002,
+            0.6499999999999999,
+            0.06000000000000005
+          ],
+          "faces": [
+            {
+              "basis": {
+                "normal": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "u": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "v": [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              },
+              "corners": [
+                [
+                  2.65,
+                  1.1,
+                  -3.4
+                ],
+                [
+                  3.35,
+                  1.1,
+                  -3.4
+                ],
+                [
+                  3.35,
+                  1.75,
+                  -3.4
+                ],
+                [
+                  2.65,
+                  1.75,
+                  -3.4
+                ]
+              ]
+            },
+            {
+              "basis": {
+                "normal": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "u": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "v": [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              },
+              "corners": [
+                [
+                  2.65,
+                  1.1,
+                  -3.34
+                ],
+                [
+                  3.35,
+                  1.1,
+                  -3.34
+                ],
+                [
+                  3.35,
+                  1.75,
+                  -3.34
+                ],
+                [
+                  2.65,
+                  1.75,
+                  -3.34
+                ]
+              ]
+            }
+          ],
+          "revision": "c976beae3ae9a72d62b2d1aca43ef2f0c354f01895a3b83b8e154cb8bf7c7698"
+        }
+      },
+      "tenth": {
+        "filed": {
+          "human": {
+            "groundward": [
+              3,
+              0,
+              -3
+            ],
+            "sacral": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "seat": [
+              3,
+              1,
+              -3
+            ]
+          },
+          "through": [
+            [
+              4.5,
+              4,
+              -2
+            ],
+            [
+              6,
+              4,
+              -2
+            ],
+            [
+              7.5,
+              4,
+              -2
+            ]
+          ],
+          "voice": [
+            3,
+            1.568,
+            -2.9570000000000003
+          ],
+          "zero": [
+            3,
+            0,
+            -2
+          ]
+        },
+        "fitted_corners": null,
+        "required": "File the ordered TENTH corners and their supported same-occurrence receiving transform.",
+        "source": "EncompassingCards.reference/2 · tenth"
+      },
+      "two": {
+        "direction": [
+          0,
+          0.77,
+          2
+        ],
+        "faces": [
+          {
+            "aimed": {
+              "inside": true,
+              "on_segment": true,
+              "parameter": 0.983,
+              "point": [
+                3.0,
+                2.38691,
+                -1.034
+              ],
+              "signed": 2.0,
+              "uv": [
+                0.5,
+                0.48993076923076917
+              ]
+            },
+            "basis": {
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "u": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "v": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "center": [
+              3.0,
+              2.4,
+              -1.034
+            ],
+            "horizontal": {
+              "inside": false,
+              "on_segment": false,
+              "parameter": 0.983,
+              "point": [
+                3.0,
+                1.63,
+                -1.034
+              ],
+              "signed": 2.0,
+              "uv": [
+                0.5,
+                -0.0923076923076924
+              ]
+            },
+            "name": "Near Glass",
+            "offset": [
+              0.0,
+              -0.013090000000000046,
+              0.0
+            ],
+            "physical_clearance": null,
+            "reverse": {
+              "inside": true,
+              "on_segment": true,
+              "parameter": 0.017000000000000015,
+              "point": [
+                3.0,
+                2.38691,
+                -1.034
+              ],
+              "signed": -2.0,
+              "uv": [
+                0.5,
+                0.48993076923076917
+              ]
+            },
+            "source": "source-world.json#/stock/cb:glass"
+          },
+          {
+            "aimed": {
+              "inside": true,
+              "on_segment": true,
+              "parameter": 0.9875,
+              "point": [
+                3.0,
+                2.3903749999999997,
+                -1.025
+              ],
+              "signed": 2.0,
+              "uv": [
+                0.5,
+                0.4925961538461537
+              ]
+            },
+            "basis": {
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "u": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "v": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "center": [
+              3.0,
+              2.4,
+              -1.025
+            ],
+            "horizontal": {
+              "inside": false,
+              "on_segment": false,
+              "parameter": 0.9875,
+              "point": [
+                3.0,
+                1.63,
+                -1.025
+              ],
+              "signed": 2.0,
+              "uv": [
+                0.5,
+                -0.0923076923076924
+              ]
+            },
+            "name": "Far Glass",
+            "offset": [
+              0.0,
+              -0.009625000000000217,
+              0.0
+            ],
+            "physical_clearance": null,
+            "reverse": {
+              "inside": true,
+              "on_segment": true,
+              "parameter": 0.012499999999999956,
+              "point": [
+                3.0,
+                2.390375,
+                -1.025
+              ],
+              "signed": -2.0,
+              "uv": [
+                0.5,
+                0.492596153846154
+              ]
+            },
+            "source": "source-world.json#/stock/cb:glass"
+          },
+          {
+            "aimed": {
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.005,
+              "point": [
+                3.0,
+                2.40385,
+                -0.9900000000000002
+              ],
+              "signed": 2.0,
+              "uv": [
+                0.4999999999999999,
+                0.5021388888888888
+              ]
+            },
+            "basis": {
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "u": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "v": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "center": [
+              3.0,
+              2.4,
+              -0.99
+            ],
+            "horizontal": {
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.005,
+              "point": [
+                3.0,
+                1.63,
+                -0.9900000000000002
+              ],
+              "signed": 2.0,
+              "uv": [
+                0.4999999999999999,
+                0.07222222222222216
+              ]
+            },
+            "name": "Far Monitor",
+            "offset": [
+              0.0,
+              0.003849999999999909,
+              -2.220446049250313e-16
+            ],
+            "physical_clearance": null,
+            "reverse": {
+              "inside": true,
+              "on_segment": false,
+              "parameter": -0.0050000000000000044,
+              "point": [
+                3.0,
+                2.40385,
+                -0.99
+              ],
+              "signed": -2.0,
+              "uv": [
+                0.4999999999999999,
+                0.5021388888888888
+              ]
+            },
+            "source": "source-world.json#/stock/cb:monitor"
+          },
+          {
+            "aimed": {
+              "inside": false,
+              "on_segment": false,
+              "parameter": 1.0,
+              "point": [
+                3.0,
+                2.4,
+                -1.0
+              ],
+              "signed": -2.0,
+              "uv": [
+                -0.10588235294117657,
+                -1.5405405405405401
+              ]
+            },
+            "basis": {
+              "normal": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "u": [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              "v": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "center": [
+              1.9700000000000002,
+              3.91,
+              -1.0
+            ],
+            "horizontal": {
+              "inside": false,
+              "on_segment": false,
+              "parameter": 1.0,
+              "point": [
+                3.0,
+                1.63,
+                -1.0
+              ],
+              "signed": -2.0,
+              "uv": [
+                -0.10588235294117657,
+                -2.5810810810810807
+              ]
+            },
+            "name": "NINTH Flat",
+            "offset": [
+              1.0299999999999998,
+              -1.5100000000000002,
+              0.0
+            ],
+            "physical_clearance": null,
+            "reverse": {
+              "inside": false,
+              "on_segment": false,
+              "parameter": 0.0,
+              "point": [
+                3.0,
+                2.4,
+                -1.0
+              ],
+              "signed": 2.0,
+              "uv": [
+                -0.10588235294117657,
+                -1.5405405405405401
+              ]
+            },
+            "source": "NinthPerch · readable"
+          }
+        ],
+        "forward": [
+          [
+            3,
+            1.63,
+            -3
+          ],
+          [
+            3,
+            2.4,
+            -1
+          ]
+        ],
+        "inverse": [
+          [
+            3,
+            2.4,
+            -1
+          ],
+          [
+            3,
+            1.63,
+            -3
+          ]
+        ],
+        "mounted": null,
+        "required": "Present the retained held P, its actual issuing ray and same-occurrence finite receiving face.",
+        "source": "CivicInstrument.source/0 · filed Seat, Eye and Cross"
+      }
+    },
+    "B": {
+      "body": {
+        "fixed_eye_bar": {
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "independentMotion": "HELD",
+          "length": 1.3,
+          "origin": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "poseOffset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source": "TraversalingPurchase.medium/0#/machinePiece/fittings/human-bearing/0",
+          "tip": [
+            6.0,
+            3.3199999999999994,
+            -1.23
+          ],
+          "units": "EX-TENT"
+        },
+        "hip_pitch": [
+          {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "original_relative_height": 0.0,
+            "out_reading": {
+              "after": [
+                [
+                  6.187101451878825,
+                  1.8261345522377073,
+                  -0.7942716372275552
+                ],
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                [
+                  5.842418738324553,
+                  1.8691102836268476,
+                  -0.8372473686166955
+                ]
+              ],
+              "before": [
+                [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.78
+                ],
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.78
+                ]
+              ],
+              "chart": "B",
+              "disposition": {
+                "consequence": "none",
+                "knowledge": "known",
+                "qualification": "source_bound_read",
+                "registration": "registered"
+              },
+              "effect": "none",
+              "offsets": [
+                {
+                  "extent": 0.07358295592081596,
+                  "from": [
+                    6.187101451878825,
+                    1.8983202279143248,
+                    -0.78
+                  ],
+                  "inverse_residual": 1.1102230246251565e-16,
+                  "reciprocal": [
+                    0.0,
+                    0.07218567567661749,
+                    0.0142716372275552
+                  ],
+                  "toward": [
+                    6.187101451878825,
+                    1.8261345522377073,
+                    -0.7942716372275552
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    -0.07218567567661749,
+                    -0.0142716372275552
+                  ]
+                },
+                {
+                  "extent": 0.0,
+                  "from": [
+                    6.0,
+                    1.8449999999999998,
+                    -0.7
+                  ],
+                  "inverse_residual": 0.0,
+                  "reciprocal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "toward": [
+                    6.0,
+                    1.8449999999999998,
+                    -0.7
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "extent": 0.10665311318647687,
+                  "from": [
+                    5.842418738324553,
+                    1.95909709009775,
+                    -0.78
+                  ],
+                  "inverse_residual": 2.220446049250313e-16,
+                  "reciprocal": [
+                    0.0,
+                    0.0899868064709024,
+                    0.05724736861669544
+                  ],
+                  "toward": [
+                    5.842418738324553,
+                    1.8691102836268476,
+                    -0.8372473686166955
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    -0.0899868064709024,
+                    -0.05724736861669544
+                  ]
+                }
+              ],
+              "operation": "prepared_hip_pitch",
+              "return": [
+                [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.78
+                ],
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.78
+                ]
+              ],
+              "scope": {
+                "office": "signed_body_read",
+                "source": "Gobbs CR-213 · held sacral, native upper X and counter-pitch"
+              },
+              "status": "read_only"
+            },
+            "physical_turn": null,
+            "pitch": -45,
+            "relative_height": 0.04297573138914024,
+            "returned": [
+              [
+                6.187101451878825,
+                1.8983202279143248,
+                -0.78
+              ],
+              [
+                6.0,
+                1.8449999999999998,
+                -0.7
+              ],
+              [
+                5.842418738324553,
+                1.95909709009775,
+                -0.78
+              ]
+            ],
+            "sacral": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "source": "Gobbs CR-213 · held sacral, native upper X and counter-pitch"
+          },
+          {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "original_relative_height": 0.0,
+            "out_reading": {
+              "after": [
+                [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.78
+                ],
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.78
+                ]
+              ],
+              "before": [
+                [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.78
+                ],
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.78
+                ]
+              ],
+              "chart": "B",
+              "disposition": {
+                "consequence": "none",
+                "knowledge": "known",
+                "qualification": "source_bound_read",
+                "registration": "registered"
+              },
+              "effect": "none",
+              "offsets": [
+                {
+                  "extent": 0.0,
+                  "from": [
+                    6.187101451878825,
+                    1.8983202279143248,
+                    -0.78
+                  ],
+                  "inverse_residual": 0.0,
+                  "reciprocal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "toward": [
+                    6.187101451878825,
+                    1.8983202279143248,
+                    -0.78
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "extent": 0.0,
+                  "from": [
+                    6.0,
+                    1.8449999999999998,
+                    -0.7
+                  ],
+                  "inverse_residual": 0.0,
+                  "reciprocal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "toward": [
+                    6.0,
+                    1.8449999999999998,
+                    -0.7
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "extent": 0.0,
+                  "from": [
+                    5.842418738324553,
+                    1.95909709009775,
+                    -0.78
+                  ],
+                  "inverse_residual": 0.0,
+                  "reciprocal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "toward": [
+                    5.842418738324553,
+                    1.95909709009775,
+                    -0.78
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              "operation": "prepared_hip_pitch",
+              "return": [
+                [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.78
+                ],
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.78
+                ]
+              ],
+              "scope": {
+                "office": "signed_body_read",
+                "source": "Gobbs CR-213 · held sacral, native upper X and counter-pitch"
+              },
+              "status": "read_only"
+            },
+            "physical_turn": null,
+            "pitch": 0,
+            "relative_height": 0.0,
+            "returned": [
+              [
+                6.187101451878825,
+                1.8983202279143248,
+                -0.78
+              ],
+              [
+                6.0,
+                1.8449999999999998,
+                -0.7
+              ],
+              [
+                5.842418738324553,
+                1.95909709009775,
+                -0.78
+              ]
+            ],
+            "sacral": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "source": "Gobbs CR-213 · held sacral, native upper X and counter-pitch"
+          },
+          {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "original_relative_height": 0.0,
+            "out_reading": {
+              "after": [
+                [
+                  6.187101451878825,
+                  1.9392716372275551,
+                  -0.7188654477622923
+                ],
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                [
+                  5.842418738324553,
+                  1.9822473686166953,
+                  -0.6758897163731521
+                ]
+              ],
+              "before": [
+                [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.78
+                ],
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.78
+                ]
+              ],
+              "chart": "B",
+              "disposition": {
+                "consequence": "none",
+                "knowledge": "known",
+                "qualification": "source_bound_read",
+                "registration": "registered"
+              },
+              "effect": "none",
+              "offsets": [
+                {
+                  "extent": 0.07358295592081594,
+                  "from": [
+                    6.187101451878825,
+                    1.8983202279143248,
+                    -0.78
+                  ],
+                  "inverse_residual": 2.482534153247273e-16,
+                  "reciprocal": [
+                    0.0,
+                    -0.04095140931323038,
+                    -0.061134552237707696
+                  ],
+                  "toward": [
+                    6.187101451878825,
+                    1.9392716372275551,
+                    -0.7188654477622923
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    0.04095140931323038,
+                    0.061134552237707696
+                  ]
+                },
+                {
+                  "extent": 0.0,
+                  "from": [
+                    6.0,
+                    1.8449999999999998,
+                    -0.7
+                  ],
+                  "inverse_residual": 0.0,
+                  "reciprocal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "toward": [
+                    6.0,
+                    1.8449999999999998,
+                    -0.7
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "extent": 0.10665311318647692,
+                  "from": [
+                    5.842418738324553,
+                    1.95909709009775,
+                    -0.78
+                  ],
+                  "inverse_residual": 2.220446049250313e-16,
+                  "reciprocal": [
+                    0.0,
+                    -0.023150278518945244,
+                    -0.10411028362684793
+                  ],
+                  "toward": [
+                    5.842418738324553,
+                    1.9822473686166953,
+                    -0.6758897163731521
+                  ],
+                  "units": "EX-TENT",
+                  "vector": [
+                    0.0,
+                    0.023150278518945244,
+                    0.10411028362684793
+                  ]
+                }
+              ],
+              "operation": "prepared_hip_pitch",
+              "return": [
+                [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.78
+                ],
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.78
+                ]
+              ],
+              "scope": {
+                "office": "signed_body_read",
+                "source": "Gobbs CR-213 · held sacral, native upper X and counter-pitch"
+              },
+              "status": "read_only"
+            },
+            "physical_turn": null,
+            "pitch": 45,
+            "relative_height": -0.04297573138914024,
+            "returned": [
+              [
+                6.187101451878825,
+                1.8983202279143248,
+                -0.78
+              ],
+              [
+                6.0,
+                1.8449999999999998,
+                -0.7
+              ],
+              [
+                5.842418738324553,
+                1.95909709009775,
+                -0.78
+              ]
+            ],
+            "sacral": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "source": "Gobbs CR-213 · held sacral, native upper X and counter-pitch"
+          }
+        ],
+        "independently_filed_b": null,
+        "inventory": {
+          "endpoint_instances": 30,
+          "historical_twenty_nine_association": null,
+          "required": "Compare the archived landmark IDs with the active source roles before registering an association.",
+          "segments": 15,
+          "unique_exact_coordinates": 20
+        },
+        "light": {
+          "direction": [
+            -0.3210368735204261,
+            0.9080294011088865,
+            0.2691058017993422
+          ],
+          "origin": [
+            6.0,
+            4.02,
+            -3.23
+          ]
+        },
+        "points": [
+          {
+            "id": "groundward",
+            "inverse": [
+              3.0,
+              0.0,
+              -3.0
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              3,
+              0,
+              -3
+            ],
+            "signed": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "source": "TraversalingPurchase.medium/0 · groundward"
+          },
+          {
+            "id": "seat",
+            "inverse": [
+              3.0,
+              1.0,
+              -3.0
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              3,
+              1,
+              -3
+            ],
+            "signed": [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ],
+            "source": "TraversalingPurchase.medium/0 · seat"
+          },
+          {
+            "id": "sacral",
+            "inverse": [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "signed": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "source": "EmbodiedRegarding.read/4 · sacral"
+          },
+          {
+            "id": "left-hip",
+            "inverse": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            "signed": [
+              6.187101451878825,
+              1.8983202279143248,
+              -0.78
+            ],
+            "source": "EmbodiedRegarding.read/4 · hips/left"
+          },
+          {
+            "id": "right-hip",
+            "inverse": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            "signed": [
+              5.842418738324553,
+              1.95909709009775,
+              -0.78
+            ],
+            "source": "EmbodiedRegarding.read/4 · hips/right"
+          },
+          {
+            "id": "seated-eye",
+            "inverse": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "signed": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ],
+            "source": "EmbodiedRegarding.read/4 · eye/origin"
+          },
+          {
+            "id": "fixed-eye-bar-tip",
+            "inverse": [
+              3.0,
+              1.63,
+              -1.7000000000000002
+            ],
+            "inverse_residual": 2.220446049250313e-16,
+            "native": [
+              3,
+              1.63,
+              -1.7
+            ],
+            "signed": [
+              6.0,
+              3.3199999999999994,
+              -1.23
+            ],
+            "source": "TraversalingPurchase.medium/0#/machinePiece/fittings/human-bearing/0"
+          },
+          {
+            "id": "sound-cup",
+            "inverse": [
+              3.0,
+              1.81,
+              -3.69
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              3.0,
+              1.81,
+              -3.69
+            ],
+            "signed": [
+              6.0,
+              1.3299999999999996,
+              -1.4100000000000001
+            ],
+            "source": "EmbodiedRegarding.read/4 · hipRegistration/cup"
+          },
+          {
+            "id": "table-camera",
+            "inverse": [
+              6.0,
+              6.0,
+              -2.0
+            ],
+            "inverse_residual": 0.0,
+            "native": [
+              6,
+              6,
+              -2
+            ],
+            "signed": [
+              9.0,
+              3.0199999999999996,
+              -5.6
+            ],
+            "source": "twentieth-c-relationings.json#/tongue/cup/centers"
+          }
+        ],
+        "representation": "signed_shared_geometry",
+        "yaw": [
+          {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "degrees": -45,
+            "eye": {
+              "direction": [
+                0.7071067811865475,
+                0.7071067811865479,
+                0.0
+              ],
+              "origin": [
+                6.123743686707646,
+                1.9687436867076453,
+                -1.23
+              ]
+            },
+            "hips": {
+              "left": [
+                6.170003800125997,
+                1.7504023893392655,
+                -0.78
+              ],
+              "right": [
+                5.969252047403131,
+                2.037105604840412,
+                -0.78
+              ]
+            },
+            "sacral": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "seat": [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ]
+          },
+          {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "degrees": 0,
+            "eye": {
+              "direction": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "origin": [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ]
+            },
+            "hips": {
+              "left": [
+                6.187101451878825,
+                1.8983202279143248,
+                -0.78
+              ],
+              "right": [
+                5.842418738324553,
+                1.95909709009775,
+                -0.78
+              ]
+            },
+            "sacral": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "seat": [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ]
+          },
+          {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "degrees": 45,
+            "eye": {
+              "direction": [
+                -0.7071067811865475,
+                0.7071067811865479,
+                0.0
+              ],
+              "origin": [
+                5.876256313292354,
+                1.9687436867076453,
+                -1.23
+              ]
+            },
+            "hips": {
+              "left": [
+                6.094597610660735,
+                2.015003800125997,
+                -0.78
+              ],
+              "right": [
+                5.807894395159588,
+                1.814252047403131,
+                -0.78
+              ]
+            },
+            "sacral": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "seat": [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ]
+          }
+        ]
+      },
+      "chart": "B",
+      "five": {
+        "bore": 0.32,
+        "camera": [
+          9.0,
+          3.0199999999999996,
+          -5.6
+        ],
+        "cross_to_finished": [
+          [
+            6.0,
+            4.02,
+            -2.0
+          ],
+          [
+            9.0,
+            3.0199999999999996,
+            -2.62
+          ]
+        ],
+        "finished": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "mounted": null,
+        "radius": 1.5,
+        "source": "twentieth-c-relationings.json#/tongue/cup/centers",
+        "structural": [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ]
+      },
+      "native_stock": {
+        "glass": {
+          "dimensions": [
+            1.5999999999999996,
+            1.2999999999999998,
+            0.009000000000000119
+          ],
+          "faces": [
+            {
+              "basis": {
+                "normal": [
+                  -0.0,
+                  1.0,
+                  0.0
+                ],
+                "u": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "v": [
+                  0.0,
+                  0.0,
+                  -1.0
+                ]
+              },
+              "corners": [
+                [
+                  5.2,
+                  3.9859999999999998,
+                  -1.35
+                ],
+                [
+                  6.8,
+                  3.9859999999999998,
+                  -1.35
+                ],
+                [
+                  6.8,
+                  3.9859999999999998,
+                  -2.65
+                ],
+                [
+                  5.2,
+                  3.9859999999999998,
+                  -2.65
+                ]
+              ]
+            },
+            {
+              "basis": {
+                "normal": [
+                  -0.0,
+                  1.0,
+                  0.0
+                ],
+                "u": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "v": [
+                  0.0,
+                  0.0,
+                  -1.0
+                ]
+              },
+              "corners": [
+                [
+                  5.2,
+                  3.9949999999999997,
+                  -1.35
+                ],
+                [
+                  6.8,
+                  3.9949999999999997,
+                  -1.35
+                ],
+                [
+                  6.8,
+                  3.9949999999999997,
+                  -2.65
+                ],
+                [
+                  5.2,
+                  3.9949999999999997,
+                  -2.65
+                ]
+              ]
+            }
+          ],
+          "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161"
+        },
+        "seat_back": {
+          "dimensions": [
+            0.7000000000000002,
+            0.6499999999999999,
+            0.06000000000000005
+          ],
+          "faces": [
+            {
+              "basis": {
+                "normal": [
+                  -0.0,
+                  0.9999999999999999,
+                  0.0
+                ],
+                "u": [
+                  0.9999999999999999,
+                  0.0,
+                  0.0
+                ],
+                "v": [
+                  0.0,
+                  0.0,
+                  -0.9999999999999998
+                ]
+              },
+              "corners": [
+                [
+                  5.65,
+                  1.6199999999999997,
+                  -0.7000000000000002
+                ],
+                [
+                  6.35,
+                  1.6199999999999997,
+                  -0.7000000000000002
+                ],
+                [
+                  6.35,
+                  1.6199999999999997,
+                  -1.35
+                ],
+                [
+                  5.65,
+                  1.6199999999999997,
+                  -1.35
+                ]
+              ]
+            },
+            {
+              "basis": {
+                "normal": [
+                  -0.0,
+                  0.9999999999999999,
+                  0.0
+                ],
+                "u": [
+                  0.9999999999999999,
+                  0.0,
+                  0.0
+                ],
+                "v": [
+                  0.0,
+                  0.0,
+                  -0.9999999999999998
+                ]
+              },
+              "corners": [
+                [
+                  5.65,
+                  1.6799999999999997,
+                  -0.7000000000000002
+                ],
+                [
+                  6.35,
+                  1.6799999999999997,
+                  -0.7000000000000002
+                ],
+                [
+                  6.35,
+                  1.6799999999999997,
+                  -1.35
+                ],
+                [
+                  5.65,
+                  1.6799999999999997,
+                  -1.35
+                ]
+              ]
+            }
+          ],
+          "revision": "c976beae3ae9a72d62b2d1aca43ef2f0c354f01895a3b83b8e154cb8bf7c7698"
+        }
+      },
+      "tenth": {
+        "filed": {
+          "human": {
+            "groundward": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "sacral": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "seat": [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ]
+          },
+          "through": [
+            [
+              7.5,
+              3.0199999999999996,
+              -3.6
+            ],
+            [
+              9.0,
+              3.0199999999999996,
+              -3.6
+            ],
+            [
+              10.5,
+              3.0199999999999996,
+              -3.6
+            ]
+          ],
+          "voice": [
+            6.0,
+            2.0629999999999993,
+            -1.1680000000000001
+          ],
+          "zero": [
+            6.0,
+            3.0199999999999996,
+            0.3999999999999999
+          ]
+        },
+        "fitted_corners": null,
+        "required": "File the ordered TENTH corners and their supported same-occurrence receiving transform.",
+        "source": "EncompassingCards.reference/2 · tenth"
+      },
+      "two": {
+        "direction": [
+          0.0,
+          2.0,
+          -0.77
+        ],
+        "faces": [
+          {
+            "aimed": {
+              "inside": true,
+              "on_segment": true,
+              "parameter": 0.9830000000000001,
+              "point": [
+                6.0,
+                3.9859999999999998,
+                -1.98691
+              ],
+              "signed": 2.0,
+              "uv": [
+                0.5,
+                0.48993076923076917
+              ]
+            },
+            "basis": {
+              "normal": [
+                -0.0,
+                1.0,
+                0.0
+              ],
+              "u": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "v": [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            },
+            "center": [
+              6.0,
+              3.9859999999999998,
+              -2.0
+            ],
+            "horizontal": {
+              "inside": false,
+              "on_segment": false,
+              "parameter": 0.9830000000000001,
+              "point": [
+                6.0,
+                3.9859999999999998,
+                -1.23
+              ],
+              "signed": 2.0,
+              "uv": [
+                0.5,
+                -0.0923076923076924
+              ]
+            },
+            "name": "Near Glass",
+            "offset": [
+              0.0,
+              0.0,
+              0.013090000000000046
+            ],
+            "physical_clearance": null,
+            "reverse": {
+              "inside": true,
+              "on_segment": true,
+              "parameter": 0.016999999999999904,
+              "point": [
+                6.0,
+                3.9859999999999998,
+                -1.9869100000000002
+              ],
+              "signed": -2.0,
+              "uv": [
+                0.5,
+                0.4899307692307694
+              ]
+            },
+            "source": "source-world.json#/stock/cb:glass"
+          },
+          {
+            "aimed": {
+              "inside": true,
+              "on_segment": true,
+              "parameter": 0.9875,
+              "point": [
+                6.0,
+                3.9949999999999997,
+                -1.990375
+              ],
+              "signed": 2.0,
+              "uv": [
+                0.5,
+                0.4925961538461539
+              ]
+            },
+            "basis": {
+              "normal": [
+                -0.0,
+                1.0,
+                0.0
+              ],
+              "u": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "v": [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            },
+            "center": [
+              6.0,
+              3.9949999999999997,
+              -2.0
+            ],
+            "horizontal": {
+              "inside": false,
+              "on_segment": false,
+              "parameter": 0.9875,
+              "point": [
+                6.0,
+                3.9949999999999997,
+                -1.23
+              ],
+              "signed": 2.0,
+              "uv": [
+                0.5,
+                -0.0923076923076924
+              ]
+            },
+            "name": "Far Glass",
+            "offset": [
+              0.0,
+              0.0,
+              0.009624999999999995
+            ],
+            "physical_clearance": null,
+            "reverse": {
+              "inside": true,
+              "on_segment": true,
+              "parameter": 0.012499999999999956,
+              "point": [
+                6.0,
+                3.9949999999999997,
+                -1.990375
+              ],
+              "signed": -2.0,
+              "uv": [
+                0.5,
+                0.4925961538461539
+              ]
+            },
+            "source": "source-world.json#/stock/cb:glass"
+          },
+          {
+            "aimed": {
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.005,
+              "point": [
+                6.0,
+                4.029999999999999,
+                -2.00385
+              ],
+              "signed": 2.0,
+              "uv": [
+                0.5,
+                0.5021388888888888
+              ]
+            },
+            "basis": {
+              "normal": [
+                -0.0,
+                1.0,
+                0.0
+              ],
+              "u": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "v": [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            },
+            "center": [
+              6.0,
+              4.029999999999999,
+              -2.0
+            ],
+            "horizontal": {
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.005,
+              "point": [
+                6.0,
+                4.029999999999999,
+                -1.23
+              ],
+              "signed": 2.0,
+              "uv": [
+                0.5,
+                0.07222222222222216
+              ]
+            },
+            "name": "Far Monitor",
+            "offset": [
+              0.0,
+              0.0,
+              -0.003849999999999909
+            ],
+            "physical_clearance": null,
+            "reverse": {
+              "inside": true,
+              "on_segment": false,
+              "parameter": -0.004999999999999893,
+              "point": [
+                6.0,
+                4.029999999999999,
+                -2.00385
+              ],
+              "signed": -2.0,
+              "uv": [
+                0.5,
+                0.5021388888888888
+              ]
+            },
+            "source": "source-world.json#/stock/cb:monitor"
+          },
+          {
+            "aimed": {
+              "inside": false,
+              "on_segment": false,
+              "parameter": 1.0,
+              "point": [
+                6.0,
+                4.02,
+                -2.0
+              ],
+              "signed": -2.0,
+              "uv": [
+                -0.10588235294117629,
+                -1.5405405405405403
+              ]
+            },
+            "basis": {
+              "normal": [
+                -0.0,
+                -1.0,
+                -0.0
+              ],
+              "u": [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              "v": [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            },
+            "center": [
+              4.970000000000001,
+              4.02,
+              -3.5100000000000002
+            ],
+            "horizontal": {
+              "inside": false,
+              "on_segment": false,
+              "parameter": 1.0,
+              "point": [
+                6.0,
+                4.02,
+                -1.23
+              ],
+              "signed": -2.0,
+              "uv": [
+                -0.10588235294117629,
+                -2.5810810810810807
+              ]
+            },
+            "name": "NINTH Flat",
+            "offset": [
+              1.0299999999999994,
+              0.0,
+              1.5100000000000002
+            ],
+            "physical_clearance": null,
+            "reverse": {
+              "inside": false,
+              "on_segment": false,
+              "parameter": 0.0,
+              "point": [
+                6.0,
+                4.02,
+                -2.0
+              ],
+              "signed": 2.0,
+              "uv": [
+                -0.10588235294117629,
+                -1.5405405405405403
+              ]
+            },
+            "source": "NinthPerch · readable"
+          }
+        ],
+        "forward": [
+          [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          [
+            6.0,
+            4.02,
+            -2.0
+          ]
+        ],
+        "inverse": [
+          [
+            6.0,
+            4.02,
+            -2.0
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        ],
+        "mounted": null,
+        "required": "Present the retained held P, its actual issuing ray and same-occurrence finite receiving face.",
+        "source": "CivicInstrument.source/0 · filed Seat, Eye and Cross"
+      }
+    }
+  },
+  "historical_body": {
+    "count": 29,
+    "landmarks": {
+      "Lankle": {
+        "archived_native": [
+          3.175,
+          0.245,
+          -2.57
+        ],
+        "archived_yaw": [
+          2.825,
+          0.245,
+          -3.43
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Lear": {
+        "archived_native": [
+          3.074,
+          1.6,
+          -3.0450000000000004
+        ],
+        "archived_yaw": [
+          2.926,
+          1.6,
+          -2.9549999999999996
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Lelbow": {
+        "archived_native": [
+          3.175,
+          1.2295607120819532,
+          -2.8191131948729535
+        ],
+        "archived_yaw": [
+          2.825,
+          1.2295607120819532,
+          -3.1808868051270465
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Leye": {
+        "archived_native": [
+          3.035,
+          1.63,
+          -3
+        ],
+        "archived_yaw": [
+          2.965,
+          1.63,
+          -3.0
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Lfingers": {
+        "archived_native": [
+          3.175,
+          1.35,
+          -2.5180000000000002
+        ],
+        "archived_yaw": [
+          2.825,
+          1.35,
+          -3.4819999999999998
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Lhip": {
+        "archived_native": [
+          3.175,
+          1.18,
+          -3.09
+        ],
+        "archived_yaw": [
+          2.825,
+          1.18,
+          -2.91
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Lknee": {
+        "archived_native": [
+          3.175,
+          0.7853753470121125,
+          -2.7513683664301434
+        ],
+        "archived_yaw": [
+          2.825,
+          0.7853753470121125,
+          -3.2486316335698566
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Lseat": {
+        "archived_native": [
+          3.175,
+          1.0999999999999999,
+          -3.09
+        ],
+        "archived_yaw": [
+          2.825,
+          1.0999999999999999,
+          -2.91
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Lshoulder": {
+        "archived_native": [
+          3.175,
+          1.43,
+          -2.96
+        ],
+        "archived_yaw": [
+          2.825,
+          1.43,
+          -3.04
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Ltoe": {
+        "archived_native": [
+          3.175,
+          0.21,
+          -2.4349999999999996
+        ],
+        "archived_yaw": [
+          2.825,
+          0.21,
+          -3.5650000000000004
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Lwrist": {
+        "archived_native": [
+          3.175,
+          1.36,
+          -2.6
+        ],
+        "archived_yaw": [
+          2.825,
+          1.36,
+          -3.4
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Rankle": {
+        "archived_native": [
+          2.825,
+          0.245,
+          -2.57
+        ],
+        "archived_yaw": [
+          3.175,
+          0.245,
+          -3.43
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Rear": {
+        "archived_native": [
+          2.926,
+          1.6,
+          -3.0450000000000004
+        ],
+        "archived_yaw": [
+          3.074,
+          1.6,
+          -2.9549999999999996
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Relbow": {
+        "archived_native": [
+          2.825,
+          1.2295607120819532,
+          -2.8191131948729535
+        ],
+        "archived_yaw": [
+          3.175,
+          1.2295607120819532,
+          -3.1808868051270465
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Reye": {
+        "archived_native": [
+          2.965,
+          1.63,
+          -3
+        ],
+        "archived_yaw": [
+          3.035,
+          1.63,
+          -3.0
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Rfingers": {
+        "archived_native": [
+          2.825,
+          1.35,
+          -2.5180000000000002
+        ],
+        "archived_yaw": [
+          3.175,
+          1.35,
+          -3.4819999999999998
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Rhip": {
+        "archived_native": [
+          2.825,
+          1.18,
+          -3.09
+        ],
+        "archived_yaw": [
+          3.175,
+          1.18,
+          -2.91
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Rknee": {
+        "archived_native": [
+          2.825,
+          0.7853753470121125,
+          -2.7513683664301434
+        ],
+        "archived_yaw": [
+          3.175,
+          0.7853753470121125,
+          -3.2486316335698566
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Rseat": {
+        "archived_native": [
+          2.825,
+          1.0999999999999999,
+          -3.09
+        ],
+        "archived_yaw": [
+          3.175,
+          1.0999999999999999,
+          -2.91
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Rshoulder": {
+        "archived_native": [
+          2.825,
+          1.43,
+          -2.96
+        ],
+        "archived_yaw": [
+          3.175,
+          1.43,
+          -3.04
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Rtoe": {
+        "archived_native": [
+          2.825,
+          0.21,
+          -2.4349999999999996
+        ],
+        "archived_yaw": [
+          3.175,
+          0.21,
+          -3.5650000000000004
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "Rwrist": {
+        "archived_native": [
+          2.825,
+          1.36,
+          -2.6
+        ],
+        "archived_yaw": [
+          3.175,
+          1.36,
+          -3.4
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "back": {
+        "archived_native": [
+          3,
+          1.3399999999999999,
+          -3.08
+        ],
+        "archived_yaw": [
+          3.0,
+          1.3399999999999999,
+          -2.92
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "chest": {
+        "archived_native": [
+          3,
+          1.43,
+          -2.96
+        ],
+        "archived_yaw": [
+          3.0,
+          1.43,
+          -3.04
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "eye": {
+        "archived_native": [
+          3,
+          1.63,
+          -3
+        ],
+        "archived_yaw": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "exact_coordinate_candidates": [
+          "seated-eye"
+        ],
+        "registered_current_identity": null
+      },
+      "head": {
+        "archived_native": [
+          3,
+          1.6,
+          -3.0450000000000004
+        ],
+        "archived_yaw": [
+          3.0,
+          1.6,
+          -2.9549999999999996
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "hip": {
+        "archived_native": [
+          3,
+          1.18,
+          -3.09
+        ],
+        "archived_yaw": [
+          3.0,
+          1.18,
+          -2.91
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "mouth": {
+        "archived_native": [
+          3,
+          1.568,
+          -2.9570000000000003
+        ],
+        "archived_yaw": [
+          3.0,
+          1.568,
+          -3.0429999999999997
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      },
+      "neck": {
+        "archived_native": [
+          3,
+          1.5,
+          -3.055
+        ],
+        "archived_yaw": [
+          3.0,
+          1.5,
+          -2.945
+        ],
+        "exact_coordinate_candidates": [],
+        "registered_current_identity": null
+      }
+    },
+    "point_association": null,
+    "provenance": "321907ace74efdbd28518fff7f2c0543f0702db30a192b6fe9cc69bc229a742d",
+    "reciprocal_count": 29,
+    "relation": "Archived 180-degree yaw about the same Seat",
+    "scope": "Archived synthetic engineering comparison, with provisional anatomical dimensions in World extents.",
+    "source": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json"
+  },
+  "independent_actuarial": {
+    "body_bijection": null,
+    "executive_sample_rows": 12,
+    "nil_joins": [
+      "ALCOVE",
+      "GLASS",
+      "POINTING-BAR",
+      "JOINED-I",
+      "COB-RAIL"
+    ],
+    "occurrence_rows": 29,
+    "source": "54afa481a6b149b140632a47db18a5ed8d7311e4:docs/architecture/inspectioning/machine-atlas/cr290/general-geometry/actuarial.json"
+  },
+  "scope": "Scoped Body and existing TWO–FIVE–TENTH readbacks",
+  "trigger": "at-rest-encompassing-read · recognized owner, signed Card TWO, FIVE or NINE"
+}

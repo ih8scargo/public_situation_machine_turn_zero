@@ -51,6 +51,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestRecursive,
     AtRestReadiness,
     AtRestStanchion,
+    AtRestStandingGeometry,
     AtRestReceivingCourse,
     AtRestHandleTrial,
     AtRestRestep,
@@ -923,6 +924,14 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
               params["stanchion_letter"]
             )
           )
+        else
+          reading
+        end
+
+      reading =
+        if identity == :recognized and reading.ordinal in [2, 5, 9] do
+          tenth = get_in(socket.assigns.encompassing_reference, [:charts, reading.chart, :tenth])
+          Map.put(reading, :standing_geometry, AtRestStandingGeometry.read(reading.chart, tenth))
         else
           reading
         end

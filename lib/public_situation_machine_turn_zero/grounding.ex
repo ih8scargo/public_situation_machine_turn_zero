@@ -71,6 +71,17 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
+  @doc false
+  def locative_owner_scope(owner) do
+    with {:ok, id} <- owner_id(owner),
+         %Standing{standing: %{"scope" => scope}} when is_binary(scope) <-
+           Repo.get(Standing, id, log: false) do
+      {:ok, FurnishingSurface.digest(id <> ":" <> scope)}
+    else
+      _ -> {:error, "Recover the current signed Groundward Holding first."}
+    end
+  end
+
   def diorama_standing(owner) do
     case read(owner) do
       {:ok, standing} ->
@@ -3209,6 +3220,20 @@ defmodule PublicSituationMachineTurnZero.Grounding do
           _ ->
             {:error, "The elected Horn source or its Groundward permission no longer agrees."}
         end
+    end
+  end
+
+  defp card_evidence(id, scope, _, :ft, "inaugural_confirm", data) do
+    {:ok, Map.put(data, "locative_owner_scope", FurnishingSurface.digest(id <> ":" <> scope))}
+  end
+
+  defp card_evidence(id, scope, _, :ft, "inaugural_successor", data) do
+    owner_scope = FurnishingSurface.digest(id <> ":" <> scope)
+
+    if get_in(data, ["lock", "ownerScope"]) == owner_scope do
+      {:ok, Map.put(data, "locative_owner_scope", owner_scope)}
+    else
+      {:error, "Recover the same owner’s opening receipt and signed successor."}
     end
   end
 

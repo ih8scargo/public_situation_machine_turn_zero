@@ -329,6 +329,57 @@ room_svg += [
 ]
 (HERE / "roomings.svg").write_text("".join(room_svg) + "\n")
 
+standing = json.loads((HERE / "standing-geometry.json").read_text())
+body_a = standing["charts"]["A"]["body"]["points"]
+body_b = standing["charts"]["B"]["body"]["points"]
+associations = {
+    "groundward": "GROUND, TENTH",
+    "seat": "TENTH",
+    "sacral": "TENTH",
+    "fixed-eye-bar-tip": "EYE-BAR",
+    "table-camera": "TABLE reference"
+}
+body_table = table(("Source role", "Native A", "Signed B", "B → A residual", "Station 25 comparison"), [
+    (e(a["id"]), e(signed(a["native"])), e(signed(b["signed"])), e(num(b["inverse_residual"])),
+     e(associations.get(a["id"], "No row-specific correspondence assessed")))
+    for a, b in zip(body_a, body_b)
+])
+plate_body = [
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 408" role="img" aria-labelledby="standing-title">',
+    '<title id="standing-title">Standing Body, Glass and Table in signed charts</title>',
+    '<style>text{font:13px system-ui;fill:#172d2a}.st{font-size:20px;font-weight:700}</style>',
+    '<rect width="740" height="408" rx="5" fill="#fcfbf4"/>',
+    '<text class="st" x="28" y="35">Standing Body · TWO–FIVE–TEN</text>',
+    '<text x="28" y="61">Signed projected section · 35 px per native world extent · see raw positions in the ledger</text>'
+]
+for chart, x0, axes, offsets in [("A", 35, (2, 1), (3.6, 0)), ("B", 405, (1, 2), (-1.4, 6))]:
+    read = standing["charts"][chart]
+
+    def project(p):
+        x = x0 + 35 * (p[axes[0]] + offsets[0])
+        y = 325 - 35 * (p[axes[1]] + offsets[1])
+        return f'{x:.3f},{y:.3f}'
+
+    def line(points, color, weight=2, dash=""):
+        return f'<polyline points="{" ".join(map(project, points))}" fill="none" stroke="{color}" stroke-width="{weight}" stroke-dasharray="{dash}"/>'
+
+    plate_body.append(f'<text x="{x0}" y="90">Chart {chart} · {("Z/Y" if chart == "A" else "Y′/Z′")} projection</text>')
+    for stock in read["native_stock"].values():
+        for face in stock["faces"]:
+            corners = face["corners"]
+            plate_body.append(line(corners + corners[:1], "#788681"))
+    plate_body.append(line(read["two"]["forward"], "#236555"))
+    plate_body.append(line(read["five"]["cross_to_finished"], "#ad741f", dash="6 3"))
+    plate_body.append(line([read["five"]["camera"], read["five"]["structural"]], "#654b83"))
+    for place in read["body"]["points"]:
+        x,y = project(place["signed"]).split(",")
+        plate_body.append(f'<circle cx="{x}" cy="{y}" r="3" fill="#314a43"/>')
+plate_body.extend([
+    '<text x="28" y="361">Green · ordered Eye→Glass→Cross comparison. Dashed · separate Cross-to-Table comparison.</text>',
+    '<text x="28" y="385">Purple · fixed Camera. Grey · native Seat-back and Glass. The fitted TENTH corners are unset.</text></svg>'
+])
+(HERE / "standing-geometry.svg").write_text("".join(plate_body) + "\n")
+
 page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Machine Atlas · CR-292 Letter I</title><style>
@@ -343,10 +394,20 @@ details.cells {{display:none}}}} </style></head><body id="top">
 <header><p>Gobbs FROM HERE · Station 28 · AT REST YELLOW · TURN ZERO</p>
 <h1>Machine Atlas · Letter I</h1><p>Integrated executive source and ordinary readback at <code>{BASE}</code>.</p>
 <p><a href="{PRINT}">Human PRINT</a> · <a href="{OLD}">Retained earlier Atlas</a> · <a href="plates.svg">SVG sheets</a> ·
-<a href="atlas.json">Machine-readable operands and 320 cells</a> · <a href="#eight-roomings">Eight ROOMINGS, J and Footings</a> · <a href="#u13-center">U13 Center and prepared dial</a> · <a href="#letter-i">Exact Letter I boundary</a> · <a href="#events">Executive events</a></p></header>
+<a href="atlas.json">Machine-readable operands and 320 cells</a> · <a href="#standing-geometry">Standing Body and TWO–FIVE–TEN</a> · <a href="#eight-roomings">Eight ROOMINGS, J and Footings</a> · <a href="#u13-center">U13 Center and prepared dial</a> · <a href="#letter-i">Exact Letter I boundary</a> · <a href="#events">Executive events</a></p></header>
 <nav aria-label="A through R">{nav}</nav>
 <p class="scope">The assessed denominator covers 10 Cards, 20 signed faces, 16 unique ordered Square comparisons, and 320 response cells. The whole-Machine denominator and cross-office reconciliation remain unassessed. Index-only sheets mark geometry still due.</p>
 <section><h2>Platings A–R</h2><div class="two">{''.join(plates_html)}</div></section>
+<section id="standing-geometry"><h2>Standing Body · signed A/B and TWO–FIVE–TEN</h2>
+<p>The recognized ordinary Measuring Diorama exposes this source readback on Card TWO, FIVE and NINE through the existing signed Card event. Chart B is a signed view of the shared Body. Independent B point authorship remains unset. The recovered archival TWENTY-NINE landmarks carry the earlier same-Seat yaw. The JSON lists all 29 IDs and both coordinates with exact-coordinate candidates. Their association to the current signed Body and the actuarial occurrences remains unset. The native body stock has 15 segments, 30 endpoint instances and 20 unique exact coordinates. Readable offices below have their own sources.</p>
+{body_table}
+<p>The Station 25 sample has 29 occurrence rows and 12 executive rows. These comparisons annotate the Body readback. The unregistered ALCOVE, GLASS, POINTING-BAR, JOINED-I and COB-RAIL joins retain raw NIL. A finite optical read at Glass does not join it to the through-passing receiver. The whole-Machine denominator remains unset.</p>
+{table(("Office", "Registered", "Unset and required trigger"), [
+    ("TWO", "Existing finite Eye→Glass→Cross, signed UV, forward parameter, normal and reverse", "Mounted path needs same owner’s retained P, actual ray and finite receiver."),
+    ("FIVE", "Independent Cross-to-finished Table, structural datum, fixed Camera and circular extent", "Supported receiving needs a measured same-occurrence fit."),
+    ("TENTH", "Native ZERO, Human, Voice and THROUGH read from the existing Card reference", "Fitted corners and supported transform need their own signed inscription.")
+])}
+<p><a href="standing-geometry.svg">Signed standing plate</a> · <a href="standing-geometry.json">Raw points, faces, occurrence scope and holds</a> · <a href="#plate-I">Return to the Letter and Table plate</a></p></section>
 <section id="eight-roomings"><h2>Eight ROOMINGS · signed Door survey</h2>
 {door_table}
 <p><a href="roomings.svg">Plan SVG</a> · <a href="roomings.json">Full-precision survey, signed source frames and composed inverse</a> · <a href="#plate-M">Return to Gallery Plate M</a></p>

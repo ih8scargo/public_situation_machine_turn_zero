@@ -36,6 +36,57 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
     end)
   end
 
+  test "inaugural confirmation preserves the ordered first opening and its own successor" do
+    door = InauguralComingAboard.prepared()
+    owner = elect_opening(door)
+    [one, two] = InauguralComingAboard.pockets(door)
+    approach = ResponsiveApproach.initial()
+    assert {:ok, first} = InauguralComingAboard.prospect(door, one["key"], [0, 0], approach)
+    assert {:ok, second} = InauguralComingAboard.prospect(door, two["key"], [0, 0], approach)
+    before = Grounding.diorama_standing(owner).cards
+
+    assert {:error, _} = operate(owner, "inaugural_confirm", %{"lock" => second})
+    assert Grounding.diorama_standing(owner).cards == before
+
+    assert {:ok, _} = operate(owner, "inaugural_confirm", %{"lock" => first})
+    seated = Grounding.diorama_standing(owner).cards
+    binding = InauguralComingAboard.successor_candidate(seated)
+    assert binding["source"] == two["key"]
+
+    assert {:ok, successor} =
+             InauguralComingAboard.successor_prospect(
+               seated,
+               Map.merge(binding, %{"address" => [0.12, -0.08], "placement" => "from-within"})
+             )
+
+    params = %{
+      "lock" => successor,
+      "face" => "A",
+      "expected_sequence" => seated["sequence"],
+      "expected_holding" => "personal"
+    }
+
+    other = seat()
+    other_cards = Grounding.diorama_standing(other).cards
+    assert other_cards["inaugural_coming_aboard"]["evidence"] == first
+    assert {:error, _} = operate(other, "inaugural_successor", params)
+    assert Grounding.diorama_standing(other).cards == other_cards
+
+    assert {:ok, scope} = Grounding.locative_owner_scope(owner)
+    assert successor["ownerScope"] == scope
+    legacy = update_in(seated["inaugural_coming_aboard"], &Map.delete(&1, "ownerScope"))
+    assert {:ok, ^successor} = InauguralComingAboard.successor_prospect(legacy, successor, scope)
+
+    assert {:error, _} =
+             operate(owner, "inaugural_successor", %{params | "expected_sequence" => -1})
+
+    assert {:ok, _} = operate(owner, "inaugural_successor", params)
+    after_successor = Grounding.diorama_standing(owner).cards
+    assert after_successor["inaugural_coming_aboard"]["evidence"] == first
+    assert after_successor["inaugural_coming_aboard"]["successor"] == successor
+    assert successor["materialReceipt"] == nil
+  end
+
   test "interpolation keeps the two signed departures and the conditional Landing at the same ROOMING" do
     owner = seat()
     assert {:ok, _} = operate(owner, "ordinary_aboard", %{})
@@ -843,18 +894,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
   end
 
   defp seat do
-    owner = Ecto.UUID.generate()
-    assert {:ok, _} = Grounding.open_personal(owner, :ft)
     door = InauguralComingAboard.prepared()
+    owner = elect_opening(door)
     [source | _] = InauguralComingAboard.pockets(door)
 
     {:ok, prospect} =
       InauguralComingAboard.prospect(door, source["key"], [0, 0], ResponsiveApproach.initial())
 
+    assert {:ok, _} = operate(owner, "inaugural_confirm", %{"lock" => prospect})
+    owner
+  end
+
+  defp elect_opening(door) do
+    owner = Ecto.UUID.generate()
+    assert {:ok, _} = Grounding.open_personal(owner, :ft)
     assert {:ok, _} = operate(owner, "inaugural_seat", %{})
     assert {:ok, _} = operate(owner, "inaugural_within", %{"direction" => 1})
     assert {:ok, _} = operate(owner, "inaugural_rooming", %{"door" => door})
-    assert {:ok, _} = operate(owner, "inaugural_confirm", %{"lock" => prospect})
     owner
   end
 

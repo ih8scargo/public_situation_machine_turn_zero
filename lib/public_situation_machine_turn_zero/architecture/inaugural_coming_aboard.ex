@@ -237,7 +237,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
         seated_plane: lock["monitor"]
       })
 
-    with true <- phase(cards) == "within" && SeatEqualization.read(cards)["taken"],
+    with [%{"key" => ^id, "ordinal" => 1} | _] <- pockets(door),
+         true <- phase(cards) == "within" && SeatEqualization.read(cards)["taken"],
          nil <- TheatreStanding.current_turn(cards),
          true <- is_nil(elected_rooming(cards)) || elected_rooming(cards)["id"] == door,
          {:ok, ^lock} <- prospect(door, id, address, approach),
@@ -253,7 +254,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
     else
       _ ->
         {:error,
-         "Confirmationing requires the exact current prospective LOCK in this inaugural Holding."}
+         "Confirmationing requires the elected ROOMING’s registered opening ONE and exact current prospective LOCK in this Holding."}
     end
   end
 
@@ -272,7 +273,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
          false <- !!ClaspedPassage.active(cards) || !!SeventhStaging.current(cards),
          %{"reading" => ^first, "occasion" => occasion, "reference" => reference} <-
            Enum.find(cards["events"], &(&1["operation"] == "inaugural_confirm")) do
-      %{
+      binding = %{
         "door" => @prepared,
         "holding" => holding,
         "source" => receiver["key"],
@@ -283,24 +284,42 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
           "commitment" => commitment(first)
         }
       }
+
+      if is_binary(standing["ownerScope"]) do
+        Map.put(binding, "ownerScope", standing["ownerScope"])
+      else
+        binding
+      end
     else
       _ -> nil
     end
   end
 
-  def successor_prospect(cards, %{
-        "door" => door,
-        "source" => id,
-        "address" => address,
-        "placement" => "from-within"
-      }) do
+  def successor_prospect(cards, params, owner_scope \\ nil)
+
+  def successor_prospect(
+        cards,
+        %{
+          "door" => door,
+          "source" => id,
+          "address" => address,
+          "placement" => "from-within"
+        },
+        owner_scope
+      ) do
     with %{"door" => ^door, "source" => ^id} = binding <- successor_candidate(cards),
+         true <-
+           is_nil(owner_scope) || is_nil(binding["ownerScope"]) ||
+             owner_scope == binding["ownerScope"],
          {:ok, signed} <- prospect(door, id, address, successor_approach(cards)),
          %{"reference" => %{"point" => origin}} <-
            get_in(cards, ["inaugural_coming_aboard", "evidence"]),
          %{"point" => point, "pocketBasis" => axes} <- signed["reference"] do
       delta = Enum.zip_with(point, origin, &Kernel.-/2)
       authored = FurnishingSurface.read(cards)
+
+      binding =
+        if is_binary(owner_scope), do: Map.put(binding, "ownerScope", owner_scope), else: binding
 
       direction_b =
         Enum.zip_with(
@@ -341,13 +360,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
     end
   end
 
-  def successor_prospect(_, _),
+  def successor_prospect(_, _, _),
     do: {:error, "This placement has no registered ordinary successor."}
 
   def confirm_successor(cards, %{"holding" => holding, "lock" => lock, "face" => "A"} = data) do
     with true <- data["expected_sequence"] == cards["sequence"],
          %{"holding" => ^holding} <- successor_candidate(cards),
-         {:ok, ^lock} <- successor_prospect(cards, lock),
+         {:ok, ^lock} <- successor_prospect(cards, lock, data["locative_owner_scope"]),
          {:ok, elected, _, _} <-
            CardThreshold.change(cards, "A", "elect_pocket", %{"id" => lock["source"]}),
          [u, v] <- lock["address"],

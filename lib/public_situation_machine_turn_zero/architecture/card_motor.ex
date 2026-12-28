@@ -831,6 +831,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   defp inaugural(state, "inaugural_confirm", data) do
     with {:ok, next, office, reading} <- InauguralComingAboard.confirm(state, data["lock"]) do
       next = put_in(next, ["inaugural_coming_aboard", "holding"], data["holding"])
+
+      next =
+        if is_binary(data["locative_owner_scope"]) do
+          put_in(next, ["inaugural_coming_aboard", "ownerScope"], data["locative_owner_scope"])
+        else
+          next
+        end
+
       {:ok, next, office, reading}
     end
   end

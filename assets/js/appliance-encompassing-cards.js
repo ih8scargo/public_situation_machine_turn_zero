@@ -261,6 +261,7 @@ export class EncompassingCards {
     this.item("winding").value = "0"
     this.item("bearings").open = false
     this.item("conjoint").open = false
+    this.item("standing-geometry").open = false
     this.item("stanchion").open = false
     this.item("stanchion-letter").replaceChildren()
     this.bearing = null
@@ -574,6 +575,44 @@ export class EncompassingCards {
     }))
   }
 
+  showStandingGeometry(read) {
+    const panel = this.item("standing-geometry")
+    panel.hidden = !read
+    if (!read) return
+    const {body, two, five, tenth, native_stock: stock} = read
+    const course = points => points.map(point).join(" → ")
+    this.item("geometry-provenance").textContent =
+      `View ${read.chart} · ${read.chart === "A" ? "native A" : "signed B from shared geometry"}. ` +
+      `${body.inventory.segments} segments · ${body.inventory.endpoint_instances} endpoint instances · ` +
+      `${body.inventory.unique_exact_coordinates} unique coordinates. Historical landmark association unset. ${body.inventory.required}`
+    this.localityValues("geometry-body", [
+      ...body.points.map(row => `${row.id} · native A ${point(row.native)} · here ${point(row.signed)} · ` +
+        `native inverse ${point(row.inverse)} · ${row.source}`),
+      `Fixed EYE BAR ${course([body.fixed_eye_bar.origin, body.fixed_eye_bar.tip])} · Light ${point(body.light.origin)} · ` +
+        `Camera ${point(five.camera)}. The pitched Eye has its own origin.`,
+      ...body.yaw.map(row => `Sacral yaw ${row.degrees}° · axis ${point(row.axis)} · Eye ${point(row.eye.origin)}.`),
+      ...body.hip_pitch.map(row => `Hip pitch ${row.pitch}° · axis ${point(row.axis)} · hips and Sacral ` +
+        `${course(row.out_reading.after)} · inverse ${course(row.returned)}.`),
+      `Native Seat-back ${point(stock.seat_back.dimensions)} and Glass ${point(stock.glass.dimensions)} EX-TENTS. ` +
+        `Seat-back front normal ${point(stock.seat_back.faces[1].basis.normal)}. The PRETEND Square has its own appointment.`
+    ])
+    this.localityValues("geometry-route", [
+      `TWO · Eye to Cross ${course(two.forward)} · Return ${course(two.inverse)} · signed direction ${point(two.direction)}.`,
+      ...two.faces.map(face => {
+        const hit = face.aimed
+        const cut = hit ? `t ${extent(hit.parameter)} · UV ${point(hit.uv)} · ${hit.inside ? "on finite face" : "off finite face"} · ` +
+          `${hit.on_segment ? "inside directed segment" : "no interior segment hit"} · normal ${point(face.basis.normal)}` : "parallel"
+        return `${face.name} · ${cut} · ${face.source}.`
+      }),
+      `TWO mounted passage unset. ${two.required}`,
+      `FIVE · structural center ${point(five.structural)} · finished center ${point(five.finished)} · ` +
+        `Cross → finished ${course(five.cross_to_finished)} · Table radius ${five.radius}, bore radius ${five.bore} EX-TENTS. ` +
+        `Supported receiver unset. ${five.source}.`,
+      tenth.filed && `TENTH · native ZERO ${point(tenth.filed.zero)} · through ${course(tenth.filed.through)}. ${tenth.source}.`,
+      `Fitted TENTH corners unset. ${tenth.required}`
+    ])
+  }
+
   showStanchion(read, ordinal) {
     const panel = this.item("stanchion")
     const letter = this.item("stanchion-letter")
@@ -694,6 +733,7 @@ export class EncompassingCards {
       `FROM NINTH ${point(ninth.from)} · AWAY FROM TWO ${point(ninth.away)} · TOWARD ZERO ${point(ninth.toward)}` +
       ` · signed sightline ${point(ninth.direction)}. The Card Rail has its own filed endpoints.`
     this.item("nav-bearing").hidden = !downward
+    this.showStandingGeometry(reading.standing_geometry)
     this.showStanchion(reading.stanchion, reading.ordinal)
     this.compareDoorMovement(reading)
     this.showBilateral(reading.door_bilateral)
