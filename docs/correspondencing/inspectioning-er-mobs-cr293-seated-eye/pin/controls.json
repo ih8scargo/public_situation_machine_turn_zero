@@ -1,0 +1,1079 @@
+{
+ "A": [
+  {
+   "input": "pointer",
+   "eligible": true,
+   "id": "ROOMING/01",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.773957299203321,
+     0,
+     0.6332377902572628
+    ],
+    "target": [
+     5.321871897609963,
+     1.63,
+     -1.1002866292282119
+    ]
+   },
+   "first": true,
+   "firstShown": true,
+   "own": true
+  },
+  {
+   "stage": "File",
+   "id": "ROOMING/01",
+   "original": true,
+   "angleNil": true,
+   "issueButtons": 0
+  },
+  {
+   "stage": "alpha",
+   "entered": -5.71059313749964,
+   "yaw": -5.71059313749964,
+   "pitch": 0,
+   "render": {
+    "origin": [
+     3,
+     1.63,
+     -3
+    ],
+    "endpoint": [
+     2.172426786628624,
+     1.63,
+     5.27573213371376
+    ],
+    "aim": [
+     2.900496280979001,
+     1.63,
+     -2.004962809790011
+    ]
+   },
+   "first_limit": "opaque_monitor",
+   "kind": "pretend",
+   "equal": true
+  },
+  {
+   "stage": "wrap",
+   "entered": 360,
+   "yaw": 0,
+   "pitch": 0,
+   "render": {
+    "origin": [
+     3,
+     1.63,
+     -3
+    ],
+    "endpoint": [
+     3,
+     1.63,
+     4.264253761815412
+    ],
+    "aim": [
+     3,
+     1.63,
+     -2
+    ]
+   },
+   "first_limit": "opaque_monitor",
+   "kind": "pretend",
+   "equal": true
+  },
+  {
+   "stage": "beta",
+   "entered": 26.56505117707799,
+   "yaw": 26.56505117707799,
+   "pitch": 0,
+   "render": {
+    "origin": [
+     3,
+     1.63,
+     -3
+    ],
+    "endpoint": [
+     5.254423581253059,
+     1.63,
+     1.5088471625061173
+    ],
+    "aim": [
+     3.447213595499958,
+     1.63,
+     -2.1055728090000843
+    ]
+   },
+   "first_limit": "opaque_monitor",
+   "kind": "pretend",
+   "equal": true
+  },
+  {
+   "stage": "pivot",
+   "entered": 45,
+   "yaw": 45,
+   "pitch": 0,
+   "render": {
+    "origin": [
+     3,
+     1.63,
+     -3
+    ],
+    "endpoint": [
+     6.268914192816936,
+     1.63,
+     0.26891419281693674
+    ],
+    "aim": [
+     3.7071067811865475,
+     1.63,
+     -2.2928932188134525
+    ]
+   },
+   "first_limit": "outside",
+   "kind": "pretend",
+   "equal": true
+  },
+  {
+   "stage": "reverse",
+   "entered": 26.56505117707799,
+   "yaw": 26.56505117707799,
+   "pitch": 0,
+   "render": {
+    "origin": [
+     3,
+     1.63,
+     -3
+    ],
+    "endpoint": [
+     5.254423581253059,
+     1.63,
+     1.5088471625061173
+    ],
+    "aim": [
+     3.447213595499958,
+     1.63,
+     -2.1055728090000843
+    ]
+   },
+   "first_limit": "opaque_monitor",
+   "kind": "pretend",
+   "equal": true
+  },
+  {
+   "stage": "planOnly",
+   "entered": -29.453272162047565,
+   "yaw": -29.453272162047565,
+   "pitch": 0,
+   "render": {
+    "origin": [
+     3,
+     1.63,
+     -3
+    ],
+    "endpoint": [
+     -10.240473568288062,
+     1.63,
+     20.447054789723033
+    ],
+    "aim": [
+     2.508286426193395,
+     1.63,
+     -2.129242995242452
+    ]
+   },
+   "first_limit": "opaque_monitor",
+   "kind": "pretend",
+   "equal": true
+  },
+  {
+   "stage": "aim",
+   "entered": -29.453272162047565,
+   "yaw": -29.453272162047565,
+   "pitch": 17.29013142535569,
+   "render": {
+    "origin": [
+     3,
+     1.63,
+     -3
+    ],
+    "endpoint": [
+     -10.240473568288062,
+     10.011803704635138,
+     20.447054789723033
+    ],
+    "aim": [
+     2.530505976743868,
+     1.9272104225076527,
+     -2.1685907584831687
+    ]
+   },
+   "first_limit": "opaque_monitor",
+   "kind": "pretend",
+   "equal": true
+  },
+  {
+   "input": "pointer",
+   "eligible": true,
+   "id": "ROOMING/05",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     -0.5812381937190965,
+     0,
+     -0.813733471206735
+    ],
+    "target": [
+     1.2562854188427106,
+     1.63,
+     -5.441200413620205
+    ]
+   },
+   "first": true,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "stage": "File",
+   "id": "ROOMING/05",
+   "original": true,
+   "angleNil": true,
+   "issueButtons": 0
+  },
+  {
+   "stage": "entry",
+   "raw": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "origin": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "dir": [
+    0.311444709957692,
+    -0.46177917554148296,
+    -0.8305192265538452
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "phase": "confirmed",
+   "turn": 0,
+   "rawContextEqual": true
+  },
+  {
+   "stage": "pause",
+   "raw": [
+    5.983713694129935,
+    3.0199999999999996,
+    -1.8371369412993506
+   ],
+   "origin": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "dir": [
+    0.311444709957692,
+    -0.46177917554148296,
+    -0.8305192265538452
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "phase": "confirmed",
+   "turn": 0,
+   "rawContextEqual": true
+  },
+  {
+   "stage": "paused",
+   "raw": [
+    5.983713694129935,
+    3.0199999999999996,
+    -1.8371369412993506
+   ],
+   "origin": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "dir": [
+    0.311444709957692,
+    -0.46177917554148296,
+    -0.8305192265538452
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "phase": "confirmed",
+   "turn": 0,
+   "rawContextEqual": true
+  },
+  {
+   "stage": "resume",
+   "raw": [
+    6,
+    3.0199999999999996,
+    -1.8371369412993506
+   ],
+   "origin": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "dir": [
+    0.311444709957692,
+    -0.46177917554148296,
+    -0.8305192265538452
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "phase": "confirmed",
+   "turn": 0,
+   "rawContextEqual": true
+  },
+  {
+   "stage": "beta",
+   "raw": [
+    6.081431529350325,
+    3.0199999999999996,
+    -1.8371369412993506
+   ],
+   "origin": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "dir": [
+    0.311444709957692,
+    -0.46177917554148296,
+    -0.8305192265538452
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "phase": "confirmed",
+   "turn": 0,
+   "rawContextEqual": true
+  },
+  {
+   "stage": "pivot",
+   "raw": [
+    6.162863058700649,
+    3.0199999999999996,
+    -1.8371369412993506
+   ],
+   "origin": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "dir": [
+    0.311444709957692,
+    -0.46177917554148296,
+    -0.8305192265538452
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "phase": "confirmed",
+   "turn": 0,
+   "rawContextEqual": true
+  },
+  {
+   "stage": "reverse",
+   "raw": [
+    6.081431529350325,
+    3.0199999999999996,
+    -1.8371369412993506
+   ],
+   "origin": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "dir": [
+    0.311444709957692,
+    -0.46177917554148296,
+    -0.8305192265538452
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "phase": "confirmed",
+   "turn": 0,
+   "rawContextEqual": true
+  },
+  {
+   "stage": "cancel",
+   "raw": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "origin": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "dir": [
+    0.311444709957692,
+    -0.46177917554148296,
+    -0.8305192265538452
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "phase": "confirmed",
+   "turn": 0,
+   "rawContextEqual": true
+  },
+  {
+   "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+   "input": "pointer",
+   "chart": "A",
+   "start": "ROOMING/01",
+   "routes": 2,
+   "realFile": true,
+   "exactReturn": true,
+   "eligible": true,
+   "adverse": [
+    "missing step",
+    "stale browse",
+    "missing",
+    "stale revision",
+    "stale step",
+    "foreign",
+    "wrong Holding"
+   ],
+   "detachedOnly": true,
+   "closingRegister": true
+  }
+ ],
+ "B": [
+  {
+   "input": "touch",
+   "eligible": true,
+   "id": "ROOMING/05",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     -0.5812381937190965,
+     0,
+     -0.813733471206735
+    ],
+    "target": [
+     1.2562854188427106,
+     1.63,
+     -5.441200413620205
+    ]
+   },
+   "first": true,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "stage": "File",
+   "id": "ROOMING/05",
+   "original": true,
+   "angleNil": true,
+   "issueButtons": 0
+  },
+  {
+   "stage": "alpha",
+   "entered": -5.71059313749964,
+   "yaw": -5.71059313749964,
+   "pitch": 0,
+   "render": {
+    "origin": [
+     3,
+     1.63,
+     -3
+    ],
+    "endpoint": [
+     2.5383410778550473,
+     1.63,
+     1.6165892214495283
+    ],
+    "aim": [
+     2.900496280979001,
+     1.63,
+     -2.004962809790011
+    ]
+   },
+   "first_limit": "opaque_monitor",
+   "kind": "pretend",
+   "equal": true
+  },
+  {
+   "stage": "wrap",
+   "entered": 360,
+   "yaw": 0,
+   "pitch": 0,
+   "render": {
+    "origin": [
+     3,
+     1.63,
+     -3
+    ],
+    "endpoint": [
+     3,
+     1.63,
+     1.6396147469375082
+    ],
+    "aim": [
+     3,
+     1.63,
+     -2
+    ]
+   },
+   "first_limit": "opaque_monitor",
+   "kind": "pretend",
+   "equal": true
+  },
+  {
+   "stage": "beta",
+   "entered": 26.56505117707799,
+   "yaw": 26.56505117707799,
+   "pitch": 0,
+   "render": {
+    "origin": [
+     3,
+     1.63,
+     -3
+    ],
+    "endpoint": [
+     5.074898792712551,
+     1.63,
+     1.1497975854251008
+    ],
+    "aim": [
+     3.447213595499958,
+     1.63,
+     -2.1055728090000843
+    ]
+   },
+   "first_limit": "opaque_monitor",
+   "kind": "pretend",
+   "equal": true
+  },
+  {
+   "stage": "pivot",
+   "entered": 45,
+   "yaw": 45,
+   "pitch": 0,
+   "render": {
+    "origin": [
+     3,
+     1.63,
+     -3
+    ],
+    "endpoint": [
+     6.280703049652619,
+     1.63,
+     0.2807030496526197
+    ],
+    "aim": [
+     3.7071067811865475,
+     1.63,
+     -2.2928932188134525
+    ]
+   },
+   "first_limit": "behind",
+   "kind": "pretend",
+   "equal": true
+  },
+  {
+   "stage": "reverse",
+   "entered": 26.56505117707799,
+   "yaw": 26.56505117707799,
+   "pitch": 0,
+   "render": {
+    "origin": [
+     3,
+     1.63,
+     -3
+    ],
+    "endpoint": [
+     5.074898792712551,
+     1.63,
+     1.1497975854251008
+    ],
+    "aim": [
+     3.447213595499958,
+     1.63,
+     -2.1055728090000843
+    ]
+   },
+   "first_limit": "opaque_monitor",
+   "kind": "pretend",
+   "equal": true
+  },
+  {
+   "stage": "planOnly",
+   "entered": -29.453272162047565,
+   "yaw": -29.453272162047565,
+   "pitch": 0,
+   "render": {
+    "origin": [
+     3,
+     1.63,
+     -3
+    ],
+    "endpoint": [
+     0.7186384516975295,
+     1.63,
+     1.0399770402722526
+    ],
+    "aim": [
+     2.508286426193395,
+     1.63,
+     -2.129242995242452
+    ]
+   },
+   "first_limit": "opaque_monitor",
+   "kind": "pretend",
+   "equal": true
+  },
+  {
+   "stage": "aim",
+   "entered": -29.453272162047565,
+   "yaw": -29.453272162047565,
+   "pitch": 17.29013142535569,
+   "render": {
+    "origin": [
+     3,
+     1.63,
+     -3
+    ],
+    "endpoint": [
+     0.8217286061018276,
+     3.0089418592100334,
+     0.8574185776816194
+    ],
+    "aim": [
+     2.530505976743868,
+     1.9272104225076527,
+     -2.1685907584831687
+    ]
+   },
+   "first_limit": "opaque_monitor",
+   "kind": "pretend",
+   "equal": true
+  },
+  {
+   "input": "touch",
+   "eligible": true,
+   "id": "ROOMING/01",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.773957299203321,
+     0,
+     0.6332377902572628
+    ],
+    "target": [
+     5.321871897609963,
+     1.63,
+     -1.1002866292282119
+    ]
+   },
+   "first": true,
+   "firstShown": true,
+   "own": true
+  },
+  {
+   "stage": "File",
+   "id": "ROOMING/01",
+   "original": true,
+   "angleNil": true,
+   "issueButtons": 0
+  },
+  {
+   "stage": "entry",
+   "raw": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "origin": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "dir": [
+    0.311444709957692,
+    -0.46177917554148296,
+    -0.8305192265538452
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "phase": "confirmed",
+   "turn": 0,
+   "rawContextEqual": true
+  },
+  {
+   "stage": "pause",
+   "raw": [
+    5.983713694129935,
+    3.0199999999999996,
+    -1.8371369412993506
+   ],
+   "origin": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "dir": [
+    0.311444709957692,
+    -0.46177917554148296,
+    -0.8305192265538452
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "phase": "confirmed",
+   "turn": 0,
+   "rawContextEqual": true
+  },
+  {
+   "stage": "paused",
+   "raw": [
+    5.983713694129935,
+    3.0199999999999996,
+    -1.8371369412993506
+   ],
+   "origin": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "dir": [
+    0.311444709957692,
+    -0.46177917554148296,
+    -0.8305192265538452
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "phase": "confirmed",
+   "turn": 0,
+   "rawContextEqual": true
+  },
+  {
+   "stage": "resume",
+   "raw": [
+    6,
+    3.0199999999999996,
+    -1.8371369412993506
+   ],
+   "origin": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "dir": [
+    0.311444709957692,
+    -0.46177917554148296,
+    -0.8305192265538452
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "phase": "confirmed",
+   "turn": 0,
+   "rawContextEqual": true
+  },
+  {
+   "stage": "beta",
+   "raw": [
+    6.081431529350325,
+    3.0199999999999996,
+    -1.8371369412993506
+   ],
+   "origin": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "dir": [
+    0.311444709957692,
+    -0.46177917554148296,
+    -0.8305192265538452
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "phase": "confirmed",
+   "turn": 0,
+   "rawContextEqual": true
+  },
+  {
+   "stage": "pivot",
+   "raw": [
+    6.162863058700649,
+    3.0199999999999996,
+    -1.8371369412993506
+   ],
+   "origin": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "dir": [
+    0.311444709957692,
+    -0.46177917554148296,
+    -0.8305192265538452
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "phase": "confirmed",
+   "turn": 0,
+   "rawContextEqual": true
+  },
+  {
+   "stage": "reverse",
+   "raw": [
+    6.081431529350325,
+    3.0199999999999996,
+    -1.8371369412993506
+   ],
+   "origin": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "dir": [
+    0.311444709957692,
+    -0.46177917554148296,
+    -0.8305192265538452
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "phase": "confirmed",
+   "turn": 0,
+   "rawContextEqual": true
+  },
+  {
+   "stage": "cancel",
+   "raw": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "origin": [
+    6,
+    3.0199999999999996,
+    -2.0000000000000004
+   ],
+   "dir": [
+    0.311444709957692,
+    -0.46177917554148296,
+    -0.8305192265538452
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "phase": "confirmed",
+   "turn": 0,
+   "rawContextEqual": true
+  },
+  {
+   "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+   "input": "touch",
+   "chart": "B",
+   "start": "ROOMING/05",
+   "routes": 2,
+   "realFile": true,
+   "exactReturn": true,
+   "eligible": true,
+   "adverse": [
+    "missing step",
+    "stale browse",
+    "missing",
+    "stale revision",
+    "stale step",
+    "foreign",
+    "wrong Holding"
+   ],
+   "detachedOnly": true,
+   "closingRegister": true
+  }
+ ],
+ "native": [
+  {
+   "head": null,
+   "text": "",
+   "stage": "before",
+   "turn": 0,
+   "sequence": 5,
+   "marks": null,
+   "firstEqual": true,
+   "touchEqual": true
+  },
+  {
+   "head": null,
+   "text": " ",
+   "stage": "blank",
+   "turn": 0,
+   "sequence": 5,
+   "marks": 1,
+   "firstEqual": true,
+   "touchEqual": true
+  },
+  {
+   "head": {
+    "character": " ",
+    "revision": "c4dff3e2ed6977e1b8ea1d1e9e76155155d6182f99617db7db552ca20a195657"
+   },
+   "text": " I",
+   "stage": "lead",
+   "turn": 0,
+   "sequence": 5,
+   "marks": 2,
+   "firstEqual": true,
+   "touchEqual": true
+  },
+  {
+   "head": {
+    "character": "I",
+    "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+   },
+   "text": "I",
+   "stage": "beta",
+   "turn": 0,
+   "sequence": 5,
+   "marks": 1,
+   "firstEqual": true,
+   "touchEqual": true
+  },
+  {
+   "head": {
+    "character": "I",
+    "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+   },
+   "text": "I",
+   "stage": "alpha",
+   "turn": 0,
+   "sequence": 5,
+   "marks": 1,
+   "firstEqual": true,
+   "touchEqual": true
+  },
+  {
+   "head": {
+    "character": "I",
+    "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+   },
+   "text": "I",
+   "stage": "duplicate",
+   "turn": 0,
+   "sequence": 5,
+   "marks": 1,
+   "firstEqual": true,
+   "touchEqual": true
+  },
+  {
+   "head": {
+    "character": "I",
+    "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+   },
+   "text": "I\u0301",
+   "stage": "combining",
+   "turn": 0,
+   "sequence": 5,
+   "marks": 1,
+   "firstEqual": true,
+   "touchEqual": true
+  },
+  {
+   "head": {
+    "character": "I",
+    "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+   },
+   "text": "",
+   "stage": "erase",
+   "turn": 0,
+   "sequence": 5,
+   "marks": 0,
+   "firstEqual": true,
+   "touchEqual": true
+  },
+  {
+   "head": {
+    "character": "I",
+    "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+   },
+   "text": "J",
+   "stage": "next",
+   "turn": 0,
+   "sequence": 5,
+   "marks": 1,
+   "firstEqual": true,
+   "touchEqual": true
+  }
+ ],
+ "u13": {
+  "center": [
+   15,
+   3,
+   0
+  ],
+  "receipt": null,
+  "lead": [
+   1.1,
+   0.21435935394489808,
+   2.4000000000000004
+  ],
+  "trail": [
+   1.1,
+   0.3743288910096352,
+   2.628460175498463
+  ],
+  "stitch": null
+ },
+ "touch": {
+  "mode": "unmeasured-command"
+ }
+}
