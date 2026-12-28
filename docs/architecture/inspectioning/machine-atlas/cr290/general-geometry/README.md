@@ -64,3 +64,7 @@ The filed Cap points O=(0,0), P=(.0375,−.020), Q=(.075,−.025) are relative t
 ## Reproduce
 
 On detached exact `87f1b64ca8c815d47a05ee96cc87a687d4852159` with the repository toolchain, run `MIX_ENV=test mix run --no-start /absolute/path/to/capture.exs 87f1b64ca8c815d47a05ee96cc87a687d4852159` from the executable checkout and write standard output to this edition's `native.json`. Capture asserts the exact HEAD and uses public native constructors without opening a DB or attaching to an owner. From the documentary checkout, run `python3 docs/architecture/inspectioning/machine-atlas/cr290/general-geometry/build.py`. Add `--check` to verify byte-for-byte generation. The builder instantiates all 320 unique IDs, checks 4×4 Square order/identity/inverses, checks cross-chart distances and .60 Card intervals, and reproduces filed pixel operands. Current native source, older archived Platings and served proofs each retain an exact address. The only state the Atlas changes is the viewer's document anchor.
+
+### CR-293 · Inaugural Holding and FIRST TOUCH
+
+[Signed Human section, Glass and pixel limits, ONE UP OVER and diagonal bearings](cr293-inaugural-holding.md) · [Exact numerical ledger](cr293-inaugural-holding.json) · [Ordinary FIRST TOUCH replay](cr293-inaugural-holding-ordinary.json). The native Seat-back distance gives .75 from the front edge. One captured seated occurrence retains both prepared HALFs. The same-owner Regarding Bar at authored I and actual succeeding Purchase remain held.

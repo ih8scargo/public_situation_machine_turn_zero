@@ -1,0 +1,420 @@
+{
+  "scope": "Isolated loopback; synthetic owners; no hosted interaction observed.",
+  "entering": {
+    "build": "f32688f4592302d77ee802eb10aa3a259cfbeff4",
+    "route": "/machine/at-rest",
+    "readings": [
+      {
+        "method": "pointer",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "before": "rest",
+        "after": "seated",
+        "input": "pointer-control",
+        "touchTurn": 0,
+        "shownAcknowledgment": "Pointer control · native first TOUCH accepted. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Screen ray and particular OFFSET unavailable for this control. COB .50 toward the Finger · Human .50 retained · FIRST TOUCH occasion 1 Physical finger angle remains unmeasured. No material TURN.",
+        "touchPlanePoint": null,
+        "physicalFinger": null,
+        "preparedHalves": [
+          {
+            "id": "human-retained",
+            "extent": 0.5,
+            "A": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3.5
+              ]
+            ]
+          },
+          {
+            "id": "cob-toward-finger",
+            "extent": 0.5,
+            "A": [
+              [
+                3,
+                1,
+                -3.5
+              ],
+              [
+                3.5,
+                1,
+                -3.5
+              ]
+            ]
+          }
+        ],
+        "actualJoint": null,
+        "bar": null,
+        "barAvailable": false,
+        "successor": null,
+        "materialLock": null,
+        "standingTurnUnchanged": true,
+        "duplicateRefusal": "TOUCH requires AT REST and an available signed introductory Holding.",
+        "backRestoredView": true,
+        "backPreservedOccurrence": true,
+        "selectedRooming": "ROOMING/01",
+        "tableCameraPreservedOccurrence": true,
+        "seatedWithholdControlVisible": false,
+        "withinEntry": "native signed SWIRL samples",
+        "withholdWithinPreservedOccurrence": true,
+        "galleryBackRestoredView": true,
+        "ownerRelinquished": true,
+        "originalRetainedAcrossReload": true,
+        "pageErrors": []
+      },
+      {
+        "method": "phone",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "before": "rest",
+        "after": "seated",
+        "input": "touch-control",
+        "touchTurn": 0,
+        "shownAcknowledgment": "Touch control · native first TOUCH accepted. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Screen ray and particular OFFSET unavailable for this control. COB .50 toward the Finger · Human .50 retained · FIRST TOUCH occasion 1 Physical finger angle remains unmeasured. No material TURN.",
+        "touchPlanePoint": null,
+        "physicalFinger": null,
+        "preparedHalves": [
+          {
+            "id": "human-retained",
+            "extent": 0.5,
+            "A": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3.5
+              ]
+            ]
+          },
+          {
+            "id": "cob-toward-finger",
+            "extent": 0.5,
+            "A": [
+              [
+                3,
+                1,
+                -3.5
+              ],
+              [
+                3.5,
+                1,
+                -3.5
+              ]
+            ]
+          }
+        ],
+        "actualJoint": null,
+        "bar": null,
+        "barAvailable": false,
+        "successor": null,
+        "materialLock": null,
+        "standingTurnUnchanged": true,
+        "duplicateRefusal": "TOUCH requires AT REST and an available signed introductory Holding.",
+        "backRestoredView": true,
+        "backPreservedOccurrence": true,
+        "selectedRooming": "ROOMING/01",
+        "tableCameraPreservedOccurrence": true,
+        "seatedWithholdControlVisible": false,
+        "withinEntry": "native signed SWIRL samples",
+        "withholdWithinPreservedOccurrence": true,
+        "galleryBackRestoredView": true,
+        "ownerRelinquished": true,
+        "originalRetainedAcrossReload": true,
+        "pageErrors": []
+      },
+      {
+        "method": "keyboard",
+        "viewport": {
+          "width": 900,
+          "height": 900
+        },
+        "before": "rest",
+        "after": "seated",
+        "input": "keyboard-or-assistive",
+        "touchTurn": 0,
+        "shownAcknowledgment": "Keyboard or assistive activation · native first TOUCH accepted. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Screen ray and particular OFFSET unavailable for this control. COB .50 toward the Finger · Human .50 retained · FIRST TOUCH occasion 1 Physical finger angle remains unmeasured. No material TURN.",
+        "touchPlanePoint": null,
+        "physicalFinger": null,
+        "preparedHalves": [
+          {
+            "id": "human-retained",
+            "extent": 0.5,
+            "A": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3.5
+              ]
+            ]
+          },
+          {
+            "id": "cob-toward-finger",
+            "extent": 0.5,
+            "A": [
+              [
+                3,
+                1,
+                -3.5
+              ],
+              [
+                3.5,
+                1,
+                -3.5
+              ]
+            ]
+          }
+        ],
+        "actualJoint": null,
+        "bar": null,
+        "barAvailable": false,
+        "successor": null,
+        "materialLock": null,
+        "standingTurnUnchanged": true,
+        "duplicateRefusal": "TOUCH requires AT REST and an available signed introductory Holding.",
+        "backRestoredView": true,
+        "backPreservedOccurrence": true,
+        "selectedRooming": "ROOMING/01",
+        "tableCameraPreservedOccurrence": true,
+        "seatedWithholdControlVisible": false,
+        "withinEntry": "native signed SWIRL samples",
+        "withholdWithinPreservedOccurrence": true,
+        "galleryBackRestoredView": true,
+        "ownerRelinquished": true,
+        "originalRetainedAcrossReload": true,
+        "pageErrors": []
+      }
+    ],
+    "seal": "554e8eeeaf81878654b223f819b5704629061a2e",
+    "backout": "b856ed39b3025baecf32bd5f88ec65ee7554e5ce"
+  },
+  "successor": {
+    "build": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+    "seal": "c730cc7d51b34e32c637abeb2fab35001adc82e3",
+    "immediateBackout": "f32688f4592302d77ee802eb10aa3a259cfbeff4",
+    "route": "/machine/at-rest",
+    "browserHarness": "test/browser/cr293_inaugural_holding.mjs",
+    "readings": [
+      {
+        "build": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+        "input": "pointer",
+        "chart": "A",
+        "mode": "pointer-control",
+        "paired": true,
+        "retained": true,
+        "released": true,
+        "returned": true,
+        "turn": 0
+      },
+      {
+        "build": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+        "input": "touch",
+        "chart": "B",
+        "mode": "touch-control",
+        "paired": true,
+        "retained": true,
+        "released": true,
+        "returned": true,
+        "turn": 0
+      },
+      {
+        "build": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+        "input": "keyboard",
+        "chart": "B",
+        "mode": "keyboard-or-assistive",
+        "paired": true,
+        "retained": true,
+        "released": true,
+        "returned": true,
+        "turn": 0
+      }
+    ],
+    "nativeSignedRead": {
+      "turn": 0,
+      "sacral": {
+        "A": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "B": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ]
+      },
+      "axis": {
+        "A": [
+          2.4000000000000004,
+          0.0,
+          0
+        ],
+        "B": [
+          2.4000000000000004,
+          0.0,
+          0.0
+        ]
+      },
+      "two": {
+        "A": [
+          3,
+          2.4,
+          -1
+        ],
+        "B": [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      },
+      "seat": {
+        "A": [
+          3,
+          1,
+          -3
+        ],
+        "B": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ]
+      },
+      "nativeBar": [
+        {
+          "A": [
+            1.8,
+            2.4,
+            -1
+          ],
+          "B": [
+            4.8,
+            4.02,
+            -2.0
+          ]
+        },
+        {
+          "A": [
+            4.2,
+            2.4,
+            -1
+          ],
+          "B": [
+            7.2,
+            4.02,
+            -2.0
+          ]
+        }
+      ],
+      "workingBar": [
+        {
+          "A": [
+            1.8,
+            1.0999999999999999,
+            -1
+          ],
+          "B": [
+            4.8,
+            4.02,
+            -0.7
+          ]
+        },
+        {
+          "A": [
+            4.2,
+            1.0999999999999999,
+            -1
+          ],
+          "B": [
+            7.2,
+            4.02,
+            -0.7
+          ]
+        }
+      ],
+      "authoredI": null,
+      "finitePresentedPoint": {
+        "A": [
+          3.0,
+          2.4,
+          -1.01
+        ],
+        "B": [
+          6.0,
+          4.01,
+          -2.0
+        ],
+        "return": [
+          3.0,
+          2.4,
+          -1.0099999999999998
+        ]
+      },
+      "ownerPhysicalFinger": null,
+      "apparatusReadyPocketSources": [
+        {
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "key": "rooming:pretend/01/pocketing/01",
+          "ordinal": 1
+        },
+        {
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "key": "rooming:pretend/01/pocketing/02",
+          "ordinal": 2
+        }
+      ],
+      "legacyRecordBackfilled": false,
+      "monitorTrial": {
+        "A": [
+          3.0,
+          2.4,
+          -1.0010000000000001
+        ],
+        "B": [
+          6.0,
+          4.018999999999999,
+          -2.0
+        ]
+      },
+      "monitorTrialInside": true,
+      "actualGroundwardOrigin": null,
+      "actualInstalledPurchase": null,
+      "actualAuthoredIssuing": null
+    }
+  },
+  "focusedEntering": {
+    "native": {
+      "passed": 16,
+      "failed": 0
+    },
+    "ledgeJavaScript": {
+      "passed": 5,
+      "failed": 0
+    }
+  }
+}

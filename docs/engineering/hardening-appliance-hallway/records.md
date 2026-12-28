@@ -1813,4 +1813,4 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 
 ### CR-293 Inaugural Holding and FIRST TOUCH · Bill Green XXVI · Station 25
 
-[Receiving](bill-xxii-janusite-atlas/cr293-inaugural-holding-receiving-xxvi.md).
+[Receiving](bill-xxii-janusite-atlas/cr293-inaugural-holding-receiving-xxvi.md) · [Signed Return](bill-xxii-janusite-atlas/cr293-inaugural-holding-return-xxvi.md) · [Geometry and verified inverse](../../architecture/inspectioning/machine-atlas/cr290/general-geometry/cr293-inaugural-holding.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr293-inaugural-holding/return.json). The exact entering cut retains one seated FIRST TOUCH with two prepared HALFs. The same-owner authored I binding, installed Ledge and mounted Purchase remain open.
