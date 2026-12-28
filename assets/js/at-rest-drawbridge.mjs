@@ -71,9 +71,28 @@ export function drawbridgeCourse() {
     button("Re-clasp original", "re-clasp"), button("BACK from Drawbridge", "back")
   ]
 
+  const readiness = node("section")
+  readiness.dataset.bodilyReadiness = ""
+  const regardLabel = node("h4", "Ready ALONG THROUGH TURN TWO · PRETEND Regardings")
+  const regardBody = node("div")
+  const regardChoices = [
+    ["zero", "Regard TURN ZERO · arrival"],
+    ["within", "Regard TURN ONE · WITHIN"],
+    ["along", "Regard TURN TWO · ALONG WITH"]
+  ].map(([mode, label]) => {
+    const control = node("button", label)
+    control.type = "button"
+    control.onclick = () => request(packet?.choice ? "preview" : "read", false, null, null, mode)
+    return [mode, control]
+  })
+  const regardBack = node("button", "BACK to TURN ZERO Regarding")
+  regardBack.type = "button"
+  regardBack.onclick = () => request(packet?.choice ? "preview" : "read", false, null, null, "zero", true)
+  readiness.append(regardLabel, ...regardChoices.map(([, control]) => control), regardBack, regardBody)
+
   host.append(summary, station.label,
     node("p", "1.17 through 1.32 · SIXTH 1.23 · Collar midpoint 1.275 · SEVENTH 1.32."),
-    row, table, position, direction.label, ...controls, status, marks,
+    row, table, position, direction.label, ...controls, status, marks, readiness,
     node("h4", "HALF and prepared ONE"), halves, compareHalf, returnHalf, passage, changeOffice, centered,
     node("h4", "Bellows Camera through finite Glass"), slice.label, filed, glass)
 
@@ -83,9 +102,9 @@ export function drawbridgeCourse() {
   let pending
   let available = false
 
-  function request(operation, focus = false, passageChange = null, office = null) {
+  function request(operation, focus = false, passageChange = null, office = null, mode = null, returnRegard = false) {
     if (!available || pending || !host.open) return
-    const priorChoice = passageChange == null ? null : packet?.choice
+    const priorChoice = passageChange == null && mode == null ? null : packet?.choice
     const height = priorChoice?.elevation ?? elevation.valueAsNumber
     if (operation === "preview" && !Number.isFinite(height)) {
       status.textContent = "Choose a finite elevation before PRETEND."
@@ -97,7 +116,8 @@ export function drawbridgeCourse() {
       holding:signed?.holding, occasion:signed?.occasion,
       elevation:height || 0, direction:priorChoice?.direction ?? direction.field.value,
       passage: passageChange ?? ((operation === "read" || operation === "preview") && Boolean(packet?.passage)),
-      passage_side:direction.field.value, line_office:office ?? packet?.passage?.centered.office ?? "up"}
+      passage_side:direction.field.value, line_office:office ?? packet?.passage?.centered.office ?? "up",
+      regarding:mode ?? (["read", "preview"].includes(operation) ? packet?.readiness?.mode : null) ?? "zero"}
     latest.commands.drawbridge(choice, reply => {
       if (active !== pending) return
       pending = null
@@ -107,7 +127,7 @@ export function drawbridgeCourse() {
         return
       }
       packet = reply.drawbridge
-      latest.commands.paintDrawbridge(packet.render, packet.passage?.centered.render)
+      latest.commands.paintDrawbridge(packet.render, packet.passage?.centered.render, packet.readiness?.render)
       if (operation === "back") {
         if (savedView) latest.commands.restore(savedView)
         host.open = false
@@ -115,6 +135,11 @@ export function drawbridgeCourse() {
         return
       }
       render()
+      if (mode !== null) {
+        status.textContent = "Prospective Regarding ready at material TURN ZERO."
+        if (returnRegard) regardChoices[0][1].focus({preventScroll:true})
+        return
+      }
       if (passageChange !== null) {
         status.textContent = office
           ? "PRETEND office changed. The same line and Horse Stanchion stand."
@@ -140,13 +165,56 @@ export function drawbridgeCourse() {
     row.textContent += " Camera Glass comparison · " + camera.glass.map(cut => `${cut.face} ${point(cut.incidence?.point)} ${cut.incidence?.inside ? "inside" : "outside or no cut"}`).join(" · ") + "."
     table.textContent = `Filed Table diameter · ${packet.table.marks.map(mark => `${mark.label} ${point(mark.point)}`).join(" · ")}. Three extents ${packet.table.spans.map(number).join(" + ")}. Connection to the excursion remains open.`
     marks.dataset.elevation = packet.choice?.elevation ?? ""
-    marks.textContent = `Original ${packet.actual ? "signed COB mark" : "prepared COB reference"} ${point(packet.reference)} · actual ${point(packet.actual)} · prospective ${point(packet.preview)}. ` +
+    marks.textContent = `Original ${packet.actual ? "signed COB mark" : "prepared COB reference"} ${point(packet.reference)} · actual ${point(packet.actual)} · prospective ${point(packet.preview)} · source ${packet.source}. ` +
       (d ? `Apparent miss comparison. Signed difference ${number(d.directed)} EX-TENT ${packet.choice.direction === "here" ? "TOWARD HERE" : "OVER ACROSS"} · UP displacement ${number(d.up)} · vector ${point(d.vector)}.` : "No prospective displacement.")
     halves.textContent = h.offices.map(half =>
       `${half.office} ${half.extent} · ${half.endpoints.map(point).join(" → ")} · actual ${point(half.actual)}`).join(". ") +
       `. Shared ${point(h.shared)} · prepared ONE ${number(h.prepared_one)} · chord ${number(h.chord)} · inverse ${h.inverse?.map(point).join(" → ") ?? "NIL"}. Separate curved comparison · developed ${number(h.curved_comparison.developed)} · chord ${number(h.curved_comparison.chord)}. Entering HALF and Road receipt NIL. ${h.first_missing}`
+    renderReadiness(packet.readiness)
     renderPassage(packet.passage)
     renderSlice()
+  }
+
+  function renderReadiness(r) {
+    for (const [mode, control] of regardChoices) {
+      control.disabled = !r
+      control.setAttribute("aria-pressed", String(r?.mode === mode))
+    }
+    regardBack.disabled = !r || r.mode === "zero"
+    regardBody.replaceChildren()
+    if (!r) return
+    const m = r.measure
+    const b = r.body
+    const selected = {
+      zero: `Original prepared Purchase · both HALVES at arrival. The .01 remains available with no expenditure.`,
+      within: `.01 WITHIN the preceding .09 · .040 + .005 + .005 + .040 = .090. Count the included .010 once. The prepared .09 still measures ${m.within}.`,
+      along: `.01 ALONG WITH the succeeding .09 · the succeeding .09 excludes this same prepared .01. ${m.companion} + .01 = ${m.along_sum}, or .050 + .050. No material expenditure.`
+    }
+    const readPin = p => p
+      ? `Elevation ${number(p.elevation)} · vertical ${point(p.vertical)} · centered line ${point(p.line)} at signed address ${number(p.signed_address)} · ${p.inside ? "inside the finite ONE" : "outside the finite ONE"}.`
+      : "Choose a prospective STEP elevation for its signed pin comparison."
+    const hit = h => h ? `t ${number(h.parameter)}, incidence ${number(h.signed)}, UV ${point(h.uv)}, ${h.inside ? "interior" : "outside or boundary"}` : "parallel"
+    const faces = node("ul")
+    for (const face of r.thin.faces) {
+      faces.append(node("li", `Normal ${number(face.offset)} · face ${face.boundary.map(point).join(" → ")} · hit ${point(face.incidence?.point)} · ${hit(face.incidence)}.`))
+    }
+    const bodily = node("ul")
+    for (const trial of b.trials) {
+      bodily.append(node("li", `Pitch ${trial.pitch}° · XT/YT ${trial.hips.map(point).join(" → ")} · plan ${point(trial.displacement)} at ${number(trial.plan_bearing)}° · span ${number(trial.span)} · −.010 ${number(trial.minus)} ${point(trial.minus_vector)} · +.010 ${number(trial.plus)} ${point(trial.plus_vector)} · residual ${number(trial.residual)} · rise ${number(trial.rise)} · excess over .040 ${number(trial.rise_excess)} · 1.230 cut ${point(trial.crossing?.point)} · inverse residual ${number(trial.inverse_residual)}.`))
+    }
+    regardBody.append(
+      node("p", selected[r.mode]),
+      node("p", `${r.identity} ${r.occasion} · current signed owner · P ${point(r.center)} · d ${point(r.direction)} · Square normal ${point(r.thin.normal)} · native inverse ${point(r.inverse)}. The signed .005 references are ${m.contributions.join(" and ")}. Road, File/TERM continuation and Caging receiver NIL.`),
+      node("p", `Axial addresses ${r.axial.map(a => `${a.address.toFixed(3)} ${point(a.point)}`).join(" · ")}. Normal .010 gives along-Line ${number(r.thin.along)}. Normal .040 gives ${number(r.seam.along)}. THE LAWFUL QUADRANGLING MENTING. Mounted support NIL.`),
+      faces,
+      node("p", `Finite .01 controls · parallel ${hit(r.controls.parallel)} · grazing ${hit(r.controls.grazing)} · outside ${hit(r.controls.outside)} · reversed ${hit(r.controls.reversed)}.`),
+      node("p", `Curved overlap ${number(r.intervals.curved_overlap)} · filed straight interval ${number(r.intervals.filed_straight)}. Against .045 their shortfall is ${number(r.intervals.shortfall)} and excess ${number(r.intervals.excess)}. Excess after .010 is ${number(r.intervals.excess_after_cent)}. Straight receiving binding NIL.`),
+      node("p", `Seat ${point(b.seat)} · Sacral ${point(b.sacral)} · Eye ${point(b.eye)}. Seat quarter ${number(b.quarter_seat)} and Hip half ${number(b.hip_half_span)} · separate Sacral setback ${number(b.sacral_setback)}. Hip midpoint .085 bearing ${number(b.hip_bearing)}°. Neutral bodily δ ${number(b.neutral_delta)} · trial δ/2 ${number(b.trial_half_delta)}. Pitch excess difference ${number(b.pitch_difference)}.`),
+      bodily,
+      node("p", `Surveyed /01 and /05 ${point(r.rooms.azimuths)}° · after reversing /05 ${number(r.rooms.reversal_delta)}° · two .045 resultant ${number(r.rooms.magnitude)} with vector ${point(r.rooms.resultant)}. CUBICAL comparison 10 × (.090 + .010) = ONE. Installed scale, placement and retaining faces NIL.`),
+      node("p", `Down from 1.750 trial ${r.ceiling_addresses.map(a => `${a.down.toFixed(3)} → ${a.elevation.toFixed(3)}`).join(" · ")}. Collar 1.275 stands ${number(r.collar_offset.above_trial_seam)} above the upper trial S-E-A-M and ${number(r.collar_offset.below_seventh)} below SEVENTH.`),
+      node("p", readPin(r.pin) + " Lower control: " + readPin(r.lower_control))
+    )
   }
 
   function renderPassage(reading) {
@@ -212,6 +280,7 @@ export function drawbridgeCourse() {
     status.textContent = row.textContent = marks.textContent = ""
     table.textContent = halves.textContent = filed.textContent = glass.textContent = ""
     renderPassage(null)
+    renderReadiness(null)
     host.open = false
   }
 

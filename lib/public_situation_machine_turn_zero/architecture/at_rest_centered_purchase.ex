@@ -25,7 +25,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenteredPurchase do
     forward = add(center, direction)
     stanchion = AtRestStanchion.reference_line("A")
     stanchion_axis = unit(sub(List.last(stanchion), hd(stanchion)))
-    seam = seam(center, here, direction, sign, vector)
+    seam = seam(center, here, direction, sign, vector, @half_stock)
     seated = get_in(touch, ["chaining", "A", Access.at(2)])
 
     %{
@@ -69,14 +69,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenteredPurchase do
     }
   end
 
-  defp seam(center, line_origin, direction, sign, vector) do
+  @doc "Finite comparison faces parallel to the original Square, at a normal half thickness."
+  def finite_stock(center, direction, chart, half_stock) do
+    here = add(center, scale(direction, -@half))
+
+    seam(
+      center,
+      here,
+      direction,
+      &CardRelationings.point(&1, chart),
+      &ClaspedSections.vector(&1, chart),
+      half_stock
+    )
+  end
+
+  defp seam(center, line_origin, direction, sign, vector, half_stock) do
     %{"corners" => [near, _, opposite, _] = corners} = ProjectioningManifold.reliable()["here"]
     %{normal: normal} = ProjectioningManifold.finite_basis(corners)
     original_center = scale(add(near, opposite), 0.5)
 
     {faces, native_faces} =
       Enum.map_reduce([-1, 1], [], fn side, outlines ->
-        face_center = add(center, scale(normal, side * @half_stock))
+        face_center = add(center, scale(normal, side * half_stock))
         outline = Enum.map(corners, &add(face_center, sub(&1, original_center)))
         outward = scale(normal, side)
         wound = if side < 0, do: Enum.reverse(outline), else: outline
@@ -84,7 +98,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenteredPurchase do
         signed_cut = cut && %{cut | point: sign.(cut.point)}
 
         {%{
-           offset: side * @half_stock,
+           offset: side * half_stock,
            center: sign.(face_center),
            normal: vector.(outward),
            boundary: Enum.map(wound, sign),
@@ -95,7 +109,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenteredPurchase do
     %{
       label: "THE LAWFUL QUADRANGLING MENTING",
       source: "ProjectioningManifold.reliable/0#/here · native Square winding and dimensions",
-      thickness: 2 * @half_stock,
+      thickness: 2 * half_stock,
       square: Enum.map(corners, sign),
       square_normal: vector.(normal),
       faces: faces,

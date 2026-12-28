@@ -40,7 +40,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHalfPassageway do
     second = entering["path"]
     joint = hd(second)
     last = List.last(second)
-    tangent = unit(sub(last, Enum.at(second, -2)))
+    tangent = terminal_tangent(second)
     source_path = first ++ tl(second)
     original = hd(source_path)
     signed = &CardRelationings.point(&1, chart)
@@ -82,6 +82,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHalfPassageway do
       centered: AtRestCenteredPurchase.read(second, tangent, touch, chart, office, elevation)
     }
   end
+
+  def centered_source do
+    [_, entering | _] = CardThreshold.source()["seam"]["halfSections"]
+    path = entering["path"]
+
+    %{
+      point: List.last(path),
+      direction: terminal_tangent(path),
+      terminal_chord: norm(sub(List.last(path), Enum.at(path, -2)))
+    }
+  end
+
+  defp terminal_tangent(path), do: unit(sub(List.last(path), Enum.at(path, -2)))
 
   defp half(path, extent, chart) do
     %{
