@@ -1,0 +1,875 @@
+{
+  "native": {
+    "origin": {
+      "depth": 0.9999999999999998,
+      "faceSource": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+      "finitePoint": {
+        "A": [
+          3.09,
+          2.4,
+          -1.01
+        ],
+        "B": [
+          6.09,
+          4.01,
+          -2.0
+        ],
+        "return": [
+          3.09,
+          2.4,
+          -1.0099999999999998
+        ]
+      },
+      "local": [
+        0.08999999999999986,
+        0.0,
+        0.0
+      ],
+      "rayA": {
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "origin": [
+          3.09,
+          2.4,
+          -2.01
+        ]
+      },
+      "rayB": {
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "origin": [
+          6.09,
+          3.01,
+          -2.0
+        ]
+      },
+      "standing": "Finite forward presentation",
+      "uv": [
+        0.5374999999999999,
+        0.5
+      ],
+      "viewport": [
+        0.5,
+        0.5
+      ]
+    },
+    "states": [
+      {
+        "second": false,
+        "origin": false,
+        "head": null,
+        "phase": "rest",
+        "turn": null,
+        "seat": {
+          "equalized": false,
+          "physicalTransmission": null,
+          "puffed": false,
+          "qualified": null,
+          "sacral": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "taken": false,
+          "turn": 0
+        },
+        "bar01": false,
+        "bar05": false
+      },
+      {
+        "second": false,
+        "origin": false,
+        "head": null,
+        "phase": "seated",
+        "turn": null,
+        "seat": {
+          "equalized": true,
+          "physicalTransmission": null,
+          "puffed": true,
+          "qualified": null,
+          "sacral": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "taken": true,
+          "turn": 0
+        },
+        "bar01": false,
+        "bar05": false
+      },
+      {
+        "second": false,
+        "origin": false,
+        "head": null,
+        "phase": "within",
+        "turn": null,
+        "seat": {
+          "equalized": true,
+          "physicalTransmission": null,
+          "puffed": true,
+          "qualified": null,
+          "sacral": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "taken": true,
+          "turn": 0
+        },
+        "bar01": true,
+        "bar05": false
+      },
+      {
+        "second": true,
+        "origin": true,
+        "head": null,
+        "phase": "confirmed",
+        "turn": null,
+        "seat": {
+          "equalized": true,
+          "physicalTransmission": null,
+          "puffed": true,
+          "qualified": null,
+          "sacral": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "taken": true,
+          "turn": 0
+        },
+        "bar01": true,
+        "bar05": false
+      },
+      {
+        "second": true,
+        "origin": true,
+        "head": {
+          "character": "I",
+          "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+        },
+        "phase": "confirmed",
+        "turn": null,
+        "seat": {
+          "equalized": true,
+          "physicalTransmission": null,
+          "puffed": true,
+          "qualified": null,
+          "sacral": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "taken": true,
+          "turn": 0
+        },
+        "bar01": true,
+        "bar05": false
+      }
+    ],
+    "touch": {
+      "actualFinger": null,
+      "after": "seated",
+      "before": "rest",
+      "bodilyEye": [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      "bodilyEyeTowardMonitor": [
+        0.0,
+        0.77,
+        2.0
+      ],
+      "chaining": {
+        "A": [
+          [
+            3,
+            1,
+            -3
+          ],
+          [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          [
+            3.5,
+            1.0,
+            -3.5
+          ]
+        ],
+        "B": [
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.0,
+            1.5199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.5,
+            1.5199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "actualEndpoints": null,
+        "actualJoint": null,
+        "holding": "personal",
+        "occasion": 1,
+        "office": "Prepared ONE · two consecutive HALF offices",
+        "return": [
+          [
+            3,
+            1,
+            -3
+          ],
+          [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          [
+            3.5,
+            1.0,
+            -3.5
+          ]
+        ],
+        "sourceOrder": [
+          "human-retained",
+          "cob-toward-finger"
+        ]
+      },
+      "extent": 1,
+      "halves": [
+        {
+          "actualEndpoint": null,
+          "extent": 0.5,
+          "id": "human-retained",
+          "materialTransferred": false,
+          "preparedReference": {
+            "A": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3.0,
+                1.0,
+                -3.5
+              ]
+            ],
+            "B": [
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.0,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "return": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3.0,
+                1.0,
+                -3.5
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+          }
+        },
+        {
+          "actualEndpoint": null,
+          "extent": 0.5,
+          "id": "cob-toward-finger",
+          "materialTransferred": false,
+          "preparedReference": {
+            "A": [
+              [
+                3.0,
+                1.0,
+                -3.5
+              ],
+              [
+                3.5,
+                1.0,
+                -3.5
+              ]
+            ],
+            "B": [
+              [
+                6.0,
+                1.5199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.5,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "return": [
+              [
+                3.0,
+                1.0,
+                -3.5
+              ],
+              [
+                3.5,
+                1.0,
+                -3.5
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+          }
+        }
+      ],
+      "holding": "personal",
+      "materialEffect": "none",
+      "mode": "pointer",
+      "occasion": 1,
+      "office": "FIRST TOUCH Chaining",
+      "poofingCrossLock": null,
+      "presentation": {
+        "depth": 0.9999999999999998,
+        "faceSource": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+        "finitePoint": {
+          "A": [
+            3.0,
+            2.4,
+            -1.01
+          ],
+          "B": [
+            6.0,
+            4.01,
+            -2.0
+          ],
+          "return": [
+            3.0,
+            2.4,
+            -1.0099999999999998
+          ]
+        },
+        "local": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rayA": {
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "origin": [
+            3,
+            2.4,
+            -2.01
+          ]
+        },
+        "rayB": {
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "origin": [
+            6.0,
+            3.01,
+            -2.0
+          ]
+        },
+        "standing": "Finite forward presentation",
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "viewport": [
+          0.5,
+          0.5
+        ]
+      },
+      "registeredMonitor": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+      "turn": 0
+    },
+    "back": {
+      "faceSource": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+      "finitePoint": null,
+      "rayA": {
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "origin": [
+          3,
+          2.4,
+          -2.01
+        ]
+      },
+      "rayB": {
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "origin": [
+          6.0,
+          3.01,
+          -2.0
+        ]
+      },
+      "standing": "Finite forward Monitor contact refused",
+      "viewport": [
+        0.5,
+        0.5
+      ]
+    },
+    "viewport": {
+      "depth": 0.9999999999999998,
+      "faceSource": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+      "finitePoint": {
+        "A": [
+          3.0,
+          2.4,
+          -1.01
+        ],
+        "B": [
+          6.0,
+          4.01,
+          -2.0
+        ],
+        "return": [
+          3.0,
+          2.4,
+          -1.0099999999999998
+        ]
+      },
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rayA": {
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "origin": [
+          3,
+          2.4,
+          -2.01
+        ]
+      },
+      "rayB": {
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "origin": [
+          6.0,
+          3.01,
+          -2.0
+        ]
+      },
+      "standing": "Finite forward presentation",
+      "uv": [
+        0.5,
+        0.5
+      ],
+      "viewport": [
+        0.9,
+        0.1
+      ]
+    },
+    "otherFace": {
+      "depth": 2.01,
+      "faceSource": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+      "finitePoint": {
+        "A": [
+          3.0,
+          2.4,
+          -1.0099999999999998
+        ],
+        "B": [
+          6.0,
+          4.01,
+          -2.0
+        ],
+        "return": [
+          3.0,
+          2.4,
+          -1.0099999999999998
+        ]
+      },
+      "local": [
+        0.0,
+        0.0,
+        2.220446049250313e-16
+      ],
+      "rayA": {
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "origin": [
+          3,
+          2.4,
+          1
+        ]
+      },
+      "rayB": {
+        "direction": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "origin": [
+          6.0,
+          6.02,
+          -2.0
+        ]
+      },
+      "standing": "Finite forward presentation",
+      "uv": [
+        0.5,
+        0.5
+      ],
+      "viewport": [
+        0.5,
+        0.5
+      ]
+    },
+    "foreign": "refused",
+    "outside": "refused"
+  },
+  "browser": [
+    {
+      "build": "f32688f4592302d77ee802eb10aa3a259cfbeff4",
+      "input": "pointer",
+      "displayed": "Screen pointer · seated Human source EmbodiedRegarding.read/4 · seated landmarks. Hit (2.954812, 1.702002, -3.054499) on the registered landmark trace. Presentation ray FROM (-2.867267, 9.799399, 12.471045) along (0.315511, -0.438816, -0.841364) · signed elevation -26.028359° from horizontal. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Viewport (0.500000, 0.468164) · Monitor UV (0.161719, 0.704621) · ray depth 16.022848. Signed Monitor-local OFFSET (-0.811875, 0.368317, 0.000000). A point (2.188125, 2.768317, -1.010000), B point (5.188125, 4.010000, -2.368317), inverse residual 2.22e-16. Bodily Eye → touched point A (-0.811875, 1.138317, 1.990000), B (-0.811875, 1.990000, -1.138317). COB .50 toward the Finger · Human .50 retained · FIRST TOUCH occasion 1 Physical finger angle remains unmeasured. No material TURN.",
+      "cancelled": true,
+      "mode": "pointer",
+      "occasion": 1,
+      "screen": {
+        "css": [
+          240,
+          240
+        ],
+        "buffer": [
+          240,
+          240
+        ],
+        "dpr": 1
+      },
+      "presentation": {
+        "depth": 16.022848460574128,
+        "faceSource": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+        "finitePoint": {
+          "A": [
+            2.188125000000001,
+            2.768316976822806,
+            -1.0099999999999998
+          ],
+          "B": [
+            5.188125000000001,
+            4.01,
+            -2.3683169768228063
+          ],
+          "return": [
+            2.188125000000001,
+            2.768316976822806,
+            -1.0099999999999998
+          ]
+        },
+        "local": [
+          -0.8118749999999988,
+          0.3683169768228063,
+          2.220446049250313e-16
+        ],
+        "rayA": {
+          "direction": [
+            0.3155114347871801,
+            -0.4388159598856217,
+            -0.8413638260991468
+          ],
+          "origin": [
+            -2.8672669071733017,
+            9.799398604151499,
+            12.471045085795474
+          ]
+        },
+        "rayB": {
+          "direction": [
+            0.3155114347871799,
+            -0.8413638260991467,
+            0.4388159598856216
+          ],
+          "origin": [
+            0.13273309282669832,
+            17.491045085795474,
+            -9.399398604151498
+          ]
+        },
+        "standing": "Finite forward presentation",
+        "uv": [
+          0.16171875000000055,
+          0.7046205426793368
+        ],
+        "viewport": [
+          0.5,
+          0.4681640625
+        ]
+      },
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "centerward": [
+        0,
+        0.77,
+        2
+      ],
+      "repeat": "TOUCH requires AT REST and an available signed introductory Holding.",
+      "phase": "seated",
+      "bar": false,
+      "successor": false
+    },
+    {
+      "input": "pointer",
+      "restored": "FIRST TOUCH Chaining · occasion 1 · pointer · COB .50 toward the Finger · Human .50 retained · Finite forward presentation · Seated HERE retained · later POOFING Cross LOCK is separately elected",
+      "release": true,
+      "turn": 0,
+      "retry": "TOUCH requires AT REST and an available signed introductory Holding."
+    },
+    {
+      "input": "touch",
+      "direct": "still at rest after tap",
+      "cancelled": true
+    },
+    {
+      "build": "f32688f4592302d77ee802eb10aa3a259cfbeff4",
+      "input": "touch",
+      "displayed": "Touch control · native first TOUCH accepted. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Screen ray and particular OFFSET unavailable for this control. COB .50 toward the Finger · Human .50 retained · FIRST TOUCH occasion 1 Physical finger angle remains unmeasured. No material TURN.",
+      "cancelled": true,
+      "mode": "touch-control",
+      "occasion": 1,
+      "screen": {
+        "css": [
+          366,
+          366
+        ],
+        "buffer": [
+          366,
+          366
+        ],
+        "dpr": 1
+      },
+      "presentation": {
+        "finitePoint": null,
+        "standing": "Input has no measured screen XY.",
+        "viewport": null
+      },
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "centerward": [
+        0,
+        0.77,
+        2
+      ],
+      "repeat": "TOUCH requires AT REST and an available signed introductory Holding.",
+      "phase": "seated",
+      "bar": false,
+      "successor": false
+    },
+    {
+      "input": "touch",
+      "restored": "FIRST TOUCH Chaining · occasion 1 · touch control · COB .50 toward the Finger · Human .50 retained · Input has no measured screen XY. · Seated HERE retained · later POOFING Cross LOCK is separately elected",
+      "release": true,
+      "turn": 0,
+      "retry": "TOUCH requires AT REST and an available signed introductory Holding."
+    },
+    {
+      "build": "f32688f4592302d77ee802eb10aa3a259cfbeff4",
+      "input": "keyboard",
+      "displayed": "Keyboard or assistive activation · native first TOUCH accepted. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Screen ray and particular OFFSET unavailable for this control. COB .50 toward the Finger · Human .50 retained · FIRST TOUCH occasion 1 Physical finger angle remains unmeasured. No material TURN.",
+      "cancelled": false,
+      "mode": "keyboard-or-assistive",
+      "occasion": 1,
+      "screen": {
+        "css": [
+          517.5,
+          517.5
+        ],
+        "buffer": [
+          517,
+          517
+        ],
+        "dpr": 1
+      },
+      "presentation": {
+        "finitePoint": null,
+        "standing": "Input has no measured screen XY.",
+        "viewport": null
+      },
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "centerward": [
+        0,
+        0.77,
+        2
+      ],
+      "repeat": "TOUCH requires AT REST and an available signed introductory Holding.",
+      "phase": "seated",
+      "bar": false,
+      "successor": false
+    },
+    {
+      "build": "f32688f4592302d77ee802eb10aa3a259cfbeff4",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/03",
+      "mount": true,
+      "phase": "within",
+      "trail": [
+        [
+          "SQUEEZE TOWARD HERE",
+          "SQUEEZE refused. Take hold before making a separate directed choice."
+        ],
+        [
+          "Take hold",
+          "Conjoint Handle held in preview. No operation issued."
+        ],
+        [
+          "SQUEEZE TOWARD HERE",
+          "Selected TOWARD HERE. Retained Knee–Hip Purchase is a preview. Fitted receiver NIL. Release or BACK restores idle HERE."
+        ],
+        [
+          "Release",
+          "Idle HERE · no Issuing."
+        ],
+        [
+          "Take hold",
+          "Conjoint Handle held in preview. No operation issued."
+        ],
+        [
+          "SQUEEZE TOWARD OVER ACROSS",
+          "Selected TOWARD OVER ACROSS. Upper EYE BAR sweep is a preview. Fitted receiver NIL. Release or BACK restores idle HERE."
+        ],
+        [
+          "Release",
+          "Idle HERE · no Issuing."
+        ],
+        [
+          "Pause / resume",
+          "Detached Regarding paused."
+        ],
+        [
+          "Begin Issuing rehearsal",
+          "Resume and supply a finite detached heading before rehearsing onset."
+        ],
+        [
+          "Pause / resume",
+          "Detached Regarding resumed."
+        ],
+        [
+          "Begin Issuing rehearsal",
+          "Detached onset only. Actual owner-local Wheel and File-to-angle registration NIL."
+        ],
+        [
+          "Begin Issuing rehearsal",
+          "Detached onset only. Actual owner-local Wheel and File-to-angle registration NIL."
+        ],
+        [
+          "Withhold",
+          "Withheld at the same HERE Landinging."
+        ],
+        [
+          "Begin Issuing rehearsal",
+          "Detached onset only. Actual owner-local Wheel and File-to-angle registration NIL."
+        ],
+        [
+          "Preview partial I",
+          "Partial I preview. Detached HEAD retained. Supported stitch NIL."
+        ],
+        [
+          "Check complete I",
+          "Completion held. Authored Leading Toe, Trailing Toe and directed U13 transport are NIL."
+        ],
+        [
+          "BACK to idle HERE",
+          "Idle HERE · no Issuing."
+        ]
+      ],
+      "alpha": "Detached I HEAD · raw -5.710593137499642° · wrapped 354.289406863° · +Z toward +X in A · direction (-0.099503719, 0, 0.99503719).",
+      "beta": "Detached I HEAD · raw 26.56505117707799° · wrapped 26.565051177° · +Z toward +X in A · direction (0.447213595, 0, 0.894427191).",
+      "squeeze": "both + accidental refusal",
+      "issued": false,
+      "firstRetained": true,
+      "turn": 0
+    },
+    {
+      "build": "f32688f4592302d77ee802eb10aa3a259cfbeff4",
+      "input": "pointer",
+      "ownSecond": true,
+      "focus": true,
+      "nextTab": true,
+      "firstRetained": true,
+      "turn": 0
+    }
+  ]
+}
