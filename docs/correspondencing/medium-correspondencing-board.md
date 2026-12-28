@@ -63,6 +63,14 @@ IT's carried account distinguishes its [prior independently reported Bellows Cam
 
 **Disposition: FOR Regarding.** Preserve the already-appointed S-E-A-M, current engineering frontier, existing holds and Human election. Await comparison and explicit adoption before changing the general Standing instructioning.
 
+#### Human consultation round · differentiated procedural Returns
+
+December 28 Pacific · The Constitutioning Human expressly directs publication of IT Work MOBS's procedural proposals above and is individually consulting the relevant differentiated Standings FOR Regarding. IT's contribution is received by Human carriage; Gobbs's further report is awaited. The other six Offices (25, 26, 27, 29, 30 and 31) may furnish their own attributed, independent views when the Human puts the question to them. This is a consultation record, not a new assignment of constructioning or a claim of delivery or receipt.
+
+**Question:** What did the emergency interruption reveal about recovery of your own Standing, and what is the smallest durable procedural improvement that would make ordinary ongoing Returns prepare a successor without duplicating labor or compromising differentiated custody? Regard the already-appointed S-E-A-M and IT's proposed enduring Office address, checkpoint succession particulars, RECOVERED/RUNNABLE/WITNESSED distinction and express emergency passage. Identify the actual existing locality that could serve your Office, what should travel toward relevant consumers, what must remain independently witnessed or held, and any friction, missed interpolationing or technical failure. For non-runtime Offices adapt the distinction to actual source and evidence scope; do not perform new testing merely to answer.
+
+Furnish a compact procedural Return, FOR Human hand-delivery and Medium comparison, preserving disagreements and the actual scope of any evidence. Medium will consolidate the received proposals for Human consideration rather than impose their adoption, create an additional register or wait upon this consultation as a new serial engineering gate. Maintain the separately established CR-294 RE-STANDING hold; no new commissioning, Flag transfer, runtime witness, native change or material TURN is implied.
+
 ---
 
 December 28 Pacific · **[Medium XXXVII · CR-294 Flag Receiving after emergency interruption](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/90200d2ba290881f2c2596479b7b97815dc9e3e5/docs/correspondencing/receiving-medium-cr294-flag-sudden-restanding-2026-12-28.md)** · Human expressly appoints successor at Station 32 FROM HERE alongside XXVI OVER ACROSS; interrupted predecessor Handoff unverified. Eight RE-STANDINGS furnished FOR Human hand-delivery, all confirmations awaited. No new commissioning · AT REST YELLOW · TURN ZERO.
