@@ -1730,3 +1730,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Bill Green XXVI · CR-292 · Transverse Groundward line at Station 25
 
 [Human clarification and workshop readback](bill-xxii-janusite-atlas/cr292-transverse-groundward-edge-clarification-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-transverse-groundward-edge/return.json). Observationary Netting uses the elected Pocketing's re-referenceable transverse Groundward line. The whole Crossing Square stands FROM DOWN UNDER only when the last edge clears in the signed frame. Screen halfway is unnecessary. AT REST YELLOW · TURN ZERO.
+
+## Bill Green XXVI · CR-292 · Horse Stanchion and Detents at Station 25
+
+[Receiving](bill-xxii-janusite-atlas/cr292-horse-stanchion-receiving-xxvi.md) · [Signed Return TOWARD Gobbs and 32](bill-xxii-janusite-atlas/cr292-horse-stanchion-signed-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-horse-stanchion/return.json). Fixed B and E, whole .01, full-precision Valve gap and finite refusal, signed Stanchion-to-Detent/Cage/Table operands. 64 focused native tests passed at `67655c21`. AT REST YELLOW · TURN ZERO.
