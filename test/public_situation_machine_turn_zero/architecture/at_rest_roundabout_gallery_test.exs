@@ -13,6 +13,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoundaboutGalleryTes
     assert a["ROOMING/02"].opposite == "ROOMING/06"
     assert a["ROOMING/02"].flanks == ~w(ROOMING/05 ROOMING/07)
     assert a["ROOMING/02"].centered == 0
+
+    [exit, _cup, _collar | cloth] = List.last(b["ROOMING/08"].courses).seated.cloth_depths
+    assert_in_delta exit, 0.177450062, 1.0e-8
+    assert Enum.all?(cloth, &(&1 < 0))
     assert b["ROOMING/02"].extended == CardRelationings.point(a["ROOMING/02"].extended, "B")
 
     [one, two] = a["ROOMING/02"].courses
@@ -44,6 +48,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoundaboutGalleryTes
     assert_in_delta eight, 1.73, 1.0e-9
     assert_in_delta residue, 0.67, 1.0e-9
     assert m.eight_transverse_depth < 0
+    [four_depth, split_depth, five_depth] = m.eight_course_depths
+    assert four_depth > 0
+    assert_in_delta split_depth, 0, 1.0e-9
+    assert five_depth < 0
     assert m.joined_wall == nil
 
     Enum.zip_with(m.original, m.returned, fn original, returned ->
@@ -62,6 +70,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoundaboutGalleryTes
     assert_in_delta a.comparison["planeSeparation"], -0.490233987, 1.0e-9
     assert_in_delta a.comparison["finiteParallel"]["signedLateralExcess"], 1.343373037, 1.0e-9
     assert_in_delta a.comparison["finiteParallel"]["signedVerticalExcess"], -0.085, 1.0e-9
+    assert_in_delta a.length_shortfall, 1.152552086, 1.0e-9
     assert b.comparison["standing"] == "parallel-miss"
     assert b.comparison["support"] == nil
     assert length(a.ordered) == 4

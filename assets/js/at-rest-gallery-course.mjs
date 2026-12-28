@@ -290,24 +290,25 @@ function roundaboutCourse() {
     for (const [index, sample] of ray.samples.entries()) {
       const cuts = sample.cuts.map(cut =>
         `${cut.stock.replace("cb:", "")} at ${point(cut.interval)}; ${cut.faces.map(face => `(${point(face.point)})`).join(" → ")}`)
-      samples.append(tag("li", `${index === 0 ? "Center" : `Corner ${index}`} depth ${number(sample.depth)} · ${cuts.join(" · ") || "clear of tested stock"}.`))
+      samples.append(tag("li", `${index === 0 ? "Center" : `Corner ${index}`} depth ${number(sample.depth)} · ${cuts.join(" · ") || (sample.depth <= 0 ? "behind the Camera" : "clear of tested stock")}.`))
     }
     sight.replaceChildren(
       tag("p", `${course.source} · comparison ray (${point(ray.origin)}) → (${point(center.point)}). Aperture depth ${ray.aperture_depth == null ? "NIL" : number(ray.aperture_depth)}, ${ray.inside_aperture ? "inside footprint" : "no inside cut"}.`),
       samples,
+      tag("p", `Signed depth of Valve exit, Cup, Collar and four transported Cloth corners · ${point(ray.cloth_depths)}.`),
       tag("p", `Prepared COB mark (${point(current.cob.mark)}) · signed Camera-course depth ${number(current.cob.signed_depth)} · lateral residual ${number(current.cob.residual)}. Same-occurrence Netting and Macaroni Tunnel join NIL.`)
     )
     fold.replaceChildren(
       tag("p", `Original ${m.original.map(point).join(" / ")} · folded ${m.folded.map(point).join(" / ")} · inverse ${m.returned.map(point).join(" / ")}.`),
       tag("p", `SIX (${point(m.six_transverse)}) divides ${number(m.width)} into ${point(m.division)}. TWO extended (${point(m.two_extended)}), gap ${number(m.two_gap)}. Pivoting the entire material gives signed depth ${number(m.adverse_depth)} behind the origin.`),
-      tag("p", `EIGHT (${point(m.eight_transverse)}) divides the same course into ${point(m.eight_division)}. Signed transverse depth ${number(m.eight_transverse_depth)}. Pocket separation X component ${number(m.eight_pockets_x)}.`),
+      tag("p", `EIGHT (${point(m.eight_transverse)}) divides the same course into ${point(m.eight_division)}. Signed transverse travel ${number(m.eight_transverse_depth)}. EIGHT depths for FOUR, split and FIVE (${point(m.eight_course_depths)}). Pocket separation X component ${number(m.eight_pockets_x)}.`),
       tag("p", `1.23 through the SIXTH. 1.32 through the SEVENTH, UP OVER ACROSS 1.23. The ${number(m.interval)} interval retains ${m.lower} numerically. The detached ${number(m.rise_trial)} rise is separate from the Wall hinge trial. A physical Wall-to-Floor fit remains open.`)
     )
     const ordered = tag("ol")
     for (const route of collar.ordered) ordered.append(tag("li", route.map(point).join(" → ")))
     cloth.replaceChildren(
       tag("p", `Station 24 section (${point(collar.section)}) · Valve exit (${point(comparison.archivedExit)}) · Cup (${point(collar.cup)}) · Collar (${point(collar.origin)}). Collar elevation equals the arithmetic midpoint ${collar.arithmetic_midpoint}.`),
-      tag("p", `${comparison.why} Signed gap ${number(comparison.planeSeparation)}. Detached projection (${point(collar.detached_projection)}) · lateral excess ${number(finite.signedLateralExcess)} · vertical excess ${number(finite.signedVerticalExcess)}. Native Station 24 occupied Pan margin ${number(collar.station_24_pan_margin)}.`),
+      tag("p", `${comparison.why} Signed gap ${number(comparison.planeSeparation)}. Detached projection (${point(collar.detached_projection)}) · lateral excess ${number(finite.signedLateralExcess)} · vertical excess ${number(finite.signedVerticalExcess)}. Even redirected, the archived segment is ${number(collar.length_shortfall)} short of the nearest Cloth point. Native Station 24 occupied Pan margin ${number(collar.station_24_pan_margin)}.`),
       ordered
     )
     const filed = scene.stations.find(item => String(item.station) === station.control.value)

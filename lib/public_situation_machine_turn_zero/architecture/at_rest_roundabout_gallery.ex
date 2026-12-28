@@ -45,15 +45,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoundaboutGallery do
   @lower 1.17
 
   def references(tuple, galleries, chart) do
+    collar = collar(chart)
+    final_purchases = Enum.map(collar.ordered, &Enum.at(&1, 1))
+    apparatus = [collar.comparison["archivedExit"], collar.cup, collar.origin | final_purchases]
+
     %{
       courses:
         tuple
         |> Enum.with_index()
         |> Map.new(fn {door, index} ->
-          {door, bearing(tuple, galleries, chart, door, index)}
+          {door, bearing(tuple, galleries, chart, apparatus, door, index)}
         end),
       fold: fold(galleries, chart),
-      collar: collar(chart),
+      collar: collar,
       stations: stations(chart),
       existing_e:
         Map.take(AtRestWobblingSquare.particularizing_detent(chart), [
@@ -70,7 +74,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoundaboutGallery do
     }
   end
 
-  defp bearing(tuple, galleries, chart, door, index) do
+  defp bearing(tuple, galleries, chart, apparatus, door, index) do
     g = galleries[door]
     source = Enum.at(ResponsiveApproach.source()["doors"], index)
     sign = &CardRelationings.point(&1, chart)
@@ -78,6 +82,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoundaboutGallery do
     eye = g.regarding.eye
     cob = ResponsiveApproach.cob_base(ResponsiveApproach.initial(), true)
     cob_depth = dot(sub(cob, eye), direction)
+    cloth = Enum.map(apparatus, &CardRelationings.native_point(&1, chart))
 
     %{
       office: Enum.at(@offices, index),
@@ -98,14 +103,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoundaboutGallery do
           %{
             ordinal: pocket.ordinal,
             source: pocket.antecedent,
-            seated: exposure(eye, direction, pocket, chart),
-            table: exposure(table.mount.origin, table.aimed.forward, pocket, chart)
+            seated: exposure(eye, direction, pocket, cloth, chart),
+            table: exposure(table.mount.origin, table.aimed.forward, pocket, cloth, chart)
           }
         end)
     }
   end
 
-  defp exposure(origin, forward, pocket, chart) do
+  defp exposure(origin, forward, pocket, cloth, chart) do
     sign = &CardRelationings.point(&1, chart)
 
     samples =
@@ -135,6 +140,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoundaboutGallery do
       origin: sign.(origin),
       samples: samples,
       visible: visible,
+      cloth_depths: Enum.map(cloth, &dot(sub(&1, origin), forward)),
       aperture: Map.get(aperture.charts[chart], :point),
       aperture_depth: aperture.incidence && aperture.incidence.parameter,
       inside_aperture: aperture.incidence && aperture.incidence.inside
@@ -192,6 +198,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoundaboutGallery do
       eight_transverse: sign.([x, floor, z8]),
       two_depth: two_parameter,
       eight_transverse_depth: opposite_eight_depth,
+      eight_course_depths:
+        Enum.map([z4, z8, z5], &dot([x - hx, 0, &1 - hz], [eight_x, 0, eight_z])),
       adverse_depth: adverse,
       width: z4 - z5,
       division: [z4 - z6, z6 - z5],
@@ -245,6 +253,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoundaboutGallery do
       inverse_residual: cloth["inverseResidual"],
       detached_projection: CardRelationings.point(projected, chart),
       to_half: 0.50 - abs(gap),
+      length_shortfall:
+        get_in(comparison, ~w(finiteParallel pointDistance)) -
+          get_in(comparison, ~w(lineReturn pretending outgoingExtent)),
       station_24_pan_margin: ClaspedSections.valve().native_margin,
       comparison: comparison
     }

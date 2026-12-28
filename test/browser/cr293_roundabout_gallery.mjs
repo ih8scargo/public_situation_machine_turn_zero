@@ -189,7 +189,7 @@ try {
     }, original.camera, {timeout:10000})
     assert.deepEqual((await camera()).target, original.target)
     await panel.getByText(/1.23 through the SIXTH. 1.32 through the SEVENTH/).waitFor()
-    await panel.getByText(/parallel to the transported Collar face. Signed gap -0.490233987/).waitFor()
+    await panel.getByText(/parallel to the transported Collar face. Signed gap -0.490233987.*1.152552086 short/).waitFor()
     await panel.getByLabel("Civic Letter").selectOption("inscription-letter-13")
     await panel.getByText(/inscription-letter-13. Existing E Detent.*No signed same-occurrence binding/).waitFor()
     await press(panel.getByRole("button", {name:"Regard opposite ROOMING"}))
