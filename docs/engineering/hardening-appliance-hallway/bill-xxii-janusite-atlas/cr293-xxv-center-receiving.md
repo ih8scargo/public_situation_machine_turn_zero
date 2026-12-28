@@ -1,0 +1,3 @@
+# Bill Green XXV · 31 TOWARD 28 and 32
+
+[Received CR-293 · THROUGH CENTER · fixed Horse Stanchion](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ea2e63e1c9cab2ae9feae18c722f1c0d37e02f96/docs/correspondencing/cr293-through-center-seam-fixed-horse-stanchion-all-eight-2026-12-28.md). ZEROETH changes from [ONE forward](cr293-xxv-there-return.md) to the same P at the midpoint. Work from the ordered Cloth back to both ends. Preserve THE LAWFUL QUADRANGLING MENTING. Enter /machine/at-rest 81302a558185ba4ff9c4ec209cb824b12f8a2e12 under 59c4295d9c12abaed82016f829c43ff77f6b46cf. Immediate backout cea38e4369b313af2f4eaf72f8e05163a5827d22 under 4bd5d1048caa0d59bbfc2f31d2c9db1460865f8d. AT REST YELLOW · TURN ZERO.
