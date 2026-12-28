@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "78f3ae88e4651f63ab26aa41fd39215312dc8717",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-five-screens.json"
+  },
+  "candidate": "dc28ce6d118f3e2daa3940f61a3fe28309236a0a",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Existing owner-local NINTH and exact Return passed."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "All five functional offices have original sources. The four canonical Squares remain distinct."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Projectioning EX-TENT, signed Glass and both ordinary reciprocal scopes returned."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Mounted Wall receiver, physical clearance and material qualification remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "51 scoped native tests and 355 JavaScript tests passed. Exact entry, 137 originating dependencies, warnings-checked compile and Eighteenth local Invariants conformity passed.",
+      "evidence": {
+        "commit": "f16b77ce7a55be6d71b74145a4529741df3302a7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/five-screens-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "The exact served executable passed independent synthetic profile runs on 1280-wide desktop, 390-wide portrait touch and 844-wide landscape touch. A-first keyboard appointment and pointer refusal, and B-first touch appointment, each proposed .0555855604 EX-TENT of .13896390092121758 available on ROOMING/01 Pocketing 01. All five office reads, the signed COB result, reciprocal and downward NINTH readings, and Exact Return appeared in the existing ROOMING measuring panel. A foreign Holding, a stale Rooming frame and an over-limit amount were refused. TURN ZERO, the originating source and both profile holdings returned intact, and the replay issued no material Cross LOCK or sweep. Locative preparation used the existing authored synthetic fixture.",
+      "evidence": {
+        "commit": "f16b77ce7a55be6d71b74145a4529741df3302a7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/five-screens-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr292-five-screens",
+      "served": "dc28ce6d118f3e2daa3940f61a3fe28309236a0a",
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}

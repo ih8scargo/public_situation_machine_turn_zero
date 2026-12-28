@@ -1,0 +1,253 @@
+{
+  "entry": {
+    "commit": "78f3ae88e4651f63ab26aa41fd39215312dc8717",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr292-five-screens/entry.json"
+  },
+  "candidate": "dc28ce6d118f3e2daa3940f61a3fe28309236a0a",
+  "executable": {
+    "commit": "dc28ce6d118f3e2daa3940f61a3fe28309236a0a",
+    "profile": "gobbs-cr292-five-screens"
+  },
+  "register": {
+    "commit": "dc28ce6d118f3e2daa3940f61a3fe28309236a0a",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-rooming-fashion.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr292-five-screens/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-five-screens.json",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+    "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
+    "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "test/public_situation_machine_turn_zero/architecture/at_rest_conjoint_diorama_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Exact original authoring, .01 and purchased source remain independent of the preview."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Current signed context and wrong Holding/stale frame refusals govern the read."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The distinct native Table, existing Framing, rail and Bump retain their source."
+    },
+    "CI-011": {
+      "standing": "integrated",
+      "account": "Native signed optical contacts, Wall and NINTH return remain separately addressed."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Existing filed and prospective Station geometry carries."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The seated Eye, fixed horizontal comparison and EYE BAR retain separate offices."
+    },
+    "CI-041": {
+      "standing": "integrated",
+      "account": "Recognized owner appoints a disposable bounded extent through the current authored Rooming."
+    },
+    "CI-044": {
+      "standing": "integrated",
+      "account": "Return retains originating Standing in both signed charts."
+    },
+    "CI-105": {
+      "standing": "integrated",
+      "account": "Keyboard, pointer and touch exercised the existing ordinary controls."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Earlier authorized Card TWO withdrawal and separate Camera Return retain their scope."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "The physical receiving joint, Glass clearance and mount remain held."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Verify the sealed hosted readback after publication."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Stations 30 and 31 supplied ordinary, native and source witnesses on entering scopes. No exact changed served replay by those offices is asserted."
+    },
+    "local": {
+      "result": "passed",
+      "account": "51 scoped native tests and 355 JavaScript tests passed. Exact entry, 137 originating dependencies, warnings-checked compile and Eighteenth local Invariants conformity passed.",
+      "evidence": {
+        "commit": "f16b77ce7a55be6d71b74145a4529741df3302a7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/five-screens-return.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "The exact served executable passed independent synthetic profile runs on 1280-wide desktop, 390-wide portrait touch and 844-wide landscape touch. A-first keyboard appointment and pointer refusal, and B-first touch appointment, each proposed .0555855604 EX-TENT of .13896390092121758 available on ROOMING/01 Pocketing 01. All five office reads, the signed COB result, reciprocal and downward NINTH readings, and Exact Return appeared in the existing ROOMING measuring panel. A foreign Holding, a stale Rooming frame and an over-limit amount were refused. TURN ZERO, the originating source and both profile holdings returned intact, and the replay issued no material Cross LOCK or sweep. Locative preparation used the existing authored synthetic fixture.",
+      "evidence": {
+        "commit": "f16b77ce7a55be6d71b74145a4529741df3302a7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/five-screens-return.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact dependency closure and Eighteenth local Invariants passed while protected source files and the acquired guards stood.",
+      "evidence": {
+        "commit": "f16b77ce7a55be6d71b74145a4529741df3302a7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/five-screens-return.md"
+      }
+    }
+  },
+  "holds": [
+    "Keep original P, E, .01, both purchases, Card TWO withdrawal, Camera Return and prior signed Card/NAV geometry.",
+    "Keep five functional offices, Glass/Monitor and Gallery Wall distinct. The mounting, same-occurrence finite receiver, and 180° composition are held.",
+    "Keep alternate Pocketing, general POOFING, finite last-edge and screen-sweep guards, operative SOUNDING and material acquisition held."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr292-five-screens.json"
+}
