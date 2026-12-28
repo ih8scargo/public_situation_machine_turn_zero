@@ -1754,3 +1754,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-293 · Station 28 · INAUGURAL HOLDING](gobbs-groundward-standing/cr293-inaugural-holding-return.md) · Ordinary FIRST TOUCH with two separate references in one signed occurrence, retained Holding, PRETEND Globular COB Purchase and both Pocket sources at material TURN ZERO.
 
 [Gobbs CR-293 · Station 28 · ROUNDABOUT GALLERY](gobbs-groundward-standing/cr293-roundabout-gallery-return.md) · Eight ordinary Camera courses, signed finite sightlines and reversible PRETEND THROUGH, detached fold, finite Valve–Collar miss and prepared Station and Civic Letter selections at TURN ZERO.
+
+[Gobbs CR-293 · Station 28 · DRAWBRIDGE](gobbs-groundward-standing/cr293-drawbridge-return.md) · Owner-local Station row, bounded reversible OAG STEP comparison, paired HALF provenance, four finite Glass slices and held Road reception at TURN ZERO.
