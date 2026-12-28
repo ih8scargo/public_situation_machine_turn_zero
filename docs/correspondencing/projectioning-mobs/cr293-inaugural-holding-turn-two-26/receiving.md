@@ -2,7 +2,7 @@
 
 **ZEROETH changed Bearing.** Read one inaugural FIRST TOUCH against the separately appointed Seat and Regarding Bar registrations. Read readiness THROUGH TURN TWO from TURN ZERO. Each consequential advancement retains its Human election.
 
-**Exact entering cut.** Last sealed ordinary comparison recovered at receipt is be6262bed421d8a053da81f67c51111daea8c4bc under 053f35ade371054c0f2f39cf633c9b781b6229ed, immediate backout a246f4ed091effbb5c76e0ee18c298d18ef7c7be under 63fc4d14c86989cd54f6e90e379d0acce8b97ccc. Check later served evidence separately.
+**Exact entering cut.** The verified ordinary 1.750 executable is f32688f4592302d77ee802eb10aa3a259cfbeff4 under 554e8eeeaf81878654b223f819b5704629061a2e. Immediate backout b856ed39b3025baecf32bd5f88ec65ee7554e5ce under 279fcdcec9642a9db8ad1f6d382325b80f68f267. The earlier be6262bed421d8a053da81f67c51111daea8c4bc is the Gallery cut’s backout. [Gobbs exact entering witness](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8149429577).
 
 **First recoverable piece.** Retain the seated Eye and the filed Hip–Sacral triangle against the independent Doll reference. Enter idle HERE. Choose FIRST TOUCH only as a deliberate Human furnishing. Keep an unmeasured displacement explicitly NIL.
 
