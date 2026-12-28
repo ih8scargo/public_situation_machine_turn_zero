@@ -1,0 +1,6790 @@
+{
+  "schema": "cr292-station-26-closing-transformationings/v1",
+  "print": {
+    "path": "docs/correspondencing/cr292-closing-commissioning-register-what-stands-all-eight-2026-12-27.md",
+    "commit": "37af75ebac94e0fb1be1d264daa3441fb231368d"
+  },
+  "closure": "CR-292 closed by Human commissioning; CR-293 unopened",
+  "executable": "df435de849e13ad25c157e3036e46a9eb4acf018",
+  "sources": {
+    "rec": {
+      "path": "docs/correspondencing/cr292-medium-642a9d8a-ceiling-two-transformationings.md",
+      "ref": "85289ec3a474718ab03de05feceee97f92faaf1b",
+      "blob": "a0d052ad49cfa4af74404979621acbe31736fee0"
+    },
+    "plate": {
+      "path": "docs/correspondencing/cr292-medium-642a9d8a-ceiling-two-transformationings.svg",
+      "ref": "85289ec3a474718ab03de05feceee97f92faaf1b",
+      "blob": "1c3bb2b6a06c7b32997fc069241bde3ebd7866f4"
+    },
+    "gob": {
+      "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/seat-contact-return.md",
+      "ref": "b8494eb907208a2c2b034df7ec771de5050c02a7",
+      "blob": "6e99c12c20ec1087d1e30486fc6cee53805ba500"
+    },
+    "xxv": {
+      "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-seat-return.md",
+      "ref": "1da2bda214436570867680c40dfd4d41fc4a4a2b",
+      "blob": "6e69f2ed715d634d32def6530ab3e1b1fb4fd34c"
+    },
+    "xxvi": {
+      "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-seat-contact-fifth-point-signed-return-xxvi.md",
+      "ref": "5683bb2869d1a0070470cbd2c36a7051e2db3104",
+      "blob": "fd9dc7a2daa11ed72d49e7c5fe974096b5860191"
+    },
+    "it": {
+      "path": "docs/correspondencing/it-work-mobs-cr292-seat-contact-runtime-2026-12-27.md",
+      "ref": "1c5ef17c396c83d1e74517bcfdba38d4eac4ea62",
+      "blob": "e6d87c856699cc13ea51a6d7af663e348fcc1318"
+    },
+    "tail": {
+      "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr292-seat-contact-worked.md",
+      "ref": "22da71007d2e9aff3f6a3c763509407302fb0d40",
+      "blob": "954c579c6daefd7b46194779dc6098dda2b7bfe4"
+    },
+    "head": {
+      "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr292-seat-contact-worked.md",
+      "ref": "d4535fe25ca1c3c23ca508598c6b93f154d6d8e0",
+      "blob": "578cc335b4bb0d6295f6032464c3a523705fd88f"
+    },
+    "ind": {
+      "path": "docs/correspondencing/inspectioning-er-mobs-cr292-seat-contact-worked-return.md",
+      "ref": "620d2d62a4c18ddd0281d802991e51713838149d",
+      "blob": "39ddb597b6a6565d617c06111a32e0ac59b8a89a"
+    },
+    "seat": {
+      "path": "docs/correspondencing/projectioning-mobs/cr292-two-seat-contact-squares-fifth-point-u13-26/return.md",
+      "ref": "1c5ef17c396c83d1e74517bcfdba38d4eac4ea62",
+      "blob": "ab8370630fceaf0c2615e410f97bb73d849145b0"
+    },
+    "seatdata": {
+      "path": "docs/correspondencing/projectioning-mobs/cr292-two-seat-contact-squares-fifth-point-u13-26/signed-controls.json",
+      "ref": "9a2475d3c3f36b693730e992a81463532b3e1ecb",
+      "blob": "a46b2a0dba97d26ff362181b5a45b2802a3670cb"
+    },
+    "stand": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "f2e3376d1fb8905c97e786f4c3e3f1a7cede0d87"
+    },
+    "gl": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "364f09bff0ba9917d3f10c862b7583e274b9d307"
+    },
+    "frames": {
+      "path": "docs/architecture/inspectioning/machine-atlas/third/human/frames.js",
+      "ref": "3741d99dd6620172c760b007066afe7a3e867e93",
+      "blob": "781a9a330b852a3cf87d80182f368dae26993d65"
+    },
+    "body": {
+      "path": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json",
+      "ref": "3741d99dd6620172c760b007066afe7a3e867e93",
+      "blob": "e9e8e9e24aa0cda27cd2ef91c0837f94087c4a24"
+    },
+    "world": {
+      "path": "docs/architecture/inspectioning/machine-atlas/source-world.json",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "a1bfedda6a77c9a31a4fc0fce150b416ad99fecd"
+    },
+    "survey": {
+      "path": "priv/grounding/eighteenth/responsive-registration.json",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "7d463b6c99a2d355645cb1d946dd7b909eb1b5f0"
+    },
+    "center": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_center_through.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "2c3ed09df8ad5ea6679f83e801ef29e2346ad531"
+    },
+    "u13": {
+      "path": "docs/architecture/inspectioning/machine-atlas/cr290/general-geometry/u13-center.md",
+      "ref": "7266d36611cb9c0a478bbc994bc79ff7e87461cc",
+      "blob": "fcdf1e8654dfa52cfa67a27d97bf372f40927477"
+    },
+    "cap": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/seat_back_cap.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "dd452612c55ec6ff8c4ac93640174cb161af43bd"
+    },
+    "govern": {
+      "path": "AGENTS.md",
+      "ref": "development",
+      "blob": "c9bc20a032c235f3db411e3c1671ece7ea894244"
+    },
+    "extent": {
+      "path": "docs/correspondencing/cr292-supplement-one-deterministic-extent-04-cube-pointing-bar-2026-12-27.md",
+      "ref": "1c5ef17c396c83d1e74517bcfdba38d4eac4ea62",
+      "blob": "b8d31fd05abe3aa493845a114de20dbd2ffd5838"
+    },
+    "collar": {
+      "path": "docs/correspondencing/conjoint-cr173-pre-referencing-one-pointer-collar-resolutioning-six-standings-2026-12-22.md",
+      "ref": "1c5ef17c396c83d1e74517bcfdba38d4eac4ea62",
+      "blob": "11a5f852000b34bc2d55b03a2c982c3f0219c7cc"
+    },
+    "light": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "acc86ed86d77e69b041f041ca5df083fab09c7e2"
+    },
+    "emb": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "e8b722527e7f30636b4189b61d2a9c980616d4cf"
+    },
+    "seatRead": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_contact.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "3fa62be32d36d5fdf2c81eade757b229d967ad84"
+    },
+    "gallery": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_gallery_handle.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "c247d7781c8927261f17fc1e2273da23db4bb06c"
+    },
+    "rot": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_centered_course.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "23a460279bb2f26aa4b86c944b17687dbb736124"
+    },
+    "geom": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "8ecbd709de7d12b7407644db2b1aa0f6805cb5e1"
+    },
+    "seam": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_five_stations.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "c7112f835589ebbabc3c80ea07403abe8a726e40"
+    },
+    "governingCommit": {
+      "path": "AGENTS.md",
+      "ref": "development",
+      "blob": "c9bc20a032c235f3db411e3c1671ece7ea894244"
+    },
+    "law": {
+      "path": "priv/grounding/twentieth/lawful-relationings.json",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "66eb4f7e4ba19db65c4302a5916aa5e442dfdc9b"
+    },
+    "perch": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "4de83ad9527635e0eb12ca5dc299cd1e06feb207"
+    },
+    "geomData": {
+      "path": "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/standing-geometry.json",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "000166ab90c9530ee70b674faca74ffeb35d8ee7"
+    },
+    "galPlan": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/gallery_plan.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "ac60aafe10f617b7b8d81e39d7f5d06630a66f8f"
+    },
+    "stockR": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_quadrangling.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "182daa40f365a52acf94ee1d773121f5a2b16241"
+    },
+    "threshold": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "10496b5330a132093981c5cdc3536ca40edc4b63"
+    },
+    "cal": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "12032a0ac00f2c9f49ced4e29f4ed6a2cb467c6c"
+    },
+    "winding": {
+      "path": "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/u13-replay.json",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "9504588155300e547cc1d6b33ae26a00f3793546"
+    },
+    "ribbon": {
+      "path": "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+      "ref": "653bcd3ca99901925b05be2b230274b4033b52b3",
+      "blob": "1196d15d06b3f5737da3b34137fed6743d51021d"
+    },
+    "priorJ": {
+      "path": "docs/correspondencing/projectioning-mobs/cr292-eight-roomings-repinning-j-footings-26/return.md",
+      "ref": "a2e0b45c5a0a215d41a673b728b935f26be72b6f",
+      "blob": "205fa646a5ad89ffc514d1593a3552dc454acaf5"
+    },
+    "prevGround": {
+      "path": "docs/correspondencing/projectioning-mobs/cr292-groundward-six-four-eight-1750-26/return.md",
+      "ref": "4c084f1d6f5dac57aafec837f985e305a0274654",
+      "blob": "8d1f5bab797253b588f7aed0aa83323c65663889"
+    },
+    "cdata": {
+      "path": "priv/grounding/twentieth/twentieth-c-relationings.json",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "aa66ac5263747d44d61c8ad3b3c708b31c84cc2d"
+    },
+    "quill": {
+      "path": "docs/workshop-snail-body-quilling.md",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "5afc0793953eb7cc05b3e2045ea7e663ba572a6f"
+    },
+    "workshop": {
+      "path": "lib/public_situation_machine_turn_zero/workshop/coming_aboard_appliance.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "095788e8882a535533c2172d6bcbd3f1850ccae1"
+    },
+    "water": {
+      "path": "giraffe/video-one/GIRAFFE-VIDEO-ONE.md",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "6b34d0f93c2330a08c1123408dbeceffea7c7c39"
+    }
+  },
+  "methods": {
+    "chart": "C(x,y,z) = (x+3,z+5.02,.40-y), vector (x,z,-y), inverse (X-3,.40-Z,Y-5.02)",
+    "optical": "Straight rays only. Finite Glass stock is X 2.20–3.80, Y 1.750–3.050 at Z −1.034 and −1.025. Normal +Z on both planes matches native incidence basis, not physical entrance-face outward normal. On-segment and in-face are separate. Returning trace starts at a proposed point and supplies no physical emitter.",
+    "hinge": "Gobbs/XXV active Rodrigues rotation around P, positive axis +X; Station 26 earlier used archive pitch matrix with opposite angle. B pan distance projects onto UP −Z′.",
+    "rooming": "Signed rotation about NINTH Seat by bearing relative to /01 with +Y axis, then add the trial local displacement in world coordinates. Correct inverse removes local displacement, then undoes rotation. Wrong inverse swaps those steps. No mounted Posts are implied."
+  },
+  "data": {
+    "ceiling": {
+      "out": {
+        "a": [
+          3,
+          1.63,
+          -3
+        ],
+        "b": [
+          3,
+          1.75,
+          0
+        ],
+        "aB": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "bB": [
+          6,
+          5.02,
+          -1.35
+        ],
+        "d": [
+          0,
+          0.1200000000000001,
+          3
+        ],
+        "dB": [
+          0,
+          3,
+          -0.1200000000000001
+        ],
+        "length": 3.002399040767233,
+        "samePointInverse": 0,
+        "glass": [
+          {
+            "t": 0.6553333333333333,
+            "p": [
+              3,
+              1.70864,
+              -1.034
+            ],
+            "A": [
+              3,
+              1.70864,
+              -1.034
+            ],
+            "B": [
+              6,
+              3.9859999999999998,
+              -1.30864
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 0.9992009587217894,
+            "signedIncidence": 3,
+            "uv": [
+              0.4999999999999999,
+              -0.03181538461538466
+            ],
+            "inside": false,
+            "onSegment": true,
+            "inForwardRay": true,
+            "lowerMargin": -0.04136000000000006,
+            "finiteDistance": 0.04136000000000006
+          },
+          {
+            "t": 0.6583333333333333,
+            "p": [
+              3,
+              1.709,
+              -1.025
+            ],
+            "A": [
+              3,
+              1.709,
+              -1.025
+            ],
+            "B": [
+              6,
+              3.9949999999999997,
+              -1.3090000000000002
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 0.9992009587217894,
+            "signedIncidence": 3,
+            "uv": [
+              0.4999999999999999,
+              -0.03153846153846148
+            ],
+            "inside": false,
+            "onSegment": true,
+            "inForwardRay": true,
+            "lowerMargin": -0.040999999999999925,
+            "finiteDistance": 0.040999999999999925
+          }
+        ],
+        "firstForwardGlassPlane": [
+          3,
+          1.70864,
+          -1.034
+        ]
+      },
+      "back": {
+        "a": [
+          3,
+          1.75,
+          0
+        ],
+        "b": [
+          3,
+          1.63,
+          -3
+        ],
+        "aB": [
+          6,
+          5.02,
+          -1.35
+        ],
+        "bB": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "d": [
+          0,
+          -0.1200000000000001,
+          -3
+        ],
+        "dB": [
+          0,
+          -3,
+          0.1200000000000001
+        ],
+        "length": 3.002399040767233,
+        "samePointInverse": 0,
+        "glass": [
+          {
+            "t": 0.3416666666666666,
+            "p": [
+              3,
+              1.709,
+              -1.025
+            ],
+            "A": [
+              3,
+              1.709,
+              -1.025
+            ],
+            "B": [
+              6,
+              3.9949999999999997,
+              -1.3090000000000002
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": -0.9992009587217894,
+            "signedIncidence": -3,
+            "uv": [
+              0.4999999999999999,
+              -0.03153846153846148
+            ],
+            "inside": false,
+            "onSegment": true,
+            "inForwardRay": true,
+            "lowerMargin": -0.040999999999999925,
+            "finiteDistance": 0.040999999999999925
+          },
+          {
+            "t": 0.3446666666666667,
+            "p": [
+              3,
+              1.70864,
+              -1.034
+            ],
+            "A": [
+              3,
+              1.70864,
+              -1.034
+            ],
+            "B": [
+              6,
+              3.9859999999999998,
+              -1.30864
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": -0.9992009587217894,
+            "signedIncidence": -3,
+            "uv": [
+              0.4999999999999999,
+              -0.03181538461538466
+            ],
+            "inside": false,
+            "onSegment": true,
+            "inForwardRay": true,
+            "lowerMargin": -0.04136000000000006,
+            "finiteDistance": 0.04136000000000006
+          }
+        ],
+        "firstForwardGlassPlane": [
+          3,
+          1.709,
+          -1.025
+        ]
+      },
+      "beam": {
+        "a": [
+          3,
+          1.63,
+          -3
+        ],
+        "b": [
+          3,
+          1.63,
+          -1.7
+        ],
+        "aB": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "bB": [
+          6,
+          3.3199999999999994,
+          -1.23
+        ],
+        "d": [
+          0,
+          0,
+          1.3
+        ],
+        "dB": [
+          0,
+          1.3,
+          0
+        ],
+        "length": 1.3,
+        "samePointInverse": 0,
+        "glass": [
+          {
+            "t": 1.5123076923076921,
+            "p": [
+              3,
+              1.63,
+              -1.0340000000000003
+            ],
+            "A": [
+              3,
+              1.63,
+              -1.0340000000000003
+            ],
+            "B": [
+              6,
+              3.9859999999999993,
+              -1.23
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 1,
+            "signedIncidence": 1.3,
+            "uv": [
+              0.4999999999999999,
+              -0.09230769230769238
+            ],
+            "inside": false,
+            "onSegment": false,
+            "inForwardRay": true,
+            "lowerMargin": -0.1200000000000001,
+            "finiteDistance": 0.1200000000000001
+          },
+          {
+            "t": 1.5192307692307692,
+            "p": [
+              3,
+              1.63,
+              -1.025
+            ],
+            "A": [
+              3,
+              1.63,
+              -1.025
+            ],
+            "B": [
+              6,
+              3.9949999999999997,
+              -1.23
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 1,
+            "signedIncidence": 1.3,
+            "uv": [
+              0.4999999999999999,
+              -0.09230769230769238
+            ],
+            "inside": false,
+            "onSegment": false,
+            "inForwardRay": true,
+            "lowerMargin": -0.1200000000000001,
+            "finiteDistance": 0.1200000000000001
+          }
+        ],
+        "firstForwardGlassPlane": [
+          3,
+          1.63,
+          -1.0340000000000003
+        ]
+      },
+      "directAngle": 2.290610042638532,
+      "nearRimAim": {
+        "a": [
+          3,
+          1.63,
+          -3
+        ],
+        "b": [
+          3,
+          1.75,
+          -1.034
+        ],
+        "aB": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "bB": [
+          6,
+          3.9859999999999998,
+          -1.35
+        ],
+        "d": [
+          0,
+          0.1200000000000001,
+          1.966
+        ],
+        "dB": [
+          0,
+          1.966,
+          -0.1200000000000001
+        ],
+        "length": 1.9696588537104593,
+        "samePointInverse": 0,
+        "glass": [
+          {
+            "t": 1,
+            "p": [
+              3,
+              1.75,
+              -1.034
+            ],
+            "A": [
+              3,
+              1.75,
+              -1.034
+            ],
+            "B": [
+              6,
+              3.9859999999999998,
+              -1.35
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 0.9981423921693005,
+            "signedIncidence": 1.966,
+            "uv": [
+              0.4999999999999999,
+              0
+            ],
+            "inside": true,
+            "onSegment": true,
+            "inForwardRay": true,
+            "lowerMargin": 0,
+            "finiteDistance": 0
+          },
+          {
+            "t": 1.0045778229908444,
+            "p": [
+              3,
+              1.7505493387589013,
+              -1.025
+            ],
+            "A": [
+              3,
+              1.7505493387589013,
+              -1.025
+            ],
+            "B": [
+              6,
+              3.9949999999999997,
+              -1.3505493387589014
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 0.9981423921693005,
+            "signedIncidence": 1.966,
+            "uv": [
+              0.4999999999999999,
+              0.0004225682760779119
+            ],
+            "inside": true,
+            "onSegment": false,
+            "inForwardRay": true,
+            "lowerMargin": 0.0005493387589012855,
+            "finiteDistance": 0
+          }
+        ],
+        "firstForwardGlassPlane": [
+          3,
+          1.75,
+          -1.034
+        ]
+      },
+      "farRimAim": {
+        "a": [
+          3,
+          1.63,
+          -3
+        ],
+        "b": [
+          3,
+          1.75,
+          -1.025
+        ],
+        "aB": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "bB": [
+          6,
+          3.9949999999999997,
+          -1.35
+        ],
+        "d": [
+          0,
+          0.1200000000000001,
+          1.975
+        ],
+        "dB": [
+          0,
+          1.975,
+          -0.1200000000000001
+        ],
+        "length": 1.9786422112145494,
+        "samePointInverse": 0,
+        "glass": [
+          {
+            "t": 0.9954430379746835,
+            "p": [
+              3,
+              1.749453164556962,
+              -1.034
+            ],
+            "A": [
+              3,
+              1.749453164556962,
+              -1.034
+            ],
+            "B": [
+              6,
+              3.9859999999999998,
+              -1.3494531645569618
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 0.9981592370798996,
+            "signedIncidence": 1.975,
+            "uv": [
+              0.4999999999999999,
+              -0.0004206426484907834
+            ],
+            "inside": false,
+            "onSegment": true,
+            "inForwardRay": true,
+            "lowerMargin": -0.0005468354430380185,
+            "finiteDistance": 0.0005468354430380185
+          },
+          {
+            "t": 1,
+            "p": [
+              3,
+              1.75,
+              -1.025
+            ],
+            "A": [
+              3,
+              1.75,
+              -1.025
+            ],
+            "B": [
+              6,
+              3.9949999999999997,
+              -1.35
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 0.9981592370798996,
+            "signedIncidence": 1.975,
+            "uv": [
+              0.4999999999999999,
+              0
+            ],
+            "inside": true,
+            "onSegment": true,
+            "inForwardRay": true,
+            "lowerMargin": 0,
+            "finiteDistance": 0
+          }
+        ],
+        "firstForwardGlassPlane": [
+          3,
+          1.749453164556962,
+          -1.034
+        ]
+      },
+      "neutralAtZMinusOne": 1.71,
+      "dimlessSlope": 0.04,
+      "actualSourceU13": null,
+      "actualReturnSource": null,
+      "originalReferenceSamePointTrial": true,
+      "ceilingYAtNearRimAim": 1.813112919633774,
+      "ceilingYAtFarRimAim": 1.8122784810126582,
+      "capA": [
+        [
+          2.65,
+          1.75,
+          -3.34
+        ],
+        [
+          3.35,
+          1.75,
+          -3.34
+        ],
+        [
+          3.35,
+          1.75,
+          -3.4
+        ],
+        [
+          2.65,
+          1.75,
+          -3.4
+        ]
+      ],
+      "capB": [
+        [
+          5.65,
+          1.6799999999999997,
+          -1.35
+        ],
+        [
+          6.35,
+          1.6799999999999997,
+          -1.35
+        ],
+        [
+          6.35,
+          1.6199999999999997,
+          -1.35
+        ],
+        [
+          5.65,
+          1.6199999999999997,
+          -1.35
+        ]
+      ],
+      "fixedCross": {
+        "a": [
+          3,
+          1.63,
+          -3
+        ],
+        "b": [
+          3,
+          2.4,
+          -1
+        ],
+        "aB": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "bB": [
+          6,
+          4.02,
+          -2
+        ],
+        "d": [
+          0,
+          0.77,
+          2
+        ],
+        "dB": [
+          0,
+          2,
+          -0.77
+        ],
+        "length": 2.143105223734943,
+        "samePointInverse": 0,
+        "glass": [
+          {
+            "t": 0.983,
+            "p": [
+              3,
+              2.38691,
+              -1.034
+            ],
+            "A": [
+              3,
+              2.38691,
+              -1.034
+            ],
+            "B": [
+              6,
+              3.9859999999999998,
+              -1.98691
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 0.933225292836745,
+            "signedIncidence": 2,
+            "uv": [
+              0.4999999999999999,
+              0.4899307692307691
+            ],
+            "inside": true,
+            "onSegment": true,
+            "inForwardRay": true,
+            "lowerMargin": 0.6369099999999999,
+            "finiteDistance": 0
+          },
+          {
+            "t": 0.9875,
+            "p": [
+              3,
+              2.3903749999999997,
+              -1.025
+            ],
+            "A": [
+              3,
+              2.3903749999999997,
+              -1.025
+            ],
+            "B": [
+              6,
+              3.9949999999999997,
+              -1.9903749999999998
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 0.933225292836745,
+            "signedIncidence": 2,
+            "uv": [
+              0.4999999999999999,
+              0.4925961538461536
+            ],
+            "inside": true,
+            "onSegment": true,
+            "inForwardRay": true,
+            "lowerMargin": 0.6403749999999997,
+            "finiteDistance": 0
+          }
+        ],
+        "firstForwardGlassPlane": [
+          3,
+          2.38691,
+          -1.034
+        ]
+      },
+      "archLight": {
+        "a": [
+          3,
+          3.63,
+          -1
+        ],
+        "b": [
+          2.91,
+          3.5545584412271576,
+          -0.7454415587728429
+        ],
+        "aB": [
+          6,
+          4.02,
+          -3.23
+        ],
+        "bB": [
+          5.91,
+          4.274558441227157,
+          -3.1545584412271577
+        ],
+        "d": [
+          -0.08999999999999986,
+          -0.07544155877284231,
+          0.2545584412271571
+        ],
+        "dB": [
+          -0.08999999999999986,
+          0.2545584412271571,
+          0.07544155877284231
+        ],
+        "length": 0.28034162871410334,
+        "samePointInverse": 0,
+        "glass": [
+          {
+            "t": -0.13356461422412577,
+            "p": [
+              3.0120208152801715,
+              3.6400763226939614,
+              -1.034
+            ],
+            "A": [
+              3.0120208152801715,
+              3.6400763226939614,
+              -1.034
+            ],
+            "B": [
+              6.012020815280172,
+              3.9859999999999998,
+              -3.2400763226939615
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 0.9080294011088866,
+            "signedIncidence": 0.2545584412271571,
+            "uv": [
+              0.507513009550107,
+              1.4539048636107395
+            ],
+            "inside": false,
+            "onSegment": false,
+            "inForwardRay": false,
+            "lowerMargin": 1.8900763226939614,
+            "finiteDistance": 0.5900763226939616
+          },
+          {
+            "t": -0.09820927516479792,
+            "p": [
+              3.008838834764832,
+              3.637409060804383,
+              -1.025
+            ],
+            "A": [
+              3.008838834764832,
+              3.637409060804383,
+              -1.025
+            ],
+            "B": [
+              6.008838834764832,
+              3.9949999999999997,
+              -3.2374090608043833
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 0.9080294011088866,
+            "signedIncidence": 0.2545584412271571,
+            "uv": [
+              0.5055242717280197,
+              1.4518531236956793
+            ],
+            "inside": false,
+            "onSegment": false,
+            "inForwardRay": false,
+            "lowerMargin": 1.8874090608043832,
+            "finiteDistance": 0.5874090608043834
+          }
+        ],
+        "firstForwardGlassPlane": null
+      },
+      "waterDatum": {
+        "knownTableStructural": [
+          6,
+          3,
+          -2
+        ],
+        "knownTableFinished": [
+          6,
+          3.02,
+          -2
+        ],
+        "physicalWaterLevel": null
+      },
+      "needle": [
+        2.3,
+        1.2,
+        -1.4
+      ],
+      "nativeFixedLightCue": [
+        [
+          3,
+          3.63,
+          -1
+        ],
+        [
+          2.91,
+          3.5545584412271576,
+          -0.7454415587728429
+        ]
+      ],
+      "deterministicOne": 0.3221825406947978,
+      "head": [
+        {
+          "type": "neck_pitch",
+          "deg": -45,
+          "origin": [
+            3,
+            1.5,
+            -3.055
+          ],
+          "axisA": [
+            1,
+            0,
+            0
+          ],
+          "axisB": [
+            1,
+            0,
+            0
+          ],
+          "eye": [
+            3,
+            1.6308147545195113,
+            -3.108033008588991
+          ],
+          "eyeB": [
+            6,
+            1.9119669914110085,
+            -1.2308147545195114
+          ],
+          "headDirection": [
+            0,
+            0.7071067811865475,
+            0.7071067811865476
+          ],
+          "reAimOut": {
+            "a": [
+              3,
+              1.6308147545195113,
+              -3.108033008588991
+            ],
+            "b": [
+              3,
+              1.75,
+              0
+            ],
+            "aB": [
+              6,
+              1.9119669914110085,
+              -1.2308147545195114
+            ],
+            "bB": [
+              6,
+              5.02,
+              -1.35
+            ],
+            "d": [
+              0,
+              0.1191852454804887,
+              3.108033008588991
+            ],
+            "dB": [
+              0,
+              3.108033008588991,
+              -0.1191852454804887
+            ],
+            "length": 3.110317396218428,
+            "samePointInverse": 0,
+            "glass": [
+              {
+                "t": 0.6673137006130371,
+                "p": [
+                  3,
+                  1.7103487017395695,
+                  -1.0340000000000003
+                ],
+                "A": [
+                  3,
+                  1.7103487017395695,
+                  -1.0340000000000003
+                ],
+                "B": [
+                  6,
+                  3.9859999999999993,
+                  -1.3103487017395694
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": 0.9992655451716232,
+                "signedIncidence": 3.108033008588991,
+                "uv": [
+                  0.4999999999999999,
+                  -0.03050099866186958
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.039651298260430456,
+                "finiteDistance": 0.039651298260430456
+              },
+              {
+                "t": 0.6702094227547032,
+                "p": [
+                  3,
+                  1.7106938290938671,
+                  -1.025
+                ],
+                "A": [
+                  3,
+                  1.7106938290938671,
+                  -1.025
+                ],
+                "B": [
+                  6,
+                  3.9949999999999997,
+                  -1.310693829093867
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": 0.9992655451716232,
+                "signedIncidence": 3.108033008588991,
+                "uv": [
+                  0.4999999999999999,
+                  -0.030235516081640663
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.039306170906132865,
+                "finiteDistance": 0.039306170906132865
+              }
+            ],
+            "firstForwardGlassPlane": [
+              3,
+              1.7103487017395695,
+              -1.0340000000000003
+            ]
+          },
+          "reAimBack": {
+            "a": [
+              3,
+              1.75,
+              0
+            ],
+            "b": [
+              3,
+              1.6308147545195113,
+              -3.108033008588991
+            ],
+            "aB": [
+              6,
+              5.02,
+              -1.35
+            ],
+            "bB": [
+              6,
+              1.9119669914110085,
+              -1.2308147545195114
+            ],
+            "d": [
+              0,
+              -0.1191852454804887,
+              -3.108033008588991
+            ],
+            "dB": [
+              0,
+              -3.108033008588991,
+              0.1191852454804887
+            ],
+            "length": 3.110317396218428,
+            "samePointInverse": 0,
+            "glass": [
+              {
+                "t": 0.3297905772452968,
+                "p": [
+                  3,
+                  1.7106938290938671,
+                  -1.025
+                ],
+                "A": [
+                  3,
+                  1.7106938290938671,
+                  -1.025
+                ],
+                "B": [
+                  6,
+                  3.9949999999999997,
+                  -1.310693829093867
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": -0.9992655451716232,
+                "signedIncidence": -3.108033008588991,
+                "uv": [
+                  0.4999999999999999,
+                  -0.030235516081640663
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.039306170906132865,
+                "finiteDistance": 0.039306170906132865
+              },
+              {
+                "t": 0.33268629938696287,
+                "p": [
+                  3,
+                  1.7103487017395695,
+                  -1.034
+                ],
+                "A": [
+                  3,
+                  1.7103487017395695,
+                  -1.034
+                ],
+                "B": [
+                  6,
+                  3.9859999999999998,
+                  -1.3103487017395694
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": -0.9992655451716232,
+                "signedIncidence": -3.108033008588991,
+                "uv": [
+                  0.4999999999999999,
+                  -0.03050099866186958
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.039651298260430456,
+                "finiteDistance": 0.039651298260430456
+              }
+            ],
+            "firstForwardGlassPlane": [
+              3,
+              1.7106938290938671,
+              -1.025
+            ]
+          },
+          "forwardDirectionGlass": {
+            "t": 2.9331256095560247,
+            "p": [
+              3,
+              3.7048477631085017,
+              -1.0340000000000003
+            ],
+            "A": [
+              3,
+              3.7048477631085017,
+              -1.0340000000000003
+            ],
+            "B": [
+              6,
+              3.9859999999999993,
+              -3.304847763108502
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 0.7071067811865476,
+            "signedIncidence": 0.7071067811865476,
+            "uv": [
+              0.4999999999999999,
+              1.5037290485450012
+            ],
+            "inside": false,
+            "onSegment": null,
+            "inForwardRay": true,
+            "lowerMargin": 1.9548477631085017,
+            "finiteDistance": 0.6548477631085019
+          },
+          "offsetFromOriginalEye": [
+            0,
+            0.000814754519511407,
+            -0.10803300858899112
+          ],
+          "lateralToNeutralReturn": [
+            0,
+            0.005127870270638102,
+            -0.00020511481082596816
+          ],
+          "lateralMiss": 0.0051319709272475665,
+          "angleFromNeutralReturn": 0.09453710688523714,
+          "directionGapToReverseHead": 42.8039270642467,
+          "inverseError": 0
+        },
+        {
+          "type": "neck_pitch",
+          "deg": 0,
+          "origin": [
+            3,
+            1.5,
+            -3.055
+          ],
+          "axisA": [
+            1,
+            0,
+            0
+          ],
+          "axisB": [
+            1,
+            0,
+            0
+          ],
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "eyeB": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "headDirection": [
+            0,
+            0,
+            1
+          ],
+          "reAimOut": {
+            "a": [
+              3,
+              1.63,
+              -3
+            ],
+            "b": [
+              3,
+              1.75,
+              0
+            ],
+            "aB": [
+              6,
+              2.0199999999999996,
+              -1.23
+            ],
+            "bB": [
+              6,
+              5.02,
+              -1.35
+            ],
+            "d": [
+              0,
+              0.1200000000000001,
+              3
+            ],
+            "dB": [
+              0,
+              3,
+              -0.1200000000000001
+            ],
+            "length": 3.002399040767233,
+            "samePointInverse": 0,
+            "glass": [
+              {
+                "t": 0.6553333333333333,
+                "p": [
+                  3,
+                  1.70864,
+                  -1.034
+                ],
+                "A": [
+                  3,
+                  1.70864,
+                  -1.034
+                ],
+                "B": [
+                  6,
+                  3.9859999999999998,
+                  -1.30864
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": 0.9992009587217894,
+                "signedIncidence": 3,
+                "uv": [
+                  0.4999999999999999,
+                  -0.03181538461538466
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.04136000000000006,
+                "finiteDistance": 0.04136000000000006
+              },
+              {
+                "t": 0.6583333333333333,
+                "p": [
+                  3,
+                  1.709,
+                  -1.025
+                ],
+                "A": [
+                  3,
+                  1.709,
+                  -1.025
+                ],
+                "B": [
+                  6,
+                  3.9949999999999997,
+                  -1.3090000000000002
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": 0.9992009587217894,
+                "signedIncidence": 3,
+                "uv": [
+                  0.4999999999999999,
+                  -0.03153846153846148
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.040999999999999925,
+                "finiteDistance": 0.040999999999999925
+              }
+            ],
+            "firstForwardGlassPlane": [
+              3,
+              1.70864,
+              -1.034
+            ]
+          },
+          "reAimBack": {
+            "a": [
+              3,
+              1.75,
+              0
+            ],
+            "b": [
+              3,
+              1.63,
+              -3
+            ],
+            "aB": [
+              6,
+              5.02,
+              -1.35
+            ],
+            "bB": [
+              6,
+              2.0199999999999996,
+              -1.23
+            ],
+            "d": [
+              0,
+              -0.1200000000000001,
+              -3
+            ],
+            "dB": [
+              0,
+              -3,
+              0.1200000000000001
+            ],
+            "length": 3.002399040767233,
+            "samePointInverse": 0,
+            "glass": [
+              {
+                "t": 0.3416666666666666,
+                "p": [
+                  3,
+                  1.709,
+                  -1.025
+                ],
+                "A": [
+                  3,
+                  1.709,
+                  -1.025
+                ],
+                "B": [
+                  6,
+                  3.9949999999999997,
+                  -1.3090000000000002
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": -0.9992009587217894,
+                "signedIncidence": -3,
+                "uv": [
+                  0.4999999999999999,
+                  -0.03153846153846148
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.040999999999999925,
+                "finiteDistance": 0.040999999999999925
+              },
+              {
+                "t": 0.3446666666666667,
+                "p": [
+                  3,
+                  1.70864,
+                  -1.034
+                ],
+                "A": [
+                  3,
+                  1.70864,
+                  -1.034
+                ],
+                "B": [
+                  6,
+                  3.9859999999999998,
+                  -1.30864
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": -0.9992009587217894,
+                "signedIncidence": -3,
+                "uv": [
+                  0.4999999999999999,
+                  -0.03181538461538466
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.04136000000000006,
+                "finiteDistance": 0.04136000000000006
+              }
+            ],
+            "firstForwardGlassPlane": [
+              3,
+              1.709,
+              -1.025
+            ]
+          },
+          "forwardDirectionGlass": {
+            "t": 1.966,
+            "p": [
+              3,
+              1.63,
+              -1.034
+            ],
+            "A": [
+              3,
+              1.63,
+              -1.034
+            ],
+            "B": [
+              6,
+              3.9859999999999998,
+              -1.23
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 1,
+            "signedIncidence": 1,
+            "uv": [
+              0.4999999999999999,
+              -0.09230769230769238
+            ],
+            "inside": false,
+            "onSegment": null,
+            "inForwardRay": true,
+            "lowerMargin": -0.1200000000000001,
+            "finiteDistance": 0.1200000000000001
+          },
+          "offsetFromOriginalEye": [
+            0,
+            0,
+            0
+          ],
+          "lateralToNeutralReturn": [
+            0,
+            0,
+            -4.440892098500626e-16
+          ],
+          "lateralMiss": 4.440892098500626e-16,
+          "angleFromNeutralReturn": 0,
+          "directionGapToReverseHead": 2.290610042638532,
+          "inverseError": 0
+        },
+        {
+          "type": "neck_pitch",
+          "deg": 45,
+          "origin": [
+            3,
+            1.5,
+            -3.055
+          ],
+          "axisA": [
+            1,
+            0,
+            0
+          ],
+          "axisB": [
+            1,
+            0,
+            0
+          ],
+          "eye": [
+            3,
+            1.553033008588991,
+            -2.924185245480489
+          ],
+          "eyeB": [
+            6,
+            2.0958147545195107,
+            -1.153033008588991
+          ],
+          "headDirection": [
+            0,
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "reAimOut": {
+            "a": [
+              3,
+              1.553033008588991,
+              -2.924185245480489
+            ],
+            "b": [
+              3,
+              1.75,
+              0
+            ],
+            "aB": [
+              6,
+              2.0958147545195107,
+              -1.153033008588991
+            ],
+            "bB": [
+              6,
+              5.02,
+              -1.35
+            ],
+            "d": [
+              0,
+              0.19696699141100904,
+              2.924185245480489
+            ],
+            "dB": [
+              0,
+              2.924185245480489,
+              -0.19696699141100904
+            ],
+            "length": 2.9308113800774165,
+            "samePointInverse": 0,
+            "glass": [
+              {
+                "t": 0.6463972309558323,
+                "p": [
+                  3,
+                  1.6803519264267683,
+                  -1.034
+                ],
+                "A": [
+                  3,
+                  1.6803519264267683,
+                  -1.034
+                ],
+                "B": [
+                  6,
+                  3.9859999999999998,
+                  -1.2803519264267682
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": 0.9977391466943353,
+                "signedIncidence": 2.924185245480489,
+                "uv": [
+                  0.4999999999999999,
+                  -0.0535754412101782
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.06964807357323166,
+                "finiteDistance": 0.06964807357323166
+              },
+              {
+                "t": 0.6494750113440311,
+                "p": [
+                  3,
+                  1.6809581475700557,
+                  -1.0250000000000001
+                ],
+                "A": [
+                  3,
+                  1.6809581475700557,
+                  -1.0250000000000001
+                ],
+                "B": [
+                  6,
+                  3.994999999999999,
+                  -1.2809581475700558
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": 0.9977391466943353,
+                "signedIncidence": 2.924185245480489,
+                "uv": [
+                  0.4999999999999999,
+                  -0.053109117253803316
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.06904185242994432,
+                "finiteDistance": 0.06904185242994432
+              }
+            ],
+            "firstForwardGlassPlane": [
+              3,
+              1.6803519264267683,
+              -1.034
+            ]
+          },
+          "reAimBack": {
+            "a": [
+              3,
+              1.75,
+              0
+            ],
+            "b": [
+              3,
+              1.553033008588991,
+              -2.924185245480489
+            ],
+            "aB": [
+              6,
+              5.02,
+              -1.35
+            ],
+            "bB": [
+              6,
+              2.0958147545195107,
+              -1.153033008588991
+            ],
+            "d": [
+              0,
+              -0.19696699141100904,
+              -2.924185245480489
+            ],
+            "dB": [
+              0,
+              -2.924185245480489,
+              0.19696699141100904
+            ],
+            "length": 2.9308113800774165,
+            "samePointInverse": 0,
+            "glass": [
+              {
+                "t": 0.35052498865596887,
+                "p": [
+                  3,
+                  1.6809581475700557,
+                  -1.025
+                ],
+                "A": [
+                  3,
+                  1.6809581475700557,
+                  -1.025
+                ],
+                "B": [
+                  6,
+                  3.9949999999999997,
+                  -1.2809581475700558
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": -0.9977391466943353,
+                "signedIncidence": -2.924185245480489,
+                "uv": [
+                  0.4999999999999999,
+                  -0.053109117253803316
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.06904185242994432,
+                "finiteDistance": 0.06904185242994432
+              },
+              {
+                "t": 0.35360276904416765,
+                "p": [
+                  3,
+                  1.6803519264267683,
+                  -1.034
+                ],
+                "A": [
+                  3,
+                  1.6803519264267683,
+                  -1.034
+                ],
+                "B": [
+                  6,
+                  3.9859999999999998,
+                  -1.2803519264267682
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": -0.9977391466943353,
+                "signedIncidence": -2.924185245480489,
+                "uv": [
+                  0.4999999999999999,
+                  -0.0535754412101782
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.06964807357323166,
+                "finiteDistance": 0.06964807357323166
+              }
+            ],
+            "firstForwardGlassPlane": [
+              3,
+              1.6809581475700557,
+              -1.025
+            ]
+          },
+          "forwardDirectionGlass": {
+            "t": 2.673125609556025,
+            "p": [
+              3,
+              -0.3371522368914974,
+              -1.034
+            ],
+            "A": [
+              3,
+              -0.3371522368914974,
+              -1.034
+            ],
+            "B": [
+              6,
+              3.9859999999999998,
+              0.7371522368914974
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 0.7071067811865476,
+            "signedIncidence": 0.7071067811865476,
+            "uv": [
+              0.4999999999999999,
+              -1.6055017206857671
+            ],
+            "inside": false,
+            "onSegment": null,
+            "inForwardRay": true,
+            "lowerMargin": -2.087152236891497,
+            "finiteDistance": 2.087152236891497
+          },
+          "offsetFromOriginalEye": [
+            0,
+            -0.07696699141100893,
+            0.07581475451951114
+          ],
+          "lateralToNeutralReturn": [
+            0,
+            -0.07987178673301654,
+            0.00319487146931996
+          ],
+          "lateralMiss": 0.07993565862385792,
+          "angleFromNeutralReturn": 1.562892761272932,
+          "directionGapToReverseHead": 48.853502803911454,
+          "inverseError": 0
+        },
+        {
+          "type": "neck_yaw",
+          "deg": -45,
+          "origin": [
+            3,
+            1.5,
+            -3.055
+          ],
+          "axisA": [
+            0,
+            1,
+            0
+          ],
+          "axisB": [
+            0,
+            0,
+            -1
+          ],
+          "eye": [
+            2.9611091270347396,
+            1.63,
+            -3.0161091270347398
+          ],
+          "eyeB": [
+            5.96110912703474,
+            2.00389087296526,
+            -1.23
+          ],
+          "headDirection": [
+            -0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "reAimOut": {
+            "a": [
+              2.9611091270347396,
+              1.63,
+              -3.0161091270347398
+            ],
+            "b": [
+              3,
+              1.75,
+              0
+            ],
+            "aB": [
+              5.96110912703474,
+              2.00389087296526,
+              -1.23
+            ],
+            "bB": [
+              6,
+              5.02,
+              -1.35
+            ],
+            "d": [
+              0.03889087296526039,
+              0.1200000000000001,
+              3.0161091270347398
+            ],
+            "dB": [
+              0.03889087296526039,
+              3.0161091270347398,
+              -0.1200000000000001
+            ],
+            "length": 3.0187458929466486,
+            "samePointInverse": 0,
+            "glass": [
+              {
+                "t": 0.657174208077621,
+                "p": [
+                  2.986667205677132,
+                  1.7088609049693144,
+                  -1.034
+                ],
+                "A": [
+                  2.986667205677132,
+                  1.7088609049693144,
+                  -1.034
+                ],
+                "B": [
+                  5.986667205677132,
+                  3.9859999999999998,
+                  -1.3088609049693143
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": 0.9991265359836778,
+                "signedIncidence": 3.0161091270347398,
+                "uv": [
+                  0.49166700354820736,
+                  -0.031645457715911984
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.04113909503068558,
+                "finiteDistance": 0.04113909503068558
+              },
+              {
+                "t": 0.6601581849899048,
+                "p": [
+                  2.9867832551441587,
+                  1.7092189821987884,
+                  -1.025
+                ],
+                "A": [
+                  2.9867832551441587,
+                  1.7092189821987884,
+                  -1.025
+                ],
+                "B": [
+                  5.986783255144159,
+                  3.9949999999999997,
+                  -1.3092189821987885
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": 0.9991265359836778,
+                "signedIncidence": 3.0161091270347398,
+                "uv": [
+                  0.49173953446509905,
+                  -0.03137001369323967
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.04078101780121157,
+                "finiteDistance": 0.04078101780121157
+              }
+            ],
+            "firstForwardGlassPlane": [
+              2.986667205677132,
+              1.7088609049693144,
+              -1.034
+            ]
+          },
+          "reAimBack": {
+            "a": [
+              3,
+              1.75,
+              0
+            ],
+            "b": [
+              2.9611091270347396,
+              1.63,
+              -3.0161091270347398
+            ],
+            "aB": [
+              6,
+              5.02,
+              -1.35
+            ],
+            "bB": [
+              5.96110912703474,
+              2.00389087296526,
+              -1.23
+            ],
+            "d": [
+              -0.03889087296526039,
+              -0.1200000000000001,
+              -3.0161091270347398
+            ],
+            "dB": [
+              -0.03889087296526039,
+              -3.0161091270347398,
+              0.1200000000000001
+            ],
+            "length": 3.0187458929466486,
+            "samePointInverse": 0,
+            "glass": [
+              {
+                "t": 0.33984181501009525,
+                "p": [
+                  2.9867832551441587,
+                  1.7092189821987884,
+                  -1.025
+                ],
+                "A": [
+                  2.9867832551441587,
+                  1.7092189821987884,
+                  -1.025
+                ],
+                "B": [
+                  5.986783255144159,
+                  3.9949999999999997,
+                  -1.3092189821987885
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": -0.9991265359836778,
+                "signedIncidence": -3.0161091270347398,
+                "uv": [
+                  0.49173953446509905,
+                  -0.03137001369323967
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.04078101780121157,
+                "finiteDistance": 0.04078101780121157
+              },
+              {
+                "t": 0.34282579192237905,
+                "p": [
+                  2.986667205677132,
+                  1.7088609049693144,
+                  -1.034
+                ],
+                "A": [
+                  2.986667205677132,
+                  1.7088609049693144,
+                  -1.034
+                ],
+                "B": [
+                  5.986667205677132,
+                  3.9859999999999998,
+                  -1.3088609049693143
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": -0.9991265359836778,
+                "signedIncidence": -3.0161091270347398,
+                "uv": [
+                  0.49166700354820736,
+                  -0.031645457715911984
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.04113909503068558,
+                "finiteDistance": 0.04113909503068558
+              }
+            ],
+            "firstForwardGlassPlane": [
+              2.9867832551441587,
+              1.7092189821987884,
+              -1.025
+            ]
+          },
+          "forwardDirectionGlass": {
+            "t": 2.803125609556025,
+            "p": [
+              0.9790000000000001,
+              1.63,
+              -1.0339999999999998
+            ],
+            "A": [
+              0.9790000000000001,
+              1.63,
+              -1.0339999999999998
+            ],
+            "B": [
+              3.979,
+              3.9859999999999998,
+              -1.23
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 0.7071067811865476,
+            "signedIncidence": 0.7071067811865476,
+            "uv": [
+              -0.763125,
+              -0.09230769230769238
+            ],
+            "inside": false,
+            "onSegment": null,
+            "inForwardRay": true,
+            "lowerMargin": -0.1200000000000001,
+            "finiteDistance": 1.2268826349736963
+          },
+          "offsetFromOriginalEye": [
+            -0.03889087296526039,
+            0,
+            -0.016109127034739767
+          ],
+          "lateralToNeutralReturn": [
+            -0.03889087296526039,
+            0.0006433357441988363,
+            -0.000025733429768415306
+          ],
+          "lateralMiss": 0.03889620216793914,
+          "angleFromNeutralReturn": 0.7382701201467091,
+          "directionGapToReverseHead": 45.78287034824596,
+          "inverseError": 4.440892098500626e-16
+        },
+        {
+          "type": "neck_yaw",
+          "deg": 0,
+          "origin": [
+            3,
+            1.5,
+            -3.055
+          ],
+          "axisA": [
+            0,
+            1,
+            0
+          ],
+          "axisB": [
+            0,
+            0,
+            -1
+          ],
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "eyeB": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "headDirection": [
+            0,
+            0,
+            1
+          ],
+          "reAimOut": {
+            "a": [
+              3,
+              1.63,
+              -3
+            ],
+            "b": [
+              3,
+              1.75,
+              0
+            ],
+            "aB": [
+              6,
+              2.0199999999999996,
+              -1.23
+            ],
+            "bB": [
+              6,
+              5.02,
+              -1.35
+            ],
+            "d": [
+              0,
+              0.1200000000000001,
+              3
+            ],
+            "dB": [
+              0,
+              3,
+              -0.1200000000000001
+            ],
+            "length": 3.002399040767233,
+            "samePointInverse": 0,
+            "glass": [
+              {
+                "t": 0.6553333333333333,
+                "p": [
+                  3,
+                  1.70864,
+                  -1.034
+                ],
+                "A": [
+                  3,
+                  1.70864,
+                  -1.034
+                ],
+                "B": [
+                  6,
+                  3.9859999999999998,
+                  -1.30864
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": 0.9992009587217894,
+                "signedIncidence": 3,
+                "uv": [
+                  0.4999999999999999,
+                  -0.03181538461538466
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.04136000000000006,
+                "finiteDistance": 0.04136000000000006
+              },
+              {
+                "t": 0.6583333333333333,
+                "p": [
+                  3,
+                  1.709,
+                  -1.025
+                ],
+                "A": [
+                  3,
+                  1.709,
+                  -1.025
+                ],
+                "B": [
+                  6,
+                  3.9949999999999997,
+                  -1.3090000000000002
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": 0.9992009587217894,
+                "signedIncidence": 3,
+                "uv": [
+                  0.4999999999999999,
+                  -0.03153846153846148
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.040999999999999925,
+                "finiteDistance": 0.040999999999999925
+              }
+            ],
+            "firstForwardGlassPlane": [
+              3,
+              1.70864,
+              -1.034
+            ]
+          },
+          "reAimBack": {
+            "a": [
+              3,
+              1.75,
+              0
+            ],
+            "b": [
+              3,
+              1.63,
+              -3
+            ],
+            "aB": [
+              6,
+              5.02,
+              -1.35
+            ],
+            "bB": [
+              6,
+              2.0199999999999996,
+              -1.23
+            ],
+            "d": [
+              0,
+              -0.1200000000000001,
+              -3
+            ],
+            "dB": [
+              0,
+              -3,
+              0.1200000000000001
+            ],
+            "length": 3.002399040767233,
+            "samePointInverse": 0,
+            "glass": [
+              {
+                "t": 0.3416666666666666,
+                "p": [
+                  3,
+                  1.709,
+                  -1.025
+                ],
+                "A": [
+                  3,
+                  1.709,
+                  -1.025
+                ],
+                "B": [
+                  6,
+                  3.9949999999999997,
+                  -1.3090000000000002
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": -0.9992009587217894,
+                "signedIncidence": -3,
+                "uv": [
+                  0.4999999999999999,
+                  -0.03153846153846148
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.040999999999999925,
+                "finiteDistance": 0.040999999999999925
+              },
+              {
+                "t": 0.3446666666666667,
+                "p": [
+                  3,
+                  1.70864,
+                  -1.034
+                ],
+                "A": [
+                  3,
+                  1.70864,
+                  -1.034
+                ],
+                "B": [
+                  6,
+                  3.9859999999999998,
+                  -1.30864
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": -0.9992009587217894,
+                "signedIncidence": -3,
+                "uv": [
+                  0.4999999999999999,
+                  -0.03181538461538466
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.04136000000000006,
+                "finiteDistance": 0.04136000000000006
+              }
+            ],
+            "firstForwardGlassPlane": [
+              3,
+              1.709,
+              -1.025
+            ]
+          },
+          "forwardDirectionGlass": {
+            "t": 1.966,
+            "p": [
+              3,
+              1.63,
+              -1.034
+            ],
+            "A": [
+              3,
+              1.63,
+              -1.034
+            ],
+            "B": [
+              6,
+              3.9859999999999998,
+              -1.23
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 1,
+            "signedIncidence": 1,
+            "uv": [
+              0.4999999999999999,
+              -0.09230769230769238
+            ],
+            "inside": false,
+            "onSegment": null,
+            "inForwardRay": true,
+            "lowerMargin": -0.1200000000000001,
+            "finiteDistance": 0.1200000000000001
+          },
+          "offsetFromOriginalEye": [
+            0,
+            0,
+            0
+          ],
+          "lateralToNeutralReturn": [
+            0,
+            0,
+            -4.440892098500626e-16
+          ],
+          "lateralMiss": 4.440892098500626e-16,
+          "angleFromNeutralReturn": 0,
+          "directionGapToReverseHead": 2.290610042638532,
+          "inverseError": 0
+        },
+        {
+          "type": "neck_yaw",
+          "deg": 45,
+          "origin": [
+            3,
+            1.5,
+            -3.055
+          ],
+          "axisA": [
+            0,
+            1,
+            0
+          ],
+          "axisB": [
+            0,
+            0,
+            -1
+          ],
+          "eye": [
+            3.0388908729652604,
+            1.63,
+            -3.0161091270347398
+          ],
+          "eyeB": [
+            6.03889087296526,
+            2.00389087296526,
+            -1.23
+          ],
+          "headDirection": [
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "reAimOut": {
+            "a": [
+              3.0388908729652604,
+              1.63,
+              -3.0161091270347398
+            ],
+            "b": [
+              3,
+              1.75,
+              0
+            ],
+            "aB": [
+              6.03889087296526,
+              2.00389087296526,
+              -1.23
+            ],
+            "bB": [
+              6,
+              5.02,
+              -1.35
+            ],
+            "d": [
+              -0.03889087296526039,
+              0.1200000000000001,
+              3.0161091270347398
+            ],
+            "dB": [
+              -0.03889087296526039,
+              3.0161091270347398,
+              -0.1200000000000001
+            ],
+            "length": 3.0187458929466486,
+            "samePointInverse": 0,
+            "glass": [
+              {
+                "t": 0.657174208077621,
+                "p": [
+                  3.013332794322868,
+                  1.7088609049693144,
+                  -1.034
+                ],
+                "A": [
+                  3.013332794322868,
+                  1.7088609049693144,
+                  -1.034
+                ],
+                "B": [
+                  6.013332794322868,
+                  3.9859999999999998,
+                  -1.3088609049693143
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": 0.9991265359836778,
+                "signedIncidence": 3.0161091270347398,
+                "uv": [
+                  0.5083329964517924,
+                  -0.031645457715911984
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.04113909503068558,
+                "finiteDistance": 0.04113909503068558
+              },
+              {
+                "t": 0.6601581849899048,
+                "p": [
+                  3.0132167448558413,
+                  1.7092189821987884,
+                  -1.025
+                ],
+                "A": [
+                  3.0132167448558413,
+                  1.7092189821987884,
+                  -1.025
+                ],
+                "B": [
+                  6.013216744855841,
+                  3.9949999999999997,
+                  -1.3092189821987885
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": 0.9991265359836778,
+                "signedIncidence": 3.0161091270347398,
+                "uv": [
+                  0.5082604655349007,
+                  -0.03137001369323967
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.04078101780121157,
+                "finiteDistance": 0.04078101780121157
+              }
+            ],
+            "firstForwardGlassPlane": [
+              3.013332794322868,
+              1.7088609049693144,
+              -1.034
+            ]
+          },
+          "reAimBack": {
+            "a": [
+              3,
+              1.75,
+              0
+            ],
+            "b": [
+              3.0388908729652604,
+              1.63,
+              -3.0161091270347398
+            ],
+            "aB": [
+              6,
+              5.02,
+              -1.35
+            ],
+            "bB": [
+              6.03889087296526,
+              2.00389087296526,
+              -1.23
+            ],
+            "d": [
+              0.03889087296526039,
+              -0.1200000000000001,
+              -3.0161091270347398
+            ],
+            "dB": [
+              0.03889087296526039,
+              -3.0161091270347398,
+              0.1200000000000001
+            ],
+            "length": 3.0187458929466486,
+            "samePointInverse": 0,
+            "glass": [
+              {
+                "t": 0.33984181501009525,
+                "p": [
+                  3.0132167448558413,
+                  1.7092189821987884,
+                  -1.025
+                ],
+                "A": [
+                  3.0132167448558413,
+                  1.7092189821987884,
+                  -1.025
+                ],
+                "B": [
+                  6.013216744855841,
+                  3.9949999999999997,
+                  -1.3092189821987885
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": -0.9991265359836778,
+                "signedIncidence": -3.0161091270347398,
+                "uv": [
+                  0.5082604655349007,
+                  -0.03137001369323967
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.04078101780121157,
+                "finiteDistance": 0.04078101780121157
+              },
+              {
+                "t": 0.34282579192237905,
+                "p": [
+                  3.013332794322868,
+                  1.7088609049693144,
+                  -1.034
+                ],
+                "A": [
+                  3.013332794322868,
+                  1.7088609049693144,
+                  -1.034
+                ],
+                "B": [
+                  6.013332794322868,
+                  3.9859999999999998,
+                  -1.3088609049693143
+                ],
+                "normalA": [
+                  0,
+                  0,
+                  1
+                ],
+                "normalB": [
+                  0,
+                  1,
+                  0
+                ],
+                "unitIncidence": -0.9991265359836778,
+                "signedIncidence": -3.0161091270347398,
+                "uv": [
+                  0.5083329964517924,
+                  -0.031645457715911984
+                ],
+                "inside": false,
+                "onSegment": true,
+                "inForwardRay": true,
+                "lowerMargin": -0.04113909503068558,
+                "finiteDistance": 0.04113909503068558
+              }
+            ],
+            "firstForwardGlassPlane": [
+              3.0132167448558413,
+              1.7092189821987884,
+              -1.025
+            ]
+          },
+          "forwardDirectionGlass": {
+            "t": 2.803125609556025,
+            "p": [
+              5.021,
+              1.63,
+              -1.0339999999999998
+            ],
+            "A": [
+              5.021,
+              1.63,
+              -1.0339999999999998
+            ],
+            "B": [
+              8.021,
+              3.9859999999999998,
+              -1.23
+            ],
+            "normalA": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitIncidence": 0.7071067811865476,
+            "signedIncidence": 0.7071067811865476,
+            "uv": [
+              1.7631249999999998,
+              -0.09230769230769238
+            ],
+            "inside": false,
+            "onSegment": null,
+            "inForwardRay": true,
+            "lowerMargin": -0.1200000000000001,
+            "finiteDistance": 1.2268826349736963
+          },
+          "offsetFromOriginalEye": [
+            0.03889087296526039,
+            0,
+            -0.016109127034739767
+          ],
+          "lateralToNeutralReturn": [
+            0.03889087296526039,
+            0.0006433357441988363,
+            -0.000025733429768415306
+          ],
+          "lateralMiss": 0.03889620216793914,
+          "angleFromNeutralReturn": 0.7382701201467091,
+          "directionGapToReverseHead": 45.78287034824596,
+          "inverseError": 4.440892098500626e-16
+        }
+      ]
+    },
+    "frames": {
+      "here": {
+        "bounds": [
+          [
+            0,
+            0,
+            -6
+          ],
+          [
+            6,
+            6,
+            0
+          ]
+        ],
+        "foot": [
+          [
+            0,
+            0,
+            -6
+          ],
+          [
+            6,
+            0,
+            -6
+          ],
+          [
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "joint": [
+          "J1",
+          "J2",
+          "J3",
+          "J4"
+        ],
+        "jointNormal": [
+          0,
+          0,
+          1
+        ]
+      },
+      "next": {
+        "bounds": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            6,
+            6
+          ]
+        ],
+        "foot": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            6
+          ],
+          [
+            0,
+            0,
+            6
+          ]
+        ],
+        "joint": [
+          "J1",
+          "J4",
+          "J3",
+          "J2"
+        ],
+        "jointNormal": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "depthThree": [
+        -6,
+        -3,
+        0,
+        3,
+        6
+      ],
+      "depthHalf": [
+        -6,
+        -4.5,
+        -3,
+        -1.5,
+        0,
+        1.5,
+        3,
+        4.5,
+        6
+      ],
+      "J": [
+        {
+          "id": "J1",
+          "a": [
+            0,
+            0,
+            0
+          ],
+          "b": [
+            3,
+            5.02,
+            0.4
+          ],
+          "office": "Groundward",
+          "postOwner": null
+        },
+        {
+          "id": "J2",
+          "a": [
+            6,
+            0,
+            0
+          ],
+          "b": [
+            9,
+            5.02,
+            0.4
+          ],
+          "office": "Groundward",
+          "postOwner": null
+        },
+        {
+          "id": "J3",
+          "a": [
+            6,
+            6,
+            0
+          ],
+          "b": [
+            9,
+            5.02,
+            -5.6
+          ],
+          "office": "OVER ACROSS upper endpoint",
+          "postOwner": null
+        },
+        {
+          "id": "J4",
+          "a": [
+            0,
+            6,
+            0
+          ],
+          "b": [
+            3,
+            5.02,
+            -5.6
+          ],
+          "office": "OVER ACROSS upper endpoint",
+          "postOwner": null
+        }
+      ],
+      "candidates": [
+        {
+          "from": "J1",
+          "to": "J2",
+          "delta": [
+            6,
+            0,
+            0
+          ],
+          "signedB": [
+            6,
+            0,
+            0
+          ],
+          "length": 6,
+          "mounted": null
+        },
+        {
+          "from": "J2",
+          "to": "J3",
+          "delta": [
+            0,
+            6,
+            0
+          ],
+          "signedB": [
+            0,
+            0,
+            -6
+          ],
+          "length": 6,
+          "mounted": null
+        },
+        {
+          "from": "J3",
+          "to": "J4",
+          "delta": [
+            -6,
+            0,
+            0
+          ],
+          "signedB": [
+            -6,
+            0,
+            0
+          ],
+          "length": 6,
+          "mounted": null
+        },
+        {
+          "from": "J4",
+          "to": "J1",
+          "delta": [
+            0,
+            -6,
+            0
+          ],
+          "signedB": [
+            0,
+            0,
+            6
+          ],
+          "length": 6,
+          "mounted": null
+        }
+      ],
+      "CandidateCeiling": [
+        [
+          0,
+          1.75,
+          0
+        ],
+        [
+          6,
+          1.75,
+          0
+        ]
+      ],
+      "fixedSix": [
+        [
+          1.5,
+          0,
+          -5.5
+        ],
+        [
+          7.5,
+          6,
+          0.5
+        ]
+      ],
+      "groundJoint": [
+        3,
+        0,
+        0
+      ],
+      "ceilingTrial": [
+        3,
+        1.75,
+        0
+      ],
+      "normalizedOwner": null
+    },
+    "pitch": [
+      {
+        "native": -45,
+        "station26": 45,
+        "axisA": [
+          1,
+          0,
+          0
+        ],
+        "axisB": [
+          1,
+          0,
+          0
+        ],
+        "pivotA": [
+          3,
+          1.1,
+          -3.175
+        ],
+        "pivotB": [
+          6,
+          1.8449999999999998,
+          -0.7000000000000001
+        ],
+        "positiveConvention": "active right-handed for Gobbs/XXV, negative of archived frames.js pitch parameter",
+        "patches": {
+          "L": [
+            {
+              "a": [
+                3.1149999999999998,
+                1.0999999999999999,
+                -3.15
+              ],
+              "b": [
+                3.1149999999999998,
+                1.1176776695296635,
+                -3.157322330470336
+              ],
+              "chart": [
+                6.115,
+                1.8626776695296634,
+                -0.7176776695296635
+              ],
+              "panSignedA": 0.01767766952966343,
+              "panSignedB": 0.01767766952966343,
+              "panScalarAlongUP": 0.01767766952966343,
+              "patchNormalA": [
+                0,
+                -0.7071067811865476,
+                0.7071067811865475
+              ],
+              "patchNormalB": [
+                0,
+                0.7071067811865475,
+                0.7071067811865476
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                3.235,
+                1.0999999999999999,
+                -3.15
+              ],
+              "b": [
+                3.235,
+                1.1176776695296635,
+                -3.157322330470336
+              ],
+              "chart": [
+                6.234999999999999,
+                1.8626776695296634,
+                -0.7176776695296635
+              ],
+              "panSignedA": 0.01767766952966343,
+              "panSignedB": 0.01767766952966343,
+              "panScalarAlongUP": 0.01767766952966343,
+              "patchNormalA": [
+                0,
+                -0.7071067811865476,
+                0.7071067811865475
+              ],
+              "patchNormalB": [
+                0,
+                0.7071067811865475,
+                0.7071067811865476
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                3.235,
+                1.0999999999999999,
+                -3.03
+              ],
+              "b": [
+                3.235,
+                1.2025304832720494,
+                -3.07246951672795
+              ],
+              "chart": [
+                6.234999999999999,
+                1.9475304832720495,
+                -0.8025304832720493
+              ],
+              "panSignedA": 0.10253048327204928,
+              "panSignedB": 0.10253048327204928,
+              "panScalarAlongUP": 0.10253048327204928,
+              "patchNormalA": [
+                0,
+                -0.7071067811865476,
+                0.7071067811865475
+              ],
+              "patchNormalB": [
+                0,
+                0.7071067811865475,
+                0.7071067811865476
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                3.1149999999999998,
+                1.0999999999999999,
+                -3.03
+              ],
+              "b": [
+                3.1149999999999998,
+                1.2025304832720494,
+                -3.07246951672795
+              ],
+              "chart": [
+                6.115,
+                1.9475304832720495,
+                -0.8025304832720493
+              ],
+              "panSignedA": 0.10253048327204928,
+              "panSignedB": 0.10253048327204928,
+              "panScalarAlongUP": 0.10253048327204928,
+              "patchNormalA": [
+                0,
+                -0.7071067811865476,
+                0.7071067811865475
+              ],
+              "patchNormalB": [
+                0,
+                0.7071067811865475,
+                0.7071067811865476
+              ],
+              "inverseError": 0
+            }
+          ],
+          "R": [
+            {
+              "a": [
+                2.765,
+                1.0999999999999999,
+                -3.15
+              ],
+              "b": [
+                2.765,
+                1.1176776695296635,
+                -3.157322330470336
+              ],
+              "chart": [
+                5.765000000000001,
+                1.8626776695296634,
+                -0.7176776695296635
+              ],
+              "panSignedA": 0.01767766952966343,
+              "panSignedB": 0.01767766952966343,
+              "panScalarAlongUP": 0.01767766952966343,
+              "patchNormalA": [
+                0,
+                -0.7071067811865476,
+                0.7071067811865475
+              ],
+              "patchNormalB": [
+                0,
+                0.7071067811865475,
+                0.7071067811865476
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                2.8850000000000002,
+                1.0999999999999999,
+                -3.15
+              ],
+              "b": [
+                2.8850000000000002,
+                1.1176776695296635,
+                -3.157322330470336
+              ],
+              "chart": [
+                5.885,
+                1.8626776695296634,
+                -0.7176776695296635
+              ],
+              "panSignedA": 0.01767766952966343,
+              "panSignedB": 0.01767766952966343,
+              "panScalarAlongUP": 0.01767766952966343,
+              "patchNormalA": [
+                0,
+                -0.7071067811865476,
+                0.7071067811865475
+              ],
+              "patchNormalB": [
+                0,
+                0.7071067811865475,
+                0.7071067811865476
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                2.8850000000000002,
+                1.0999999999999999,
+                -3.03
+              ],
+              "b": [
+                2.8850000000000002,
+                1.2025304832720494,
+                -3.07246951672795
+              ],
+              "chart": [
+                5.885,
+                1.9475304832720495,
+                -0.8025304832720493
+              ],
+              "panSignedA": 0.10253048327204928,
+              "panSignedB": 0.10253048327204928,
+              "panScalarAlongUP": 0.10253048327204928,
+              "patchNormalA": [
+                0,
+                -0.7071067811865476,
+                0.7071067811865475
+              ],
+              "patchNormalB": [
+                0,
+                0.7071067811865475,
+                0.7071067811865476
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                2.765,
+                1.0999999999999999,
+                -3.03
+              ],
+              "b": [
+                2.765,
+                1.2025304832720494,
+                -3.07246951672795
+              ],
+              "chart": [
+                5.765000000000001,
+                1.9475304832720495,
+                -0.8025304832720493
+              ],
+              "panSignedA": 0.10253048327204928,
+              "panSignedB": 0.10253048327204928,
+              "panScalarAlongUP": 0.10253048327204928,
+              "patchNormalA": [
+                0,
+                -0.7071067811865476,
+                0.7071067811865475
+              ],
+              "patchNormalB": [
+                0,
+                0.7071067811865475,
+                0.7071067811865476
+              ],
+              "inverseError": 0
+            }
+          ]
+        },
+        "hipDifference": 0.042975731389140126
+      },
+      {
+        "native": 0,
+        "station26": 0,
+        "axisA": [
+          1,
+          0,
+          0
+        ],
+        "axisB": [
+          1,
+          0,
+          0
+        ],
+        "pivotA": [
+          3,
+          1.1,
+          -3.175
+        ],
+        "pivotB": [
+          6,
+          1.8449999999999998,
+          -0.7000000000000001
+        ],
+        "positiveConvention": "active right-handed for Gobbs/XXV, negative of archived frames.js pitch parameter",
+        "patches": {
+          "L": [
+            {
+              "a": [
+                3.1149999999999998,
+                1.0999999999999999,
+                -3.15
+              ],
+              "b": [
+                3.1149999999999998,
+                1.0999999999999999,
+                -3.15
+              ],
+              "chart": [
+                6.115,
+                1.8699999999999997,
+                -0.6999999999999998
+              ],
+              "panSignedA": -2.220446049250313e-16,
+              "panSignedB": -2.220446049250313e-16,
+              "panScalarAlongUP": -2.220446049250313e-16,
+              "patchNormalA": [
+                0,
+                -1,
+                0
+              ],
+              "patchNormalB": [
+                0,
+                0,
+                1
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                3.235,
+                1.0999999999999999,
+                -3.15
+              ],
+              "b": [
+                3.235,
+                1.0999999999999999,
+                -3.15
+              ],
+              "chart": [
+                6.234999999999999,
+                1.8699999999999997,
+                -0.6999999999999998
+              ],
+              "panSignedA": -2.220446049250313e-16,
+              "panSignedB": -2.220446049250313e-16,
+              "panScalarAlongUP": -2.220446049250313e-16,
+              "patchNormalA": [
+                0,
+                -1,
+                0
+              ],
+              "patchNormalB": [
+                0,
+                0,
+                1
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                3.235,
+                1.0999999999999999,
+                -3.03
+              ],
+              "b": [
+                3.235,
+                1.0999999999999999,
+                -3.03
+              ],
+              "chart": [
+                6.234999999999999,
+                1.9899999999999998,
+                -0.6999999999999998
+              ],
+              "panSignedA": -2.220446049250313e-16,
+              "panSignedB": -2.220446049250313e-16,
+              "panScalarAlongUP": -2.220446049250313e-16,
+              "patchNormalA": [
+                0,
+                -1,
+                0
+              ],
+              "patchNormalB": [
+                0,
+                0,
+                1
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                3.1149999999999998,
+                1.0999999999999999,
+                -3.03
+              ],
+              "b": [
+                3.1149999999999998,
+                1.0999999999999999,
+                -3.03
+              ],
+              "chart": [
+                6.115,
+                1.9899999999999998,
+                -0.6999999999999998
+              ],
+              "panSignedA": -2.220446049250313e-16,
+              "panSignedB": -2.220446049250313e-16,
+              "panScalarAlongUP": -2.220446049250313e-16,
+              "patchNormalA": [
+                0,
+                -1,
+                0
+              ],
+              "patchNormalB": [
+                0,
+                0,
+                1
+              ],
+              "inverseError": 0
+            }
+          ],
+          "R": [
+            {
+              "a": [
+                2.765,
+                1.0999999999999999,
+                -3.15
+              ],
+              "b": [
+                2.765,
+                1.0999999999999999,
+                -3.15
+              ],
+              "chart": [
+                5.765000000000001,
+                1.8699999999999997,
+                -0.6999999999999998
+              ],
+              "panSignedA": -2.220446049250313e-16,
+              "panSignedB": -2.220446049250313e-16,
+              "panScalarAlongUP": -2.220446049250313e-16,
+              "patchNormalA": [
+                0,
+                -1,
+                0
+              ],
+              "patchNormalB": [
+                0,
+                0,
+                1
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                2.8850000000000002,
+                1.0999999999999999,
+                -3.15
+              ],
+              "b": [
+                2.8850000000000002,
+                1.0999999999999999,
+                -3.15
+              ],
+              "chart": [
+                5.885,
+                1.8699999999999997,
+                -0.6999999999999998
+              ],
+              "panSignedA": -2.220446049250313e-16,
+              "panSignedB": -2.220446049250313e-16,
+              "panScalarAlongUP": -2.220446049250313e-16,
+              "patchNormalA": [
+                0,
+                -1,
+                0
+              ],
+              "patchNormalB": [
+                0,
+                0,
+                1
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                2.8850000000000002,
+                1.0999999999999999,
+                -3.03
+              ],
+              "b": [
+                2.8850000000000002,
+                1.0999999999999999,
+                -3.03
+              ],
+              "chart": [
+                5.885,
+                1.9899999999999998,
+                -0.6999999999999998
+              ],
+              "panSignedA": -2.220446049250313e-16,
+              "panSignedB": -2.220446049250313e-16,
+              "panScalarAlongUP": -2.220446049250313e-16,
+              "patchNormalA": [
+                0,
+                -1,
+                0
+              ],
+              "patchNormalB": [
+                0,
+                0,
+                1
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                2.765,
+                1.0999999999999999,
+                -3.03
+              ],
+              "b": [
+                2.765,
+                1.0999999999999999,
+                -3.03
+              ],
+              "chart": [
+                5.765000000000001,
+                1.9899999999999998,
+                -0.6999999999999998
+              ],
+              "panSignedA": -2.220446049250313e-16,
+              "panSignedB": -2.220446049250313e-16,
+              "panScalarAlongUP": -2.220446049250313e-16,
+              "patchNormalA": [
+                0,
+                -1,
+                0
+              ],
+              "patchNormalB": [
+                0,
+                0,
+                1
+              ],
+              "inverseError": 0
+            }
+          ]
+        },
+        "hipDifference": 0
+      },
+      {
+        "native": 45,
+        "station26": -45,
+        "axisA": [
+          1,
+          0,
+          0
+        ],
+        "axisB": [
+          1,
+          0,
+          0
+        ],
+        "pivotA": [
+          3,
+          1.1,
+          -3.175
+        ],
+        "pivotB": [
+          6,
+          1.8449999999999998,
+          -0.7000000000000001
+        ],
+        "positiveConvention": "active right-handed for Gobbs/XXV, negative of archived frames.js pitch parameter",
+        "patches": {
+          "L": [
+            {
+              "a": [
+                3.1149999999999998,
+                1.0999999999999999,
+                -3.15
+              ],
+              "b": [
+                3.1149999999999998,
+                1.0823223304703362,
+                -3.157322330470336
+              ],
+              "chart": [
+                6.115,
+                1.8626776695296634,
+                -0.6823223304703362
+              ],
+              "panSignedA": -0.017677669529663875,
+              "panSignedB": -0.017677669529663875,
+              "panScalarAlongUP": -0.017677669529663875,
+              "patchNormalA": [
+                0,
+                -0.7071067811865476,
+                -0.7071067811865475
+              ],
+              "patchNormalB": [
+                0,
+                -0.7071067811865475,
+                0.7071067811865476
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                3.235,
+                1.0999999999999999,
+                -3.15
+              ],
+              "b": [
+                3.235,
+                1.0823223304703362,
+                -3.157322330470336
+              ],
+              "chart": [
+                6.234999999999999,
+                1.8626776695296634,
+                -0.6823223304703362
+              ],
+              "panSignedA": -0.017677669529663875,
+              "panSignedB": -0.017677669529663875,
+              "panScalarAlongUP": -0.017677669529663875,
+              "patchNormalA": [
+                0,
+                -0.7071067811865476,
+                -0.7071067811865475
+              ],
+              "patchNormalB": [
+                0,
+                -0.7071067811865475,
+                0.7071067811865476
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                3.235,
+                1.0999999999999999,
+                -3.03
+              ],
+              "b": [
+                3.235,
+                0.9974695167279506,
+                -3.0724695167279505
+              ],
+              "chart": [
+                6.234999999999999,
+                1.947530483272049,
+                -0.5974695167279506
+              ],
+              "panSignedA": -0.1025304832720495,
+              "panSignedB": -0.1025304832720495,
+              "panScalarAlongUP": -0.1025304832720495,
+              "patchNormalA": [
+                0,
+                -0.7071067811865476,
+                -0.7071067811865475
+              ],
+              "patchNormalB": [
+                0,
+                -0.7071067811865475,
+                0.7071067811865476
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                3.1149999999999998,
+                1.0999999999999999,
+                -3.03
+              ],
+              "b": [
+                3.1149999999999998,
+                0.9974695167279506,
+                -3.0724695167279505
+              ],
+              "chart": [
+                6.115,
+                1.947530483272049,
+                -0.5974695167279506
+              ],
+              "panSignedA": -0.1025304832720495,
+              "panSignedB": -0.1025304832720495,
+              "panScalarAlongUP": -0.1025304832720495,
+              "patchNormalA": [
+                0,
+                -0.7071067811865476,
+                -0.7071067811865475
+              ],
+              "patchNormalB": [
+                0,
+                -0.7071067811865475,
+                0.7071067811865476
+              ],
+              "inverseError": 0
+            }
+          ],
+          "R": [
+            {
+              "a": [
+                2.765,
+                1.0999999999999999,
+                -3.15
+              ],
+              "b": [
+                2.765,
+                1.0823223304703362,
+                -3.157322330470336
+              ],
+              "chart": [
+                5.765000000000001,
+                1.8626776695296634,
+                -0.6823223304703362
+              ],
+              "panSignedA": -0.017677669529663875,
+              "panSignedB": -0.017677669529663875,
+              "panScalarAlongUP": -0.017677669529663875,
+              "patchNormalA": [
+                0,
+                -0.7071067811865476,
+                -0.7071067811865475
+              ],
+              "patchNormalB": [
+                0,
+                -0.7071067811865475,
+                0.7071067811865476
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                2.8850000000000002,
+                1.0999999999999999,
+                -3.15
+              ],
+              "b": [
+                2.8850000000000002,
+                1.0823223304703362,
+                -3.157322330470336
+              ],
+              "chart": [
+                5.885,
+                1.8626776695296634,
+                -0.6823223304703362
+              ],
+              "panSignedA": -0.017677669529663875,
+              "panSignedB": -0.017677669529663875,
+              "panScalarAlongUP": -0.017677669529663875,
+              "patchNormalA": [
+                0,
+                -0.7071067811865476,
+                -0.7071067811865475
+              ],
+              "patchNormalB": [
+                0,
+                -0.7071067811865475,
+                0.7071067811865476
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                2.8850000000000002,
+                1.0999999999999999,
+                -3.03
+              ],
+              "b": [
+                2.8850000000000002,
+                0.9974695167279506,
+                -3.0724695167279505
+              ],
+              "chart": [
+                5.885,
+                1.947530483272049,
+                -0.5974695167279506
+              ],
+              "panSignedA": -0.1025304832720495,
+              "panSignedB": -0.1025304832720495,
+              "panScalarAlongUP": -0.1025304832720495,
+              "patchNormalA": [
+                0,
+                -0.7071067811865476,
+                -0.7071067811865475
+              ],
+              "patchNormalB": [
+                0,
+                -0.7071067811865475,
+                0.7071067811865476
+              ],
+              "inverseError": 0
+            },
+            {
+              "a": [
+                2.765,
+                1.0999999999999999,
+                -3.03
+              ],
+              "b": [
+                2.765,
+                0.9974695167279506,
+                -3.0724695167279505
+              ],
+              "chart": [
+                5.765000000000001,
+                1.947530483272049,
+                -0.5974695167279506
+              ],
+              "panSignedA": -0.1025304832720495,
+              "panSignedB": -0.1025304832720495,
+              "panScalarAlongUP": -0.1025304832720495,
+              "patchNormalA": [
+                0,
+                -0.7071067811865476,
+                -0.7071067811865475
+              ],
+              "patchNormalB": [
+                0,
+                -0.7071067811865475,
+                0.7071067811865476
+              ],
+              "inverseError": 0
+            }
+          ]
+        },
+        "hipDifference": -0.04297573138914035
+      }
+    ],
+    "roomingParent": [
+      {
+        "id": "ROOMING/01",
+        "surveySource": "measurements.json#/reinspection/roomings",
+        "chartA": [
+          [
+            6.294243704427226,
+            0,
+            0.23795590084880286
+          ],
+          [
+            6.826163448243326,
+            0,
+            -0.41216823048198653
+          ],
+          [
+            6.826163448243326,
+            2.05,
+            -0.41216823048198653
+          ],
+          [
+            6.294243704427226,
+            2.05,
+            0.23795590084880286
+          ]
+        ],
+        "chartB": [
+          [
+            9.294243704427226,
+            5.257955900848803,
+            0.4
+          ],
+          [
+            9.826163448243326,
+            4.607831769518013,
+            0.4
+          ],
+          [
+            9.826163448243326,
+            4.607831769518013,
+            -1.65
+          ],
+          [
+            9.294243704427226,
+            5.257955900848803,
+            -1.65
+          ]
+        ],
+        "pivot": [
+          3,
+          1,
+          -3
+        ],
+        "pivotB": [
+          6,
+          2.0199999999999996,
+          -0.6
+        ],
+        "axisA": [
+          0,
+          1,
+          0
+        ],
+        "axisB": [
+          0,
+          0,
+          -1
+        ],
+        "deg": 0,
+        "degInverse": 0,
+        "nativeDirection": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "working": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        ],
+        "charted": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        ],
+        "local": [
+          1.3374253673305265,
+          0,
+          1.0942571187249763
+        ],
+        "localB": [
+          1.3374253673305265,
+          1.0942571187249763,
+          0
+        ],
+        "correctInverse": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "correctInverseError": 0,
+        "wrongInverse": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "wrongResidual": 0,
+        "nativeOpening": "owned first prospect",
+        "ownerLocalPost": null
+      },
+      {
+        "id": "ROOMING/02",
+        "surveySource": "measurements.json#/reinspection/roomings",
+        "chartA": [
+          [
+            4.056200738496239,
+            0,
+            1.4967588327594352
+          ],
+          [
+            4.85309470885867,
+            0,
+            1.2311275093052914
+          ],
+          [
+            4.85309470885867,
+            2.05,
+            1.2311275093052914
+          ],
+          [
+            4.056200738496239,
+            2.05,
+            1.4967588327594352
+          ]
+        ],
+        "chartB": [
+          [
+            7.056200738496239,
+            6.516758832759435,
+            0.4
+          ],
+          [
+            7.85309470885867,
+            6.251127509305291,
+            0.4
+          ],
+          [
+            7.85309470885867,
+            6.251127509305291,
+            -1.65
+          ],
+          [
+            7.056200738496239,
+            6.516758832759435,
+            -1.65
+          ]
+        ],
+        "pivot": [
+          3,
+          1,
+          -3
+        ],
+        "pivotB": [
+          6,
+          2.0199999999999996,
+          -0.6
+        ],
+        "axisA": [
+          0,
+          1,
+          0
+        ],
+        "axisB": [
+          0,
+          0,
+          -1
+        ],
+        "deg": -32.27564431457763,
+        "degInverse": 32.27564431457763,
+        "nativeDirection": [
+          0.31622776601683794,
+          0,
+          0.9486832980505138
+        ],
+        "working": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            3.4743416490252566,
+            1.63,
+            -1.576975052924229
+          ],
+          [
+            4.020794323559794,
+            1.63,
+            0.06238297067938037
+          ]
+        ],
+        "charted": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            6.4743416490252566,
+            3.4430249470757706,
+            -1.23
+          ],
+          [
+            7.020794323559794,
+            5.0823829706793795,
+            -1.23
+          ]
+        ],
+        "local": [
+          0.546452674534537,
+          0,
+          1.6393580236036094
+        ],
+        "localB": [
+          0.546452674534537,
+          1.6393580236036094,
+          0
+        ],
+        "correctInverse": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "correctInverseError": 0,
+        "wrongInverse": [
+          4.951908641600971,
+          1.63,
+          -2.5952442194927388
+        ],
+        "wrongResidual": 0.9606106376927351,
+        "nativeOpening": null,
+        "ownerLocalPost": null
+      },
+      {
+        "id": "ROOMING/03",
+        "surveySource": "measurements.json#/reinspection/roomings",
+        "chartA": [
+          [
+            0.39889646060724687,
+            0,
+            0.8171534390640474
+          ],
+          [
+            1.1331885725493385,
+            0,
+            1.2250935012540982
+          ],
+          [
+            1.1331885725493385,
+            2.05,
+            1.2250935012540982
+          ],
+          [
+            0.39889646060724687,
+            2.05,
+            0.8171534390640474
+          ]
+        ],
+        "chartB": [
+          [
+            3.3988964606072467,
+            5.837153439064047,
+            0.4
+          ],
+          [
+            4.133188572549338,
+            6.245093501254098,
+            0.4
+          ],
+          [
+            4.133188572549338,
+            6.245093501254098,
+            -1.65
+          ],
+          [
+            3.3988964606072467,
+            5.837153439064047,
+            -1.65
+          ]
+        ],
+        "pivot": [
+          3,
+          1,
+          -3
+        ],
+        "pivotB": [
+          6,
+          2.0199999999999996,
+          -0.6
+        ],
+        "axisA": [
+          0,
+          1,
+          0
+        ],
+        "axisB": [
+          0,
+          0,
+          -1
+        ],
+        "deg": -79.7651972365768,
+        "degInverse": 79.7651972365768,
+        "nativeDirection": [
+          -0.48564293117863205,
+          0,
+          0.8741572761215377
+        ],
+        "working": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            2.2715356032320515,
+            1.63,
+            -1.6887640858176935
+          ],
+          [
+            1.4323275793635057,
+            1.63,
+            -0.17818964285431171
+          ]
+        ],
+        "charted": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            5.271535603232051,
+            3.3312359141823062,
+            -1.23
+          ],
+          [
+            4.4323275793635055,
+            4.841810357145688,
+            -1.23
+          ]
+        ],
+        "local": [
+          -0.8392080238685458,
+          0,
+          1.5105744429633818
+        ],
+        "localB": [
+          -0.8392080238685458,
+          1.5105744429633818,
+          0
+        ],
+        "correctInverse": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "correctInverseError": 0,
+        "wrongInverse": [
+          6.337569340004054,
+          1.63,
+          -2.466460638852511
+        ],
+        "wrongResidual": 2.2160895817055315,
+        "nativeOpening": null,
+        "ownerLocalPost": null
+      },
+      {
+        "id": "ROOMING/04",
+        "surveySource": "measurements.json#/reinspection/roomings",
+        "chartA": [
+          [
+            -1.5930398849362701,
+            0,
+            -2.50970966215454
+          ],
+          [
+            -1.4283023314201957,
+            0,
+            -1.6860218945741672
+          ],
+          [
+            -1.4283023314201957,
+            2.05,
+            -1.6860218945741672
+          ],
+          [
+            -1.5930398849362701,
+            2.05,
+            -2.50970966215454
+          ]
+        ],
+        "chartB": [
+          [
+            1.4069601150637299,
+            2.5102903378454595,
+            0.4
+          ],
+          [
+            1.5716976685798043,
+            3.3339781054258326,
+            0.4
+          ],
+          [
+            1.5716976685798043,
+            3.3339781054258326,
+            -1.65
+          ],
+          [
+            1.4069601150637299,
+            2.5102903378454595,
+            -1.65
+          ]
+        ],
+        "pivot": [
+          3,
+          1,
+          -3
+        ],
+        "pivotB": [
+          6,
+          2.0199999999999996,
+          -0.6
+        ],
+        "axisA": [
+          0,
+          1,
+          0
+        ],
+        "axisB": [
+          0,
+          0,
+          -1
+        ],
+        "deg": -129.40066066347944,
+        "degInverse": 129.40066066347944,
+        "nativeDirection": [
+          -0.9805806756909202,
+          0,
+          0.19611613513818404
+        ],
+        "working": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            1.5291289864636197,
+            1.63,
+            -2.705825797292724
+          ],
+          [
+            -0.16534882482273883,
+            1.63,
+            -2.3669302350354524
+          ]
+        ],
+        "charted": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            4.52912898646362,
+            2.3141742027072754,
+            -1.23
+          ],
+          [
+            2.834651175177261,
+            2.653069764964547,
+            -1.23
+          ]
+        ],
+        "local": [
+          -1.6944778112863585,
+          0,
+          0.3388955622572718
+        ],
+        "localB": [
+          -1.6944778112863585,
+          0.3388955622572718,
+          0
+        ],
+        "correctInverse": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "correctInverseError": 0,
+        "wrongInverse": [
+          7.192839127421866,
+          1.63,
+          -1.2947817581464012
+        ],
+        "wrongResidual": 3.1245812464227076,
+        "nativeOpening": null,
+        "ownerLocalPost": null
+      },
+      {
+        "id": "ROOMING/05",
+        "surveySource": "measurements.json#/reinspection/roomings",
+        "chartA": [
+          [
+            0.6680723667989854,
+            0,
+            -6.9872940089130005
+          ],
+          [
+            -0.015463749014672012,
+            0,
+            -6.49905392618896
+          ],
+          [
+            -0.015463749014672012,
+            2.05,
+            -6.49905392618896
+          ],
+          [
+            0.6680723667989854,
+            2.05,
+            -6.9872940089130005
+          ]
+        ],
+        "chartB": [
+          [
+            3.6680723667989854,
+            -1.9672940089130009,
+            0.4
+          ],
+          [
+            2.984536250985328,
+            -1.4790539261889606,
+            0.4
+          ],
+          [
+            2.984536250985328,
+            -1.4790539261889606,
+            -1.65
+          ],
+          [
+            3.6680723667989854,
+            -1.9672940089130009,
+            -1.65
+          ]
+        ],
+        "pivot": [
+          3,
+          1,
+          -3
+        ],
+        "pivotB": [
+          6,
+          2.0199999999999996,
+          -0.6
+        ],
+        "axisA": [
+          0,
+          1,
+          0
+        ],
+        "axisB": [
+          0,
+          0,
+          -1
+        ],
+        "deg": 164.82708465447476,
+        "degInverse": -164.82708465447476,
+        "nativeDirection": [
+          -0.5812381937190965,
+          0,
+          -0.813733471206735
+        ],
+        "working": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            2.128142709421355,
+            1.63,
+            -4.2206002068101025
+          ],
+          [
+            1.1237427179212052,
+            1.63,
+            -5.626760194910311
+          ]
+        ],
+        "charted": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            5.128142709421355,
+            0.7993997931898971,
+            -1.23
+          ],
+          [
+            4.123742717921205,
+            -0.6067601949103114,
+            -1.23
+          ]
+        ],
+        "local": [
+          -1.0043999915001498,
+          0,
+          -1.4061599881002085
+        ],
+        "localB": [
+          -1.0043999915001498,
+          -1.4061599881002085,
+          0
+        ],
+        "correctInverse": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "correctInverseError": 0,
+        "wrongInverse": [
+          6.502761307635658,
+          1.63,
+          0.45027379221107866
+        ],
+        "wrongResidual": 3.425818401399358,
+        "nativeOpening": null,
+        "ownerLocalPost": null
+      },
+      {
+        "id": "ROOMING/06",
+        "surveySource": "measurements.json#/reinspection/roomings",
+        "chartA": [
+          [
+            5.198069686071755,
+            0,
+            -7.0626210326798144
+          ],
+          [
+            4.425987860856586,
+            0,
+            -7.393513243486316
+          ],
+          [
+            4.425987860856586,
+            2.05,
+            -7.393513243486316
+          ],
+          [
+            5.198069686071755,
+            2.05,
+            -7.0626210326798144
+          ]
+        ],
+        "chartB": [
+          [
+            8.198069686071754,
+            -2.042621032679815,
+            0.4
+          ],
+          [
+            7.425987860856586,
+            -2.3735132434863164,
+            0.4
+          ],
+          [
+            7.425987860856586,
+            -2.3735132434863164,
+            -1.65
+          ],
+          [
+            8.198069686071754,
+            -2.042621032679815,
+            -1.65
+          ]
+        ],
+        "pivot": [
+          3,
+          1,
+          -3
+        ],
+        "pivotB": [
+          6,
+          2.0199999999999996,
+          -0.6
+        ],
+        "axisA": [
+          0,
+          1,
+          0
+        ],
+        "axisB": [
+          0,
+          0,
+          -1
+        ],
+        "deg": 106.09081634885217,
+        "degInverse": -106.09081634885217,
+        "nativeDirection": [
+          0.39391929857916763,
+          0,
+          -0.9191450300180578
+        ],
+        "working": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            3.590878947868752,
+            1.63,
+            -4.3787175450270865
+          ],
+          [
+            4.271585316479955,
+            1.63,
+            -5.967032405119893
+          ]
+        ],
+        "charted": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            6.590878947868752,
+            0.641282454972913,
+            -1.23
+          ],
+          [
+            7.271585316479955,
+            -0.9470324051198933,
+            -1.23
+          ]
+        ],
+        "local": [
+          0.6807063686112031,
+          0,
+          -1.5883148600928063
+        ],
+        "localB": [
+          0.6807063686112031,
+          -1.5883148600928063,
+          0
+        ],
+        "correctInverse": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "correctInverseError": 0,
+        "wrongInverse": [
+          4.817654947524305,
+          1.63,
+          0.6324286642036774
+        ],
+        "wrongResidual": 2.7617878746958953,
+        "nativeOpening": null,
+        "ownerLocalPost": null
+      },
+      {
+        "id": "ROOMING/07",
+        "surveySource": "measurements.json#/reinspection/roomings",
+        "chartA": [
+          [
+            7.1063305502888205,
+            0,
+            -5.115289439241047
+          ],
+          [
+            6.655355136846566,
+            0,
+            -5.823965088936018
+          ],
+          [
+            6.655355136846566,
+            2.05,
+            -5.823965088936018
+          ],
+          [
+            7.1063305502888205,
+            2.05,
+            -5.115289439241047
+          ]
+        ],
+        "chartB": [
+          [
+            10.10633055028882,
+            -0.09528943924104727,
+            0.4
+          ],
+          [
+            9.655355136846566,
+            -0.8039650889360184,
+            0.4
+          ],
+          [
+            9.655355136846566,
+            -0.8039650889360184,
+            -1.65
+          ],
+          [
+            10.10633055028882,
+            -0.09528943924104727,
+            -1.65
+          ]
+        ],
+        "pivot": [
+          3,
+          1,
+          -3
+        ],
+        "pivotB": [
+          6,
+          2.0199999999999996,
+          -0.6
+        ],
+        "axisA": [
+          0,
+          1,
+          0
+        ],
+        "axisB": [
+          0,
+          0,
+          -1
+        ],
+        "deg": 71.76059915334885,
+        "degInverse": -71.76059915334885,
+        "nativeDirection": [
+          0.8436614877321074,
+          0,
+          -0.5368754921931592
+        ],
+        "working": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.265492231598161,
+            1.63,
+            -3.805313238289739
+          ],
+          [
+            5.723368882279267,
+            1.63,
+            -4.733052925086806
+          ]
+        ],
+        "charted": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            7.265492231598161,
+            1.2146867617102606,
+            -1.23
+          ],
+          [
+            8.723368882279267,
+            0.2869470749131935,
+            -1.23
+          ]
+        ],
+        "local": [
+          1.457876650681106,
+          0,
+          -0.9277396867970671
+        ],
+        "localB": [
+          1.457876650681106,
+          -0.9277396867970671,
+          0
+        ],
+        "correctInverse": [
+          4.1609359488049815,
+          1.63,
+          -2.050143314614106
+        ],
+        "correctInverseError": 4.440892098500626e-16,
+        "wrongInverse": [
+          4.040484665454402,
+          1.63,
+          -0.028146509092062733
+        ],
+        "wrongResidual": 2.025581297603764,
+        "nativeOpening": null,
+        "ownerLocalPost": null
+      },
+      {
+        "id": "ROOMING/08",
+        "surveySource": "measurements.json#/reinspection/roomings",
+        "chartA": [
+          [
+            7.543083736413579,
+            0,
+            -2.1652604214879787
+          ],
+          [
+            7.6191337630892955,
+            0,
+            -3.0018107149208504
+          ],
+          [
+            7.6191337630892955,
+            2.05,
+            -3.0018107149208504
+          ],
+          [
+            7.543083736413579,
+            2.05,
+            -2.1652604214879787
+          ]
+        ],
+        "chartB": [
+          [
+            10.543083736413578,
+            2.854739578512021,
+            0.4
+          ],
+          [
+            10.619133763089295,
+            2.018189285079149,
+            0.4
+          ],
+          [
+            10.619133763089295,
+            2.018189285079149,
+            -1.65
+          ],
+          [
+            10.543083736413578,
+            2.854739578512021,
+            -1.65
+          ]
+        ],
+        "pivot": [
+          3,
+          1,
+          -3
+        ],
+        "pivotB": [
+          6,
+          2.0199999999999996,
+          -0.6
+        ],
+        "axisA": [
+          0,
+          1,
+          0
+        ],
+        "axisB": [
+          0,
+          0,
+          -1
+        ],
+        "deg": 34.09497795476556,
+        "degInverse": -34.09497795476556,
+        "nativeDirection": [
+          0.9958932064677039,
+          0,
+          0.09053574604251853
+        ],
+        "working": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.493839809701556,
+            1.63,
+            -2.864196380936222
+          ],
+          [
+            6.214778211410643,
+            1.63,
+            -2.707747435326305
+          ]
+        ],
+        "charted": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            7.493839809701556,
+            2.1558036190637777,
+            -1.23
+          ],
+          [
+            9.214778211410643,
+            2.3122525646736944,
+            -1.23
+          ]
+        ],
+        "local": [
+          1.7209384017090867,
+          0,
+          0.15644894560991673
+        ],
+        "localB": [
+          1.7209384017090867,
+          0.15644894560991673,
+          0
+        ],
+        "correctInverse": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "correctInverseError": 0,
+        "wrongInverse": [
+          3.7774229144264213,
+          1.63,
+          -1.112335141499046
+        ],
+        "wrongResidual": 1.0131961395009639,
+        "nativeOpening": null,
+        "ownerLocalPost": null
+      }
+    ],
+    "archivedProjection": {
+      "L": [
+        {
+          "corner": [
+            3.1149999999999998,
+            1.0999999999999999,
+            -3.15
+          ],
+          "direction": [
+            -1.3850000000000002,
+            0.09999999999999987,
+            -0.15000000000000036
+          ],
+          "landings": {
+            "cap": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -5.887500000000015,
+                1.75,
+                -4.1250000000000036
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                3.1149999999999998,
+                1.0999999999999999,
+                -3.15
+              ],
+              "uv": [
+                -12.083333333333384,
+                -12.19642857142859
+              ]
+            },
+            "inclined_four": {
+              "forward": true,
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.0787878787878782,
+              "point": [
+                3.0058787878787885,
+                1.1078787878787877,
+                -3.1618181818181816
+              ],
+              "signed": -0.1627928401665769,
+              "source_corner": [
+                3.1149999999999998,
+                1.0999999999999999,
+                -3.15
+              ],
+              "uv": [
+                0.5014696969696971,
+                0.1871023323391956
+              ]
+            },
+            "lower_glass": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -5.887500000000015,
+                1.75,
+                -4.1250000000000036
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                3.1149999999999998,
+                1.0999999999999999,
+                -3.15
+              ],
+              "uv": [
+                -343.44444444444036,
+                -5.0546875000000115
+              ]
+            }
+          },
+          "native_inverse": [
+            3.1149999999999998,
+            1.0999999999999999,
+            -3.15
+          ],
+          "origin": [
+            4.5,
+            1,
+            -2.9999999999999996
+          ]
+        },
+        {
+          "corner": [
+            3.235,
+            1.0999999999999999,
+            -3.15
+          ],
+          "direction": [
+            -1.2650000000000001,
+            0.09999999999999987,
+            -0.15000000000000036
+          ],
+          "landings": {
+            "cap": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -4.987500000000013,
+                1.75,
+                -4.1250000000000036
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                3.235,
+                1.0999999999999999,
+                -3.15
+              ],
+              "uv": [
+                -12.083333333333384,
+                -10.9107142857143
+              ]
+            },
+            "inclined_four": {
+              "forward": true,
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.0787878787878782,
+              "point": [
+                3.135333333333334,
+                1.1078787878787877,
+                -3.1618181818181816
+              ],
+              "signed": -0.1627928401665769,
+              "source_corner": [
+                3.235,
+                1.0999999999999999,
+                -3.15
+              ],
+              "uv": [
+                0.5338333333333335,
+                0.1871023323391956
+              ]
+            },
+            "lower_glass": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -4.987500000000013,
+                1.75,
+                -4.1250000000000036
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                3.235,
+                1.0999999999999999,
+                -3.15
+              ],
+              "uv": [
+                -343.44444444444036,
+                -4.49218750000001
+              ]
+            }
+          },
+          "native_inverse": [
+            3.235,
+            1.0999999999999999,
+            -3.15
+          ],
+          "origin": [
+            4.5,
+            1,
+            -2.9999999999999996
+          ]
+        },
+        {
+          "corner": [
+            3.235,
+            1.0999999999999999,
+            -3.03
+          ],
+          "direction": [
+            -1.2650000000000001,
+            0.09999999999999987,
+            -0.03000000000000025
+          ],
+          "landings": {
+            "cap": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -4.987500000000013,
+                1.75,
+                -3.225000000000002
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                3.235,
+                1.0999999999999999,
+                -3.03
+              ],
+              "uv": [
+                2.9166666666666314,
+                -10.9107142857143
+              ]
+            },
+            "inclined_four": {
+              "forward": true,
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.734892787524366,
+              "point": [
+                2.305360623781677,
+                1.1734892787524362,
+                -3.052046783625731
+              ],
+              "signed": -0.1012275478853987,
+              "source_corner": [
+                3.235,
+                1.0999999999999999,
+                -3.03
+              ],
+              "uv": [
+                0.3263401559454192,
+                0.2190735072216256
+              ]
+            },
+            "lower_glass": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -4.987500000000013,
+                1.75,
+                -3.225000000000002
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                3.235,
+                1.0999999999999999,
+                -3.03
+              ],
+              "uv": [
+                -243.4444444444414,
+                -4.49218750000001
+              ]
+            }
+          },
+          "native_inverse": [
+            3.235,
+            1.0999999999999999,
+            -3.03
+          ],
+          "origin": [
+            4.5,
+            1,
+            -2.9999999999999996
+          ]
+        },
+        {
+          "corner": [
+            3.1149999999999998,
+            1.0999999999999999,
+            -3.03
+          ],
+          "direction": [
+            -1.3850000000000002,
+            0.09999999999999987,
+            -0.03000000000000025
+          ],
+          "landings": {
+            "cap": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -5.887500000000015,
+                1.75,
+                -3.225000000000002
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                3.1149999999999998,
+                1.0999999999999999,
+                -3.03
+              ],
+              "uv": [
+                2.9166666666666314,
+                -12.19642857142859
+              ]
+            },
+            "inclined_four": {
+              "forward": true,
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.734892787524366,
+              "point": [
+                2.097173489278753,
+                1.1734892787524362,
+                -3.052046783625731
+              ],
+              "signed": -0.1012275478853987,
+              "source_corner": [
+                3.1149999999999998,
+                1.0999999999999999,
+                -3.03
+              ],
+              "uv": [
+                0.2742933723196882,
+                0.2190735072216256
+              ]
+            },
+            "lower_glass": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -5.887500000000015,
+                1.75,
+                -3.225000000000002
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                3.1149999999999998,
+                1.0999999999999999,
+                -3.03
+              ],
+              "uv": [
+                -243.4444444444414,
+                -5.0546875000000115
+              ]
+            }
+          },
+          "native_inverse": [
+            3.1149999999999998,
+            1.0999999999999999,
+            -3.03
+          ],
+          "origin": [
+            4.5,
+            1,
+            -2.9999999999999996
+          ]
+        }
+      ],
+      "R": [
+        {
+          "corner": [
+            2.765,
+            1.0999999999999999,
+            -3.15
+          ],
+          "direction": [
+            -1.7349999999999999,
+            0.09999999999999987,
+            -0.15000000000000036
+          ],
+          "landings": {
+            "cap": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -8.512500000000015,
+                1.75,
+                -4.1250000000000036
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                2.765,
+                1.0999999999999999,
+                -3.15
+              ],
+              "uv": [
+                -12.083333333333384,
+                -15.946428571428587
+              ]
+            },
+            "inclined_four": {
+              "forward": true,
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.0787878787878782,
+              "point": [
+                2.6283030303030315,
+                1.1078787878787877,
+                -3.1618181818181816
+              ],
+              "signed": -0.1627928401665769,
+              "source_corner": [
+                2.765,
+                1.0999999999999999,
+                -3.15
+              ],
+              "uv": [
+                0.4070757575757579,
+                0.1871023323391956
+              ]
+            },
+            "lower_glass": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -8.512500000000015,
+                1.75,
+                -4.1250000000000036
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                2.765,
+                1.0999999999999999,
+                -3.15
+              ],
+              "uv": [
+                -343.44444444444036,
+                -6.695312500000012
+              ]
+            }
+          },
+          "native_inverse": [
+            2.765,
+            1.0999999999999999,
+            -3.15
+          ],
+          "origin": [
+            4.5,
+            1,
+            -2.9999999999999996
+          ]
+        },
+        {
+          "corner": [
+            2.8850000000000002,
+            1.0999999999999999,
+            -3.15
+          ],
+          "direction": [
+            -1.6149999999999998,
+            0.09999999999999987,
+            -0.15000000000000036
+          ],
+          "landings": {
+            "cap": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -7.612500000000015,
+                1.75,
+                -4.1250000000000036
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                2.8850000000000002,
+                1.0999999999999999,
+                -3.15
+              ],
+              "uv": [
+                -12.083333333333384,
+                -14.660714285714302
+              ]
+            },
+            "inclined_four": {
+              "forward": true,
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.0787878787878782,
+              "point": [
+                2.757757575757577,
+                1.1078787878787877,
+                -3.1618181818181816
+              ],
+              "signed": -0.1627928401665769,
+              "source_corner": [
+                2.8850000000000002,
+                1.0999999999999999,
+                -3.15
+              ],
+              "uv": [
+                0.43943939393939424,
+                0.1871023323391956
+              ]
+            },
+            "lower_glass": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -7.612500000000015,
+                1.75,
+                -4.1250000000000036
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                2.8850000000000002,
+                1.0999999999999999,
+                -3.15
+              ],
+              "uv": [
+                -343.44444444444036,
+                -6.13281250000001
+              ]
+            }
+          },
+          "native_inverse": [
+            2.8850000000000002,
+            1.0999999999999999,
+            -3.15
+          ],
+          "origin": [
+            4.5,
+            1,
+            -2.9999999999999996
+          ]
+        },
+        {
+          "corner": [
+            2.8850000000000002,
+            1.0999999999999999,
+            -3.03
+          ],
+          "direction": [
+            -1.6149999999999998,
+            0.09999999999999987,
+            -0.03000000000000025
+          ],
+          "landings": {
+            "cap": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -7.612500000000015,
+                1.75,
+                -3.225000000000002
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                2.8850000000000002,
+                1.0999999999999999,
+                -3.03
+              ],
+              "uv": [
+                2.9166666666666314,
+                -14.660714285714302
+              ]
+            },
+            "inclined_four": {
+              "forward": true,
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.734892787524366,
+              "point": [
+                1.698148148148149,
+                1.1734892787524362,
+                -3.052046783625731
+              ],
+              "signed": -0.1012275478853987,
+              "source_corner": [
+                2.8850000000000002,
+                1.0999999999999999,
+                -3.03
+              ],
+              "uv": [
+                0.17453703703703727,
+                0.2190735072216256
+              ]
+            },
+            "lower_glass": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -7.612500000000015,
+                1.75,
+                -3.225000000000002
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                2.8850000000000002,
+                1.0999999999999999,
+                -3.03
+              ],
+              "uv": [
+                -243.4444444444414,
+                -6.13281250000001
+              ]
+            }
+          },
+          "native_inverse": [
+            2.8850000000000002,
+            1.0999999999999999,
+            -3.03
+          ],
+          "origin": [
+            4.5,
+            1,
+            -2.9999999999999996
+          ]
+        },
+        {
+          "corner": [
+            2.765,
+            1.0999999999999999,
+            -3.03
+          ],
+          "direction": [
+            -1.7349999999999999,
+            0.09999999999999987,
+            -0.03000000000000025
+          ],
+          "landings": {
+            "cap": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -8.512500000000015,
+                1.75,
+                -3.225000000000002
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                2.765,
+                1.0999999999999999,
+                -3.03
+              ],
+              "uv": [
+                2.9166666666666314,
+                -15.946428571428587
+              ]
+            },
+            "inclined_four": {
+              "forward": true,
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.734892787524366,
+              "point": [
+                1.489961013645225,
+                1.1734892787524362,
+                -3.052046783625731
+              ],
+              "signed": -0.1012275478853987,
+              "source_corner": [
+                2.765,
+                1.0999999999999999,
+                -3.03
+              ],
+              "uv": [
+                0.12249025341130626,
+                0.2190735072216256
+              ]
+            },
+            "lower_glass": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -8.512500000000015,
+                1.75,
+                -3.225000000000002
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                2.765,
+                1.0999999999999999,
+                -3.03
+              ],
+              "uv": [
+                -243.4444444444414,
+                -6.695312500000012
+              ]
+            }
+          },
+          "native_inverse": [
+            2.765,
+            1.0999999999999999,
+            -3.03
+          ],
+          "origin": [
+            4.5,
+            1,
+            -2.9999999999999996
+          ]
+        }
+      ]
+    },
+    "derivedBProjection": {
+      "L": [
+        {
+          "corner": [
+            6.115,
+            1.8699999999999997,
+            -0.7
+          ],
+          "direction": [
+            -1.3849999999999998,
+            -0.15000000000000036,
+            -0.09999999999999987
+          ],
+          "landings": {
+            "cap": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -2.8875000000000117,
+                0.8949999999999958,
+                -1.35
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                6.115,
+                1.8699999999999997,
+                -0.7
+              ],
+              "uv": [
+                -12.083333333333385,
+                -12.196428571428601
+              ]
+            },
+            "inclined_four": {
+              "forward": true,
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.0787878787878782,
+              "point": [
+                6.005878787878789,
+                1.858181818181818,
+                -0.7078787878787878
+              ],
+              "signed": -0.1627928401665769,
+              "source_corner": [
+                6.115,
+                1.8699999999999997,
+                -0.7
+              ],
+              "uv": [
+                0.5014696969696973,
+                0.1871023323391956
+              ]
+            },
+            "lower_glass": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -2.8875000000000117,
+                0.8949999999999958,
+                -1.35
+              ],
+              "signed": 0.09999999999999985,
+              "source_corner": [
+                6.115,
+                1.8699999999999997,
+                -0.7
+              ],
+              "uv": [
+                -343.4444444444488,
+                -5.054687500000009
+              ]
+            }
+          },
+          "native_inverse": [
+            3.115,
+            1.0999999999999999,
+            -3.15
+          ],
+          "origin": [
+            7.5,
+            2.02,
+            -0.6000000000000001
+          ]
+        },
+        {
+          "corner": [
+            6.234999999999999,
+            1.8699999999999997,
+            -0.7
+          ],
+          "direction": [
+            -1.2650000000000006,
+            -0.15000000000000036,
+            -0.09999999999999987
+          ],
+          "landings": {
+            "cap": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -1.9875000000000167,
+                0.8949999999999958,
+                -1.35
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                6.234999999999999,
+                1.8699999999999997,
+                -0.7
+              ],
+              "uv": [
+                -12.083333333333385,
+                -10.91071428571432
+              ]
+            },
+            "inclined_four": {
+              "forward": true,
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.0787878787878782,
+              "point": [
+                6.1353333333333335,
+                1.858181818181818,
+                -0.7078787878787878
+              ],
+              "signed": -0.1627928401665769,
+              "source_corner": [
+                6.234999999999999,
+                1.8699999999999997,
+                -0.7
+              ],
+              "uv": [
+                0.5338333333333335,
+                0.1871023323391956
+              ]
+            },
+            "lower_glass": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -1.9875000000000167,
+                0.8949999999999958,
+                -1.35
+              ],
+              "signed": 0.09999999999999985,
+              "source_corner": [
+                6.234999999999999,
+                1.8699999999999997,
+                -0.7
+              ],
+              "uv": [
+                -343.4444444444488,
+                -4.492187500000011
+              ]
+            }
+          },
+          "native_inverse": [
+            3.2349999999999994,
+            1.0999999999999999,
+            -3.15
+          ],
+          "origin": [
+            7.5,
+            2.02,
+            -0.6000000000000001
+          ]
+        },
+        {
+          "corner": [
+            6.234999999999999,
+            1.9899999999999998,
+            -0.7
+          ],
+          "direction": [
+            -1.2650000000000006,
+            -0.03000000000000025,
+            -0.09999999999999987
+          ],
+          "landings": {
+            "cap": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -1.9875000000000167,
+                1.794999999999998,
+                -1.35
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                6.234999999999999,
+                1.9899999999999998,
+                -0.7
+              ],
+              "uv": [
+                2.916666666666635,
+                -10.91071428571432
+              ]
+            },
+            "inclined_four": {
+              "forward": true,
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.734892787524366,
+              "point": [
+                5.3053606237816755,
+                1.9679532163742686,
+                -0.7734892787524364
+              ],
+              "signed": -0.1012275478853987,
+              "source_corner": [
+                6.234999999999999,
+                1.9899999999999998,
+                -0.7
+              ],
+              "uv": [
+                0.32634015594541893,
+                0.21907350722162558
+              ]
+            },
+            "lower_glass": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -1.9875000000000167,
+                1.794999999999998,
+                -1.35
+              ],
+              "signed": 0.09999999999999985,
+              "source_corner": [
+                6.234999999999999,
+                1.9899999999999998,
+                -0.7
+              ],
+              "uv": [
+                -243.44444444444738,
+                -4.492187500000011
+              ]
+            }
+          },
+          "native_inverse": [
+            3.2349999999999994,
+            1.0999999999999999,
+            -3.03
+          ],
+          "origin": [
+            7.5,
+            2.02,
+            -0.6000000000000001
+          ]
+        },
+        {
+          "corner": [
+            6.115,
+            1.9899999999999998,
+            -0.7
+          ],
+          "direction": [
+            -1.3849999999999998,
+            -0.03000000000000025,
+            -0.09999999999999987
+          ],
+          "landings": {
+            "cap": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -2.8875000000000117,
+                1.794999999999998,
+                -1.35
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                6.115,
+                1.9899999999999998,
+                -0.7
+              ],
+              "uv": [
+                2.916666666666635,
+                -12.196428571428601
+              ]
+            },
+            "inclined_four": {
+              "forward": true,
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.734892787524366,
+              "point": [
+                5.097173489278753,
+                1.9679532163742686,
+                -0.7734892787524364
+              ],
+              "signed": -0.1012275478853987,
+              "source_corner": [
+                6.115,
+                1.9899999999999998,
+                -0.7
+              ],
+              "uv": [
+                0.2742933723196883,
+                0.21907350722162558
+              ]
+            },
+            "lower_glass": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -2.8875000000000117,
+                1.794999999999998,
+                -1.35
+              ],
+              "signed": 0.09999999999999985,
+              "source_corner": [
+                6.115,
+                1.9899999999999998,
+                -0.7
+              ],
+              "uv": [
+                -243.44444444444738,
+                -5.054687500000009
+              ]
+            }
+          },
+          "native_inverse": [
+            3.115,
+            1.0999999999999999,
+            -3.03
+          ],
+          "origin": [
+            7.5,
+            2.02,
+            -0.6000000000000001
+          ]
+        }
+      ],
+      "R": [
+        {
+          "corner": [
+            5.765000000000001,
+            1.8699999999999997,
+            -0.7
+          ],
+          "direction": [
+            -1.7349999999999994,
+            -0.15000000000000036,
+            -0.09999999999999987
+          ],
+          "landings": {
+            "cap": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -5.5125000000000135,
+                0.8949999999999958,
+                -1.35
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                5.765000000000001,
+                1.8699999999999997,
+                -0.7
+              ],
+              "uv": [
+                -12.083333333333385,
+                -15.946428571428607
+              ]
+            },
+            "inclined_four": {
+              "forward": true,
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.0787878787878782,
+              "point": [
+                5.628303030303032,
+                1.858181818181818,
+                -0.7078787878787878
+              ],
+              "signed": -0.1627928401665769,
+              "source_corner": [
+                5.765000000000001,
+                1.8699999999999997,
+                -0.7
+              ],
+              "uv": [
+                0.40707575757575803,
+                0.1871023323391956
+              ]
+            },
+            "lower_glass": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -5.5125000000000135,
+                0.8949999999999958,
+                -1.35
+              ],
+              "signed": 0.09999999999999985,
+              "source_corner": [
+                5.765000000000001,
+                1.8699999999999997,
+                -0.7
+              ],
+              "uv": [
+                -343.4444444444488,
+                -6.695312500000009
+              ]
+            }
+          },
+          "native_inverse": [
+            2.7650000000000006,
+            1.0999999999999999,
+            -3.15
+          ],
+          "origin": [
+            7.5,
+            2.02,
+            -0.6000000000000001
+          ]
+        },
+        {
+          "corner": [
+            5.885,
+            1.8699999999999997,
+            -0.7
+          ],
+          "direction": [
+            -1.6150000000000002,
+            -0.15000000000000036,
+            -0.09999999999999987
+          ],
+          "landings": {
+            "cap": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -4.612500000000017,
+                0.8949999999999958,
+                -1.35
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                5.885,
+                1.8699999999999997,
+                -0.7
+              ],
+              "uv": [
+                -12.083333333333385,
+                -14.660714285714326
+              ]
+            },
+            "inclined_four": {
+              "forward": true,
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.0787878787878782,
+              "point": [
+                5.7577575757575765,
+                1.858181818181818,
+                -0.7078787878787878
+              ],
+              "signed": -0.1627928401665769,
+              "source_corner": [
+                5.885,
+                1.8699999999999997,
+                -0.7
+              ],
+              "uv": [
+                0.4394393939393942,
+                0.1871023323391956
+              ]
+            },
+            "lower_glass": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -4.612500000000017,
+                0.8949999999999958,
+                -1.35
+              ],
+              "signed": 0.09999999999999985,
+              "source_corner": [
+                5.885,
+                1.8699999999999997,
+                -0.7
+              ],
+              "uv": [
+                -343.4444444444488,
+                -6.132812500000012
+              ]
+            }
+          },
+          "native_inverse": [
+            2.885,
+            1.0999999999999999,
+            -3.15
+          ],
+          "origin": [
+            7.5,
+            2.02,
+            -0.6000000000000001
+          ]
+        },
+        {
+          "corner": [
+            5.885,
+            1.9899999999999998,
+            -0.7
+          ],
+          "direction": [
+            -1.6150000000000002,
+            -0.03000000000000025,
+            -0.09999999999999987
+          ],
+          "landings": {
+            "cap": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -4.612500000000017,
+                1.794999999999998,
+                -1.35
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                5.885,
+                1.9899999999999998,
+                -0.7
+              ],
+              "uv": [
+                2.916666666666635,
+                -14.660714285714326
+              ]
+            },
+            "inclined_four": {
+              "forward": true,
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.734892787524366,
+              "point": [
+                4.698148148148149,
+                1.9679532163742686,
+                -0.7734892787524364
+              ],
+              "signed": -0.1012275478853987,
+              "source_corner": [
+                5.885,
+                1.9899999999999998,
+                -0.7
+              ],
+              "uv": [
+                0.17453703703703716,
+                0.21907350722162558
+              ]
+            },
+            "lower_glass": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -4.612500000000017,
+                1.794999999999998,
+                -1.35
+              ],
+              "signed": 0.09999999999999985,
+              "source_corner": [
+                5.885,
+                1.9899999999999998,
+                -0.7
+              ],
+              "uv": [
+                -243.44444444444738,
+                -6.132812500000012
+              ]
+            }
+          },
+          "native_inverse": [
+            2.885,
+            1.0999999999999999,
+            -3.03
+          ],
+          "origin": [
+            7.5,
+            2.02,
+            -0.6000000000000001
+          ]
+        },
+        {
+          "corner": [
+            5.765000000000001,
+            1.9899999999999998,
+            -0.7
+          ],
+          "direction": [
+            -1.7349999999999994,
+            -0.03000000000000025,
+            -0.09999999999999987
+          ],
+          "landings": {
+            "cap": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -5.5125000000000135,
+                1.794999999999998,
+                -1.35
+              ],
+              "signed": 0.09999999999999987,
+              "source_corner": [
+                5.765000000000001,
+                1.9899999999999998,
+                -0.7
+              ],
+              "uv": [
+                2.916666666666635,
+                -15.946428571428607
+              ]
+            },
+            "inclined_four": {
+              "forward": true,
+              "inside": true,
+              "on_segment": false,
+              "parameter": 1.734892787524366,
+              "point": [
+                4.489961013645226,
+                1.9679532163742686,
+                -0.7734892787524364
+              ],
+              "signed": -0.1012275478853987,
+              "source_corner": [
+                5.765000000000001,
+                1.9899999999999998,
+                -0.7
+              ],
+              "uv": [
+                0.1224902534113066,
+                0.21907350722162558
+              ]
+            },
+            "lower_glass": {
+              "forward": true,
+              "inside": false,
+              "on_segment": false,
+              "parameter": 7.50000000000001,
+              "point": [
+                -5.5125000000000135,
+                1.794999999999998,
+                -1.35
+              ],
+              "signed": 0.09999999999999985,
+              "source_corner": [
+                5.765000000000001,
+                1.9899999999999998,
+                -0.7
+              ],
+              "uv": [
+                -243.44444444444738,
+                -6.695312500000009
+              ]
+            }
+          },
+          "native_inverse": [
+            2.7650000000000006,
+            1.0999999999999999,
+            -3.03
+          ],
+          "origin": [
+            7.5,
+            2.02,
+            -0.6000000000000001
+          ]
+        }
+      ]
+    },
+    "independentOwnerB": null,
+    "mountedCeiling": null,
+    "ownerMatesA": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "ownerMatesB": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "returnFocusOtherRoute": null,
+    "distinctions": [
+      {
+        "id": "slope",
+        "value": 0.04,
+        "unit": "dimensionless",
+        "address": "Human closing PRINT § TWO.3",
+        "support": "direct neutral E to trial ceiling"
+      },
+      {
+        "id": "ceiling_shortfall_Z_minus_ONE",
+        "value": 0.04,
+        "unit": "EX-TENT",
+        "axis": "A +Y / B −Z′",
+        "address": "Human closing PRINT § TWO.3"
+      },
+      {
+        "id": "table_stock_thickness",
+        "value": 0.04,
+        "unit": "EX-TENT",
+        "axis": "A +Y / B −Z′",
+        "address": "source-world.json#/stock/cb:table/bounds"
+      },
+      {
+        "id": "normalized_U_window",
+        "endpoints": [
+          0.48,
+          0.52
+        ],
+        "value": 0.04,
+        "unit": "normalized",
+        "address": "U13 Workshop center framing station 24–28"
+      },
+      {
+        "id": "three_contact_intervals",
+        "value": 0.04,
+        "count": 3,
+        "unit": "EX-TENT",
+        "axis": "ordered patch edges A X/Z, B X′/Y′",
+        "address": "body-witness.json#/contactPatches",
+        "support": "equal subdivision only"
+      },
+      {
+        "id": "cubical_axes",
+        "count": 3,
+        "value": 0.04,
+        "unit": "appointed EX-TENT",
+        "address": "Supplement ONE deterministic extent and .04 CUBICAL locality",
+        "datum": null
+      },
+      {
+        "id": "collar_center",
+        "address": "previous Collar and Valve signed comparison",
+        "ownerJoin": null
+      },
+      {
+        "id": "ribbon_seam",
+        "address": "operating-witness.json assembly Ribbon 24–27–30",
+        "width": 0.12,
+        "thickness": 0.02,
+        "loadedMate": null
+      },
+      {
+        "id": "bottom_post",
+        "address": "Human closing PRINT § THREE",
+        "values": [
+          0.4,
+          0.04
+        ],
+        "installedGeometry": null
+      }
+    ]
+  }
+}
