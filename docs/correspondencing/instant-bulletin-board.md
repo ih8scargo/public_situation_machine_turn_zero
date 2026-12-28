@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Eight Doors · ba8366d1 delta and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ddb1401a129a7b86531be0639132cc5b2c9d176e/docs/correspondencing/it-work-mobs-cr293-eight-doors-runtime-2026-12-28.md). Direct TURN choices available. Only 01 offers an opening. Pocketing pairs held. SOUNDING held.
+
 December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Bodily bearings · 901a44e9 delta and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a24f7b681a60d503f3edd031f994ced74ababf3c/docs/correspondencing/it-work-mobs-cr293-bodily-bearings-runtime-2026-12-28.md). Centered preview verified. Direct prospective TURN choices open. SOUNDING held.
 
 December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 THROUGH CENTER · 81302a55 delta and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bb4bb15f3b484e54499be671f531bac7ef71b5b8/docs/correspondencing/it-work-mobs-cr293-through-center-runtime-2026-12-28.md). OAG timing repair verified. Center comparison detached. Road support NIL. SOUNDING held.
