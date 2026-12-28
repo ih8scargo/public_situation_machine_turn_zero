@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Inaugural Holding · f32688f4 replay and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f9f3f84a3b3606b08d08045926b2998f81f483b/docs/correspondencing/it-work-mobs-cr293-inaugural-holding-runtime-2026-12-28.md). Come Aboard restores acknowledgment. Second registration and TURN TWO readiness open. SOUNDING held.
+
 December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 1.750 Elevations · b856ed39 replay and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b39564d590479137dd329da2f71b6b0c67cc22c5/docs/correspondencing/it-work-mobs-cr293-1750-elevations-runtime-2026-12-28.md). FIVE targets 1.630. Parallel 1.750 trial crosses ONE–TWO. Ceiling open. SOUNDING held.
 
 December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Gallery Bearings · be6262be and a246f4ed replay and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8787432d6f0392a229341aa0d0a46a6d1a97963e/docs/correspondencing/it-work-mobs-cr293-gallery-bearings-runtime-2026-12-28.md). Six exact returns to /02. Both Screen edges behind /05. SOUNDING held.
