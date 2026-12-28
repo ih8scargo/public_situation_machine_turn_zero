@@ -1,0 +1,1847 @@
+{
+  "sources": {
+    "gobbs": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0b9a387842f7af14934c3fb6503c37db5c9817fd/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-through-center-return.md",
+    "xxvi": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8cba7247bf3c111e6e048e4bcec22dce190fabb2/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr293-through-center-return-xxvi.md",
+    "xxv": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c634998533b937a2e34965ae568511c0713f3a04/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr293-xxv-center-return.md",
+    "inspect": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a7b6ee688272cf9615ba41c286204065982b13c7/docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/center/README.md",
+    "it": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bb4bb15f3b484e54499be671f531bac7ef71b5b8/docs/correspondencing/it-work-mobs-cr293-through-center-runtime-2026-12-28.md",
+    "bodily": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/425c4705459f377e317b1b8285a87b3ed5b82508/lib/public_situation_machine_turn_zero/architecture/at_rest_centered_course.ex",
+    "current": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/901a44e96e7cf1273101d68d0ddd0aca0a58029d/lib/public_situation_machine_turn_zero/architecture/at_rest_centered_course.ex",
+    "cage": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/901a44e96e7cf1273101d68d0ddd0aca0a58029d/lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex",
+    "table": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/901a44e96e7cf1273101d68d0ddd0aca0a58029d/lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+    "stanchion": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/901a44e96e7cf1273101d68d0ddd0aca0a58029d/lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex",
+    "survey": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c3d3cfc3a03a72b870e5b11dcdad8b3fd203e4b/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/groundward-reciprocal-return.md",
+    "board": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md",
+    "manifold": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/901a44e96e7cf1273101d68d0ddd0aca0a58029d/lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+    "unit": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/901a44e96e7cf1273101d68d0ddd0aca0a58029d/lib/public_situation_machine_turn_zero/workshop/one_cubical_doorway.ex",
+    "civic": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/901a44e96e7cf1273101d68d0ddd0aca0a58029d/lib/public_situation_machine_turn_zero/architecture/civic_instrument.ex",
+    "world": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/901a44e96e7cf1273101d68d0ddd0aca0a58029d/docs/architecture/inspectioning/machine-atlas/source-world.json",
+    "seat": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6bc9349c8da0881a55b7d635030e1b2ad9a02072/docs/correspondencing/cr291-recommissioning-sacral-175-seat-back-175-w-m-twelve-thirteen-seventh-ninth-all-seven-2026-12-26.md",
+    "hip": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/30b48560173fe5d985ff79b326ec81511291a046/docs/correspondencing/cr292-conjoint-sacral-hip-reliable-eye-suspended-framing-re-cupping-four-02s-all-eight-2026-12-27.md",
+    "civicData": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/901a44e96e7cf1273101d68d0ddd0aca0a58029d/priv/grounding/eighteenth/civic-registration.json",
+    "inspectionGeom": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a7b6ee688272cf9615ba41c286204065982b13c7/docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/center/geometry.json",
+    "ordinaryGeom": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8cba7247bf3c111e6e048e4bcec22dce190fabb2/docs/architecture/inspectioning/machine-atlas/cr290/general-geometry/cr293-through-center-ordinary.json",
+    "print": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/21d30b0b5c5b0d9313bebdeca2e222146712a2a7/docs/correspondencing/cr293-01-within-along-with-09-bodily-bearings-turn-two-all-eight-2026-12-28.md",
+    "prior": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0bc20e2d6c98eb1e103142021a7dbd4a5ecb41b1/docs/correspondencing/projectioning-mobs/cr293-through-center-26/return.md"
+  },
+  "cut": {
+    "executable": "901a44e96e7cf1273101d68d0ddd0aca0a58029d",
+    "seal": "0b9a387842f7af14934c3fb6503c37db5c9817fd",
+    "immediateBackout": {
+      "executable": "81302a558185ba4ff9c4ec209cb824b12f8a2e12",
+      "seal": "59c4295d9c12abaed82016f829c43ff77f6b46cf"
+    },
+    "route": "/machine/at-rest"
+  },
+  "identity": {
+    "id": "P/centered-.010/PRETEND",
+    "parent": "curved-SEAM/halfSections/0→1 · same P in every row",
+    "scope": "same detached occurrence; no transferable material identity demonstrated",
+    "owner": null,
+    "FIRST": null,
+    "File": null,
+    "TERM": null,
+    "TURN": null,
+    "sourceRevision": "901a44e96e7cf1273101d68d0ddd0aca0a58029d",
+    "parts": [
+      {
+        "id": "P−",
+        "s": [
+          -0.005,
+          0
+        ],
+        "signedOffset": -0.005,
+        "amount": 0.005
+      },
+      {
+        "id": "P+",
+        "s": [
+          0,
+          0.005
+        ],
+        "signedOffset": 0.005,
+        "amount": 0.005
+      }
+    ]
+  },
+  "layouts": {
+    "within": {
+      "starts": -0.045,
+      "ends": 0.045,
+      "components": [
+        [
+          -0.045,
+          -0.005,
+          "W/H .040"
+        ],
+        [
+          -0.005,
+          0,
+          "P− .005"
+        ],
+        [
+          0,
+          0.005,
+          "P+ .005"
+        ],
+        [
+          0.005,
+          0.045,
+          "W/O .040"
+        ]
+      ],
+      "baseExcludesPurchase": 0.08,
+      "onlyOnce": 0.09
+    },
+    "along": {
+      "starts": -0.05,
+      "ends": 0.05,
+      "components": [
+        [
+          -0.05,
+          -0.005,
+          "S/H .045"
+        ],
+        [
+          -0.005,
+          0,
+          "P− .005"
+        ],
+        [
+          0,
+          0.005,
+          "P+ .005"
+        ],
+        [
+          0.005,
+          0.05,
+          "S/O .045"
+        ]
+      ],
+      "baseExcludesPurchase": 0.09,
+      "onlyOnce": 0.1
+    },
+    "nested": {
+      "starts": -0.045,
+      "ends": 0.045,
+      "components": [
+        [
+          -0.045,
+          -0.02,
+          ".025"
+        ],
+        [
+          -0.02,
+          -0.005,
+          ".015"
+        ],
+        [
+          -0.005,
+          0,
+          "P− .005"
+        ],
+        [
+          0,
+          0.005,
+          "P+ .005"
+        ],
+        [
+          0.005,
+          0.02,
+          ".015"
+        ],
+        [
+          0.02,
+          0.045,
+          ".025"
+        ]
+      ],
+      "seam": [
+        -0.02,
+        0.02
+      ],
+      "basis": "axial nested trial, distinct from the finite parallel faces"
+    }
+  },
+  "P": [
+    3,
+    1.5465197123293954,
+    -1.4957763820213803
+  ],
+  "PB": [
+    6,
+    3.5242236179786195,
+    -1.1465197123293955
+  ],
+  "d": [
+    0,
+    -0.688646456533651,
+    -0.7250972747870773
+  ],
+  "dB": [
+    0,
+    -0.7250972747870773,
+    0.688646456533651
+  ],
+  "half": {
+    "A": [
+      [
+        3,
+        1.890842940596221,
+        -1.1332277446278416
+      ],
+      [
+        3,
+        1.5465197123293954,
+        -1.4957763820213803
+      ],
+      [
+        3,
+        1.2021964840625698,
+        -1.858325019414919
+      ]
+    ],
+    "B": [
+      [
+        6,
+        3.8867722553721578,
+        -1.4908429405962211
+      ],
+      [
+        6,
+        3.5242236179786195,
+        -1.1465197123293955
+      ],
+      [
+        6,
+        3.1616749805850803,
+        -0.8021964840625698
+      ]
+    ],
+    "oldForward": [
+      [
+        3,
+        1.5465197123293954,
+        -1.4957763820213803
+      ],
+      [
+        3,
+        0.8578732557957445,
+        -2.2208736568084575
+      ]
+    ],
+    "back": [
+      [
+        3,
+        1.2021964840625698,
+        -1.858325019414919
+      ],
+      [
+        3,
+        1.5465197123293954,
+        -1.4957763820213803
+      ],
+      [
+        3,
+        1.890842940596221,
+        -1.1332277446278416
+      ]
+    ]
+  },
+  "priceMarks": [
+    {
+      "address": 0.455,
+      "s": -0.044999999999999984,
+      "point": [
+        3,
+        1.5775088028734097,
+        -1.4631470046559618
+      ],
+      "B": [
+        6,
+        3.5568529953440375,
+        -1.1775088028734095
+      ],
+      "ceilingY": 1.295
+    },
+    {
+      "address": 0.48,
+      "s": -0.020000000000000018,
+      "point": [
+        3,
+        1.5602926414600684,
+        -1.4812744365256387
+      ],
+      "B": [
+        6,
+        3.538725563474361,
+        -1.1602926414600683
+      ],
+      "ceilingY": 1.27
+    },
+    {
+      "address": 0.495,
+      "s": -0.0050000000000000044,
+      "point": [
+        3,
+        1.5499629446120637,
+        -1.492150895647445
+      ],
+      "B": [
+        6,
+        3.527849104352555,
+        -1.1499629446120636
+      ],
+      "ceilingY": 1.255
+    },
+    {
+      "address": 0.5,
+      "s": 0,
+      "point": [
+        3,
+        1.5465197123293954,
+        -1.4957763820213803
+      ],
+      "B": [
+        6,
+        3.5242236179786195,
+        -1.1465197123293955
+      ],
+      "ceilingY": 1.25
+    },
+    {
+      "address": 0.505,
+      "s": 0.0050000000000000044,
+      "point": [
+        3,
+        1.5430764800467272,
+        -1.4994018683953156
+      ],
+      "B": [
+        6,
+        3.520598131604684,
+        -1.143076480046727
+      ],
+      "ceilingY": 1.245
+    },
+    {
+      "address": 0.52,
+      "s": 0.020000000000000018,
+      "point": [
+        3,
+        1.5327467831987225,
+        -1.5102783275171219
+      ],
+      "B": [
+        6,
+        3.5097216724828777,
+        -1.1327467831987224
+      ],
+      "ceilingY": 1.23
+    },
+    {
+      "address": 0.545,
+      "s": 0.04500000000000004,
+      "point": [
+        3,
+        1.5155306217853812,
+        -1.5284057593867988
+      ],
+      "B": [
+        6,
+        3.4915942406132006,
+        -1.115530621785381
+      ],
+      "ceilingY": 1.205
+    }
+  ],
+  "physical": {
+    "sourceSquare": [
+      [
+        1,
+        2.4,
+        -1
+      ],
+      [
+        5,
+        2.4,
+        -1
+      ],
+      [
+        5,
+        2.4,
+        -5
+      ],
+      [
+        1,
+        2.4,
+        -5
+      ]
+    ],
+    "sourceSquareB": [
+      [
+        4,
+        4.02,
+        -2
+      ],
+      [
+        8,
+        4.02,
+        -2
+      ],
+      [
+        8,
+        0.019999999999999574,
+        -2
+      ],
+      [
+        4,
+        0.019999999999999574,
+        -2
+      ]
+    ],
+    "n": [
+      0,
+      1,
+      0
+    ],
+    "nB": [
+      0,
+      0,
+      -1
+    ],
+    "signed": -0.688646456533651,
+    "lineNormals": {
+      "S_E_A_M": {
+        "thickness": 0.04,
+        "along": 0.05808495726724964,
+        "faces": [
+          {
+            "offset": 0.02,
+            "outward": [
+              0,
+              1,
+              0
+            ],
+            "outwardB": [
+              0,
+              0,
+              -1
+            ],
+            "s": -0.02904247863362482,
+            "normalizedAddress": 0.4709575213663752,
+            "hit": [
+              3,
+              1.5665197123293955,
+              -1.474717759911077
+            ],
+            "hitB": [
+              6,
+              3.5452822400889223,
+              -1.1665197123293956
+            ],
+            "incidence": -0.688646456533651,
+            "reverseIncidence": 0.688646456533651,
+            "margin": 1.9789413778896967,
+            "bounds": [
+              [
+                1,
+                1.5665197123293955,
+                0.5042236179786197
+              ],
+              [
+                5,
+                1.5665197123293955,
+                0.5042236179786197
+              ],
+              [
+                5,
+                1.5665197123293955,
+                -3.49577638202138
+              ],
+              [
+                1,
+                1.5665197123293955,
+                -3.49577638202138
+              ]
+            ],
+            "inside": true
+          },
+          {
+            "offset": -0.02,
+            "outward": [
+              0,
+              -1,
+              0
+            ],
+            "outwardB": [
+              0,
+              0,
+              1
+            ],
+            "s": 0.02904247863362482,
+            "normalizedAddress": 0.5290424786336249,
+            "hit": [
+              3,
+              1.5265197123293954,
+              -1.5168350041316836
+            ],
+            "hitB": [
+              6,
+              3.5031649958683158,
+              -1.1265197123293955
+            ],
+            "incidence": 0.688646456533651,
+            "reverseIncidence": -0.688646456533651,
+            "margin": 1.9789413778896967,
+            "bounds": [
+              [
+                1,
+                1.5265197123293954,
+                -3.49577638202138
+              ],
+              [
+                5,
+                1.5265197123293954,
+                -3.49577638202138
+              ],
+              [
+                5,
+                1.5265197123293954,
+                0.5042236179786197
+              ],
+              [
+                1,
+                1.5265197123293954,
+                0.5042236179786197
+              ]
+            ],
+            "inside": true
+          }
+        ],
+        "actualSupport": null
+      },
+      "purchase": {
+        "thickness": 0.01,
+        "along": 0.01452123931681241,
+        "faces": [
+          {
+            "offset": 0.005,
+            "outward": [
+              0,
+              1,
+              0
+            ],
+            "outwardB": [
+              0,
+              0,
+              -1
+            ],
+            "s": -0.007260619658406205,
+            "normalizedAddress": 0.4927393803415938,
+            "hit": [
+              3,
+              1.5515197123293953,
+              -1.4905117264938046
+            ],
+            "hitB": [
+              6,
+              3.529488273506195,
+              -1.1515197123293954
+            ],
+            "incidence": -0.688646456533651,
+            "reverseIncidence": 0.688646456533651,
+            "margin": 1.9947353444724243,
+            "bounds": [
+              [
+                1,
+                1.5515197123293956,
+                0.5042236179786197
+              ],
+              [
+                5,
+                1.5515197123293956,
+                0.5042236179786197
+              ],
+              [
+                5,
+                1.5515197123293956,
+                -3.49577638202138
+              ],
+              [
+                1,
+                1.5515197123293956,
+                -3.49577638202138
+              ]
+            ],
+            "inside": true
+          },
+          {
+            "offset": -0.005,
+            "outward": [
+              0,
+              -1,
+              0
+            ],
+            "outwardB": [
+              0,
+              0,
+              1
+            ],
+            "s": 0.007260619658406205,
+            "normalizedAddress": 0.5072606196584062,
+            "hit": [
+              3,
+              1.5415197123293956,
+              -1.501041037548956
+            ],
+            "hitB": [
+              6,
+              3.518958962451044,
+              -1.1415197123293956
+            ],
+            "incidence": 0.688646456533651,
+            "reverseIncidence": -0.688646456533651,
+            "margin": 1.9947353444724243,
+            "bounds": [
+              [
+                1,
+                1.5415197123293953,
+                -3.49577638202138
+              ],
+              [
+                5,
+                1.5415197123293953,
+                -3.49577638202138
+              ],
+              [
+                5,
+                1.5415197123293953,
+                0.5042236179786197
+              ],
+              [
+                1,
+                1.5415197123293953,
+                0.5042236179786197
+              ]
+            ],
+            "inside": true
+          }
+        ],
+        "actualSupport": null
+      }
+    },
+    "parallel": {
+      "d": [
+        1,
+        0,
+        0
+      ],
+      "signed": 0,
+      "distinctPlanes": true
+    },
+    "grazing": {
+      "signed": -0.005,
+      "along": 2,
+      "insideFiniteSpan": false
+    },
+    "outside": {
+      "x": 5.01,
+      "margin": -0.01,
+      "sameSignedDepth": true
+    },
+    "reversed": {
+      "d": [
+        0,
+        0.688646456533651,
+        0.7250972747870773
+      ],
+      "signed": 0.688646456533651,
+      "sameHitsReverseOrder": true,
+      "allowedSide": null
+    }
+  },
+  "overlap": {
+    "preceding": 0.03262995481436111,
+    "succeeding": 0.05531277656615167,
+    "shortfall": 0.01237004518563889,
+    "excess": 0.01031277656615167,
+    "remainder": 0.00031277656615166793
+  },
+  "elevations": [
+    {
+      "y": 1.17,
+      "ceilingAddress": 0.5800000000000001,
+      "s": 0.5467532850232516,
+      "centered": [
+        3,
+        1.17,
+        -1.8922256989726223
+      ],
+      "B": [
+        6,
+        3.1277743010273773,
+        -0.7699999999999999
+      ],
+      "withinCentered": false,
+      "verticalThroughP": [
+        3,
+        1.17,
+        -1.4957763820213803
+      ],
+      "cobVertical": [
+        3,
+        1.17,
+        -2.5
+      ]
+    },
+    {
+      "y": 1.23,
+      "ceilingAddress": 0.52,
+      "s": 0.4596258491223771,
+      "centered": [
+        3,
+        1.23,
+        -1.8290498326417124
+      ],
+      "B": [
+        6,
+        3.190950167358287,
+        -0.83
+      ],
+      "withinCentered": true,
+      "verticalThroughP": [
+        3,
+        1.23,
+        -1.4957763820213803
+      ],
+      "cobVertical": [
+        3,
+        1.23,
+        -2.5
+      ]
+    },
+    {
+      "y": 1.245,
+      "ceilingAddress": 0.5049999999999999,
+      "s": 0.4378439901471583,
+      "centered": [
+        3,
+        1.245,
+        -1.8132558660589848
+      ],
+      "B": [
+        6,
+        3.2067441339410148,
+        -0.8450000000000001
+      ],
+      "withinCentered": true,
+      "verticalThroughP": [
+        3,
+        1.245,
+        -1.4957763820213803
+      ],
+      "cobVertical": [
+        3,
+        1.245,
+        -2.5
+      ]
+    },
+    {
+      "y": 1.25,
+      "ceilingAddress": 0.5,
+      "s": 0.4305833704887522,
+      "centered": [
+        3,
+        1.25,
+        -1.807991210531409
+      ],
+      "B": [
+        6,
+        3.2120087894685905,
+        -0.85
+      ],
+      "withinCentered": true,
+      "verticalThroughP": [
+        3,
+        1.25,
+        -1.4957763820213803
+      ],
+      "cobVertical": [
+        3,
+        1.25,
+        -2.5
+      ]
+    },
+    {
+      "y": 1.255,
+      "ceilingAddress": 0.4950000000000001,
+      "s": 0.4233227508303462,
+      "centered": [
+        3,
+        1.255,
+        -1.8027265550038334
+      ],
+      "B": [
+        6,
+        3.217273444996166,
+        -0.8549999999999999
+      ],
+      "withinCentered": true,
+      "verticalThroughP": [
+        3,
+        1.255,
+        -1.4957763820213803
+      ],
+      "cobVertical": [
+        3,
+        1.255,
+        -2.5
+      ]
+    },
+    {
+      "y": 1.27,
+      "ceilingAddress": 0.48,
+      "s": 0.40154089185512737,
+      "centered": [
+        3,
+        1.27,
+        -1.7869325884211058
+      ],
+      "B": [
+        6,
+        3.2330674115788938,
+        -0.87
+      ],
+      "withinCentered": true,
+      "verticalThroughP": [
+        3,
+        1.27,
+        -1.4957763820213803
+      ],
+      "cobVertical": [
+        3,
+        1.27,
+        -2.5
+      ]
+    },
+    {
+      "y": 1.275,
+      "ceilingAddress": 0.4750000000000001,
+      "s": 0.39428027219672135,
+      "centered": [
+        3,
+        1.275,
+        -1.78166793289353
+      ],
+      "B": [
+        6,
+        3.2383320671064695,
+        -0.8749999999999999
+      ],
+      "withinCentered": true,
+      "verticalThroughP": [
+        3,
+        1.275,
+        -1.4957763820213803
+      ],
+      "cobVertical": [
+        3,
+        1.275,
+        -2.5
+      ]
+    },
+    {
+      "y": 1.32,
+      "ceilingAddress": 0.42999999999999994,
+      "s": 0.3289346952710653,
+      "centered": [
+        3,
+        1.32,
+        -1.7342860331453473
+      ],
+      "B": [
+        6,
+        3.2857139668546522,
+        -0.92
+      ],
+      "withinCentered": true,
+      "verticalThroughP": [
+        3,
+        1.32,
+        -1.4957763820213803
+      ],
+      "cobVertical": [
+        3,
+        1.32,
+        -2.5
+      ]
+    }
+  ],
+  "protectedCOB": {
+    "A": [
+      3,
+      0.52,
+      -2.5
+    ],
+    "B": [
+      6,
+      2.5199999999999996,
+      -0.1200000000000001
+    ],
+    "actual": null
+  },
+  "body": {
+    "neutral": {
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "sacral": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "XT": [
+        3.187101451878825,
+        1.18,
+        -3.121679772085675
+      ],
+      "YT": [
+        2.842418738324553,
+        1.18,
+        -3.0609029099022496
+      ],
+      "mid": [
+        3.014760095101689,
+        1.18,
+        -3.091291340993962
+      ],
+      "seatToMid": [
+        0.014760095101689075,
+        0.17999999999999994,
+        -0.09129134099396197
+      ],
+      "planVector": [
+        0.014760095101689075,
+        0,
+        -0.09129134099396197
+      ],
+      "planDistance": 0.09247685844516318,
+      "length": 0.3499999999999994,
+      "hipDirection": [
+        -0.984807753012208,
+        0,
+        0.17364817766692958
+      ],
+      "incidenceToDetachedWorldUp": 0,
+      "planResidualVsNativeMinusZ": [
+        0.014760095101689075,
+        0,
+        -0.0012913409939619702
+      ],
+      "planResidualVsSameUnitBearing": [
+        0.0003953277265112636,
+        0,
+        -0.00244510608073098
+      ],
+      "B": {
+        "seat": [
+          6,
+          2.0199999999999996,
+          -0.6
+        ],
+        "sacral": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "XT": [
+          6.187101451878825,
+          1.8983202279143248,
+          -0.7799999999999999
+        ],
+        "YT": [
+          5.842418738324553,
+          1.95909709009775,
+          -0.7799999999999999
+        ],
+        "mid": [
+          6.014760095101689,
+          1.9287086590060376,
+          -0.7799999999999999
+        ],
+        "hipDirection": [
+          -0.984807753012208,
+          0.17364817766692958,
+          0
+        ],
+        "plan": [
+          0.014760095101689075,
+          -0.09129134099396197,
+          0
+        ],
+        "vector": [
+          0.014760095101689075,
+          -0.09129134099396197,
+          -0.17999999999999994
+        ]
+      }
+    },
+    "tilted": {
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "sacral": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "XT": [
+        3.187101451878825,
+        1.1942716372275552,
+        -3.1938654477622923
+      ],
+      "YT": [
+        2.842418738324553,
+        1.2372473686166954,
+        -3.150889716373152
+      ],
+      "mid": [
+        3.014760095101689,
+        1.2157595029221253,
+        -3.172377582067722
+      ],
+      "seatToMid": [
+        0.014760095101689075,
+        0.2157595029221253,
+        -0.17237758206772202
+      ],
+      "planVector": [
+        0.014760095101689075,
+        0,
+        -0.17237758206772202
+      ],
+      "planDistance": 0.17300835588758465,
+      "length": 0.3499999999999993,
+      "hipDirection": [
+        -0.9848077530122085,
+        0.12278780396897204,
+        0.12278780396897204
+      ],
+      "incidenceToDetachedWorldUp": 0.12278780396897204,
+      "planResidualVsNativeMinusZ": [
+        0.014760095101689075,
+        0,
+        -0.08237758206772203
+      ],
+      "planResidualVsSameUnitBearing": [
+        0.007081803770979161,
+        0,
+        -0.0827057144489379
+      ],
+      "B": {
+        "seat": [
+          6,
+          2.0199999999999996,
+          -0.6
+        ],
+        "sacral": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "XT": [
+          6.187101451878825,
+          1.8261345522377073,
+          -0.7942716372275552
+        ],
+        "YT": [
+          5.842418738324553,
+          1.8691102836268474,
+          -0.8372473686166954
+        ],
+        "mid": [
+          6.014760095101689,
+          1.8476224179322775,
+          -0.8157595029221253
+        ],
+        "hipDirection": [
+          -0.9848077530122085,
+          0.12278780396897204,
+          -0.12278780396897204
+        ],
+        "plan": [
+          0.014760095101689075,
+          -0.17237758206772202,
+          0
+        ],
+        "vector": [
+          0.014760095101689075,
+          -0.17237758206772202,
+          -0.2157595029221253
+        ]
+      }
+    },
+    "pitchDegrees": -45,
+    "inverse": [
+      [
+        3.187101451878825,
+        1.1800000000000002,
+        -3.121679772085675
+      ],
+      [
+        2.842418738324553,
+        1.1800000000000002,
+        -3.0609029099022496
+      ]
+    ],
+    "delta": 0.0024768584451631825,
+    "halfDelta": 0.0012384292225815913,
+    "subtract": 0.08247685844516318,
+    "add": 0.10247685844516317,
+    "rise": 0.042975731389140126,
+    "pitchExcess": 0.002975731389140125,
+    "pitchExcessMinusDelta": 0.0004988729439769427,
+    "contactParameter": 0.8313613664635202,
+    "contact": [
+      2.900545560141991,
+      1.23,
+      -3.1581370849898476
+    ],
+    "contactB": [
+      5.900545560141991,
+      1.861862915010152,
+      -0.83
+    ],
+    "mount": null
+  },
+  "survey": {
+    "bearings": [
+      50.710593137,
+      -144.462322208
+    ],
+    "legs": [
+      [
+        0.03482807846390095,
+        0,
+        0.02849570056188054
+      ],
+      [
+        -0.026155718717375733,
+        0,
+        -0.03661800620429136
+      ]
+    ],
+    "B": [
+      [
+        0.03482807846390095,
+        0.02849570056188054,
+        0
+      ],
+      [
+        -0.026155718717375733,
+        -0.03661800620429136,
+        0
+      ]
+    ],
+    "afterReciprocalDeg": 15.172915346,
+    "resultant": [
+      0.008672359746525218,
+      0,
+      -0.008122305642410822
+    ],
+    "resultantB": [
+      0.008672359746525218,
+      -0.008122305642410822,
+      0
+    ],
+    "length": 0.011881989417681265,
+    "independentPlacement": null
+  },
+  "cage": {
+    "letters": [
+      {
+        "id": "inscription-letter-1",
+        "letter": "T",
+        "samples": 9,
+        "nativeOrigin": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "inscription-letter-2",
+        "letter": "H",
+        "samples": 9,
+        "nativeOrigin": [
+          0.27783708426708853,
+          0,
+          0.02430759518046717
+        ]
+      },
+      {
+        "id": "inscription-letter-3",
+        "letter": "E",
+        "samples": 9,
+        "nativeOrigin": [
+          0.54723222932107,
+          0,
+          0.09649180674254652
+        ]
+      },
+      {
+        "id": "inscription-letter-4",
+        "letter": "P",
+        "samples": 9,
+        "nativeOrigin": [
+          0.7999999999999999,
+          0,
+          0.21435935394489808
+        ]
+      },
+      {
+        "id": "inscription-letter-5",
+        "letter": "U",
+        "samples": 9,
+        "nativeOrigin": [
+          1.0284601754984628,
+          0,
+          0.3743288910096352
+        ]
+      },
+      {
+        "id": "inscription-letter-6",
+        "letter": "B",
+        "samples": 9,
+        "nativeOrigin": [
+          1.225671108990365,
+          0,
+          0.5715398245015371
+        ]
+      },
+      {
+        "id": "inscription-letter-7",
+        "letter": "L",
+        "samples": 9,
+        "nativeOrigin": [
+          1.3856406460551018,
+          0,
+          0.7999999999999998
+        ]
+      },
+      {
+        "id": "inscription-letter-8",
+        "letter": "I",
+        "samples": 9,
+        "nativeOrigin": [
+          1.5035081932574534,
+          0,
+          1.0527677706789298
+        ]
+      },
+      {
+        "id": "inscription-letter-9",
+        "letter": "C",
+        "samples": 9,
+        "nativeOrigin": [
+          1.5756924048195329,
+          0,
+          1.3221629157329113
+        ]
+      },
+      {
+        "id": "inscription-letter-10",
+        "letter": "S",
+        "samples": 9,
+        "nativeOrigin": [
+          1.6,
+          0,
+          1.5999999999999999
+        ]
+      },
+      {
+        "id": "inscription-letter-11",
+        "letter": "I",
+        "samples": 9,
+        "nativeOrigin": [
+          1.6,
+          0.02430759518046717,
+          1.8778370842670886
+        ]
+      },
+      {
+        "id": "inscription-letter-12",
+        "letter": "T",
+        "samples": 9,
+        "nativeOrigin": [
+          1.6,
+          0.09649180674254652,
+          2.14723222932107
+        ]
+      },
+      {
+        "id": "inscription-letter-13",
+        "letter": "U",
+        "samples": 9,
+        "nativeOrigin": [
+          1.6,
+          0.21435935394489808,
+          2.4000000000000004
+        ]
+      },
+      {
+        "id": "inscription-letter-14",
+        "letter": "A",
+        "samples": 9,
+        "nativeOrigin": [
+          1.6,
+          0.3743288910096352,
+          2.628460175498463
+        ]
+      },
+      {
+        "id": "inscription-letter-15",
+        "letter": "T",
+        "samples": 9,
+        "nativeOrigin": [
+          1.6,
+          0.5715398245015371,
+          2.825671108990365
+        ]
+      },
+      {
+        "id": "inscription-letter-16",
+        "letter": "I",
+        "samples": 9,
+        "nativeOrigin": [
+          1.6,
+          0.7999999999999998,
+          2.985640646055102
+        ]
+      },
+      {
+        "id": "inscription-letter-17",
+        "letter": "O",
+        "samples": 9,
+        "nativeOrigin": [
+          1.6,
+          1.0527677706789298,
+          3.1035081932574538
+        ]
+      },
+      {
+        "id": "inscription-letter-18",
+        "letter": "N",
+        "samples": 9,
+        "nativeOrigin": [
+          1.6,
+          1.3221629157329113,
+          3.175692404819533
+        ]
+      },
+      {
+        "id": "inscription-letter-19",
+        "letter": "M",
+        "samples": 9,
+        "nativeOrigin": [
+          1.6,
+          1.5999999999999999,
+          3.2
+        ]
+      },
+      {
+        "id": "inscription-letter-20",
+        "letter": "A",
+        "samples": 9,
+        "nativeOrigin": [
+          1.6401153405090825,
+          1.956033494330103,
+          3.2
+        ]
+      },
+      {
+        "id": "inscription-letter-21",
+        "letter": "C",
+        "samples": 9,
+        "nativeOrigin": [
+          1.7584498113561295,
+          2.294213982588093,
+          3.2
+        ]
+      },
+      {
+        "id": "inscription-letter-22",
+        "letter": "H",
+        "samples": 9,
+        "nativeOrigin": [
+          1.9490696280511521,
+          2.5975836829739736,
+          3.2
+        ]
+      },
+      {
+        "id": "inscription-letter-23",
+        "letter": "I",
+        "samples": 9,
+        "nativeOrigin": [
+          2.2024163170260262,
+          2.850930371948848,
+          3.2
+        ]
+      },
+      {
+        "id": "inscription-letter-24",
+        "letter": "N",
+        "samples": 9,
+        "nativeOrigin": [
+          2.505786017411907,
+          3.0415501886438707,
+          3.2
+        ]
+      },
+      {
+        "id": "inscription-letter-25",
+        "letter": "E",
+        "samples": 9,
+        "nativeOrigin": [
+          2.843966505669897,
+          3.159884659490918,
+          3.2
+        ]
+      }
+    ],
+    "selectedLetter": {
+      "id": "inscription-letter-1",
+      "index": 1,
+      "letter": "T",
+      "relations": [
+        "the-public-bend"
+      ],
+      "samples": [
+        {
+          "edges": [
+            [
+              0,
+              -0.18,
+              0
+            ],
+            [
+              0,
+              0.18,
+              0
+            ]
+          ],
+          "point": [
+            0,
+            0,
+            0
+          ],
+          "purchase": 0,
+          "tangent": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "edges": [
+            [
+              0.03490381605529779,
+              -0.18,
+              0.0003807566721453881
+            ],
+            [
+              0.03490381605529779,
+              0.18,
+              0.0003807566721453881
+            ]
+          ],
+          "point": [
+            0.03490381605529779,
+            0,
+            0.0003807566721453881
+          ],
+          "purchase": 0.125,
+          "tangent": [
+            0.9997620270799091,
+            0,
+            0.02181488503456112
+          ]
+        },
+        {
+          "edges": [
+            [
+              0.0697910197845376,
+              -0.18,
+              0.0015228454690275229
+            ],
+            [
+              0.0697910197845376,
+              0.18,
+              0.0015228454690275229
+            ]
+          ],
+          "point": [
+            0.0697910197845376,
+            0,
+            0.0015228454690275229
+          ],
+          "purchase": 0.25,
+          "tangent": [
+            0.9990482215818578,
+            0,
+            0.043619387365336
+          ]
+        },
+        {
+          "edges": [
+            [
+              0.10464500676822891,
+              -0.18,
+              0.0034257228182344337
+            ],
+            [
+              0.10464500676822891,
+              0.18,
+              0.0034257228182344337
+            ]
+          ],
+          "point": [
+            0.10464500676822891,
+            0,
+            0.0034257228182344337
+          ],
+          "purchase": 0.375,
+          "tangent": [
+            0.9978589232386035,
+            0,
+            0.06540312923014306
+          ]
+        },
+        {
+          "edges": [
+            [
+              0.13944918839625306,
+              -0.18,
+              0.006088483053207128
+            ],
+            [
+              0.13944918839625306,
+              0.18,
+              0.006088483053207128
+            ]
+          ],
+          "point": [
+            0.13944918839625306,
+            0,
+            0.006088483053207128
+          ],
+          "purchase": 0.5,
+          "tangent": [
+            0.9961946980917455,
+            0,
+            0.08715574274765817
+          ]
+        },
+        {
+          "edges": [
+            [
+              0.17418699976314334,
+              -0.18,
+              0.009509858844288566
+            ],
+            [
+              0.17418699976314334,
+              0.18,
+              0.009509858844288566
+            ]
+          ],
+          "point": [
+            0.17418699976314334,
+            0,
+            0.009509858844288566
+          ],
+          "purchase": 0.625,
+          "tangent": [
+            0.9940563382223196,
+            0,
+            0.10886687485196457
+          ]
+        },
+        {
+          "edges": [
+            [
+              0.20884190755208254,
+              -0.18,
+              0.01368822180190339
+            ],
+            [
+              0.20884190755208254,
+              0.18,
+              0.01368822180190339
+            ]
+          ],
+          "point": [
+            0.20884190755208254,
+            0,
+            0.01368822180190339
+          ],
+          "purchase": 0.75,
+          "tangent": [
+            0.9914448613738104,
+            0,
+            0.13052619222005157
+          ]
+        },
+        {
+          "edges": [
+            [
+              0.2433974179038667,
+              -0.18,
+              0.018621583251582943
+            ],
+            [
+              0.2433974179038667,
+              0.18,
+              0.018621583251582943
+            ]
+          ],
+          "point": [
+            0.2433974179038667,
+            0,
+            0.018621583251582943
+          ],
+          "purchase": 0.875,
+          "tangent": [
+            0.9883615104677607,
+            0,
+            0.1521233861899167
+          ]
+        },
+        {
+          "edges": [
+            [
+              0.27783708426708853,
+              -0.18,
+              0.02430759518046717
+            ],
+            [
+              0.27783708426708853,
+              0.18,
+              0.02430759518046717
+            ]
+          ],
+          "point": [
+            0.27783708426708853,
+            0,
+            0.02430759518046717
+          ],
+          "purchase": 1,
+          "tangent": [
+            0.984807753012208,
+            0,
+            0.17364817766693033
+          ]
+        }
+      ],
+      "word": "THE"
+    },
+    "counts": {
+      "letters": 25,
+      "pointsPerLetter": 9,
+      "intervalsPerLetter": 8,
+      "totalIntervals": 200
+    },
+    "producerHalf": 0.5,
+    "nativeFirstRimCorners": [
+      [
+        0,
+        -0.5,
+        -0.5
+      ],
+      [
+        0,
+        0.5,
+        -0.5
+      ],
+      [
+        0,
+        0.5,
+        0.5
+      ],
+      [
+        0,
+        -0.5,
+        0.5
+      ]
+    ],
+    "normalized": {
+      "perLetter": 0.04,
+      "perInterval": 0.005,
+      "two": 0.01,
+      "ten090": 0.9,
+      "ten010": 0.1,
+      "total": 1
+    },
+    "tableBounds": [
+      [
+        4.5,
+        2.98,
+        -3.5
+      ],
+      [
+        7.5,
+        3.02,
+        -0.5
+      ]
+    ],
+    "tableSurfaceNormal": [
+      0,
+      1,
+      0
+    ],
+    "tableDatum": [
+      6,
+      3.02,
+      -2
+    ],
+    "datumB": [
+      9,
+      3.0199999999999996,
+      -2.62
+    ],
+    "proxyCorners": [
+      [
+        5.5,
+        3.02,
+        -2.5
+      ],
+      [
+        5.5,
+        3.02,
+        -1.5
+      ],
+      [
+        5.5,
+        4.02,
+        -2.5
+      ],
+      [
+        5.5,
+        4.02,
+        -1.5
+      ],
+      [
+        6.5,
+        3.02,
+        -2.5
+      ],
+      [
+        6.5,
+        3.02,
+        -1.5
+      ],
+      [
+        6.5,
+        4.02,
+        -2.5
+      ],
+      [
+        6.5,
+        4.02,
+        -1.5
+      ]
+    ],
+    "proxyScope": "one-unit comparison above surveyed Table top; placement chosen to mark scale, not native cage transport",
+    "mount": null,
+    "retainingFaces": null,
+    "angle": null,
+    "metricRegistration": null,
+    "owner": null
+  },
+  "stanchion": {
+    "after": [
+      [
+        3,
+        0,
+        -3
+      ],
+      [
+        3,
+        1,
+        -3
+      ]
+    ],
+    "source": "AtRestStanchion.reference_line/1 · TraversalingPurchase.medium/0",
+    "before": [
+      [
+        3,
+        0,
+        -3
+      ],
+      [
+        3,
+        1,
+        -3
+      ]
+    ],
+    "before_axis": [
+      0,
+      1,
+      0
+    ],
+    "after_axis": [
+      0,
+      1,
+      0
+    ]
+  },
+  "charts": {
+    "AB": [
+      "x+3",
+      "z+5.02",
+      ".4−y"
+    ],
+    "BA": [
+      "X−3",
+      ".4−Z",
+      "Y−5.02"
+    ],
+    "orientation": [
+      1,
+      1,
+      1
+    ],
+    "maxInverseError": 2.220446049250313e-16
+  },
+  "actual": {
+    "purchaseBinding": null,
+    "receiver": null,
+    "allowedSide": null,
+    "mountedSupport": null,
+    "succeedingStitching": null,
+    "RE_STEP": null,
+    "TURN": null
+  },
+  "readiness": [
+    "TURN ZERO · Original",
+    "TURN ONE · WITHIN",
+    "TURN TWO · ALONG WITH",
+    "BACK · Recover original"
+  ]
+}
