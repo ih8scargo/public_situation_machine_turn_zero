@@ -1700,3 +1700,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-292 · Station 28 · FIVE Screens Worked Return](gobbs-groundward-standing/cr292-bindings/five-screens-return.md) · Signed owner-local EX-TENT, COB readback, finite Glass, reciprocal NINTH and Exact Return at TURN ZERO.
 
 [Gobbs CR-292 · Station 28 · LONGHOUSE UPSTAGING Receiving](gobbs-groundward-standing/cr292-bindings/longhouse-upstaging-receiving.md) · Corrected presentation scope, signed SIX/FIVE, TWO PURCHASES and existing Gallery appointment.
+
+[Gobbs CR-292 · Station 28 · LONGHOUSE UPSTAGING Worked Return](gobbs-groundward-standing/cr292-bindings/longhouse-upstaging-return.md) · Exact retained FIRST and prospective SECOND, signed SIX/FIVE, Voice/Cage and COB, Gallery Exact Return and mounting held.
