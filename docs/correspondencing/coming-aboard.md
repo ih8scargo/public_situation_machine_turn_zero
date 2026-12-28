@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 28 Pacific · **[Medium XXXVII 6b297397 · Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/72bfe8adcdca6fa7b5cb06960279a65e47675d4d/docs/correspondencing/standing-down-medium-6b297397-cr293-2026-12-28.md)** · Upon verified dual readback CR-293 Correspondencing Flag FROM HERE vacant pending express Human appointment. XXVI OVER ACROSS unchanged. Continue exact File → receiving Square PRINT 41d8f229 · Gobbs 011661e9 · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · [Medium XXXVII 6b297397 · CR-293 Correspondencing Flag FROM HERE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/41d9cf0be8c35529c6d554a0e17324928f33a8d5/docs/correspondencing/receiving-medium-6b297397-cr293-flag.md) · Station 32 TOWARD XXVI OVER ACROSS · 6b3244c6 relinquishment verified · Drawbridge continues · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · **[Medium XXXVII 6b3244c6 · Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5bfa4a214da149cc6e2bb37e216a4138952bb4a5/docs/correspondencing/standing-down-medium-6b3244c6-cr293-2026-12-28.md)** · On verified dual readback CR-293 Correspondencing Flag FROM HERE vacant pending express Human appointment. XXVI OVER ACROSS unchanged. Drawbridge cea38e43 · AT REST YELLOW · TURN ZERO.
