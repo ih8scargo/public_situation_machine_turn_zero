@@ -1,0 +1,86 @@
+{
+  "office": "Gobbs FROM HERE · Station 28 · CR-293 PRETEND Deflectioning",
+  "authority": {
+    "commit": "839e311765a252b6cac40b196a7bec984271725d",
+    "path": "docs/correspondencing/cr293-pretend-deflectioning-three-marks-whole-screen-all-eight-2026-12-28.md"
+  },
+  "antecedent": "63fc4d14c86989cd54f6e90e379d0acce8b97ccc",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "gobbs-cr293-deflectioning-delta"
+  },
+  "holds": [
+    "Keep the exact originating first receipt, FILE, TERM, TURN, original E and P, .01, Seat, Eye and earlier independent returns.",
+    "Keep recorded Wall and optical measurements as comparisons. Gallery input has no named Wall prerequisite or fixed count of screen views.",
+    "Preserve same-occurrence supported receiving mate, physical UPSTAGING, alternate Pocketing, general POOFING, finite last-edge and protected screen sweep, operative SOUNDING, material LOCK and acquisition as separate holds.",
+    "Preserve proposed Letter I language as proposal and preserve protection for all operative conditions.",
+    "Treat equal-unit 26/25 placement, maximum prospective amount, 360-degree dial and Grip as read-only comparisons until their distinct source, receiving support and execution qualify.",
+    "Retain the original P and occurrence; hold J repinning, physical second Pocketing support, fitted Footings and Class Bell SOUNDING until their signed witnesses qualify.",
+    "Keep the historical TWENTY-NINE count and fitted TENTH corner open independently while registering existing signed readback.",
+    "Four ordered CAP candidates and opposite envelope marks remain separate from appointed same-occurrence 1.750 pairs and fitted ROOMING/05 support.",
+    "Preserve archived contacts, opposite pitch, finite ROOMING trials and prepared U13 separately from each owner’s supported Fifth Point, W/M S-E-A-M, installed maximum, physical pressure and native B.",
+    "Keep original FIRST, selected ordinary locality and TURN distinct from a Gallery regard. Hold loaded W/M, independent B, additional native receivers, mounted Flooring/Fifth Point, physical Ribbon pin and actual returning Light.",
+    "Preserve the separate established candidate CUBICAL frames and every unresolved loaded face and actual returning Light.",
+    "A Groundward File read and detached angular trial cannot append material, appoint an owner-local receiver or qualify an installed axle or YT join. Retain the earlier CR-293 seal and exact backout.",
+    "The File read, detached PRE-REFERENCING and adjacent or nested preview do not create a new FIRST, issue another owner’s Aperturing, or elect material or tonal actions.",
+    "The Groundward PITTONING File stands FROM HERE. ALCOVE is Human-appointed and its physical join remains NIL. A display break, reflected trial and projected parent supply no physical aperture, installed Light or operation.",
+    "Hold HERE at the first unsupported Water Table orientation, fitted tip, finite COB clearance or receiving joint. A detached HEAD rehearsal neither issues nor authorizes TURN.",
+    "Hold physical Square mounting, Card admission, directed issuing HEAD and RE-STEP until the same occurrence has its supported receiver and own provenance.",
+    "Keep the Human seated and Glass fixed. PRETEND deflection grants no physical alteration, installed Camera, fitted receiver or pin. Whole-Screen admission needs both actual boundary crossings."
+  ],
+  "fitments": [
+    {
+      "id": "AC-01",
+      "affordmenting": "Continue native Agar with fixed view selection and common gap marks through the signed Screen plane.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "affordmenting": "Continue native Agar with fixed view selection and common gap marks through the signed Screen plane.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-31",
+      "affordmenting": "Continue native Agar with fixed view selection and common gap marks through the signed Screen plane.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "affordmenting": "Continue native Agar with fixed view selection and common gap marks through the signed Screen plane.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "plan": "carry"
+    }
+  ]
+}
