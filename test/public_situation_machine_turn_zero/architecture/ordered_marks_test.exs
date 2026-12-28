@@ -106,4 +106,116 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrderedMarksTest do
     assert read.(fixture, placement, context) == marks
     assert touch["chaining"]["A"] |> Enum.reverse() == [[3.5, 1, -3.5], [3, 1, -3.5], [3, 1, -3]]
   end
+
+  test "confirmed ONE carries an authored I through observed pose changes only" do
+    alias PublicSituationMachineTurnZero.Architecture.{InauguralComingAboard, ResponsiveApproach}
+    door = InauguralComingAboard.prepared()
+    [pocket | _] = InauguralComingAboard.pockets(door)
+
+    {:ok, lock} =
+      InauguralComingAboard.prospect(door, pocket["key"], [0, 0], ResponsiveApproach.initial())
+
+    cards =
+      Enum.reduce(
+        [
+          {"inaugural_seat", %{}},
+          {"inaugural_within", %{"direction" => 1}},
+          {"inaugural_rooming", %{"door" => door}},
+          {"inaugural_confirm", %{"lock" => lock}},
+          {"ordinary_aboard", %{}}
+        ],
+        CardMotor.initial(),
+        fn {op, params}, cards ->
+          {:ok, next} = CardMotor.command(cards, :ft, op, Map.put(params, "holding", "own"))
+          next
+        end
+      )
+
+    source = %{"descriptor" => %{"id" => "file", "revision" => "first"}, "path" => ["folder"]}
+
+    {:ok, authored} =
+      FurnishingSurface.ordinary_draft(cards, %{
+        "text" => "IBIC",
+        "turn" => "0",
+        "draft_source" => source
+      })
+
+    touch = get_in(cards, ~w(inaugural_coming_aboard firstTouch))
+    gallery = CardThreshold.gallery_rotation(door)
+
+    {:ok, frame} =
+      AtRestGalleryFraming.read(authored, "own", gallery, %{
+        "occasion" => touch["occasion"],
+        "holding" => "own",
+        "chart" => "A",
+        "view" => "current"
+      })
+
+    placement =
+      AtRestGalleryFile.placement(frame, gallery, %{
+        status: "registered",
+        revision: "first",
+        folder: "folder"
+      })
+
+    before = %{
+      frame: :here,
+      standing: %{turn: 0},
+      generation: 4,
+      scope: "local",
+      receiver_revision: ["local", 1, cards["sequence"], door]
+    }
+
+    inspect_read = fn state, ctx, epoch ->
+      AtRestGalleryNav.inspect_marks(
+        state,
+        source,
+        "own",
+        frame,
+        placement,
+        Map.put(ctx, :gallery_epoch, epoch)
+      )
+    end
+
+    assert {nil, "Empty draft." <> _} = inspect_read.(cards, before, 0)
+    assert {%{road: %{visits: [_, _ | _]}} = first, nil} = inspect_read.(authored, before, 1)
+    away = %{before | frame: :away, generation: 5}
+    back = %{before | generation: 6}
+    assert 1 == AtRestGalleryNav.observe(1, before, away, authored, authored)
+    assert 1 == AtRestGalleryNav.observe(1, away, back, authored, authored)
+    assert {^first, nil} = inspect_read.(authored, back, 1)
+    assert 2 == AtRestGalleryNav.observe(1, before, back, authored, authored)
+    assert 2 == AtRestGalleryNav.observe(1, before, away, authored, cards)
+    {changed, nil} = inspect_read.(authored, back, 2)
+    assert AtRestGalleryNav.divergence(changed, first, nil) =~ "continuity lost"
+    refute AtRestGalleryNav.recover_marks(changed, first)
+    marks = AtRestGalleryNav.recover_marks(first, first)
+    assert Enum.map_join(marks.back, & &1["mark"]) == "CIBI"
+    refute hd(marks.forward)["identity"] == Enum.at(marks.forward, 2)["identity"]
+  end
+
+  test "Waistband FIVE, Groundward SIX and the signed Rail remain separate" do
+    alias PublicSituationMachineTurnZero.Architecture.AtRestHeadTrial
+
+    for chart <- ["A", "B"] do
+      h = AtRestHeadTrial.read(chart)
+      w = h.waistband
+
+      assert w.origins ==
+               Enum.map(
+                 [[3, 0, -3], [3, 0, 0], [3, 0, 3]],
+                 &PublicSituationMachineTurnZero.Architecture.CardRelationings.point(&1, chart)
+               )
+
+      assert List.last(w.native_center) + 6 == 5
+      assert length(h.rail) == 41
+
+      for row <- h.rail do
+        for {actual, expected} <- Enum.zip(row.back, row.source),
+            do: assert_in_delta(actual, expected, 1.0e-9)
+      end
+
+      assert is_nil(w.wobbling)
+    end
+  end
 end

@@ -108,14 +108,51 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHeadTrial do
       width: high - low,
       registration: nil,
       section: refs,
+      waistband: waistband(world, sign),
       six: world["six"],
       axle: Enum.map(stock["cb:square-axle"]["bounds"], sign),
       rail:
         Enum.map(world["rail"], fn row ->
-          %{native: row["point"], point: sign.(row["point"]), distance: row["distance"]}
+          [x, y, z] = row["point"]
+
+          %{
+            native: row["point"],
+            point: sign.(row["point"]),
+            distance: row["distance"],
+            id: row["id"],
+            source: row["source"],
+            back: [-z - 2.62, y - 1.31, x - 0.4]
+          }
         end),
       square: Enum.take(here["boundary"], 4),
       stock: Map.new(stock, fn {k, v} -> {k, v["bounds"]} end)
+    }
+  end
+
+  defp waistband(world, sign) do
+    [a, b] = seam = Computatorium.reference().seam
+    center = scale(add(a, b), 0.5)
+
+    [here, next] =
+      for id <- ~w(HERE NEXT) do
+        points = Enum.find(world["groundward"]["references"], &(&1["id"] == id))["points"]
+        points |> Enum.take(4) |> Enum.reduce([0, 0, 0], &add/2) |> scale(0.25)
+      end
+
+    join = scale(add(here, next), 0.5)
+    cloth = get_in(CardRelationings.source(), ~w(piece fittings sail)) |> hd() |> Enum.take(4)
+
+    %{
+      origins: Enum.map([here, join, next], sign),
+      center: sign.(center),
+      native_center: center,
+      axis: Enum.map(seam, sign),
+      offset: sub(sign.(center), sign.(join)),
+      inverse: sub(sign.(join), sign.(center)),
+      cloth: cloth,
+      wobbling: nil,
+      basis: for(v <- [[1, 0, 0], [0, 1, 0], [0, 0, 1]], do: sub(sign.(v), sign.([0, 0, 0]))),
+      zero: sign.([0, 0, 0])
     }
   end
 

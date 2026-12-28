@@ -41,6 +41,7 @@ export function ytPinning({tag, button, select, labeled, point}) {
   const preview = button("Preview Netting", () => previewAt())
   const hold = button("Withhold Netting", () => {
     resetSection()
+    setPhase(0)
     address.value = "1.260"
     windowPick.value = "0"
     approach.value = "here"
@@ -64,7 +65,8 @@ export function ytPinning({tag, button, select, labeled, point}) {
       status.textContent = "Recover the original signed origin before retaining the measure."
       return
     }
-    measures.set(key, {amount, units, origin, originName: originPick.value, pointer:current.first.center, bearing:current.bearing, chart:current.chart})
+    visit = -1
+    measures.set(key, {binding:current.file.marks?.binding, amount, units, origin, originName: originPick.value, pointer:current.first.center, bearing:current.bearing, chart:current.chart})
     reference = "originating reference"
     renderMeasure()
   })
@@ -145,39 +147,116 @@ export function ytPinning({tag, button, select, labeled, point}) {
     bearings.textContent = "From Bar · " + Object.entries(s.bearings).map(([k,v])=>k+" "+point(v)).join(" · ") + ". Cup, independent arm registration, ear-to-Sailcloth and loaded passage NIL."
     rail.max = String(h.rail.length-1)
     const visit = h.rail[Number(rail.value)]
-    sweep.textContent = `Signed Rail ${Number(rail.value)+1}/${h.rail.length} · ${point(visit.point)} · distance ${f(visit.distance)}. Square Axle opposite corners ${h.axle.map(point).join(" → ")}. FOUR and ONE remain fixed during this comparison. COB-to-Doll physical joint, Handle and visual Detent NIL.`
+    sweep.textContent = `Signed Rail ${visit.id} · ${Number(rail.value)+1}/${h.rail.length} · source ${point(visit.source)} → ${point(visit.point)} · BACK ${point(visit.back)} · distance ${f(visit.distance)}. Square Axle opposite corners ${h.axle.map(point).join(" → ")}. FOUR and ONE remain fixed during this comparison. COB-to-Doll physical joint, Handle and visual Detent NIL.`
     drawPlate(plate,h,s.distance,Number(ray.value),regard.value,scope.value==="six",visit.native)
   }
 
+  const cloth = tag("details")
+  const clothTitle = tag("summary","Waistband and Road · FOUR Cloth purchases")
+  const phase = tag("input")
+  Object.assign(phase,{type:"range",min:"0",max:"1",step:"any",value:"0"})
+  phase.setAttribute("aria-label","PRETEND Cloth travel")
+  const fixed = tag("input")
+  fixed.type = "checkbox"
+  fixed.checked = true
+  const centers = tag("p")
+  const comparison = tag("p")
+  comparison.setAttribute("role","status")
+  const picture = tag("canvas")
+  Object.assign(picture,{width:900,height:390})
+  picture.style.width = "100%"
+  picture.setAttribute("aria-label","Cloth plan and elevation with both trial ears")
+  function showCloth() {
+    const h = result?.head_trial
+    if (!h?.waistband) return
+    const w = h.waistband
+    const t = Number(phase.value)
+    const state = clothTrial(h,t,fixed.checked)
+    const f = v=>v.toFixed(9)
+    centers.textContent = `6 × 12 × 6 · native s = z + 6, BACK z = s − 6. Signed ${h.chart} THREE → SIX → NINE: ${w.origins.map(point).join(" → ")}. Working Waistband FIVE ${point(w.center)} · axis ${w.axis.map(point).join(" → ")} · from SIX ${point(w.offset)} · BACK ${point(w.inverse)}. Installed Wobbling center NIL. Rigid +X swing MISS at every angle · minimum radial gap ${f(state.rigidGap)}. Lateral display x + 3 is separate. Letter address p/25 · BACK ×25, retain the letter at shared edges. No scale from the count.`
+    const rows = state.ears.map(e=>{
+      const detail = e.hit ? `s ${f(e.s)}, v ${f(e.v)}, outward ${f(e.distance)} at ${point(e.hit)} · inverse residual ${e.inverseError.toExponential(2)}` :
+        e.below>1e-9 ? `below ${f(e.below)}` : `depth shortfall ${f(Math.max(0,e.short))}`
+      return `${e.id} archived ${point(e.archive)} · below ${f(e.archiveMiss)} at +${f(e.archiveGap)}. Trial ${point(e.ear)} · ${e.status} · ${state.blocked ? "no bend" : detail}.`
+    })
+    comparison.textContent = `${t===0?"BEFORE":t===1?"AFTER":"THROUGH"} t=${f(t)} · ${state.blocked?"No unstretched bend with endpoints .960 apart. BEFORE retained.":"PRETEND only."} Purchases 1–4 ${state.purchases.map(point).join(" → ")}. Trial BEFORE separation +.370. ${rows.join(" ")} Mount, travel and Resounding NIL.`
+    clothPlate(picture,state.blocked?clothTrial(h,0):state)
+  }
+  const setPhase = t=>{phase.value=String(t);showCloth()}
+  phase.oninput=showCloth
+  fixed.onchange=showCloth
+  cloth.append(clothTitle,centers,labeled("Hold all four purchases fixed",fixed),
+    labeled("PRETEND Cloth travel",phase),button("BEFORE",()=>setPhase(0)),
+    button("Half travel",()=>setPhase(.5)),button("First edge",()=>setPhase(.686143407)),
+    button("AFTER",()=>setPhase(1)),button("BACK to BEFORE",()=>setPhase(0)),picture,comparison)
   const road = tag("details")
   const roadTitle = tag("summary","Road · Unscrolling and RE-Rolling")
   const roadRead = tag("p")
   roadRead.setAttribute("role","status")
+  const heldI = tag("output")
+  heldI.dataset.roadOccurrence = ""
+  heldI.style.overflowWrap = "anywhere"
   let visit = -1
   let roadKey
+  let obscured = false
+
   function traverse(step) {
-    const marks = current?.file?.marks
+    const file = current?.file
+    const marks = file?.marks
     const path = marks?.road?.visits
     const saved = measures.get(key)
-    if (!path || !saved || saved.chart !== current.chart) {
+    const stop = file?.refusal || file?.order_refusal ||
+      (!marks && "No matching authored draft at ONE.") ||
+      (!path?.length && "No authorized proposed Road for this TURN and Pocketing.") ||
+      (!saved && "Retain the signed measure and unit.") ||
+      (saved.chart !== current.chart && "Return to the original signed chart.") ||
+      (saved.binding !== marks.binding && "The measure belongs to a different authored occurrence.")
+    heldI.textContent = ""
+    if (stop) {
       visit = -1
-      roadRead.textContent = "Withheld · recover the authorized ordered File, proposed Road and appointed measure in the original chart. Road–Gauge MISS. Mark positions NIL."
+      roadRead.textContent = "Withheld · " + stop + " Road–Gauge MISS. Mark positions NIL."
       return
     }
     visit = Math.min(path.length-1,Math.max(-1,visit+step))
     const v = path[visit]
+    const i = marks.forward.find(row => row.mark === "I")
+    heldI.textContent = !i ? "Authored I absent from this TERM." : obscured
+      ? "I out of sight in this display trial. The ledger is retained."
+      : `First authored I · address ${i.address} · identity ${i.identity}`
     roadRead.textContent = (v ? `Visit ${v.visit}/${path.length} · ${point(v.point)} · inverse residual ${v.inverse_error.toExponential(3)}` : "BACK at ONE") +
-      ` · FIRST ${current.occasion} · TURN ${current.nav.material_turn} · TERM ${marks.term} · ${saved.amount} ${saved.units} at ${point(saved.pointer)}. Proposed path only. Mark positions, fitted YT Axle and debit NIL.`
+      ` · ${current.door} · FIRST ${current.occasion} · TURN ${current.nav.material_turn} · generation ${file.original_generation} → ${file.observed_generation} · TERM ${marks.term} · ${saved.amount} ${saved.units} from ${saved.originName} ${saved.chart} ${point(saved.origin)} · ONE ${point(saved.pointer)}. Proposed path only. Mark positions, fitted YT Axle and debit NIL.`
   }
-  road.append(roadTitle,button("Unscroll one visit",()=>traverse(1)),button("RE-Roll one visit",()=>traverse(-1)),
-    button("BACK to original ONE",()=>{visit=-1;traverse(0)}),roadRead)
+
+  // Every move reads the current registration again. No deferred step can
+  // transfer from a stale binding to a newly selected File.
+  function roadAction(step, hide = obscured, home = false) {
+    const expected = roadKey
+    const measureAtRequest = measures.get(key)
+    commands({address:result?.netting.address ?? 1260, direction:result?.netting.approach ?? "here", angle:result?.window.angle ?? 0},
+      packet => {
+        if (expected !== roadKey || measureAtRequest !== measures.get(key)) return
+        result = packet.yt
+        obscured = hide
+        if (home) visit = -1
+        traverse(step)
+      }, refusal => {
+        visit = -1
+        heldI.textContent = ""
+        roadRead.textContent = "Withheld · " + refusal
+      })
+  }
+  road.append(roadTitle,
+    button("Unscroll one visit",()=>roadAction(1)),button("RE-Roll one visit",()=>roadAction(-1)),
+    button("Withhold I from sight",()=>roadAction(0,true)),
+    button("Regard the retained I",()=>roadAction(0,false)),
+    button("BACK to original ONE",()=>roadAction(0,false,true)),heldI,roadRead)
   host.append(summary,
     labeled("Groundward address", address), labeled("Netting approach", approach), preview, hold, back,
     status, ledger, direction, geometry, mark,
     labeled("Bellows window for held point", windowPick), labeled("Show .045 Monitor-plane trial", trial),
     frame, reading,
     tag("p", "How far away is this Line FROM HERE FOR you?"),
-    labeled("Measure origin", originPick), labeled("Appointed measure", measure), labeled("Measure unit", unit), retain, reReference, returnMeasure, answer, section, road)
+    labeled("Measure origin", originPick), labeled("Appointed measure", measure), labeled("Measure unit", unit), retain, reReference, returnMeasure, answer, section, cloth, road)
 
   let current
   let commands
@@ -225,6 +304,8 @@ export function ytPinning({tag, button, select, labeled, point}) {
   function render() {
     if (!result) return
     drawSection()
+    cloth.hidden = false
+    showCloth()
     const l = result.ledger
     const p = result.netting
     const w = result.window
@@ -262,7 +343,7 @@ export function ytPinning({tag, button, select, labeled, point}) {
     host,
     close() { host.open = false },
     update(packet, request) {
-      const identity = JSON.stringify([packet.occasion, packet.door, packet.draft.first, packet.file?.placement?.source ?? null])
+      const identity = JSON.stringify([packet.occasion, packet.door, packet.draft.first, packet.file?.election, packet.file?.placement?.source ?? null])
       if (key !== identity || packet.chart !== current?.chart) {
         const reopen = host.open
         result = null
@@ -272,16 +353,22 @@ export function ytPinning({tag, button, select, labeled, point}) {
         key = identity
         measure.value = measures.get(key)?.amount ?? ""
         unit.value = measures.get(key)?.units ?? ""
-        renderMeasure()
         if (reopen) queueMicrotask(() => { if (!result && host.open) previewAt() })
       }
       current = packet
+      if (result && !packet.yt && result.original.authored_term !== (packet.file?.marks?.term ?? null)) {
+        result = null
+        mark.textContent = ""
+        if (host.open) queueMicrotask(()=>{if (!result && host.open) previewAt()})
+      }
       const nextRoad = JSON.stringify([key,packet.chart,packet.file?.marks?.binding])
       if (nextRoad !== roadKey) {
         visit = -1
         roadKey = nextRoad
-        traverse(0)
+        obscured = false
       }
+      renderMeasure()
+      cloth.hidden = !result
       section.hidden = !packet.yt && !result
       drawSection()
       commands = request
@@ -344,4 +431,86 @@ function drawPlate(canvas,h,d,origin,mode,wide,visit) {
   }
   c.fillStyle="#fff"
   c.fillText("Gold · knees      Blue · HERE      Green · Regard      Pink · HEAD",18,478)
+}
+
+// Station 26's detached bend keeps the material addresses and both trial ears fixed.
+// The center of this comparison is not an installed Waistband pivot.
+export function clothTrial(h, t, fixed = false) {
+  if (!Number.isFinite(t) || t < 0 || t > 1) throw new RangeError("Outside PRETEND travel")
+  const w = h.waistband
+  const [a,b,c] = w.cloth
+  const half = (b[0]-a[0])/2
+  const height = c[1]-b[1]
+  const center = a[0]+half
+  const signed = p => w.zero.map((x,i)=>x+p.reduce((n,v,j)=>n+v*w.basis[j][i],0))
+  const k = t / .240
+  const bottom = a[1]-.170*t
+  const rear = a[2]+.130*t
+  const position = (s,v) => [
+    center+(k ? Math.sin(k*s)/k : s),
+    bottom+v*height,
+    rear+(k ? 2*Math.sin(k*s/2)**2/k : 0)
+  ]
+  const corners = [[-half,0],[half,0],[half,1],[-half,1]].map(([s,v])=>position(s,v))
+  const [,wy,wz] = w.native_center
+  const radial = ([,y,z])=>Math.hypot(y-wy,z-wz)
+  const rigidGap = radial(a)-radial(h.section.trial)
+  const blocked = fixed && t>0
+  const ears = ["Lear","Rear"].map((id,i)=>{
+    const archive = h.section[id]
+    const p = archive.map((n,j)=>n+h.section.trial[j]-h.section.head[j])
+    const gap = p[2]-rear
+    const v = (p[1]-bottom)/height
+    const short = p[2]-corners[0][2]
+    const base = {id, archive:signed(archive), ear:signed(p), native:p, gap, v, short,
+      archiveMiss:a[1]-archive[1], archiveGap:archive[2]-a[2], below:bottom-p[1]}
+    if (blocked) return {...base,status:"WITHHELD · fixed endpoints"}
+    if (v < -1e-9 || v > 1+1e-9) return {...base,status:"MISS · outside height"}
+    if (!k || short > 1e-9) return {...base,status:"MISS · short of ear depth"}
+    const s = (i ? -1 : 1)*Math.min(half,Math.acos(1-k*gap)/k)
+    const hit = position(s,v)
+    const distance = (i ? -1 : 1)*(hit[0]-p[0])
+    if (distance < 0) return {...base,status:"MISS · backward"}
+    const recovered = Math.atan2(k*(hit[0]-center),1-k*(hit[2]-rear))/k
+    const vertical = (hit[1]-bottom)/height
+    const check = position(recovered,vertical)
+    const inverseError = Math.hypot(...check.map((n,j)=>n-hit[j]),recovered-s,vertical-v)
+    if (Math.abs(recovered)>half+1e-9 || vertical<0 || vertical>1 || inverseError>1e-9)
+      return {...base,status:"WITHHELD · inverse outside Cloth"}
+    return {...base,inverseError,status:Math.abs(short)<1e-9 ? "EDGE" : "PRETEND interior",
+      s,distance,hit:signed(hit)}
+  })
+  return {ears,blocked,rigidGap,purchases:blocked ? w.cloth.map(signed) : corners.map(signed),
+    curve:Array.from({length:49},(_,i)=>position(half*(i/24-1),0)),height}
+}
+
+function clothPlate(canvas,trial) {
+  const ctx = canvas.getContext("2d")
+  ctx.fillStyle="#112434"
+  ctx.fillRect(0,0,900,390)
+  for (const plan of [true,false]) {
+    const x = plan ? 225 : 675
+    const xy = p => [x+385*(p[0]-3),340-385*(plan?p[2]+3.55:p[1]-1.35)]
+    ctx.strokeStyle="#6bd4db"
+    ctx.lineWidth=4
+    for (const offset of plan?[0]:[0,trial.height]) {
+      ctx.beginPath()
+      trial.curve.forEach(([a,b,c],i)=>{
+        const q=xy([a,b+offset,c])
+        if (i) ctx.lineTo(...q)
+        else ctx.moveTo(...q)
+      })
+      ctx.stroke()
+    }
+    for (const ear of trial.ears) {
+      ctx.fillStyle="#ffbd5b"
+      ctx.beginPath()
+      ctx.arc(...xy(ear.native),7,0,Math.PI*2)
+      ctx.fill()
+    }
+    ctx.font="20px sans-serif"
+    ctx.fillStyle="#fff"
+    ctx.fillText(plan?"PLAN   +Z ↑":"ELEVATION   +Y ↑",x-192,30)
+  }
+  ctx.fillText("Native A    ·    Gold  trial ears    ·    Blue  Cloth edges",36,378)
 }

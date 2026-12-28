@@ -57,9 +57,38 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryNav do
     }
   end
 
-  # Keep the binding on the socket. A replay can reproduce both the text and
-  # termOrder, so neither replaces the original record and local generation.
+  # A pose-only update can advance the UI generation. Compare consecutive
+  # observations, so a clear followed by an identical reopen still breaks custody.
+  def observe(epoch, previous, current, old_cards, cards) do
+    view = [:frame, :geometry_revision, :generation]
+
+    cond do
+      is_nil(previous) ->
+        0
+
+      old_cards !== cards ->
+        epoch + 1
+
+      previous === current ->
+        epoch
+
+      current.generation == previous.generation + 1 and
+        Map.drop(previous, view) === Map.drop(current, view) and
+          Map.take(previous, [:frame, :geometry_revision]) !==
+            Map.take(current, [:frame, :geometry_revision]) ->
+        epoch
+
+      true ->
+        epoch + 1
+    end
+  end
+
   def mark_binding(cards, source, holding, frame, placement, context) do
+    {binding, _} = inspect_marks(cards, source, holding, frame, placement, context)
+    binding
+  end
+
+  def inspect_marks(cards, source, holding, frame, placement, context) do
     touch = get_in(cards, ~w(inaugural_coming_aboard firstTouch))
     turn = get_in(TheatreStanding.current_turn(cards), ["index"]) || 0
     parent = get_in(cards, ~w(piece id))
@@ -70,6 +99,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryNav do
       "predecessor" => parent,
       "turn" => turn
     }
+
+    draft = FurnishingSurface.read(cards)
 
     with %{generation: generation, scope: scope, receiver_revision: [_, _, sequence, _]}
          when is_integer(generation) and not is_nil(scope) <- context,
@@ -82,21 +113,102 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryNav do
          nil <- get_in(cards, ~w(inaugural_coming_aboard firstTouchRelease)),
          true <- placement.original_point == frame.first.center,
          true <- placement.original_chart == frame.chart,
+         :ok <- draft_check(draft, source, region),
          %{} = record <- ordered_marks(cards, source, region) do
-      %{
-        record: record,
-        road: proposed_road(cards, holding, region, record.term, frame.chart),
-        first: touch,
-        door: frame.door,
-        source: source,
-        placement:
-          Map.take(placement, [:source, :original_chart, :original_point, :original_outline]),
-        region: region,
-        sequence: cards["sequence"],
-        session: Map.take(context, [:scope, :generation, :receiver_revision])
-      }
+      {%{
+         record: record,
+         road: proposed_road(cards, holding, region, record.term, frame.chart),
+         first: touch,
+         door: frame.door,
+         source: source,
+         placement:
+           Map.take(placement, [:source, :original_chart, :original_point, :original_outline]),
+         region: region,
+         sequence: cards["sequence"],
+         session: %{
+           scope: scope,
+           receiver_revision: context.receiver_revision,
+           generation: Map.get(context, :gallery_epoch, generation)
+         }
+       }, nil}
     else
-      _ -> nil
+      {:held, reason} ->
+        {nil, reason}
+
+      _ ->
+        {nil, "Current FIRST, receiver, TURN, signed placement or ordered ledger is unverified."}
+    end
+  end
+
+  defp draft_check(draft, source, region) do
+    actual = draft["draftRegion"]
+
+    cond do
+      draft["text"] in ["", nil] ->
+        {:held, "Empty draft. Prepare the authorized File before binding ONE."}
+
+      draft["draftSource"] != source ->
+        {:held, "Draft File, revision or authorized path differs."}
+
+      !is_map(actual) ->
+        {:held, "Missing draft region."}
+
+      actual["holding"] != region["holding"] ->
+        {:held, "Draft Holding differs."}
+
+      actual["turn"] != region["turn"] ->
+        {:held, "Draft TURN differs."}
+
+      actual["predecessor"] != region["predecessor"] ->
+        {:held, "Draft predecessor differs."}
+
+      actual["pocket"] != region["pocket"] ->
+        {:held, "Draft Pocketing differs."}
+
+      get_in(draft, ~w(authoredMarks region turn)) != region["turn"] ->
+        {:held, "Authored TURN is absent or stale."}
+
+      true ->
+        :ok
+    end
+  end
+
+  def divergence(nil, _, reason), do: reason
+
+  def divergence(_, nil, _),
+    do: "No authored occurrence at original binding. Clear and bind explicitly."
+
+  def divergence(current, retained, _) do
+    cond do
+      current.first !== retained.first ->
+        "Original FIRST changed."
+
+      current.region !== retained.region ->
+        "Holding, predecessor, Pocketing or TURN changed."
+
+      current.placement !== retained.placement ->
+        "Signed ONE placement or chart changed."
+
+      current.record.term !== retained.record.term ->
+        "TERM changed."
+
+      current.record.forward !== retained.record.forward ->
+        "Ordered occurrence identities or addresses changed."
+
+      current.record.order !== retained.record.order ->
+        "Draft order digest changed."
+
+      current.session !== retained.session ->
+        "Observed continuity lost. Source, receiver or generation changed."
+
+      current.road !== retained.road ->
+        "Proposed Road registration changed."
+
+      current !== retained ->
+        "Original occurrence no longer matches."
+
+      true ->
+        nil
     end
   end
 

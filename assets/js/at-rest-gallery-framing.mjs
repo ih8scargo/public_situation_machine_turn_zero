@@ -290,7 +290,7 @@ export function galleryFraming(regard) {
       `. Prepared ONE ${number(p.available)} · chord ${number(p.chord)} · bend ${number(p.bend)}° · reservation per new Pocketing ${number(p.reservation_per_new_pocketing)}. Pointing-able Thing · prepared ${point(n.pointing.prepared)} · actual ${point(n.pointing.actual)}. Actual payout, securing and debit NIL.`
     const marks = file?.marks
     identities.replaceChildren()
-    visits.textContent = "Order withheld. Recover the original authored File, FIRST, TURN and signed ONE."
+    visits.textContent = "Order withheld. " + (file?.order_refusal || file?.refusal || "Recover the original authored File, FIRST, TURN and signed ONE.")
     if (marks) {
       const path = rows => rows.map(row => row.address).join(" → ")
       const legs = points => points?.map(point).join(" → ") ?? "NIL"

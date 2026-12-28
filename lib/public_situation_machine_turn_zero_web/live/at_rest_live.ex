@@ -4912,15 +4912,21 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           {:error, reason} -> reason
         end
 
-      current =
-        AtRestGalleryNav.mark_binding(socket.assigns.cards, source, holding, frame, placement, context)
+      observed = Map.put(context, :gallery_epoch, socket.assigns.gallery_epoch)
+      {current, reason} =
+        AtRestGalleryNav.inspect_marks(socket.assigns.cards, source, holding, frame, placement, observed)
 
-      binding = retained || %{registered: exact, marks: current}
+      binding = retained || %{registered: exact, marks: current, generation: context.generation,
+                              id: System.unique_integer([:positive]) |> Integer.to_string()}
 
       result = %{
         placement: placement,
         label: source["descriptor"]["label"],
         marks: AtRestGalleryNav.recover_marks(current, binding.marks),
+        order_refusal: AtRestGalleryNav.divergence(current, binding.marks, reason),
+        observed_generation: context.generation,
+        original_generation: binding.generation,
+        election: binding.id,
         retained: true,
         issuing: "NIL. This proposed address has no qualified native Issuing receipt.",
         confirmation: gallery_confirmation(socket.assigns, frame, placement),
@@ -5384,6 +5390,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         applied_sweep_echo:
           if(sweep_echo && Grounding.applied_sweep?(standing, sweep_echo), do: sweep_echo),
         context: context,
+        gallery_epoch:
+          AtRestGalleryNav.observe(Map.get(socket.assigns, :gallery_epoch, 0), previous, context,
+            socket.assigns[:cards], cards),
         restep_read: {restep_key, restep},
         stage_context: if(socket.assigns.stage_registration, do: stage_context),
         encompassing_context:
