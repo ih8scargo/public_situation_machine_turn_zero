@@ -1,5 +1,7 @@
 # Current Standing — compact second Lanterning
 
+December 28 Pacific · [Medium XXXVII ff41c9fe · Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7095a42facaecb6ed2986545ac1ae23de3d3a2ca/docs/correspondencing/standing-down-medium-ff41c9fe-cr293-2026-12-28.md) · CR-293 Correspondencing Flag FROM HERE vacant upon verified dual readback pending express Human appointment. XXVI OVER ACROSS unchanged. Water Table PRINT 3c658db8 · Gobbs Glass 6d966a38 under 032d9fe6 · independent replay due. AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · **[CR-293 Correspondencing Flag · Medium XXXVII ff41c9fe FROM HERE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c9814012979d8eaa5396fc148619c7ac0905fb57/docs/correspondencing/receiving-medium-ff41c9fe-cr293.md)** TOWARD Bill Green XXVI carrying the Engineering Flag OVER ACROSS TOWARD HERE. 642a9d8a Holding closed. CR-293 OPEN · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · [Medium XXXVII b049a099 · Incoming Receiving · Station 32 FROM HERE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/439c763e8d638ded6bc4a3ecec2516036dd8af5c/docs/correspondencing/receiving-medium-b049a099-2026-12-28.md) · ALONGSIDE WITH the Human · NO FLAG. CR-293 continues · AT REST YELLOW · TURN ZERO.
