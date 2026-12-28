@@ -153,7 +153,7 @@ try {
     await selectText(/A outer −Z · 45°/).waitFor()
     await chartSelect.selectOption("B")
     await section.getByText(/ROOMING\/05.*Chart B/).waitFor()
-    await section.getByLabel("View", {exact:true}).selectOption("longitudinal")
+    await section.locator('select:has(option[value="longitudinal"])').selectOption("longitudinal")
     const screenRay = await ray.textContent()
     await page.setViewportSize({width: viewport.width + 18, height: viewport.height + 19})
     assert.equal(await ray.textContent(), screenRay)
