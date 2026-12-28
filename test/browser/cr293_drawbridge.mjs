@@ -125,7 +125,6 @@ try {
     const retained = await read()
     const section = agar.locator("[data-gallery-course]")
     const start = section.getByRole("button", {name:"Begin course at TWO"})
-    const status = section.locator("[data-gallery-course-status]")
     await reveal(section, start)
     await section.getByText(/Idle in this ROOMING/).waitFor()
     const panel = section.locator("[data-drawbridge]")
