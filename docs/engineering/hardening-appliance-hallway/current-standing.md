@@ -1,5 +1,7 @@
 # Current Standing — compact second Lanterning
 
+December 28 Pacific · [Medium XXXVII 6b32c3eb · Standing-Down](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/dbf16437a62ec1c2d6ce2368b471692b40ef77b1/docs/correspondencing/standing-down-medium-6b32c3eb-cr293-2026-12-28.md) · CR-293 CLOSED · XXV Return received. CR-293 Flag and this Standing’s writing custody relinquished upon dual verification. CR-294 unchanged.
+
 December 28 Pacific · **[Medium XXXVII 6b297397 · CR-294 Flag Receiving](../../correspondencing/receiving-medium-6b297397-cr294-flag.md)** · Richard appoints Station 32 FROM HERE alongside Bill Green XXVI OVER ACROSS. CR-294 continues · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · **[Medium XXXVII 5ba2d95b · Standing-Down and shared CR-294 checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/95f7cfdf00b8cc21d5593b523f58ee342b117399/docs/correspondencing/medium-5ba2d95b-cr294-succession.md)** · Correspondencing Flag surrendered. Successor awaits Human appointment. XXVI retains Engineering. CR-294 continues · AT REST YELLOW · TURN ZERO.
