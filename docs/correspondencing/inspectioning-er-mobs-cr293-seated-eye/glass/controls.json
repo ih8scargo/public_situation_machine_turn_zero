@@ -1,0 +1,1026 @@
+{
+ "walk": [
+  {
+   "input": "pointer",
+   "eligible": false,
+   "id": "ROOMING/01",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.773957299203321,
+     0,
+     0.6332377902572628
+    ],
+    "target": [
+     5.321871897609963,
+     1.63,
+     -1.1002866292282119
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": true
+  },
+  {
+   "input": "pointer",
+   "eligible": false,
+   "id": "ROOMING/02",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.31622776601683805,
+     0,
+     0.9486832980505138
+    ],
+    "target": [
+     3.948683298050514,
+     1.63,
+     -0.15395010584845892
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "pointer",
+   "eligible": false,
+   "id": "ROOMING/03",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     -0.485642931178632,
+     0,
+     0.8741572761215379
+    ],
+    "target": [
+     1.543071206464104,
+     1.63,
+     -0.37752817163538666
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "pointer",
+   "eligible": false,
+   "id": "ROOMING/04",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3.0000000000000004
+    ],
+    "direction": [
+     -0.9805806756909202,
+     0,
+     0.196116135138184
+    ],
+    "target": [
+     0.05825797292723944,
+     1.63,
+     -2.411651594585448
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "pointer",
+   "eligible": false,
+   "id": "ROOMING/05",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     -0.5812381937190965,
+     0,
+     -0.813733471206735
+    ],
+    "target": [
+     1.2562854188427106,
+     1.63,
+     -5.441200413620205
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "pointer",
+   "eligible": false,
+   "id": "ROOMING/06",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -2.9999999999999996
+    ],
+    "direction": [
+     0.3939192985791677,
+     0,
+     -0.9191450300180579
+    ],
+    "target": [
+     4.181757895737503,
+     1.63,
+     -5.757435090054173
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "pointer",
+   "eligible": false,
+   "id": "ROOMING/07",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.8436614877321076,
+     0,
+     -0.5368754921931593
+    ],
+    "target": [
+     5.530984463196322,
+     1.63,
+     -4.610626476579478
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "pointer",
+   "eligible": false,
+   "id": "ROOMING/08",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.995893206467704,
+     0,
+     0.09053574604251846
+    ],
+    "target": [
+     5.987679619403112,
+     1.63,
+     -2.7283927618724446
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+   "input": "pointer",
+   "chart": "A",
+   "start": "ROOMING/01",
+   "routes": 8,
+   "realFile": true,
+   "exactReturn": true,
+   "eligible": false,
+   "adverse": [
+    "missing step",
+    "stale browse",
+    "missing",
+    "stale revision",
+    "stale step",
+    "foreign",
+    "wrong Holding"
+   ],
+   "detachedOnly": true,
+   "closingRegister": true
+  },
+  {
+   "input": "touch",
+   "eligible": false,
+   "id": "ROOMING/05",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     -0.5812381937190965,
+     0,
+     -0.813733471206735
+    ],
+    "target": [
+     1.2562854188427106,
+     1.63,
+     -5.441200413620205
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "touch",
+   "eligible": false,
+   "id": "ROOMING/06",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -2.9999999999999996
+    ],
+    "direction": [
+     0.3939192985791677,
+     0,
+     -0.9191450300180579
+    ],
+    "target": [
+     4.181757895737503,
+     1.63,
+     -5.757435090054173
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "touch",
+   "eligible": false,
+   "id": "ROOMING/07",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.8436614877321076,
+     0,
+     -0.5368754921931593
+    ],
+    "target": [
+     5.530984463196322,
+     1.63,
+     -4.610626476579478
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "touch",
+   "eligible": false,
+   "id": "ROOMING/08",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.995893206467704,
+     0,
+     0.09053574604251846
+    ],
+    "target": [
+     5.987679619403112,
+     1.63,
+     -2.7283927618724446
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "touch",
+   "eligible": false,
+   "id": "ROOMING/01",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.773957299203321,
+     0,
+     0.6332377902572628
+    ],
+    "target": [
+     5.321871897609963,
+     1.63,
+     -1.1002866292282119
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": true
+  },
+  {
+   "input": "touch",
+   "eligible": false,
+   "id": "ROOMING/02",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.31622776601683805,
+     0,
+     0.9486832980505138
+    ],
+    "target": [
+     3.948683298050514,
+     1.63,
+     -0.15395010584845892
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "touch",
+   "eligible": false,
+   "id": "ROOMING/03",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     -0.485642931178632,
+     0,
+     0.8741572761215379
+    ],
+    "target": [
+     1.543071206464104,
+     1.63,
+     -0.37752817163538666
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "touch",
+   "eligible": false,
+   "id": "ROOMING/04",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3.0000000000000004
+    ],
+    "direction": [
+     -0.9805806756909202,
+     0,
+     0.196116135138184
+    ],
+    "target": [
+     0.05825797292723944,
+     1.63,
+     -2.411651594585448
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+   "input": "touch",
+   "chart": "B",
+   "start": "ROOMING/05",
+   "routes": 8,
+   "realFile": true,
+   "exactReturn": true,
+   "eligible": false,
+   "adverse": [
+    "missing step",
+    "stale browse",
+    "missing",
+    "stale revision",
+    "stale step",
+    "foreign",
+    "wrong Holding"
+   ],
+   "detachedOnly": true,
+   "closingRegister": true
+  },
+  {
+   "input": "keyboard",
+   "eligible": false,
+   "id": "ROOMING/03",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     -0.485642931178632,
+     0,
+     0.8741572761215379
+    ],
+    "target": [
+     1.543071206464104,
+     1.63,
+     -0.37752817163538666
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "keyboard",
+   "eligible": false,
+   "id": "ROOMING/04",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3.0000000000000004
+    ],
+    "direction": [
+     -0.9805806756909202,
+     0,
+     0.196116135138184
+    ],
+    "target": [
+     0.05825797292723944,
+     1.63,
+     -2.411651594585448
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "keyboard",
+   "eligible": false,
+   "id": "ROOMING/05",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     -0.5812381937190965,
+     0,
+     -0.813733471206735
+    ],
+    "target": [
+     1.2562854188427106,
+     1.63,
+     -5.441200413620205
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "keyboard",
+   "eligible": false,
+   "id": "ROOMING/06",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -2.9999999999999996
+    ],
+    "direction": [
+     0.3939192985791677,
+     0,
+     -0.9191450300180579
+    ],
+    "target": [
+     4.181757895737503,
+     1.63,
+     -5.757435090054173
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "keyboard",
+   "eligible": false,
+   "id": "ROOMING/07",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.8436614877321076,
+     0,
+     -0.5368754921931593
+    ],
+    "target": [
+     5.530984463196322,
+     1.63,
+     -4.610626476579478
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "keyboard",
+   "eligible": false,
+   "id": "ROOMING/08",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.995893206467704,
+     0,
+     0.09053574604251846
+    ],
+    "target": [
+     5.987679619403112,
+     1.63,
+     -2.7283927618724446
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "keyboard",
+   "eligible": false,
+   "id": "ROOMING/01",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.773957299203321,
+     0,
+     0.6332377902572628
+    ],
+    "target": [
+     5.321871897609963,
+     1.63,
+     -1.1002866292282119
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": true
+  },
+  {
+   "input": "keyboard",
+   "eligible": false,
+   "id": "ROOMING/02",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.31622776601683805,
+     0,
+     0.9486832980505138
+    ],
+    "target": [
+     3.948683298050514,
+     1.63,
+     -0.15395010584845892
+    ]
+   },
+   "first": false,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+   "input": "keyboard",
+   "chart": "B",
+   "start": "ROOMING/03",
+   "routes": 8,
+   "realFile": true,
+   "exactReturn": true,
+   "eligible": false,
+   "adverse": [
+    "missing step",
+    "stale browse",
+    "missing",
+    "stale revision",
+    "stale step",
+    "foreign",
+    "wrong Holding"
+   ],
+   "detachedOnly": true,
+   "closingRegister": true
+  }
+ ],
+ "eligible": [
+  {
+   "input": "pointer",
+   "eligible": true,
+   "id": "ROOMING/01",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.773957299203321,
+     0,
+     0.6332377902572628
+    ],
+    "target": [
+     5.321871897609963,
+     1.63,
+     -1.1002866292282119
+    ]
+   },
+   "first": true,
+   "firstShown": true,
+   "own": true
+  },
+  {
+   "input": "pointer",
+   "eligible": true,
+   "id": "ROOMING/02",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.31622776601683805,
+     0,
+     0.9486832980505138
+    ],
+    "target": [
+     3.948683298050514,
+     1.63,
+     -0.15395010584845892
+    ]
+   },
+   "first": true,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "pointer",
+   "eligible": true,
+   "id": "ROOMING/03",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     -0.485642931178632,
+     0,
+     0.8741572761215379
+    ],
+    "target": [
+     1.543071206464104,
+     1.63,
+     -0.37752817163538666
+    ]
+   },
+   "first": true,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "pointer",
+   "eligible": true,
+   "id": "ROOMING/04",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3.0000000000000004
+    ],
+    "direction": [
+     -0.9805806756909202,
+     0,
+     0.196116135138184
+    ],
+    "target": [
+     0.05825797292723944,
+     1.63,
+     -2.411651594585448
+    ]
+   },
+   "first": true,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "pointer",
+   "eligible": true,
+   "id": "ROOMING/05",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     -0.5812381937190965,
+     0,
+     -0.813733471206735
+    ],
+    "target": [
+     1.2562854188427106,
+     1.63,
+     -5.441200413620205
+    ]
+   },
+   "first": true,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "pointer",
+   "eligible": true,
+   "id": "ROOMING/06",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -2.9999999999999996
+    ],
+    "direction": [
+     0.3939192985791677,
+     0,
+     -0.9191450300180579
+    ],
+    "target": [
+     4.181757895737503,
+     1.63,
+     -5.757435090054173
+    ]
+   },
+   "first": true,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "pointer",
+   "eligible": true,
+   "id": "ROOMING/07",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.8436614877321076,
+     0,
+     -0.5368754921931593
+    ],
+    "target": [
+     5.530984463196322,
+     1.63,
+     -4.610626476579478
+    ]
+   },
+   "first": true,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "input": "pointer",
+   "eligible": true,
+   "id": "ROOMING/08",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.995893206467704,
+     0,
+     0.09053574604251846
+    ],
+    "target": [
+     5.987679619403112,
+     1.63,
+     -2.7283927618724446
+    ]
+   },
+   "first": true,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+   "input": "pointer",
+   "chart": "A",
+   "start": "ROOMING/01",
+   "routes": 8,
+   "realFile": true,
+   "exactReturn": true,
+   "eligible": true,
+   "adverse": [
+    "missing step",
+    "stale browse",
+    "missing",
+    "stale revision",
+    "stale step",
+    "foreign",
+    "wrong Holding"
+   ],
+   "detachedOnly": true,
+   "closingRegister": true
+  }
+ ],
+ "eblog": [
+  {
+   "id": "ROOMING/05",
+   "holdingFirst": true,
+   "localFirst": false
+  },
+  {
+   "input": "touch",
+   "eligible": true,
+   "id": "ROOMING/05",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     -0.5812381937190965,
+     0,
+     -0.813733471206735
+    ],
+    "target": [
+     1.2562854188427106,
+     1.63,
+     -5.441200413620205
+    ]
+   },
+   "first": true,
+   "firstShown": false,
+   "own": false
+  },
+  {
+   "id": "ROOMING/01",
+   "holdingFirst": true,
+   "localFirst": true
+  },
+  {
+   "input": "touch",
+   "eligible": true,
+   "id": "ROOMING/01",
+   "fileId": "garden-notes",
+   "pose": {
+    "eye": [
+     3,
+     1.63,
+     -3
+    ],
+    "direction": [
+     0.773957299203321,
+     0,
+     0.6332377902572628
+    ],
+    "target": [
+     5.321871897609963,
+     1.63,
+     -1.1002866292282119
+    ]
+   },
+   "first": true,
+   "firstShown": true,
+   "own": true
+  },
+  {
+   "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+   "input": "touch",
+   "chart": "B",
+   "start": "ROOMING/05",
+   "routes": 2,
+   "realFile": true,
+   "exactReturn": true,
+   "eligible": true,
+   "adverse": [
+    "missing step",
+    "stale browse",
+    "missing",
+    "stale revision",
+    "stale step",
+    "foreign",
+    "wrong Holding"
+   ],
+   "detachedOnly": true,
+   "closingRegister": true
+  }
+ ],
+ "confirmation": [
+  {
+   "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+   "phase": "confirmed",
+   "first": true,
+   "pending": false,
+   "second": false,
+   "turn": 0
+  },
+  {
+   "build": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+   "ordinaryOwnSuccessor": true,
+   "firstReceiptRetained": true,
+   "turn": 0
+  },
+  {
+   "afterFocus": "BODY"
+  }
+ ]
+}
