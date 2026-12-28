@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStandingGeometry do
     AtRestCenteredCourse,
     AtRestGlass,
     AtRestGroundwardReciprocal,
+    AtRestSeatContact,
     AtRestStanchion,
     ClaspedSections,
     CardRelationings,
@@ -54,9 +55,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStandingGeometry do
         }
       end)
 
+    reciprocal = AtRestGroundwardReciprocal.read(chart, readings)
+
     %{
       chart: chart,
-      groundward_reciprocal: AtRestGroundwardReciprocal.read(chart, readings),
+      groundward_reciprocal: reciprocal,
+      seat_contact: AtRestSeatContact.read(chart, readings, reciprocal, tenth),
       body: %{
         points: readings,
         fixed_eye_bar: body["eyeBar"],

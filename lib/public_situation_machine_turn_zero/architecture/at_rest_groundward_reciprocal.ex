@@ -17,6 +17,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardReciprocal
   @external_resource Path.expand("../../../" <> @archive_source, __DIR__)
   @archive @external_resource |> File.read!() |> Jason.decode!()
 
+  def body_archive, do: {@archive_source, @archive}
+
   def read(chart, current) do
     world = Computatorium.native_world()
     native = Map.new(current, &{&1.id, &1.native})
@@ -204,6 +206,46 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardReciprocal
              reversed_one_from_turned_h: signed_ray(toward_five_from_turned_h, chart)
            }}
         end)
+    }
+  end
+
+  @doc "Read the opposite Door bearing from the Camera plan at the original Eye height."
+  def door_height_trial(plan, door) do
+    row = Enum.find(plan.doors, &(&1.door == door))
+    opposite = Enum.find(plan.doors, &(&1.door == row.opposite.door))
+    [x, _, z] = plan.table_camera_plan
+    [_, y, _] = plan.charts["A"].eye
+    origin = [x, y, z]
+    bearing = scale(opposite.opening.own.direction, -1)
+    corners = Enum.map(row.corners, & &1.point)
+    ray = GalleryPlan.read_opening(corners, origin, bearing)
+
+    %{
+      source: plan.source,
+      door: row.door,
+      opposite: opposite.door,
+      finite_entry: ray.incidence && ray.incidence.inside && ray.incidence.parameter > 0,
+      opening: first_receiver(door),
+      independent_receiver: nil,
+      charts: Map.new(~w(A B), &{&1, signed_ray(ray, &1)}),
+      trigger:
+        "Use the elected ROOMING’s own directed, authenticated opening and a qualified predecessor for its successor."
+    }
+  end
+
+  def scissoring(adjustments) do
+    angle = adjustments.local_adjustment
+    slope = :math.tan(angle * :math.pi() / 180)
+    half_width = 0.42
+
+    %{
+      angle: angle,
+      tangent: slope,
+      half_width: half_width,
+      zero_at: half_width / slope,
+      margins: Enum.map([1.50, 3.00, 4.60], &%{depth: &1, jamb_margin: half_width - slope * &1}),
+      actual_pointing_issuer: nil,
+      mounted: nil
     }
   end
 

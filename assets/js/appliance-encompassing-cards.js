@@ -258,7 +258,7 @@ export class EncompassingCards {
     this.item("winding").value = "0"
     this.item("bearings").open = false
     this.item("conjoint").open = false
-    for (const section of ["standing-geometry", "groundward-geometry", "historical-body"])
+    for (const section of ["standing-geometry", "groundward-geometry", "historical-body", "seat-contact"])
       this.item(section).open = false
     this.item("stanchion").open = false
     this.item("stanchion-letter").replaceChildren()
@@ -614,6 +614,7 @@ export class EncompassingCards {
       `from Groundward ${point(row.from_groundward)} · from Seat ${point(row.from_seat)} · from Sacral ${point(row.from_sacral)} · ` +
       `left/right Hip offsets ${point(row.from_left_hip)} / ${point(row.from_right_hip)} · native inverse ${point(row.inverse)}.`
     ))
+    this.showSeatContact(read.seat_contact)
     this.localityValues("geometry-route", [
       `TWO · Eye to Cross ${course(two.forward)} · Return ${course(two.inverse)} · signed direction ${point(two.direction)}.`,
       ...two.faces.map(face => {
@@ -628,6 +629,38 @@ export class EncompassingCards {
         `Supported receiver unset. ${five.source}.`,
       tenth.filed && `TENTH · native ZERO ${point(tenth.filed.zero)} · through ${course(tenth.filed.through)}. ${tenth.source}.`,
       `Fitted TENTH corners unset. ${tenth.required}`
+    ])
+  }
+
+  showSeatContact(read) {
+    const {patches, dimensions, pitch, yaw, prepared, thighs, hands, head, segments} = read
+    const course = values => values.map(point).join(" → ")
+    this.localityValues("seat-contact-values", [
+      `Archived source ${read.source} · signed Pan ${course(read.pan.corners)}. Independent owner-local support, pressure and load unset.`,
+      ...Object.entries(patches).map(([side, patch]) => `${side} Seat contact · ${course(patch.corners)} · ` +
+        `finite Pan overlap ${patch.finite_contact_area === null ? "unset" : extent(patch.finite_contact_area)} square EX-TENTS · native inverse ${course(patch.native_inverse)}.`),
+      `Square side ${extent(dimensions.side)} · centers ${course(dimensions.centers)} · spacing ${extent(dimensions.center_spacing)} · ` +
+        `inside gap ${extent(dimensions.inner_gap)} · outer span ${extent(dimensions.outer_span)} · Pan margins ${point(dimensions.pan_lateral_margins)}.`,
+      `Sacral to rear ${extent(dimensions.sacral_to_rear)}, to midpoint ${extent(dimensions.sacral_to_midpoint)}. ` +
+        `Contact to CAP ${extent(dimensions.cap_above_contact)} · Eye to CAP ${extent(dimensions.cap_above_eye)}.`,
+      ...[...pitch, ...yaw].map(row => `${row.source} ${row.degrees}° · YT minus XT ${extent(row.yt_minus_xt)} · ` +
+        Object.entries(row.patches).map(([side, patch]) => `${side} ${patch.classification.replaceAll("_", " ")} ${point(patch.corner_pan_heights)}`).join(" · ")),
+      `U13 civic 13 · displayed 14 · prepared maximum ${extent(prepared.maximum.elevation)} above ${point(prepared.height_datum)} ` +
+        `at ${prepared.maximum.degrees}° · signed point ${point(prepared.maximum.point)} · native inverse ${point(prepared.maximum.inverse)}.`,
+      ...prepared.prepared_heights.map(row => `${row.degrees}° · ${extent(row.elevation)} from the prepared course datum · ${point(row.point)}.`),
+      ...Object.entries(prepared.lower_corner_trials).flatMap(([side, corners]) => corners.map((row, index) =>
+        `${side} lower corner ${index + 1} · ${point(row.corner)} · ` +
+        Object.entries(row.landings).map(([face, hit]) =>
+          `${face.replaceAll("_", " ")} ${hit ? `UV ${point(hit.uv)} · t ${extent(hit.parameter)} · ${hit.inside ? "within face" : "finite miss"} · ${hit.on_segment ? "on segment" : "outside segment"}` : "parallel"}`).join(" · "))),
+      `Fifth Point, fitted TENTH, installed maximum and W/M S-E-A-M support unset. ${prepared.trigger}`
+    ])
+    this.localityValues("seat-body-values", [
+      ...segments.map(row => `${row.id} · ${course(row.endpoints)} · length ${extent(row.length)} · radius ${extent(row.radius)}.`),
+      `With civic Hip shifts and archived Knees, trial lengths ${point(thighs.trial)} · difference ${extent(thighs.difference)} · remainder to .04 ${extent(thighs.remainder_to_point_zero_four)}.`,
+      ...Object.entries(hands).map(([name, row]) => `${name} · target ${point(row.target)} · reach margin ${extent(row.margin)} · ` +
+        `archived posed surface distance ${extent(row.archived_posed_surface_distance)} · contact unset.`),
+      ...head.map(row => `${row.role.replaceAll("_", " ")} ${row.degrees}° about ${point(row.neck)} · ` +
+        Object.entries(row.references).map(([key, value]) => `${key} ${point(value.signed)}`).join(" · "))
     ])
   }
 

@@ -409,6 +409,19 @@ landmark_table = table(("Archived ID", "Elevation", "A point", "A yaw R", "B poi
     for key, a in ground_a["historical_body"]["landmarks"].items()
     for b in [ground_b["historical_body"]["landmarks"][key]]
 ])
+seat_a, seat_b = (standing["charts"][chart]["seat_contact"] for chart in ["A", "B"])
+seat_table = table(("Archived side", "Ordered contact in A", "Ordered contact in B", "Finite neutral Pan area"), [
+    (side, e(" → ".join(map(signed, patch["corners"]))),
+     e(" → ".join(map(signed, seat_b["patches"][side]["corners"]))), e(num(patch["finite_contact_area"])))
+    for side, patch in seat_a["patches"].items()
+])
+seat_door_table = table(("Elected ROOMING", "Reversed bearing", "Jamb margin", "Finite trial", "Owner-local opening"), [
+    (row["door"], row["opposite"], e(num(row["charts"]["A"]["jamb_margin"])),
+     "entry" if row["finite_entry"] else "miss", e(row["opening"] or "NIL"))
+    for row in standing["door_height_trials"]
+])
+seat_max = seat_a["prepared"]["maximum"]
+
 ground_svg = [
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" role="img" aria-labelledby="ground-title">',
     '<title id="ground-title">Groundward candidate plan and native finite Door comparisons</title>',
@@ -468,10 +481,17 @@ details.cells {{display:none}}}} </style></head><body id="top">
 <header><p>Gobbs FROM HERE · Station 28 · AT REST YELLOW · TURN ZERO</p>
 <h1>Machine Atlas · Letter I</h1><p>Integrated executive source and ordinary readback at <code>{BASE}</code>.</p>
 <p><a href="{PRINT}">Human PRINT</a> · <a href="{OLD}">Retained earlier Atlas</a> · <a href="plates.svg">SVG sheets</a> ·
-<a href="atlas.json">Machine-readable operands and 320 cells</a> · <a href="#groundward-reciprocal">Groundward and ROOMING/01–/05</a> · <a href="#standing-geometry">Standing Body and TWO–FIVE–TEN</a> · <a href="#eight-roomings">Eight ROOMINGS, J and Footings</a> · <a href="#u13-center">U13 Center and prepared dial</a> · <a href="#letter-i">Exact Letter I boundary</a> · <a href="#events">Executive events</a></p></header>
+<a href="atlas.json">Machine-readable operands and 320 cells</a> · <a href="#seat-contact">Seat contact and Fifth Point</a> · <a href="#groundward-reciprocal">Groundward and ROOMING/01–/05</a> · <a href="#standing-geometry">Standing Body and TWO–FIVE–TEN</a> · <a href="#eight-roomings">Eight ROOMINGS, J and Footings</a> · <a href="#u13-center">U13 Center and prepared dial</a> · <a href="#letter-i">Exact Letter I boundary</a> · <a href="#events">Executive events</a></p></header>
 <nav aria-label="A through R">{nav}</nav>
 <p class="scope">The assessed denominator covers 10 Cards, 20 signed faces, 16 unique ordered Square comparisons, and 320 response cells. The whole-Machine denominator and cross-office reconciliation remain unassessed. Index-only sheets mark geometry still due.</p>
 <section><h2>Platings A–R</h2><div class="two">{''.join(plates_html)}</div></section>
+<section id="seat-contact"><h2>Seat contact Squares · Fifth Point · U13</h2>
+<p>From <a href="#plate-N">Motor Cards</a>, read TWO, FIVE or NINE and open Registered Body → Seat contact Squares, Fifth Point and U13. The archived anatomical sides preserve their ordered winding. The neutral finite projection lies within the native Seat Pan. Load, pressure and owner-local support remain unset.</p>
+{seat_table}
+<p>The prepared maximum at {seat_max["degrees"]}° is {num(seat_max["elevation"])} above its own course datum. Civic U13 displays 14. The lower corner rays compare the native CAP, Glass and inclined FOUR. The mounted Fifth Point, supported W/M S-E-A-M and fitted TENTH need their own authenticated occurrence. <a href="#u13-center">U13 source, reserve and other heights</a> · <a href="standing-geometry.json">Signed endpoints, incidence, 15 segments and archived Hand and Head poses</a></p>
+<h3>Opposite rays at Eye height</h3>
+<p>The rays originate at the Table Camera plan and use seated Eye height. The Gallery reports each finite comparison with its own directed opening status.</p>
+{seat_door_table}</section>
 <section id="groundward-reciprocal"><h2>Groundward, Seat-back CAP and ROOMING/01–/05</h2>
 <p>From NINTH → Motor Cards, elect TWO, FIVE or NINE and unfold Registered Body. From the Gallery, regard ROOMING/01 or /05 and elect signed A/B. <a href="standing-geometry.json">Signed operands, both senses, finite rays and inverse</a> · <a href="groundward-reciprocal.svg">Native plan plate</a></p>
 {ground_table}

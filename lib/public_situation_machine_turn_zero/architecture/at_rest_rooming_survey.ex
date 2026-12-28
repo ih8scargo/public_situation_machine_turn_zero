@@ -33,11 +33,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoomingSurvey do
 
     native_pair = Enum.map(InauguralComingAboard.pockets(door), & &1["key"])
 
+    reciprocal =
+      if door in ~w(ROOMING/01 ROOMING/05), do: AtRestGroundwardReciprocal.roomings(plan)
+
     %{
       door: door,
       source: plan.source,
-      reciprocal:
-        if(door in ~w(ROOMING/01 ROOMING/05), do: AtRestGroundwardReciprocal.roomings(plan)),
+      door_height_trial: AtRestGroundwardReciprocal.door_height_trial(plan, door),
+      reciprocal: reciprocal,
+      scissoring: reciprocal && AtRestGroundwardReciprocal.scissoring(reciprocal.adjustments),
       opening: first,
       native_receivers: native_pair,
       survey: %{

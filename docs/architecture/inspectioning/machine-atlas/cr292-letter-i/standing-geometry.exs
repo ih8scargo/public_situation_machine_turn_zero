@@ -11,6 +11,8 @@ reference = EncompassingCards.reference(sources)
 charts = Map.new(~w(A B), &{&1, AtRestStandingGeometry.read(&1, reference.charts[&1].tenth)})
 historical = charts["A"].groundward_reciprocal.historical_body
 eye = charts["A"].groundward_reciprocal.symmetric_references.eye
+plan = AtRestGroundwardReciprocal.survey(eye)
+reciprocal = AtRestGroundwardReciprocal.roomings(plan)
 
 assembly_source = "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
 assembly_path = Path.expand("../../../../../" <> assembly_source, __DIR__)
@@ -50,8 +52,10 @@ data = %{
     mismatch_to_30: yaw_miss,
     installed_twist: nil
   },
-  reciprocal_roomings:
-    eye |> AtRestGroundwardReciprocal.survey() |> AtRestGroundwardReciprocal.roomings()
+  reciprocal_roomings: reciprocal,
+  door_height_trials:
+    Enum.map(plan.doors, &AtRestGroundwardReciprocal.door_height_trial(plan, &1.door)),
+  scissoring: AtRestGroundwardReciprocal.scissoring(reciprocal.adjustments)
 }
 
 order = fn rec, value ->

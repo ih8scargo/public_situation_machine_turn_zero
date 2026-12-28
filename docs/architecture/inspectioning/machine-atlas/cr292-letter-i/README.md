@@ -44,3 +44,7 @@ Select Card TWO, FIVE or NINE in the ordinary Measuring Diorama and open **Regis
 ## Groundward reciprocal continuation
 
 The [Groundward and ROOMING/01–/05 section](index.html#groundward-reciprocal) extends the same A–R Atlas and signed Card and Gallery controls. The [plan plate](groundward-reciprocal.svg) locates the candidates, independent native envelopes and reciprocal Door comparison. The [machine-readable ledger](standing-geometry.json) gives ordered CAP corners, signed endpoint pairs and inverse, the 29 historical landmarks and finite ROOMING trials. Appointed extent roles, independent B filings, the Common I fitted axis, the supported transverse face and the ROOMING/05 receiver remain NIL.
+
+## Seat contact and Fifth Point continuation
+
+The [Seat contact section](index.html#seat-contact) indexes the two ordered signed contact Squares, the neutral Pan comparison, prepared U13 maximum and all eight finite opposite-bearing Door trials. The [native read and inverse](standing-geometry.json) also retains the contrary pitch, 15 archived lengths and radii, Hand and Head comparisons, and the first unsupported join.

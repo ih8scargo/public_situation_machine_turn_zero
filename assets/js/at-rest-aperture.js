@@ -4963,7 +4963,8 @@ class Aperture {
       }
       const survey = regarding.reading.survey
       const signedSurvey = survey.charts[chart]
-      const {pair, repinning, reciprocal} = survey
+      const {pair, repinning, reciprocal, door_height_trial: heightTrial} = survey
+      const trialRay = heightTrial.charts[chart]
       const reciprocalRows = []
       if (reciprocal) {
         const a = reciprocal.adjustments
@@ -4972,9 +4973,12 @@ class Aperture {
         const fromH = signed.reversed_five_from_h
         const fromTurnedH = signed.reversed_five_from_turned_h
         const aim = signed.turned_five_camera_aim
+        const scissoring = survey.scissoring
         reciprocalRows.push(
           `ROOMING/01 ↔ /05 · M half-turn exchanges shell cuts (residual ${decimal(a.shell_residual)}). Door center residual ${decimal(a.door_center_residual)} EX-TENTS · corners ${a.corner_residuals.map(decimal).join(", ")}.`,
           `H reversal of /05 ${decimal(a.reversed_five_bearing)}° · ${decimal(a.local_adjustment)}° toward /01. Eye-height jamb misses ${decimal(-fromH.jamb_margin)} from H and ${decimal(-fromTurnedH.jamb_margin)} from turned H.`,
+          `Prepared Scissoring offsets at depths ${scissoring.margins.map(row => row.depth).join(", ")} · ` +
+            `jamb margins ${scissoring.margins.map(row => decimal(row.jamb_margin)).join(", ")} · zero at ${decimal(scissoring.zero_at)}. Filed issuing point and mount unset.`,
           `Signed Eye ${formatValue(signed.eye)} · turned H at Eye height ${formatValue(signed.turned_h_at_eye_height)} · fixed Camera ${formatValue(signed.camera)}, DOWN ${formatValue(signed.camera_down)}.`,
           `Fixed Camera aim at M-turned /05 misses finite /01 at UV ${formatValue(aim.uv)} · returned Camera ${formatValue(aim.returned)}. /01 opening ${reciprocal.first} · /05 opening unset. ${reciprocal.trigger}`
         )
@@ -4993,6 +4997,10 @@ class Aperture {
         `Common FOUR comparison · terminal/origin ${formatValue(trialPin.trial_terminal)} · UV ${formatValue(trialPin.uv)} · ` +
           `normal ${formatValue(trialPin.normal)} · residual ${trialPin.residual} EX-TENT. This circuit carries no ROOMING occurrence.`,
         `Originating J pin unset. ${repinning.trigger} ${repinning.evidence}`,
+        `Opposite bearing from Table plan at Eye height · ${heightTrial.opposite} reversed toward ${heightTrial.door}. ` +
+          `Finite ${heightTrial.finite_entry ? "entry" : "miss"} · jamb margin ${trialRay.jamb_margin?.toFixed(6)} EX-TENT · ` +
+          `UV ${formatValue(trialRay.uv)} · signed origin ${formatValue(trialRay.origin)} · native inverse ${formatValue(trialRay.returned)}. ` +
+          (heightTrial.opening ? `Filed opening ${heightTrial.opening}.` : `Own directed opening unset. ${heightTrial.trigger}`),
         ...reciprocalRows
       ].join("\n")
       const plan = gallery.plan
