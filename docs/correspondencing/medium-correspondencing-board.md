@@ -4,6 +4,8 @@ December 28 Pacific · **[CR-293 CLOSED · XXV Closure TOWARD HERE · Handoff to
 
 ## Medium XXXVII 5ba2d95b
 
+December 28 Pacific · **[CR-294 OPEN · The preceding ceiling furnishes the succeeding Floor · NAV-STEPPING · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/55f159be87fc140cc9e8648a843fa3129558da2b/docs/correspondencing/cr294-preceding-ceiling-succeeding-floor-nav-stepping-all-eight-2026-12-28.md)** · Medium XXXVII 5ba2d95b FROM HERE alongside Bill Green XXVI OVER ACROSS · CR-293 closed separately by 6b32c3eb · Gobbs f8f98c55 under 23c92e7c · authored Ribbon marks, whole outline and support open · FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · [Medium XXXVII 5ba2d95b · CR-294 Flag Receiving](receiving-medium-5ba2d95b-cr294-flag.md) · Station 32 FROM HERE TOWARD Bill Green XXVI OVER ACROSS · CR-293 closeout remains with 6b32c3eb · AT REST YELLOW · TURN ZERO.
 
 ### CR-293 · PRE-REFERENCING THROUGH the EIGHT ROOMINGS
