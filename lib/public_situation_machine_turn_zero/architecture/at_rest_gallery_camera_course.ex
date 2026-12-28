@@ -89,7 +89,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryCameraCourse 
     %{normal: depth} = ProjectioningManifold.finite_basis(square)
     direction = unit(sub(door, eye))
     turned = pivot(table, eye, chart)
-    right = unit(plan(sub(eye, two.center)))
+    eye_toward = unit(plan(sub(eye, two.center)))
+    eye_right = RoomRibbon.rotate(eye_toward, @up, :math.pi() / 2)
+    eye_left_offset = scale(eye_right, -2)
+    eye_left = add(two.center, eye_left_offset)
 
     %{
       door: gallery.door,
@@ -105,8 +108,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryCameraCourse 
       shell: %{point: sign.(shell.point), faces: shell.faces},
       eye_trial: %{
         origin: sign.(two.center),
-        right: vector.(right),
-        left: vector.(scale(right, -2))
+        unturned: vector.(eye_toward),
+        right: vector.(eye_right),
+        offset: vector.(eye_left_offset),
+        left: sign.(eye_left),
+        xt: sign.(add(eye_left, scale(@up, -2))),
+        turn_inverse: vector.(RoomRibbon.rotate(eye_right, @up, -:math.pi() / 2))
       },
       pivot: turned,
       square: %{

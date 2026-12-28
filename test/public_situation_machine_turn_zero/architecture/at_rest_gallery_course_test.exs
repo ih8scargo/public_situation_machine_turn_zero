@@ -74,6 +74,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryCourseTest do
       assert c.rows["ROOMING/01"].pivot.receiving_transform == nil
     end
 
+    a = charts["A"].camera_courses.rows["ROOMING/05"].eye_trial
+    b = charts["B"].camera_courses.rows["ROOMING/05"].eye_trial
+    [x, y, z] = a.xt
+    assert_in_delta x, -0.5037242244922644, 1.0e-9
+    assert_in_delta y, -0.3700000000000001, 1.0e-9
+    assert_in_delta z, -4.464283807472118, 1.0e-9
+    assert b.xt == CardRelationings.point(a.xt, "B")
+
     assert AtRestGalleryCameraCourse.sense(-1.0e-12) == -1
     assert AtRestGalleryCameraCourse.sense(0) == 1
     assert AtRestGalleryCameraCourse.sense(1.0e-12) == 1
