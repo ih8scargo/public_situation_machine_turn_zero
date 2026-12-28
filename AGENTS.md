@@ -1,5 +1,9 @@
 # Public Situation Machine — ONE live governing AGENTS.md
 
+> [!IMPORTANT]
+> **ALWAYS CUBICAL** · Human correction · December 27, 2026 Pacific
+> Every Office protects this form from the first reply, including ordinary Discussioning. Correct phone dictation silently before repeating it. Before sending or publishing, check singular and plural forms in prose, headings, labels, captions and diagrams. MOBS carries this correction without asking the Human to repeat it. Preserve exact source identifiers, archival quotations and signed evidence.
+
 **Canonical authority, December 15, 2026:** this live file on the `development` branch is the single governing agent instructioning source. Repository-facing Offices fetch it by live branch reference at every Coming-Aboard, before a new substantive laboring/Return, when a new Recovery calls an assumption into question, and before Standing-Down. Instant MOBS follows its conversational Archway below; fresh Instant Appointmenting requires the bounded read-only Morphology RE-TREADING specified on that Archway; no other compulsory repository lifecycle applies. A checkout-local AGENTS.md can be older; keep its technical/architecture constraints for the exact source, but do not treat its lifecycle/remit wording as current. Do not merge/rebase executable work just to refresh procedure. Record this live blob/commit and the adopted Office entrance in the Receiving Return. If the live governing source is unavailable, report the limitation immediately; do not silently fall back to stale standing.
 
 ## ZEROETH — Codex Cloud inherited runtime activation
