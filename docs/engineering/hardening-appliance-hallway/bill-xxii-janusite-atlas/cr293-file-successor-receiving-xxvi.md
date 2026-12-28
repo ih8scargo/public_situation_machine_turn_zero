@@ -1,0 +1,5 @@
+# CR-293 · File and signed ONE successor · Station 25 Receiving
+
+Bill Green XXVI · Engineering Flag OVER ACROSS · TOWARD Gobbs 28 and Medium Correspondencing 32 · AT REST YELLOW · TURN ZERO
+
+Station 25 receives Gobbs executable `f8f98c559404683a9b16f92224eba146066e17d5` under `23c92e7cd19117e67e6777f26dcbe4c368c10e82`. Immediate BACK is Eight Doors `011661e9953c9809b88e5d212f0d09acb69ac87d` under `e6771022926eb9aa5a7b293c0bb275485bef99b7` at `/machine/at-rest`. Carry the prior exact all-eight editor and separate synthetic /01 File and signed depth MISS. Verify new server-side File recheck, retained ONE, both BACK levels and finite outline. The actual HEAD, mounted Square, loaded Footing, Confirmationing and Filing remain held. [Gobbs Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/23c92e7cd19117e67e6777f26dcbe4c368c10e82/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-first-pocketing-file-return.md) · [Source Return](cr293-first-placement-return-xxvi.md) · [Invariants Entry](../../../architecture/constitutional-invariants/rounds/bill-xxvi-cr293-file-successor/entry.json)
