@@ -1,5 +1,7 @@
 # Current Standing — compact second Lanterning
 
+December 28 Pacific · [Medium XXXVII 6b297397 · parallel Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2993a9cbfae3f8d082c1734f1a9009515deb4948/docs/correspondencing/receiving-medium-6b297397-cr293.md) · Station 32 FROM HERE · NO FLAG · CR-293 Drawbridge · existing custody unchanged · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · **[Medium XXXVII 6b3244c6 · CR-293 Correspondencing Flag FROM HERE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/94b58311739310e7af98ffba2c4b2dfaeb9db959/docs/correspondencing/receiving-medium-6b3244c6-cr293-flag.md)** · Station 32 TOWARD Bill Green XXVI OVER ACROSS TOWARD HERE · 8758234b relinquishment verified · ROUNDABOUT GALLERY continues · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · **[Medium XXXVII 8758234b · Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b0ae65752680f394b22dcd0303eda065ff1d08ed/docs/correspondencing/standing-down-medium-8758234b-cr293-2026-12-28.md)** · Upon verified dual readback CR-293 Correspondencing Flag FROM HERE vacant pending express Human appointment. XXVI OVER ACROSS unchanged. Roundabout Gallery addendum 1e3b0858 · AT REST YELLOW · TURN ZERO.
