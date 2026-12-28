@@ -62,6 +62,16 @@ J retains the original XT→YT P(n) into YT→YT, named U13 axis, signed 135°+4
 
 ## BACK HERE · A–R and disposition
 
-Station 26 carries A/B/C for appointed extent and Body/chart ownership, D/E/F/G for finite Glass, seated issue and TWO/FIVE/TENTH, M for opposed ROOMING and camera, and O for material twist and inverse. These entries extend the Station 26 cross-reference; Gobbs retains sole integrated writing. Keep TEN Cards, SIXTEEN directed Relationings, 320 read-only cells and 1,280 corner comparisons. This Return records signed survey, stock and trial geometry and the documented executable advance. Installed TENTH, Human-appointed 4↔4 endpoint identities, independent B, common Eye–I passage, /05 native opening, material twist mate and actual SOUNDING remain NIL. Original E/P and Rod custody continue, with Medium XXXVII holding the CR-292 Correspondencing Flag and Station 25 holding the Engineering Flag. [Station 26 A–R cross-reference](../cr292-general-geometry-machine-atlas-letter-i-26/return.md) · [Gobbs standing geometry at the exact executable](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3d464d8e3239814985663b174ef20276610223fc/docs/architecture/inspectioning/machine-atlas/cr292-letter-i/standing-geometry.json)
+Read these controls against the [A–R plates at the served executable](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3d464d8e3239814985663b174ef20276610223fc/docs/architecture/inspectioning/machine-atlas/cr292-letter-i/index.html).
+
+| A–R plates | This Return extends the existing source read |
+| --- | --- |
+| A, B, C | Candidate Groundward envelope and native ZERO/Seat; held Human origin; historical Body R versus chart C and independent ownership. |
+| D, E, F | Eye/Bar and measured Glass segment incidence; held Square and separate scissoring datum. |
+| G, H | Valve–Collar custody and transverse Ribbon inverse; native flat SIX, Groundward FOUR and the separate return through qualified RE-STEPPING. |
+| L, M | Table and its optical obstruction; surveyed /01 and /05, exact shell half-turn, finite Door residual and owner scope. |
+| N, O, Q, R | Existing Cards and NINTH/TENTH read, ordinary Return focus witness, and guarded first opening and successor. |
+
+Gobbs retains sole integrated writing. Keep TEN Cards, SIXTEEN directed Relationings, 320 read-only cells and 1,280 corner comparisons. This Return records signed survey, stock and trial geometry and the documented executable advance. Installed TENTH, Human-appointed 4↔4 endpoint identities, independent B, common Eye–I passage, /05 native opening, material twist mate and actual SOUNDING remain NIL. Original E/P and Rod custody continue, with Medium XXXVII holding the CR-292 Correspondencing Flag and Station 25 holding the Engineering Flag. [Station 26 A–R cross-reference](../cr292-general-geometry-machine-atlas-letter-i-26/return.md) · [Gobbs standing geometry at the exact executable](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3d464d8e3239814985663b174ef20276610223fc/docs/architecture/inspectioning/machine-atlas/cr292-letter-i/standing-geometry.json)
 
 **STEADY + STEADY · COMMON ONWARD FROM HERE · CR-292 OPEN · AT REST YELLOW · TURN ZERO.**
