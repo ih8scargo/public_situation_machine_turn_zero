@@ -1867,6 +1867,8 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-292 Groundward and four 1.750 · EARLINE FROM HERE · Head A · Station 27.** [Worked Return](earline-head-cr292-groundward-1750-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-groundward-1750-worked/return.json).
 
+- **CR-292 Two Seat Contact Squares · EARLINE FROM HERE · Head A · Station 27.** [Worked Return](earline-head-cr292-seat-contact-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-seat-contact-worked/return.json) · [Signed measurements](earline-head-cr292-seat-contact-measures.json).
+
 - **CR-292 Two Seat Contact Squares · EARLINE FROM HERE · Head A · Station 27.** [Receiving](earline-head-cr292-seat-contact-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-seat-contact-receiving/return.json).
 
 - **CR-292 Groundward and four 1.750 · EARLINE FROM HERE · Head A · Station 27.** [Receiving](earline-head-cr292-groundward-1750-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-groundward-1750-receiving/return.json).
