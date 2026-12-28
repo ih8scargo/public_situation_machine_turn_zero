@@ -1,0 +1,46 @@
+{
+  "entry": {
+    "commit": "7ba31d053664293144892f614fabbae3675b7668",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr294-head45.json"
+  },
+  "candidate": "85dfbdeb638478a74f5984eaff1fe8a158cc6df1",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Current File registration and parent retained at ONE."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "FIRST and both prepared legs preserved."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Door refusal and /01 authority unchanged."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Material passage, receiving support and TURN remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "14 focused native tests, 362 JS tests and asset build. Signed HEAD, finite bilateral controls and isolated Chromium interactions.",
+      "evidence": {
+        "commit": "1df77f3612aedfdecefed0c3a607ec2774aacf35",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr294-head45-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "unexecuted",
+      "account": "IT authenticated witness pending. Retained measure through BACK awaits connected witness."
+    }
+  ]
+}
