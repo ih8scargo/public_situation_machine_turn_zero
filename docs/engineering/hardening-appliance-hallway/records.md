@@ -1866,3 +1866,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Station 25 · CR-294 · ZEROETH HEAD 45°
 
 [Receiving](bill-xxii-janusite-atlas/cr294-head45-receiving.md) · [Signed Return and replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/35feb3457c7a6c270230f9d98ac1d076f657072c/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-head45-return.md) · Glass edge and thigh contact · physical registration open · TURN ZERO.
+
+## Station 25 · CR-294 Waistband and Road
+
+[Receiving](bill-xxii-janusite-atlas/cr294-waistband-receiving.md) · [Signed origins](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a647095edb91dd409edb3250a9f703a4c54e0d13/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-waistband-origin.md) · working Waistband and footprint join distinguished.
