@@ -1,0 +1,265 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr293-folded-square-delta/entry.json",
+    "commit": "1f2ec0454bbf58c08bbda4fdcc5f72c9717af2ca"
+  },
+  "candidate": "a246f4ed091effbb5c76e0ee18c298d18ef7c7be",
+  "executable": {
+    "commit": "a246f4ed091effbb5c76e0ee18c298d18ef7c7be",
+    "profile": "gobbs-cr293-folded-square-delta"
+  },
+  "register": {
+    "commit": "a246f4ed091effbb5c76e0ee18c298d18ef7c7be",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-aperture.js",
+    "assets/js/at-rest-folded-square.mjs",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr293-folded-square-delta/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr293-folded-square-delta.json",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_folded_square.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "test/browser/cr293_folded_square.mjs",
+    "test/public_situation_machine_turn_zero/architecture/at_rest_folded_square_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "holds": [
+    "Keep the exact originating first receipt, FILE, TERM, TURN, original E and P, .01, Seat, Eye and earlier independent returns.",
+    "Keep recorded Wall and optical measurements as comparisons. Gallery input has no named Wall prerequisite or fixed count of screen views.",
+    "Preserve same-occurrence supported receiving mate, physical UPSTAGING, alternate Pocketing, general POOFING, finite last-edge and protected screen sweep, operative SOUNDING, material LOCK and acquisition as separate holds.",
+    "Preserve proposed Letter I language as proposal and preserve protection for all operative conditions.",
+    "Treat equal-unit 26/25 placement, maximum prospective amount, 360-degree dial and Grip as read-only comparisons until their distinct source, receiving support and execution qualify.",
+    "Retain the original P and occurrence; hold J repinning, physical second Pocketing support, fitted Footings and Class Bell SOUNDING until their signed witnesses qualify.",
+    "Keep the historical TWENTY-NINE count and fitted TENTH corner open independently while registering existing signed readback.",
+    "Four ordered CAP candidates and opposite envelope marks remain separate from appointed same-occurrence 1.750 pairs and fitted ROOMING/05 support.",
+    "Preserve archived contacts, opposite pitch, finite ROOMING trials and prepared U13 separately from each owner’s supported Fifth Point, W/M S-E-A-M, installed maximum, physical pressure and native B.",
+    "Keep original FIRST, selected ordinary locality and TURN distinct from a Gallery regard. Hold loaded W/M, independent B, additional native receivers, mounted Flooring/Fifth Point, physical Ribbon pin and actual returning Light.",
+    "Preserve the separate established candidate CUBICAL frames and every unresolved loaded face and actual returning Light.",
+    "A Groundward File read and detached angular trial cannot append material, appoint an owner-local receiver or qualify an installed axle or YT join. Retain the earlier CR-293 seal and exact backout.",
+    "The File read, detached PRE-REFERENCING and adjacent or nested preview do not create a new FIRST, issue another owner’s Aperturing, or elect material or tonal actions.",
+    "The Groundward PITTONING File stands FROM HERE. ALCOVE is Human-appointed and its physical join remains NIL. A display break, reflected trial and projected parent supply no physical aperture, installed Light or operation.",
+    "Hold HERE at the first unsupported Water Table orientation, fitted tip, finite COB clearance or receiving joint. A detached HEAD rehearsal neither issues nor authorizes TURN.",
+    "Hold physical Square mounting, Card admission, directed issuing HEAD and RE-STEP until the same occurrence has its supported receiver and own provenance."
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Original FIRST, E/P, reserve, Holding and reading authentication remain scoped."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Detached detent, room selection and owned SECOND remain separate."
+    },
+    "CI-010": {
+      "standing": "integrated",
+      "account": "Filed constitutional fold, paired signed coordinates and inverse, finite tip stock comparison and held support."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Existing TWO, FIVE and TENTH qualified references remain distinct."
+    },
+    "CI-018": {
+      "standing": "integrated",
+      "account": "Fixed Eye, same authorized File, original perspective and exact Return."
+    },
+    "CI-038": {
+      "standing": "integrated",
+      "account": "Distinct structural FIVE and Screen axes, finite tip-to-FIVE stock comparison and unresolved installed receiver."
+    },
+    "CI-041": {
+      "standing": "integrated",
+      "account": "Actual signed ROOMING receiver context, paired ordinary fold and preserved authored HEAD with no supplied Wheel binding."
+    },
+    "CI-044": {
+      "standing": "integrated",
+      "account": "Withhold and exact selection, Camera and focus returns."
+    },
+    "CI-105": {
+      "standing": "integrated",
+      "account": "Ordinary connected input and signed adverse cases."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Missing or stale browse step, wrong Holding or scope, cyclic placement, and finite Screen refusals."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Mounted geometry, joined I, returning material Light and additional opening receipts require their own witnesses."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Read the exact published seal push gate."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Station 30 supplied an independent entering counterexample and signed survey. The new integrated cut awaits independent ordinary replay."
+    },
+    "local": {
+      "result": "passed",
+      "account": "16 focused native and 362 JavaScript tests, assets build and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "376407d42820cbb951ec73d835a35bffebbb7667",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-folded-square-return.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Ordinary Agar paired signed fold, same Screen CENTER, 16 Relationings and ten Cards, bounded I refusal, Release, Withhold, exact Back and separate native SECOND focus replay.",
+      "evidence": {
+        "commit": "376407d42820cbb951ec73d835a35bffebbb7667",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-folded-square-return.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Protected prior seal, existing Invariants and exact Human hand-delivery verified.",
+      "evidence": {
+        "commit": "376407d42820cbb951ec73d835a35bffebbb7667",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-folded-square-return.md"
+      }
+    }
+  },
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr293-folded-square-delta.json"
+}
