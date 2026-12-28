@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="895" viewBox="0 0 1360 895" role="img" aria-labelledby="title desc">
+<title id="title">Held Square, Glass and circular Resurfacing Table · CR-292 Station 26</title>
+<desc id="desc">One plan and elevation with native reversible folds, fixed-eye rays, registered Glass faces, Table annulus, small Square, and signed B chart. Off-face, endpoint, behind and interior are independent classifications.</desc>
+<style>
+text{font-family:system-ui,sans-serif;fill:#e1edf6}.title{font-size:29px;font-weight:700}.head{font-size:18px;font-weight:680}.label{font-size:15px}.small{font-size:12px}.muted{font-size:13px;fill:#abc0cf}.mono{font-family:monospace;font-size:14px}.panel{fill:#142533;stroke:#425b6c}.slot{fill:#1a3142;stroke:#4c687c}.grid,.square,.crease,.face,.rim,.bore,.receiver,.control,.ray,.offset,.later{fill:none;stroke-linejoin:round}.grid{stroke:#526a7a;stroke-width:1}.square{stroke:#9dafff;stroke-width:2}.crease{stroke:#abbbff;stroke-width:1.5;stroke-dasharray:5 4}.face{stroke:#dfacff;stroke-width:2}.rim{stroke:#9fdeb5;stroke-width:2}.bore{stroke:#9fdeb5;stroke-width:1.7;stroke-dasharray:4 3}.receiver{stroke:#f7d294;stroke-width:2}.control{stroke:#efb681;stroke-width:2;stroke-dasharray:5 4}.ray{stroke:#90e7ee;stroke-width:2.5}.offset{stroke:#d2c4fa;stroke-width:1.7;stroke-dasharray:3 3}.later{stroke:#a7dabc;stroke-width:1.8;stroke-dasharray:5 5}.dot{fill:#fff1d5}.amber{fill:#f7c886}
+</style><defs><marker id="ahead" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6z" fill="#d5e4ee"/></marker></defs><rect width="1360" height="895" fill="#0b1723"/>
+<text x="32" y="47" class="title">Held Square, changing ray and circular Resurfacing Table</text>
+<text x="34" y="75" class="muted">Station 26 · CR-292 · signed plan and elevation · AT REST YELLOW · TURN ZERO</text>
+<rect x="32" y="98" width="642" height="500" rx="12" class="panel"/>
+<rect x="690" y="98" width="638" height="500" rx="12" class="panel"/>
+<text x="52" y="128" class="head">A plan · +X across and +Z outward</text>
+<text x="709" y="128" class="head">A elevation · +Z outward and +Y up</text>
+<text x="52" y="152" class="muted">Fixed crease, Glass footprint, Table annulus and independent receiving Square.</text>
+<text x="709" y="152" class="muted">Projection along X. Table and Eye have different across coordinates.</text>
+<polyline points="131.00,512.47 395.00,512.47 395.00,292.73 131.00,292.73 131.00,512.47" class="square"/>
+<polyline points="131.00,292.73 395.00,512.47" class="crease"/>
+<polyline points="560.00,397.00 559.52,387.59 558.10,378.27 555.74,369.13 552.46,360.26 548.31,351.75 543.32,343.67 537.53,336.10 531.00,329.12 523.80,322.79 516.00,317.18 507.67,312.34 498.89,308.31 489.74,305.13 480.31,302.84 470.70,301.46 461.00,301.00 451.30,301.46 441.69,302.84 432.26,305.13 423.11,308.31 414.33,312.34 406.00,317.18 398.20,322.79 391.00,329.12 384.47,336.10 378.68,343.67 373.69,351.75 369.54,360.26 366.26,369.13 363.90,378.27 362.48,387.59 362.00,397.00 362.48,406.41 363.90,415.73 366.26,424.87 369.54,433.74 373.69,442.25 378.68,450.33 384.47,457.90 391.00,464.88 398.20,471.21 406.00,476.82 414.33,481.66 423.11,485.69 432.26,488.87 441.69,491.16 451.30,492.54 461.00,493.00 470.70,492.54 480.31,491.16 489.74,488.87 498.89,485.69 507.67,481.66 516.00,476.82 523.80,471.21 531.00,464.88 537.53,457.90 543.32,450.33 548.31,442.25 552.46,433.74 555.74,424.87 558.10,415.73 559.52,406.41 560.00,397.00" class="rim"/>
+<polyline points="482.12,397.00 482.02,394.99 481.71,393.00 481.21,391.05 480.51,389.16 479.63,387.35 478.56,385.62 477.33,384.01 475.93,382.52 474.40,381.17 472.73,379.97 470.96,378.94 469.08,378.08 467.13,377.40 465.12,376.91 463.07,376.62 461.00,376.52 458.93,376.62 456.88,376.91 454.87,377.40 452.92,378.08 451.04,378.94 449.27,379.97 447.60,381.17 446.07,382.52 444.67,384.01 443.44,385.62 442.37,387.35 441.49,389.16 440.79,391.05 440.29,393.00 439.98,394.99 439.88,397.00 439.98,399.01 440.29,401.00 440.79,402.95 441.49,404.84 442.37,406.65 443.44,408.38 444.67,409.99 446.07,411.48 447.60,412.83 449.27,414.03 451.04,415.06 452.92,415.92 454.87,416.60 456.88,417.09 458.93,417.38 461.00,417.48 463.07,417.38 465.12,417.09 467.13,416.60 469.08,415.92 470.96,415.06 472.73,414.03 474.40,412.83 475.93,411.48 477.33,409.99 478.56,408.38 479.63,406.65 480.51,404.84 481.21,402.95 481.71,401.00 482.02,399.01 482.12,397.00" class="bore"/>
+<polyline points="502.25,389.00 518.75,389.00 518.75,405.00 502.25,405.00 502.25,389.00" class="receiver"/>
+<polyline points="183.80,333.64 342.20,333.64" class="grid"/>
+<polyline points="210.20,334.60 315.80,334.60" class="face"/>
+<polyline points="263.00,461.00 263.00,333.00" class="ray" marker-end="url(#ahead)"/>
+<polyline points="263.00,333.00 510.50,397.00" class="later" marker-end="url(#ahead)"/>
+<circle cx="263" cy="402.6" r="4" class="dot"/><text x="177" y="393.6" class="small">held center</text>
+<circle cx="263" cy="461" r="4" class="dot"/><text x="193" y="477" class="small">fixed Eye</text>
+<circle cx="263" cy="333" r="4" class="dot"/><text x="176" y="328" class="small">TWO Cross</text>
+<circle cx="461" cy="397" r="4" class="dot"/><text x="473" y="421" class="small">finished center</text>
+<circle cx="510.5" cy="397" r="4" class="dot"/><text x="523.5" y="387" class="small">.25 receiver</text>
+<text x="448" y="521" class="small">.32 bore · 1.50 rim</text>
+<text x="52" y="565" class="muted">Plan views of Glass depths and outlined receiver share the source chart.</text>
+<polyline points="1042.72,458.00 1042.72,307.20" class="face"/>
+<polyline points="1045.91,487.00 1045.91,278.20" class="grid"/>
+<polyline points="863.00,471.92 1045.00,471.92" class="control"/>
+<polyline points="863.00,471.92 1045.00,382.60" class="ray" marker-end="url(#ahead)"/>
+<polyline points="863.00,471.92 1042.72,359.40" class="offset" marker-end="url(#ahead)"/>
+<polyline points="1045.00,382.60 954.00,310.68" class="later" marker-end="url(#ahead)"/>
+<polyline points="817.50,310.68 1090.50,310.68" class="rim"/>
+<circle cx="863" cy="471.92" r="4" class="dot"/><text x="839" y="489.92" class="small">Eye</text>
+<circle cx="1045" cy="382.6" r="4" class="dot"/><text x="913" y="412.6" class="small">aimed Glass / Cross</text>
+<circle cx="1042.725" cy="359.4" r="4" class="dot"/><text x="1052.725" y="347.4" class="small">endpoint trial</text>
+<circle cx="954" cy="310.68" r="4" class="dot"/><text x="949" y="298.68" class="small">finished Table</text>
+<text x="710" y="565" class="muted">Aimed near/far Glass are interior. Horizontal ray misses the finite Glass below.</text>
+<rect x="32" y="614" width="1296" height="119" rx="12" class="panel"/>
+<text x="52" y="643" class="head">Held square and signed Return</text>
+<text x="52" y="668" class="mono">Local center (2,2,0) remains on Diagonal B. The 22.5° TWO lever is √2 cos(22.5°). Alternate bend ±.438527193° gives ±.01 depth.</text>
+<text x="52" y="693" class="mono">B point (x+3, z+5.02, .40−y) · inverse (X′−3, .40−Z′, Y′−5.02). The bend reverses by its own negative angle.</text>
+<text x="52" y="715" class="muted">P, center, Eye, cut and receiving address remain distinct. The .01 trial scale retains its existing reservation.</text>
+<rect x="32" y="749" width="1296" height="111" rx="12" class="panel"/>
+<text x="52" y="778" class="head">Classify the face and interval separately</text>
+<rect x="52" y="789" width="242" height="54" rx="12" class="slot"/>
+<text x="62" y="810" class="label">Inside face</text>
+<text x="62" y="832" class="small">t=.5 · FORWARD INTERIOR</text>
+<rect x="307" y="789" width="242" height="54" rx="12" class="slot"/>
+<text x="317" y="810" class="label">Inside face</text>
+<text x="317" y="832" class="small">t≈1 · ENDPOINT in A and B</text>
+<rect x="562" y="789" width="242" height="54" rx="12" class="slot"/>
+<text x="572" y="810" class="label">Inside face</text>
+<text x="572" y="832" class="small">t=2 · BEYOND TOWARD</text>
+<rect x="817" y="789" width="242" height="54" rx="12" class="slot"/>
+<text x="827" y="810" class="label">Inside face</text>
+<text x="827" y="832" class="small">t=−1 · BEHIND FROM</text>
+<rect x="1072" y="789" width="242" height="54" rx="12" class="slot"/>
+<text x="1082" y="810" class="label">Outside face</text>
+<text x="1082" y="832" class="small">t=.391 · PLANE WITHIN</text>
+<text x="33" y="880" class="muted">A→B retains each source. The dashed Cross→Table measure is a datum comparison pending a post-PINCH Monitor face and current signed endpoint.</text>
+</svg>
