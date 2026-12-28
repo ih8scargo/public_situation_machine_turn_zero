@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHalfPassageway do
   @moduledoc "Detached directed comparisons from a retained parent. No material receiver is assigned."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestCenteredPurchase,
     AtRestRoundaboutGallery,
     CardRelationings,
     CardThreshold,
@@ -17,20 +18,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHalfPassageway do
   @up [0, 1, 0]
   @epsilon 1.0e-9
 
-  def read(touch, chart, params) do
+  def read(touch, chart, params, choice \\ nil) do
+    office = Map.get(params, "line_office", "up")
+
     case {params["operation"], params["passage"], params["passage_side"]} do
-      {operation, true, side} when operation in ~w(read preview) and side in ~w(here across) ->
-        {:ok, comparison(touch, chart, side)}
+      {operation, true, side}
+      when operation in ~w(read preview) and side in ~w(here across) and office in ~w(up under) ->
+        {:ok, comparison(touch, chart, side, office, choice && choice.elevation)}
 
       {_, value, _} when value in [nil, false] ->
         {:ok, nil}
 
       _ ->
-        {:error, "Choose HERE or OVER ACROSS for this signed PRETEND passage."}
+        {:error, "Choose a signed PRETEND passage and a prospective line office."}
     end
   end
 
-  defp comparison(touch, chart, side) do
+  defp comparison(touch, chart, side, office, elevation) do
     [inherited, entering | _] = CardThreshold.source()["seam"]["halfSections"]
     first = inherited["path"]
     second = entering["path"]
@@ -74,7 +78,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHalfPassageway do
         vertical: planar["signedVerticalExcess"],
         fixed_shortfall: collar.length_shortfall - 1.0
       },
-      succeeding: detached_control(original, last, tangent, chart, side)
+      succeeding: detached_control(original, last, tangent, chart, side),
+      centered: AtRestCenteredPurchase.read(second, tangent, touch, chart, office, elevation)
     }
   end
 

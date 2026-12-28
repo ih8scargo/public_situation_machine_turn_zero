@@ -44,7 +44,15 @@ export function drawbridgeCourse() {
   passage.dataset.halfPassageway = ""
   const compareHalf = node("button", "Regard HALF from 27 → 28")
   const returnHalf = node("button", "Return 28 → 27")
-  for (const button of [compareHalf, returnHalf]) button.type = "button"
+  const changeOffice = node("button", "PRETEND the line FROM DOWN UNDER")
+  const centered = node("div")
+  centered.dataset.centeredPurchase = ""
+  for (const button of [compareHalf, returnHalf, changeOffice]) button.type = "button"
+  changeOffice.hidden = true
+  changeOffice.onclick = () => {
+    const office = packet.passage.centered.office === "under" ? "up" : "under"
+    request(packet.choice ? "preview" : "read", false, true, office)
+  }
   returnHalf.disabled = true
   compareHalf.onclick = () => request(packet?.choice ? "preview" : "read", false, true)
   returnHalf.onclick = () => request(packet?.choice ? "preview" : "read", false, false)
@@ -66,7 +74,7 @@ export function drawbridgeCourse() {
   host.append(summary, station.label,
     node("p", "1.17 through 1.32 · SIXTH 1.23 · Collar midpoint 1.275 · SEVENTH 1.32."),
     row, table, position, direction.label, ...controls, status, marks,
-    node("h4", "HALF and prepared ONE"), halves, compareHalf, returnHalf, passage,
+    node("h4", "HALF and prepared ONE"), halves, compareHalf, returnHalf, passage, changeOffice, centered,
     node("h4", "Bellows Camera through finite Glass"), slice.label, filed, glass)
 
   let latest
@@ -75,7 +83,7 @@ export function drawbridgeCourse() {
   let pending
   let available = false
 
-  function request(operation, focus = false, passageChange = null) {
+  function request(operation, focus = false, passageChange = null, office = null) {
     if (!available || pending || !host.open) return
     const priorChoice = passageChange == null ? null : packet?.choice
     const height = priorChoice?.elevation ?? elevation.valueAsNumber
@@ -89,7 +97,7 @@ export function drawbridgeCourse() {
       holding:signed?.holding, occasion:signed?.occasion,
       elevation:height || 0, direction:priorChoice?.direction ?? direction.field.value,
       passage: passageChange ?? ((operation === "read" || operation === "preview") && Boolean(packet?.passage)),
-      passage_side:direction.field.value}
+      passage_side:direction.field.value, line_office:office ?? packet?.passage?.centered.office ?? "up"}
     latest.commands.drawbridge(choice, reply => {
       if (active !== pending) return
       pending = null
@@ -99,7 +107,7 @@ export function drawbridgeCourse() {
         return
       }
       packet = reply.drawbridge
-      latest.commands.paintDrawbridge(packet.render)
+      latest.commands.paintDrawbridge(packet.render, packet.passage?.centered.render)
       if (operation === "back") {
         if (savedView) latest.commands.restore(savedView)
         host.open = false
@@ -108,9 +116,11 @@ export function drawbridgeCourse() {
       }
       render()
       if (passageChange !== null) {
-        status.textContent = passageChange
-          ? "27 → 28 · detached HALF and ONE FROM THERE."
-          : "28 → 27 · original locality retained."
+        status.textContent = office
+          ? "PRETEND office changed. The same line and Horse Stanchion stand."
+          : passageChange
+            ? "27 → 28 · detached HALF and ONE FROM THERE."
+            : "28 → 27 · original locality retained."
         if (!passageChange) compareHalf.focus({preventScroll:true})
         return
       }
@@ -142,6 +152,7 @@ export function drawbridgeCourse() {
   function renderPassage(reading) {
     returnHalf.disabled = !reading
     passage.replaceChildren()
+    renderCentered(reading?.centered)
     if (!reading) return
     const r = reading
     const one = r.succeeding
@@ -153,6 +164,33 @@ export function drawbridgeCourse() {
       node("p", `Preceding filed SEAM HALF ${number(r.inherited.developed)} · chord ${number(r.inherited.chord)} · shared curved joint ${point(r.shared)}. Entering HALF ${number(r.entering.developed)} · chord ${number(r.entering.chord)} · terminal ${point(one.origin)} · signed terminal tangent ${point(r.terminal_tangent)}. Curved ONE chord ${number(r.chord)}. Seated joint ${point(r.seated_joint)} · separation ${number(r.joint_distance)}. Road receipt, operative Loop and supported side NIL. ${r.first_missing}`),
       node("p", `PRETEND ONE FROM THERE · new origin ${point(one.origin)} · ${one.side === "here" ? "HERE" : "OVER ACROSS"} · direction ${point(one.direction)}. Finite trial face ${one.boundary.map(point).join(" → ")}. Positive control ${finite(one.positive)}. Reversed face ${finite(one.wrong_side)}. Fixed original origin ${finite(one.fixed_origin)}. Actual Stitching Purchase NIL.`),
       node("p", `Archived Cloth ${r.cloth.archived} · gap ${number(r.cloth.separation)} · lateral ${number(r.cloth.lateral)} · vertical ${number(r.cloth.vertical)} · fixed-origin shortfall ${number(r.cloth.fixed_shortfall)}. Inverse 28 → 27 restores ${point(one.returned_start)} then ${point(one.inverse_parent)} from local parent ${point(one.parent_in_new_frame)}. The original FIRST TOUCH and COB mark are retained.`)
+    )
+  }
+
+  function renderCentered(reading) {
+    changeOffice.hidden = !reading
+    centered.replaceChildren()
+    if (!reading) return
+    const r = reading
+    const current = r.office === "under" ? r.after : r.before
+    changeOffice.textContent = r.office === "under"
+      ? "Restore UP FOR PRETENDING FROM THERE" : "PRETEND the line FROM DOWN UNDER"
+    const line = ends => ends.map(point).join(" → ")
+    const faces = node("ul")
+    for (const face of r.seam.faces) {
+      const hit = face.incidence
+      faces.append(node("li", `Signed face ${number(face.offset)} · center ${point(face.center)} · normal ${point(face.normal)} · ${line(face.boundary)}. Along ONE: ${hit ? point(hit.point) + " · signed incidence " + number(hit.signed) : "parallel"}.`))
+    }
+    centered.append(
+      node("h4", "Succeeding ONE THROUGH CENTER"),
+      node("p", `HALF FOR HERE −.500 ${point(r.here)} · P ${point(r.center)} · HALF FOR OVER ACROSS +.500 ${point(r.across)}. ONE ${number(r.length)} · directed bearing ${point(r.direction)}. Former forward ONE at the same P ${line(r.comparable_forward)}. Separate seated candidate ${point(r.seated_candidate)}.`),
+      node("p", `Entering HALF overlap with HERE ${number(r.entering_overlap.here)} and OVER ACROSS ${number(r.entering_overlap.across)}. Reversing the bearing keeps P and changes the direction dot product to ${r.reverse.bearing_dot.toFixed(0)}.`),
+      node("h4", ".04 S-E-A-M · THE LAWFUL QUADRANGLING MENTING"),
+      node("p", `Source Square ${line(r.seam.square)} · normal ${point(r.seam.square_normal)}. Parallel comparison faces preserve the source Square dimensions and orientation. ONE remains ${number(r.length)}.`),
+      faces,
+      node("p", `Prospective pin ${point(r.pin?.point)}. ${r.pin ? r.pin.source + " at elevation " + number(r.pin.elevation) : "Elect a bounded prospective STEP to read the full point."} Actual Road receiver and material pin NIL.`),
+      node("p", `PRETEND office · ${current.office}. Same directed line ${line(current.line)}. BACK ${line(r.inverse)}.`),
+      node("p", `Horse Stanchion fixed · before ${line(r.stanchion.before)} · after ${line(r.stanchion.after)} · orientation ${point(r.stanchion.before_axis)} → ${point(r.stanchion.after_axis)}. Live RE-STEP remains held.`)
     )
   }
 
