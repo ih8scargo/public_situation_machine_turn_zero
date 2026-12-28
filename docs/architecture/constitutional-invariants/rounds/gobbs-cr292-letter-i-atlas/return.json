@@ -1,0 +1,251 @@
+{
+  "entry": {
+    "commit": "c8613bacdd8e977af45cedd67a4b9c76ca86613a",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr292-letter-i-atlas/entry.json"
+  },
+  "candidate": "1082750716e13384755d0dc09bbf6256e872c32e",
+  "executable": {
+    "commit": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+    "profile": "gobbs-cr292-letter-i-atlas"
+  },
+  "register": {
+    "commit": "1082750716e13384755d0dc09bbf6256e872c32e",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr292-letter-i-atlas/entry.json",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/README.md",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/atlas.json",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/build.exs",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/index.html",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/plates.svg",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/render.py",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/replay.mjs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Originating first receipt and exact source preserve P, E and the .01 reserve."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Native owner and stale geometry guards exercised on the signed ordinary reply."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Inherited Framing, Table and archived construction sources remain exact."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Card, Seat and separate SIX references cataloged at their exact cut."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Ten ordered intervals and signed endpoints retain independent provenance."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Eye, Eye Bar, Seat, Camera and Voice remain independently addressed."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Prior qualified Gallery proposal remains scoped to its authorized Pocketing."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Both chart orders exercised leaf selection and inverse readback with Exact Return."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Desktop pointer, phone touch and square pointer exercised the ordinary controls."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Stale and foreign refusal remains effective in the current route."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Same-occurrence Cage recipient, Table receiver and mounted Detent receiver remain unset."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Read the hosted gate after pushing the exact source and Return seal."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Station 27 same-cut A-first witnessed its authored I separately. The Station 25, 29, 30 and 31 new independent comparison set remains incomplete."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Native export, 18 SVG sections, 320 unique linked cells and preflight verified. Local Invariants through Eighteenth.",
+      "evidence": {
+        "commit": "e8a9640a6ee6cbab3459f738664220c436e5f465",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/letter-i-atlas-return.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact existing ordinary executable read four native I leaves in pointer A-first and touch B-first and recovered view and Standing. Desktop, phone and square covered. Stale and foreign requests refused. No mounted recipient.",
+      "evidence": {
+        "commit": "e8a9640a6ee6cbab3459f738664220c436e5f465",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/letter-i-atlas-return.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Native source and executable remain the exact prior cut. Protected archive gates ran through Eighteenth.",
+      "evidence": {
+        "commit": "e8a9640a6ee6cbab3459f738664220c436e5f465",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/letter-i-atlas-return.md"
+      }
+    }
+  },
+  "holds": [
+    "Keep the exact originating first receipt, FILE, TERM, TURN, original E and P, .01, Seat, Eye and earlier independent returns.",
+    "Keep recorded Wall and optical measurements as comparisons. Gallery input has no named Wall prerequisite or fixed count of screen views.",
+    "Preserve same-occurrence supported receiving mate, physical UPSTAGING, alternate Pocketing, general POOFING, finite last-edge and protected screen sweep, operative SOUNDING, material LOCK and acquisition as separate holds.",
+    "Preserve proposed Letter I language as proposal and preserve protection for all operative conditions."
+  ]
+}
