@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDioramaTest 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestConjointDiorama,
     AtRestGlass,
+    AtRestReceivingCourse,
     AtRestQuadrangling,
     AtRestScene,
     AtRestStanchion,
@@ -13,7 +14,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDioramaTest 
     CollarRegistration,
     FurnishingSurface,
     InauguralComingAboard,
-    ProjectioningManifold
+    ProjectioningManifold,
+    TraversalingPurchase
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
@@ -46,6 +48,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDioramaTest 
         assert is_nil(ship.purchasing)
       end
     end
+  end
+
+  test "the shared reliable SIX returns from the native Seat without assigning an engagement" do
+    seat = TraversalingPurchase.medium()["seat"]
+    a = AtRestReceivingCourse.tongue_reference(seat, "A")
+    b = AtRestReceivingCourse.tongue_reference(seat, "B")
+
+    assert a.from == hd(a.ordered_path)
+    assert a.toward == List.last(a.ordered_path)
+    assert a.return_path == Enum.reverse(a.ordered_path)
+    assert b.ordered_path == Enum.map(a.ordered_path, &CardRelationings.point(&1, "B"))
+    assert b.return_path == Enum.reverse(b.ordered_path)
+    assert_in_delta a.developed, b.developed, 1.0e-12
+    assert a.inverse_residual < 1.0e-12 and b.inverse_residual < 1.0e-12
+    assert a.engagement == nil and b.engagement == nil
+    assert AtRestReceivingCourse.tongue_reference([99, 0, 0], "A") == nil
   end
 
   test "the Gallery extent is bounded by its authored Road and uses its existing projection" do

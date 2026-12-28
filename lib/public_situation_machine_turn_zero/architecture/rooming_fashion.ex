@@ -6,13 +6,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
     AtRestGlass,
     AtRestNativeIII,
     AtRestRestep,
+    AtRestReceivingCourse,
+    AtRestFiveStations,
     Bearingings,
     CardRelationings,
     CardThreshold,
     ClaspedSections,
+    CollarRegistration,
     Computatorium,
     ConjointZero,
     FurnishingSurface,
+    HeadTailRegistration,
     InauguralComingAboard,
     NeedleMixingRegarding,
     NinthPerch,
@@ -244,26 +248,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
 
   def interpolation_read(_, _, _), do: {:error, "Elect the current signed ROOMING and String."}
 
-  defp measuring_setting(%{"gallery_extent" => extent}) when is_binary(extent) do
+  defp measuring_setting(%{"gallery_extent" => extent, "gallery_locality" => locality})
+       when is_binary(extent) and locality in ~w(one two) do
     case Float.parse(String.trim(extent)) do
-      {value, ""} when value >= 0 -> {:ok, {:gallery, value}}
+      {value, ""} when value >= 0 -> {:ok, {:gallery, value, locality}}
       _ -> {:error, "Enter a finite nonnegative EX-TENT."}
     end
   end
 
   defp measuring_setting(%{"gallery_extent" => _}),
-    do: {:error, "Enter a finite nonnegative EX-TENT."}
+    do: {:error, "Elect a current Gallery Pocketing and enter a finite nonnegative EX-TENT."}
 
   defp measuring_setting(request), do: {:ok, request["index"]}
 
   @doc "Return a disposable Gallery appointment and its output in the existing signed ROOMING."
-  def gallery_read(appointment, frame, plan, road, preceding) do
+  def gallery_read(appointment, frame, plan, road, preceding, string, froms, custody) do
     stations = Map.new(Computatorium.stations(Computatorium.reference()), &{&1.id, &1})
     wall = TransverseCircuit.longhouse_wall()
     ninth = Computatorium.ninth_join()
     downward = NinthPerch.reciprocal_regard()
     [first | _] = path = road["path"]
-    last = List.last(path)
+    [before, last] = Enum.take(path, -2)
+    receiving = road["receivingFrame"]
+    carrier = string["carrier"]
+    file = get_in(custody, ["authoredSource", "descriptor"])
+    [voice] = CardThreshold.source()["paths"]["c-voice"]
     projection = road["projection"]["seven"]
 
     Map.merge(appointment, %{
@@ -277,7 +286,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
       phase: :prospective,
       turn: plan["from"],
       bearing: plan["bearing"],
-      preceding_purchase: if(preceding, do: Map.take(preceding, ~w(index aperture address))),
+      first_purchase: %{
+        source: "AtRestNativeIII.locative_receipts/1 · originating Pocketing",
+        receipt: Map.take(frame["anchor"], ~w(door pocket address sequence)),
+        preceding: if(preceding, do: Map.take(preceding, ~w(index aperture address)))
+      },
+      authored_file: if(file, do: Map.take(file, ~w(id source revision))),
+      receiver_hold: :authorized_same_occurrence_supported_receiver,
       road_source: road["source"],
       receiving: road["receivingAddress"],
       output: %{
@@ -299,6 +314,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
           reading = %{
             stations: for(id <- offices, do: signed_station(stations[id], sign)),
             human: signed_station(stations["human-consoling"], sign),
+            upstaging: %{
+              voice: %{
+                source: "twentieth-c-relationings.json#/paths/c-voice/0",
+                line: Enum.map(voice, sign)
+              },
+              cage: %{
+                identity: carrier["identity"],
+                toes: Enum.map(carrier["nativeToes"], sign),
+                projected_toes: Enum.map(carrier["projectedToes"], sign),
+                inverse_residual: carrier["chartInverseResidual"]
+              },
+              strings: HeadTailRegistration.interim_strings(string, chart),
+              six: gallery_six(froms, chart),
+              framing: AtRestFiveStations.prospective_framing(chart),
+              five: gallery_five(plan, receiving, before, last, chart),
+              sail: CollarRegistration.sail_cloth(chart)
+            },
             route: Enum.map([first, last], sign),
             return: Enum.map([last, first], sign),
             ninth: %{
@@ -330,6 +362,47 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
           {chart, reading}
         end)
     })
+  end
+
+  defp gallery_six(froms, chart) do
+    case get_in(froms, [:charts, chart, :seat]) do
+      %{from: signed_seat, occasion: occasion} ->
+        seat = CardRelationings.native_point(signed_seat, chart)
+
+        if reference = AtRestReceivingCourse.tongue_reference(seat, chart),
+          do: Map.put(reference, :seat_occasion, occasion)
+
+      _ ->
+        nil
+    end
+  end
+
+  defp gallery_five(plan, receiving, before, last, chart) do
+    sign = &CardRelationings.point(&1, chart)
+    origin = sign.(receiving["center"])
+    basis = Enum.map(receiving["basis"], &ClaspedSections.vector(&1, chart))
+    source = sign.(before)
+    toward = sign.(last)
+    corners = Enum.map(plan["plane"]["corners"], sign)
+    local = CardThreshold.chart(toward, origin, basis)
+    returned = CardThreshold.resolve(local, origin, basis)
+    hit = ProjectioningManifold.finite_incidence(corners, source, sub(toward, source))
+
+    %{
+      source: "FurnishingSurface.road_registration/1 · current signed receiving frame",
+      structural: FurnishingSurface.fifth_projection(chart),
+      origin: origin,
+      basis: basis,
+      ordered_face: corners,
+      from: source,
+      toward: toward,
+      local: local,
+      return: returned,
+      inverse_residual: norm(sub(returned, toward)),
+      finite: hit,
+      fifth_point: nil,
+      mounted_transform: nil
+    }
   end
 
   defp signed_station(station, sign) do

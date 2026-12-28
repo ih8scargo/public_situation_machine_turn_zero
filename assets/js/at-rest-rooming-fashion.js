@@ -248,6 +248,7 @@ export class AtRestRoomingFashion {
     this.measureExtent = panel.querySelector("[data-rooming-measure-extent]")
     this.measureSetting = panel.querySelector("[data-rooming-measure-setting]")
     this.galleryExtent = panel.querySelector("[data-rooming-gallery-extent]")
+    this.galleryLocality = panel.querySelector("[data-rooming-gallery-locality]")
     this.galleryDirection = panel.querySelector("[data-rooming-gallery-direction]")
     this.locality = "one"
     this.status = panel.querySelector("[data-rooming-fashion-status]")
@@ -394,6 +395,7 @@ export class AtRestRoomingFashion {
     const current = this.reading?.frame?.[locality]
     if (!current) return
     this.locality = locality
+    if (this.measurePanel.open) this.requestMeasure()
     this.appliance.model.view.center.copy(new Vector3(...current.pointA))
     this.appliance.invalidate()
     this.render()
@@ -405,7 +407,11 @@ export class AtRestRoomingFashion {
     const zeros = Object.values(projectioning.reservedZeros)
     this.road.textContent = road.text
     this.road.title = road.placement
-    this.scope.textContent = `${road.wall} · ${road.purchasing} · ${road.reciprocal}. ${standing.office} · ${regarding.office}. ` +
+    if (this.galleryLocality) {
+      const elected = frame[this.locality]
+      this.galleryLocality.textContent = `${frame.room.id} · ${elected.office} · ${elected.source} ${point(elected.address)}`
+    }
+    this.scope.textContent = `${road.reciprocal}. ${standing.office} · ${regarding.office}. ` +
       zeros.map(({office, standing, arc, directions}) => {
         const reference = directions?.charts[this.appliance.aperture.dataset.view] ?? directions?.charts.A
         const bearing = direction => direction?.signedBearing == null ? "unavailable" : `${Number(direction.signedBearing.toFixed(6))}°`
@@ -450,7 +456,7 @@ export class AtRestRoomingFashion {
       frame: frame.identity,
       digest: stringRevision,
       index: setting === "" ? null : Number(setting),
-      ...(galleryExtent === null ? {} : {gallery_extent: galleryExtent}),
+      ...(galleryExtent === null ? {} : {gallery_extent: galleryExtent, gallery_locality: this.locality}),
       holding: context.selected.groundward?.folder?.id,
       source: context.selected.source
     }, ({reading, refusal}) => {
@@ -481,20 +487,45 @@ export class AtRestRoomingFashion {
     const wallReading = wall
       ? `t=${extent(wall.parameter)} · UV ${point(wall.uv)} · ${wall.inside && wall.parameter > 0 && wall.parameter < 1 ? "finite segment comparison" : "outside the finite segment"}`
       : "parallel or unbound"
+    const {upstaging, original_e: originalE} = signed
+    const {six, five, cage, strings, framing} = upstaging
+    const first = gallery.first_purchase.receipt
+    const current = gallery.authored_file
+    const tail = strings.interim_interim_tail
     return [
-      ["ONE · Situationing STAGING", frame(staging)],
-      ["TWO · YT TOWARD YT Return",
-        `${frame(flat)} · ${bearing} · Road Return ${pair(signed.return)}.`],
-      ["THREE · COB OUT-Reading-Menting",
-        `${frame(cob)} · ${extent(gallery.output.projected)} projected EX-TENTS · ` +
-        `reciprocal ${extent(gallery.output.return)} · residual ${extent(gallery.output.inverse_residual)}.`],
-      ["FOUR · Human Consoling for LONGHOUSE Gallery",
-        `${frame(room)} · ${frame(signed.human)} · ${gallery.room} · ${gallery.pocket} ${point(gallery.address)} · ` +
-        `${gallery.threshold_source} · ${signed.wall.source} · ${wallReading}. Finite mounted receiver HELD.`],
-      ["FIVE · Human Surfacing",
+      ["Human Consoling for LONGHOUSE Gallery",
+        `${frame(room)} · ${frame(signed.human)} · ${gallery.locality.toUpperCase()} · ${gallery.pocket} ${point(gallery.address)} · ` +
+        `${current ? [current.id, current.revision].join(" · ") : "File identity held"} · TERM ${gallery.source.revision}.`],
+      ["First purchase · retained",
+        `${gallery.first_purchase.source} · ${first.door} · ${first.pocket} ${point(first.address)} · TURN ${gallery.turn} · ` +
+        (originalE ? `E ${originalE.qualification} · ${originalE.receipt}` : "Current locative E receipt HELD.")],
+      ["Voicing Boxing and CUBICAL Letter Caging",
+        `${upstaging.voice.source} · ${pair(upstaging.voice.line)} · ${cage.identity?.cage ?? "Cage"} · ` +
+        `ordered Toes ${pair(cage.toes)} · projected ${pair(cage.projected_toes)} · inverse residual ${extent(cage.inverse_residual)}.`],
+      ["Stringing and UPSTAGING",
+        `${strings.interim_head.source} · Head ${pair([strings.interim_head.point, strings.interim_head.toward])} · ` +
+        `Tail ${tail.from ? pair([tail.from, tail.point]) : point(tail.point)} · ${frame(staging)}. Installed continuation HELD.`],
+      ["SIX · reliable Framing",
+        (six ? `${six.source} · ${pair([six.from, six.toward])} · return ${pair([six.toward, six.from])} · ` +
+          `inverse residual ${extent(six.inverse_residual)}.` : "Current signed Seat-to-SIX reference HELD.") +
+        ` Prospective ${framing.axis} 24–28 ${framing.rows.map(row => extent(row.ordinate)).join(" → ")}. Committed extent HELD.`],
+      ["FIVE · prospective second purchase",
+        `${five.source} · receiver origin ${point(five.origin)} · normal ${point(five.basis[2])} · ` +
+        `local ${point(five.local)} · return ${point(five.return)} · residual ${extent(five.inverse_residual)}. ` +
+        `${five.finite ? `Plane t=${extent(five.finite.parameter)} · UV ${point(five.finite.uv)}.` : "No directed plane intersection."} ` +
+        "The authorized same-occurrence supported receiving mate is HELD."],
+      ["Ordered Sail Cloth purchases",
+        `${upstaging.sail.source} · ${pair(upstaging.sail.purchases)}. Paired loaded support HELD.`],
+      ["Human Surfacing",
         `${frame(surface)} · ${extent(gallery.extent)} of ${extent(gallery.available)} EX-TENTS appointed · ` +
         `${gallery.road_source} · signed bearing ${extent(gallery.bearing)}° · ${pair(signed.route)} · ` +
-        `${extent(gallery.output.remaining)} remaining · ${gallery.phase} · TERM ${gallery.source.revision}.`],
+        `${extent(gallery.output.remaining)} remaining.`],
+      ["COB OUT-Reading-Menting",
+        `${frame(cob)} · ${extent(gallery.output.projected)} projected EX-TENTS · ` +
+        `reciprocal ${extent(gallery.output.return)} · residual ${extent(gallery.output.inverse_residual)}.`],
+      ["NINTH Regard and Return",
+        `${frame(flat)} · ${bearing} · Road Return ${pair(signed.return)}.`],
+      ["Filed Wall comparison", `${signed.wall.source} · ${wallReading}. Physical mounting HELD.`],
       ...signed.optics.faces.map(face => [face.name,
         `${face.source} · normal ${point(face.basis?.normal)} · signed offset ${point(face.offset)} · ` +
         `aimed ${hit(face.aimed)} · horizontal ${hit(face.horizontal)} · inverse ${hit(face.reverse)}. Physical clearance HELD.`]),

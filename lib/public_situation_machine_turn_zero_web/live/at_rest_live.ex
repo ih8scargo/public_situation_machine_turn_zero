@@ -1310,7 +1310,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             {:error, "Recover the recognized owner before appointing a Gallery EX-TENT."}
 
           "measure" ->
-            request = Map.take(params, ~w(frame digest index gallery_extent))
+            request = Map.take(params, ~w(frame digest index gallery_extent gallery_locality))
             Grounding.rooming_fashion(owner, holding, {:interpolation_read, request}, expected)
 
           "appoint-agent" ->
@@ -1333,6 +1333,24 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         end
 
       case result do
+        {:ok, %{gallery: %{} = gallery} = reading} ->
+          crossing = socket.assigns.sources["projectioning-crossing"]
+          receipt = purchasing_netting(socket, crossing)
+
+          gallery =
+            update_in(gallery.charts, fn charts ->
+              Map.new(charts, fn {chart, read} ->
+                {chart,
+                 Map.put(
+                   read,
+                   :original_e,
+                   AtRestObservationaryNetting.locative_detent(receipt, chart)
+                 )}
+              end)
+            end)
+
+          {:reply, %{reading: %{reading | gallery: gallery}}, socket}
+
         {:ok, reading} ->
           {:reply, %{reading: reading}, socket}
 

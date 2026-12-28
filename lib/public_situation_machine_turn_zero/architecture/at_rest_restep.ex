@@ -397,7 +397,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   def interpolation_read(cards, holding, index, frame \\ nil) do
     turn = TheatreStanding.current_turn(cards)
 
-    setting = if match?({:gallery, _}, index), do: nil, else: index
+    setting = if match?({:gallery, _, _}, index), do: nil, else: index
 
     with {:ok, viewed} <- interpolation_view(cards, setting),
          {:ok, original} <- eligibility(viewed, holding),
@@ -518,7 +518,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
          },
          acquired: interpolation_acquired(turn),
          formation: setting,
-         gallery: if(gallery, do: RoomingFashion.gallery_read(gallery, frame, plan, road, turn)),
+         gallery:
+           if(gallery,
+             do:
+               RoomingFashion.gallery_read(
+                 gallery,
+                 frame,
+                 plan,
+                 road,
+                 turn,
+                 string,
+                 froms,
+                 custody
+               )
+           ),
          fitted_room: nil
        }}
     else
@@ -993,10 +1006,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     }
   end
 
-  defp interpolation_appointment(plan, {:gallery, extent}, %{"identity" => _}),
-    do: FurnishingSurface.gallery_extent(plan, extent)
+  defp interpolation_appointment(
+         %{"pocket" => pocket, "address" => address} = plan,
+         {:gallery, extent, locality},
+         %{"identity" => _} = frame
+       ) do
+    with %{"source" => ^pocket, "address" => ^address} <- frame[locality],
+         {:ok, viewed, read} <- FurnishingSurface.gallery_extent(plan, extent) do
+      {:ok, viewed, Map.put(read, :locality, locality)}
+    else
+      {:error, refusal} -> {:error, refusal}
+      _ -> {:error, "Elect the Gallery Pocketing that owns the current signed proposal."}
+    end
+  end
 
-  defp interpolation_appointment(_, {:gallery, _}, _),
+  defp interpolation_appointment(_, {:gallery, _, _}, _),
     do: {:error, "Recover the current signed ROOMING before appointing a Gallery EX-TENT."}
 
   defp interpolation_appointment(plan, _, _), do: {:ok, plan, nil}

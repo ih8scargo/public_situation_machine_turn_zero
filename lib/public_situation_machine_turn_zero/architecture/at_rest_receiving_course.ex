@@ -208,7 +208,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
 
   def turn_zero_closure(_, _, _), do: %{status: :held, operation: :none}
 
-  defp tongue_reference([x, _, _] = seat, chart) do
+  @doc "Read the ordered native SIX from a qualifying signed Seat."
+  def tongue_reference([x, _, _] = seat, chart) when chart in ~w(A B) do
     [%{"path" => [[seam_x, _, _] = seam | _]} | _] =
       CardThreshold.source()["seam"]["halfSections"]
 
@@ -235,6 +236,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       }
     end
   end
+
+  def tongue_reference(_, _), do: nil
 
   @doc "Relate the locally elected FOUR to a current authorized prepared CENTER without taking an election."
   def staged_four(
