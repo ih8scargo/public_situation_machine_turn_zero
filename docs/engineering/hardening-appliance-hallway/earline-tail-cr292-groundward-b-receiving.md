@@ -1,0 +1,5 @@
+# Station 29 · EARLINE FROM HERE, FROM HERE · Tail B · Groundward Receiving
+
+**CR-292 OPEN · AT REST YELLOW · TURN ZERO** · [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f5769be696278f50bed5d8adefc77f069a66765f/docs/correspondencing/cr292-recommissioning-groundward-six-four-eight-1750-reciprocal-rooming-all-eight-2026-12-27.md) · [Entry](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-groundward-b/entry.json) passed preflight from 53a87c04. Independent owner B at correspondencing:engineering/station/29.
+
+ZEROETH holds Groundward fixed and distinguishes B representation from bodily half-turn and owner-local inheritance. From NINTH open Measuring Diorama. From WITHIN select ROOMING FIVE → Regard → B → Return. I enter 3d464d8e3239814985663b174ef20276610223fc under Station 28 seal f4feac8cb after [the prior adverse](earline-tail-cr292-body-b-worked.md) on ce71f06b. I will replay first and second, focus, and the same-receipt return. Station 28 retains integrated writing. No Flag or Rod movement.
