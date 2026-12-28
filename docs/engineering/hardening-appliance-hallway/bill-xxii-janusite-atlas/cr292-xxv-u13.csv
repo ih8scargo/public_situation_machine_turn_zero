@@ -1,0 +1,26 @@
+stable_id,glyph,civic,display,leading_label,trailing_label,s0,s1,s_mid,bar_entry,bar_exit,bar_mid,opposed_entry,opposed_exit,delta_normalized,ordered_signed_measure,support,status,cut
+inscription-letter-1,T,1,2,1,2,0,1,0.5,0.5,1.5,1.0,25.5,24.5,0.018461538461538463,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-2,H,2,3,2,3,1,2,1.5,1.5,2.5,2.0,24.5,23.5,0.01692307692307693,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-3,E,3,4,3,4,2,3,2.5,2.5,3.5,3.0,23.5,22.5,0.015384615384615385,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-4,P,4,5,4,5,3,4,3.5,3.5,4.5,4.0,22.5,21.5,0.013846153846153841,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-5,U,5,6,5,6,4,5,4.5,4.5,5.5,5.0,21.5,20.5,0.012307692307692325,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-6,B,6,7,6,7,5,6,5.5,5.5,6.5,6.0,20.5,19.5,0.010769230769230781,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-7,L,7,8,7,8,6,7,6.5,6.5,7.5,7.0,19.5,18.5,0.009230769230769209,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-8,I,8,9,8,9,7,8,7.5,7.5,8.5,8.0,18.5,17.5,0.0076923076923077205,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-9,C,9,10,9,10,8,9,8.5,8.5,9.5,9.0,17.5,16.5,0.006153846153846121,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-10,S,10,11,10,11,9,10,9.5,9.5,10.5,10.0,16.5,15.5,0.004615384615384632,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-11,I,11,12,11,12,10,11,10.5,10.5,11.5,11.0,15.5,14.5,0.003076923076923088,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-12,T,12,13,12,13,11,12,11.5,11.5,12.5,12.0,14.5,13.5,0.001538461538461544,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-13,U,13,14,13,14,12,13,12.5,12.5,13.5,13.0,13.5,12.5,0.0,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-14,A,14,15,14,15,13,14,13.5,13.5,14.5,14.0,12.5,11.5,-0.0015384615384615996,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-15,T,15,16,15,16,14,15,14.5,14.5,15.5,15.0,11.5,10.5,-0.003076923076923088,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-16,I,16,17,16,17,15,16,15.5,15.5,16.5,16.0,10.5,9.5,-0.004615384615384577,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-17,O,17,18,17,18,16,17,16.5,16.5,17.5,17.0,9.5,8.5,-0.006153846153846176,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-18,N,18,19,18,19,17,18,17.5,17.5,18.5,18.0,8.5,7.5,-0.007692307692307665,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-19,M,19,20,19,20,18,19,18.5,18.5,19.5,19.0,7.5,6.5,-0.009230769230769265,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-20,A,20,21,20,21,19,20,19.5,19.5,20.5,20.0,6.5,5.5,-0.010769230769230753,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-21,C,21,22,21,22,20,21,20.5,20.5,21.5,21.0,5.5,4.5,-0.012307692307692242,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-22,H,22,23,22,23,21,22,21.5,21.5,22.5,22.0,4.5,3.5,-0.013846153846153841,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-23,I,23,24,23,24,22,23,22.5,22.5,23.5,23.0,3.5,2.5,-0.015384615384615441,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-24,N,24,25,24,25,23,24,23.5,23.5,24.5,24.0,2.5,1.5,-0.01692307692307682,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
+inscription-letter-25,E,25,26,25,26,24,25,24.5,24.5,25.5,25.0,1.5,0.5,-0.018461538461538418,nil,unmounted,native civic / trial unit Bar,4008d213b8dcc57dc8b7f6db80160fa9c246a64d
