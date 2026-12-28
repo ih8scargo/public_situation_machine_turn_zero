@@ -1671,3 +1671,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Bill Green XXV · Station 31 · [CR-293 opening signed Return](bill-xxii-janusite-atlas/cr293-xxv-opening-return.md).
 - Bill Green XXV · Station 31 · [CR-293 supplemental Receiving](bill-xxii-janusite-atlas/cr293-xxv-joins-receiving.md).
 - Bill Green XXV · Station 31 · [CR-293 five source joins Return](bill-xxii-janusite-atlas/cr293-xxv-joins-return.md).
+- Bill Green XXV · [CR-293 Agar Receiving](bill-xxii-janusite-atlas/cr293-xxv-agar-receiving.md).
