@@ -1,7 +1,9 @@
 alias PublicSituationMachineTurnZero.Architecture.{
   AtRestGroundwardReciprocal,
+  AtRestRoomingSurvey,
   AtRestScene,
   AtRestStandingGeometry,
+  CardThreshold,
   EncompassingCards
 }
 
@@ -55,7 +57,12 @@ data = %{
   reciprocal_roomings: reciprocal,
   door_height_trials:
     Enum.map(plan.doors, &AtRestGroundwardReciprocal.door_height_trial(plan, &1.door)),
-  scissoring: AtRestGroundwardReciprocal.scissoring(reciprocal.adjustments)
+  scissoring: AtRestGroundwardReciprocal.scissoring(reciprocal.adjustments),
+  ordered_rooming_inverse:
+    Map.new(plan.doors, fn row ->
+      read = row.door |> CardThreshold.gallery_rotation() |> AtRestRoomingSurvey.read()
+      {row.door, %{opening: read.opening, charts: read.charts}}
+    end)
 }
 
 order = fn rec, value ->

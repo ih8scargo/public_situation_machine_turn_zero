@@ -897,6 +897,793 @@
         ]
       },
       "chart": "A",
+      "closing_register": {
+        "authority": "37af75ebac94e0fb1be1d264daa3441fb231368d",
+        "ceiling": {
+          "actual_issuer": null,
+          "actual_receiver": null,
+          "actual_returning_light": null,
+          "appointed_one": 0.3221825406947978,
+          "coordinate_inverse": [
+            [
+              3.0,
+              1.75,
+              0.0
+            ],
+            [
+              3.0,
+              1.63,
+              -3.0
+            ]
+          ],
+          "glass": [
+            {
+              "cut": {
+                "inside": false,
+                "parameter": 0.6553333333333333,
+                "point": [
+                  3.0,
+                  1.70864,
+                  -1.034
+                ],
+                "signed": 3.0,
+                "uv": [
+                  0.5,
+                  -0.03181538461538467
+                ]
+              },
+              "face": [
+                [
+                  2.2,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  3.8,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  3.8,
+                  3.05,
+                  -1.034
+                ],
+                [
+                  2.2,
+                  3.05,
+                  -1.034
+                ]
+              ],
+              "mounting": null,
+              "native_z": -1.034,
+              "original_reference_residual": 0.0,
+              "shortfall": 0.04136000000000006,
+              "signed_normal": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            {
+              "cut": {
+                "inside": false,
+                "parameter": 0.6583333333333333,
+                "point": [
+                  3.0,
+                  1.709,
+                  -1.025
+                ],
+                "signed": 3.0,
+                "uv": [
+                  0.5,
+                  -0.03153846153846149
+                ]
+              },
+              "face": [
+                [
+                  2.2,
+                  1.75,
+                  -1.025
+                ],
+                [
+                  3.8,
+                  1.75,
+                  -1.025
+                ],
+                [
+                  3.8,
+                  3.05,
+                  -1.025
+                ],
+                [
+                  2.2,
+                  3.05,
+                  -1.025
+                ]
+              ],
+              "mounting": null,
+              "native_z": -1.025,
+              "original_reference_residual": 0.0,
+              "shortfall": 0.040999999999999925,
+              "signed_normal": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            }
+          ],
+          "native_inverse": [
+            3.0,
+            1.75,
+            0.0
+          ],
+          "near_monitor_reference": {
+            "point": [
+              3.0,
+              1.71,
+              -1
+            ],
+            "signed_elevation_shortfall": 0.040000000000000036
+          },
+          "proposed_fifth_point": [
+            3.0,
+            1.75,
+            0.0
+          ],
+          "qualified_needle_line": null,
+          "ray": [
+            0.0,
+            0.1200000000000001,
+            3.0
+          ],
+          "required": "File the held issuer and its same-occurrence finite face, depth and supported Fifth Point. Returning Light needs its own directed receiver-to-reference ray.",
+          "same_elevation_distinct_depths": {
+            "cap": [
+              [
+                2.65,
+                1.75,
+                -3.4
+              ],
+              [
+                2.65,
+                1.75,
+                -3.34
+              ],
+              [
+                3.35,
+                1.75,
+                -3.34
+              ],
+              [
+                3.35,
+                1.75,
+                -3.4
+              ]
+            ],
+            "inclined_four": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "lower_glass": [
+              [
+                3.0,
+                1.75,
+                -1.034
+              ],
+              [
+                3.0,
+                1.75,
+                -1.025
+              ]
+            ]
+          },
+          "slope_from_native_z": 0.040000000000000036,
+          "source": "CR-292 closing PRINT · TWO · direct neutral Eye trial",
+          "trial_forward": [
+            [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            [
+              3.0,
+              1.75,
+              0.0
+            ]
+          ],
+          "water_table": {
+            "finished": [
+              6,
+              3.02,
+              -2
+            ],
+            "normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "source": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            },
+            "structural": [
+              6,
+              3,
+              -2
+            ],
+            "thickness": 0.040000000000000036
+          }
+        },
+        "floor": {
+          "candidate_edges": [
+            {
+              "direction": [
+                6,
+                0,
+                0.0
+              ],
+              "endpoints": [
+                [
+                  0,
+                  0,
+                  0.0
+                ],
+                [
+                  6,
+                  0,
+                  0.0
+                ]
+              ],
+              "groundward_endpoints": [
+                true,
+                true
+              ],
+              "inverse": [
+                [
+                  6,
+                  0,
+                  0.0
+                ],
+                [
+                  0,
+                  0,
+                  0.0
+                ]
+              ],
+              "supported_post": null
+            },
+            {
+              "direction": [
+                0,
+                6,
+                0.0
+              ],
+              "endpoints": [
+                [
+                  6,
+                  0,
+                  0.0
+                ],
+                [
+                  6,
+                  6,
+                  0.0
+                ]
+              ],
+              "groundward_endpoints": [
+                true,
+                false
+              ],
+              "inverse": [
+                [
+                  6,
+                  6,
+                  0.0
+                ],
+                [
+                  6,
+                  0,
+                  0.0
+                ]
+              ],
+              "supported_post": null
+            },
+            {
+              "direction": [
+                -6,
+                0,
+                0.0
+              ],
+              "endpoints": [
+                [
+                  6,
+                  6,
+                  0.0
+                ],
+                [
+                  0,
+                  6,
+                  0.0
+                ]
+              ],
+              "groundward_endpoints": [
+                false,
+                false
+              ],
+              "inverse": [
+                [
+                  0,
+                  6,
+                  0.0
+                ],
+                [
+                  6,
+                  6,
+                  0.0
+                ]
+              ],
+              "supported_post": null
+            },
+            {
+              "direction": [
+                0,
+                -6,
+                0.0
+              ],
+              "endpoints": [
+                [
+                  0,
+                  6,
+                  0.0
+                ],
+                [
+                  0,
+                  0,
+                  0.0
+                ]
+              ],
+              "groundward_endpoints": [
+                false,
+                true
+              ],
+              "inverse": [
+                [
+                  0,
+                  0,
+                  0.0
+                ],
+                [
+                  0,
+                  6,
+                  0.0
+                ]
+              ],
+              "supported_post": null
+            }
+          ],
+          "common_floor_center": [
+            3.0,
+            0.0,
+            0.0
+          ],
+          "fixed_six": [
+            [
+              1.5,
+              0,
+              -5.5
+            ],
+            [
+              7.5,
+              6,
+              0.5
+            ]
+          ],
+          "here": [
+            [
+              0,
+              0,
+              -6
+            ],
+            [
+              6,
+              0,
+              -6
+            ],
+            [
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "length": 12,
+          "next": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              6
+            ]
+          ],
+          "one_and_a_halves": [
+            [
+              0,
+              0,
+              -6.0
+            ],
+            [
+              0,
+              0,
+              -4.5
+            ],
+            [
+              0,
+              0,
+              -3.0
+            ],
+            [
+              0,
+              0,
+              -1.5
+            ],
+            [
+              0,
+              0,
+              0.0
+            ],
+            [
+              0,
+              0,
+              1.5
+            ],
+            [
+              0,
+              0,
+              3.0
+            ],
+            [
+              0,
+              0,
+              4.5
+            ],
+            [
+              0,
+              0,
+              6.0
+            ]
+          ],
+          "reference_ones": {
+            "forward": [
+              [
+                3,
+                0,
+                -2
+              ],
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3
+              ]
+            ],
+            "inverse": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                3,
+                0,
+                -2
+              ]
+            ]
+          },
+          "shared_face": [
+            [
+              0,
+              0,
+              0.0
+            ],
+            [
+              6,
+              0,
+              0.0
+            ],
+            [
+              6,
+              6,
+              0.0
+            ],
+            [
+              0,
+              6,
+              0.0
+            ]
+          ],
+          "source": "source-world.json#/groundward/references, /six, /eight, /fixed · lawful-relationings.json#/squares",
+          "threes": [
+            [
+              0,
+              0,
+              -6
+            ],
+            [
+              0,
+              0,
+              -3
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              6
+            ]
+          ]
+        },
+        "measures": {
+          "monitor_cubical": {
+            "axial_overlap": 0,
+            "cube": [
+              -0.02,
+              0.02
+            ],
+            "extent": 0.04,
+            "fitted_entry": null,
+            "glass": [
+              -0.03400000000000003,
+              -0.02499999999999991
+            ],
+            "monitor": "cb:monitor",
+            "mounted_clearance": null,
+            "opaque_overlap": 0.020000000000000018,
+            "signed_gap": 0.004999999999999893
+          },
+          "normalized_u": [
+            0.48,
+            0.52
+          ],
+          "normalized_u_width": 0.040000000000000036,
+          "owner_bound_correspondence": null,
+          "quartered_sacral_depth": {
+            "part": 0.175,
+            "sum": 0.7
+          },
+          "ribbon_thickness": 0.04,
+          "seat_three_intervals": {
+            "count": 3,
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "length": 0.04
+          },
+          "summed_cap_comparison": {
+            "part": 1.75,
+            "sum": 7.0
+          },
+          "table_stock_thickness": 0.040000000000000036,
+          "water_table_plane_thickness": 0.040000000000000036
+        },
+        "post": {
+          "authored_rail_predecessors": [
+            {
+              "id": "vertical-rail-0",
+              "point": [
+                3,
+                0,
+                -3
+              ],
+              "predecessor": null,
+              "source": "source-world.json#/fixed/post/0"
+            },
+            {
+              "id": "vertical-rail-1",
+              "point": [
+                3,
+                1,
+                -3
+              ],
+              "predecessor": "vertical-rail-0",
+              "source": "source-world.json#/fixed/zero_one/2"
+            },
+            {
+              "id": "vertical-rail-2",
+              "point": [
+                3,
+                1.63,
+                -3
+              ],
+              "predecessor": "vertical-rail-1",
+              "source": "civic-registration.json#/registration/eye"
+            },
+            {
+              "id": "vertical-rail-3",
+              "point": [
+                3,
+                3,
+                -3
+              ],
+              "predecessor": "vertical-rail-2",
+              "source": "twentieth-c-relationings.json#/tongue/cup/centers/table"
+            },
+            {
+              "id": "vertical-rail-4",
+              "point": [
+                3,
+                4.0,
+                -3
+              ],
+              "predecessor": "vertical-rail-3",
+              "source": "source-world.json#/eight"
+            },
+            {
+              "id": "vertical-rail-5",
+              "point": [
+                3,
+                5,
+                -3
+              ],
+              "predecessor": "vertical-rail-4",
+              "source": "source-world.json#/fixed/post/1"
+            },
+            {
+              "id": "vertical-rail-6",
+              "point": [
+                3,
+                6,
+                -3
+              ],
+              "predecessor": "vertical-rail-5",
+              "source": "source-world.json#/six/1"
+            },
+            {
+              "id": "vertical-rail-7",
+              "point": [
+                3,
+                6.666666666666667,
+                -3
+              ],
+              "predecessor": "vertical-rail-6",
+              "source": "source-world.json#/six/1 → /eight/1"
+            },
+            {
+              "id": "vertical-rail-8",
+              "point": [
+                3,
+                7.333333333333333,
+                -3
+              ],
+              "predecessor": "vertical-rail-7",
+              "source": "source-world.json#/six/1 → /eight/1"
+            },
+            {
+              "id": "vertical-rail-9",
+              "point": [
+                3,
+                8,
+                -3
+              ],
+              "predecessor": "vertical-rail-8",
+              "source": "source-world.json#/eight/1"
+            }
+          ],
+          "bottom_post_comparison": {
+            "cited_values": [
+              0.4,
+              0.04
+            ],
+            "ordered_physical_edges": null
+          },
+          "fitted_mount": null,
+          "folder_file_source": "AtRestLive.conjoint_groundward/1 · Grounding.ordinary_resources/6",
+          "folder_world_point": null,
+          "foot": [
+            3,
+            0,
+            -3
+          ],
+          "forward": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              3,
+              6,
+              -3
+            ]
+          ],
+          "inverse": [
+            [
+              3,
+              6,
+              -3
+            ],
+            [
+              3,
+              0,
+              -3
+            ]
+          ],
+          "native_inverse": [
+            [
+              3,
+              6,
+              -3
+            ],
+            [
+              3,
+              0,
+              -3
+            ]
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "over_across_mate": null,
+          "roof": [
+            3,
+            6,
+            -3
+          ],
+          "source": "source-world.json#/fixed/post · Computatorium.vertical_rail/0",
+          "stanchion": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              3,
+              1,
+              -3
+            ]
+          ]
+        }
+      },
       "five": {
         "bore": 0.32,
         "camera": [
@@ -7653,6 +8440,793 @@
         ]
       },
       "chart": "B",
+      "closing_register": {
+        "authority": "37af75ebac94e0fb1be1d264daa3441fb231368d",
+        "ceiling": {
+          "actual_issuer": null,
+          "actual_receiver": null,
+          "actual_returning_light": null,
+          "appointed_one": 0.3221825406947978,
+          "coordinate_inverse": [
+            [
+              6.0,
+              5.02,
+              -1.35
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ]
+          ],
+          "glass": [
+            {
+              "cut": {
+                "inside": false,
+                "parameter": 0.6553333333333334,
+                "point": [
+                  6.0,
+                  3.9859999999999998,
+                  -1.30864
+                ],
+                "signed": 3.0,
+                "uv": [
+                  0.5,
+                  -0.03181538461538467
+                ]
+              },
+              "face": [
+                [
+                  5.2,
+                  3.9859999999999998,
+                  -1.35
+                ],
+                [
+                  6.8,
+                  3.9859999999999998,
+                  -1.35
+                ],
+                [
+                  6.8,
+                  3.9859999999999998,
+                  -2.65
+                ],
+                [
+                  5.2,
+                  3.9859999999999998,
+                  -2.65
+                ]
+              ],
+              "mounting": null,
+              "native_z": -1.034,
+              "original_reference_residual": 0.0,
+              "shortfall": 0.04136000000000006,
+              "signed_normal": [
+                -0.0,
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "cut": {
+                "inside": false,
+                "parameter": 0.6583333333333333,
+                "point": [
+                  6.0,
+                  3.9949999999999997,
+                  -1.3090000000000002
+                ],
+                "signed": 3.0,
+                "uv": [
+                  0.5,
+                  -0.03153846153846149
+                ]
+              },
+              "face": [
+                [
+                  5.2,
+                  3.9949999999999997,
+                  -1.35
+                ],
+                [
+                  6.8,
+                  3.9949999999999997,
+                  -1.35
+                ],
+                [
+                  6.8,
+                  3.9949999999999997,
+                  -2.65
+                ],
+                [
+                  5.2,
+                  3.9949999999999997,
+                  -2.65
+                ]
+              ],
+              "mounting": null,
+              "native_z": -1.025,
+              "original_reference_residual": 0.0,
+              "shortfall": 0.040999999999999925,
+              "signed_normal": [
+                -0.0,
+                1.0,
+                0.0
+              ]
+            }
+          ],
+          "native_inverse": [
+            3.0,
+            1.75,
+            0.0
+          ],
+          "near_monitor_reference": {
+            "point": [
+              6.0,
+              4.02,
+              -1.31
+            ],
+            "signed_elevation_shortfall": 0.040000000000000036
+          },
+          "proposed_fifth_point": [
+            6.0,
+            5.02,
+            -1.35
+          ],
+          "qualified_needle_line": null,
+          "ray": [
+            0.0,
+            3.0,
+            -0.1200000000000001
+          ],
+          "required": "File the held issuer and its same-occurrence finite face, depth and supported Fifth Point. Returning Light needs its own directed receiver-to-reference ray.",
+          "same_elevation_distinct_depths": {
+            "cap": [
+              [
+                5.65,
+                1.6199999999999997,
+                -1.35
+              ],
+              [
+                5.65,
+                1.6799999999999997,
+                -1.35
+              ],
+              [
+                6.35,
+                1.6799999999999997,
+                -1.35
+              ],
+              [
+                6.35,
+                1.6199999999999997,
+                -1.35
+              ]
+            ],
+            "inclined_four": [
+              6.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "lower_glass": [
+              [
+                6.0,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                6.0,
+                3.9949999999999997,
+                -1.35
+              ]
+            ]
+          },
+          "slope_from_native_z": 0.040000000000000036,
+          "source": "CR-292 closing PRINT · TWO · direct neutral Eye trial",
+          "trial_forward": [
+            [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ],
+            [
+              6.0,
+              5.02,
+              -1.35
+            ]
+          ],
+          "water_table": {
+            "finished": [
+              9.0,
+              3.0199999999999996,
+              -2.62
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "source": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            },
+            "structural": [
+              9.0,
+              3.0199999999999996,
+              -2.6
+            ],
+            "thickness": 0.040000000000000036
+          }
+        },
+        "floor": {
+          "candidate_edges": [
+            {
+              "direction": [
+                6.0,
+                0.0,
+                0.0
+              ],
+              "endpoints": [
+                [
+                  3.0,
+                  5.02,
+                  0.3999999999999999
+                ],
+                [
+                  9.0,
+                  5.02,
+                  0.3999999999999999
+                ]
+              ],
+              "groundward_endpoints": [
+                true,
+                true
+              ],
+              "inverse": [
+                [
+                  9.0,
+                  5.02,
+                  0.3999999999999999
+                ],
+                [
+                  3.0,
+                  5.02,
+                  0.3999999999999999
+                ]
+              ],
+              "supported_post": null
+            },
+            {
+              "direction": [
+                0.0,
+                0.0,
+                -6.0
+              ],
+              "endpoints": [
+                [
+                  9.0,
+                  5.02,
+                  0.3999999999999999
+                ],
+                [
+                  9.0,
+                  5.02,
+                  -5.6
+                ]
+              ],
+              "groundward_endpoints": [
+                true,
+                false
+              ],
+              "inverse": [
+                [
+                  9.0,
+                  5.02,
+                  -5.6
+                ],
+                [
+                  9.0,
+                  5.02,
+                  0.3999999999999999
+                ]
+              ],
+              "supported_post": null
+            },
+            {
+              "direction": [
+                -6.0,
+                0.0,
+                0.0
+              ],
+              "endpoints": [
+                [
+                  9.0,
+                  5.02,
+                  -5.6
+                ],
+                [
+                  3.0,
+                  5.02,
+                  -5.6
+                ]
+              ],
+              "groundward_endpoints": [
+                false,
+                false
+              ],
+              "inverse": [
+                [
+                  3.0,
+                  5.02,
+                  -5.6
+                ],
+                [
+                  9.0,
+                  5.02,
+                  -5.6
+                ]
+              ],
+              "supported_post": null
+            },
+            {
+              "direction": [
+                0.0,
+                0.0,
+                6.0
+              ],
+              "endpoints": [
+                [
+                  3.0,
+                  5.02,
+                  -5.6
+                ],
+                [
+                  3.0,
+                  5.02,
+                  0.3999999999999999
+                ]
+              ],
+              "groundward_endpoints": [
+                false,
+                true
+              ],
+              "inverse": [
+                [
+                  3.0,
+                  5.02,
+                  0.3999999999999999
+                ],
+                [
+                  3.0,
+                  5.02,
+                  -5.6
+                ]
+              ],
+              "supported_post": null
+            }
+          ],
+          "common_floor_center": [
+            6.0,
+            5.02,
+            0.3999999999999999
+          ],
+          "fixed_six": [
+            [
+              4.5,
+              -0.4800000000000004,
+              0.3999999999999999
+            ],
+            [
+              10.5,
+              5.52,
+              -5.6
+            ]
+          ],
+          "here": [
+            [
+              3.0,
+              -0.9800000000000004,
+              0.3999999999999999
+            ],
+            [
+              9.0,
+              -0.9800000000000004,
+              0.3999999999999999
+            ],
+            [
+              9.0,
+              5.02,
+              0.3999999999999999
+            ],
+            [
+              3.0,
+              5.02,
+              0.3999999999999999
+            ]
+          ],
+          "length": 12.0,
+          "next": [
+            [
+              3.0,
+              5.02,
+              0.3999999999999999
+            ],
+            [
+              9.0,
+              5.02,
+              0.3999999999999999
+            ],
+            [
+              9.0,
+              11.02,
+              0.3999999999999999
+            ],
+            [
+              3.0,
+              11.02,
+              0.3999999999999999
+            ]
+          ],
+          "one_and_a_halves": [
+            [
+              3.0,
+              -0.9800000000000004,
+              0.3999999999999999
+            ],
+            [
+              3.0,
+              0.5199999999999996,
+              0.3999999999999999
+            ],
+            [
+              3.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            [
+              3.0,
+              3.5199999999999996,
+              0.3999999999999999
+            ],
+            [
+              3.0,
+              5.02,
+              0.3999999999999999
+            ],
+            [
+              3.0,
+              6.52,
+              0.3999999999999999
+            ],
+            [
+              3.0,
+              8.02,
+              0.3999999999999999
+            ],
+            [
+              3.0,
+              9.52,
+              0.3999999999999999
+            ],
+            [
+              3.0,
+              11.02,
+              0.3999999999999999
+            ]
+          ],
+          "reference_ones": {
+            "forward": [
+              [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "inverse": [
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ]
+            ]
+          },
+          "shared_face": [
+            [
+              3.0,
+              5.02,
+              0.3999999999999999
+            ],
+            [
+              9.0,
+              5.02,
+              0.3999999999999999
+            ],
+            [
+              9.0,
+              5.02,
+              -5.6
+            ],
+            [
+              3.0,
+              5.02,
+              -5.6
+            ]
+          ],
+          "source": "source-world.json#/groundward/references, /six, /eight, /fixed · lawful-relationings.json#/squares",
+          "threes": [
+            [
+              3.0,
+              -0.9800000000000004,
+              0.3999999999999999
+            ],
+            [
+              3.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            [
+              3.0,
+              5.02,
+              0.3999999999999999
+            ],
+            [
+              3.0,
+              8.02,
+              0.3999999999999999
+            ],
+            [
+              3.0,
+              11.02,
+              0.3999999999999999
+            ]
+          ]
+        },
+        "measures": {
+          "monitor_cubical": {
+            "axial_overlap": 0,
+            "cube": [
+              -0.02,
+              0.02
+            ],
+            "extent": 0.04,
+            "fitted_entry": null,
+            "glass": [
+              -0.03400000000000003,
+              -0.02499999999999991
+            ],
+            "monitor": "cb:monitor",
+            "mounted_clearance": null,
+            "opaque_overlap": 0.020000000000000018,
+            "signed_gap": 0.004999999999999893
+          },
+          "normalized_u": [
+            0.48,
+            0.52
+          ],
+          "normalized_u_width": 0.040000000000000036,
+          "owner_bound_correspondence": null,
+          "quartered_sacral_depth": {
+            "part": 0.175,
+            "sum": 0.7
+          },
+          "ribbon_thickness": 0.04,
+          "seat_three_intervals": {
+            "count": 3,
+            "direction": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "length": 0.04
+          },
+          "summed_cap_comparison": {
+            "part": 1.75,
+            "sum": 7.0
+          },
+          "table_stock_thickness": 0.040000000000000036,
+          "water_table_plane_thickness": 0.040000000000000036
+        },
+        "post": {
+          "authored_rail_predecessors": [
+            {
+              "id": "vertical-rail-0",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              "predecessor": null,
+              "source": "source-world.json#/fixed/post/0"
+            },
+            {
+              "id": "vertical-rail-1",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              "predecessor": "vertical-rail-0",
+              "source": "source-world.json#/fixed/zero_one/2"
+            },
+            {
+              "id": "vertical-rail-2",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              "predecessor": "vertical-rail-1",
+              "source": "civic-registration.json#/registration/eye"
+            },
+            {
+              "id": "vertical-rail-3",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -2.6
+              ],
+              "predecessor": "vertical-rail-2",
+              "source": "twentieth-c-relationings.json#/tongue/cup/centers/table"
+            },
+            {
+              "id": "vertical-rail-4",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -3.6
+              ],
+              "predecessor": "vertical-rail-3",
+              "source": "source-world.json#/eight"
+            },
+            {
+              "id": "vertical-rail-5",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -4.6
+              ],
+              "predecessor": "vertical-rail-4",
+              "source": "source-world.json#/fixed/post/1"
+            },
+            {
+              "id": "vertical-rail-6",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -5.6
+              ],
+              "predecessor": "vertical-rail-5",
+              "source": "source-world.json#/six/1"
+            },
+            {
+              "id": "vertical-rail-7",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -6.2666666666666675
+              ],
+              "predecessor": "vertical-rail-6",
+              "source": "source-world.json#/six/1 → /eight/1"
+            },
+            {
+              "id": "vertical-rail-8",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -6.933333333333334
+              ],
+              "predecessor": "vertical-rail-7",
+              "source": "source-world.json#/six/1 → /eight/1"
+            },
+            {
+              "id": "vertical-rail-9",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -7.6
+              ],
+              "predecessor": "vertical-rail-8",
+              "source": "source-world.json#/eight/1"
+            }
+          ],
+          "bottom_post_comparison": {
+            "cited_values": [
+              0.4,
+              0.04
+            ],
+            "ordered_physical_edges": null
+          },
+          "fitted_mount": null,
+          "folder_file_source": "AtRestLive.conjoint_groundward/1 · Grounding.ordinary_resources/6",
+          "folder_world_point": null,
+          "foot": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "forward": [
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              -5.6
+            ]
+          ],
+          "inverse": [
+            [
+              6.0,
+              2.0199999999999996,
+              -5.6
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          "native_inverse": [
+            [
+              3.0,
+              6.0,
+              -3.0
+            ],
+            [
+              3.0,
+              0.0,
+              -3.0
+            ]
+          ],
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "over_across_mate": null,
+          "roof": [
+            6.0,
+            2.0199999999999996,
+            -5.6
+          ],
+          "source": "source-world.json#/fixed/post · Computatorium.vertical_rail/0",
+          "stanchion": [
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ]
+          ]
+        }
+      },
       "five": {
         "bore": 0.32,
         "camera": [
@@ -15930,6 +17504,1523 @@
       }
     ],
     "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/ribbon"
+  },
+  "ordered_rooming_inverse": {
+    "ROOMING/01": {
+      "charts": {
+        "A": {
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "first_threshold_center": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              5.321871897609963,
+              1.63,
+              -1.1002866292282119
+            ],
+            [
+              6.560203576335276,
+              1.025,
+              -0.08710616481659184
+            ]
+          ],
+          "forward": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          ],
+          "inverse": [
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "local_offset": [
+            1.3374253673305265,
+            0.0,
+            1.0942571187249763
+          ],
+          "parent_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "parent_degrees": 0.0,
+          "parent_inverse_degrees": -0.0,
+          "parent_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "wrong_order_inverse": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "wrong_order_residual": 0.0
+        },
+        "B": {
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "eye": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "first_threshold_center": [
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            [
+              8.321871897609963,
+              3.9197133707717877,
+              -1.23
+            ],
+            [
+              9.560203576335276,
+              4.932893835183408,
+              -0.625
+            ]
+          ],
+          "forward": [
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          ],
+          "inverse": [
+            [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "local_offset": [
+            1.3374253673305265,
+            1.0942571187249763,
+            0.0
+          ],
+          "parent_axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "parent_degrees": 0.0,
+          "parent_inverse_degrees": -0.0,
+          "parent_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "wrong_order_inverse": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "wrong_order_residual": 0.0
+        }
+      },
+      "opening": {
+        "door": "ROOMING/01",
+        "receiver": "rooming:pretend/01/pocketing/01"
+      }
+    },
+    "ROOMING/02": {
+      "charts": {
+        "A": {
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "first_threshold_center": [
+            [
+              3.474341649025257,
+              1.63,
+              -1.5769750529242295
+            ],
+            [
+              3.948683298050514,
+              1.63,
+              -0.15395010584845892
+            ],
+            [
+              4.454647723677454,
+              1.025,
+              1.3639431710323633
+            ]
+          ],
+          "forward": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              3.4743416490252566,
+              1.63,
+              -1.576975052924229
+            ],
+            [
+              4.020794323559794,
+              1.63,
+              0.06238297067938037
+            ]
+          ],
+          "inverse": [
+            [
+              4.020794323559794,
+              1.63,
+              0.06238297067938037
+            ],
+            [
+              3.4743416490252566,
+              1.63,
+              -1.576975052924229
+            ],
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "local_offset": [
+            0.546452674534537,
+            0.0,
+            1.6393580236036094
+          ],
+          "parent_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "parent_degrees": -32.27564431457763,
+          "parent_inverse_degrees": 32.27564431457763,
+          "parent_offset": [
+            -0.686594299779725,
+            0.0,
+            0.4731682616898767
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "wrong_order_inverse": [
+            4.951908641600971,
+            1.63,
+            -2.5952442194927388
+          ],
+          "wrong_order_residual": 0.9606106376927351
+        },
+        "B": {
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "eye": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "first_threshold_center": [
+            [
+              6.474341649025257,
+              3.44302494707577,
+              -1.23
+            ],
+            [
+              6.948683298050514,
+              4.866049894151541,
+              -1.23
+            ],
+            [
+              7.454647723677454,
+              6.383943171032363,
+              -0.625
+            ]
+          ],
+          "forward": [
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            [
+              6.4743416490252566,
+              3.4430249470757706,
+              -1.23
+            ],
+            [
+              7.020794323559794,
+              5.0823829706793795,
+              -1.23
+            ]
+          ],
+          "inverse": [
+            [
+              7.020794323559794,
+              5.0823829706793795,
+              -1.23
+            ],
+            [
+              6.4743416490252566,
+              3.4430249470757706,
+              -1.23
+            ],
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "local_offset": [
+            0.546452674534537,
+            1.6393580236036094,
+            0.0
+          ],
+          "parent_axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "parent_degrees": -32.27564431457763,
+          "parent_inverse_degrees": 32.27564431457763,
+          "parent_offset": [
+            -0.686594299779725,
+            0.47316826168987625,
+            0.0
+          ],
+          "seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "wrong_order_inverse": [
+            7.951908641600971,
+            2.424755780507261,
+            -1.23
+          ],
+          "wrong_order_residual": 0.9606106376927351
+        }
+      },
+      "opening": null
+    },
+    "ROOMING/03": {
+      "charts": {
+        "A": {
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "first_threshold_center": [
+            [
+              2.271535603232052,
+              1.63,
+              -1.6887640858176933
+            ],
+            [
+              1.543071206464104,
+              1.63,
+              -0.37752817163538666
+            ],
+            [
+              0.7660425165782927,
+              1.025,
+              1.0211234701590728
+            ]
+          ],
+          "forward": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              2.2715356032320515,
+              1.63,
+              -1.6887640858176935
+            ],
+            [
+              1.4323275793635057,
+              1.63,
+              -0.17818964285431171
+            ]
+          ],
+          "inverse": [
+            [
+              1.4323275793635057,
+              1.63,
+              -0.17818964285431171
+            ],
+            [
+              2.2715356032320515,
+              1.63,
+              -1.6887640858176935
+            ],
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "local_offset": [
+            -0.8392080238685458,
+            0.0,
+            1.5105744429633818
+          ],
+          "parent_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "parent_degrees": -79.7651972365768,
+          "parent_inverse_degrees": 79.7651972365768,
+          "parent_offset": [
+            -1.88940034557293,
+            0.0,
+            0.36137922879641216
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "wrong_order_inverse": [
+            6.337569340004054,
+            1.63,
+            -2.466460638852511
+          ],
+          "wrong_order_residual": 2.2160895817055315
+        },
+        "B": {
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "eye": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "first_threshold_center": [
+            [
+              5.271535603232052,
+              3.3312359141823062,
+              -1.23
+            ],
+            [
+              4.543071206464104,
+              4.642471828364613,
+              -1.23
+            ],
+            [
+              3.7660425165782927,
+              6.041123470159072,
+              -0.625
+            ]
+          ],
+          "forward": [
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            [
+              5.271535603232051,
+              3.3312359141823062,
+              -1.23
+            ],
+            [
+              4.4323275793635055,
+              4.841810357145688,
+              -1.23
+            ]
+          ],
+          "inverse": [
+            [
+              4.4323275793635055,
+              4.841810357145688,
+              -1.23
+            ],
+            [
+              5.271535603232051,
+              3.3312359141823062,
+              -1.23
+            ],
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "local_offset": [
+            -0.8392080238685455,
+            1.5105744429633816,
+            0.0
+          ],
+          "parent_axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "parent_degrees": -79.7651972365768,
+          "parent_inverse_degrees": 79.7651972365768,
+          "parent_offset": [
+            -1.8894003455729305,
+            0.3613792287964124,
+            0.0
+          ],
+          "seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "wrong_order_inverse": [
+            9.337569340004054,
+            2.5535393611474886,
+            -1.23
+          ],
+          "wrong_order_residual": 2.2160895817055315
+        }
+      },
+      "opening": null
+    },
+    "ROOMING/04": {
+      "charts": {
+        "A": {
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "first_threshold_center": [
+            [
+              1.5291289864636197,
+              1.63,
+              -2.7058257972927238
+            ],
+            [
+              0.05825797292723944,
+              1.63,
+              -2.411651594585448
+            ],
+            [
+              -1.510671108178233,
+              1.025,
+              -2.0978657783643535
+            ]
+          ],
+          "forward": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              1.5291289864636197,
+              1.63,
+              -2.705825797292724
+            ],
+            [
+              -0.16534882482273883,
+              1.63,
+              -2.3669302350354524
+            ]
+          ],
+          "inverse": [
+            [
+              -0.16534882482273883,
+              1.63,
+              -2.3669302350354524
+            ],
+            [
+              1.5291289864636197,
+              1.63,
+              -2.705825797292724
+            ],
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "local_offset": [
+            -1.6944778112863585,
+            0.0,
+            0.3388955622572718
+          ],
+          "parent_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "parent_degrees": -129.40066066347944,
+          "parent_inverse_degrees": 129.40066066347944,
+          "parent_offset": [
+            -2.631806962341362,
+            0.0,
+            -0.6556824826786185
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "wrong_order_inverse": [
+            7.192839127421866,
+            1.63,
+            -1.2947817581464012
+          ],
+          "wrong_order_residual": 3.1245812464227076
+        },
+        "B": {
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "eye": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "first_threshold_center": [
+            [
+              4.52912898646362,
+              2.314174202707276,
+              -1.23
+            ],
+            [
+              3.0582579729272394,
+              2.6083484054145516,
+              -1.23
+            ],
+            [
+              1.489328891821767,
+              2.922134221635646,
+              -0.625
+            ]
+          ],
+          "forward": [
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            [
+              4.52912898646362,
+              2.3141742027072754,
+              -1.23
+            ],
+            [
+              2.834651175177261,
+              2.653069764964547,
+              -1.23
+            ]
+          ],
+          "inverse": [
+            [
+              2.834651175177261,
+              2.653069764964547,
+              -1.23
+            ],
+            [
+              4.52912898646362,
+              2.3141742027072754,
+              -1.23
+            ],
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "local_offset": [
+            -1.694477811286358,
+            0.3388955622572718,
+            0.0
+          ],
+          "parent_axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "parent_degrees": -129.40066066347944,
+          "parent_inverse_degrees": 129.40066066347944,
+          "parent_offset": [
+            -2.6318069623413614,
+            -0.6556824826786185,
+            0.0
+          ],
+          "seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "wrong_order_inverse": [
+            10.192839127421866,
+            3.7252182418535984,
+            -1.23
+          ],
+          "wrong_order_residual": 3.1245812464227076
+        }
+      },
+      "opening": null
+    },
+    "ROOMING/05": {
+      "charts": {
+        "A": {
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "first_threshold_center": [
+            [
+              2.1281427094213554,
+              1.63,
+              -4.2206002068101025
+            ],
+            [
+              1.2562854188427106,
+              1.63,
+              -5.441200413620205
+            ],
+            [
+              0.32630430889215667,
+              1.025,
+              -6.74317396755098
+            ]
+          ],
+          "forward": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              2.128142709421355,
+              1.63,
+              -4.2206002068101025
+            ],
+            [
+              1.1237427179212052,
+              1.63,
+              -5.626760194910311
+            ]
+          ],
+          "inverse": [
+            [
+              1.1237427179212052,
+              1.63,
+              -5.626760194910311
+            ],
+            [
+              2.128142709421355,
+              1.63,
+              -4.2206002068101025
+            ],
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "local_offset": [
+            -1.0043999915001498,
+            0.0,
+            -1.4061599881002085
+          ],
+          "parent_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "parent_degrees": 164.82708465447476,
+          "parent_inverse_degrees": -164.82708465447476,
+          "parent_offset": [
+            -2.0327932393836265,
+            0.0,
+            -2.170456892195997
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "wrong_order_inverse": [
+            6.502761307635658,
+            1.63,
+            0.45027379221107866
+          ],
+          "wrong_order_residual": 3.425818401399358
+        },
+        "B": {
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "eye": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "first_threshold_center": [
+            [
+              5.128142709421356,
+              0.7993997931898971,
+              -1.23
+            ],
+            [
+              4.256285418842711,
+              -0.42120041362020544,
+              -1.23
+            ],
+            [
+              3.3263043088921567,
+              -1.7231739675509807,
+              -0.625
+            ]
+          ],
+          "forward": [
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            [
+              5.128142709421355,
+              0.7993997931898971,
+              -1.23
+            ],
+            [
+              4.123742717921205,
+              -0.6067601949103114,
+              -1.23
+            ]
+          ],
+          "inverse": [
+            [
+              4.123742717921205,
+              -0.6067601949103114,
+              -1.23
+            ],
+            [
+              5.128142709421355,
+              0.7993997931898971,
+              -1.23
+            ],
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "local_offset": [
+            -1.0043999915001498,
+            -1.4061599881002085,
+            0.0
+          ],
+          "parent_axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "parent_degrees": 164.82708465447476,
+          "parent_inverse_degrees": -164.82708465447476,
+          "parent_offset": [
+            -2.0327932393836265,
+            -2.170456892195997,
+            0.0
+          ],
+          "seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "wrong_order_inverse": [
+            9.502761307635659,
+            5.470273792211078,
+            -1.23
+          ],
+          "wrong_order_residual": 3.425818401399358
+        }
+      },
+      "opening": null
+    },
+    "ROOMING/06": {
+      "charts": {
+        "A": {
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "first_threshold_center": [
+            [
+              3.5908789478687515,
+              1.63,
+              -4.3787175450270865
+            ],
+            [
+              4.181757895737503,
+              1.63,
+              -5.757435090054173
+            ],
+            [
+              4.812028773464171,
+              1.025,
+              -7.228067138083065
+            ]
+          ],
+          "forward": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              3.590878947868752,
+              1.63,
+              -4.3787175450270865
+            ],
+            [
+              4.271585316479955,
+              1.63,
+              -5.967032405119893
+            ]
+          ],
+          "inverse": [
+            [
+              4.271585316479955,
+              1.63,
+              -5.967032405119893
+            ],
+            [
+              3.590878947868752,
+              1.63,
+              -4.3787175450270865
+            ],
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "local_offset": [
+            0.6807063686112031,
+            0.0,
+            -1.5883148600928063
+          ],
+          "parent_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "parent_degrees": 106.09081634885217,
+          "parent_inverse_degrees": -106.09081634885217,
+          "parent_offset": [
+            -0.5700570009362296,
+            0.0,
+            -2.328574230412981
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "wrong_order_inverse": [
+            4.817654947524305,
+            1.63,
+            0.6324286642036774
+          ],
+          "wrong_order_residual": 2.761787874695895
+        },
+        "B": {
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "eye": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "first_threshold_center": [
+            [
+              6.5908789478687515,
+              0.641282454972913,
+              -1.23
+            ],
+            [
+              7.181757895737503,
+              -0.7374350900541735,
+              -1.23
+            ],
+            [
+              7.812028773464171,
+              -2.2080671380830657,
+              -0.625
+            ]
+          ],
+          "forward": [
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            [
+              6.590878947868752,
+              0.641282454972913,
+              -1.23
+            ],
+            [
+              7.271585316479955,
+              -0.9470324051198933,
+              -1.23
+            ]
+          ],
+          "inverse": [
+            [
+              7.271585316479955,
+              -0.9470324051198933,
+              -1.23
+            ],
+            [
+              6.590878947868752,
+              0.641282454972913,
+              -1.23
+            ],
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "local_offset": [
+            0.6807063686112031,
+            -1.5883148600928063,
+            0.0
+          ],
+          "parent_axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "parent_degrees": 106.09081634885217,
+          "parent_inverse_degrees": -106.09081634885217,
+          "parent_offset": [
+            -0.5700570009362296,
+            -2.328574230412981,
+            0.0
+          ],
+          "seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "wrong_order_inverse": [
+            7.817654947524305,
+            5.652428664203677,
+            -1.23
+          ],
+          "wrong_order_residual": 2.761787874695895
+        }
+      },
+      "opening": null
+    },
+    "ROOMING/07": {
+      "charts": {
+        "A": {
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "first_threshold_center": [
+            [
+              4.265492231598161,
+              1.63,
+              -3.805313238289739
+            ],
+            [
+              5.530984463196322,
+              1.63,
+              -4.610626476579478
+            ],
+            [
+              6.880842843567693,
+              1.025,
+              -5.469627264088532
+            ]
+          ],
+          "forward": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.050143314614106
+            ],
+            [
+              4.265492231598161,
+              1.63,
+              -3.805313238289739
+            ],
+            [
+              5.723368882279267,
+              1.63,
+              -4.733052925086806
+            ]
+          ],
+          "inverse": [
+            [
+              5.723368882279267,
+              1.63,
+              -4.733052925086806
+            ],
+            [
+              4.265492231598161,
+              1.63,
+              -3.805313238289739
+            ],
+            [
+              4.1609359488049815,
+              1.63,
+              -2.050143314614106
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "local_offset": [
+            1.457876650681106,
+            0.0,
+            -0.9277396867970671
+          ],
+          "parent_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "parent_degrees": 71.76059915334885,
+          "parent_inverse_degrees": -71.76059915334885,
+          "parent_offset": [
+            0.10455628279317963,
+            0.0,
+            -1.7551699236756328
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "wrong_order_inverse": [
+            4.040484665454402,
+            1.63,
+            -0.028146509092062733
+          ],
+          "wrong_order_residual": 2.0255812976037646
+        },
+        "B": {
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "eye": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "first_threshold_center": [
+            [
+              7.265492231598161,
+              1.2146867617102606,
+              -1.23
+            ],
+            [
+              8.530984463196322,
+              0.4093735234205216,
+              -1.23
+            ],
+            [
+              9.880842843567693,
+              -0.4496272640885328,
+              -0.625
+            ]
+          ],
+          "forward": [
+            [
+              7.1609359488049815,
+              2.9698566853858934,
+              -1.23
+            ],
+            [
+              7.265492231598161,
+              1.2146867617102606,
+              -1.23
+            ],
+            [
+              8.723368882279267,
+              0.2869470749131935,
+              -1.23
+            ]
+          ],
+          "inverse": [
+            [
+              8.723368882279267,
+              0.2869470749131935,
+              -1.23
+            ],
+            [
+              7.265492231598161,
+              1.2146867617102606,
+              -1.23
+            ],
+            [
+              7.1609359488049815,
+              2.9698566853858934,
+              -1.23
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "local_offset": [
+            1.457876650681106,
+            -0.9277396867970671,
+            0.0
+          ],
+          "parent_axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "parent_degrees": 71.76059915334885,
+          "parent_inverse_degrees": -71.76059915334885,
+          "parent_offset": [
+            0.10455628279317963,
+            -1.7551699236756328,
+            0.0
+          ],
+          "seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "wrong_order_inverse": [
+            7.040484665454402,
+            4.991853490907937,
+            -1.23
+          ],
+          "wrong_order_residual": 2.0255812976037646
+        }
+      },
+      "opening": null
+    },
+    "ROOMING/08": {
+      "charts": {
+        "A": {
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "first_threshold_center": [
+            [
+              4.493839809701556,
+              1.63,
+              -2.8641963809362223
+            ],
+            [
+              5.987679619403112,
+              1.63,
+              -2.7283927618724446
+            ],
+            [
+              7.581108749751437,
+              1.025,
+              -2.5835355682044145
+            ]
+          ],
+          "forward": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              4.493839809701556,
+              1.63,
+              -2.864196380936222
+            ],
+            [
+              6.214778211410643,
+              1.63,
+              -2.707747435326305
+            ]
+          ],
+          "inverse": [
+            [
+              6.214778211410643,
+              1.63,
+              -2.707747435326305
+            ],
+            [
+              4.493839809701556,
+              1.63,
+              -2.864196380936222
+            ],
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "local_offset": [
+            1.7209384017090867,
+            0.0,
+            0.15644894560991673
+          ],
+          "parent_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "parent_degrees": 34.09497795476556,
+          "parent_inverse_degrees": -34.09497795476556,
+          "parent_offset": [
+            0.3329038608965744,
+            0.0,
+            -0.8140530663221162
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "wrong_order_inverse": [
+            3.7774229144264213,
+            1.63,
+            -1.112335141499046
+          ],
+          "wrong_order_residual": 1.0131961395009639
+        },
+        "B": {
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "eye": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "first_threshold_center": [
+            [
+              7.493839809701556,
+              2.1558036190637773,
+              -1.23
+            ],
+            [
+              8.987679619403112,
+              2.291607238127555,
+              -1.23
+            ],
+            [
+              10.581108749751436,
+              2.436464431795585,
+              -0.625
+            ]
+          ],
+          "forward": [
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            [
+              7.493839809701556,
+              2.1558036190637777,
+              -1.23
+            ],
+            [
+              9.214778211410643,
+              2.3122525646736944,
+              -1.23
+            ]
+          ],
+          "inverse": [
+            [
+              9.214778211410643,
+              2.3122525646736944,
+              -1.23
+            ],
+            [
+              7.493839809701556,
+              2.1558036190637777,
+              -1.23
+            ],
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "local_offset": [
+            1.7209384017090867,
+            0.15644894560991673,
+            0.0
+          ],
+          "parent_axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "parent_degrees": 34.09497795476556,
+          "parent_inverse_degrees": -34.09497795476556,
+          "parent_offset": [
+            0.3329038608965744,
+            -0.8140530663221162,
+            0.0
+          ],
+          "seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "wrong_order_inverse": [
+            6.777422914426421,
+            3.9076648585009535,
+            -1.23
+          ],
+          "wrong_order_residual": 1.0131961395009639
+        }
+      },
+      "opening": null
+    }
   },
   "reciprocal_roomings": {
     "adjustments": {

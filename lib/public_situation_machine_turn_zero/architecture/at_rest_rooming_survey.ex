@@ -126,16 +126,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoomingSurvey do
     local_displacement = sub(two.center, one.center)
     recovered_parent = sub(two.center, local_displacement)
     recovered_origin = unrotate.(recovered_parent)
+    wrong_order = sub(unrotate.(two.center), local_displacement)
 
     %{
       seat: sign.(gallery.pivot),
       parent_degrees: gallery.degrees,
+      parent_axis: vector.(gallery.signed_axis),
       parent_inverse_degrees: gallery.inverse_degrees,
       parent_offset: vector.(sub(one.center, preceding)),
       local_offset: vector.(local_displacement),
       forward: Enum.map([preceding, one.center, two.center], sign),
       inverse: Enum.map([two.center, recovered_parent, recovered_origin], sign),
       inverse_residual: norm(sub(recovered_origin, preceding)),
+      wrong_order_inverse: sign.(wrong_order),
+      wrong_order_residual: norm(sub(wrong_order, preceding)),
       first_threshold_center:
         Enum.map([gallery.first, gallery.threshold, gallery.selected_plan.door_center], sign),
       eye: gallery.plan.charts[chart].eye,

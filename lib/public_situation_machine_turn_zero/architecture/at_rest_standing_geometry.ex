@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStandingGeometry do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestCenteredCourse,
+    AtRestClosingRegister,
     AtRestGlass,
     AtRestGroundwardReciprocal,
     AtRestSeatContact,
@@ -60,6 +61,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStandingGeometry do
     %{
       chart: chart,
       groundward_reciprocal: reciprocal,
+      closing_register: AtRestClosingRegister.read(chart, reciprocal),
       seat_contact: AtRestSeatContact.read(chart, readings, reciprocal, tenth),
       body: %{
         points: readings,

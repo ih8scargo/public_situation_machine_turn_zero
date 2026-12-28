@@ -48,3 +48,7 @@ The [Groundward and ROOMING/01–/05 section](index.html#groundward-reciprocal) 
 ## Seat contact and Fifth Point continuation
 
 The [Seat contact section](index.html#seat-contact) indexes the two ordered signed contact Squares, the neutral Pan comparison, prepared U13 maximum and all eight finite opposite-bearing Door trials. The [native read and inverse](standing-geometry.json) also retains the contrary pitch, 15 archived lengths and radii, Hand and Head comparisons, and the first unsupported join.
+
+## CR-292 Closing Register
+
+The [closing A–R crosswalk](index.html#closing-register) records the two CUBICAL candidate frames, the known Groundward Post, the direct Eye/Glass miss and both ROOMING inverse orders. The [signed readback](standing-geometry.json) retains exact values and raw NIL for the OVER ACROSS mate, installed ceiling, supported Fifth Point and returning Light.

@@ -258,7 +258,7 @@ export class EncompassingCards {
     this.item("winding").value = "0"
     this.item("bearings").open = false
     this.item("conjoint").open = false
-    for (const section of ["standing-geometry", "groundward-geometry", "historical-body", "seat-contact"])
+    for (const section of ["standing-geometry", "groundward-geometry", "historical-body", "seat-contact", "closing-register"])
       this.item(section).open = false
     this.item("stanchion").open = false
     this.item("stanchion-letter").replaceChildren()
@@ -615,6 +615,7 @@ export class EncompassingCards {
       `left/right Hip offsets ${point(row.from_left_hip)} / ${point(row.from_right_hip)} · native inverse ${point(row.inverse)}.`
     ))
     this.showSeatContact(read.seat_contact)
+    this.showClosingRegister(read.closing_register)
     this.localityValues("geometry-route", [
       `TWO · Eye to Cross ${course(two.forward)} · Return ${course(two.inverse)} · signed direction ${point(two.direction)}.`,
       ...two.faces.map(face => {
@@ -629,6 +630,29 @@ export class EncompassingCards {
         `Supported receiver unset. ${five.source}.`,
       tenth.filed && `TENTH · native ZERO ${point(tenth.filed.zero)} · through ${course(tenth.filed.through)}. ${tenth.source}.`,
       `Fitted TENTH corners unset. ${tenth.required}`
+    ])
+  }
+
+  showClosingRegister({floor, post, ceiling, measures}) {
+    const course = values => values.map(point).join(" → ")
+    this.localityValues("closing-values", [
+      `Two candidate SIX CUBICAL frames · shared section ${course(floor.shared_face)} · length ${floor.length}. ` +
+        `Four THREE intervals ${course(floor.threes)}. Eight 1.50 intervals ${course(floor.one_and_a_halves)}.`,
+      `Fixed native SIX ${course(floor.fixed_six)} · the two reference ONEs ${course(floor.reference_ones.forward)}.`,
+      `Native Post ${course(post.forward)} · inverse ${course(post.inverse)} · Stanchion ${course(post.stanchion)} · ${post.source}.`,
+      ...floor.candidate_edges.map((edge, index) =>
+        `Shared-face edge ${index + 1} · ${course(edge.endpoints)} · inverse ${course(edge.inverse)} · Post fitment unset.`),
+      `OVER ACROSS mate and geometric Folder/File origin unset. The active Folder/File stays at ${post.folder_file_source}.`,
+      `Proposed Fifth Point ${point(ceiling.proposed_fifth_point)} · direct Eye trace ${course(ceiling.trial_forward)} · ` +
+        `coordinate inverse ${course(ceiling.coordinate_inverse)} · native Z slope ${extent(ceiling.slope_from_native_z)}.`,
+      ...ceiling.glass.map(row =>
+        `Glass at native Z ${extent(row.native_z)} · UV ${point(row.cut.uv)} · t ${extent(row.cut.parameter)} · ` +
+        `${row.cut.inside ? "finite incidence" : "finite miss"} · elevation shortfall ${extent(row.shortfall)} EX-TENT.`),
+      `At Z −1 · signed cut ${point(ceiling.near_monitor_reference.point)} · shortfall ${extent(ceiling.near_monitor_reference.signed_elevation_shortfall)} EX-TENT.`,
+      `Water Table structural ${point(ceiling.water_table.structural)} · finished ${point(ceiling.water_table.finished)} · appointed ONE ${extent(ceiling.appointed_one)}.`,
+      `PRETEND CUBICAL Monitor extent ${extent(measures.monitor_cubical.extent)} EX-TENT · Ribbon thickness ${extent(measures.ribbon_thickness)} · Table stock ${extent(measures.table_stock_thickness)}.`,
+      `Three Seat intervals of ${extent(measures.seat_three_intervals.length)} · U interval ${point(measures.normalized_u)} in normalized coordinates. Bottom Post pairing unset.`,
+      `Mounted receiver and returning Light unset. ${ceiling.required}`
     ])
   }
 

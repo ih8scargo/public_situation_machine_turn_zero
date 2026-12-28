@@ -2821,7 +2821,13 @@ class Aperture {
         this.element("bearing").textContent=""
         action="atlas-return"
       }
-      if (!arch.focus) arch.atlasPrior={side:arch.side,view:{...this.model.view,center:this.model.view.center.clone()}}
+      if (!arch.focus) {
+        arch.atlasPrior = {side: arch.side, view: {...this.model.view, center: this.model.view.center.clone()}}
+      }
+      if (action === "atlas-focus") {
+        arch.atlasPrior.opener = event?.target.closest('button[data-architecture="atlas-focus"]')
+      }
+      const returnFocus = action === "atlas-return" ? arch.atlasPrior.opener : null
       if (arch.focus==="embodying" && ["atlas-return","atlas-focus","atlas-embodying-plane"].includes(action))
         this.resetEmbodying()
       if (action==="atlas-return") arch.side=arch.atlasPrior.side
@@ -2834,6 +2840,7 @@ class Aperture {
         arch.atlasPrior=null
       }
       this.renderArchitecture()
+      if (returnFocus?.isConnected) returnFocus.focus({preventScroll: true})
       return
     }
     if (action === "wall-read" || action === "wall-clear") {
@@ -4991,6 +4998,8 @@ class Aperture {
           : `${room.id} · Opening Pocketing unset. Furnish a native directed receiver for this surveyed Door. Rotated stock remains a comparison.`,
         `H ${survey.survey.from_h.toFixed(6)}° · M ${survey.survey.from_m.toFixed(6)}° · first approach, threshold, Door center ${points(signedSurvey.first_threshold_center)}.`,
         `Parent offset ${formatValue(signedSurvey.parent_offset)} · local offset ${formatValue(signedSurvey.local_offset)} · inverse ${points(signedSurvey.inverse)} EX-TENTS.`,
+        `Parent pivot ${formatValue(signedSurvey.seat)} · signed axis ${formatValue(signedSurvey.parent_axis)} · ${signedSurvey.parent_degrees}°. ` +
+          `Remove local displacement first. Wrong-order inverse ${formatValue(signedSurvey.wrong_order_inverse)} · residual ${signedSurvey.wrong_order_residual.toFixed(9)} EX-TENT.`,
         `Second space · normal gap ${pair.face_clearance.toFixed(9)} EX-TENT · opening / shell evidence below. ` +
           (pair.next_receiver ? `Filed ${pair.next_receiver}; occupation needs the signed successor.` : "Second native receiver unset."),
         "Two compatible Pocketings are required for the next Framing. Further Pocketings require a new placed receiver and predecessor.",
