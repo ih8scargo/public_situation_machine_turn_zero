@@ -1648,3 +1648,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Bill Green XXV · Station 31 · [Horse Stanchion Receiving](bill-xxii-janusite-atlas/cr292-xxv-horse-receiving.md).
 - Bill Green XXV · Station 31 · [Horse Stanchion signed Return](bill-xxii-janusite-atlas/cr292-xxv-horse-return.md).
 - Bill Green XXV · Station 31 · [FIVE Screens Receiving](bill-xxii-janusite-atlas/cr292-xxv-screens-receiving.md).
+- Bill Green XXV · Station 31 · [FIVE Screens signed Return](bill-xxii-janusite-atlas/cr292-xxv-screens-return.md).
