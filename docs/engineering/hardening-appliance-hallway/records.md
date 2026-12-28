@@ -1,5 +1,9 @@
 # File an entry and an exact Return
 
+## Received CR-294 · Waistband and Road · Station 28
+
+December 28 Pacific · [Board appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7a6be2980ee2d13f9ff57399c6a8e6aee5099f15/docs/correspondencing/medium-correspondencing-board.md#cr294-waistband-28) · [Entering HEAD comparison](gobbs-groundward-standing/cr294-head45-return.md). Local ac81e7fd serving 85dfbdeb verified, OTP 27 and Mix 1.18.3. Earlier BACK fb86aef4 serving 5de660e9. Compare observed view and authored continuity independently, keep empty draft as control. First open joint is returning the exact prepared occurrence with signed measure through free Regard and BACK. Physical mapping and material release held. AT REST YELLOW · TURN ZERO.
+
 [Station 28 · CR-294 · ZEROETH HEAD 45° · interim Worked Return](gobbs-groundward-standing/cr294-head45-return.md)
 
 ## Received CR-294 · ZEROETH HEAD 45°
