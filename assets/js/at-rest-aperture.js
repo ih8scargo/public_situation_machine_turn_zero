@@ -4,6 +4,7 @@ import {readPanel, describe as describeWall} from "./at-rest-wall"
 import {GroundwardLocalFile} from "./groundward-local-file.mjs"
 import {AtRestScore, OperatorClock} from "./at-rest-score"
 import {showAgar} from "./at-rest-agar.js"
+import {showPreReference} from "./at-rest-pre-reference.mjs"
 import {AtRestDocenting} from "./at-rest-docenting"
 import {GalleryPlan} from "./at-rest-gallery"
 import {AtRestDoorRegard} from "./at-rest-door-regard"
@@ -470,7 +471,7 @@ class Aperture {
       this.readGroundward("open", {agar: {
         opener: event.currentTarget,
         holding: {id: reading.agar_holding, label: "authorized Groundward Folder"},
-        geometry: reading.agar[chart]
+        geometry: reading.agar[chart], rooming: reading.room.id
       }})
     })
     this.listen(this.element("groundward-return"), "click", () => this.cancelGroundward())
@@ -716,7 +717,9 @@ class Aperture {
     this.sendPreference("at-rest-groundward", {
       action, id, revision, holding: holding.id, browse: this.groundwardBrowse,
       step: this.groundward?.step ?? null,
-      office: comparison ? "agar" : null
+      office: comparison ? "agar" : null,
+      rooming: comparison?.rooming,
+      chart: comparison?.geometry.chart
     }, reply => {
       if (request !== this.groundwardRequest) return
       this.groundwardRequest = null
@@ -803,6 +806,7 @@ class Aperture {
       ].join("\n")
       const glass = this.element("groundward-agar-glass")
       glass.open = false
+      showPreReference(this.element("groundward-pre-reference"), this.groundward.pre_reference)
       showAgar(glass.querySelector("[data-agar-view]"), this.groundwardAgar.geometry)
     }
     this.element("groundward-use").hidden = !file || Boolean(this.groundwardAgar) || !this.context?.native_iii.receipt

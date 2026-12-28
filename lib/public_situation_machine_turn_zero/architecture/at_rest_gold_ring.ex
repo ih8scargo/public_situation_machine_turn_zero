@@ -260,16 +260,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGoldRing do
 
   defp line_comparison(_, _), do: nil
 
+  @doc "Read the filed CR-290 detents before any owner elects a signed Door purchase."
+  def pre_reference(chart) when chart in ~w(A B),
+    do: head_tail_course([0.0375, -0.020, 0], chart, 1)
+
   defp prepared_head_tail([u, v, z] = tail, chart, corners, sense)
        when abs(u - 0.0375) < @return_tolerance and abs(v + 0.020) < @return_tolerance and
               abs(z) < @return_tolerance do
+    tail
+    |> head_tail_course(chart, sense)
+    |> Map.put(:finite_face, finite_boundary(corners))
+  end
+
+  defp prepared_head_tail(_, _, _, _), do: nil
+
+  defp head_tail_course([u, v, _] = tail, chart, sense) do
     image = &AtRestWobblingSquare.fold_image(&1, chart, sense).local.folded_point
 
     %{
       tail: tail,
       folded_tail: image.(tail),
       sense: sense,
-      finite_face: finite_boundary(corners),
       samples:
         for fraction <- [0, 0.5, 1] do
           head = [0.075, -0.025 + fraction * (0.025 - 0.075 * 7 / 23), 0]
@@ -286,8 +297,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGoldRing do
         end
     }
   end
-
-  defp prepared_head_tail(_, _, _, _), do: nil
 
   defp finite_boundary([origin, _, _, upper_left] = corners) do
     %{u: u, normal: normal} = ProjectioningManifold.finite_basis(corners)
