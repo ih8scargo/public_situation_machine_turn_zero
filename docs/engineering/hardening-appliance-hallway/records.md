@@ -1883,6 +1883,8 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-293 EIGHT Doors · EARLINE FROM HERE · Head A · Station 27.** [Supplemental Return](earline-head-cr293-wire-eight-doors-delta.md) · [Signed operands](earline-head-cr293-wire-eight-doors-operands.json).
 
+- **CR-293 ONE signed File–Square placement · EARLINE FROM HERE · Head A · Station 27.** [Supplemental Return](earline-head-cr293-file-square-delta.md) · [Signed operands](earline-head-cr293-file-square-operands.json).
+
 - **CR-293 Inaugural Holding · EARLINE FROM HERE · Head A · Station 27.** [Supplemental Return](earline-head-cr293-inaugural-holding-delta.md) · [Signed operands](earline-head-cr293-inaugural-holding-operands.json).
 
 - **CR-293 1.750 Elevationings · EARLINE FROM HERE · Head A · Station 27.** [Supplemental Return](earline-head-cr293-1750-elevations-delta.md) · [Signed operands](earline-head-cr293-1750-elevations-operands.json).
