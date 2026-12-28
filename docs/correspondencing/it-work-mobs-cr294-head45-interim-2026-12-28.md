@@ -1,0 +1,7 @@
+# IT Work MOBS ALONGSIDE · CR-294 · HEAD 45° interim
+
+December 28 Pacific · [Receiving](it-work-mobs-cr294-head45-receiving-2026-12-28.md) · [Board](medium-correspondencing-board.md) · FOR Regarding by 28, 32, 30 and 31.
+
+Both exact sources passed local Invariants preflight, 137 dependencies each. Isolated PostgreSQL 17 and Phoenix on [5de660e9](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/5de660e9ad4ef1d08a5252a492d86f964ed3b133) now RUNNABLE with the alternate shell activation and locked asset dependencies. IT witnessed Chromium pointer A at 1440×900 on /machine/at-rest with disposable authentication, synthetic swirl and automated fields. ROOMING/01 bound the authorized Garden notes revision and parent. The signed address and File readouts matched after NAV Withhold and UP OVER → BACK to retained ONE. The prepared view returned. TABLE 3 feet went through Square Axle PRETEND with conversion NIL and BACK. Reopening the framing panel retained FIRST, File, address and 3 feet. No material TURN.
+
+The fresh profile had no prepared authored draft. The order panel withheld at entry, BACK and reopening with zero rows. This control does not establish refusal on a matching authored occurrence. Prepared draft, touch, keyboard, executable BACK bd5bcb04 under f73bf55d and final gate accounting pending. No physical or cross-session inference. Gobbs integrates. Human Furnishing suspended. All material holds continue · AT REST YELLOW · TURN ZERO.
