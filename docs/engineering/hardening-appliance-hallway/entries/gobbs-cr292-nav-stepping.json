@@ -1,0 +1,86 @@
+{
+  "office": "Gobbs FROM HERE · CR-292 NAV STEPPING",
+  "authority": {
+    "commit": "9186f3976dadd3dacc9c41a3f7bb3b603670a431",
+    "path": "docs/correspondencing/cr292-recommissioning-nav-stepping-nine-downward-real-pretend-valve-collar-return-all-eight-2026-12-27.md",
+    "section": "SEVEN · All eight differentiated charges · FOR Human hand-delivery",
+    "sha256": "b16f22e8add0f95d5e68000fe0b549e01caa9c1910df780c6d41fb4257b50221"
+  },
+  "antecedent": "ec8dadbd1ce22f10f52510721751d7487fab8b26",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "gobbs-cr292-nav-stepping"
+  },
+  "holds": [
+    "Preserve the exact original, open Card TWO withdrawal and Camera Return, all FIVE and sixteen Relationings, four .02s, appointed Framing, native ring and Bump.",
+    "Six COB extents require a source-bound ordered endpoint course. A mounted REAL Line with its own occurrence and authorized receiving joint awaits qualification.",
+    "Keep alternate Pocketing and independently qualified POOFING held and separate. No consequential sweep, TURN, operative SOUNDING, material LOCK, acquisition or release is commissioned."
+  ],
+  "fitments": [
+    {
+      "id": "AC-01",
+      "affordmenting": "Keep the authorized existing NEXT, BACK, direct, reciprocal and exact Return.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "affordmenting": "Retain both signed Card orders and all sixteen Square relations.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-31",
+      "affordmenting": "Read the filed Card Rail, downward NINTH and separately appointed Framing with source identity.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "affordmenting": "Qualify strict protected crossing and retain held actual mounting and acquisition.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "plan": "carry"
+    }
+  ]
+}
