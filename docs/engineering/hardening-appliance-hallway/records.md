@@ -1686,3 +1686,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-292 · Station 28 · TWO PUFFINGS, POOFING and SIXTEEN Relationings Receiving](gobbs-groundward-standing/cr292-bindings/sixteen-relationings-receiving.md) · Continuing signed Card and Diorama scope with guarded Approach and material HOLDS.
 
 [Gobbs CR-292 · Station 28 · TWO PUFFINGS, POOFING and SIXTEEN Relationings Worked Return](gobbs-groundward-standing/cr292-bindings/sixteen-relationings-return.md) · Both signed Card orders, sixteen directed square comparisons and continuing guarded material HOLDS.
+
+[Gobbs CR-292 · Station 28 · NAV STEPPING Receiving](gobbs-groundward-standing/cr292-bindings/nav-stepping-receiving.md) · Existing signed navigation, downward NINTH, Valve–Collar Return and protected sweep.
