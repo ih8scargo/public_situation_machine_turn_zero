@@ -4622,6 +4622,29 @@ class Aperture {
       drawbridge: (data, callback) => this.sendPreference("at-rest-drawbridge", {
         ...data, rooming: reading.room.id, source: this.context?.selected?.source
       }, callback),
+      frame: (data, callback) => this.sendPreference("at-rest-gallery-framing", {
+        ...data, rooming: reading.room.id, source: this.context?.selected?.source
+      }, callback),
+      lookFraming: point => {
+        this.viewFrom(reading.eye, point)
+        this.invalidate()
+      },
+      paintFraming: preview => {
+        const group = this.roomingRegard?.framingDrawing
+        if (!group) return
+        for (const child of [...group.children]) {
+          child.removeFromParent()
+          discard(child)
+        }
+        if (preview) {
+          const colors = [0x82cbbf, 0xf9bc79]
+          preview.source.forEach(outline => group.add(stroke(outline, 0xa3b3ba, {closed:true,dashed:true})))
+          preview.outlines.forEach((outline, i) => group.add(stroke(outline, colors[i], {closed:true})))
+          preview.feet.forEach((outline, i) => group.add(stroke(outline, colors[i], {closed:true})))
+          if (preview.mark) group.add(marker(preview.mark, 0xdbb5ff))
+        }
+        this.invalidate()
+      },
       paintDrawbridge: (mark, centered, readiness) => {
         const group = this.roomingRegard?.drawbridgeDrawing
         if (!group) return
@@ -4665,6 +4688,7 @@ class Aperture {
           table: this.roomingRegard.tableCamera, pocket: this.element("rooming-pocketing").value}
       },
       restore: saved => {
+        if (!this.roomingRegard) return
         this.element("rooming-pocketing").value = saved.pocket
         this.roomingRegard.tableCamera = saved.table
         this.updateRoomingView()
@@ -4765,9 +4789,10 @@ class Aperture {
       const capDrawing = new THREE.Group()
       const roundaboutDrawing = new THREE.Group()
       const drawbridgeDrawing = new THREE.Group()
-      drawing.add(comparison, virtualDrawing, capDrawing, roundaboutDrawing, drawbridgeDrawing)
+      const framingDrawing = new THREE.Group()
+      drawing.add(comparison, virtualDrawing, capDrawing, roundaboutDrawing, drawbridgeDrawing, framingDrawing)
       this.scene.add(drawing)
-      this.roomingRegard = {...request, reading, drawing, cameraDrawings, comparison, virtualDrawing, capDrawing, roundaboutDrawing, drawbridgeDrawing, previousDoor, tableCamera: false}
+      this.roomingRegard = {...request, reading, drawing, cameraDrawings, comparison, virtualDrawing, capDrawing, roundaboutDrawing, drawbridgeDrawing, framingDrawing, previousDoor, tableCamera: false}
       this.element("rooming-source-join-values").replaceChildren()
       this.element("rooming-virtual").open = false
       this.element("rooming-closure").open = false

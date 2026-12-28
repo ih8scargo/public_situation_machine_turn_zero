@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "544f68127eb5702beccea837be0fed10c5374b3d",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr293-eight-doors-delta.json"
+  },
+  "candidate": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Read the same authorized File from the ordinary Gallery with exact Back."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Original FIRST TOUCH survives ordinary HALF and detached ONE, finite signed control and exact return."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "B-first /05 remains a defined refusal and owned /01 retains its lawful successor."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Current HALF passage, new STEP receiver, mounted support, authored Detent, fitted I and material TURN remain unqualified."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "11 focused native and 338 JavaScript tests, assets build and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "ffa9eb4ad072759b6f0f9b0738f2a98ae78111ed",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-eight-doors-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Ordinary all eight Doors, two separately editable Pocketings, WITHIN and ALONGSIDE WITH, two Footings, marked closure and independent opening, visit and exact return, direct Regardings and TURN ZERO.",
+      "evidence": {
+        "commit": "ffa9eb4ad072759b6f0f9b0738f2a98ae78111ed",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-eight-doors-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr293-eight-doors-delta",
+      "served": "011661e9953c9809b88e5d212f0d09acb69ac87d",
+      "check": "test/browser/cr293_eight_doors.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}

@@ -1762,3 +1762,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-293 · Station 28 · THROUGH CENTER](gobbs-groundward-standing/cr293-through-center-return.md) · Centered ONE, finite .04 S-E-A-M, bounded pin and same PRETEND line with fixed Horse Stanchion at TURN ZERO.
 
 [Gobbs CR-293 · Station 28 · .01 WITHIN and ALONG WITH](gobbs-groundward-standing/cr293-bodily-readiness-return.md) · Direct PRETEND Regardings through TWO, one prepared .01, signed finite incidence and bodily δ at material TURN ZERO.
+
+[Gobbs CR-293 · Station 28 · EIGHT Doors](gobbs-groundward-standing/cr293-eight-doors-return.md) · Complete A/B ordinary two-Pocketing matrices, provisional two-Footing closure and independent opening through 1.275, succeeding frame and exact inverse at TURN ZERO.

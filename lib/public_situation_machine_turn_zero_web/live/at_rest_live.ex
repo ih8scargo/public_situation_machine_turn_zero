@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestDeflectioning,
     AtRestDrawbridge,
     AtRestGalleryCourse,
+    AtRestGalleryFraming,
     AtRestElevationings,
     AtRestInauguralHolding,
     AtRestPreReference,
@@ -1182,6 +1183,20 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     else
       {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
       _ -> {:reply, %{refusal: "Recover the signed ROOMING, source and current Holding."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-gallery-framing", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+
+    with :recognized <- socket.assigns.identity,
+         %{} = gallery <- seated_rooming(socket, params),
+         {:ok, frame} <-
+           AtRestGalleryFraming.read(socket.assigns.cards, socket.assigns.holding, gallery, params) do
+      {:reply, %{framing: frame}, socket}
+    else
+      {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
+      _ -> {:reply, %{refusal: "Recover the signed Door and current Holding."}, socket}
     end
   end
 
