@@ -1,0 +1,1768 @@
+{
+ "samples": [
+  {
+   "t": 0,
+   "P": [
+    0.0375,
+    -0.02
+   ],
+   "Q": [
+    0.075,
+    -0.025
+   ],
+   "bisector": 23.253717879387487,
+   "native": 0.03783186487605389,
+   "flat": 1.3243984483530007,
+   "scale2": 2.6487968967060014,
+   "folded": [
+    1.3271120329431179,
+    1.3243984483530586,
+    1.3220922411163316
+   ],
+   "pointGap3D": 0.03816084380618437,
+   "axis": [
+    0.9826826731206275,
+    -0.1310243564160837,
+    0.1310243564160838
+   ],
+   "projectedGap": 0.0,
+   "crossProduct2": 0.0005625000000000001,
+   "intended": [
+    408.42499999999995,
+    120.675
+   ],
+   "visible": [
+    408.42499999999995,
+    120.675
+   ],
+   "limitingFace": null,
+   "remainder": [
+    1.2628786905111156e-15,
+    -1.0755285551056204e-16
+   ],
+   "bearing": -7.594643368591447,
+   "drift": 1.2674502766087298e-15,
+   "roundedDrift": 0.00027641043586516296
+  },
+  {
+   "t": 0.5,
+   "P": [
+    0.0375,
+    -0.02
+   ],
+   "Q": [
+    0.075,
+    -0.02391304347826087
+   ],
+   "bisector": 22.878439481205355,
+   "native": 0.03770360605118242,
+   "flat": 1.3368986599355577,
+   "scale2": 2.6737973198711154,
+   "folded": [
+    1.339126399778774,
+    1.3368986599356154,
+    1.3351043495947994
+   ],
+   "pointGap3D": 0.03803369439408641,
+   "axis": [
+    0.9859678529107235,
+    -0.10288360204285812,
+    0.1314623803880966
+   ],
+   "projectedGap": 0.0,
+   "crossProduct2": 0.0006032608695652175,
+   "intended": [
+    408.4402173913043,
+    120.64565217391305
+   ],
+   "visible": [
+    408.44,
+    120.64563494005384
+   ],
+   "limitingFace": "right",
+   "remainder": [
+    6.116956202520396e-06,
+    -6.382910816629672e-07
+   ],
+   "bearing": -5.957131114708214,
+   "drift": 6.15016818375589e-06,
+   "roundedDrift": 0.00022597038061564898
+  },
+  {
+   "t": 1,
+   "P": [
+    0.0375,
+    -0.02
+   ],
+   "Q": [
+    0.075,
+    -0.02282608695652174
+   ],
+   "bisector": 22.5,
+   "native": 0.037606339458737835,
+   "flat": 1.3500927863163412,
+   "scale2": 2.7001855726326824,
+   "folded": [
+    1.3518073044348384,
+    1.3500927863163987,
+    1.3488376537952664
+   ],
+   "pointGap3D": 0.03793727411775683,
+   "axis": [
+    0.9884737602285409,
+    -0.07449367468389004,
+    0.13179650136380558
+   ],
+   "projectedGap": 0.0,
+   "crossProduct2": 0.0006440217391304349,
+   "intended": [
+    408.4554347826087,
+    120.61630434782609
+   ],
+   "visible": [
+    408.44,
+    120.61543061043464
+   ],
+   "limitingFace": "right",
+   "remainder": [
+    0.0004294008547698208,
+    -3.236064412754508e-05
+   ],
+   "bearing": -4.309795992399512,
+   "drift": 0.0004307001948212582,
+   "roundedDrift": 0.00023610817789003884
+  },
+  {
+   "t": 0.5,
+   "P": [
+    0.0375,
+    -0.02
+   ],
+   "Q": [
+    0.075,
+    -0.02391304347826087
+   ],
+   "bisector": 22.878439481205355,
+   "native": 0.03770360605118242,
+   "flat": 1.3368986599355577,
+   "scale2": 2.6737973198711154,
+   "folded": [
+    1.339126399778774,
+    1.3368986599356154,
+    1.3351043495947994
+   ],
+   "pointGap3D": 0.03803369439408641,
+   "axis": [
+    0.9859678529107235,
+    -0.10288360204285812,
+    0.1314623803880966
+   ],
+   "projectedGap": 0.0,
+   "crossProduct2": 0.0006032608695652175,
+   "intended": [
+    408.4402173913043,
+    120.64565217391305
+   ],
+   "visible": [
+    408.44,
+    120.64563494005384
+   ],
+   "limitingFace": "right",
+   "remainder": [
+    6.116956202520396e-06,
+    -6.382910816629672e-07
+   ],
+   "bearing": -5.957131114708214,
+   "drift": 0.0004307001948215336,
+   "roundedDrift": 0.00022597038061564898
+  },
+  {
+   "t": 0,
+   "P": [
+    0.0375,
+    -0.02
+   ],
+   "Q": [
+    0.075,
+    -0.025
+   ],
+   "bisector": 23.253717879387487,
+   "native": 0.03783186487605389,
+   "flat": 1.3243984483530007,
+   "scale2": 2.6487968967060014,
+   "folded": [
+    1.3271120329431179,
+    1.3243984483530586,
+    1.3220922411163316
+   ],
+   "pointGap3D": 0.03816084380618437,
+   "axis": [
+    0.9826826731206275,
+    -0.1310243564160837,
+    0.1310243564160838
+   ],
+   "projectedGap": 0.0,
+   "crossProduct2": 0.0005625000000000001,
+   "intended": [
+    408.42499999999995,
+    120.675
+   ],
+   "visible": [
+    408.42499999999995,
+    120.675
+   ],
+   "limitingFace": null,
+   "remainder": [
+    1.2628786905111156e-15,
+    -1.0755285551056204e-16
+   ],
+   "bearing": -7.594643368591447,
+   "drift": 0.00043070019482202874,
+   "roundedDrift": 0.00027641043586516296
+  }
+ ],
+ "views": {
+  "pointer": [
+   {
+    "source": 1,
+    "target": 1,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 1,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 0.9606106376927364
+   },
+   {
+    "source": 1,
+    "target": 3,
+    "screenGap": 0.0,
+    "centerError": 1.2789769243681803e-13,
+    "inverse": 0.0,
+    "wrong": 2.2160895817055315
+   },
+   {
+    "source": 1,
+    "target": 4,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 4.263256414560601e-14,
+    "inverse": 0.0,
+    "wrong": 3.1245812464227076
+   },
+   {
+    "source": 1,
+    "target": 5,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 3.4258184013993573
+   },
+   {
+    "source": 1,
+    "target": 6,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 2.761787874695895
+   },
+   {
+    "source": 1,
+    "target": 7,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 2.025581297603764
+   },
+   {
+    "source": 1,
+    "target": 8,
+    "screenGap": 7.105427357601002e-14,
+    "centerError": 1.10990323433763e-13,
+    "inverse": 0.0,
+    "wrong": 1.0131961395009637
+   },
+   {
+    "source": 2,
+    "target": 1,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 0.9606106376927359
+   },
+   {
+    "source": 2,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 2,
+    "target": 3,
+    "screenGap": 0.0,
+    "centerError": 1.2789769243681803e-13,
+    "inverse": 0.0,
+    "wrong": 1.391632416172257
+   },
+   {
+    "source": 2,
+    "target": 4,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 4.263256414560601e-14,
+    "inverse": 0.0,
+    "wrong": 2.590940380566956
+   },
+   {
+    "source": 2,
+    "target": 5,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 1.4210854715202004e-14,
+    "inverse": 2.220446049250313e-16,
+    "wrong": 3.417648892346794
+   },
+   {
+    "source": 2,
+    "target": 6,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 2.220446049250313e-16,
+    "wrong": 3.230463790003282
+   },
+   {
+    "source": 2,
+    "target": 7,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 6.280369834735101e-16,
+    "wrong": 2.7240933021905134
+   },
+   {
+    "source": 2,
+    "target": 8,
+    "screenGap": 7.105427357601002e-14,
+    "centerError": 1.10990323433763e-13,
+    "inverse": 2.220446049250313e-16,
+    "wrong": 1.891675462898653
+   },
+   {
+    "source": 3,
+    "target": 1,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 2.2160895817055315
+   },
+   {
+    "source": 3,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 1.391632416172257
+   },
+   {
+    "source": 3,
+    "target": 3,
+    "screenGap": 0.0,
+    "centerError": 1.2789769243681803e-13,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 3,
+    "target": 4,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 4.263256414560601e-14,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 1.4506266951777893
+   },
+   {
+    "source": 3,
+    "target": 5,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 4.965068306494546e-16,
+    "wrong": 2.9214085861997883
+   },
+   {
+    "source": 3,
+    "target": 6,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 2.220446049250313e-16,
+    "wrong": 3.451558296344298
+   },
+   {
+    "source": 3,
+    "target": 7,
+    "screenGap": 7.105427357601002e-14,
+    "centerError": 1.8474111129762605e-13,
+    "inverse": 6.280369834735101e-16,
+    "wrong": 3.3499214613838824
+   },
+   {
+    "source": 3,
+    "target": 8,
+    "screenGap": 9.532931148469529e-14,
+    "centerError": 1.3406493525361332e-13,
+    "inverse": 8.005932084973442e-16,
+    "wrong": 2.8962053765195406
+   },
+   {
+    "source": 4,
+    "target": 1,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 3.124581246422708
+   },
+   {
+    "source": 4,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 2.590940380566957
+   },
+   {
+    "source": 4,
+    "target": 3,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 1.4506266951777886
+   },
+   {
+    "source": 4,
+    "target": 4,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 4.263256414560601e-14,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 4,
+    "target": 5,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 1.4210854715202004e-14,
+    "inverse": 0.0,
+    "wrong": 1.8765463679841057
+   },
+   {
+    "source": 4,
+    "target": 6,
+    "screenGap": 1.4210854715202004e-13,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 3.0586990535929512
+   },
+   {
+    "source": 4,
+    "target": 7,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 4.965068306494546e-16,
+    "wrong": 3.3973082739182097
+   },
+   {
+    "source": 4,
+    "target": 8,
+    "screenGap": 7.105427357601002e-14,
+    "centerError": 1.10990323433763e-13,
+    "inverse": 2.220446049250313e-16,
+    "wrong": 3.4202857593947056
+   },
+   {
+    "source": 5,
+    "target": 1,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 1.4210854715202004e-14,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 3.4258184013993573
+   },
+   {
+    "source": 5,
+    "target": 2,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 3.417648892346795
+   },
+   {
+    "source": 5,
+    "target": 3,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 2.92140858619979
+   },
+   {
+    "source": 5,
+    "target": 4,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 9.947598300641403e-14,
+    "inverse": 0.0,
+    "wrong": 1.876546367984105
+   },
+   {
+    "source": 5,
+    "target": 5,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 7.105427357601002e-14,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 5,
+    "target": 6,
+    "screenGap": 1.5631940186722204e-13,
+    "centerError": 1.7053025658242404e-13,
+    "inverse": 0.0,
+    "wrong": 1.6949229605732439
+   },
+   {
+    "source": 5,
+    "target": 7,
+    "screenGap": 9.947598300641403e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 8.881784197001252e-16,
+    "wrong": 2.508324589707317
+   },
+   {
+    "source": 5,
+    "target": 8,
+    "screenGap": 6.029155041345696e-14,
+    "centerError": 7.652779469160725e-14,
+    "inverse": 0.0,
+    "wrong": 3.1415308429507736
+   },
+   {
+    "source": 6,
+    "target": 1,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 2.7617878746958944
+   },
+   {
+    "source": 6,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 3.2304637900032818
+   },
+   {
+    "source": 6,
+    "target": 3,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 1.8474111129762605e-13,
+    "inverse": 0.0,
+    "wrong": 3.4515582963442974
+   },
+   {
+    "source": 6,
+    "target": 4,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 0.0,
+    "wrong": 3.05869905359295
+   },
+   {
+    "source": 6,
+    "target": 5,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 1.6949229605732428
+   },
+   {
+    "source": 6,
+    "target": 6,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 6,
+    "target": 7,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 1.0199770619515462
+   },
+   {
+    "source": 6,
+    "target": 8,
+    "screenGap": 9.532931148469529e-14,
+    "centerError": 1.3406493525361332e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 2.0313255328413526
+   },
+   {
+    "source": 7,
+    "target": 1,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 1.4210854715202004e-14,
+    "inverse": 0.0,
+    "wrong": 2.0255812976037646
+   },
+   {
+    "source": 7,
+    "target": 2,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 1.4210854715202004e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 2.724093302190515
+   },
+   {
+    "source": 7,
+    "target": 3,
+    "screenGap": 0.0,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 3.3499214613838832
+   },
+   {
+    "source": 7,
+    "target": 4,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 0.0,
+    "wrong": 3.3973082739182106
+   },
+   {
+    "source": 7,
+    "target": 5,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 2.5083245897073168
+   },
+   {
+    "source": 7,
+    "target": 6,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 1.0199770619515465
+   },
+   {
+    "source": 7,
+    "target": 7,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 7,
+    "target": 8,
+    "screenGap": 9.532931148469529e-14,
+    "centerError": 1.3406493525361332e-13,
+    "inverse": 8.881784197001252e-16,
+    "wrong": 1.1156462143056074
+   },
+   {
+    "source": 8,
+    "target": 1,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 1.0131961395009632
+   },
+   {
+    "source": 8,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 1.891675462898654
+   },
+   {
+    "source": 8,
+    "target": 3,
+    "screenGap": 0.0,
+    "centerError": 1.2789769243681803e-13,
+    "inverse": 0.0,
+    "wrong": 2.8962053765195406
+   },
+   {
+    "source": 8,
+    "target": 4,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 4.263256414560601e-14,
+    "inverse": 0.0,
+    "wrong": 3.4202857593947047
+   },
+   {
+    "source": 8,
+    "target": 5,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 1.4210854715202004e-14,
+    "inverse": 0.0,
+    "wrong": 3.141530842950773
+   },
+   {
+    "source": 8,
+    "target": 6,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 8.881784197001252e-16,
+    "wrong": 2.031325532841354
+   },
+   {
+    "source": 8,
+    "target": 7,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 8.881784197001252e-16,
+    "wrong": 1.1156462143056076
+   },
+   {
+    "source": 8,
+    "target": 8,
+    "screenGap": 7.105427357601002e-14,
+    "centerError": 1.10990323433763e-13,
+    "inverse": 0.0,
+    "wrong": 0.0
+   }
+  ],
+  "touch": [
+   {
+    "source": 1,
+    "target": 1,
+    "screenGap": 1.1368683772161603e-13,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 1,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 0.9606106376927364
+   },
+   {
+    "source": 1,
+    "target": 3,
+    "screenGap": 0.0,
+    "centerError": 1.9895196601282805e-13,
+    "inverse": 0.0,
+    "wrong": 2.2160895817055315
+   },
+   {
+    "source": 1,
+    "target": 4,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 0.0,
+    "wrong": 3.1245812464227076
+   },
+   {
+    "source": 1,
+    "target": 5,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 0.0,
+    "wrong": 3.4258184013993573
+   },
+   {
+    "source": 1,
+    "target": 6,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 0.0,
+    "wrong": 2.761787874695895
+   },
+   {
+    "source": 1,
+    "target": 7,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 2.025581297603764
+   },
+   {
+    "source": 1,
+    "target": 8,
+    "screenGap": 1.2058310082691391e-13,
+    "centerError": 1.6077746776921858e-13,
+    "inverse": 0.0,
+    "wrong": 1.0131961395009637
+   },
+   {
+    "source": 2,
+    "target": 1,
+    "screenGap": 1.1368683772161603e-13,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 0.0,
+    "wrong": 0.9606106376927359
+   },
+   {
+    "source": 2,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 2,
+    "target": 3,
+    "screenGap": 0.0,
+    "centerError": 1.9895196601282805e-13,
+    "inverse": 0.0,
+    "wrong": 1.391632416172257
+   },
+   {
+    "source": 2,
+    "target": 4,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 0.0,
+    "wrong": 2.590940380566956
+   },
+   {
+    "source": 2,
+    "target": 5,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 2.220446049250313e-16,
+    "wrong": 3.417648892346794
+   },
+   {
+    "source": 2,
+    "target": 6,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 2.220446049250313e-16,
+    "wrong": 3.230463790003282
+   },
+   {
+    "source": 2,
+    "target": 7,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 6.280369834735101e-16,
+    "wrong": 2.7240933021905134
+   },
+   {
+    "source": 2,
+    "target": 8,
+    "screenGap": 1.2058310082691391e-13,
+    "centerError": 1.6077746776921858e-13,
+    "inverse": 2.220446049250313e-16,
+    "wrong": 1.891675462898653
+   },
+   {
+    "source": 3,
+    "target": 1,
+    "screenGap": 1.1368683772161603e-13,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 0.0,
+    "wrong": 2.2160895817055315
+   },
+   {
+    "source": 3,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 1.391632416172257
+   },
+   {
+    "source": 3,
+    "target": 3,
+    "screenGap": 0.0,
+    "centerError": 1.9895196601282805e-13,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 3,
+    "target": 4,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 1.4506266951777893
+   },
+   {
+    "source": 3,
+    "target": 5,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 4.965068306494546e-16,
+    "wrong": 2.9214085861997883
+   },
+   {
+    "source": 3,
+    "target": 6,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 2.220446049250313e-16,
+    "wrong": 3.451558296344298
+   },
+   {
+    "source": 3,
+    "target": 7,
+    "screenGap": 1.1368683772161603e-13,
+    "centerError": 2.8421709430404007e-13,
+    "inverse": 6.280369834735101e-16,
+    "wrong": 3.3499214613838824
+   },
+   {
+    "source": 3,
+    "target": 8,
+    "screenGap": 1.657256204579568e-13,
+    "centerError": 2.0495186137532011e-13,
+    "inverse": 8.005932084973442e-16,
+    "wrong": 2.8962053765195406
+   },
+   {
+    "source": 4,
+    "target": 1,
+    "screenGap": 1.1368683772161603e-13,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 0.0,
+    "wrong": 3.124581246422708
+   },
+   {
+    "source": 4,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 2.590940380566957
+   },
+   {
+    "source": 4,
+    "target": 3,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 1.7053025658242404e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 1.4506266951777886
+   },
+   {
+    "source": 4,
+    "target": 4,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 4,
+    "target": 5,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 1.8765463679841057
+   },
+   {
+    "source": 4,
+    "target": 6,
+    "screenGap": 1.9895196601282805e-13,
+    "centerError": 1.7053025658242404e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 3.0586990535929512
+   },
+   {
+    "source": 4,
+    "target": 7,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 4.965068306494546e-16,
+    "wrong": 3.3973082739182097
+   },
+   {
+    "source": 4,
+    "target": 8,
+    "screenGap": 1.2058310082691391e-13,
+    "centerError": 1.6077746776921858e-13,
+    "inverse": 2.220446049250313e-16,
+    "wrong": 3.4202857593947056
+   },
+   {
+    "source": 5,
+    "target": 1,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 3.4258184013993573
+   },
+   {
+    "source": 5,
+    "target": 2,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 1.7053025658242404e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 3.417648892346795
+   },
+   {
+    "source": 5,
+    "target": 3,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 0.0,
+    "wrong": 2.92140858619979
+   },
+   {
+    "source": 5,
+    "target": 4,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 1.4210854715202004e-13,
+    "inverse": 0.0,
+    "wrong": 1.876546367984105
+   },
+   {
+    "source": 5,
+    "target": 5,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 5,
+    "target": 6,
+    "screenGap": 2.2737367544323206e-13,
+    "centerError": 2.5579538487363607e-13,
+    "inverse": 0.0,
+    "wrong": 1.6949229605732439
+   },
+   {
+    "source": 5,
+    "target": 7,
+    "screenGap": 1.4210854715202004e-13,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 8.881784197001252e-16,
+    "wrong": 2.508324589707317
+   },
+   {
+    "source": 5,
+    "target": 8,
+    "screenGap": 1.0247593068766006e-13,
+    "centerError": 1.1718571004216928e-13,
+    "inverse": 0.0,
+    "wrong": 3.1415308429507736
+   },
+   {
+    "source": 6,
+    "target": 1,
+    "screenGap": 1.1368683772161603e-13,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 0.0,
+    "wrong": 2.7617878746958944
+   },
+   {
+    "source": 6,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 3.2304637900032818
+   },
+   {
+    "source": 6,
+    "target": 3,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 2.8421709430404007e-13,
+    "inverse": 0.0,
+    "wrong": 3.4515582963442974
+   },
+   {
+    "source": 6,
+    "target": 4,
+    "screenGap": 1.4210854715202004e-13,
+    "centerError": 1.7053025658242404e-13,
+    "inverse": 0.0,
+    "wrong": 3.05869905359295
+   },
+   {
+    "source": 6,
+    "target": 5,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 1.6949229605732428
+   },
+   {
+    "source": 6,
+    "target": 6,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 6,
+    "target": 7,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 1.7053025658242404e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 1.0199770619515462
+   },
+   {
+    "source": 6,
+    "target": 8,
+    "screenGap": 1.657256204579568e-13,
+    "centerError": 2.0495186137532011e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 2.0313255328413526
+   },
+   {
+    "source": 7,
+    "target": 1,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 2.0255812976037646
+   },
+   {
+    "source": 7,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.2737367544323206e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 2.724093302190515
+   },
+   {
+    "source": 7,
+    "target": 3,
+    "screenGap": 0.0,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 0.0,
+    "wrong": 3.3499214613838832
+   },
+   {
+    "source": 7,
+    "target": 4,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 3.3973082739182106
+   },
+   {
+    "source": 7,
+    "target": 5,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 2.5083245897073168
+   },
+   {
+    "source": 7,
+    "target": 6,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 1.0199770619515465
+   },
+   {
+    "source": 7,
+    "target": 7,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 7,
+    "target": 8,
+    "screenGap": 1.657256204579568e-13,
+    "centerError": 2.0495186137532011e-13,
+    "inverse": 8.881784197001252e-16,
+    "wrong": 1.1156462143056074
+   },
+   {
+    "source": 8,
+    "target": 1,
+    "screenGap": 1.1368683772161603e-13,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 0.0,
+    "wrong": 1.0131961395009632
+   },
+   {
+    "source": 8,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 1.891675462898654
+   },
+   {
+    "source": 8,
+    "target": 3,
+    "screenGap": 0.0,
+    "centerError": 1.9895196601282805e-13,
+    "inverse": 0.0,
+    "wrong": 2.8962053765195406
+   },
+   {
+    "source": 8,
+    "target": 4,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 0.0,
+    "wrong": 3.4202857593947047
+   },
+   {
+    "source": 8,
+    "target": 5,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 3.141530842950773
+   },
+   {
+    "source": 8,
+    "target": 6,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 8.881784197001252e-16,
+    "wrong": 2.031325532841354
+   },
+   {
+    "source": 8,
+    "target": 7,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 8.881784197001252e-16,
+    "wrong": 1.1156462143056076
+   },
+   {
+    "source": 8,
+    "target": 8,
+    "screenGap": 1.2058310082691391e-13,
+    "centerError": 1.6077746776921858e-13,
+    "inverse": 0.0,
+    "wrong": 0.0
+   }
+  ],
+  "keyboard": [
+   {
+    "source": 1,
+    "target": 1,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 1,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 0.9606106376927364
+   },
+   {
+    "source": 1,
+    "target": 3,
+    "screenGap": 0.0,
+    "centerError": 1.2789769243681803e-13,
+    "inverse": 0.0,
+    "wrong": 2.2160895817055315
+   },
+   {
+    "source": 1,
+    "target": 4,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 4.263256414560601e-14,
+    "inverse": 0.0,
+    "wrong": 3.1245812464227076
+   },
+   {
+    "source": 1,
+    "target": 5,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 3.4258184013993573
+   },
+   {
+    "source": 1,
+    "target": 6,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 2.761787874695895
+   },
+   {
+    "source": 1,
+    "target": 7,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 2.025581297603764
+   },
+   {
+    "source": 1,
+    "target": 8,
+    "screenGap": 7.105427357601002e-14,
+    "centerError": 1.10990323433763e-13,
+    "inverse": 0.0,
+    "wrong": 1.0131961395009637
+   },
+   {
+    "source": 2,
+    "target": 1,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 0.9606106376927359
+   },
+   {
+    "source": 2,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 2,
+    "target": 3,
+    "screenGap": 0.0,
+    "centerError": 1.2789769243681803e-13,
+    "inverse": 0.0,
+    "wrong": 1.391632416172257
+   },
+   {
+    "source": 2,
+    "target": 4,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 4.263256414560601e-14,
+    "inverse": 0.0,
+    "wrong": 2.590940380566956
+   },
+   {
+    "source": 2,
+    "target": 5,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 1.4210854715202004e-14,
+    "inverse": 2.220446049250313e-16,
+    "wrong": 3.417648892346794
+   },
+   {
+    "source": 2,
+    "target": 6,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 2.220446049250313e-16,
+    "wrong": 3.230463790003282
+   },
+   {
+    "source": 2,
+    "target": 7,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 6.280369834735101e-16,
+    "wrong": 2.7240933021905134
+   },
+   {
+    "source": 2,
+    "target": 8,
+    "screenGap": 7.105427357601002e-14,
+    "centerError": 1.10990323433763e-13,
+    "inverse": 2.220446049250313e-16,
+    "wrong": 1.891675462898653
+   },
+   {
+    "source": 3,
+    "target": 1,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 2.2160895817055315
+   },
+   {
+    "source": 3,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 1.391632416172257
+   },
+   {
+    "source": 3,
+    "target": 3,
+    "screenGap": 0.0,
+    "centerError": 1.2789769243681803e-13,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 3,
+    "target": 4,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 4.263256414560601e-14,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 1.4506266951777893
+   },
+   {
+    "source": 3,
+    "target": 5,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 4.965068306494546e-16,
+    "wrong": 2.9214085861997883
+   },
+   {
+    "source": 3,
+    "target": 6,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 2.220446049250313e-16,
+    "wrong": 3.451558296344298
+   },
+   {
+    "source": 3,
+    "target": 7,
+    "screenGap": 7.105427357601002e-14,
+    "centerError": 1.8474111129762605e-13,
+    "inverse": 6.280369834735101e-16,
+    "wrong": 3.3499214613838824
+   },
+   {
+    "source": 3,
+    "target": 8,
+    "screenGap": 9.532931148469529e-14,
+    "centerError": 1.3406493525361332e-13,
+    "inverse": 8.005932084973442e-16,
+    "wrong": 2.8962053765195406
+   },
+   {
+    "source": 4,
+    "target": 1,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 3.124581246422708
+   },
+   {
+    "source": 4,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 2.590940380566957
+   },
+   {
+    "source": 4,
+    "target": 3,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 1.4506266951777886
+   },
+   {
+    "source": 4,
+    "target": 4,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 4.263256414560601e-14,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 4,
+    "target": 5,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 1.4210854715202004e-14,
+    "inverse": 0.0,
+    "wrong": 1.8765463679841057
+   },
+   {
+    "source": 4,
+    "target": 6,
+    "screenGap": 1.4210854715202004e-13,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 3.0586990535929512
+   },
+   {
+    "source": 4,
+    "target": 7,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 4.965068306494546e-16,
+    "wrong": 3.3973082739182097
+   },
+   {
+    "source": 4,
+    "target": 8,
+    "screenGap": 7.105427357601002e-14,
+    "centerError": 1.10990323433763e-13,
+    "inverse": 2.220446049250313e-16,
+    "wrong": 3.4202857593947056
+   },
+   {
+    "source": 5,
+    "target": 1,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 1.4210854715202004e-14,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 3.4258184013993573
+   },
+   {
+    "source": 5,
+    "target": 2,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 3.417648892346795
+   },
+   {
+    "source": 5,
+    "target": 3,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 2.92140858619979
+   },
+   {
+    "source": 5,
+    "target": 4,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 9.947598300641403e-14,
+    "inverse": 0.0,
+    "wrong": 1.876546367984105
+   },
+   {
+    "source": 5,
+    "target": 5,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 7.105427357601002e-14,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 5,
+    "target": 6,
+    "screenGap": 1.5631940186722204e-13,
+    "centerError": 1.7053025658242404e-13,
+    "inverse": 0.0,
+    "wrong": 1.6949229605732439
+   },
+   {
+    "source": 5,
+    "target": 7,
+    "screenGap": 9.947598300641403e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 8.881784197001252e-16,
+    "wrong": 2.508324589707317
+   },
+   {
+    "source": 5,
+    "target": 8,
+    "screenGap": 6.029155041345696e-14,
+    "centerError": 7.652779469160725e-14,
+    "inverse": 0.0,
+    "wrong": 3.1415308429507736
+   },
+   {
+    "source": 6,
+    "target": 1,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 2.7617878746958944
+   },
+   {
+    "source": 6,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 3.2304637900032818
+   },
+   {
+    "source": 6,
+    "target": 3,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 1.8474111129762605e-13,
+    "inverse": 0.0,
+    "wrong": 3.4515582963442974
+   },
+   {
+    "source": 6,
+    "target": 4,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 0.0,
+    "wrong": 3.05869905359295
+   },
+   {
+    "source": 6,
+    "target": 5,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 1.6949229605732428
+   },
+   {
+    "source": 6,
+    "target": 6,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 6,
+    "target": 7,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 1.1368683772161603e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 1.0199770619515462
+   },
+   {
+    "source": 6,
+    "target": 8,
+    "screenGap": 9.532931148469529e-14,
+    "centerError": 1.3406493525361332e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 2.0313255328413526
+   },
+   {
+    "source": 7,
+    "target": 1,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 1.4210854715202004e-14,
+    "inverse": 0.0,
+    "wrong": 2.0255812976037646
+   },
+   {
+    "source": 7,
+    "target": 2,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 1.4210854715202004e-13,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 2.724093302190515
+   },
+   {
+    "source": 7,
+    "target": 3,
+    "screenGap": 0.0,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 3.3499214613838832
+   },
+   {
+    "source": 7,
+    "target": 4,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 0.0,
+    "wrong": 3.3973082739182106
+   },
+   {
+    "source": 7,
+    "target": 5,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 2.5083245897073168
+   },
+   {
+    "source": 7,
+    "target": 6,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 4.440892098500626e-16,
+    "wrong": 1.0199770619515465
+   },
+   {
+    "source": 7,
+    "target": 7,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 0.0,
+    "wrong": 0.0
+   },
+   {
+    "source": 7,
+    "target": 8,
+    "screenGap": 9.532931148469529e-14,
+    "centerError": 1.3406493525361332e-13,
+    "inverse": 8.881784197001252e-16,
+    "wrong": 1.1156462143056074
+   },
+   {
+    "source": 8,
+    "target": 1,
+    "screenGap": 8.526512829121202e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 0.0,
+    "wrong": 1.0131961395009632
+   },
+   {
+    "source": 8,
+    "target": 2,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 2.842170943040401e-14,
+    "inverse": 0.0,
+    "wrong": 1.891675462898654
+   },
+   {
+    "source": 8,
+    "target": 3,
+    "screenGap": 0.0,
+    "centerError": 1.2789769243681803e-13,
+    "inverse": 0.0,
+    "wrong": 2.8962053765195406
+   },
+   {
+    "source": 8,
+    "target": 4,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 4.263256414560601e-14,
+    "inverse": 0.0,
+    "wrong": 3.4202857593947047
+   },
+   {
+    "source": 8,
+    "target": 5,
+    "screenGap": 1.4210854715202004e-14,
+    "centerError": 1.4210854715202004e-14,
+    "inverse": 0.0,
+    "wrong": 3.141530842950773
+   },
+   {
+    "source": 8,
+    "target": 6,
+    "screenGap": 5.684341886080802e-14,
+    "centerError": 8.526512829121202e-14,
+    "inverse": 8.881784197001252e-16,
+    "wrong": 2.031325532841354
+   },
+   {
+    "source": 8,
+    "target": 7,
+    "screenGap": 2.842170943040401e-14,
+    "centerError": 5.684341886080802e-14,
+    "inverse": 8.881784197001252e-16,
+    "wrong": 1.1156462143056076
+   },
+   {
+    "source": 8,
+    "target": 8,
+    "screenGap": 7.105427357601002e-14,
+    "centerError": 1.10990323433763e-13,
+    "inverse": 0.0,
+    "wrong": 0.0
+   }
+  ]
+ }
+}

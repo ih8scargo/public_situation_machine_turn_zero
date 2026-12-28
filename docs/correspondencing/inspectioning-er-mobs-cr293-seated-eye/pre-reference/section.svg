@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 760" font-family="sans-serif" fill="#152e42"><rect width="1140" height="760" fill="#f5f5ef"/>
+<text x="35" y="44" font-size="26">30    /    PRE-REFERENCING      •      P held, Q prospective      /      6bfeb02a</text>
+<text x="35" y="79" font-size="16">PLUS, Ribbon I and JOINED-I require registered supports. These panels test their proposed references only.</text>
+<text x="50" y="128" font-size="21">01    Entry     t = 0</text>
+<text x="50" y="159" font-size="14">PLAN     Along →    Across ↑</text>
+<path d="M50 192 L190.625 267.0" stroke="#146a73" stroke-width="2.4"/>
+<circle cx="190.625" cy="267.0" r="5" fill="#146a73"/>
+<path d="M50 192 L331.25 285.75" stroke="#b24424" stroke-width="2.4"/>
+<circle cx="331.25" cy="285.75" r="5" fill="#b24424"/>
+<circle cx="50" cy="192" r="5" fill="#173c5c"/>
+<text x="59" y="187" font-size="16">O</text>
+<text x="175" y="295" font-size="16">P</text>
+<text x="342" y="284" font-size="16">Q</text>
+<text x="50" y="327" font-size="16">Bisector   23.253718°</text>
+<text x="50" y="367" font-size="14">SECTION     Along →    Depth ↓</text>
+<circle cx="190.625" cy="395.0" r="5" fill="#146a73"/>
+<text x="50" y="400.0" font-size="16">0.390</text>
+<circle cx="331.25" cy="439.00000000000006" r="5" fill="#b24424"/>
+<text x="50" y="444.00000000000006" font-size="16">0.395</text>
+<text x="50" y="480" font-size="16">3D point gap   0.038160844</text>
+<text x="50" y="524" font-size="14">EYE TEST     View along P → Q</text>
+<circle cx="62" cy="556" r="9" fill="#146a73"/>
+<circle cx="62" cy="556" r="4" fill="#b24424"/>
+<text x="86" y="562" font-size="16">Coincident image · no join</text>
+<text x="50" y="603" font-size="16">Reciprocal Q → P    172.4054°</text>
+<text x="50" y="637" font-size="16">Flat separation   1.324398 px</text>
+<text x="50" y="670" font-size="16">Right edge   clear</text>
+<text x="425" y="128" font-size="21">02    Approach     t = ½</text>
+<text x="425" y="159" font-size="14">PLAN     Along →    Across ↑</text>
+<path d="M425 192 L565.625 267.0" stroke="#146a73" stroke-width="2.4"/>
+<circle cx="565.625" cy="267.0" r="5" fill="#146a73"/>
+<path d="M425 192 L706.25 281.67391304347825" stroke="#b24424" stroke-width="2.4"/>
+<circle cx="706.25" cy="281.67391304347825" r="5" fill="#b24424"/>
+<circle cx="425" cy="192" r="5" fill="#173c5c"/>
+<text x="434" y="187" font-size="16">O</text>
+<text x="550" y="295" font-size="16">P</text>
+<text x="717" y="284" font-size="16">Q</text>
+<text x="425" y="327" font-size="16">Bisector   22.878439°</text>
+<text x="425" y="367" font-size="14">SECTION     Along →    Depth ↓</text>
+<circle cx="565.625" cy="395.0" r="5" fill="#146a73"/>
+<text x="425" y="400.0" font-size="16">0.390</text>
+<circle cx="706.25" cy="439.00000000000006" r="5" fill="#b24424"/>
+<text x="425" y="444.00000000000006" font-size="16">0.395</text>
+<text x="425" y="480" font-size="16">3D point gap   0.038033694</text>
+<text x="425" y="524" font-size="14">EYE TEST     View along P → Q</text>
+<circle cx="437" cy="556" r="9" fill="#146a73"/>
+<circle cx="437" cy="556" r="4" fill="#b24424"/>
+<text x="461" y="562" font-size="16">Coincident image · no join</text>
+<text x="425" y="603" font-size="16">Reciprocal Q → P    174.0429°</text>
+<text x="425" y="637" font-size="16">Flat separation   1.336899 px</text>
+<text x="425" y="670" font-size="16">Right edge   clipped</text>
+<text x="800" y="128" font-size="21">03    Limit     t = 1</text>
+<text x="800" y="159" font-size="14">PLAN     Along →    Across ↑</text>
+<path d="M800 192 L940.625 267.0" stroke="#146a73" stroke-width="2.4"/>
+<circle cx="940.625" cy="267.0" r="5" fill="#146a73"/>
+<path d="M800 192 L1081.25 277.5978260869565" stroke="#b24424" stroke-width="2.4"/>
+<circle cx="1081.25" cy="277.5978260869565" r="5" fill="#b24424"/>
+<circle cx="800" cy="192" r="5" fill="#173c5c"/>
+<text x="809" y="187" font-size="16">O</text>
+<text x="925" y="295" font-size="16">P</text>
+<text x="1092" y="284" font-size="16">Q</text>
+<text x="800" y="327" font-size="16">Bisector   22.500000°</text>
+<text x="800" y="367" font-size="14">SECTION     Along →    Depth ↓</text>
+<circle cx="940.625" cy="395.0" r="5" fill="#146a73"/>
+<text x="800" y="400.0" font-size="16">0.390</text>
+<circle cx="1081.25" cy="439.00000000000006" r="5" fill="#b24424"/>
+<text x="800" y="444.00000000000006" font-size="16">0.395</text>
+<text x="800" y="480" font-size="16">3D point gap   0.037937274</text>
+<text x="800" y="524" font-size="14">EYE TEST     View along P → Q</text>
+<circle cx="812" cy="556" r="9" fill="#146a73"/>
+<circle cx="812" cy="556" r="4" fill="#b24424"/>
+<text x="836" y="562" font-size="16">Coincident image · no join</text>
+<text x="800" y="603" font-size="16">Reciprocal Q → P    175.6902°</text>
+<text x="800" y="637" font-size="16">Flat separation   1.350093 px</text>
+<text x="800" y="670" font-size="16">Right edge   clipped</text>
+<text x="35" y="726" font-size="17">Teal   P      /      Rust   Q      •      PRETEND depth assignment      •      Reverse 1 → ½ → 0 from originals</text>
+</svg>

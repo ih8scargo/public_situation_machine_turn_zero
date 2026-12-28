@@ -1,0 +1,1435 @@
+{
+ "walk": [
+  {
+   "input": "pointer",
+   "id": "ROOMING/01",
+   "pockets": [
+    [
+     4.1609359488049815,
+     1.63,
+     -2.0501433146141057
+    ],
+    [
+     5.498361316135508,
+     1.63,
+     -0.9558861958891294
+    ]
+   ],
+   "box": [
+    240,
+    240
+   ],
+   "vp": [
+    -1.567318529752137,
+    0,
+    0.7742366273846565,
+    0.773957299203321,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    1.9156115363637225,
+    0,
+    0.6334663314965372,
+    0.6332377902572628,
+    10.448790198347579,
+    -4.0343915710685625,
+    -0.4723199103902116,
+    -0.4221585268381747
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed A 6.560204 \u00b7 1.025 \u00b7 -0.087106.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped \u00b7 TWO in frame."
+  },
+  {
+   "input": "pointer",
+   "fileId": "garden-notes",
+   "revisionPresent": true
+  },
+  {
+   "input": "pointer",
+   "id": "ROOMING/02",
+   "pockets": [
+    [
+     3.4743416490252566,
+     1.63,
+     -1.576975052924229
+    ],
+    [
+     4.020794323559794,
+     1.63,
+     0.06238297067938037
+    ]
+   ],
+   "box": [
+    240,
+    240
+   ],
+   "vp": [
+    -2.34807355906044,
+    0,
+    0.3163418954744453,
+    0.31622776601683805,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    0.7826911863534803,
+    0,
+    0.9490256864233355,
+    0.9486832980505138,
+    9.39229423624176,
+    -4.0343915710685625,
+    1.8480423501208163,
+    1.8973665961010269
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed A 4.454648 \u00b7 1.025 \u00b7 1.363943.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped \u00b7 TWO in frame."
+  },
+  {
+   "input": "pointer",
+   "id": "ROOMING/03",
+   "pockets": [
+    [
+     2.2715356032320515,
+     1.63,
+     -1.6887640858176935
+    ],
+    [
+     1.4323275793635057,
+     1.63,
+     -0.17818964285431171
+    ]
+   ],
+   "box": [
+    240,
+    240
+   ],
+   "vp": [
+    -2.1636151819466165,
+    0,
+    -0.48581820409986926,
+    -0.48564293117863166,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    -1.2020084344147863,
+    0,
+    0.8744727673797653,
+    0.8741572761215376,
+    2.8848202425954907,
+    -4.0343915710685625,
+    4.030863891713049,
+    4.079400621900508
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed A 0.766043 \u00b7 1.025 \u00b7 1.021123.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame \u00b7 TWO in frame."
+  },
+  {
+   "input": "pointer",
+   "id": "ROOMING/04",
+   "pockets": [
+    [
+     1.5291289864636197,
+     1.63,
+     -2.705825797292724
+    ],
+    [
+     -0.16534882482273883,
+     1.63,
+     -2.3669302350354524
+    ]
+   ],
+   "box": [
+    240,
+    240
+   ],
+   "vp": [
+    -0.48540446782333274,
+    0,
+    -0.9809345761154984,
+    -0.9805806756909202,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    -2.427022339116665,
+    0,
+    0.19618691522309956,
+    0.19611613513818393,
+    -5.824853613879998,
+    -4.0343915710685625,
+    3.48135545128994,
+    3.5300904324873126
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed A -1.510671 \u00b7 1.025 \u00b7 -2.097866.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame \u00b7 TWO in frame."
+  },
+  {
+   "input": "pointer",
+   "id": "ROOMING/05",
+   "pockets": [
+    [
+     2.128142709421355,
+     1.63,
+     -4.2206002068101025
+    ],
+    [
+     1.1237427179212052,
+     1.63,
+     -5.626760194910311
+    ]
+   ],
+   "box": [
+    240,
+    240
+   ],
+   "vp": [
+    2.014061016768598,
+    0,
+    -0.5814479678342077,
+    -0.5812381937190965,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    -1.43861501197757,
+    0,
+    -0.8140271549678907,
+    -0.813733471206735,
+    -10.358028086238503,
+    -4.0343915710685625,
+    -0.747746584126903,
+    -0.6974858324629156
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed A 0.326304 \u00b7 1.025 \u00b7 -6.743174.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame \u00b7 TWO in frame."
+  },
+  {
+   "input": "pointer",
+   "id": "ROOMING/06",
+   "pockets": [
+    [
+     3.590878947868752,
+     1.63,
+     -4.3787175450270865
+    ],
+    [
+     4.271585316479955,
+     1.63,
+     -5.967032405119893
+    ]
+   ],
+   "box": [
+    240,
+    240
+   ],
+   "vp": [
+    2.274963780180622,
+    0,
+    0.3940614676127543,
+    0.3939192985791677,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    0.9749844772202665,
+    0,
+    -0.9194767577630933,
+    -0.9191450300180579,
+    -3.8999379088810673,
+    -4.0343915710685625,
+    -3.9906236988533963,
+    -3.9391929857916765
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed A 4.812029 \u00b7 1.025 \u00b7 -7.228067.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame \u00b7 TWO in frame."
+  },
+  {
+   "input": "pointer",
+   "id": "ROOMING/07",
+   "pockets": [
+    [
+     4.265492231598161,
+     1.63,
+     -3.805313238289739
+    ],
+    [
+     5.723368882279267,
+     1.63,
+     -4.733052925086806
+    ]
+   ],
+   "box": [
+    240,
+    240
+   ],
+   "vp": [
+    1.3288134726486915,
+    0,
+    0.8439659727848015,
+    0.8436614877321074,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    2.0881354570193724,
+    0,
+    -0.53706925540851,
+    -0.5368754921931592,
+    2.277965953112043,
+    -4.0343915710685625,
+    -4.193114707305789,
+    -4.141610939775799
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed A 6.880843 \u00b7 1.025 \u00b7 -5.469627.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped \u00b7 TWO in frame."
+  },
+  {
+   "input": "pointer",
+   "id": "ROOMING/08",
+   "pockets": [
+    [
+     4.493839809701556,
+     1.63,
+     -2.864196380936222
+    ],
+    [
+     6.214778211410643,
+     1.63,
+     -2.707747435326305
+    ]
+   ],
+   "box": [
+    240,
+    240
+   ],
+   "vp": [
+    -0.22408383479407384,
+    0,
+    0.9962526333229751,
+    0.9958932064677037,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    2.4649221827348144,
+    0,
+    0.09056842121117947,
+    0.09053574604251845,
+    8.067018052586665,
+    -4.034391571068562,
+    -2.7670616590612407,
+    -2.716072381275556
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed A 7.581109 \u00b7 1.025 \u00b7 -2.583536.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped \u00b7 TWO in frame."
+  },
+  {
+   "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+   "input": "pointer",
+   "chart": "A",
+   "start": "ROOMING/01",
+   "routes": 8,
+   "realFile": true,
+   "exactReturn": true,
+   "adverse": [
+    "stale step",
+    "stale browse",
+    "use-for-stringing",
+    "missing",
+    "stale",
+    "foreign",
+    "wrong Holding"
+   ],
+   "detachedOnly": true,
+   "closingRegister": true
+  },
+  {
+   "input": "touch",
+   "id": "ROOMING/05",
+   "pockets": [
+    [
+     2.128142709421355,
+     1.63,
+     -4.2206002068101025
+    ],
+    [
+     1.1237427179212052,
+     1.63,
+     -5.626760194910311
+    ]
+   ],
+   "box": [
+    366,
+    366
+   ],
+   "vp": [
+    2.014061016768598,
+    0,
+    -0.5814479678342077,
+    -0.5812381937190965,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    -1.43861501197757,
+    0,
+    -0.8140271549678907,
+    -0.813733471206735,
+    -10.358028086238503,
+    -4.0343915710685625,
+    -0.747746584126903,
+    -0.6974858324629156
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed B 3.326304 \u00b7 -1.723174 \u00b7 -0.625.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame \u00b7 TWO in frame."
+  },
+  {
+   "input": "touch",
+   "fileId": "garden-notes",
+   "revisionPresent": true
+  },
+  {
+   "input": "touch",
+   "id": "ROOMING/06",
+   "pockets": [
+    [
+     3.590878947868752,
+     1.63,
+     -4.3787175450270865
+    ],
+    [
+     4.271585316479955,
+     1.63,
+     -5.967032405119893
+    ]
+   ],
+   "box": [
+    366,
+    366
+   ],
+   "vp": [
+    2.274963780180622,
+    0,
+    0.3940614676127543,
+    0.3939192985791677,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    0.9749844772202665,
+    0,
+    -0.9194767577630933,
+    -0.9191450300180579,
+    -3.8999379088810673,
+    -4.0343915710685625,
+    -3.9906236988533963,
+    -3.9391929857916765
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed B 7.812029 \u00b7 -2.208067 \u00b7 -0.625.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame \u00b7 TWO in frame."
+  },
+  {
+   "input": "touch",
+   "id": "ROOMING/07",
+   "pockets": [
+    [
+     4.265492231598161,
+     1.63,
+     -3.805313238289739
+    ],
+    [
+     5.723368882279267,
+     1.63,
+     -4.733052925086806
+    ]
+   ],
+   "box": [
+    366,
+    366
+   ],
+   "vp": [
+    1.3288134726486915,
+    0,
+    0.8439659727848015,
+    0.8436614877321074,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    2.0881354570193724,
+    0,
+    -0.53706925540851,
+    -0.5368754921931592,
+    2.277965953112043,
+    -4.0343915710685625,
+    -4.193114707305789,
+    -4.141610939775799
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed B 9.880843 \u00b7 -0.449627 \u00b7 -0.625.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped \u00b7 TWO in frame."
+  },
+  {
+   "input": "touch",
+   "id": "ROOMING/08",
+   "pockets": [
+    [
+     4.493839809701556,
+     1.63,
+     -2.864196380936222
+    ],
+    [
+     6.214778211410643,
+     1.63,
+     -2.707747435326305
+    ]
+   ],
+   "box": [
+    366,
+    366
+   ],
+   "vp": [
+    -0.22408383479407384,
+    0,
+    0.9962526333229751,
+    0.9958932064677037,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    2.4649221827348144,
+    0,
+    0.09056842121117947,
+    0.09053574604251845,
+    8.067018052586665,
+    -4.034391571068562,
+    -2.7670616590612407,
+    -2.716072381275556
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed B 10.581109 \u00b7 2.436464 \u00b7 -0.625.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped \u00b7 TWO in frame."
+  },
+  {
+   "input": "touch",
+   "id": "ROOMING/01",
+   "pockets": [
+    [
+     4.1609359488049815,
+     1.63,
+     -2.0501433146141057
+    ],
+    [
+     5.498361316135508,
+     1.63,
+     -0.9558861958891294
+    ]
+   ],
+   "box": [
+    366,
+    366
+   ],
+   "vp": [
+    -1.567318529752137,
+    0,
+    0.7742366273846565,
+    0.773957299203321,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    1.9156115363637225,
+    0,
+    0.6334663314965372,
+    0.6332377902572628,
+    10.448790198347579,
+    -4.0343915710685625,
+    -0.4723199103902116,
+    -0.4221585268381747
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed B 9.560204 \u00b7 4.932894 \u00b7 -0.625.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped \u00b7 TWO in frame."
+  },
+  {
+   "input": "touch",
+   "id": "ROOMING/02",
+   "pockets": [
+    [
+     3.4743416490252566,
+     1.63,
+     -1.576975052924229
+    ],
+    [
+     4.020794323559794,
+     1.63,
+     0.06238297067938037
+    ]
+   ],
+   "box": [
+    366,
+    366
+   ],
+   "vp": [
+    -2.34807355906044,
+    0,
+    0.3163418954744453,
+    0.31622776601683805,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    0.7826911863534803,
+    0,
+    0.9490256864233355,
+    0.9486832980505138,
+    9.39229423624176,
+    -4.0343915710685625,
+    1.8480423501208163,
+    1.8973665961010269
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed B 7.454648 \u00b7 6.383943 \u00b7 -0.625.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped \u00b7 TWO in frame."
+  },
+  {
+   "input": "touch",
+   "id": "ROOMING/03",
+   "pockets": [
+    [
+     2.2715356032320515,
+     1.63,
+     -1.6887640858176935
+    ],
+    [
+     1.4323275793635057,
+     1.63,
+     -0.17818964285431171
+    ]
+   ],
+   "box": [
+    366,
+    366
+   ],
+   "vp": [
+    -2.1636151819466165,
+    0,
+    -0.48581820409986926,
+    -0.48564293117863166,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    -1.2020084344147863,
+    0,
+    0.8744727673797653,
+    0.8741572761215376,
+    2.8848202425954907,
+    -4.0343915710685625,
+    4.030863891713049,
+    4.079400621900508
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed B 3.766043 \u00b7 6.041123 \u00b7 -0.625.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame \u00b7 TWO in frame."
+  },
+  {
+   "input": "touch",
+   "id": "ROOMING/04",
+   "pockets": [
+    [
+     1.5291289864636197,
+     1.63,
+     -2.705825797292724
+    ],
+    [
+     -0.16534882482273883,
+     1.63,
+     -2.3669302350354524
+    ]
+   ],
+   "box": [
+    366,
+    366
+   ],
+   "vp": [
+    -0.48540446782333274,
+    0,
+    -0.9809345761154984,
+    -0.9805806756909202,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    -2.427022339116665,
+    0,
+    0.19618691522309956,
+    0.19611613513818393,
+    -5.824853613879998,
+    -4.0343915710685625,
+    3.48135545128994,
+    3.5300904324873126
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed B 1.489329 \u00b7 2.922134 \u00b7 -0.625.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame \u00b7 TWO in frame."
+  },
+  {
+   "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+   "input": "touch",
+   "chart": "B",
+   "start": "ROOMING/05",
+   "routes": 8,
+   "realFile": true,
+   "exactReturn": true,
+   "adverse": [
+    "stale step",
+    "stale browse",
+    "use-for-stringing",
+    "missing",
+    "stale",
+    "foreign",
+    "wrong Holding"
+   ],
+   "detachedOnly": true,
+   "closingRegister": true
+  },
+  {
+   "input": "keyboard",
+   "id": "ROOMING/03",
+   "pockets": [
+    [
+     2.2715356032320515,
+     1.63,
+     -1.6887640858176935
+    ],
+    [
+     1.4323275793635057,
+     1.63,
+     -0.17818964285431171
+    ]
+   ],
+   "box": [
+    240,
+    240
+   ],
+   "vp": [
+    -2.1636151819466165,
+    0,
+    -0.48581820409986926,
+    -0.48564293117863166,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    -1.2020084344147863,
+    0,
+    0.8744727673797653,
+    0.8741572761215376,
+    2.8848202425954907,
+    -4.0343915710685625,
+    4.030863891713049,
+    4.079400621900508
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed B 3.766043 \u00b7 6.041123 \u00b7 -0.625.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame \u00b7 TWO in frame."
+  },
+  {
+   "input": "keyboard",
+   "fileId": "garden-notes",
+   "revisionPresent": true
+  },
+  {
+   "input": "keyboard",
+   "id": "ROOMING/04",
+   "pockets": [
+    [
+     1.5291289864636197,
+     1.63,
+     -2.705825797292724
+    ],
+    [
+     -0.16534882482273883,
+     1.63,
+     -2.3669302350354524
+    ]
+   ],
+   "box": [
+    240,
+    240
+   ],
+   "vp": [
+    -0.48540446782333274,
+    0,
+    -0.9809345761154984,
+    -0.9805806756909202,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    -2.427022339116665,
+    0,
+    0.19618691522309956,
+    0.19611613513818393,
+    -5.824853613879998,
+    -4.0343915710685625,
+    3.48135545128994,
+    3.5300904324873126
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed B 1.489329 \u00b7 2.922134 \u00b7 -0.625.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame \u00b7 TWO in frame."
+  },
+  {
+   "input": "keyboard",
+   "id": "ROOMING/05",
+   "pockets": [
+    [
+     2.128142709421355,
+     1.63,
+     -4.2206002068101025
+    ],
+    [
+     1.1237427179212052,
+     1.63,
+     -5.626760194910311
+    ]
+   ],
+   "box": [
+    240,
+    240
+   ],
+   "vp": [
+    2.014061016768598,
+    0,
+    -0.5814479678342077,
+    -0.5812381937190965,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    -1.43861501197757,
+    0,
+    -0.8140271549678907,
+    -0.813733471206735,
+    -10.358028086238503,
+    -4.0343915710685625,
+    -0.747746584126903,
+    -0.6974858324629156
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed B 3.326304 \u00b7 -1.723174 \u00b7 -0.625.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame \u00b7 TWO in frame."
+  },
+  {
+   "input": "keyboard",
+   "id": "ROOMING/06",
+   "pockets": [
+    [
+     3.590878947868752,
+     1.63,
+     -4.3787175450270865
+    ],
+    [
+     4.271585316479955,
+     1.63,
+     -5.967032405119893
+    ]
+   ],
+   "box": [
+    240,
+    240
+   ],
+   "vp": [
+    2.274963780180622,
+    0,
+    0.3940614676127543,
+    0.3939192985791677,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    0.9749844772202665,
+    0,
+    -0.9194767577630933,
+    -0.9191450300180579,
+    -3.8999379088810673,
+    -4.0343915710685625,
+    -3.9906236988533963,
+    -3.9391929857916765
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed B 7.812029 \u00b7 -2.208067 \u00b7 -0.625.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame \u00b7 TWO in frame."
+  },
+  {
+   "input": "keyboard",
+   "id": "ROOMING/07",
+   "pockets": [
+    [
+     4.265492231598161,
+     1.63,
+     -3.805313238289739
+    ],
+    [
+     5.723368882279267,
+     1.63,
+     -4.733052925086806
+    ]
+   ],
+   "box": [
+    240,
+    240
+   ],
+   "vp": [
+    1.3288134726486915,
+    0,
+    0.8439659727848015,
+    0.8436614877321074,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    2.0881354570193724,
+    0,
+    -0.53706925540851,
+    -0.5368754921931592,
+    2.277965953112043,
+    -4.0343915710685625,
+    -4.193114707305789,
+    -4.141610939775799
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed B 9.880843 \u00b7 -0.449627 \u00b7 -0.625.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped \u00b7 TWO in frame."
+  },
+  {
+   "input": "keyboard",
+   "id": "ROOMING/08",
+   "pockets": [
+    [
+     4.493839809701556,
+     1.63,
+     -2.864196380936222
+    ],
+    [
+     6.214778211410643,
+     1.63,
+     -2.707747435326305
+    ]
+   ],
+   "box": [
+    240,
+    240
+   ],
+   "vp": [
+    -0.22408383479407384,
+    0,
+    0.9962526333229751,
+    0.9958932064677037,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    2.4649221827348144,
+    0,
+    0.09056842121117947,
+    0.09053574604251845,
+    8.067018052586665,
+    -4.034391571068562,
+    -2.7670616590612407,
+    -2.716072381275556
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed B 10.581109 \u00b7 2.436464 \u00b7 -0.625.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped \u00b7 TWO in frame."
+  },
+  {
+   "input": "keyboard",
+   "id": "ROOMING/01",
+   "pockets": [
+    [
+     4.1609359488049815,
+     1.63,
+     -2.0501433146141057
+    ],
+    [
+     5.498361316135508,
+     1.63,
+     -0.9558861958891294
+    ]
+   ],
+   "box": [
+    240,
+    240
+   ],
+   "vp": [
+    -1.567318529752137,
+    0,
+    0.7742366273846565,
+    0.773957299203321,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    1.9156115363637225,
+    0,
+    0.6334663314965372,
+    0.6332377902572628,
+    10.448790198347579,
+    -4.0343915710685625,
+    -0.4723199103902116,
+    -0.4221585268381747
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed B 9.560204 \u00b7 4.932894 \u00b7 -0.625.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped \u00b7 TWO in frame."
+  },
+  {
+   "input": "keyboard",
+   "id": "ROOMING/02",
+   "pockets": [
+    [
+     3.4743416490252566,
+     1.63,
+     -1.576975052924229
+    ],
+    [
+     4.020794323559794,
+     1.63,
+     0.06238297067938037
+    ]
+   ],
+   "box": [
+    240,
+    240
+   ],
+   "vp": [
+    -2.34807355906044,
+    0,
+    0.3163418954744453,
+    0.31622776601683805,
+    0,
+    2.475086853416296,
+    0,
+    0,
+    0.7826911863534803,
+    0,
+    0.9490256864233355,
+    0.9486832980505138,
+    9.39229423624176,
+    -4.0343915710685625,
+    1.8480423501208163,
+    1.8973665961010269
+   ],
+   "depth": "Selected Door \u00b7 4.639614747 EX-TENTS from the seated Eye \u00b7 signed B 7.454648 \u00b7 6.383943 \u00b7 -0.625.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped \u00b7 TWO in frame."
+  },
+  {
+   "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+   "input": "keyboard",
+   "chart": "B",
+   "start": "ROOMING/03",
+   "routes": 8,
+   "realFile": true,
+   "exactReturn": true,
+   "adverse": [
+    "stale step",
+    "stale browse",
+    "use-for-stringing",
+    "missing",
+    "stale",
+    "foreign",
+    "wrong Holding"
+   ],
+   "detachedOnly": true,
+   "closingRegister": true
+  }
+ ],
+ "gallery": [
+  {
+   "input": "pointer",
+   "within": true,
+   "initialChoice": null
+  },
+  {
+   "input": "pointer",
+   "depth": "Selected TWO \u00b7 3.228035085 EX-TENTS from the seated Eye \u00b7 signed A 5.498361 \u00b7 1.63 \u00b7 -0.955886.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE clipped \u00b7 TWO in frame."
+  },
+  {
+   "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+   "input": "pointer",
+   "chart": "A",
+   "start": "ROOMING/01",
+   "routes": [
+    "ROOMING/01",
+    "ROOMING/02",
+    "ROOMING/03",
+    "ROOMING/04",
+    "ROOMING/05",
+    "ROOMING/06",
+    "ROOMING/07",
+    "ROOMING/08"
+   ],
+   "reciprocalJumps": 4,
+   "exactReturn": true,
+   "withheldFive": true,
+   "staleAndForeignRefused": true,
+   "glyphAndHipWitnesses": true,
+   "depthSequenceAllEight": true,
+   "greenSourceJoins": 0
+  },
+  {
+   "input": "touch",
+   "within": true,
+   "initialChoice": null
+  },
+  {
+   "input": "touch",
+   "depth": "Selected TWO \u00b7 3.228035085 EX-TENTS from the seated Eye \u00b7 signed B 4.123743 \u00b7 -0.60676 \u00b7 -1.23.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame \u00b7 TWO in frame."
+  },
+  {
+   "pending": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+   "input": "touch",
+   "chart": "B",
+   "start": "ROOMING/05",
+   "routes": [
+    "ROOMING/05",
+    "ROOMING/06",
+    "ROOMING/07",
+    "ROOMING/08",
+    "ROOMING/01",
+    "ROOMING/02",
+    "ROOMING/03",
+    "ROOMING/04"
+   ],
+   "reciprocalJumps": 4,
+   "exactReturn": true,
+   "withheldFive": true,
+   "staleAndForeignRefused": true,
+   "glyphAndHipWitnesses": true,
+   "depthSequenceAllEight": true,
+   "greenSourceJoins": 0
+  },
+  {
+   "input": "keyboard",
+   "within": true,
+   "initialChoice": null
+  },
+  {
+   "input": "keyboard",
+   "depth": "Selected TWO \u00b7 3.228035085 EX-TENTS from the seated Eye \u00b7 signed B 4.432328 \u00b7 4.84181 \u00b7 -1.23.\nONE to TWO in world space \u00b7 1.728035085 EX-TENTS. Current view: ONE in frame \u00b7 TWO in frame.\nInvariant TABLE Camera aimed at Door: ONE in frame \u00b7 TWO in frame."
+  },
+  {
+   "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+   "input": "keyboard",
+   "chart": "B",
+   "start": "ROOMING/03",
+   "routes": [
+    "ROOMING/03",
+    "ROOMING/04",
+    "ROOMING/05",
+    "ROOMING/06",
+    "ROOMING/07",
+    "ROOMING/08",
+    "ROOMING/01",
+    "ROOMING/02"
+   ],
+   "reciprocalJumps": 4,
+   "exactReturn": true,
+   "withheldFive": true,
+   "staleAndForeignRefused": true,
+   "glyphAndHipWitnesses": true,
+   "depthSequenceAllEight": true,
+   "greenSourceJoins": 0
+  }
+ ],
+ "first": [
+  {
+   "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+   "phase": "confirmed",
+   "first": true,
+   "pending": false,
+   "second": false,
+   "turn": 0
+  },
+  {
+   "build": "6bfeb02a634d11b0359e7766bf880ada8ff31512",
+   "ordinaryOwnSuccessor": true,
+   "firstReceiptRetained": true,
+   "turn": 0
+  }
+ ],
+ "focusAfterConfirmation": "BODY",
+ "through": [
+  {
+   "from": [
+    4.1609359488049815,
+    1.63,
+    -2.0501433146141057
+   ],
+   "fromB": [
+    7.1609359488049815,
+    2.969856685385894,
+    -1.23
+   ],
+   "offsetA": [
+    1.3374253673305265,
+    0.0,
+    1.0942571187249763
+   ],
+   "offsetB": [
+    1.3374253673305265,
+    1.0942571187249763,
+    0.0
+   ],
+   "receiverBasisA": [
+    [
+     -0.6332377902572627,
+     0,
+     0.773957299203321
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     -0.773957299203321,
+     0,
+     -0.6332377902572627
+    ]
+   ],
+   "toward": [
+    5.498361316135508,
+    1.63,
+    -0.9558861958891294
+   ],
+   "towardB": [
+    8.498361316135508,
+    4.06411380411087,
+    -1.23
+   ]
+  },
+  {
+   "from": [
+    4.1609359488049815,
+    1.63,
+    -2.0501433146141057
+   ],
+   "fromB": [
+    7.1609359488049815,
+    2.969856685385894,
+    -1.23
+   ],
+   "offsetA": [
+    1.3374253673305265,
+    0.0,
+    1.0942571187249763
+   ],
+   "offsetB": [
+    1.3374253673305265,
+    1.0942571187249763,
+    0.0
+   ],
+   "receiverBasisA": [
+    [
+     -0.6332377902572627,
+     0,
+     0.773957299203321
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     -0.773957299203321,
+     0,
+     -0.6332377902572627
+    ]
+   ],
+   "toward": [
+    5.498361316135508,
+    1.63,
+    -0.9558861958891294
+   ],
+   "towardB": [
+    8.498361316135508,
+    4.06411380411087,
+    -1.23
+   ]
+  }
+ ],
+ "footing": [
+  {
+   "mode": "alongside",
+   "result": {
+    "offset": [
+     -1.3374253673305265,
+     0.0,
+     -1.0942571187249763
+    ],
+    "parent": null,
+    "standing_pocket": "rooming:pretend/01/pocketing/01",
+    "incoming_pocket": "rooming:pretend/01/pocketing/02",
+    "installed_clear": null,
+    "contact_interval": null,
+    "translation_clear": true
+   },
+   "inverse": 4.965068306494546e-16,
+   "incoming": "second",
+   "standing": "first",
+   "travel": [
+    -0.19306869908210353,
+    0.04
+   ]
+  },
+  {
+   "mode": "within",
+   "result": {
+    "offset": [
+     0,
+     0,
+     0
+    ],
+    "parent": "rooming:pretend/01/pocketing/01",
+    "standing_pocket": "rooming:pretend/01/pocketing/01",
+    "incoming_pocket": null,
+    "installed_clear": null,
+    "contact_interval": [
+     -0.15306870008210352,
+     0.04
+    ],
+    "translation_clear": false
+   },
+   "inverse": 4.965068306494546e-16,
+   "incoming": "second",
+   "standing": "first",
+   "travel": [
+    -0.19306869908210353,
+    0.04
+   ]
+  },
+  {
+   "mode": "alongside",
+   "result": {
+    "offset": [
+     -1.3374253673305265,
+     0.0,
+     -1.0942571187249763
+    ],
+    "parent": null,
+    "standing_pocket": "rooming:pretend/01/pocketing/01",
+    "incoming_pocket": "rooming:pretend/01/pocketing/02",
+    "installed_clear": null,
+    "contact_interval": null,
+    "translation_clear": true
+   },
+   "inverse": 4.965068306494546e-16,
+   "incoming": "first",
+   "standing": "second",
+   "travel": [
+    -0.19173362661035484,
+    0.04
+   ]
+  },
+  {
+   "mode": "within",
+   "result": {
+    "offset": [
+     0,
+     0,
+     0
+    ],
+    "parent": "rooming:pretend/01/pocketing/01",
+    "standing_pocket": "rooming:pretend/01/pocketing/01",
+    "incoming_pocket": null,
+    "installed_clear": null,
+    "contact_interval": [
+     -0.15173362761035483,
+     0.04
+    ],
+    "translation_clear": false
+   },
+   "inverse": 4.965068306494546e-16,
+   "incoming": "first",
+   "standing": "second",
+   "travel": [
+    -0.19173362661035484,
+    0.04
+   ]
+  },
+  {
+   "mode": "alongside",
+   "result": {
+    "offset": [
+     -1.3374253673305265,
+     0.0,
+     -1.0942571187249763
+    ],
+    "parent": null,
+    "standing_pocket": "rooming:pretend/01/pocketing/01",
+    "incoming_pocket": "rooming:pretend/01/pocketing/02",
+    "installed_clear": null,
+    "contact_interval": null,
+    "translation_clear": true
+   },
+   "inverse": 4.965068306494546e-16,
+   "incoming": "second",
+   "standing": "first",
+   "travel": [
+    -0.19306869908210353,
+    0.04
+   ]
+  },
+  {
+   "mode": "within",
+   "result": {
+    "offset": [
+     0,
+     0,
+     0
+    ],
+    "parent": "rooming:pretend/01/pocketing/01",
+    "standing_pocket": "rooming:pretend/01/pocketing/01",
+    "incoming_pocket": null,
+    "installed_clear": null,
+    "contact_interval": [
+     -0.15306870008210352,
+     0.04
+    ],
+    "translation_clear": false
+   },
+   "inverse": 4.965068306494546e-16,
+   "incoming": "second",
+   "standing": "first",
+   "travel": [
+    -0.19306869908210353,
+    0.04
+   ]
+  },
+  {
+   "mode": "alongside",
+   "result": {
+    "offset": [
+     -1.3374253673305265,
+     0.0,
+     -1.0942571187249763
+    ],
+    "parent": null,
+    "standing_pocket": "rooming:pretend/01/pocketing/01",
+    "incoming_pocket": "rooming:pretend/01/pocketing/02",
+    "installed_clear": null,
+    "contact_interval": null,
+    "translation_clear": true
+   },
+   "inverse": 4.965068306494546e-16,
+   "incoming": "first",
+   "standing": "second",
+   "travel": [
+    -0.19173362661035484,
+    0.04
+   ]
+  },
+  {
+   "mode": "within",
+   "result": {
+    "offset": [
+     0,
+     0,
+     0
+    ],
+    "parent": "rooming:pretend/01/pocketing/01",
+    "standing_pocket": "rooming:pretend/01/pocketing/01",
+    "incoming_pocket": null,
+    "installed_clear": null,
+    "contact_interval": [
+     -0.15173362761035483,
+     0.04
+    ],
+    "translation_clear": false
+   },
+   "inverse": 4.965068306494546e-16,
+   "incoming": "first",
+   "standing": "second",
+   "travel": [
+    -0.19173362661035484,
+    0.04
+   ]
+  }
+ ]
+}
