@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1240" height="744" viewBox="0 0 1240 744"><title id="title">VALVE–COLLAR RETURN · FINITE HIT AND PARALLEL REFUSAL</title><desc id="desc">The filed Valve route reaches the Valve, then stays parallel to the transported Collar. In the Collar plane the projected control remains outside lateral bounds.</desc><rect width="1240" height="744" fill="#f2f6f8"/><g font-family="Arial, sans-serif"><text x="34" y="43" font-size="26" fill="#142a3a" font-weight="700">VALVE–COLLAR RETURN · FINITE HIT AND PARALLEL REFUSAL</text>
+<text x="34" y="67" font-size="15" fill="#4f687b">Station 26 ALONGSIDE · /01 PRETEND pocket, TURN 0, [0,0], zero added bearing</text>
+<rect x="34" y="90" width="569" height="329" rx="7" fill="white" stroke="#d7e2e9"/>
+<text x="49" y="118" font-size="17" fill="#142a3a" font-weight="700">A plan · X / Z</text>
+<polyline points="296.87,358.58 372.66,358.58 372.66,358.58 296.87,358.58 296.87,358.58" fill="none" stroke="#889aab" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="263.78,156.23 311.77,214.88 311.77,214.88 263.78,156.23 263.78,156.23" fill="none" stroke="#0b7966" stroke-width="3"/>
+<circle cx="334.76" cy="374.37" r="5" fill="#889aab" stroke="white" stroke-width="1"/>
+<text x="339.76" y="389.37" font-size="11" fill="#4f687b" font-weight="700">Cup</text>
+<circle cx="275.55" cy="195.55" r="4" fill="#0b7966" stroke="white" stroke-width="1"/>
+<text x="283.55" y="208.55" font-size="11" fill="#0b7966" font-weight="700">Collar origin</text>
+<circle cx="348.97" cy="321.47" r="5" fill="#a45124" stroke="white" stroke-width="1"/>
+<text x="360.97" y="338.47" font-size="11" fill="#a45124" font-weight="700">/16 /17 plan</text>
+<circle cx="378.93" cy="296.97" r="4" fill="#7851a0" stroke="white" stroke-width="1"/>
+<text x="343.93" y="286.97" font-size="11" fill="#7851a0" font-weight="700">projected control</text>
+<polyline points="348.97,321.47 378.93,296.97" fill="none" stroke="#a63268" stroke-width="2" stroke-dasharray="4 4"/>
+<polyline points="348.97,321.47 311.77,214.88" fill="none" stroke="#a63268" stroke-width="1.5" stroke-dasharray="2 4"/>
+<circle cx="311.77" cy="214.88" r="4" fill="#0b7966" stroke="white" stroke-width="1"/>
+<text x="49" y="400" font-size="12" fill="#4f687b">Projected control lies in the plane, outside the finite Collar face.</text>
+<rect x="637" y="90" width="569" height="329" rx="7" fill="white" stroke="#d7e2e9"/>
+<text x="652" y="118" font-size="17" fill="#142a3a" font-weight="700">B plan · X′ / Y′</text>
+<polyline points="899.87,358.58 975.66,358.58 975.66,358.58 899.87,358.58 899.87,358.58" fill="none" stroke="#889aab" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="866.78,156.23 914.77,214.88 914.77,214.88 866.78,156.23 866.78,156.23" fill="none" stroke="#0b7966" stroke-width="3"/>
+<circle cx="937.76" cy="374.37" r="5" fill="#889aab" stroke="white" stroke-width="1"/>
+<text x="942.76" y="389.37" font-size="11" fill="#4f687b" font-weight="700">Cup</text>
+<circle cx="878.55" cy="195.55" r="4" fill="#0b7966" stroke="white" stroke-width="1"/>
+<text x="886.55" y="208.55" font-size="11" fill="#0b7966" font-weight="700">Collar origin</text>
+<circle cx="951.97" cy="321.47" r="5" fill="#a45124" stroke="white" stroke-width="1"/>
+<text x="963.97" y="338.47" font-size="11" fill="#a45124" font-weight="700">/16 /17 plan</text>
+<circle cx="981.93" cy="296.97" r="4" fill="#7851a0" stroke="white" stroke-width="1"/>
+<text x="946.93" y="286.97" font-size="11" fill="#7851a0" font-weight="700">projected control</text>
+<polyline points="951.97,321.47 981.93,296.97" fill="none" stroke="#a63268" stroke-width="2" stroke-dasharray="4 4"/>
+<polyline points="951.97,321.47 914.77,214.88" fill="none" stroke="#a63268" stroke-width="1.5" stroke-dasharray="2 4"/>
+<circle cx="914.77" cy="214.88" r="4" fill="#0b7966" stroke="white" stroke-width="1"/>
+<text x="652" y="400" font-size="12" fill="#4f687b">Projected control lies in the plane, outside the finite Collar face.</text>
+<rect x="34" y="440" width="1172" height="275" rx="7" fill="white" stroke="#d7e2e9"/>
+<text x="49" y="468" font-size="17" fill="#142a3a" font-weight="700">Collar face section · intrinsic u / v</text>
+<polyline points="159.38,597.58 498.73,597.58 498.73,519.81 159.38,519.81 159.38,597.58" fill="none" stroke="#0b7966" stroke-width="3"/>
+<polyline points="973.6,627.63 973.6,528.65" fill="none" stroke="#7851a0" stroke-width="3"/>
+<circle cx="973.6" cy="627.63" r="4" fill="#7851a0" stroke="white" stroke-width="1"/>
+<circle cx="973.6" cy="528.65" r="4" fill="#7851a0" stroke="white" stroke-width="1"/>
+<text x="981.6" y="520.65" font-size="11" fill="#7851a0" font-weight="700">/17 projected</text>
+<polyline points="498.73,597.58 973.6,597.58" fill="none" stroke="#a63268" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="559.76" y="587.58" font-size="11" fill="#a63268" font-weight="700">lateral excess +1.343373037</text>
+<text x="163.38" y="508.80999999999995" font-size="11" fill="#0b7966" font-weight="700">finite width .960 · height .220</text>
+<text x="49" y="662" font-size="13" fill="#142a3a" font-weight="700">Archived /15→/16 reaches the Valve at t=.270 and UV (.5,.5). /16→/17 is parallel at signed plane gap −.490233987.</text>
+<text x="49" y="687" font-size="12" fill="#4f687b">For the actual finite segment the closest separation is 1.430028139 EX-TENTS. Supported directed entry and matching attachment are HELD.</text></g></svg>
