@@ -1,0 +1,264 @@
+{
+  "probe": [
+    {
+      "input": "pointer",
+      "visit": 1,
+      "arrival": "rest",
+      "phase": "seated",
+      "before": [
+        240,
+        240
+      ],
+      "after": [
+        240,
+        240
+      ],
+      "repeat": false,
+      "ackVisible": true,
+      "status": "Pointer control · native first TOUCH accepted. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Screen ray and particular OFFSET unavailable for this control. COB .50 toward the Finger · Human .50 retained · FIRST TOUCH occasion [omitted] ",
+      "turn": 0,
+      "sameOnEntry": null,
+      "bar": false,
+      "available": false
+    },
+    {
+      "input": "pointer",
+      "visit": 2,
+      "arrival": "seated",
+      "phase": "seated",
+      "before": [
+        240,
+        240
+      ],
+      "after": [
+        240,
+        240
+      ],
+      "repeat": false,
+      "ackVisible": false,
+      "status": "FIRST TOUCH Chaining · occasion [omitted] · pointer control · COB .50 toward the Finger · Human .50 retained · Input has no measured screen XY. · Seated HERE retained · later POOFING Cross LOCK is separately elected",
+      "turn": 0,
+      "sameOnEntry": true,
+      "bar": false,
+      "available": false
+    },
+    {
+      "input": "touch",
+      "visit": 1,
+      "arrival": "rest",
+      "phase": "seated",
+      "before": [
+        366,
+        366
+      ],
+      "after": [
+        366,
+        366
+      ],
+      "repeat": false,
+      "ackVisible": true,
+      "status": "Touch control · native first TOUCH accepted. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Screen ray and particular OFFSET unavailable for this control. COB .50 toward the Finger · Human .50 retained · FIRST TOUCH occasion [omitted] ",
+      "turn": 0,
+      "sameOnEntry": null,
+      "bar": false,
+      "available": false
+    },
+    {
+      "input": "touch",
+      "visit": 2,
+      "arrival": "seated",
+      "phase": "seated",
+      "before": [
+        366,
+        366
+      ],
+      "after": [
+        366,
+        366
+      ],
+      "repeat": false,
+      "ackVisible": false,
+      "status": "FIRST TOUCH Chaining · occasion [omitted] · touch control · COB .50 toward the Finger · Human .50 retained · Input has no measured screen XY. · Seated HERE retained · later POOFING Cross LOCK is separately elected",
+      "turn": 0,
+      "sameOnEntry": true,
+      "bar": false,
+      "available": false
+    },
+    {
+      "input": "keyboard",
+      "visit": 1,
+      "arrival": "rest",
+      "phase": "seated",
+      "before": [
+        240,
+        240
+      ],
+      "after": [
+        240,
+        240
+      ],
+      "repeat": false,
+      "ackVisible": true,
+      "status": "Keyboard or assistive activation · native first TOUCH accepted. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Screen ray and particular OFFSET unavailable for this control. COB .50 toward the Finger · Human .50 retained · FIRST TOUCH occasion [omitted] ",
+      "turn": 0,
+      "sameOnEntry": null,
+      "bar": false,
+      "available": false
+    },
+    {
+      "input": "keyboard",
+      "visit": 2,
+      "arrival": "seated",
+      "phase": "seated",
+      "before": [
+        240,
+        240
+      ],
+      "after": [
+        240,
+        240
+      ],
+      "repeat": false,
+      "ackVisible": false,
+      "status": "FIRST TOUCH Chaining · occasion [omitted] · keyboard or assistive · COB .50 toward the Finger · Human .50 retained · Input has no measured screen XY. · Seated HERE retained · later POOFING Cross LOCK is separately elected",
+      "turn": 0,
+      "sameOnEntry": true,
+      "bar": false,
+      "available": false
+    }
+  ],
+  "double": [
+    {
+      "input": "pointer",
+      "cancelled": true,
+      "same": true,
+      "phase": "seated",
+      "turn": 0
+    },
+    {
+      "input": "pointer",
+      "visit": 1,
+      "arrival": "rest",
+      "phase": "seated",
+      "before": [
+        240,
+        240
+      ],
+      "after": [
+        240,
+        240
+      ],
+      "repeat": false,
+      "ackVisible": true,
+      "status": "Screen pointer · seated Human source EmbodiedRegarding.read/4 · seated landmarks. Hit (2.958211, 1.722106, -3.063562) on the registered landmark trace. Presentation ray FROM (-2.867267, 9.799399, 12.471045) along (0.315698, -0.437729, -0.841860) · signed elevation -25.959081° from horizontal. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Viewport (0.500000, 0.466667) · Monitor UV (0.161719, 0.716592) · ray depth 16.013405. Signed Monitor-local OFFSET (-0.811875, 0.389865, 0.000000). A point (2.188125, 2.789865, -1.010000), B point (5.188125, 4.010000, -2.389865), inverse residual 2.22e-16. Bodily Eye → touched point A (-0.811875, 1.159865, 1.990000), B (-0.811875, 1.990000, -1.159865). COB .50 toward the Finger · Human .50 retained · FIRST TOUCH occasion [omitted] ",
+      "turn": 0,
+      "sameOnEntry": null,
+      "bar": false,
+      "available": false
+    },
+    {
+      "input": "touch",
+      "cancelled": true,
+      "same": true,
+      "phase": "seated",
+      "turn": 0
+    },
+    {
+      "input": "touch",
+      "visit": 1,
+      "arrival": "rest",
+      "phase": "seated",
+      "before": [
+        366,
+        366
+      ],
+      "after": [
+        366,
+        366
+      ],
+      "repeat": false,
+      "ackVisible": true,
+      "status": "Screen touch · seated Human source EmbodiedRegarding.read/4 · seated landmarks. Hit (2.958211, 1.722106, -3.063562) on the registered landmark trace. Presentation ray FROM (-2.867267, 9.799399, 12.471045) along (0.315698, -0.437729, -0.841860) · signed elevation -25.959079° from horizontal. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Viewport (0.500000, 0.466667) · Monitor UV (0.161719, 0.716592) · ray depth 16.013404. Signed Monitor-local OFFSET (-0.811875, 0.389865, 0.000000). A point (2.188125, 2.789865, -1.010000), B point (5.188125, 4.010000, -2.389865), inverse residual 2.22e-16. Bodily Eye → touched point A (-0.811875, 1.159865, 1.990000), B (-0.811875, 1.990000, -1.159865). COB .50 toward the Finger · Human .50 retained · FIRST TOUCH occasion [omitted] ",
+      "turn": 0,
+      "sameOnEntry": null,
+      "bar": false,
+      "available": false
+    }
+  ],
+  "back": [
+    {
+      "input": "pointer",
+      "hidden": true,
+      "reopened": true,
+      "retained": true,
+      "phase": "seated",
+      "repeat": false,
+      "same": true,
+      "turn": 0
+    },
+    {
+      "input": "touch",
+      "hidden": true,
+      "reopened": true,
+      "retained": true,
+      "phase": "seated",
+      "repeat": false,
+      "same": true,
+      "turn": 0
+    },
+    {
+      "input": "keyboard",
+      "hidden": true,
+      "reopened": true,
+      "retained": true,
+      "phase": "seated",
+      "repeat": false,
+      "same": true,
+      "turn": 0
+    }
+  ],
+  "water": [
+    {
+      "build": "f32688f4592302d77ee802eb10aa3a259cfbeff4",
+      "input": "pointer",
+      "chart": "A",
+      "door": "ROOMING/01",
+      "mount": true,
+      "phase": "within",
+      "alpha": "Detached I HEAD · raw -5.710593137499642° · wrapped 354.289406863° · +Z toward +X in A · direction (-0.099503719, 0, 0.99503719).",
+      "beta": "Detached I HEAD · raw 26.56505117707799° · wrapped 26.565051177° · +Z toward +X in A · direction (0.447213595, 0, 0.894427191).",
+      "squeeze": "both + accidental refusal",
+      "issued": false,
+      "firstRetained": true,
+      "turn": 0
+    },
+    {
+      "build": "f32688f4592302d77ee802eb10aa3a259cfbeff4",
+      "input": "touch",
+      "chart": "B",
+      "door": "ROOMING/05",
+      "mount": true,
+      "phase": "within",
+      "alpha": "Detached I HEAD · raw -5.710593137499642° · wrapped 354.289406863° · +Z toward +X in A · direction (-0.099503719, 0, 0.99503719).",
+      "beta": "Detached I HEAD · raw 26.56505117707799° · wrapped 26.565051177° · +Z toward +X in A · direction (0.447213595, 0, 0.894427191).",
+      "squeeze": "both + accidental refusal",
+      "issued": false,
+      "firstRetained": true,
+      "turn": 0
+    },
+    {
+      "build": "f32688f4592302d77ee802eb10aa3a259cfbeff4",
+      "input": "keyboard",
+      "chart": "B",
+      "door": "ROOMING/03",
+      "mount": true,
+      "phase": "within",
+      "alpha": "Detached I HEAD · raw -5.710593137499642° · wrapped 354.289406863° · +Z toward +X in A · direction (-0.099503719, 0, 0.99503719).",
+      "beta": "Detached I HEAD · raw 26.56505117707799° · wrapped 26.565051177° · +Z toward +X in A · direction (0.447213595, 0, 0.894427191).",
+      "squeeze": "both + accidental refusal",
+      "issued": false,
+      "firstRetained": true,
+      "turn": 0
+    }
+  ]
+}
