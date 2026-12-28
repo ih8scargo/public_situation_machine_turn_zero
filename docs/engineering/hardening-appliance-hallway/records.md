@@ -1758,3 +1758,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-293 · Station 28 · DRAWBRIDGE](gobbs-groundward-standing/cr293-drawbridge-return.md) · Owner-local Station row, bounded reversible OAG STEP comparison, paired HALF provenance, four finite Glass slices and held Road reception at TURN ZERO.
 
 [Gobbs CR-293 · Station 28 · HALF FOR Passageway](gobbs-groundward-standing/cr293-half-passageway-return.md) · Ordinary 27→28→27, detached ONE FROM THERE and finite control, Road receipt held, repaired early and settled SCOOPING Return at TURN ZERO.
+
+[Gobbs CR-293 · Station 28 · THROUGH CENTER](gobbs-groundward-standing/cr293-through-center-return.md) · Centered ONE, finite .04 S-E-A-M, bounded pin and same PRETEND line with fixed Horse Stanchion at TURN ZERO.
