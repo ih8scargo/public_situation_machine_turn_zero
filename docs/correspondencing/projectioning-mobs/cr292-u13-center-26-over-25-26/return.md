@@ -148,4 +148,18 @@ The pupil’s normalized radials .999/1/1.001 correspond to forward boundary t�
 | Globe grip / pupil | Bound current-owner hold, calibrated direction and amount, matched input mapping, finite receiver if actual, existing Return, and independently replayed pointer/touch/accessible equivalent. |
 | Same-authored I/Coil / Road substitution | Exact original authored grapheme, File/TERM/TURN, order and receiver through one occurrence before any material change; reciprocal readback and wrong/stale/withdrawn control. |
 
+
+### Inherited eight Atlas rows
+
+| Earlier row | What this turn supplies | First missing evidence |
+| --- | --- | --- |
+| D03 · held-CENTER EYE BAR | Fixed origin, separate directions and endpoint controls. | Same held source/phase and lawful elected issuing direction on its actual receiver. |
+| E02 · .04 CUBICAL | Kept the dimensioned physical candidate distinct from normalized U width .04. | Elected physical datum and installed signed axes. |
+| E03 · E-MERGING-MENTING | Kept the two existing native directed intervals and Workshop trial separate. | Actual ordered Monitor exit and same-occurrence Table receiving face. |
+| F04 · XT/YT grip | Signed Fold and separate detached two-contact/one-pointer amount controls. | Current eligible contact IDs with signed point, norm, phase and exact ordinary grip Return. |
+| F05 · ONE + HALF Pointing Bar | Equal-unit Bar offset and two trial HALF ends. | Ordered end-to-end positions, common unit/direction and same recipient. |
+| I04 · authored Letter I | Preserved the four I IDs, U13 and inherited display +1. | Authorized authored I occurrence through its File, Cage and receiver. |
+| J02 · Voice/Cage | Separated Workshop, civic and placed U13 frames alongside the literal I leaves. | Current voice-to-Cage section of one authored occurrence. |
+| K03 · Road material change | Preserved the earlier exact String substitution results and the same-source Return contract. | A real eligible material change with identical authored IN-STRINGING-MENTING and recovered source/view. |
+
 The entering 320 Card–Square–chart readings and 1,280 corner comparisons stay read-only. Those counts are distinct from the original Station 26 13 registered of 21, this turn’s 25 label checks, this 17-station prepared read and the three IT viewport Returns. The scoped eight open Atlas rows still require their own evidence. No consolidated YELLOW register is implied. Station 25 Flag, existing Rod custody, original E, REAL Line, mounted receiver, SOUNDING, LOCK, consequential TURN, acceptance and release remain held. **COMMON ONWARD FROM HERE · AT REST YELLOW · TURN ZERO · CR-292 OPEN.**
