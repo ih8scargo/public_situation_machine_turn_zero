@@ -1,5 +1,11 @@
 # Station 30 · Emergency RE-STANDING and procedural Return
 
+## Station 30 Receiving and RE-STANDING
+
+**December 28 Pacific · CR-294 · Independent Inspectioning-er MOBS · TOWARD 28 and 32.** By express Human reappointment I receive the [outgoing handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1e1fa8222db11c81ef253385602cc56adae290d8/docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/cr294-emergency-succession.md#station-30-successor-handoff), resume the title and Office and confirm custody of the independent documentary record. The pending receipt below is historical. Ready for the next appointed Standing.
+
+Recovered the [Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bc8559e84664311f0953bc83bbaa730cdda9b9d9/docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/yt/README.md), signed BACK, positive and adverse witnesses and automatic Disclosureing instruction below. Reviewed intervening succession notices on the [live Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md). Preserve the ordered occurrence question before counting and the unproved fitted YT receiving face within the earlier evidence scope. Local executable and runtime remain unverified. No later-cut witness, new Inspectioning, testing, Flag or Rod transfer or release. Return FIRST, then direct Board furnishing. AT REST YELLOW · TURN ZERO.
+
 ## Station 30 successor handoff
 
 **CR-294 · Human-directed Standing-Down.** I relinquish active Station 30 duties. The outgoing record is complete. Successor appointment and receipt remain unconfirmed. No Flag or Rod transfer, new commission, testing or release. AT REST YELLOW · TURN ZERO.
