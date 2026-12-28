@@ -10,7 +10,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatBackCap do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, dot: 2, sub: 2, norm: 1, scale: 2]
 
-  @source "source-world.json#/stock/cb:seat-back"
   @epsilon 1.0e-9
   @axes [
     {[1, 0, 0], ["X−", "X+"]},
@@ -20,7 +19,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatBackCap do
 
   def read(origin, target), do: read_stock(origin, target, "cb:seat-back")
 
-  def read_stock(origin, target, stock) when stock in ["cb:seat-back", "cb:monitor"] do
+  def read_stock(origin, target, stock)
+      when stock in ["cb:seat-back", "cb:monitor", "cb:table"] do
     bounds = Computatorium.native_world()["stock"][stock]["bounds"]
     vector = sub(target, origin)
     extent = norm(vector)
@@ -61,8 +61,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatBackCap do
           end)
 
         %{
-          source:
-            if(stock == "cb:seat-back", do: @source, else: "source-world.json#/stock/cb:monitor"),
+          source: "source-world.json#/stock/" <> stock,
           state: state,
           interval: [enter, finish],
           length: finish - enter,
