@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "893201c2e07a0c586431a6dd71186bc558b49f27",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr293-pre-referencing-delta.json"
+  },
+  "candidate": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Read the same authorized File from the ordinary Gallery and Closing Register with exact Back."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Signed section, seat support triangle, separate stock and detached positive/inverse detent preserved."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "B-first /05 remains a defined refusal and owned /01 retains its lawful successor."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Material mounting, File-to-angle registration, other-owner Aperturing, additional directed receivers and returning Light remain unqualified."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "42 focused native and 357 JavaScript tests, assets build and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "41fea2148eda33f1ef0553bc7c8153e7baa56165",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-pre-referencing-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Connected File-backed before/aim/limit/Withhold/BACK across eight, the separate antecedent and both Pocket arrangements, and actual owned /01 SECOND cancellation and confirmation through its existing guard.",
+      "evidence": {
+        "commit": "41fea2148eda33f1ef0553bc7c8153e7baa56165",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-pre-referencing-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr293-pre-referencing-delta",
+      "served": "7a75a51ba978f007bf4d8af00d4d7f5c4b7d02b3",
+      "check": "test/browser/cr293_pre_reference.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
