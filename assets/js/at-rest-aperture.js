@@ -5,6 +5,7 @@ import {GroundwardLocalFile} from "./groundward-local-file.mjs"
 import {AtRestScore, OperatorClock} from "./at-rest-score"
 import {showAgar} from "./at-rest-agar.js"
 import {showPreReference} from "./at-rest-pre-reference.mjs"
+import {showPittoning} from "./at-rest-glass-return.mjs"
 import {AtRestDocenting} from "./at-rest-docenting"
 import {GalleryPlan} from "./at-rest-gallery"
 import {AtRestDoorRegard} from "./at-rest-door-regard"
@@ -806,6 +807,9 @@ class Aperture {
       ].join("\n")
       const glass = this.element("groundward-agar-glass")
       glass.open = false
+      const pittoning = this.element("groundward-pittoning")
+      pittoning.open = false
+      showPittoning(pittoning.querySelector("[data-pittoning-content]"), this.groundward.pittoning)
       showPreReference(this.element("groundward-pre-reference"), this.groundward.pre_reference)
       showAgar(glass.querySelector("[data-agar-view]"), this.groundwardAgar.geometry)
     }
@@ -4549,12 +4553,17 @@ class Aperture {
     const entering=this.context
     this.sendPreference("at-rest-native-iii", params, reply => {
       const current=this.context
+      const confirmation = this.element("native-iii").querySelector('[data-native-iii="confirm"]')
+      const returnSecondFocus = action === "confirm" && entering.native_iii.successor_pending &&
+        !reply.refusal && reply.context?.native_iii?.successor_receipt && current === entering &&
+        [confirmation, document.body].includes(document.activeElement)
       if (action === "touch") this.inauguralTouch = false
       if (!reply.refusal && action === "bar-return" && current === entering) {
         this.fiveStation = 24
         this.groundwardLedge?.returnToHere()
       }
       if (reply.context) this.acceptReply({context:reply.context})
+      if (returnSecondFocus) this.element("native-status").focus({preventScroll:true})
       if (!reply.refusal && current === entering && this.native.token === params.ticket) {
         if (action === "bar-find-cross" && this.native.bar_cross) this.findCross(this.native.bar_cross)
         if (action === "bar-reclasp" && this.native.bar_cross) {

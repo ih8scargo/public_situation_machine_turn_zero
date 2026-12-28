@@ -126,9 +126,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoomingSequence do
 
   def source_joins do
     rows = [
-      {"B", "ALCOVE", :awaiting_appointment_or_inheritance,
-       "Quiet Alcove ZERO and CUBICAL Sitting-In",
-       "Human adoption, an ordered finite frame, Pan and Foot support in this Holding"},
+      {"B", "ALCOVE", :appointed_support_held,
+       "Human-appointed Quiet Alcove within Observationing Annex FROM TURN ZERO",
+       "An ordered finite frame, Pan and Foot support in this Holding"},
       {"E", "GLASS", :unregistered, "Both native Glass faces and measured misses",
        "Common front/rear frame and the same owner’s directed course through the actual receiver"},
       {"F", "POINTING-BAR", :unregistered,
