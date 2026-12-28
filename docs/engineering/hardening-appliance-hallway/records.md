@@ -1838,3 +1838,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-293 EIGHT Doors, TWO Pocketings and TWO .005s THROUGH 1.275 · Bill Green XXVI · Station 25
 
 [Receiving](bill-xxii-janusite-atlas/cr293-wire-gallery-receiving-xxvi.md) · [Signed Return](bill-xxii-janusite-atlas/cr293-wire-gallery-return-xxvi.md) · [Ordinary Door rows](../../architecture/inspectioning/machine-atlas/cr290/general-geometry/cr293-wire-gallery-ordinary.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr293-wire-gallery/return.json). The signed Square offsets and two Footing comparisons carry. The newly requested authored pair remains distinct from the prepared targets at each Door.
+
+### CR-293 ONE signed placement FROM the exact File · Bill Green XXVI · Station 25
+
+[Receiving](bill-xxii-janusite-atlas/cr293-first-placement-receiving-xxvi.md) · [Signed Return](bill-xxii-janusite-atlas/cr293-first-placement-return-xxvi.md) · [Ordinary and inverse witnesses](../../architecture/inspectioning/machine-atlas/cr290/general-geometry/cr293-first-placement-ordinary.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr293-first-placement/return.json). The newer all-eight editor supports the reversible framing. The native File and placed ONE remain separate on the entering cut. The /01 finite Door-depth MISS stays visible.
