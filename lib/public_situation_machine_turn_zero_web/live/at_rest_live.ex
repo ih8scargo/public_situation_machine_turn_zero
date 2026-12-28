@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     ApplianceShell,
     AtRestAgar,
     AtRestWaterTable,
+    AtRestFoldedSquare,
     AtRestPreReference,
     AtRestArrangement,
     AtRestBoundedFurnishing,
@@ -1136,6 +1137,18 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
        context: socket.assigns.context,
        arrangements: AtRestArrangement.read(socket.assigns.owner)
      }, socket}
+  end
+
+  def handle_event("at-rest-folded-square", %{"degrees" => degrees} = params, socket) do
+    socket = refresh_context(socket)
+
+    with :recognized <- socket.assigns.identity,
+         %{door: door} <- seated_rooming(socket, params),
+         %{} = square <- AtRestFoldedSquare.read(socket.assigns.cards, door, degrees) do
+      {:reply, %{square: square}, socket}
+    else
+      _ -> {:reply, %{refusal: "Recover the signed ROOMING and a bounded ROUNDABOUT address."}, socket}
+    end
   end
 
   def handle_event("at-rest-native-iii", %{"action" => "inspect-rooming-ray"} = params, socket) do

@@ -4,6 +4,7 @@ import {readPanel, describe as describeWall} from "./at-rest-wall"
 import {GroundwardLocalFile} from "./groundward-local-file.mjs"
 import {AtRestScore, OperatorClock} from "./at-rest-score"
 import {clearWaterAgar, showWaterAgar} from "./at-rest-water-table.mjs"
+import {showFoldedSquare} from "./at-rest-folded-square.mjs"
 import {showAgar} from "./at-rest-agar.js"
 import {showPreReference} from "./at-rest-pre-reference.mjs"
 import {showPittoning} from "./at-rest-glass-return.mjs"
@@ -4596,6 +4597,8 @@ class Aperture {
     const panel = this.element("rooming-agar")
     this.element("rooming-agar-file").disabled = !reading.agar_holding
     showWaterAgar(panel.querySelector("[data-water-agar]"), reading.water[chart])
+    showFoldedSquare(panel.querySelector("[data-folded-square]"), this.roomingRegard, (degrees, reply) =>
+      this.sendPreference("at-rest-folded-square", {degrees, rooming: reading.room.id}, reply))
     showAgar(panel.querySelector("[data-agar-view]"), reading.agar[chart], reading.marks[chart])
   }
 
