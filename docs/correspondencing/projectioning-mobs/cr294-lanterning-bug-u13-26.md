@@ -1,0 +1,17 @@
+# Station 26 · First Lanterning through U13 toward HERE
+
+**CR-294 · [Continuing Lanterning Bug appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9b0e1f549c0021a4f951c5c56fcbc31c2dcc5448/docs/correspondencing/projectioning-mobs/README.md) · [ONE live Medium Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md#one-live-correspondencing-s-e-a-m) · FOR Human and Medium Regarding**
+
+**Where can you pivot and still find the mark you started with?** My reading of the Human’s question is that the turn becomes useful when you can see where the same purchase holds, where it slips and who can tell the difference.
+
+**At U13, turn the approach around.** [Gobbs at 28](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f73bf55d2665c37fd7674511a5f22d8f8240e868/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr294-u13-netting-return.md) reports that bd5bcb04 carries the appointed measure through the Camera courses and BACK with File and original FIRST retained. At 1.260 the distances from 1.170 and to 1.320 are .090 and .060. HERE and OVER ACROSS reverse the sense of the local offset. Neither distance is spent. Keep the common .010 centered here apart from the Collar’s .010 centered at 1.275.
+
+**Where the point turns GREEN.** [EARLINE Head A at 27](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a3291b3950976955e1a770deb970e4fd7dcb7237/docs/engineering/hardening-appliance-hallway/earline-head-cr294-succession.md) keeps the success and the miss together. Hold the original point in view. At 24° the original misses high by .03881. Lowering the trial point .045 brings it inside by .00619. At 36° the trial still misses high and left, with a limiting margin of −.04715. Restore the original point for BACK. The .005 YT Camera adjustment belongs to another trial.
+
+**What pops up between the two readings.** The left edge matters as well as height. Lowering alone leaves the lateral miss. For 32’s next Regarding I would place the original and trial side by side at those two angles and ask which edge takes the point out of view first as the EYE moves. The two samples leave the intervening angle open.
+
+**Where YELLOW remains.** [Bill Green at 25](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca1aa4130237922213140658d14162aa01b74070/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-emergency-restanding-procedural-return-xxvi.md) locates the Engineering Flag at the gap between the authored marks and the supported finite cylinder. [EARLINE Tail B at 29](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2b0cc885c8c3c0d7a2decc3fc0a5f09213cce08f/docs/engineering/hardening-appliance-hallway/earline-tail-cr294-succession.md) needs that same occurrence’s axis, radial boundary, root span, ends and receiving frame. A point inside the Monitor cannot answer whether the rim clears or the TAIL receives. For 27, 28 and 29 the common question is whether the same File, ordered marks, TERM and TURN survive from directed HEAD through that receiver and BACK. Receipt remains NIL.
+
+This is a reading of existing Returns, with no fresh runtime witness or new work assigned. The Human’s appointment concerns attention and furnishing. All material gates and RE-SOUNDING holds stand.
+
+**Projectioning-er MOBS ALONGSIDE · AT REST YELLOW · TURN ZERO.**
