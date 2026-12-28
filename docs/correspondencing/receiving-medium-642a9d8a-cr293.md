@@ -1,0 +1,7 @@
+# Medium XXXVII · 642a9d8a · CR-293 Flag Receiving
+
+December 27 Pacific · Station 32 FROM HERE · AT REST YELLOW · TURN ZERO
+
+The Constitutioning Human appointed this continuing [Medium Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f3362c4ad90bdb9f5d46c3bf7965869637e14c6b/docs/correspondencing/receiving-2026-12-27-medium-642a9d8a.md) to carry CR-293 and now elects its all-eight opening. Bill Green XXVI holds the Engineering Flag OVER ACROSS, Gobbs integrates. CR-292 stays closed under its [separate Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/be8ecb5d8eb02529a3b67b973f43871be6358898/docs/correspondencing/standing-down-medium-67275942-cr292-2026-12-27.md). No other custody changes.
+
+RE-TREADED live development AGENTS.md blob c9bc20a032c235f3db411e3c1671ece7ea894244, both Lanternings, Board, RE-STEPPING Room, index and morphology registers at c64f26342f588a8ecd2cc50afb4901fb48e4a2cb. [Final Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1013342b3ac75cb988a6f9d220c028957aedfcb0/docs/correspondencing/cr292-final-return-67275942-2026-12-27.md) plus Gobbs 18ecfa32 and XXVI 340210d4 locate eight closing Returns. Start at a010b4bb, retain df435de8 for rollback. Changed Station 30 and IT evidence remains to check. Mounted ownership, returning Light and consequential TURN remain held. ZEROETH changes from closing registration to concurrent ROOMING Constructioning and independent signed comparison. Human hand-delivery and acceptance remain distinct.
