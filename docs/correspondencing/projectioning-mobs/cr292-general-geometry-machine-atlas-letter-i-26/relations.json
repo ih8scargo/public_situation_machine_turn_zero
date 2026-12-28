@@ -10,7 +10,12 @@
     "unregistered": 8,
     "unassessedOutsideScopedDenominator": "A/B/C/G/H/L/M/N/O/P/Q/R and complete narrative/operation inventory",
     "excludedWithinScopedDenominator": 0,
-    "scope": "IDs on Station 26 plates D/E/F/I/J/K only. Registered means a source-addressable documentary control, prepared reference or connected observation as marked individually."
+    "scope": "IDs on Station 26 plates D/E/F/I/J/K only. Registered means a source-addressable documentary control, prepared reference or connected observation as marked individually.",
+    "overlappingStandingCounts": {
+      "BANKED": 13,
+      "AWAITING APPOINTMENTING / INHERITANCE": 7,
+      "UNMOUNTED": 3
+    }
   },
   "records": [
     {
@@ -673,17 +678,109 @@
       "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
       "operands": "CENTER, Diagonal B, reference lever, alternate folds",
       "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
-      "currentValue": null,
+      "currentValue": {
+        "folds": [
+          {
+            "angleDegrees": -0.4385271927410902,
+            "centerA": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "centerB": [
+              6,
+              2.9324999999999997,
+              -1.35
+            ],
+            "tipLocal": [
+              2.5411690399448967,
+              3.306535904675076,
+              -0.010000000000000002
+            ],
+            "tipA": [
+              3.5411690399448967,
+              2.4288941628746317,
+              -0.9711493445964786
+            ],
+            "tipB": [
+              6.541169039944897,
+              4.048850655403521,
+              -2.0288941628746318
+            ],
+            "roundTripResidual": 4.44092597968927e-16
+          },
+          {
+            "angleDegrees": 0,
+            "centerA": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "centerB": [
+              6,
+              2.9324999999999997,
+              -1.35
+            ],
+            "tipLocal": [
+              2.5411961001461973,
+              3.3065629648763766,
+              0
+            ],
+            "tipA": [
+              3.5411961001461973,
+              2.4203244234698067,
+              -0.9659956761178234
+            ],
+            "tipB": [
+              6.541196100146197,
+              4.054004323882176,
+              -2.020324423469807
+            ],
+            "roundTripResidual": 0
+          },
+          {
+            "angleDegrees": 0.4385271927410902,
+            "centerA": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "centerB": [
+              6,
+              2.9324999999999997,
+              -1.35
+            ],
+            "tipLocal": [
+              2.5411690399448967,
+              3.306535904675076,
+              0.010000000000000002
+            ],
+            "tipA": [
+              3.5411690399448967,
+              2.4117269179116105,
+              -0.9608884625496156
+            ],
+            "tipB": [
+              6.541169039944897,
+              4.059111537450384,
+              -2.0117269179116106
+            ],
+            "roundTripResidual": 4.44092597968927e-16
+          }
+        ],
+        "contactNormal": null,
+        "installedMount": null
+      },
       "predecessor": "see ordered operands and receipt scope in plate text",
       "producer": "AtRestWobblingSquare",
       "actualConsumer": "prepared Bar",
       "trigger": "read alternate fold sense",
       "ownerAuthority": "documentary read or documented Human appointment",
       "inhibition": "contact normal and mount unqualified",
-      "visibleResult": "Held or absent at this boundary",
+      "visibleResult": "prepared native fold and preserved center",
       "evidence": "sheet-f",
       "return": "negative angle in same fold domain",
-      "reasonIfNil": "contact normal and mount unqualified",
+      "reasonIfNil": "The native geometry supplies alternate images and inverse. No simultaneous grip, contact normal or installed Mount was evidenced.",
       "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
     },
     {
@@ -1051,7 +1148,8 @@
       "registration": "registered",
       "kind": "prepared trial",
       "standing": [
-        "BANKED"
+        "BANKED",
+        "UNMOUNTED"
       ],
       "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
       "sources": [
@@ -1250,7 +1348,8 @@
       "registration": "registered",
       "kind": "detached source-backed trial",
       "standing": [
-        "BANKED"
+        "BANKED",
+        "UNMOUNTED"
       ],
       "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
       "sources": [
