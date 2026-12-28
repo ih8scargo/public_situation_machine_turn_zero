@@ -1,0 +1,6004 @@
+{
+  "schema": "CR293-station26-five-joins/v1",
+  "humanPrint": {
+    "path": "docs/correspondencing/cr293-five-source-joins-two-floors-two-ceilings-2026-12-28.md",
+    "ref": "df38d64477e7367cc49154f779e53df91ec0ec8f"
+  },
+  "enteredExecutable": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+  "gobbsSeal": "18ecfa322c9cb8560ed03774bddddffa25ed1008",
+  "sources": {
+    "gov": {
+      "path": "AGENTS.md",
+      "ref": "development",
+      "blob": "c9bc20a032c235f3db411e3c1671ece7ea894244"
+    },
+    "floor": {
+      "path": "docs/correspondencing/conjoint-cr282-eight-computatorium-zero-one-ribbon-passageway-helical-re-stringing-registered-joints-all-six-2026-12-25.md",
+      "ref": "c3d2901350f3da9d0640679559bec4607feb5f7d",
+      "blob": "3041236107d0b6e1866a0b6d40e664a63694d19f"
+    },
+    "human": {
+      "path": "docs/correspondencing/medium-correspondencing-board.md",
+      "ref": "3bee9187f6cda45006131f91e6a97e60d57ccb78",
+      "blob": "311829f899345fb0b79016891c017674c0770d6c"
+    },
+    "act": {
+      "path": "docs/architecture/inspectioning/machine-atlas/cr290/general-geometry/actuarial.json",
+      "ref": "54afa481a6b149b140632a47db18a5ed8d7311e4",
+      "blob": "9a992fef9efee628ae7dd4d948cd3d1f5055fd07"
+    },
+    "actNow": {
+      "path": "docs/architecture/inspectioning/machine-atlas/cr290/general-geometry/actuarial.json",
+      "ref": "1986db3e4ae3e9ee8c4c467ac47e55f06168c7ba",
+      "blob": "9a992fef9efee628ae7dd4d948cd3d1f5055fd07"
+    },
+    "ins30": {
+      "path": "docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye-worked-return.md",
+      "ref": "efced4be86c9f705cb33444c08994859e40e715b",
+      "blob": "d6a23be5931593a5eaeee54009813ce697f7e135"
+    },
+    "head": {
+      "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr293-opening-worked.md",
+      "ref": "321b804284bdda1065522c68d7abf69099eb0bec",
+      "blob": "1324187915ee6ed1a609c7a5a856667719e9bdaa"
+    },
+    "tail": {
+      "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr293-seated-worked.md",
+      "ref": "8816c3159277d1f7e1aa5bf3648743093b5371c1",
+      "blob": "4eafbe01f0a06f4fed7e3672d566eef0d5d8749e"
+    },
+    "cells": {
+      "path": "docs/correspondencing/inspectioning-er-mobs-cr292-atlas/cells.json",
+      "ref": "201364adc16aa91a7c1bbf17bae0c36fbdb2d11f",
+      "blob": "a084c3fe8ecbcce9fc6810a68d908201a9889b64"
+    },
+    "prior": {
+      "path": "docs/correspondencing/projectioning-mobs/cr293-eight-roomings-seated-eye-26/return.md",
+      "ref": "3bee9187f6cda45006131f91e6a97e60d57ccb78",
+      "blob": "263f16d5904c1cc671dcc68a98870616f8f5cd6f"
+    },
+    "extent": {
+      "path": "docs/correspondencing/cr292-supplement-one-deterministic-extent-04-cube-pointing-bar-2026-12-27.md",
+      "ref": "1c5ef17c396c83d1e74517bcfdba38d4eac4ea62",
+      "blob": "b8d31fd05abe3aa493845a114de20dbd2ffd5838"
+    },
+    "collar": {
+      "path": "docs/correspondencing/conjoint-cr173-pre-referencing-one-pointer-collar-resolutioning-six-standings-2026-12-22.md",
+      "ref": "1c5ef17c396c83d1e74517bcfdba38d4eac4ea62",
+      "blob": "11a5f852000b34bc2d55b03a2c982c3f0219c7cc"
+    },
+    "seal": {
+      "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/closing-return.md",
+      "ref": "18ecfa322c9cb8560ed03774bddddffa25ed1008",
+      "blob": "e0951a339cacd4f829721efc6a172be199cb94c1"
+    },
+    "xxvi": {
+      "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-closing-signed-return-xxvi.md",
+      "ref": "340210d485f1aeac92e7e5212f31fac5e7ec5dea",
+      "blob": "995387049177c36a5690875a470568d95473d8f7"
+    },
+    "mediumFlag": {
+      "path": "docs/correspondencing/receiving-medium-642a9d8a-cr293.md",
+      "ref": "5cba7793ea62ea4cdde62d794d19b443c89dd493",
+      "blob": "6182b37b2eb7c0d5140b2a2bb54b90d9499b10e7"
+    },
+    "world": {
+      "path": "docs/architecture/inspectioning/machine-atlas/source-world.json",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "a1bfedda6a77c9a31a4fc0fce150b416ad99fecd"
+    },
+    "gl": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "364f09bff0ba9917d3f10c862b7583e274b9d307"
+    },
+    "reg": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_ribbon_registration.ex",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "45b77074f07275a950d356eed8c72951cccaf3f0"
+    },
+    "needle": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/same_needle_assembly.ex",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "8d3e10e40c62a4e0ff5e58256b31466c2e5f0262"
+    },
+    "net": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_observationary_netting.ex",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "5a585a30ceed253f867068fccb395488f2e7a13e"
+    },
+    "there": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/there_here_regard.ex",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "a7e31375e46054a8d037f7b4a207e27bbf9ba10d"
+    },
+    "oag": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_oag_regarding.ex",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "31a3d9baf87b4f28bd2b3e19822eb80186a62734"
+    },
+    "scene": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "acc86ed86d77e69b041f041ca5df083fab09c7e2"
+    },
+    "atlas": {
+      "path": "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/standing-geometry.json",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "6cd9032a4685220f6bb99a5dd9b94446931e0159"
+    },
+    "law": {
+      "path": "priv/grounding/twentieth/lawful-relationings.json",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "66eb4f7e4ba19db65c4302a5916aa5e442dfdc9b"
+    },
+    "cr262": {
+      "path": "docs/correspondencing/conjoint-cr262-purchasing-point-five-glass-bend-o-zero-plus-i-u13-human-turn-all-six-2026-12-25.md",
+      "ref": "2ee7af719de1404e3635cb9170b455d1ba5e6398",
+      "blob": "35b1cd1d3f13fe8627b5e542cc0ef2ca6e87b61d"
+    },
+    "cdata": {
+      "path": "priv/grounding/twentieth/twentieth-c-relationings.json",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "aa66ac5263747d44d61c8ad3b3c708b31c84cc2d"
+    },
+    "civic": {
+      "path": "priv/grounding/eighteenth/civic-registration.json",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "5da5984a43350802814d26c028a3c80aaa719daa"
+    },
+    "survey": {
+      "path": "priv/grounding/eighteenth/responsive-registration.json",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "7d463b6c99a2d355645cb1d946dd7b909eb1b5f0"
+    },
+    "corner": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_cornering.ex",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "fc5e3626b787cd7626cfb319c574464e69102759"
+    },
+    "fold": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_centered_course.ex",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "23a460279bb2f26aa4b86c944b17687dbb736124"
+    },
+    "mix": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "2bedfae9cb16366fadb2310f5fa0213e87b36078"
+    },
+    "helix": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/helical_next.ex",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "b26ce4096010b1eed9e9761a4cd2b8a0bd98ca63"
+    },
+    "mk": {
+      "path": "assets/js/appliance-encompassing-cards.js",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "311ae30f851f33b267c36d15930cc9c84a453620"
+    },
+    "b1": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_bendingable_one.ex",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "e645fc2b40d7b2ffc8b2265b51de6ae845e9d41e"
+    },
+    "cap": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/seat_back_cap.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "dd452612c55ec6ff8c4ac93640174cb161af43bd"
+    },
+    "foot": {
+      "path": "docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md",
+      "ref": "ce71f06ba6bffe545345e290ab23e7511635d4bc",
+      "blob": "bfd452046f3b3a2fb036615a4d3f171f9ac84861"
+    },
+    "bar": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_wobbling_square.ex",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "ee518fc6a47ed2ec0306bebb12682e174a355858"
+    },
+    "body": {
+      "path": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json",
+      "ref": "3741d99dd6620172c760b007066afe7a3e867e93",
+      "blob": "e9e8e9e24aa0cda27cd2ef91c0837f94087c4a24"
+    },
+    "posts": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_quadrangling.ex",
+      "ref": "df435de849e13ad25c157e3036e46a9eb4acf018",
+      "blob": "182daa40f365a52acf94ee1d773121f5a2b16241"
+    },
+    "recip": {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "21cee80c2129e7d0a679e9bc394a8f9434b66699"
+    },
+    "historic": {
+      "path": "docs/correspondencing/projectioning-mobs/cr293-eight-roomings-seated-eye-26/signed-controls.json",
+      "ref": "ec2753b5da8a959aa0d25e1e49d194df1add02c1",
+      "blob": "70dfd52cbd764a352fdcb07d966741e56e035912"
+    },
+    "insgeo": {
+      "path": "docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/geometry.json",
+      "ref": "efced4be86c9f705cb33444c08994859e40e715b",
+      "blob": "7137309f82b01833490be6298f40447c02c9558e"
+    },
+    "insctrl": {
+      "path": "docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/controls.json",
+      "ref": "efced4be86c9f705cb33444c08994859e40e715b",
+      "blob": "8467da15db614bdd882f53c369fe10470c5f5203"
+    },
+    "inscalc": {
+      "path": "docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/measure.py",
+      "ref": "efced4be86c9f705cb33444c08994859e40e715b",
+      "blob": "9a7d5b3a745f494f3c8763b041b824b5d1800308"
+    },
+    "reSteps": {
+      "path": "docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "bfd452046f3b3a2fb036615a4d3f171f9ac84861"
+    },
+    "inherit": {
+      "path": "docs/architecture/geometry/six-extent-framing.md",
+      "ref": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+      "blob": "8e2c601ebbcac4beb39cbbca2ce3952edc1eb96e"
+    }
+  },
+  "methods": {
+    "chart": "C(x,y,z)=(x+3,z+5.02,.40-y), inverse (X-3,.40-Z,Y-5.02). Directions (x,z,-y). Floor analogy is a rigid detached test only; same-plane rotation opposes normals with exact finite coincidence and no loaded support.",
+    "eye": "Segment t parameter, unit incidence against native +Z comparison normal even for reverse direction, face bounds and normalized UV separate. Parameter inverse is t→1−t.",
+    "depth": "Controls are Station 30's pinned ordinary frames. Reproject signed world endpoints with recorded camera world rotation and perspective, compare CSS coordinates and finite clip cube independently. Clip inclusion is neither visibility nor support.",
+    "knee": "Intersect two spheres (.520/.570) about Hip/Ankle, choose nearest archived-knee direction on their joint circle, and opposite-circle point as alternative. Fix Ankle and Toe. Neither pose qualifies actual contact."
+  },
+  "data": {
+    "floors": {
+      "nativeEight": [
+        [
+          0.5,
+          0,
+          -6.5
+        ],
+        [
+          8.5,
+          8,
+          1.5
+        ]
+      ],
+      "nativeSix": [
+        [
+          1.5,
+          0,
+          -5.5
+        ],
+        [
+          7.5,
+          6,
+          0.5
+        ]
+      ],
+      "post": [
+        [
+          3,
+          0,
+          -3
+        ],
+        [
+          3,
+          6,
+          -3
+        ]
+      ],
+      "unitPitch": 1,
+      "cells": [
+        8,
+        8,
+        8
+      ],
+      "addresses": 512,
+      "sectionFaces": [
+        {
+          "id": "Computatorium floor",
+          "points": [
+            [
+              0.5,
+              0,
+              -6.5
+            ],
+            [
+              0.5,
+              0,
+              1.5
+            ],
+            [
+              8.5,
+              0,
+              1.5
+            ],
+            [
+              8.5,
+              0,
+              -6.5
+            ]
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "role": "native EIGHT lower envelope; inward UP comparison",
+          "chart": [
+            [
+              3.5,
+              -1.4800000000000004,
+              0.4
+            ],
+            [
+              3.5,
+              6.52,
+              0.4
+            ],
+            [
+              11.5,
+              6.52,
+              0.4
+            ],
+            [
+              11.5,
+              -1.4800000000000004,
+              0.4
+            ]
+          ],
+          "normalB": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "Computatorium ceiling",
+          "points": [
+            [
+              8.5,
+              8,
+              -6.5
+            ],
+            [
+              8.5,
+              8,
+              1.5
+            ],
+            [
+              0.5,
+              8,
+              1.5
+            ],
+            [
+              0.5,
+              8,
+              -6.5
+            ]
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "role": "native EIGHT upper envelope; inward DOWN comparison",
+          "chart": [
+            [
+              11.5,
+              -1.4800000000000004,
+              -7.6
+            ],
+            [
+              11.5,
+              6.52,
+              -7.6
+            ],
+            [
+              3.5,
+              6.52,
+              -7.6
+            ],
+            [
+              3.5,
+              -1.4800000000000004,
+              -7.6
+            ]
+          ],
+          "normalB": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "halves": [
+        {
+          "role": "HERE",
+          "floor": [
+            [
+              0.5,
+              0,
+              -6.5
+            ],
+            [
+              0.5,
+              0,
+              -2.5
+            ],
+            [
+              8.5,
+              0,
+              -2.5
+            ],
+            [
+              8.5,
+              0,
+              -6.5
+            ]
+          ],
+          "ceiling": [
+            [
+              8.5,
+              8,
+              -6.5
+            ],
+            [
+              8.5,
+              8,
+              -2.5
+            ],
+            [
+              0.5,
+              8,
+              -2.5
+            ],
+            [
+              0.5,
+              8,
+              -6.5
+            ]
+          ],
+          "Aspan": [
+            8,
+            4
+          ],
+          "area": 32,
+          "chart": [
+            [
+              3.5,
+              -1.4800000000000004,
+              0.4
+            ],
+            [
+              3.5,
+              2.5199999999999996,
+              0.4
+            ],
+            [
+              11.5,
+              2.5199999999999996,
+              0.4
+            ],
+            [
+              11.5,
+              -1.4800000000000004,
+              0.4
+            ]
+          ],
+          "signedOwner": null,
+          "ownerHalfLine": null
+        },
+        {
+          "role": "OVER ACROSS",
+          "floor": [
+            [
+              0.5,
+              0,
+              -2.5
+            ],
+            [
+              0.5,
+              0,
+              1.5
+            ],
+            [
+              8.5,
+              0,
+              1.5
+            ],
+            [
+              8.5,
+              0,
+              -2.5
+            ]
+          ],
+          "ceiling": [
+            [
+              8.5,
+              8,
+              -2.5
+            ],
+            [
+              8.5,
+              8,
+              1.5
+            ],
+            [
+              0.5,
+              8,
+              1.5
+            ],
+            [
+              0.5,
+              8,
+              -2.5
+            ]
+          ],
+          "Aspan": [
+            8,
+            4
+          ],
+          "area": 32,
+          "chart": [
+            [
+              3.5,
+              2.5199999999999996,
+              0.4
+            ],
+            [
+              3.5,
+              6.52,
+              0.4
+            ],
+            [
+              11.5,
+              6.52,
+              0.4
+            ],
+            [
+              11.5,
+              2.5199999999999996,
+              0.4
+            ]
+          ],
+          "signedOwner": null,
+          "ownerHalfLine": null
+        }
+      ],
+      "commonSeam": {
+        "p": [
+          [
+            0.5,
+            0,
+            -2.5
+          ],
+          [
+            8.5,
+            0,
+            -2.5
+          ]
+        ],
+        "inverse": [
+          [
+            8.5,
+            0,
+            -2.5
+          ],
+          [
+            0.5,
+            0,
+            -2.5
+          ]
+        ],
+        "floorB": [
+          [
+            3.5,
+            2.5199999999999996,
+            0.4
+          ],
+          [
+            11.5,
+            2.5199999999999996,
+            0.4
+          ]
+        ],
+        "authorizedCommonSupport": null
+      },
+      "rigid": [
+        {
+          "from": "HERE",
+          "towardCeilingHalf": "OVER ACROSS",
+          "originA": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "axisA": [
+            1,
+            0,
+            0
+          ],
+          "axisB": [
+            1,
+            0,
+            0
+          ],
+          "degrees": 180,
+          "fromPoints": [
+            [
+              0.5,
+              0,
+              -6.5
+            ],
+            [
+              0.5,
+              0,
+              -2.5
+            ],
+            [
+              8.5,
+              0,
+              -2.5
+            ],
+            [
+              8.5,
+              0,
+              -6.5
+            ]
+          ],
+          "destination": [
+            [
+              0.5,
+              8,
+              1.5
+            ],
+            [
+              0.5,
+              8,
+              -2.5
+            ],
+            [
+              8.5,
+              8,
+              -2.5
+            ],
+            [
+              8.5,
+              8,
+              1.5
+            ]
+          ],
+          "B": [
+            [
+              3.5,
+              6.52,
+              -7.6
+            ],
+            [
+              3.5,
+              2.5199999999999996,
+              -7.6
+            ],
+            [
+              11.5,
+              2.5199999999999996,
+              -7.6
+            ],
+            [
+              11.5,
+              6.52,
+              -7.6
+            ]
+          ],
+          "inverse": [
+            [
+              0.5,
+              0,
+              -6.5
+            ],
+            [
+              0.5,
+              0,
+              -2.5
+            ],
+            [
+              8.5,
+              0,
+              -2.5
+            ],
+            [
+              8.5,
+              0,
+              -6.5
+            ]
+          ],
+          "returnError": 0,
+          "sameFloorContact": false,
+          "ownerLocalBinding": null
+        },
+        {
+          "from": "OVER ACROSS",
+          "towardCeilingHalf": "HERE",
+          "originA": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "axisA": [
+            1,
+            0,
+            0
+          ],
+          "axisB": [
+            1,
+            0,
+            0
+          ],
+          "degrees": 180,
+          "fromPoints": [
+            [
+              0.5,
+              0,
+              -2.5
+            ],
+            [
+              0.5,
+              0,
+              1.5
+            ],
+            [
+              8.5,
+              0,
+              1.5
+            ],
+            [
+              8.5,
+              0,
+              -2.5
+            ]
+          ],
+          "destination": [
+            [
+              0.5,
+              8,
+              -2.5
+            ],
+            [
+              0.5,
+              8,
+              -6.5
+            ],
+            [
+              8.5,
+              8,
+              -6.5
+            ],
+            [
+              8.5,
+              8,
+              -2.5
+            ]
+          ],
+          "B": [
+            [
+              3.5,
+              2.5199999999999996,
+              -7.6
+            ],
+            [
+              3.5,
+              -1.4800000000000004,
+              -7.6
+            ],
+            [
+              11.5,
+              -1.4800000000000004,
+              -7.6
+            ],
+            [
+              11.5,
+              2.5199999999999996,
+              -7.6
+            ]
+          ],
+          "inverse": [
+            [
+              0.5,
+              0,
+              -2.5
+            ],
+            [
+              0.5,
+              0,
+              1.5
+            ],
+            [
+              8.5,
+              0,
+              1.5
+            ],
+            [
+              8.5,
+              0,
+              -2.5
+            ]
+          ],
+          "returnError": 0,
+          "sameFloorContact": false,
+          "ownerLocalBinding": null
+        }
+      ],
+      "translation": {
+        "lift": [
+          0,
+          8,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "roofComparisonNormal": [
+          0,
+          -1,
+          0
+        ],
+        "opposedAtComparison": true,
+        "transformedFaceCanCoincide": true,
+        "actualContact": null
+      },
+      "lowerTurnTrial": {
+        "samePlane": [
+          [
+            0.5,
+            0,
+            1.5
+          ],
+          [
+            0.5,
+            0,
+            -6.5
+          ],
+          [
+            8.5,
+            0,
+            -6.5
+          ],
+          [
+            8.5,
+            0,
+            1.5
+          ]
+        ],
+        "normal": [
+          0,
+          -1,
+          0
+        ],
+        "coincidentOpposedCandidate": true,
+        "physicalFloorCeilingBinding": null
+      },
+      "containedTwoSix": {
+        "here": [
+          [
+            0,
+            0,
+            -6
+          ],
+          [
+            6,
+            6,
+            0
+          ]
+        ],
+        "next": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            6,
+            6
+          ]
+        ],
+        "zSpan": 12,
+        "zIntersection": 0,
+        "transform": [
+          0,
+          0,
+          6
+        ]
+      },
+      "localFour": {
+        "ground": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -1
+          ]
+        ],
+        "groundedOverlapNativeSix": 14,
+        "groundedOverlapCenteredSix": 16,
+        "oppositeOverlapNativeSix": 0,
+        "oppositeFirstGap": 0.5,
+        "fixedNearXOverhang": 0.5,
+        "trialBounds": [
+          [
+            [
+              1,
+              0,
+              -5
+            ],
+            [
+              5,
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              5,
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      "reStepping": {
+        "wallFloorSupportingFace": null,
+        "fiveReceivingCeilingFace": null,
+        "commonMount": null,
+        "nativePointAtCeiling": [
+          3,
+          1.75,
+          0
+        ],
+        "B": [
+          6,
+          5.02,
+          -1.35
+        ],
+        "localFourInclination": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ]
+        ]
+      }
+    },
+    "glass": {
+      "base": {
+        "from": [
+          3,
+          1.63,
+          -3
+        ],
+        "to": [
+          3,
+          1.75,
+          0
+        ],
+        "fromB": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "toB": [
+          6,
+          5.02,
+          -1.35
+        ],
+        "vector": [
+          0,
+          0.1200000000000001,
+          3
+        ],
+        "vectorB": [
+          0,
+          3,
+          -0.1200000000000001
+        ],
+        "length": 3.002399040767233,
+        "rays": [
+          {
+            "z": -1.034,
+            "point": [
+              3,
+              1.70864,
+              -1.034
+            ],
+            "chart": [
+              6,
+              3.9859999999999998,
+              -1.30864
+            ],
+            "t": 0.6553333333333333,
+            "uv": [
+              0.4999999999999999,
+              -0.03181538461538466
+            ],
+            "inside": false,
+            "inBounds": true,
+            "margin": -0.04136000000000006,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitSigned": 0.9992009587217894,
+            "travel": 1.9675721713827934,
+            "inverseT": 0.3446666666666667
+          },
+          {
+            "z": -1.025,
+            "point": [
+              3,
+              1.709,
+              -1.025
+            ],
+            "chart": [
+              6,
+              3.9949999999999997,
+              -1.3090000000000002
+            ],
+            "t": 0.6583333333333333,
+            "uv": [
+              0.4999999999999999,
+              -0.03153846153846148
+            ],
+            "inside": false,
+            "inBounds": true,
+            "margin": -0.040999999999999925,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitSigned": 0.9992009587217894,
+            "travel": 1.9765793685050952,
+            "inverseT": 0.3416666666666667
+          }
+        ]
+      },
+      "toward": {
+        "from": [
+          3,
+          1.75,
+          0
+        ],
+        "to": [
+          3,
+          1.63,
+          -3
+        ],
+        "fromB": [
+          6,
+          5.02,
+          -1.35
+        ],
+        "toB": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "vector": [
+          0,
+          -0.1200000000000001,
+          -3
+        ],
+        "vectorB": [
+          0,
+          -3,
+          0.1200000000000001
+        ],
+        "length": 3.002399040767233,
+        "rays": [
+          {
+            "z": -1.025,
+            "point": [
+              3,
+              1.709,
+              -1.025
+            ],
+            "chart": [
+              6,
+              3.9949999999999997,
+              -1.3090000000000002
+            ],
+            "t": 0.3416666666666666,
+            "uv": [
+              0.4999999999999999,
+              -0.03153846153846148
+            ],
+            "inside": false,
+            "inBounds": true,
+            "margin": -0.040999999999999925,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitSigned": -0.9992009587217894,
+            "travel": 1.0258196722621378,
+            "inverseT": 0.6583333333333334
+          },
+          {
+            "z": -1.034,
+            "point": [
+              3,
+              1.70864,
+              -1.034
+            ],
+            "chart": [
+              6,
+              3.9859999999999998,
+              -1.30864
+            ],
+            "t": 0.3446666666666667,
+            "uv": [
+              0.4999999999999999,
+              -0.03181538461538466
+            ],
+            "inside": false,
+            "inBounds": true,
+            "margin": -0.04136000000000006,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitSigned": -0.9992009587217894,
+            "travel": 1.0348268693844398,
+            "inverseT": 0.6553333333333333
+          }
+        ]
+      },
+      "raised": {
+        "from": [
+          3,
+          1.67,
+          -3
+        ],
+        "to": [
+          3,
+          1.79,
+          0
+        ],
+        "fromB": [
+          6,
+          2.0199999999999996,
+          -1.27
+        ],
+        "toB": [
+          6,
+          5.02,
+          -1.3900000000000001
+        ],
+        "vector": [
+          0,
+          0.1200000000000001,
+          3
+        ],
+        "vectorB": [
+          0,
+          3,
+          -0.1200000000000001
+        ],
+        "length": 3.002399040767233,
+        "rays": [
+          {
+            "z": -1.034,
+            "point": [
+              3,
+              1.74864,
+              -1.034
+            ],
+            "chart": [
+              6,
+              3.9859999999999998,
+              -1.34864
+            ],
+            "t": 0.6553333333333333,
+            "uv": [
+              0.4999999999999999,
+              -0.0010461538461538676
+            ],
+            "inside": false,
+            "inBounds": true,
+            "margin": -0.0013600000000000279,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitSigned": 0.9992009587217894,
+            "travel": 1.9675721713827934,
+            "inverseT": 0.3446666666666667
+          },
+          {
+            "z": -1.025,
+            "point": [
+              3,
+              1.749,
+              -1.025
+            ],
+            "chart": [
+              6,
+              3.9949999999999997,
+              -1.3490000000000002
+            ],
+            "t": 0.6583333333333333,
+            "uv": [
+              0.4999999999999999,
+              -0.0007692307692306844
+            ],
+            "inside": false,
+            "inBounds": true,
+            "margin": -0.0009999999999998899,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitSigned": 0.9992009587217894,
+            "travel": 1.9765793685050952,
+            "inverseT": 0.3416666666666667
+          }
+        ]
+      },
+      "raisedRetry": {
+        "from": [
+          3,
+          1.67,
+          -3
+        ],
+        "to": [
+          3,
+          1.75,
+          0
+        ],
+        "fromB": [
+          6,
+          2.0199999999999996,
+          -1.27
+        ],
+        "toB": [
+          6,
+          5.02,
+          -1.35
+        ],
+        "vector": [
+          0,
+          0.08000000000000007,
+          3
+        ],
+        "vectorB": [
+          0,
+          3,
+          -0.08000000000000007
+        ],
+        "length": 3.0010664771044313,
+        "rays": [
+          {
+            "z": -1.034,
+            "point": [
+              3,
+              1.7224266666666666,
+              -1.034
+            ],
+            "chart": [
+              6,
+              3.9859999999999998,
+              -1.3224266666666664
+            ],
+            "t": 0.6553333333333333,
+            "uv": [
+              0.4999999999999999,
+              -0.0212102564102565
+            ],
+            "inside": false,
+            "inBounds": true,
+            "margin": -0.02757333333333345,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitSigned": 0.9996446339617707,
+            "travel": 1.9666988979957707,
+            "inverseT": 0.3446666666666667
+          },
+          {
+            "z": -1.025,
+            "point": [
+              3,
+              1.7226666666666666,
+              -1.025
+            ],
+            "chart": [
+              6,
+              3.9949999999999997,
+              -1.3226666666666667
+            ],
+            "t": 0.6583333333333333,
+            "uv": [
+              0.4999999999999999,
+              -0.0210256410256411
+            ],
+            "inside": false,
+            "inBounds": true,
+            "margin": -0.02733333333333343,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitSigned": 0.9996446339617707,
+            "travel": 1.975702097427084,
+            "inverseT": 0.3416666666666667
+          }
+        ]
+      },
+      "eyeCross": {
+        "from": [
+          3,
+          1.63,
+          -3
+        ],
+        "to": [
+          3,
+          2.4,
+          -1
+        ],
+        "fromB": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "toB": [
+          6,
+          4.02,
+          -2
+        ],
+        "vector": [
+          0,
+          0.77,
+          2
+        ],
+        "vectorB": [
+          0,
+          2,
+          -0.77
+        ],
+        "length": 2.143105223734943,
+        "rays": [
+          {
+            "z": -1.034,
+            "point": [
+              3,
+              2.38691,
+              -1.034
+            ],
+            "chart": [
+              6,
+              3.9859999999999998,
+              -1.98691
+            ],
+            "t": 0.983,
+            "uv": [
+              0.4999999999999999,
+              0.4899307692307691
+            ],
+            "inside": true,
+            "inBounds": true,
+            "margin": 0.6369099999999999,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitSigned": 0.933225292836745,
+            "travel": 2.1066724349314487,
+            "inverseT": 0.017000000000000015
+          },
+          {
+            "z": -1.025,
+            "point": [
+              3,
+              2.3903749999999997,
+              -1.025
+            ],
+            "chart": [
+              6,
+              3.9949999999999997,
+              -1.9903749999999998
+            ],
+            "t": 0.9875,
+            "uv": [
+              0.4999999999999999,
+              0.4925961538461536
+            ],
+            "inside": true,
+            "inBounds": true,
+            "margin": 0.6403749999999997,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitSigned": 0.933225292836745,
+            "travel": 2.116316408438256,
+            "inverseT": 0.012499999999999956
+          }
+        ]
+      },
+      "crossTable": {
+        "from": [
+          3,
+          2.4,
+          -1
+        ],
+        "to": [
+          6,
+          3.02,
+          -2
+        ],
+        "fromB": [
+          6,
+          4.02,
+          -2
+        ],
+        "toB": [
+          9,
+          3.0199999999999996,
+          -2.62
+        ],
+        "vector": [
+          3,
+          0.6200000000000001,
+          -1
+        ],
+        "vectorB": [
+          3,
+          -1,
+          -0.6200000000000001
+        ],
+        "length": 3.222483514310042,
+        "rays": [
+          {
+            "z": -1.025,
+            "point": [
+              3.0749999999999997,
+              2.4154999999999998,
+              -1.025
+            ],
+            "chart": [
+              6.074999999999999,
+              3.9949999999999997,
+              -2.0155
+            ],
+            "t": 0.02499999999999991,
+            "uv": [
+              0.5468749999999997,
+              0.5119230769230767
+            ],
+            "inside": true,
+            "inBounds": true,
+            "margin": 0.6654999999999998,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitSigned": -0.31031966356361873,
+            "travel": 0.08056208785775076,
+            "inverseT": 0.9750000000000001
+          },
+          {
+            "z": -1.034,
+            "point": [
+              3.1020000000000003,
+              2.42108,
+              -1.034
+            ],
+            "chart": [
+              6.102,
+              3.9859999999999998,
+              -2.02108
+            ],
+            "t": 0.03400000000000003,
+            "uv": [
+              0.5637500000000001,
+              0.5162153846153845
+            ],
+            "inside": true,
+            "inBounds": true,
+            "margin": 0.6710799999999999,
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "normalB": [
+              0,
+              1,
+              0
+            ],
+            "unitSigned": -0.31031966356361873,
+            "travel": 0.10956443948654153,
+            "inverseT": 0.966
+          }
+        ]
+      },
+      "farDoubleDirectionGap": [
+        0.07499999999999973,
+        0.025125000000000064,
+        0
+      ],
+      "farDoubleDirectionGapLength": 0.07909655886952328,
+      "nativeTurnsDegrees": 102.73670319128465,
+      "separateSourceCube": {
+        "edgeEach": 0.04,
+        "registration": null
+      },
+      "appointmentOne": 0.3221825406947978,
+      "actualCourse": null,
+      "physicalReceiver": null,
+      "postPinchIssuer": null,
+      "comparisonWetLight": null,
+      "dimensions": {
+        "nativeGlassWidth": 1.6,
+        "height": 1.3,
+        "thickness": 0.009,
+        "stockFront": -1.034,
+        "stockBack": -1.025
+      },
+      "preparedONEs": [
+        {
+          "direction": "Eye toward Monitor Glass",
+          "registeredScale": null
+        },
+        {
+          "direction": "rear Glass toward Table",
+          "registeredScale": null
+        }
+      ]
+    },
+    "knee": [
+      {
+        "side": "L",
+        "landing": {
+          "ank": [
+            3.175,
+            0.245,
+            -2.57
+          ],
+          "toe": [
+            3.175,
+            0.21,
+            -2.4349999999999996
+          ],
+          "footBottom": 0.21,
+          "groundY": 0,
+          "load": null
+        },
+        "old": {
+          "hip": [
+            3.175,
+            1.18,
+            -3.09
+          ],
+          "ank": [
+            3.175,
+            0.245,
+            -2.57
+          ],
+          "d": 1.0698714876096098,
+          "bend": 22.079740198231736,
+          "near": [
+            3.175,
+            0.7853753470121128,
+            -2.751368366430143
+          ],
+          "far": [
+            3.175,
+            0.6841436002413543,
+            -2.9333908341814108
+          ],
+          "nearB": [
+            6.175,
+            2.2686316335698566,
+            -0.38537534701211273
+          ],
+          "farB": [
+            6.175,
+            2.086609165818589,
+            -0.2841436002413543
+          ],
+          "nearLengths": [
+            0.5200000000000002,
+            0.57
+          ],
+          "farLengths": [
+            0.5200000000000001,
+            0.5700000000000002
+          ],
+          "nearError": 4.965068306494546e-16,
+          "farError": 0.2082787682902895
+        },
+        "current": {
+          "hip": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "ank": [
+            3.175,
+            0.245,
+            -2.57
+          ],
+          "d": 1.085689649976492,
+          "bend": 10.204987587356815,
+          "near": [
+            3.1787952036181992,
+            0.7586855621812407,
+            -2.8170075699974375
+          ],
+          "far": [
+            3.1838657772406624,
+            0.7095455807900832,
+            -2.9001799529988506
+          ],
+          "nearB": [
+            6.178795203618199,
+            2.202992430002562,
+            -0.3586855621812407
+          ],
+          "farB": [
+            6.183865777240662,
+            2.119820047001149,
+            -0.3095455807900832
+          ],
+          "nearLengths": [
+            0.5199999999999999,
+            0.5700000000000001
+          ],
+          "farLengths": [
+            0.52,
+            0.5700000000000001
+          ],
+          "nearError": 0.07095951824646576,
+          "farError": 0.167253232400646
+        },
+        "supportedReceivingFloor": null
+      },
+      {
+        "side": "R",
+        "landing": {
+          "ank": [
+            2.825,
+            0.245,
+            -2.57
+          ],
+          "toe": [
+            2.825,
+            0.21,
+            -2.4349999999999996
+          ],
+          "footBottom": 0.21,
+          "groundY": 0,
+          "load": null
+        },
+        "old": {
+          "hip": [
+            2.825,
+            1.18,
+            -3.09
+          ],
+          "ank": [
+            2.825,
+            0.245,
+            -2.57
+          ],
+          "d": 1.0698714876096098,
+          "bend": 22.079740198231736,
+          "near": [
+            2.825,
+            0.7853753470121128,
+            -2.751368366430143
+          ],
+          "far": [
+            2.825,
+            0.6841436002413543,
+            -2.9333908341814108
+          ],
+          "nearB": [
+            5.825,
+            2.2686316335698566,
+            -0.38537534701211273
+          ],
+          "farB": [
+            5.825,
+            2.086609165818589,
+            -0.2841436002413543
+          ],
+          "nearLengths": [
+            0.5200000000000002,
+            0.57
+          ],
+          "farLengths": [
+            0.5200000000000001,
+            0.5700000000000002
+          ],
+          "nearError": 4.965068306494546e-16,
+          "farError": 0.2082787682902895
+        },
+        "current": {
+          "hip": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ],
+          "ank": [
+            2.825,
+            0.245,
+            -2.57
+          ],
+          "d": 1.05617899969433,
+          "bend": 28.651289233355637,
+          "near": [
+            2.8204266775303997,
+            0.7977648644153906,
+            -2.7090326918009704
+          ],
+          "far": [
+            2.8478430776089323,
+            0.6729158678507786,
+            -2.9458539661183143
+          ],
+          "nearB": [
+            5.820426677530399,
+            2.310967308199029,
+            -0.3977648644153906
+          ],
+          "farB": [
+            5.847843077608932,
+            2.0741460338816853,
+            -0.2729158678507786
+          ],
+          "nearLengths": [
+            0.5200000000000001,
+            0.5699999999999997
+          ],
+          "farLengths": [
+            0.5200000000000001,
+            0.5699999999999998
+          ],
+          "nearError": 0.04434777070162924,
+          "farError": 0.22581760147064192
+        },
+        "supportedReceivingFloor": null
+      }
+    ],
+    "depth": [
+      {
+        "id": "ROOMING/01",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "points": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        ],
+        "pointsB": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        ],
+        "depth": [
+          1.5000000000000002,
+          3.2280350850198274
+        ],
+        "pocketSeparation": 1.7280350850198272,
+        "matrixEyeDiff": 4.440892098500626e-16,
+        "returnOneDifference": 0,
+        "backToBeforeDifference": 0,
+        "tableClipping": [
+          false,
+          true
+        ],
+        "views": [
+          {
+            "name": "ONE",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  0,
+                  0,
+                  0.9670215605502558
+                ],
+                "recorded": {
+                  "p": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ],
+                  "css": [
+                    120,
+                    120.00000000000006
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 5.684341886080802e-14
+              },
+              {
+                "css": [
+                  119.99999999999997,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -1.7025207844622443e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  "css": [
+                    120,
+                    120.00000000000003
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 4.0194366942304644e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "TWO",
+            "origin": [
+              2.9999999999999996,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  119.99999999999997,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -1.8319322750732002e-16,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 2.842170943040401e-14
+              },
+              {
+                "css": [
+                  120,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  0,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 0
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "ONE-again",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  0,
+                  0,
+                  0.9670215605502558
+                ],
+                "recorded": {
+                  "p": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ],
+                  "css": [
+                    120,
+                    120.00000000000006
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 5.684341886080802e-14
+              },
+              {
+                "css": [
+                  119.99999999999997,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -1.7025207844622443e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  "css": [
+                    120,
+                    120.00000000000003
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 4.0194366942304644e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "Door",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120.00000000000003,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  1.8319322750732007e-16,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 2.842170943040401e-14
+              },
+              {
+                "css": [
+                  120,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  0,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 0
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "Table",
+            "origin": [
+              6,
+              6,
+              -2.000000000000001
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  255.1960311991986,
+                  285.99631285477284
+                ],
+                "clip": false,
+                "ndc": [
+                  1.126633593326655,
+                  -1.3833026071231072,
+                  0.9873594104579054
+                ],
+                "recorded": {
+                  "p": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ],
+                  "css": [
+                    255.19603119919876,
+                    285.9963128547729
+                  ],
+                  "clip": false
+                },
+                "cssResidual": 1.797546735911271e-13
+              },
+              {
+                "css": [
+                  172.58321409184933,
+                  176.05123129844586
+                ],
+                "clip": true,
+                "ndc": [
+                  0.43819345076541105,
+                  -0.4670935941537155,
+                  0.988934880957705
+                ],
+                "recorded": {
+                  "p": [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  "css": [
+                    172.58321409184938,
+                    176.05123129844586
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 5.684341886080802e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "rooming-camera",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          }
+        ],
+        "qualifiedPocket": {
+          "door": "ROOMING/01",
+          "receiver": "rooming:pretend/01/pocketing/01"
+        }
+      },
+      {
+        "id": "ROOMING/02",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "points": [
+          [
+            3.4743416490252566,
+            1.63,
+            -1.576975052924229
+          ],
+          [
+            4.020794323559794,
+            1.63,
+            0.06238297067938037
+          ]
+        ],
+        "pointsB": [
+          [
+            6.4743416490252566,
+            3.4430249470757706,
+            -1.23
+          ],
+          [
+            7.020794323559794,
+            5.0823829706793795,
+            -1.23
+          ]
+        ],
+        "depth": [
+          1.5,
+          3.2280350850198274
+        ],
+        "pocketSeparation": 1.728035085019827,
+        "matrixEyeDiff": 3.3306690738754696e-16,
+        "returnOneDifference": 0,
+        "backToBeforeDifference": 0,
+        "tableClipping": [
+          false,
+          true
+        ],
+        "views": [
+          {
+            "name": "ONE",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  9.159661375366005e-17,
+                  0,
+                  0.9670215605502558
+                ],
+                "recorded": {
+                  "p": [
+                    3.4743416490252566,
+                    1.63,
+                    -1.576975052924229
+                  ],
+                  "css": [
+                    120,
+                    120.00000000000006
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 5.684341886080802e-14
+              },
+              {
+                "css": [
+                  119.9999999999999,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -7.661343530080099e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    4.020794323559794,
+                    1.63,
+                    0.06238297067938037
+                  ],
+                  "css": [
+                    119.99999999999991,
+                    120.00000000000003
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 3.1776437161565096e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "TWO",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120.00000000000011,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  8.243695237829404e-16,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    3.4743416490252566,
+                    1.63,
+                    -1.576975052924229
+                  ],
+                  "css": [
+                    120.00000000000009,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 2.842170943040401e-14
+              },
+              {
+                "css": [
+                  120,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  0,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    4.020794323559794,
+                    1.63,
+                    0.06238297067938037
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 0
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "ONE-again",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  9.159661375366005e-17,
+                  0,
+                  0.9670215605502558
+                ],
+                "recorded": {
+                  "p": [
+                    3.4743416490252566,
+                    1.63,
+                    -1.576975052924229
+                  ],
+                  "css": [
+                    120,
+                    120.00000000000006
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 5.684341886080802e-14
+              },
+              {
+                "css": [
+                  119.9999999999999,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -7.661343530080099e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    4.020794323559794,
+                    1.63,
+                    0.06238297067938037
+                  ],
+                  "css": [
+                    119.99999999999991,
+                    120.00000000000003
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 3.1776437161565096e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "Door",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120.00000000000011,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  9.159661375366005e-16,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    3.4743416490252566,
+                    1.63,
+                    -1.576975052924229
+                  ],
+                  "css": [
+                    120.00000000000009,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 2.842170943040401e-14
+              },
+              {
+                "css": [
+                  120.00000000000003,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  1.7025207844622443e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    4.020794323559794,
+                    1.63,
+                    0.06238297067938037
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 2.842170943040401e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "Table",
+            "origin": [
+              5.999999999999999,
+              6,
+              -1.9999999999999987
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  264.15660060217436,
+                  218.97549416847988
+                ],
+                "clip": false,
+                "ndc": [
+                  1.2013050050181198,
+                  -0.8247957847373325,
+                  0.9889034897383558
+                ],
+                "recorded": {
+                  "p": [
+                    3.4743416490252566,
+                    1.63,
+                    -1.576975052924229
+                  ],
+                  "css": [
+                    264.1566006021743,
+                    218.97549416847994
+                  ],
+                  "clip": false
+                },
+                "cssResidual": 8.038873388460929e-14
+              },
+              {
+                "css": [
+                  174.41094868385127,
+                  145.67399144464443
+                ],
+                "clip": true,
+                "ndc": [
+                  0.4534245723654273,
+                  -0.21394992870537022,
+                  0.9905894984809308
+                ],
+                "recorded": {
+                  "p": [
+                    4.020794323559794,
+                    1.63,
+                    0.06238297067938037
+                  ],
+                  "css": [
+                    174.41094868385125,
+                    145.67399144464446
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 4.0194366942304644e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "rooming-camera",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          }
+        ],
+        "qualifiedPocket": null
+      },
+      {
+        "id": "ROOMING/03",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "points": [
+          [
+            2.2715356032320515,
+            1.63,
+            -1.6887640858176935
+          ],
+          [
+            1.4323275793635057,
+            1.63,
+            -0.17818964285431171
+          ]
+        ],
+        "pointsB": [
+          [
+            5.271535603232051,
+            3.3312359141823062,
+            -1.23
+          ],
+          [
+            4.4323275793635055,
+            4.841810357145688,
+            -1.23
+          ]
+        ],
+        "depth": [
+          1.5000000000000002,
+          3.228035085019827
+        ],
+        "pocketSeparation": 1.728035085019827,
+        "matrixEyeDiff": 4.440892098500626e-16,
+        "returnOneDifference": 0,
+        "backToBeforeDifference": 0,
+        "tableClipping": [
+          true,
+          true
+        ],
+        "views": [
+          {
+            "name": "ONE",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  0,
+                  0,
+                  0.9670215605502558
+                ],
+                "recorded": {
+                  "p": [
+                    2.2715356032320515,
+                    1.63,
+                    -1.6887640858176935
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 0
+              },
+              {
+                "css": [
+                  119.99999999999996,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -3.4050415689244877e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    1.4323275793635057,
+                    1.63,
+                    -0.17818964285431171
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 4.263256414560601e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "TWO",
+            "origin": [
+              2.9999999999999996,
+              1.63,
+              -3.0000000000000004
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120.00000000000003,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  1.8319322750732e-16,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    2.2715356032320515,
+                    1.63,
+                    -1.6887640858176935
+                  ],
+                  "css": [
+                    120.00000000000009,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 5.684341886080802e-14
+              },
+              {
+                "css": [
+                  120.00000000000006,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  5.107562353386731e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    1.4323275793635057,
+                    1.63,
+                    -0.17818964285431171
+                  ],
+                  "css": [
+                    120.00000000000013,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 7.105427357601002e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "ONE-again",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  0,
+                  0,
+                  0.9670215605502558
+                ],
+                "recorded": {
+                  "p": [
+                    2.2715356032320515,
+                    1.63,
+                    -1.6887640858176935
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 0
+              },
+              {
+                "css": [
+                  119.99999999999996,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -3.4050415689244877e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    1.4323275793635057,
+                    1.63,
+                    -0.17818964285431171
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 4.263256414560601e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "Door",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120.00000000000013,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  1.0991593650439202e-15,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    2.2715356032320515,
+                    1.63,
+                    -1.6887640858176935
+                  ],
+                  "css": [
+                    120.00000000000009,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 4.263256414560601e-14
+              },
+              {
+                "css": [
+                  120.00000000000013,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  1.0215124706773462e-15,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    1.4323275793635057,
+                    1.63,
+                    -0.17818964285431171
+                  ],
+                  "css": [
+                    120.00000000000013,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 0
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "Table",
+            "origin": [
+              6,
+              6,
+              -1.9999999999999991
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  207.84556817961112,
+                  187.36375779700253
+                ],
+                "clip": true,
+                "ndc": [
+                  0.7320464014967595,
+                  -0.5613646483083545,
+                  0.9910838122813532
+                ],
+                "recorded": {
+                  "p": [
+                    2.2715356032320515,
+                    1.63,
+                    -1.6887640858176935
+                  ],
+                  "css": [
+                    207.84556817961118,
+                    187.36375779700256
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 6.355287432313019e-14
+              },
+              {
+                "css": [
+                  152.0707502264235,
+                  132.75920647454518
+                ],
+                "clip": true,
+                "ndc": [
+                  0.26725625188686253,
+                  -0.10632672062120971,
+                  0.9927081147757569
+                ],
+                "recorded": {
+                  "p": [
+                    1.4323275793635057,
+                    1.63,
+                    -0.17818964285431171
+                  ],
+                  "css": [
+                    152.07075022642357,
+                    132.75920647454518
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 5.684341886080802e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "rooming-camera",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          }
+        ],
+        "qualifiedPocket": null
+      },
+      {
+        "id": "ROOMING/04",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "points": [
+          [
+            1.5291289864636197,
+            1.63,
+            -2.705825797292724
+          ],
+          [
+            -0.16534882482273883,
+            1.63,
+            -2.3669302350354524
+          ]
+        ],
+        "pointsB": [
+          [
+            4.52912898646362,
+            2.3141742027072754,
+            -1.23
+          ],
+          [
+            2.834651175177261,
+            2.653069764964547,
+            -1.23
+          ]
+        ],
+        "depth": [
+          1.5000000000000002,
+          3.2280350850198274
+        ],
+        "pocketSeparation": 1.728035085019827,
+        "matrixEyeDiff": 4.440892098500626e-16,
+        "returnOneDifference": 0,
+        "backToBeforeDifference": 0,
+        "tableClipping": [
+          true,
+          true
+        ],
+        "views": [
+          {
+            "name": "ONE",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120.00000000000003,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  1.8319322750732007e-16,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    1.5291289864636197,
+                    1.63,
+                    -2.705825797292724
+                  ],
+                  "css": [
+                    120,
+                    120.00000000000006
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 6.355287432313019e-14
+              },
+              {
+                "css": [
+                  119.99999999999999,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -8.512603922311222e-17,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    -0.16534882482273883,
+                    1.63,
+                    -2.3669302350354524
+                  ],
+                  "css": [
+                    119.99999999999996,
+                    120.00000000000003
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 4.0194366942304644e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "TWO",
+            "origin": [
+              3,
+              1.63,
+              -2.9999999999999996
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120.00000000000011,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  9.159661375366007e-16,
+                  0,
+                  0.9670215605502558
+                ],
+                "recorded": {
+                  "p": [
+                    1.5291289864636197,
+                    1.63,
+                    -2.705825797292724
+                  ],
+                  "css": [
+                    120.00000000000018,
+                    120.00000000000006
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 9.099386826154683e-14
+              },
+              {
+                "css": [
+                  120.00000000000003,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  2.5537811766933665e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    -0.16534882482273883,
+                    1.63,
+                    -2.3669302350354524
+                  ],
+                  "css": [
+                    120.00000000000006,
+                    120.00000000000003
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 4.0194366942304644e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "ONE-again",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120.00000000000003,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  1.8319322750732007e-16,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    1.5291289864636197,
+                    1.63,
+                    -2.705825797292724
+                  ],
+                  "css": [
+                    120,
+                    120.00000000000006
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 6.355287432313019e-14
+              },
+              {
+                "css": [
+                  119.99999999999999,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -8.512603922311222e-17,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    -0.16534882482273883,
+                    1.63,
+                    -2.3669302350354524
+                  ],
+                  "css": [
+                    119.99999999999996,
+                    120.00000000000003
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 4.0194366942304644e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "Door",
+            "origin": [
+              3,
+              1.63,
+              -3.0000000000000004
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  119.99999999999994,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -4.579830687683003e-16,
+                  0,
+                  0.9670215605502558
+                ],
+                "recorded": {
+                  "p": [
+                    1.5291289864636197,
+                    1.63,
+                    -2.705825797292724
+                  ],
+                  "css": [
+                    120,
+                    120.00000000000006
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 8.038873388460929e-14
+              },
+              {
+                "css": [
+                  119.99999999999996,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -3.405041568924489e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    -0.16534882482273883,
+                    1.63,
+                    -2.3669302350354524
+                  ],
+                  "css": [
+                    119.99999999999996,
+                    120.00000000000003
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 2.842170943040401e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "Table",
+            "origin": [
+              6,
+              5.999999999999998,
+              -2
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  151.28209474111827,
+                  176.50731578726177
+                ],
+                "clip": true,
+                "ndc": [
+                  0.26068412284265213,
+                  -0.47089429822718154,
+                  0.9922265542833062
+                ],
+                "recorded": {
+                  "p": [
+                    1.5291289864636197,
+                    1.63,
+                    -2.705825797292724
+                  ],
+                  "css": [
+                    151.2820947411183,
+                    176.50731578726175
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 4.0194366942304644e-14
+              },
+              {
+                "css": [
+                  131.26329015685508,
+                  129.29487056235595
+                ],
+                "clip": true,
+                "ndc": [
+                  0.09386075130712562,
+                  -0.07745725468629981,
+                  0.9937431455382131
+                ],
+                "recorded": {
+                  "p": [
+                    -0.16534882482273883,
+                    1.63,
+                    -2.3669302350354524
+                  ],
+                  "css": [
+                    131.2632901568551,
+                    129.29487056235592
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 4.0194366942304644e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "rooming-camera",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          }
+        ],
+        "qualifiedPocket": null
+      },
+      {
+        "id": "ROOMING/05",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "points": [
+          [
+            2.128142709421355,
+            1.63,
+            -4.2206002068101025
+          ],
+          [
+            1.1237427179212052,
+            1.63,
+            -5.626760194910311
+          ]
+        ],
+        "pointsB": [
+          [
+            5.128142709421355,
+            0.7993997931898971,
+            -1.23
+          ],
+          [
+            4.123742717921205,
+            -0.6067601949103114,
+            -1.23
+          ]
+        ],
+        "depth": [
+          1.5000000000000002,
+          3.2280350850198274
+        ],
+        "pocketSeparation": 1.7280350850198267,
+        "matrixEyeDiff": 0,
+        "returnOneDifference": 0,
+        "backToBeforeDifference": 0,
+        "tableClipping": [
+          true,
+          true
+        ],
+        "views": [
+          {
+            "name": "ONE",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120.00000000000006,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  3.663864550146401e-16,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    2.128142709421355,
+                    1.63,
+                    -4.2206002068101025
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 5.684341886080802e-14
+              },
+              {
+                "css": [
+                  120.00000000000003,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  1.7025207844622443e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    1.1237427179212052,
+                    1.63,
+                    -5.626760194910311
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 2.842170943040401e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "TWO",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120.00000000000006,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  3.663864550146401e-16,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    2.128142709421355,
+                    1.63,
+                    -4.2206002068101025
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 5.684341886080802e-14
+              },
+              {
+                "css": [
+                  120.00000000000003,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  1.7025207844622443e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    1.1237427179212052,
+                    1.63,
+                    -5.626760194910311
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 2.842170943040401e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "ONE-again",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120.00000000000006,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  3.663864550146401e-16,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    2.128142709421355,
+                    1.63,
+                    -4.2206002068101025
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 5.684341886080802e-14
+              },
+              {
+                "css": [
+                  120.00000000000003,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  1.7025207844622443e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    1.1237427179212052,
+                    1.63,
+                    -5.626760194910311
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 2.842170943040401e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "Door",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  119.99999999999993,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -5.495796825219601e-16,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    2.128142709421355,
+                    1.63,
+                    -4.2206002068101025
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 7.105427357601002e-14
+              },
+              {
+                "css": [
+                  119.99999999999991,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -6.810083137848977e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    1.1237427179212052,
+                    1.63,
+                    -5.626760194910311
+                  ],
+                  "css": [
+                    119.99999999999991,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 0
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "Table",
+            "origin": [
+              5.999999999999999,
+              6,
+              -2
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  81.94799501532523,
+                  177.23601208832685
+                ],
+                "clip": true,
+                "ndc": [
+                  -0.31710004153895643,
+                  -0.47696676740272365,
+                  0.9921434698223685
+                ],
+                "recorded": {
+                  "p": [
+                    2.128142709421355,
+                    1.63,
+                    -4.2206002068101025
+                  ],
+                  "css": [
+                    81.94799501532525,
+                    177.23601208832687
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 3.1776437161565096e-14
+              },
+              {
+                "css": [
+                  106.2863895860388,
+                  129.50671820869576
+                ],
+                "clip": true,
+                "ndc": [
+                  -0.11428008678301003,
+                  -0.07922265173913122,
+                  0.9936693170671393
+                ],
+                "recorded": {
+                  "p": [
+                    1.1237427179212052,
+                    1.63,
+                    -5.626760194910311
+                  ],
+                  "css": [
+                    106.28638958603878,
+                    129.50671820869582
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 5.859285502108464e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "rooming-camera",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          }
+        ],
+        "qualifiedPocket": null
+      },
+      {
+        "id": "ROOMING/06",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "points": [
+          [
+            3.590878947868752,
+            1.63,
+            -4.3787175450270865
+          ],
+          [
+            4.271585316479955,
+            1.63,
+            -5.967032405119893
+          ]
+        ],
+        "pointsB": [
+          [
+            6.590878947868752,
+            0.641282454972913,
+            -1.23
+          ],
+          [
+            7.271585316479955,
+            -0.9470324051198933,
+            -1.23
+          ]
+        ],
+        "depth": [
+          1.5,
+          3.2280350850198274
+        ],
+        "pocketSeparation": 1.7280350850198272,
+        "matrixEyeDiff": 5.551115123125783e-17,
+        "returnOneDifference": 0,
+        "backToBeforeDifference": 0,
+        "tableClipping": [
+          true,
+          true
+        ],
+        "views": [
+          {
+            "name": "ONE",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  119.99999999999997,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -1.8319322750732012e-16,
+                  0,
+                  0.9670215605502558
+                ],
+                "recorded": {
+                  "p": [
+                    3.590878947868752,
+                    1.63,
+                    -4.3787175450270865
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 2.842170943040401e-14
+              },
+              {
+                "css": [
+                  119.99999999999996,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -3.4050415689244887e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    4.271585316479955,
+                    1.63,
+                    -5.967032405119893
+                  ],
+                  "css": [
+                    119.99999999999991,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 4.263256414560601e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "TWO",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  0,
+                  0,
+                  0.9670215605502558
+                ],
+                "recorded": {
+                  "p": [
+                    3.590878947868752,
+                    1.63,
+                    -4.3787175450270865
+                  ],
+                  "css": [
+                    119.9999999999999,
+                    120.00000000000006
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 1.1457157353758233e-13
+              },
+              {
+                "css": [
+                  119.99999999999997,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -1.7025207844622443e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    4.271585316479955,
+                    1.63,
+                    -5.967032405119893
+                  ],
+                  "css": [
+                    119.99999999999991,
+                    120.00000000000003
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 6.355287432313019e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "ONE-again",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  119.99999999999997,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -1.8319322750732012e-16,
+                  0,
+                  0.9670215605502558
+                ],
+                "recorded": {
+                  "p": [
+                    3.590878947868752,
+                    1.63,
+                    -4.3787175450270865
+                  ],
+                  "css": [
+                    120,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 2.842170943040401e-14
+              },
+              {
+                "css": [
+                  119.99999999999996,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -3.4050415689244887e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    4.271585316479955,
+                    1.63,
+                    -5.967032405119893
+                  ],
+                  "css": [
+                    119.99999999999991,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 4.263256414560601e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "Door",
+            "origin": [
+              3,
+              1.63,
+              -2.9999999999999996
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120.00000000000006,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  5.495796825219601e-16,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    3.590878947868752,
+                    1.63,
+                    -4.3787175450270865
+                  ],
+                  "css": [
+                    119.99999999999996,
+                    120.00000000000006
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 1.1457157353758233e-13
+              },
+              {
+                "css": [
+                  120.00000000000009,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  6.810083137848975e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    4.271585316479955,
+                    1.63,
+                    -5.967032405119893
+                  ],
+                  "css": [
+                    120.00000000000003,
+                    120.00000000000003
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 6.355287432313019e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "Table",
+            "origin": [
+              6,
+              6,
+              -2.000000000000001
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  13.130152150420589,
+                  194.04148180679667
+                ],
+                "clip": true,
+                "ndc": [
+                  -0.8905820654131618,
+                  -0.6170123483899724,
+                  0.990485701239946
+                ],
+                "recorded": {
+                  "p": [
+                    3.590878947868752,
+                    1.63,
+                    -4.3787175450270865
+                  ],
+                  "css": [
+                    13.130152150420603,
+                    194.04148180679678
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 1.1457157353758233e-13
+              },
+              {
+                "css": [
+                  80.66291753157067,
+                  135.19480384560222
+                ],
+                "clip": true,
+                "ndc": [
+                  -0.32780902057024447,
+                  -0.12662336538001873,
+                  0.9921477187173975
+                ],
+                "recorded": {
+                  "p": [
+                    4.271585316479955,
+                    1.63,
+                    -5.967032405119893
+                  ],
+                  "css": [
+                    80.66291753157067,
+                    135.19480384560228
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 5.684341886080802e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "rooming-camera",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          }
+        ],
+        "qualifiedPocket": null
+      },
+      {
+        "id": "ROOMING/07",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "points": [
+          [
+            4.265492231598161,
+            1.63,
+            -3.805313238289739
+          ],
+          [
+            5.723368882279267,
+            1.63,
+            -4.733052925086806
+          ]
+        ],
+        "pointsB": [
+          [
+            7.265492231598161,
+            1.2146867617102606,
+            -1.23
+          ],
+          [
+            8.723368882279267,
+            0.2869470749131935,
+            -1.23
+          ]
+        ],
+        "depth": [
+          1.5,
+          3.2280350850198265
+        ],
+        "pocketSeparation": 1.7280350850198267,
+        "matrixEyeDiff": 1.1102230246251565e-16,
+        "returnOneDifference": 0,
+        "backToBeforeDifference": 0,
+        "tableClipping": [
+          false,
+          true
+        ],
+        "views": [
+          {
+            "name": "ONE",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  119.99999999999997,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -1.831932275073201e-16,
+                  0,
+                  0.9670215605502558
+                ],
+                "recorded": {
+                  "p": [
+                    4.265492231598161,
+                    1.63,
+                    -3.805313238289739
+                  ],
+                  "css": [
+                    119.99999999999996,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 1.4210854715202004e-14
+              },
+              {
+                "css": [
+                  120,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  0,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    5.723368882279267,
+                    1.63,
+                    -4.733052925086806
+                  ],
+                  "css": [
+                    120.00000000000003,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 2.842170943040401e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "TWO",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  119.99999999999993,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -5.495796825219603e-16,
+                  0,
+                  0.9670215605502558
+                ],
+                "recorded": {
+                  "p": [
+                    4.265492231598161,
+                    1.63,
+                    -3.805313238289739
+                  ],
+                  "css": [
+                    119.9999999999999,
+                    120.00000000000006
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 6.355287432313019e-14
+              },
+              {
+                "css": [
+                  119.99999999999997,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -1.7025207844622443e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    5.723368882279267,
+                    1.63,
+                    -4.733052925086806
+                  ],
+                  "css": [
+                    120,
+                    120.00000000000003
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 4.0194366942304644e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "ONE-again",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  119.99999999999997,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -1.831932275073201e-16,
+                  0,
+                  0.9670215605502558
+                ],
+                "recorded": {
+                  "p": [
+                    4.265492231598161,
+                    1.63,
+                    -3.805313238289739
+                  ],
+                  "css": [
+                    119.99999999999996,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 1.4210854715202004e-14
+              },
+              {
+                "css": [
+                  120,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  0,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    5.723368882279267,
+                    1.63,
+                    -4.733052925086806
+                  ],
+                  "css": [
+                    120.00000000000003,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 2.842170943040401e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "Door",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  119.99999999999997,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -1.831932275073201e-16,
+                  0,
+                  0.9670215605502558
+                ],
+                "recorded": {
+                  "p": [
+                    4.265492231598161,
+                    1.63,
+                    -3.805313238289739
+                  ],
+                  "css": [
+                    119.99999999999996,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 1.4210854715202004e-14
+              },
+              {
+                "css": [
+                  120,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  0,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    5.723368882279267,
+                    1.63,
+                    -4.733052925086806
+                  ],
+                  "css": [
+                    120.00000000000003,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 2.842170943040401e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "Table",
+            "origin": [
+              6,
+              6,
+              -2
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  -26.13029198433294,
+                  221.6482494328986
+                ],
+                "clip": false,
+                "ndc": [
+                  -1.2177524332027745,
+                  -0.8470687452741551,
+                  0.9887844583791219
+                ],
+                "recorded": {
+                  "p": [
+                    4.265492231598161,
+                    1.63,
+                    -3.805313238289739
+                  ],
+                  "css": [
+                    -26.13029198433299,
+                    221.6482494328985
+                  ],
+                  "clip": false
+                },
+                "cssResidual": 1.2555714368341094e-13
+              },
+              {
+                "css": [
+                  64.72774565508801,
+                  146.87332960551575
+                ],
+                "clip": true,
+                "ndc": [
+                  -0.4606021195409332,
+                  -0.22394441337929788,
+                  0.9904671565903925
+                ],
+                "recorded": {
+                  "p": [
+                    5.723368882279267,
+                    1.63,
+                    -4.733052925086806
+                  ],
+                  "css": [
+                    64.72774565508792,
+                    146.87332960551566
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 1.3101760682293512e-13
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "rooming-camera",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          }
+        ],
+        "qualifiedPocket": null
+      },
+      {
+        "id": "ROOMING/08",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "points": [
+          [
+            4.493839809701556,
+            1.63,
+            -2.864196380936222
+          ],
+          [
+            6.214778211410643,
+            1.63,
+            -2.707747435326305
+          ]
+        ],
+        "pointsB": [
+          [
+            7.493839809701556,
+            2.1558036190637777,
+            -1.23
+          ],
+          [
+            9.214778211410643,
+            2.3122525646736944,
+            -1.23
+          ]
+        ],
+        "depth": [
+          1.5000000000000002,
+          3.2280350850198274
+        ],
+        "pocketSeparation": 1.7280350850198272,
+        "matrixEyeDiff": 4.440892098500626e-16,
+        "returnOneDifference": 0,
+        "backToBeforeDifference": 0,
+        "tableClipping": [
+          false,
+          true
+        ],
+        "views": [
+          {
+            "name": "ONE",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  119.99999999999989,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -9.159661375366005e-16,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    4.493839809701556,
+                    1.63,
+                    -2.864196380936222
+                  ],
+                  "css": [
+                    119.9999999999999,
+                    120.00000000000006
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 5.859285502108464e-14
+              },
+              {
+                "css": [
+                  119.99999999999983,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -1.4045796471813514e-15,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    6.214778211410643,
+                    1.63,
+                    -2.707747435326305
+                  ],
+                  "css": [
+                    119.99999999999984,
+                    120.00000000000003
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 3.1776437161565096e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "TWO",
+            "origin": [
+              2.9999999999999996,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  119.99999999999994,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -4.579830687683e-16,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    4.493839809701556,
+                    1.63,
+                    -2.864196380936222
+                  ],
+                  "css": [
+                    119.9999999999999,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 4.263256414560601e-14
+              },
+              {
+                "css": [
+                  119.99999999999989,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -8.51260392231122e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    6.214778211410643,
+                    1.63,
+                    -2.707747435326305
+                  ],
+                  "css": [
+                    119.99999999999989,
+                    120
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 0
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "ONE-again",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  119.99999999999989,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -9.159661375366005e-16,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    4.493839809701556,
+                    1.63,
+                    -2.864196380936222
+                  ],
+                  "css": [
+                    119.9999999999999,
+                    120.00000000000006
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 5.859285502108464e-14
+              },
+              {
+                "css": [
+                  119.99999999999983,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  -1.4045796471813514e-15,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    6.214778211410643,
+                    1.63,
+                    -2.707747435326305
+                  ],
+                  "css": [
+                    119.99999999999984,
+                    120.00000000000003
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 3.1776437161565096e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "Door",
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  120.00000000000009,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  7.327729100292802e-16,
+                  0,
+                  0.9670215605502559
+                ],
+                "recorded": {
+                  "p": [
+                    4.493839809701556,
+                    1.63,
+                    -2.864196380936222
+                  ],
+                  "css": [
+                    120,
+                    119.99999999999996
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 9.532931148469529e-14
+              },
+              {
+                "css": [
+                  120.00000000000003,
+                  120
+                ],
+                "clip": true,
+                "ndc": [
+                  2.553781176693366e-16,
+                  0,
+                  0.9848688151105429
+                ],
+                "recorded": {
+                  "p": [
+                    6.214778211410643,
+                    1.63,
+                    -2.707747435326305
+                  ],
+                  "css": [
+                    120,
+                    119.99999999999997
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 4.0194366942304644e-14
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "back-gallery",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          },
+          {
+            "name": "Table",
+            "origin": [
+              5.999999999999999,
+              6,
+              -2
+            ],
+            "box": [
+              240,
+              240
+            ],
+            "screen": [
+              {
+                "css": [
+                  15.364853185676042,
+                  312.9773697895816
+                ],
+                "clip": false,
+                "ndc": [
+                  -0.871959556786033,
+                  -1.6081447482465134,
+                  0.9871365790492271
+                ],
+                "recorded": {
+                  "p": [
+                    4.493839809701556,
+                    1.63,
+                    -2.864196380936222
+                  ],
+                  "css": [
+                    15.364853185675976,
+                    312.97736978958164
+                  ],
+                  "clip": false
+                },
+                "cssResidual": 8.689635541710323e-14
+              },
+              {
+                "css": [
+                  79.10560090361056,
+                  187.91597974361457
+                ],
+                "clip": true,
+                "ndc": [
+                  -0.34078665913657874,
+                  -0.5659664978634549,
+                  0.9886826364199448
+                ],
+                "recorded": {
+                  "p": [
+                    6.214778211410643,
+                    1.63,
+                    -2.707747435326305
+                  ],
+                  "css": [
+                    79.10560090361051,
+                    187.91597974361466
+                  ],
+                  "clip": true
+                },
+                "cssResidual": 1.0247593068766007e-13
+              }
+            ],
+            "focus": [
+              "BUTTON",
+              "",
+              "rooming-camera",
+              null
+            ],
+            "pose": "within",
+            "receipt": false
+          }
+        ],
+        "qualifiedPocket": null
+      }
+    ],
+    "joinedI": {
+      "E": {
+        "id": "inscription-letter-3",
+        "word": "THE",
+        "letter": "E",
+        "first": [
+          0.54723222932107,
+          0,
+          0.09649180674254652
+        ],
+        "last": [
+          0.7999999999999999,
+          0,
+          0.21435935394489808
+        ],
+        "firstB": [
+          3.54723222932107,
+          5.1164918067425464,
+          0.4
+        ],
+        "lastB": [
+          3.8,
+          5.234359353944898,
+          0.4
+        ],
+        "length": 0.2792471422510687,
+        "tangents": [
+          [
+            0.9396926207859084,
+            0,
+            0.3420201433256687
+          ],
+          [
+            0.8660254037844387,
+            0,
+            0.49999999999999994
+          ]
+        ],
+        "inverse": [
+          [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ],
+          [
+            0.54723222932107,
+            0,
+            0.09649180674254652
+          ]
+        ],
+        "inverseTangents": [
+          [
+            -0.8660254037844387,
+            0,
+            -0.49999999999999994
+          ],
+          [
+            -0.9396926207859084,
+            0,
+            -0.3420201433256687
+          ]
+        ]
+      },
+      "I": {
+        "id": "inscription-letter-16",
+        "word": "SITUATION",
+        "letter": "I",
+        "first": [
+          1.6,
+          0.7999999999999998,
+          2.985640646055102
+        ],
+        "last": [
+          1.6,
+          1.0527677706789298,
+          3.1035081932574538
+        ],
+        "firstB": [
+          4.6,
+          8.005640646055102,
+          -0.3999999999999998
+        ],
+        "lastB": [
+          4.6,
+          8.123508193257454,
+          -0.6527677706789298
+        ],
+        "length": 0.2792471422510688,
+        "tangents": [
+          [
+            0,
+            0.8660254037844386,
+            0.5000000000000001
+          ],
+          [
+            0,
+            0.9396926207859083,
+            0.3420201433256688
+          ]
+        ],
+        "inverse": [
+          [
+            1.6,
+            1.0527677706789298,
+            3.1035081932574538
+          ],
+          [
+            1.6,
+            0.7999999999999998,
+            2.985640646055102
+          ]
+        ],
+        "inverseTangents": [
+          [
+            0,
+            -0.9396926207859083,
+            -0.3420201433256688
+          ],
+          [
+            0,
+            -0.8660254037844386,
+            -0.5000000000000001
+          ]
+        ]
+      },
+      "commonFourPreparedTerminal": [
+        5,
+        2.4,
+        -5
+      ],
+      "commonFourPreparedTerminalB": [
+        8,
+        0.019999999999999574,
+        -2
+      ],
+      "supportedU13": null,
+      "sameOwner": null,
+      "sameTerm": null,
+      "postPinchIssuer": null,
+      "finiteCarrier": null,
+      "returningLight": null,
+      "measuredPin": null,
+      "actualCobMark": null,
+      "preparedRooming01PocketCenter": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "eDetents": [
+        {
+          "degrees": -0.4385271927410902,
+          "retained": {
+            "k": "Eloc",
+            "unfolded": [
+              2.7653668647301797,
+              1.2346331352698203,
+              0
+            ],
+            "local": [
+              2.7653668647301797,
+              1.2346331352698203,
+              0
+            ],
+            "world": [
+              3.7653668647301797,
+              1.357333043921313,
+              -2.7444620226701106
+            ],
+            "chart": [
+              6.765366864730179,
+              2.275537977329889,
+              -0.9573330439213129
+            ],
+            "worldDelta": [
+              0,
+              0,
+              0
+            ],
+            "normalDisplacement": 0,
+            "inverse": [
+              2.7653668647301797,
+              1.2346331352698203,
+              0
+            ],
+            "inverseError": 0
+          },
+          "yt": {
+            "k": "YT",
+            "unfolded": [
+              3.3065629648763766,
+              1.4588038998538029,
+              0
+            ],
+            "local": [
+              3.3065517561739974,
+              1.4587926911514235,
+              -0.004142135623730946
+            ],
+            "world": [
+              4.306551756173997,
+              1.4758922348963617,
+              -2.5541770205919
+            ],
+            "chart": [
+              7.306551756173997,
+              2.4658229794080997,
+              -1.0758922348963615
+            ],
+            "worldDelta": [
+              -0.000011208702379583713,
+              0.0035497022874815265,
+              -0.0021347193798337827
+            ],
+            "normalDisplacement": -0.004142135623730946,
+            "inverse": [
+              3.3065629648763766,
+              1.4588038998538027,
+              4.336808689942018e-18
+            ],
+            "inverseError": 2.2208695253419636e-16
+          }
+        },
+        {
+          "degrees": 0,
+          "retained": {
+            "k": "Eloc",
+            "unfolded": [
+              2.7653668647301797,
+              1.2346331352698203,
+              0
+            ],
+            "local": [
+              2.7653668647301797,
+              1.2346331352698203,
+              0
+            ],
+            "world": [
+              3.7653668647301797,
+              1.357333043921313,
+              -2.7444620226701106
+            ],
+            "chart": [
+              6.765366864730179,
+              2.275537977329889,
+              -0.9573330439213129
+            ],
+            "worldDelta": [
+              0,
+              0,
+              0
+            ],
+            "normalDisplacement": 0,
+            "inverse": [
+              2.7653668647301797,
+              1.2346331352698203,
+              0
+            ],
+            "inverseError": 0
+          },
+          "yt": {
+            "k": "YT",
+            "unfolded": [
+              3.3065629648763766,
+              1.4588038998538029,
+              0
+            ],
+            "local": [
+              3.3065629648763766,
+              1.4588038998538027,
+              0
+            ],
+            "world": [
+              4.306562964876377,
+              1.47234253260888,
+              -2.552042301212066
+            ],
+            "chart": [
+              7.306562964876377,
+              2.4679576987879335,
+              -1.07234253260888
+            ],
+            "worldDelta": [
+              0,
+              -2.220446049250313e-16,
+              0
+            ],
+            "normalDisplacement": 0,
+            "inverse": [
+              3.3065629648763766,
+              1.4588038998538027,
+              0
+            ],
+            "inverseError": 2.220446049250313e-16
+          }
+        },
+        {
+          "degrees": 0.4385271927410902,
+          "retained": {
+            "k": "Eloc",
+            "unfolded": [
+              2.7653668647301797,
+              1.2346331352698203,
+              0
+            ],
+            "local": [
+              2.7653668647301797,
+              1.2346331352698203,
+              0
+            ],
+            "world": [
+              3.7653668647301797,
+              1.357333043921313,
+              -2.7444620226701106
+            ],
+            "chart": [
+              6.765366864730179,
+              2.275537977329889,
+              -0.9573330439213129
+            ],
+            "worldDelta": [
+              0,
+              0,
+              0
+            ],
+            "normalDisplacement": 0,
+            "inverse": [
+              2.7653668647301797,
+              1.2346331352698203,
+              0
+            ],
+            "inverseError": 0
+          },
+          "yt": {
+            "k": "YT",
+            "unfolded": [
+              3.3065629648763766,
+              1.4588038998538029,
+              0
+            ],
+            "local": [
+              3.3065517561739974,
+              1.4587926911514235,
+              0.004142135623730946
+            ],
+            "world": [
+              4.306551756173997,
+              1.4687813292040972,
+              -2.549926824086178
+            ],
+            "chart": [
+              7.306551756173997,
+              2.4700731759138215,
+              -1.0687813292040973
+            ],
+            "worldDelta": [
+              -0.000011208702379583713,
+              -0.003561203404782942,
+              0.002115477125887999
+            ],
+            "normalDisplacement": 0.004142135623730946,
+            "inverse": [
+              3.3065629648763766,
+              1.4588038998538027,
+              -4.336808689942018e-18
+            ],
+            "inverseError": 2.2208695253419636e-16
+          }
+        },
+        {
+          "degrees": 0,
+          "retained": {
+            "k": "Eloc",
+            "unfolded": [
+              2.7653668647301797,
+              1.2346331352698203,
+              0
+            ],
+            "local": [
+              2.7653668647301797,
+              1.2346331352698203,
+              0
+            ],
+            "world": [
+              3.7653668647301797,
+              1.357333043921313,
+              -2.7444620226701106
+            ],
+            "chart": [
+              6.765366864730179,
+              2.275537977329889,
+              -0.9573330439213129
+            ],
+            "worldDelta": [
+              0,
+              0,
+              0
+            ],
+            "normalDisplacement": 0,
+            "inverse": [
+              2.7653668647301797,
+              1.2346331352698203,
+              0
+            ],
+            "inverseError": 0
+          },
+          "yt": {
+            "k": "YT",
+            "unfolded": [
+              3.3065629648763766,
+              1.4588038998538029,
+              0
+            ],
+            "local": [
+              3.3065629648763766,
+              1.4588038998538027,
+              0
+            ],
+            "world": [
+              4.306562964876377,
+              1.47234253260888,
+              -2.552042301212066
+            ],
+            "chart": [
+              7.306562964876377,
+              2.4679576987879335,
+              -1.07234253260888
+            ],
+            "worldDelta": [
+              0,
+              -2.220446049250313e-16,
+              0
+            ],
+            "normalDisplacement": 0,
+            "inverse": [
+              3.3065629648763766,
+              1.4588038998538027,
+              0
+            ],
+            "inverseError": 2.220446049250313e-16
+          }
+        },
+        {
+          "degrees": -0.4385271927410902,
+          "retained": {
+            "k": "Eloc",
+            "unfolded": [
+              2.7653668647301797,
+              1.2346331352698203,
+              0
+            ],
+            "local": [
+              2.7653668647301797,
+              1.2346331352698203,
+              0
+            ],
+            "world": [
+              3.7653668647301797,
+              1.357333043921313,
+              -2.7444620226701106
+            ],
+            "chart": [
+              6.765366864730179,
+              2.275537977329889,
+              -0.9573330439213129
+            ],
+            "worldDelta": [
+              0,
+              0,
+              0
+            ],
+            "normalDisplacement": 0,
+            "inverse": [
+              2.7653668647301797,
+              1.2346331352698203,
+              0
+            ],
+            "inverseError": 0
+          },
+          "yt": {
+            "k": "YT",
+            "unfolded": [
+              3.3065629648763766,
+              1.4588038998538029,
+              0
+            ],
+            "local": [
+              3.3065517561739974,
+              1.4587926911514235,
+              -0.004142135623730946
+            ],
+            "world": [
+              4.306551756173997,
+              1.4758922348963617,
+              -2.5541770205919
+            ],
+            "chart": [
+              7.306551756173997,
+              2.4658229794080997,
+              -1.0758922348963615
+            ],
+            "worldDelta": [
+              -0.000011208702379583713,
+              0.0035497022874815265,
+              -0.0021347193798337827
+            ],
+            "normalDisplacement": -0.004142135623730946,
+            "inverse": [
+              3.3065629648763766,
+              1.4588038998538027,
+              4.336808689942018e-18
+            ],
+            "inverseError": 2.2208695253419636e-16
+          }
+        }
+      ],
+      "glyphs": {
+        "I": "U+0049",
+        "one": "U+0031",
+        "O": "U+004F",
+        "zero": "U+0030",
+        "plus": "U+002B",
+        "I16": {
+          "id": "inscription-letter-16",
+          "word": "SITUATION",
+          "letter": "I",
+          "first": [
+            1.6,
+            0.7999999999999998,
+            2.985640646055102
+          ],
+          "last": [
+            1.6,
+            1.0527677706789298,
+            3.1035081932574538
+          ],
+          "firstB": [
+            4.6,
+            8.005640646055102,
+            -0.3999999999999998
+          ],
+          "lastB": [
+            4.6,
+            8.123508193257454,
+            -0.6527677706789298
+          ],
+          "length": 0.2792471422510688,
+          "tangents": [
+            [
+              0,
+              0.8660254037844386,
+              0.5000000000000001
+            ],
+            [
+              0,
+              0.9396926207859083,
+              0.3420201433256688
+            ]
+          ],
+          "inverse": [
+            [
+              1.6,
+              1.0527677706789298,
+              3.1035081932574538
+            ],
+            [
+              1.6,
+              0.7999999999999998,
+              2.985640646055102
+            ]
+          ],
+          "inverseTangents": [
+            [
+              0,
+              -0.9396926207859083,
+              -0.3420201433256688
+            ],
+            [
+              0,
+              -0.8660254037844386,
+              -0.5000000000000001
+            ]
+          ]
+        },
+        "U13": {
+          "id": "inscription-letter-13",
+          "word": "SITUATION",
+          "letter": "U",
+          "first": [
+            1.6,
+            0.21435935394489808,
+            2.4000000000000004
+          ],
+          "last": [
+            1.6,
+            0.3743288910096352,
+            2.628460175498463
+          ],
+          "firstB": [
+            4.6,
+            7.42,
+            0.18564064605510194
+          ],
+          "lastB": [
+            4.6,
+            7.648460175498462,
+            0.025671108990364844
+          ],
+          "length": 0.2792471422510685,
+          "tangents": [
+            [
+              0,
+              0.49999999999999994,
+              0.8660254037844387
+            ],
+            [
+              0,
+              0.6427876096865393,
+              0.766044443118978
+            ]
+          ],
+          "inverse": [
+            [
+              1.6,
+              0.3743288910096352,
+              2.628460175498463
+            ],
+            [
+              1.6,
+              0.21435935394489808,
+              2.4000000000000004
+            ]
+          ],
+          "inverseTangents": [
+            [
+              0,
+              -0.6427876096865393,
+              -0.766044443118978
+            ],
+            [
+              0,
+              -0.49999999999999994,
+              -0.8660254037844387
+            ]
+          ]
+        },
+        "I11": {
+          "id": "inscription-letter-11",
+          "word": "SITUATION",
+          "letter": "I",
+          "first": [
+            1.6,
+            0.02430759518046717,
+            1.8778370842670886
+          ],
+          "last": [
+            1.6,
+            0.09649180674254652,
+            2.14723222932107
+          ],
+          "firstB": [
+            4.6,
+            6.897837084267088,
+            0.37569240481953287
+          ],
+          "lastB": [
+            4.6,
+            7.167232229321069,
+            0.3035081932574535
+          ],
+          "length": 0.27924714225106867,
+          "tangents": [
+            [
+              0,
+              0.17364817766693033,
+              0.984807753012208
+            ],
+            [
+              0,
+              0.3420201433256687,
+              0.9396926207859084
+            ]
+          ],
+          "inverse": [
+            [
+              1.6,
+              0.09649180674254652,
+              2.14723222932107
+            ],
+            [
+              1.6,
+              0.02430759518046717,
+              1.8778370842670886
+            ]
+          ],
+          "inverseTangents": [
+            [
+              0,
+              -0.3420201433256687,
+              -0.9396926207859084
+            ],
+            [
+              0,
+              -0.17364817766693033,
+              -0.984807753012208
+            ]
+          ]
+        },
+        "nativeCrossing": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "crossingIsAuthenticatedTail": false,
+        "screenMarkPhysicalLink": null
+      },
+      "workshopNeedle": {
+        "ref": "SameNeedleAssembly.pinning_course/3",
+        "actual": null
+      }
+    },
+    "missing": [
+      {
+        "id": "ALCOVE",
+        "sheet": "B",
+        "standing": "AWAITING APPOINTMENTING / INHERITANCE",
+        "registered": false,
+        "guard": "Human adoption, ordered finite frame, fitted support",
+        "consumer": "Constitutional review and seated wedging",
+        "joinedOccurrence": null
+      },
+      {
+        "id": "GLASS",
+        "sheet": "E",
+        "standing": "UNREGISTERED",
+        "registered": false,
+        "guard": "Common signed front/rear frame and participating owner/course required",
+        "consumer": "AtRestGlass and prospective calibration",
+        "joinedOccurrence": null
+      },
+      {
+        "id": "POINTING-BAR",
+        "sheet": "F",
+        "standing": "UNREGISTERED",
+        "registered": false,
+        "guard": "Common signed shared endpoint, direction and retention",
+        "consumer": "Originating Bar / Pointing-able Thing",
+        "joinedOccurrence": null
+      },
+      {
+        "id": "JOINED-I",
+        "sheet": "I",
+        "standing": "UNREGISTERED",
+        "registered": false,
+        "guard": "Same-owner same-TERM section, post-PINCH measured issuer, qualified receiver and supported U13/Needle/Table continuation",
+        "consumer": "Existing receiving and Letter I path",
+        "joinedOccurrence": null
+      },
+      {
+        "id": "COB-RAIL",
+        "sheet": "N",
+        "standing": "UNREGISTERED",
+        "registered": false,
+        "guard": "One eligible common source, ordered endpoints and actual receiver",
+        "consumer": "Incoming measured COB directed endpoints",
+        "joinedOccurrence": null
+      }
+    ],
+    "scope": {
+      "cards": 10,
+      "signed_faces": 20,
+      "rail_boundaries": 11,
+      "prepared_relationings_unique": 16,
+      "identities": 4,
+      "nonidentity_directed_relationings": 12,
+      "candidate_cells": 320,
+      "candidate_audit": {
+        "applicable_read_only": 320,
+        "geometry_registered": 320,
+        "geometry_unregistered": 0,
+        "corroborating_card_response_cells": 320,
+        "fresh_card_specific_runtime_witnesses": 0,
+        "runtime_unassessed": 320,
+        "material_excluded": 320
+      },
+      "occurrence_rows": {
+        "identified": 29,
+        "applicable": 29,
+        "registered_source": 24,
+        "unregistered_source_joins": 5,
+        "classifications": {
+          "BANKED": 15,
+          "AWAITING APPOINTMENTING / INHERITANCE": 3,
+          "UNREGISTERED": 4,
+          "UNMOUNTED": 3,
+          "WITHHELD / REFUSED": 3,
+          "UNACCOUNTED FOR": 1
+        }
+      },
+      "executive_sample_rows": 12,
+      "native_civic_letters": 25,
+      "same_glyph_I_civic_occurrences": 4,
+      "literal_executor_inventory": {
+        "literalLiveEventNames": 60,
+        "literalLiveClauses": 83,
+        "literalTemplateEventNames": 6
+      },
+      "historical_occurrences_total": null,
+      "ordinary_operations_total": null,
+      "full_machine_unregistered_total": null
+    },
+    "other": {
+      "independentOwnerB": null,
+      "railNativeMounted": null,
+      "lightAndFloorJoin": null
+    },
+    "floorSquareDuties": [
+      {
+        "id": "grounded-HERE",
+        "center": [
+          3,
+          0,
+          -3
+        ],
+        "office": "FROM OUT OF THE GROUND FROM HERE"
+      },
+      {
+        "id": "constitutional:HERE",
+        "center": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "office": "UP OVER ACROSS FROM HERE"
+      },
+      {
+        "id": "monitor-FOUR-projected-HERE",
+        "center": [
+          3,
+          2.4,
+          -1
+        ],
+        "office": "HERE HERE · transverse purchase"
+      },
+      {
+        "id": "field-side",
+        "center": [
+          6,
+          3.9324999999999997,
+          -2.35
+        ],
+        "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE"
+      }
+    ],
+    "unchangedActBlob": "9a992fef9efee628ae7dd4d948cd3d1f5055fd07"
+  }
+}
