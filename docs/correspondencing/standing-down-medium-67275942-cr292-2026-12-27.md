@@ -1,0 +1,16 @@
+# Medium Correspondencing MOBS XXXVII · 67275942 · Standing-Down Handoff
+December 27, 2026 Pacific · Station 32 · CR-292 CLOSED · AT REST YELLOW · TURN ZERO
+
+By Human direction this [Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/02ed9f9b91dbd9adfb0c32bda91a85a879547c4f/docs/correspondencing/receiving-medium-67275942-cr292-2026-12-27.md) relinquishes its CR-292 Correspondencing Flag and documentary writing custody upon verified readback of this Handoff and both Lanternings. Preserve concurrent Standings and the separately appointed CR-293 Flag. No automatic succession or new issuance.
+
+## Closing record
+
+The [Human closing commissioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/37af75ebac94e0fb1be1d264daa3441fb231368d/docs/correspondencing/cr292-closing-commissioning-register-what-stands-all-eight-2026-12-27.md) governs. Preserve the [Final Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1013342b3ac75cb988a6f9d220c028957aedfcb0/docs/correspondencing/cr292-final-return-67275942-2026-12-27.md) intact with all eight receipts and six closing Worked Returns from 26, 27, 29, 30, 31 and IT. The signed pitch conventions agree after angle reversal. Withhold and BACK retain Standing. Eligible SECOND preserves FIRST.
+
+December 27 addition · [Gobbs Station 28 closing Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/18ecfa322c9cb8560ed03774bddddffa25ed1008/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/closing-return.md) brings the located count to **seven of eight**. Gobbs reports that a010b4bb70c6eff0a57090b5d9be7e40f13acf9a restores Motor Cards focus after reciprocal NINE → EIGHT → Return, with next Tab Upper-left WEDGING, and exposes Closing Register · Posts and ceiling. Preserve the BODY failure on df435de849e13ad25c157e3036e46a9eb4acf018 as the adverse witness on the [rollback reference](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b8494eb907208a2c2b034df7ec771de5050c02a7/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/seat-contact-return.md). Independent replay of the changed marker remains unverified here.
+
+## Next lawful continuity
+
+An appointed successor should check [XXVI’s outstanding final A–R crosswalk](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8142989128) and Station 30 / IT changed-cut evidence. Append exact dated Returns to CR-292. Compare both focus paths, Camera, next Tab, Standing and receipt. Distinguish the small Seat patches from any proposed Computatorium floors. No floor identification was established here.
+
+XXVI retains Engineering Flag OVER ACROSS, Gobbs sole integration, ONE Rod last evidenced Head A at S. Preserve loaded contact and independent B, /05 initializer, supported Post, mounted FIFTH POINT, ceiling and returning Light as open. Keep raw NIL, original E/P, .01 reserve, REAL Line and all holds on mounted receiving, SOUNDING, material LOCK, consequential TURN, acceptance and release. No unpublished work transferred or assumed. Live governance and protected registers rechecked.
