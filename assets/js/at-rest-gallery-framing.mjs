@@ -101,6 +101,29 @@ export function galleryFraming(regard) {
       first.host.querySelector("button").focus({preventScroll:true})
     })
   })
+  const nav = tag("details")
+  nav.dataset.galleryNav = ""
+  const navGeometry = tag("p")
+  const navPurchase = tag("p")
+  const navStatus = tag("p")
+  navStatus.dataset.navStatus = ""
+  const navLandings = tag("p")
+  const navOutline = tag("p")
+  navOutline.dataset.navOutline = ""
+  const before = button("BEFORE · retained ceiling", () => restoreNav("BEFORE · retained ceiling."))
+  const withhold = button("Withhold NAV-STEP", () => restoreNav("NAV-STEP withheld. ONE and its Purchase retained."))
+  const reclasp = button("Dry re-clasp NAV-STEP", () => restoreNav("NAV-STEP dry re-clasped at BEFORE."))
+  nav.append(tag("summary", "Ceiling, Floor and NAV-STEPPING"), navOutline, navGeometry, navLandings, navPurchase,
+    before,
+    button("Try NAV-STEP · prepared TURN ONE", () => tryNav("within")),
+    button("Try NAV-STEP · prepared TURN TWO", () => tryNav("along")),
+    withhold, reclasp,
+    button("Check qualified ONWARD", () => {
+      if (!packet || pending) return
+      request(packet.draft, frameView, "", false,
+        result => status.textContent = "ONWARD held. " + result.nav.first_refusal)
+    }),
+    navStatus)
   const work = tag("div")
   work.hidden = true
   const visit = button("Visit succeeding framing UP OVER", () => {
@@ -123,7 +146,7 @@ export function galleryFraming(regard) {
     button("Set closure Conditioning", () => edit({ceiling:ceiling.valueAsNumber, rule:rule.value}, "Closure Conditioning compared.")),
     closure, labeled("Succeeding opening elevation", opening),
     button("Set succeeding opening Conditioning", () => edit({opening:opening.valueAsNumber}, "Opening Conditioning compared.")),
-    next, visit, back, diagonal, midpoint, refusal,
+    next, visit, back, nav, diagonal, midpoint, refusal,
     ...[["zero", "Regard TURN ZERO"], ["within", "Regard TURN ONE · WITHIN"], ["along", "Regard TURN TWO · ALONG WITH"]].map(
       ([mode, label]) => button(label, () => regard(mode))),
     button("Withhold framing", () => {
@@ -132,7 +155,8 @@ export function galleryFraming(regard) {
       savedView = null
       frameView = "current"
       if (packet) {
-        packet = {...packet, view:"current"}
+        navMode = "zero"
+        packet = {...packet, view:"current", nav:{...packet.nav, mode:"zero"}}
         render(false)
       }
       latest.commands.paintFraming(null)
@@ -155,6 +179,7 @@ export function galleryFraming(regard) {
   let pending
   let savedView
   let frameView = "current"
+  let navMode = "zero"
   const drafts = new Map()
 
   function setPocket(which, fields) {
@@ -166,11 +191,26 @@ export function galleryFraming(regard) {
     request({...packet.draft, ...fields}, frameView, feedback)
   }
 
-  function request(draft, view = "current", feedback = "", sync = false, apply, fileAction) {
+  function tryNav(mode) {
+    if (!packet || pending) return
+    if (!savedView) savedView = latest.commands.capture()
+    request(packet.draft, "succeeding", "THEN · proposed Floor in PRETEND.", false,
+      result => latest.commands.lookFraming(result.render.next), null, mode)
+  }
+
+  function restoreNav(feedback) {
+    if (!packet || pending) return
+    request(packet.draft, "current", feedback, false, () => {
+      if (savedView) latest.commands.restore(savedView)
+      savedView = null
+    }, null, "zero")
+  }
+
+  function request(draft, view = "current", feedback = "", sync = false, apply, fileAction, mode) {
     if (!latest?.commands.touch || pending || latest.commands.pending() || !host.open) return
     const active = pending = {}
     const {holding, occasion} = latest.commands.touch
-    latest.commands.frame({draft, view, holding, occasion, chart:latest.chart, file_action:fileAction}, reply => {
+    latest.commands.frame({draft, view, holding, occasion, chart:latest.chart, file_action:fileAction, nav_mode:mode ?? (view === "current" ? "zero" : navMode)}, reply => {
       if (pending !== active) return
       pending = null
       if (reply.refusal) {
@@ -179,11 +219,12 @@ export function galleryFraming(regard) {
       }
       packet = reply.framing
       frameView = packet.view
+      navMode = packet.nav.mode
       drafts.set(latest.door, packet.draft)
       if (sync) syncFields()
       render()
-      apply?.(packet)
       status.textContent = feedback || packet.first_refusal
+      apply?.(packet)
     })
   }
 
@@ -204,6 +245,7 @@ export function galleryFraming(regard) {
       identity.textContent = ""
       return
     }
+    renderNav(r.nav, r.file)
     const c = r.closure
     const o = r.opening
     const q = r.relation
@@ -221,6 +263,21 @@ export function galleryFraming(regard) {
     visit.disabled = r.view === "succeeding"
     back.disabled = r.view === "current"
     if (paint) latest.commands.paintFraming(r.render)
+  }
+
+  function renderNav(n, file) {
+    const p = n.purchase
+    const turn = {zero:"BEFORE", within:"THEN · prepared TURN ONE", along:"THEN · prepared TURN TWO"}[n.mode]
+    navStatus.textContent = `${turn} · material TURN ${n.material_turn} · fitted support and carried Loop NIL. ${n.first_refusal}`
+    navGeometry.textContent = `Preceding ceiling ${point(n.preceding.origin)} · normal ${point(n.preceding.normal)}. Proposed Floor ${point(n.floor.origin)} · normal ${point(n.floor.normal)}. Signed offset ${point(n.offset)} · height ${number(n.vertical_offset)} · inverse ${point(n.inverse)} · residual ${n.inverse_residual.toExponential(6)}. Finite trial bounds at preceding and succeeding faces · ${point(n.preceding.surface[0])} → ${point(n.floor.surface[0])}.`
+    navLandings.textContent = n.landings.map(landing =>
+      `${landing.name} · ${landing.outline.map(point).join(" → ")}`).join(" / ") + ". Filed comparison · fitted interlock NIL."
+    navPurchase.textContent = p.halves.map(half => `${half.office} ${number(half.extent)} · ${half.endpoints?.map(point).join(" → ") ?? "NIL"}`).join(" / ") +
+      `. Prepared ONE ${number(p.available)} · chord ${number(p.chord)} · bend ${number(p.bend)}° · reservation per new Pocketing ${number(p.reservation_per_new_pocketing)}. Pointing-able Thing · prepared ${point(n.pointing.prepared)} · actual ${point(n.pointing.actual)}. Actual payout, securing and debit NIL.`
+    const outline = file?.placement?.outline_incidence
+    navOutline.textContent = outline
+      ? `Surveyed ONE trial · finite segment ${outline.segment_receives ? "HIT" : "MISS"} · extended outline ${outline.extension_receives ? "HIT" : "MISS"} · first failed corner ${outline.first_miss == null ? "NIL" : outline.first_miss + 1}. Ordered extension parameters and signed margins ${outline.rays.map(ray => point([ray.parameter, ray.edge_margin])).join(" / ")}. Clipped receiver UV ${outline.clipped_uv?.map(point).join(" → ") || "NIL"}. Authored mark order ${file.marks ? file.marks.ordered_addresses.join(", ") : "NIL"}.`
+      : ""
   }
 
   function renderFile(file) {
@@ -242,6 +299,7 @@ export function galleryFraming(regard) {
     if (savedView) latest?.commands.restore(savedView)
     pending = packet = savedView = null
     frameView = "current"
+    navMode = "zero"
     latest?.commands.paintFraming(null)
     work.hidden = true
     host.open = false
@@ -269,6 +327,7 @@ export function galleryFraming(regard) {
       if (changedDoor) {
         packet = savedView = null
         frameView = "current"
+        navMode = "zero"
         work.hidden = true
       }
       request(drafts.get(current.door) ?? null, frameView, "", true)

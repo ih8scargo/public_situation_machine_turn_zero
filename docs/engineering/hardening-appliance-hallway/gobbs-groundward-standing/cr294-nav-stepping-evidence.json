@@ -1,0 +1,2043 @@
+{
+  "executable": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+  "route": "/machine/at-rest",
+  "rows": [
+    {
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/01",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (4.147567595, 1.75, -2.041700144) · normal (0, -1, 0). Proposed Floor (4.148271193, 1.82, -2.034664169) · normal (0, 1, 0). Signed offset (0.000703598, 0.07, 0.007035975) · height 0.07 · inverse (-0.000703598, -0.07, -0.007035975) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.172567595, 1.75, -2.041700144) → (4.173271193, 1.82, -2.034664169).",
+      "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through A · directed tangent (0.765446092, 0, 0.643500023) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 0.000000e+0 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/01",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (4.049063939, 1.75, -1.889723074) · normal (0, -1, 0). Proposed Floor (4.135606437, 1.82, -2.019185023) · normal (0, 1, 0). Signed offset (0.086542498, 0.07, -0.129461948) · height 0.07 · inverse (-0.086542498, -0.07, 0.129461948) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.074063939, 1.75, -1.889723074) → (4.160606437, 1.82, -2.019185023).",
+      "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through A · directed tangent (0.756801921, 0, 0.653644286) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 8.881784e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/02",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (3.458530261, 1.75, -1.576975053) · normal (0, -1, 0). Proposed Floor (3.455367983, 1.82, -1.570650498) · normal (0, 1, 0). Signed offset (-0.003162278, 0.07, 0.006324555) · height 0.07 · inverse (0.003162278, -0.07, -0.006324555) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (3.483530261, 1.75, -1.576975053) → (3.480367983, 1.82, -1.570650498).",
+      "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through A · directed tangent (0.303551674, 0, 0.952814977) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 1.017536e-15 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/02",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (3.294091822, 1.75, -1.501080389) · normal (0, -1, 0). Proposed Floor (3.436394317, 1.82, -1.564325942) · normal (0, 1, 0). Signed offset (0.142302495, 0.07, -0.063245553) · height 0.07 · inverse (-0.142302495, -0.07, 0.063245553) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (3.319091822, 1.75, -1.501080389) → (3.461394317, 1.82, -1.564325942).",
+      "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through A · directed tangent (0.290826158, 0, 0.956775912) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 9.155134e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/03",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (2.260851459, 1.75, -1.700419516) · normal (0, -1, 0). Proposed Floor (2.254052458, 1.82, -1.698476944) · normal (0, 1, 0). Signed offset (-0.006799001, 0.07, 0.001942572) · height 0.07 · inverse (0.006799001, -0.07, -0.001942572) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (2.285851459, 1.75, -1.700419516) → (2.279052458, 1.82, -1.698476944).",
+      "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through A · directed tangent (-0.497254163, 0, 0.86760492) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 6.280370e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/03",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (2.09379029, 1.75, -1.770352098) · normal (0, -1, 0). Proposed Floor (2.236569312, 1.82, -1.708189803) · normal (0, 1, 0). Signed offset (0.142779022, 0.07, 0.062162295) · height 0.07 · inverse (-0.142779022, -0.07, -0.062162295) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (2.11879029, 1.75, -1.770352098) → (2.261569312, 1.82, -1.708189803).",
+      "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through A · directed tangent (-0.508772927, 0, 0.860900754) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 2.220446e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/04",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (1.531090148, 1.75, -2.721515088) · normal (0, -1, 0). Proposed Floor (1.525206664, 1.82, -2.725437411) · normal (0, 1, 0). Signed offset (-0.005883484, 0.07, -0.003922323) · height 0.07 · inverse (0.005883484, -0.07, 0.003922323) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (1.556090148, 1.75, -2.721515088) → (1.550206664, 1.82, -2.725437411).",
+      "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through A · directed tangent (-0.983108174, 0, 0.183025458) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 8.005932e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/04",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (1.47617763, 1.75, -2.894097287) · normal (0, -1, 0). Proposed Floor (1.521284341, 1.82, -2.745049024) · normal (0, 1, 0). Signed offset (0.045106711, 0.07, 0.149048263) · height 0.07 · inverse (-0.045106711, -0.07, -0.149048263) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (1.50117763, 1.75, -2.894097287) → (1.546284341, 1.82, -2.745049024).",
+      "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through A · directed tangent (-0.985460116, 0, 0.169906917) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 4.440892e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/05",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (2.143254902, 1.75, -4.225250112) · normal (0, -1, 0). Proposed Floor (2.144417379, 1.82, -4.232224971) · normal (0, 1, 0). Signed offset (0.001162476, 0.07, -0.006974858) · height 0.07 · inverse (-0.001162476, -0.07, 0.006974858) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (2.168254902, 1.75, -4.225250112) → (2.169417379, 1.82, -4.232224971).",
+      "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through A · directed tangent (-0.57033772, 0, -0.821410303) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 9.155134e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/05",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (2.278102163, 1.75, -4.346147657) · normal (0, -1, 0). Proposed Floor (2.160692048, 1.82, -4.243849735) · normal (0, 1, 0). Signed offset (-0.117410115, 0.07, 0.102297922) · height 0.07 · inverse (0.117410115, -0.07, -0.102297922) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (2.303102163, 1.75, -4.346147657) → (2.185692048, 1.82, -4.243849735).",
+      "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through A · directed tangent (-0.559339793, 0, -0.828938475) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 1.017536e-15 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/06",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (3.602696527, 1.75, -4.36821303) · normal (0, -1, 0). Proposed Floor (3.609261848, 1.82, -4.370839159) · normal (0, 1, 0). Signed offset (0.006565322, 0.07, -0.002626129) · height 0.07 · inverse (-0.006565322, -0.07, 0.002626129) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (3.627696527, 1.75, -4.36821303) → (3.634261848, 1.82, -4.370839159).",
+      "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through A · directed tangent (0.406138466, 0, -0.913811549) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 1.017536e-15 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/06",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (3.776021018, 1.75, -4.315690457) · normal (0, -1, 0). Proposed Floor (3.627644749, 1.82, -4.362960773) · normal (0, 1, 0). Signed offset (-0.148376269, 0.07, -0.047270316) · height 0.07 · inverse (0.148376269, -0.07, 0.047270316) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (3.801021018, 1.75, -4.315690457) → (3.652644749, 1.82, -4.362960773).",
+      "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through A · directed tangent (0.418281137, 0, -0.908317615) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 4.965068e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/07",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (4.269327057, 1.75, -3.789973939) · normal (0, -1, 0). Proposed Floor (4.276229741, 1.82, -3.788440009) · normal (0, 1, 0). Signed offset (0.006902685, 0.07, 0.00153393) · height 0.07 · inverse (-0.006902685, -0.07, -0.00153393) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.294327057, 1.75, -3.789973939) → (4.301229741, 1.82, -3.788440009).",
+      "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through A · directed tangent (0.850744209, 0, -0.525579956) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 1.017536e-15 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/07",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (4.382837875, 1.75, -3.648852381) · normal (0, -1, 0). Proposed Floor (4.286967251, 1.82, -3.771566779) · normal (0, 1, 0). Signed offset (-0.095870624, 0.07, -0.122714398) · height 0.07 · inverse (0.095870624, -0.07, 0.122714398) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.407837875, 1.75, -3.648852381) → (4.311967251, 1.82, -3.771566779).",
+      "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through A · directed tangent (0.857673271, 0, -0.51419506) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 1.017536e-15 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/08",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (4.487502307, 1.75, -2.849710662) · normal (0, -1, 0). Proposed Floor (4.492029095, 1.82, -2.844278517) · normal (0, 1, 0). Signed offset (0.004526787, 0.07, 0.005432145) · height 0.07 · inverse (-0.004526787, -0.07, -0.005432145) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.512502307, 1.75, -2.849710662) → (4.517029095, 1.82, -2.844278517).",
+      "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through A · directed tangent (0.994597658, 0, 0.103805095) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 0.000000e+0 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-pointer-A",
+      "door": "ROOMING/08",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (4.491123737, 1.75, -2.668639169) · normal (0, -1, 0). Proposed Floor (4.49021838, 1.82, -2.824360653) · normal (0, 1, 0). Signed offset (-0.000905357, 0.07, -0.155721483) · height 0.07 · inverse (0.000905357, -0.07, 0.155721483) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.516123737, 1.75, -2.668639169) → (4.51521838, 1.82, -2.824360653).",
+      "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through A · directed tangent (0.993125871, 0, 0.117051287) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 4.440892e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/05",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (5.143254902, 0.794749888, -1.35) · normal (0, 0, 1). Proposed Floor (5.144417379, 0.787775029, -1.42) · normal (0, 0, -1). Signed offset (0.001162476, -0.006974858, -0.07) · height 0.07 · inverse (-0.001162476, 0.006974858, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (5.168254902, 0.794749888, -1.35) → (5.169417379, 0.787775029, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through B · directed tangent (-0.57033772, -0.821410303, 0) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 9.155134e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/05",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (5.278102163, 0.673852343, -1.35) · normal (0, 0, 1). Proposed Floor (5.160692048, 0.776150265, -1.42) · normal (0, 0, -1). Signed offset (-0.117410115, 0.102297922, -0.07) · height 0.07 · inverse (0.117410115, -0.102297922, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (5.303102163, 0.673852343, -1.35) → (5.185692048, 0.776150265, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through B · directed tangent (-0.559339793, -0.828938475, 0) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 2.220446e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/04",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (4.531090148, 2.298484912, -1.35) · normal (0, 0, 1). Proposed Floor (4.525206664, 2.294562589, -1.42) · normal (0, 0, -1). Signed offset (-0.005883484, -0.003922323, -0.07) · height 0.07 · inverse (0.005883484, 0.003922323, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.556090148, 2.298484912, -1.35) → (4.550206664, 2.294562589, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through B · directed tangent (-0.983108174, 0.183025458, 0) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 6.280370e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/04",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (4.47617763, 2.125902713, -1.35) · normal (0, 0, 1). Proposed Floor (4.521284341, 2.274950976, -1.42) · normal (0, 0, -1). Signed offset (0.045106711, 0.149048263, -0.07) · height 0.07 · inverse (-0.045106711, -0.149048263, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.50117763, 2.125902713, -1.35) → (4.546284341, 2.274950976, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through B · directed tangent (-0.985460116, 0.169906917, 0) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 4.965068e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/03",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (5.260851459, 3.319580484, -1.35) · normal (0, 0, 1). Proposed Floor (5.254052458, 3.321523056, -1.42) · normal (0, 0, -1). Signed offset (-0.006799001, 0.001942572, -0.07) · height 0.07 · inverse (0.006799001, -0.001942572, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (5.285851459, 3.319580484, -1.35) → (5.279052458, 3.321523056, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through B · directed tangent (-0.497254163, 0.86760492, 0) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 4.440892e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/03",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (5.09379029, 3.249647902, -1.35) · normal (0, 0, 1). Proposed Floor (5.236569312, 3.311810197, -1.42) · normal (0, 0, -1). Signed offset (0.142779022, 0.062162295, -0.07) · height 0.07 · inverse (-0.142779022, -0.062162295, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (5.11879029, 3.249647902, -1.35) → (5.261569312, 3.311810197, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through B · directed tangent (-0.508772927, 0.860900754, 0) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 0.000000e+0 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/02",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (6.458530261, 3.443024947, -1.35) · normal (0, 0, 1). Proposed Floor (6.455367983, 3.449349502, -1.42) · normal (0, 0, -1). Signed offset (-0.003162278, 0.006324555, -0.07) · height 0.07 · inverse (0.003162278, -0.006324555, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (6.483530261, 3.443024947, -1.35) → (6.480367983, 3.449349502, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through B · directed tangent (0.303551674, 0.952814977, 0) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 7.021667e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/02",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (6.294091822, 3.518919611, -1.35) · normal (0, 0, 1). Proposed Floor (6.436394317, 3.455674058, -1.42) · normal (0, 0, -1). Signed offset (0.142302495, -0.063245553, -0.07) · height 0.07 · inverse (-0.142302495, 0.063245553, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (6.319091822, 3.518919611, -1.35) → (6.461394317, 3.455674058, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through B · directed tangent (0.290826158, 0.956775912, 0) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 7.021667e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/01",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (7.147567595, 2.978299856, -1.35) · normal (0, 0, 1). Proposed Floor (7.148271193, 2.985335831, -1.42) · normal (0, 0, -1). Signed offset (0.000703598, 0.007035975, -0.07) · height 0.07 · inverse (-0.000703598, -0.007035975, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.172567595, 2.978299856, -1.35) → (7.173271193, 2.985335831, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through B · directed tangent (0.765446092, 0.643500023, 0) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 0.000000e+0 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/01",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (7.049063939, 3.130276926, -1.35) · normal (0, 0, 1). Proposed Floor (7.135606437, 3.000814977, -1.42) · normal (0, 0, -1). Signed offset (0.086542498, -0.129461948, -0.07) · height 0.07 · inverse (-0.086542498, 0.129461948, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.074063939, 3.130276926, -1.35) → (7.160606437, 3.000814977, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through B · directed tangent (0.756801921, 0.653644286, 0) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 8.881784e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/08",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (7.487502307, 2.170289338, -1.35) · normal (0, 0, 1). Proposed Floor (7.492029095, 2.175721483, -1.42) · normal (0, 0, -1). Signed offset (0.004526787, 0.005432145, -0.07) · height 0.07 · inverse (-0.004526787, -0.005432145, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.512502307, 2.170289338, -1.35) → (7.517029095, 2.175721483, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through B · directed tangent (0.994597658, 0.103805095, 0) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 0.000000e+0 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/08",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (7.491123737, 2.351360831, -1.35) · normal (0, 0, 1). Proposed Floor (7.49021838, 2.195639347, -1.42) · normal (0, 0, -1). Signed offset (-0.000905357, -0.155721483, -0.07) · height 0.07 · inverse (0.000905357, 0.155721483, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.516123737, 2.351360831, -1.35) → (7.51521838, 2.195639347, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through B · directed tangent (0.993125871, 0.117051287, 0) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 4.440892e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/07",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (7.269327057, 1.230026061, -1.35) · normal (0, 0, 1). Proposed Floor (7.276229741, 1.231559991, -1.42) · normal (0, 0, -1). Signed offset (0.006902685, 0.00153393, -0.07) · height 0.07 · inverse (-0.006902685, -0.00153393, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.294327057, 1.230026061, -1.35) → (7.301229741, 1.231559991, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through B · directed tangent (0.850744209, -0.525579956, 0) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 1.017536e-15 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/07",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (7.382837875, 1.371147619, -1.35) · normal (0, 0, 1). Proposed Floor (7.286967251, 1.248433221, -1.42) · normal (0, 0, -1). Signed offset (-0.095870624, -0.122714398, -0.07) · height 0.07 · inverse (0.095870624, 0.122714398, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.407837875, 1.371147619, -1.35) → (7.311967251, 1.248433221, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through B · directed tangent (0.857673271, -0.51419506, 0) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 1.017536e-15 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/06",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (6.602696527, 0.65178697, -1.35) · normal (0, 0, 1). Proposed Floor (6.609261848, 0.649160841, -1.42) · normal (0, 0, -1). Signed offset (0.006565322, -0.002626129, -0.07) · height 0.07 · inverse (-0.006565322, 0.002626129, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (6.627696527, 0.65178697, -1.35) → (6.634261848, 0.649160841, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through B · directed tangent (0.406138466, -0.913811549, 0) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 1.275549e-15 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-touch-B",
+      "door": "ROOMING/06",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (6.776021018, 0.704309543, -1.35) · normal (0, 0, 1). Proposed Floor (6.627644749, 0.657039227, -1.42) · normal (0, 0, -1). Signed offset (-0.148376269, -0.047270316, -0.07) · height 0.07 · inverse (0.148376269, 0.047270316, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (6.801021018, 0.704309543, -1.35) → (6.652644749, 0.657039227, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through B · directed tangent (0.418281137, -0.908317615, 0) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 4.965068e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-keyboard-B",
+      "door": "ROOMING/03",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (5.260851459, 3.319580484, -1.35) · normal (0, 0, 1). Proposed Floor (5.254052458, 3.321523056, -1.42) · normal (0, 0, -1). Signed offset (-0.006799001, 0.001942572, -0.07) · height 0.07 · inverse (0.006799001, -0.001942572, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (5.285851459, 3.319580484, -1.35) → (5.279052458, 3.321523056, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through B · directed tangent (-0.497254163, 0.86760492, 0) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 4.440892e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-keyboard-B",
+      "door": "ROOMING/03",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (5.09379029, 3.249647902, -1.35) · normal (0, 0, 1). Proposed Floor (5.236569312, 3.311810197, -1.42) · normal (0, 0, -1). Signed offset (0.142779022, 0.062162295, -0.07) · height 0.07 · inverse (-0.142779022, -0.062162295, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (5.11879029, 3.249647902, -1.35) → (5.261569312, 3.311810197, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through B · directed tangent (-0.508772927, 0.860900754, 0) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 0.000000e+0 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-keyboard-B",
+      "door": "ROOMING/02",
+      "arrangement": "WITHIN",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (6.458530261, 3.443024947, -1.35) · normal (0, 0, 1). Proposed Floor (6.455367983, 3.449349502, -1.42) · normal (0, 0, -1). Signed offset (-0.003162278, 0.006324555, -0.07) · height 0.07 · inverse (0.003162278, -0.006324555, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (6.483530261, 3.443024947, -1.35) → (6.480367983, 3.449349502, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.02, 0.605, -3.1) through B · directed tangent (0.303551674, 0.952814977, 0) · incidence 0.999911123 · HIT · finite margin 0.358666667 · inverse residual 7.021667e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    },
+    {
+      "owner": "synthetic-keyboard-B",
+      "door": "ROOMING/02",
+      "arrangement": "ALONGSIDE WITH",
+      "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+      "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+      "floor": "Preceding ceiling (6.294091822, 3.518919611, -1.35) · normal (0, 0, 1). Proposed Floor (6.436394317, 3.455674058, -1.42) · normal (0, 0, -1). Signed offset (0.142302495, -0.063245553, -0.07) · height 0.07 · inverse (-0.142302495, 0.063245553, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (6.319091822, 3.518919611, -1.35) → (6.461394317, 3.455674058, -1.42).",
+      "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+      "signedAddress": "PRETEND address (-0.04, 0.605, -3.1) through B · directed tangent (0.290826158, 0.956775912, 0) · incidence 0.999644634 · HIT · finite margin 0.297333333 · inverse residual 7.021667e-16 · depth -3.1",
+      "turn": 0,
+      "sameOneAfterTwoEdits": true,
+      "backToOne": true,
+      "withholdAndDryReclasp": true,
+      "preparedOneAndTwo": true,
+      "onwardRefused": true,
+      "loaded": null,
+      "actualDebit": null
+    }
+  ],
+  "circuits": [
+    {
+      "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+      "owner": "synthetic-pointer-A",
+      "circuit": true,
+      "drift": 0,
+      "firstRetained": true,
+      "foreignRefused": true,
+      "turn": 0
+    },
+    {
+      "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+      "owner": "synthetic-touch-B",
+      "circuit": true,
+      "drift": 0,
+      "firstRetained": true,
+      "foreignRefused": true,
+      "turn": 0
+    },
+    {
+      "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+      "owner": "synthetic-keyboard-B",
+      "circuit": true,
+      "drift": 0,
+      "firstRetained": true,
+      "foreignRefused": true,
+      "turn": 0
+    }
+  ],
+  "matchedRooming01": [
+    {
+      "control": "CR-293 entering",
+      "offset": [
+        0.0,
+        0.07000000000000006,
+        0.0
+      ],
+      "floor": [
+        4.148271192999836,
+        1.82,
+        -2.034664168630039
+      ],
+      "address": [
+        -0.020000000000000462,
+        0.605,
+        -3.0999999999999988
+      ],
+      "inverse": [
+        0.0,
+        -0.07000000000000006,
+        0.0
+      ],
+      "chart": "A",
+      "purchase": {
+        "loaded": null,
+        "inverse": [
+          [
+            3.5,
+            1.0,
+            -3.5
+          ],
+          [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          [
+            3,
+            1,
+            -3
+          ]
+        ],
+        "available": 1.0,
+        "chord": 0.7071067811865476,
+        "bend": 90.0,
+        "halves": [
+          {
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "actual": null,
+            "office": "human-retained",
+            "extent": 0.5,
+            "endpoints": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3.0,
+                1.0,
+                -3.5
+              ]
+            ]
+          },
+          {
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "actual": null,
+            "office": "cob-toward-finger",
+            "extent": 0.5,
+            "endpoints": [
+              [
+                3.0,
+                1.0,
+                -3.5
+              ],
+              [
+                3.5,
+                1.0,
+                -3.5
+              ]
+            ]
+          }
+        ],
+        "reservation_per_new_pocketing": 1.5
+      },
+      "change": [
+        0.02,
+        0,
+        0
+      ],
+      "outline": {
+        "clipped_uv": [
+          [
+            0.9746031746031724,
+            0.6455284552845527
+          ],
+          [
+            -1.1102230246251565e-16,
+            0.6455284552845527
+          ],
+          [
+            0.0,
+            0.9447154471544716
+          ],
+          [
+            0.9746031746031724,
+            0.9447154471544716
+          ]
+        ],
+        "extension_receives": false,
+        "first_miss": 0,
+        "rays": [
+          {
+            "signed": 1.5,
+            "result": "HIT",
+            "parameter": 3.0666666666666664,
+            "point": [
+              6.812654375384504,
+              1.323333333333333,
+              -0.3956571414323138
+            ],
+            "receiving": true,
+            "inside": true,
+            "uv": [
+              0.9746031746031724,
+              0.6455284552845527
+            ],
+            "return_residual": 4.440892098500626e-16,
+            "edge_margin": 0.0213333333333351,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.5000000000000002,
+            "result": "MISS",
+            "parameter": 3.066666666666666,
+            "point": [
+              6.230075608347823,
+              1.323333333333333,
+              0.3163835738347407
+            ],
+            "receiving": true,
+            "inside": false,
+            "uv": [
+              -0.12063492063492189,
+              0.6455284552845527
+            ],
+            "return_residual": 4.440892098500626e-16,
+            "edge_margin": -0.10133333333333436,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.5000000000000002,
+            "result": "MISS",
+            "parameter": 3.066666666666666,
+            "point": [
+              6.230075608347823,
+              1.9366666666666668,
+              0.3163835738347407
+            ],
+            "receiving": true,
+            "inside": false,
+            "uv": [
+              -0.12063492063492189,
+              0.9447154471544716
+            ],
+            "return_residual": 4.440892098500626e-16,
+            "edge_margin": -0.10133333333333436,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.5,
+            "result": "HIT",
+            "parameter": 3.0666666666666664,
+            "point": [
+              6.812654375384504,
+              1.9366666666666668,
+              -0.3956571414323138
+            ],
+            "receiving": true,
+            "inside": true,
+            "uv": [
+              0.9746031746031724,
+              0.9447154471544716
+            ],
+            "return_residual": 4.440892098500626e-16,
+            "edge_margin": 0.0213333333333351,
+            "eye_distance": -4.6,
+            "veiling": null
+          }
+        ],
+        "segment_receives": false
+      },
+      "ceiling": [
+        4.148271192999836,
+        1.75,
+        -2.034664168630039
+      ],
+      "fixed": {
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "horse": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            1,
+            -3
+          ]
+        ],
+        "signed_return": [
+          3,
+          1.63,
+          -3
+        ]
+      }
+    },
+    {
+      "control": "Station 25 matched numerically",
+      "offset": [
+        0.0,
+        0.07000000000000006,
+        0.0
+      ],
+      "floor": [
+        4.099722962413446,
+        1.82,
+        -2.022703010369624
+      ],
+      "address": [
+        -0.06000000000000072,
+        0.625,
+        -3.129999999999999
+      ],
+      "inverse": [
+        0.0,
+        -0.07000000000000006,
+        0.0
+      ],
+      "chart": "A",
+      "purchase": {
+        "loaded": null,
+        "inverse": [
+          [
+            3.5,
+            1.0,
+            -3.5
+          ],
+          [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          [
+            3,
+            1,
+            -3
+          ]
+        ],
+        "available": 1.0,
+        "chord": 0.7071067811865476,
+        "bend": 90.0,
+        "halves": [
+          {
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "actual": null,
+            "office": "human-retained",
+            "extent": 0.5,
+            "endpoints": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3.0,
+                1.0,
+                -3.5
+              ]
+            ]
+          },
+          {
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "actual": null,
+            "office": "cob-toward-finger",
+            "extent": 0.5,
+            "endpoints": [
+              [
+                3.0,
+                1.0,
+                -3.5
+              ],
+              [
+                3.5,
+                1.0,
+                -3.5
+              ]
+            ]
+          }
+        ],
+        "reservation_per_new_pocketing": 1.5
+      },
+      "change": [
+        0.06,
+        0.02,
+        0.03
+      ],
+      "outline": {
+        "clipped_uv": [
+          [
+            0.835276967930027,
+            0.6730048116807698
+          ],
+          [
+            -1.1102230246251565e-16,
+            0.6730048116807698
+          ],
+          [
+            0.0,
+            0.9782976605276259
+          ],
+          [
+            0.835276967930027,
+            0.9782976605276259
+          ]
+        ],
+        "extension_receives": false,
+        "first_miss": 0,
+        "rays": [
+          {
+            "signed": 1.4699999999999998,
+            "result": "HIT",
+            "parameter": 3.1292517006802725,
+            "point": [
+              6.738544015224056,
+              1.379659863945578,
+              -0.3050778123473208
+            ],
+            "receiving": true,
+            "inside": true,
+            "uv": [
+              0.835276967930027,
+              0.6730048116807698
+            ],
+            "return_residual": 4.440892098500626e-16,
+            "edge_margin": 0.13836734693877722,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.47,
+            "result": "MISS",
+            "parameter": 3.129251700680272,
+            "point": [
+              6.144075885594789,
+              1.379659863945578,
+              0.42149434608844905
+            ],
+            "receiving": true,
+            "inside": false,
+            "uv": [
+              -0.2823129251700699,
+              0.6730048116807698
+            ],
+            "return_residual": 0.0,
+            "edge_margin": -0.23714285714285865,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.47,
+            "result": "MISS",
+            "parameter": 3.129251700680272,
+            "point": [
+              6.144075885594789,
+              2.005510204081633,
+              0.42149434608844905
+            ],
+            "receiving": true,
+            "inside": false,
+            "uv": [
+              -0.2823129251700699,
+              0.9782976605276259
+            ],
+            "return_residual": 2.220446049250313e-16,
+            "edge_margin": -0.23714285714285865,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.4699999999999998,
+            "result": "HIT",
+            "parameter": 3.1292517006802725,
+            "point": [
+              6.738544015224056,
+              2.005510204081633,
+              -0.3050778123473208
+            ],
+            "receiving": true,
+            "inside": true,
+            "uv": [
+              0.835276967930027,
+              0.9782976605276259
+            ],
+            "return_residual": 4.440892098500626e-16,
+            "edge_margin": 0.04448979591836677,
+            "eye_distance": -4.6,
+            "veiling": null
+          }
+        ],
+        "segment_receives": false
+      },
+      "ceiling": [
+        4.099722962413446,
+        1.75,
+        -2.022703010369624
+      ],
+      "fixed": {
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "horse": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            1,
+            -3
+          ]
+        ],
+        "signed_return": [
+          3,
+          1.63,
+          -3
+        ]
+      }
+    },
+    {
+      "control": "Station 30 exact adverse",
+      "offset": [
+        0.0,
+        0.07000000000000006,
+        0.0
+      ],
+      "floor": [
+        4.117312901031703,
+        1.82,
+        -2.0599936802403294
+      ],
+      "address": [
+        -0.020000000000000906,
+        0.635,
+        -3.1399999999999997
+      ],
+      "inverse": [
+        0.0,
+        -0.07000000000000006,
+        0.0
+      ],
+      "chart": "A",
+      "purchase": {
+        "loaded": null,
+        "inverse": [
+          [
+            3.5,
+            1.0,
+            -3.5
+          ],
+          [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          [
+            3,
+            1,
+            -3
+          ]
+        ],
+        "available": 1.0,
+        "chord": 0.7071067811865476,
+        "bend": 90.0,
+        "halves": [
+          {
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "actual": null,
+            "office": "human-retained",
+            "extent": 0.5,
+            "endpoints": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3.0,
+                1.0,
+                -3.5
+              ]
+            ]
+          },
+          {
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "actual": null,
+            "office": "cob-toward-finger",
+            "extent": 0.5,
+            "endpoints": [
+              [
+                3.0,
+                1.0,
+                -3.5
+              ],
+              [
+                3.5,
+                1.0,
+                -3.5
+              ]
+            ]
+          }
+        ],
+        "reservation_per_new_pocketing": 1.5
+      },
+      "change": [
+        0.02,
+        0.03,
+        0.04
+      ],
+      "outline": {
+        "clipped_uv": [
+          [
+            0.9876060013046275,
+            0.687537587704644
+          ],
+          [
+            0.0,
+            0.687537587704644
+          ],
+          [
+            0.0,
+            0.99492148346141
+          ],
+          [
+            0.9876060013046275,
+            0.99492148346141
+          ]
+        ],
+        "extension_receives": false,
+        "first_miss": 0,
+        "rays": [
+          {
+            "signed": 1.4599999999999997,
+            "result": "HIT",
+            "parameter": 3.1506849315068495,
+            "point": [
+              6.819570835632427,
+              1.4094520547945202,
+              -0.40411059284644235
+            ],
+            "receiving": true,
+            "inside": true,
+            "uv": [
+              0.9876060013046275,
+              0.687537587704644
+            ],
+            "return_residual": 0.0,
+            "edge_margin": 0.010410958904112824,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.46,
+            "result": "MISS",
+            "parameter": 3.150684931506849,
+            "point": [
+              6.221031006485152,
+              1.4094520547945202,
+              0.3274380872224496
+            ],
+            "receiving": true,
+            "inside": false,
+            "uv": [
+              -0.13763861709067512,
+              0.687537587704644
+            ],
+            "return_residual": 4.440892098500626e-16,
+            "edge_margin": -0.11561643835616707,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.46,
+            "result": "MISS",
+            "parameter": 3.150684931506849,
+            "point": [
+              6.221031006485152,
+              2.0395890410958906,
+              0.3274380872224496
+            ],
+            "receiving": true,
+            "inside": false,
+            "uv": [
+              -0.13763861709067512,
+              0.99492148346141
+            ],
+            "return_residual": 4.440892098500626e-16,
+            "edge_margin": -0.11561643835616707,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.4599999999999997,
+            "result": "HIT",
+            "parameter": 3.1506849315068495,
+            "point": [
+              6.819570835632427,
+              2.0395890410958906,
+              -0.40411059284644235
+            ],
+            "receiving": true,
+            "inside": true,
+            "uv": [
+              0.9876060013046275,
+              0.99492148346141
+            ],
+            "return_residual": 0.0,
+            "edge_margin": 0.010410958904109258,
+            "eye_distance": -4.6,
+            "veiling": null
+          }
+        ],
+        "segment_receives": false
+      },
+      "ceiling": [
+        4.117312901031703,
+        1.75,
+        -2.0599936802403294
+      ],
+      "fixed": {
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "horse": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            1,
+            -3
+          ]
+        ],
+        "signed_return": [
+          3,
+          1.63,
+          -3
+        ]
+      }
+    },
+    {
+      "control": "CR-293 entering",
+      "offset": [
+        0.0,
+        0.0,
+        -0.07000000000000006
+      ],
+      "floor": [
+        7.148271192999836,
+        2.9853358313699605,
+        -1.4200000000000002
+      ],
+      "address": [
+        -0.020000000000000462,
+        0.605,
+        -3.0999999999999988
+      ],
+      "inverse": [
+        0.0,
+        0.0,
+        0.07000000000000006
+      ],
+      "chart": "B",
+      "purchase": {
+        "loaded": null,
+        "inverse": [
+          [
+            6.5,
+            1.5199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.0,
+            1.5199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "available": 1.0,
+        "chord": 0.7071067811865476,
+        "bend": 90.0,
+        "halves": [
+          {
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "actual": null,
+            "office": "human-retained",
+            "extent": 0.5,
+            "endpoints": [
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.0,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ]
+          },
+          {
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "actual": null,
+            "office": "cob-toward-finger",
+            "extent": 0.5,
+            "endpoints": [
+              [
+                6.0,
+                1.5199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.5,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ]
+          }
+        ],
+        "reservation_per_new_pocketing": 1.5
+      },
+      "change": [
+        0.02,
+        0,
+        0
+      ],
+      "outline": {
+        "clipped_uv": [
+          [
+            0.9746031746031724,
+            0.6455284552845527
+          ],
+          [
+            0.0,
+            0.6455284552845527
+          ],
+          [
+            0.0,
+            0.9447154471544716
+          ],
+          [
+            0.9746031746031724,
+            0.9447154471544716
+          ]
+        ],
+        "extension_receives": false,
+        "first_miss": 0,
+        "rays": [
+          {
+            "signed": 1.5,
+            "result": "HIT",
+            "parameter": 3.0666666666666664,
+            "point": [
+              9.812654375384504,
+              4.624342858567686,
+              -0.9233333333333331
+            ],
+            "receiving": true,
+            "inside": true,
+            "uv": [
+              0.9746031746031724,
+              0.6455284552845527
+            ],
+            "return_residual": 4.440892098500626e-16,
+            "edge_margin": 0.0213333333333351,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.5,
+            "result": "MISS",
+            "parameter": 3.0666666666666664,
+            "point": [
+              9.230075608347823,
+              5.336383573834739,
+              -0.9233333333333331
+            ],
+            "receiving": true,
+            "inside": false,
+            "uv": [
+              -0.12063492063492148,
+              0.6455284552845527
+            ],
+            "return_residual": 0.0,
+            "edge_margin": -0.10133333333333402,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.5,
+            "result": "MISS",
+            "parameter": 3.0666666666666664,
+            "point": [
+              9.230075608347823,
+              5.336383573834739,
+              -1.5366666666666668
+            ],
+            "receiving": true,
+            "inside": false,
+            "uv": [
+              -0.12063492063492148,
+              0.9447154471544716
+            ],
+            "return_residual": 0.0,
+            "edge_margin": -0.10133333333333402,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.5,
+            "result": "HIT",
+            "parameter": 3.0666666666666664,
+            "point": [
+              9.812654375384504,
+              4.624342858567686,
+              -1.5366666666666668
+            ],
+            "receiving": true,
+            "inside": true,
+            "uv": [
+              0.9746031746031724,
+              0.9447154471544716
+            ],
+            "return_residual": 4.440892098500626e-16,
+            "edge_margin": 0.0213333333333351,
+            "eye_distance": -4.6,
+            "veiling": null
+          }
+        ],
+        "segment_receives": false
+      },
+      "ceiling": [
+        7.148271192999836,
+        2.9853358313699605,
+        -1.35
+      ],
+      "fixed": {
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "horse": [
+          [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "signed_return": [
+          3.0,
+          1.63,
+          -3.0
+        ]
+      }
+    },
+    {
+      "control": "Station 25 matched numerically",
+      "offset": [
+        0.0,
+        0.0,
+        -0.07000000000000006
+      ],
+      "floor": [
+        7.099722962413446,
+        2.9972969896303754,
+        -1.4200000000000002
+      ],
+      "address": [
+        -0.06000000000000072,
+        0.625,
+        -3.129999999999999
+      ],
+      "inverse": [
+        0.0,
+        0.0,
+        0.07000000000000006
+      ],
+      "chart": "B",
+      "purchase": {
+        "loaded": null,
+        "inverse": [
+          [
+            6.5,
+            1.5199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.0,
+            1.5199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "available": 1.0,
+        "chord": 0.7071067811865476,
+        "bend": 90.0,
+        "halves": [
+          {
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "actual": null,
+            "office": "human-retained",
+            "extent": 0.5,
+            "endpoints": [
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.0,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ]
+          },
+          {
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "actual": null,
+            "office": "cob-toward-finger",
+            "extent": 0.5,
+            "endpoints": [
+              [
+                6.0,
+                1.5199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.5,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ]
+          }
+        ],
+        "reservation_per_new_pocketing": 1.5
+      },
+      "change": [
+        0.06,
+        0.02,
+        0.03
+      ],
+      "outline": {
+        "clipped_uv": [
+          [
+            0.835276967930027,
+            0.6730048116807698
+          ],
+          [
+            -1.1102230246251565e-16,
+            0.6730048116807698
+          ],
+          [
+            0.0,
+            0.9782976605276259
+          ],
+          [
+            0.835276967930027,
+            0.9782976605276259
+          ]
+        ],
+        "extension_receives": false,
+        "first_miss": 0,
+        "rays": [
+          {
+            "signed": 1.4699999999999998,
+            "result": "HIT",
+            "parameter": 3.1292517006802725,
+            "point": [
+              9.738544015224056,
+              4.714922187652679,
+              -0.979659863945578
+            ],
+            "receiving": true,
+            "inside": true,
+            "uv": [
+              0.835276967930027,
+              0.6730048116807698
+            ],
+            "return_residual": 4.440892098500626e-16,
+            "edge_margin": 0.13836734693877722,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.4699999999999998,
+            "result": "MISS",
+            "parameter": 3.1292517006802725,
+            "point": [
+              9.14407588559479,
+              5.441494346088449,
+              -0.979659863945578
+            ],
+            "receiving": true,
+            "inside": false,
+            "uv": [
+              -0.2823129251700693,
+              0.6730048116807698
+            ],
+            "return_residual": 4.440892098500626e-16,
+            "edge_margin": -0.2371428571428581,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.4699999999999998,
+            "result": "MISS",
+            "parameter": 3.1292517006802725,
+            "point": [
+              9.14407588559479,
+              5.441494346088449,
+              -1.6055102040816331
+            ],
+            "receiving": true,
+            "inside": false,
+            "uv": [
+              -0.2823129251700693,
+              0.9782976605276259
+            ],
+            "return_residual": 4.440892098500626e-16,
+            "edge_margin": -0.2371428571428581,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.4699999999999998,
+            "result": "HIT",
+            "parameter": 3.1292517006802725,
+            "point": [
+              9.738544015224056,
+              4.714922187652679,
+              -1.6055102040816331
+            ],
+            "receiving": true,
+            "inside": true,
+            "uv": [
+              0.835276967930027,
+              0.9782976605276259
+            ],
+            "return_residual": 4.440892098500626e-16,
+            "edge_margin": 0.04448979591836677,
+            "eye_distance": -4.6,
+            "veiling": null
+          }
+        ],
+        "segment_receives": false
+      },
+      "ceiling": [
+        7.099722962413446,
+        2.9972969896303754,
+        -1.35
+      ],
+      "fixed": {
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "horse": [
+          [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "signed_return": [
+          3.0,
+          1.63,
+          -3.0
+        ]
+      }
+    },
+    {
+      "control": "Station 30 exact adverse",
+      "offset": [
+        0.0,
+        0.0,
+        -0.07000000000000006
+      ],
+      "floor": [
+        7.117312901031703,
+        2.96000631975967,
+        -1.4200000000000002
+      ],
+      "address": [
+        -0.020000000000000906,
+        0.635,
+        -3.1399999999999997
+      ],
+      "inverse": [
+        0.0,
+        0.0,
+        0.07000000000000006
+      ],
+      "chart": "B",
+      "purchase": {
+        "loaded": null,
+        "inverse": [
+          [
+            6.5,
+            1.5199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.0,
+            1.5199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "available": 1.0,
+        "chord": 0.7071067811865476,
+        "bend": 90.0,
+        "halves": [
+          {
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "actual": null,
+            "office": "human-retained",
+            "extent": 0.5,
+            "endpoints": [
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.0,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ]
+          },
+          {
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "actual": null,
+            "office": "cob-toward-finger",
+            "extent": 0.5,
+            "endpoints": [
+              [
+                6.0,
+                1.5199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.5,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ]
+          }
+        ],
+        "reservation_per_new_pocketing": 1.5
+      },
+      "change": [
+        0.02,
+        0.03,
+        0.04
+      ],
+      "outline": {
+        "clipped_uv": [
+          [
+            0.9876060013046275,
+            0.687537587704644
+          ],
+          [
+            0.0,
+            0.687537587704644
+          ],
+          [
+            0.0,
+            0.99492148346141
+          ],
+          [
+            0.9876060013046275,
+            0.99492148346141
+          ]
+        ],
+        "extension_receives": false,
+        "first_miss": 0,
+        "rays": [
+          {
+            "signed": 1.4599999999999997,
+            "result": "HIT",
+            "parameter": 3.1506849315068495,
+            "point": [
+              9.819570835632426,
+              4.615889407153557,
+              -1.0094520547945203
+            ],
+            "receiving": true,
+            "inside": true,
+            "uv": [
+              0.9876060013046275,
+              0.687537587704644
+            ],
+            "return_residual": 0.0,
+            "edge_margin": 0.010410958904112824,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.46,
+            "result": "MISS",
+            "parameter": 3.150684931506849,
+            "point": [
+              9.221031006485152,
+              5.347438087222448,
+              -1.0094520547945203
+            ],
+            "receiving": true,
+            "inside": false,
+            "uv": [
+              -0.1376386170906743,
+              0.687537587704644
+            ],
+            "return_residual": 4.440892098500626e-16,
+            "edge_margin": -0.11561643835616638,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.46,
+            "result": "MISS",
+            "parameter": 3.150684931506849,
+            "point": [
+              9.221031006485152,
+              5.347438087222448,
+              -1.6395890410958907
+            ],
+            "receiving": true,
+            "inside": false,
+            "uv": [
+              -0.1376386170906743,
+              0.99492148346141
+            ],
+            "return_residual": 4.440892098500626e-16,
+            "edge_margin": -0.11561643835616638,
+            "eye_distance": -4.6,
+            "veiling": null
+          },
+          {
+            "signed": 1.4599999999999997,
+            "result": "HIT",
+            "parameter": 3.1506849315068495,
+            "point": [
+              9.819570835632426,
+              4.615889407153557,
+              -1.6395890410958907
+            ],
+            "receiving": true,
+            "inside": true,
+            "uv": [
+              0.9876060013046275,
+              0.99492148346141
+            ],
+            "return_residual": 0.0,
+            "edge_margin": 0.010410958904109258,
+            "eye_distance": -4.6,
+            "veiling": null
+          }
+        ],
+        "segment_receives": false
+      },
+      "ceiling": [
+        7.117312901031703,
+        2.96000631975967,
+        -1.35
+      ],
+      "fixed": {
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "horse": [
+          [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "signed_return": [
+          3.0,
+          1.63,
+          -3.0
+        ]
+      }
+    }
+  ],
+  "firstUnattempted": "Actual movement to a fitted Floor with the exact File and a qualified preceding Loop.",
+  "ACTUAL": {
+    "support": null,
+    "carriedLoop": null,
+    "firstPinning": null,
+    "childFiling": null,
+    "materialTurn": 0
+  }
+}
