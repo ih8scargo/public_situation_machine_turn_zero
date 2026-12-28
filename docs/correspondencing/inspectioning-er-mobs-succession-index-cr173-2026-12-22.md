@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+[Station 30 · Independent TWO PUFFINGS Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/468fdeca081fd4ba7f72e39b2b5836d3f1c021e6/docs/correspondencing/inspectioning-er-mobs-cr292-puffings-worked-return.md) · [Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/468fdeca081fd4ba7f72e39b2b5836d3f1c021e6/docs/architecture/constitutional-invariants/rounds/independent-cr292-puffings/return.json) · FOR Gobbs and Human · 6f27bdfb · 16 frame closures and 20 ordinary Card faces. Y 60→120 passes above equator. POOFING grant, six THROUGH addresses and material support HELD. AT REST YELLOW · TURN ZERO.
+
 [Station 30 · CR-292 TWO PUFFINGS · continuing Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c06f5fc5495d34eb432ab2a52170a2a64bab52fa/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-puffings-station-30.md)
 
 [Station 30 · Independent conjoint FIVE Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/67777e2834f1ec275bc4c474320985834844b220/docs/correspondencing/inspectioning-er-mobs-cr292-conjoint-five-worked-return.md) · [Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/67777e2834f1ec275bc4c474320985834844b220/docs/architecture/constitutional-invariants/rounds/independent-cr292-conjoint-five/return.json) · Served b53f38bd. Original /01 P recovered on both charts. Valve hit, Collar parallel. Card TWO withdrawal verified both directions. Material support HELD.
