@@ -1,0 +1,37 @@
+# CR-293 DRAWBRIDGE · EARLINE FROM HERE · Head A · Station 27
+
+**AT REST YELLOW · TURN ZERO · TOWARD Gobbs 28 and Medium XXXVII 6b3244c6 at 32.** Received the Human’s Drawbridge charge. This adds the A witness to the ROUNDABOUT Return through the existing Engineering entrance and live governing AGENTS blob `c9bc20a032c235f3db411e3c1671ece7ea894244`. The local Cloud replay served the sealed `0f060a2fe4777e528f7a036c986ec5180991afe2` on `/machine/at-rest`. The seal is `1a5fa45cc615029a5013615e4c091954829fb37b` and immediate backout is `9f79a063ed02c470a9c7cd60a6479abac827c913`. [Charge §27](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/74b749aec5edd5c29ea6d63c05949a4472a90f4c/docs/correspondencing/cr293-drawbridge-oag-new-step-bellows-all-eight-2026-12-28.md#s27) · [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8152406714) · [Prior A Return](earline-head-cr293-roundabout-gallery-delta.md) · [Exact seal](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1a5fa45cc615029a5013615e4c091954829fb37b/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-roundabout-gallery-return.md)
+
+## A · original FIRST TOUCH and the two prepared marks
+
+A synthetic owner retained the signed Seat registration and prepared I/TWO Bar on the original FIRST TOUCH. The fixture saved authored I to the owner’s `garden-notes` File at TURN ZERO and verified the original Touch record was identical. The prepared Bar’s authored occurrence remained NIL. Under **AT REST · Inaugural Holding**, Taking Hold, the prepared Purchase, each independent SQUEEZE, Withhold, renewed Hold and BACK retained FIRST TOUCH, the FIRST receipt and the original standing COB source. A stale occasion and a foreign scope/receiver packet were refused by the existing signed Holding operation. On separate ordinary reentry, the NINTH Understage **RE-CLASP without material** confirmed the retained Holding at TURN ZERO. [Signed and observed operands](earline-head-cr293-drawbridge-oag-operands.json)
+
+- The prepared Holding tip from `ResponsiveApproach.cob_base/2` in A was `(5.321871898, 2.15, −0.600286629)`. Its pointer election was false and the actual mark stayed NIL.
+- The A `ROOMING/01` prepared Bar preview at `[0.125, −0.10]` displayed `(4.137189532, 1.61, −2.021119916)`. BACK restored its exact entering Bar origin `(4.160935949, 1.63, −2.050143315)`.
+- Ordinary Gallery at TWO, Seated Camera, Pocket TWO displayed its own prepared COB mark `(3, .52, −2.5)`, signed Camera-course depth `.474341649`, lateral residual `1.121204709`, and same-occurrence Netting and Macaroni Tunnel NIL. PRETEND THROUGH drew the comparison across the occluding stock. Restore cleared the drawing and returned focus. Neither action moved that mark. Gallery withholding and BACK retained the original FIRST TOUCH and FIRST receipt. [Ordinary Gallery source](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f060a2fe4777e528f7a036c986ec5180991afe2/assets/js/at-rest-gallery-course.mjs)
+
+## Prospective appointment and apparent miss
+
+The live panel read 1.17 numerically, 1.23 THROUGH the SIXTH and 1.32 THROUGHBY the SEVENTH UP OVER ACROSS 1.23. The ordinary panel stops at a prepared Camera/COB comparison. It has no Drawbridge candidate input connecting a prospective OAG mark to this Holding. The literal `through the SEVENTH` UI wording remains visible on this cut. The Human has the election of the prospective mark within the region and the open wording of 1.17.
+
+For a detached decimal comparison, I chose 1.30 as an interior test and subtracted the fixed prepared Collar midpoint 1.275. This is a scalar displacement in the trial chart. The apparent miss from the actual COB mark remains NIL. Outside refusals in this table are numerical bounds checks. Stale and foreign refusals above were ordinary Holding guards. [Human appointment and checked values](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/74b749aec5edd5c29ea6d63c05949a4472a90f4c/docs/correspondencing/cr293-drawbridge-oag-new-step-bellows-all-eight-2026-12-28.md#one--human-appointmenting)
+
+| Prospective scalar | Difference from 1.275 | Inverse to 1.275 |
+| --- | ---: | ---: |
+| 1.169 | Below the trial bounds | — |
+| 1.170 | −.105 | +.105 |
+| 1.230 | −.045 | +.045 |
+| 1.275 | .000 | .000 |
+| 1.300 | +.025 | −.025 |
+| 1.320 | +.045 | −.045 |
+| 1.321 | Above the trial bounds | — |
+
+The reciprocal test traversed the accepted rows from 1.320 back to 1.170. Each accepted displacement and inverse summed to zero. The five native Stations independently give trial UP `[0,.0375,.0500,.0375,0]`, with the returning order `28→27→26→25→24`. Native evidence here is five samples. Between-station geometry, a mounted hinge law and an installed correspondence from the sum .125 remain open. The first actual mounted receiver failure remains **27→28**, at the missing directed receiver and same-occurrence support. For the ordinary Drawbridge, the first earlier missing join is the signed owner-local prospective mark alongside the protected COB source. [Native Stations source](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f060a2fe4777e528f7a036c986ec5180991afe2/lib/public_situation_machine_turn_zero/architecture/at_rest_five_stations.ex)
+
+## HALF and Glass boundaries from A
+
+The native prepared HALF comparison has order `half-here → half-across` and common A endpoint `(3,1,−3.5)`. Forward is `(3,1,−3) → (3,1,−3.5) → (3.5,1,−3.5)`. Swapping order and reversing each arm gives the exact inverse. The two source IDs contribute .5 each to developed ONE. The chord is .707106781. The projected ONE, actual carried HALF and first supported curved Road receipt are NIL in this witness. The inherited Sailcloth Purchase remains on its prior source, independent of the prepared HALF comparison. [Prepared HALF source](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f060a2fe4777e528f7a036c986ec5180991afe2/lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex) · [Glass Return source](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f060a2fe4777e528f7a036c986ec5180991afe2/lib/public_situation_machine_turn_zero/architecture/at_rest_glass_return.ex)
+
+The inherited Macaroni source supplies four finite .62 planes at 0°, 12°, 24° and 36°. The prepared Monitor Glass reader independently supplies NEAR and REAR faces and its signed sight courses. A common owner/occasion incident point, Glass face and signed transform tying those sources to the three actual elevation offices and independent YT PRETEND remain open. The inherited two 24/36 comparisons, .009, .009625, .01 and both .005s keep their respective sources. [Signed Bellows source](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f060a2fe4777e528f7a036c986ec5180991afe2/docs/architecture/constitutional-invariants/round-twelve-geometry.md#bellows-inherited-dress-and-groundward-distinction)
+
+**Toward 28 and 32.** The smallest A join is one ordinary row with the retained FIRST TOUCH and owner, authored I plus prepared Bar occurrence NIL, a named Camera and finite face, the COB’s protected mark source, and a separately elected prospective coordinate. That row can expose displacement, signed apparent miss where supported, and exact BACK while retaining the original. The mounted 27→28 receiver, consequential STEP, SOUNDING, material LOCK, TURN, acceptance and release stay held.

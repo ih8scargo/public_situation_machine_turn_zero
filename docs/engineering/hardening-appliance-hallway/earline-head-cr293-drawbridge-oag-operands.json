@@ -1,0 +1,461 @@
+{
+  "ordinary": {
+    "build": "0f060a2fe4777e528f7a036c986ec5180991afe2",
+    "chart": "A",
+    "turn": 0,
+    "retained": "Original FIRST TOUCH, paired registrations and FIRST receipt",
+    "preparedHoldingMark": {
+      "tip": [
+        5.321871897609963,
+        2.15,
+        -0.6002866292282119
+      ],
+      "pointerElected": false
+    },
+    "actualMark": null,
+    "authoredBarOccurrence": null,
+    "bar": {
+      "point": [
+        4.137189531670334,
+        1.6099999999999999,
+        -2.021119915893981
+      ],
+      "exactBack": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ]
+    },
+    "stale": "Recover your current, unrelinquished FIRST TOUCH and the same Holding.",
+    "foreign": "Recover the current signed occasion and Holding.",
+    "roundabout": {
+      "mark": "Prepared COB mark (3, 0.52, -2.5) · signed Camera-course depth 0.474341649 · lateral residual 1.121204709. Same-occurrence Netting and Macaroni Tunnel join NIL.",
+      "angles": "1.23 through the SIXTH. 1.32 through the SEVENTH, UP OVER ACROSS 1.23. The 0.15 interval retains 1.17 numerically. The detached 0.13 rise is separate from the Wall hinge trial. A physical Wall-to-Floor fit remains open.",
+      "controls": [
+        "Regard opposite ROOMING",
+        "Regard first 135° flank",
+        "Regard second 135° flank",
+        "Comparison Camera SeatedTable",
+        "Sightline target Pocket ONEPocket TWO",
+        "PRETEND THROUGH",
+        "Restore material sightline",
+        "Prepared Station",
+        "Civic Letter"
+      ]
+    },
+    "bothSqueezes": true,
+    "withhold": true,
+    "renewedHold": true,
+    "restoreFocus": true,
+    "exactBarBack": true,
+    "dryReclasp": "PRETEND · RE-CLASPING · AT REST. Material standing retained. No TURN."
+  },
+  "ownerLocalFile": {
+    "character": "I",
+    "revision": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c"
+  },
+  "detachedScalar": {
+    "scope": "Decimal trial. Residual from the prepared Collar midpoint, separate from all actual COB marks and Camera residuals.",
+    "preparedReference": "1.275",
+    "forward": [
+      {
+        "trial": "1.169",
+        "bounded": false,
+        "fromPreparedMidpoint": null,
+        "inverseToPreparedMidpoint": null,
+        "actualCobResidual": null
+      },
+      {
+        "trial": "1.17",
+        "bounded": true,
+        "fromPreparedMidpoint": "-0.105",
+        "inverseToPreparedMidpoint": "+0.105",
+        "actualCobResidual": null
+      },
+      {
+        "trial": "1.23",
+        "bounded": true,
+        "fromPreparedMidpoint": "-0.045",
+        "inverseToPreparedMidpoint": "+0.045",
+        "actualCobResidual": null
+      },
+      {
+        "trial": "1.275",
+        "bounded": true,
+        "fromPreparedMidpoint": "0.000",
+        "inverseToPreparedMidpoint": "0.000",
+        "actualCobResidual": null
+      },
+      {
+        "trial": "1.30",
+        "bounded": true,
+        "fromPreparedMidpoint": "+0.025",
+        "inverseToPreparedMidpoint": "-0.025",
+        "actualCobResidual": null
+      },
+      {
+        "trial": "1.32",
+        "bounded": true,
+        "fromPreparedMidpoint": "+0.045",
+        "inverseToPreparedMidpoint": "-0.045",
+        "actualCobResidual": null
+      },
+      {
+        "trial": "1.321",
+        "bounded": false,
+        "fromPreparedMidpoint": null,
+        "inverseToPreparedMidpoint": null,
+        "actualCobResidual": null
+      }
+    ],
+    "reverseAcceptedTrialOrder": [
+      "1.32",
+      "1.30",
+      "1.275",
+      "1.23",
+      "1.17"
+    ],
+    "interiorTrialElectedByHeadA": "1.30",
+    "humanParticularization": null,
+    "stepReceipt": null
+  },
+  "native": {
+    "A": {
+      "stations": {
+        "rows": [
+          {
+            "station": 24,
+            "id": "cb:yt-pipe/station/24",
+            "reference": [
+              1.7,
+              3.6,
+              -3.0000000000000004
+            ],
+            "trial": [
+              1.7,
+              3.6,
+              -3.0000000000000004
+            ],
+            "signed_up": 0.0,
+            "native_inverse": [
+              1.7,
+              3.6,
+              -3.0000000000000004
+            ]
+          },
+          {
+            "station": 25,
+            "id": "cb:yt-pipe/station/25",
+            "reference": [
+              1.7249791354758004,
+              3.6,
+              -2.746382581379033
+            ],
+            "trial": [
+              1.7249791354758004,
+              3.6375,
+              -2.746382581379033
+            ],
+            "signed_up": 0.03750000000000009,
+            "native_inverse": [
+              1.7249791354758004,
+              3.6,
+              -2.746382581379033
+            ]
+          },
+          {
+            "station": 26,
+            "id": "cb:yt-pipe/station/26",
+            "reference": [
+              1.7989566077353274,
+              3.6,
+              -2.502511537925383
+            ],
+            "trial": [
+              1.7989566077353274,
+              3.65,
+              -2.502511537925383
+            ],
+            "signed_up": 0.04999999999999982,
+            "native_inverse": [
+              1.7989566077353274,
+              3.6,
+              -2.502511537925383
+            ]
+          },
+          {
+            "station": 27,
+            "id": "cb:yt-pipe/station/27",
+            "reference": [
+              1.9190895040066909,
+              3.6,
+              -2.2777586970745176
+            ],
+            "trial": [
+              1.9190895040066909,
+              3.6375,
+              -2.2777586970745176
+            ],
+            "signed_up": 0.03750000000000009,
+            "native_inverse": [
+              1.9190895040066909,
+              3.6,
+              -2.2777586970745176
+            ]
+          },
+          {
+            "station": 28,
+            "id": "cb:yt-pipe/station/28",
+            "reference": [
+              2.0807611844574883,
+              3.6,
+              -2.0807611844574883
+            ],
+            "trial": [
+              2.0807611844574883,
+              3.6,
+              -2.0807611844574883
+            ],
+            "signed_up": 0.0,
+            "native_inverse": [
+              2.0807611844574883,
+              3.6,
+              -2.0807611844574883
+            ]
+          }
+        ],
+        "trial_source": "docs/architecture/inspectioning/one-working-machine/register.json#/deformationTrial",
+        "first_missing": "Station 27 to 28 requires the directed mounted receiver, same-occurrence support and eligible LOCK.",
+        "return_order": [
+          28,
+          27,
+          26,
+          25,
+          24
+        ]
+      },
+      "half": {
+        "points": [
+          [
+            3,
+            1,
+            -3
+          ],
+          [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          [
+            3.5,
+            1.0,
+            -3.5
+          ]
+        ],
+        "chart": "A",
+        "chord": 0.7071067811865476,
+        "developed": 1.0,
+        "order": [
+          {
+            "id": "half-here",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "office": "HALF FOR HERE"
+          },
+          {
+            "id": "half-across",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+          }
+        ],
+        "inverse": [
+          [
+            3.5,
+            1.0,
+            -3.5
+          ],
+          [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          [
+            3,
+            1,
+            -3
+          ]
+        ],
+        "projectedOne": null,
+        "firstSupportedRoadReceipt": null
+      }
+    },
+    "B": {
+      "stations": {
+        "rows": [
+          {
+            "station": 24,
+            "id": "cb:yt-pipe/station/24",
+            "reference": [
+              4.7,
+              2.019999999999999,
+              -3.2
+            ],
+            "trial": [
+              4.7,
+              2.019999999999999,
+              -3.2
+            ],
+            "signed_up": 0.0,
+            "native_inverse": [
+              1.7000000000000002,
+              3.6,
+              -3.0000000000000004
+            ]
+          },
+          {
+            "station": 25,
+            "id": "cb:yt-pipe/station/25",
+            "reference": [
+              4.724979135475801,
+              2.2736174186209666,
+              -3.2
+            ],
+            "trial": [
+              4.724979135475801,
+              2.2736174186209666,
+              -3.2375000000000003
+            ],
+            "signed_up": 0.03750000000000009,
+            "native_inverse": [
+              1.7249791354758006,
+              3.6,
+              -2.746382581379033
+            ]
+          },
+          {
+            "station": 26,
+            "id": "cb:yt-pipe/station/26",
+            "reference": [
+              4.798956607735327,
+              2.5174884620746165,
+              -3.2
+            ],
+            "trial": [
+              4.798956607735327,
+              2.5174884620746165,
+              -3.25
+            ],
+            "signed_up": 0.04999999999999982,
+            "native_inverse": [
+              1.7989566077353274,
+              3.6,
+              -2.502511537925383
+            ]
+          },
+          {
+            "station": 27,
+            "id": "cb:yt-pipe/station/27",
+            "reference": [
+              4.919089504006691,
+              2.742241302925482,
+              -3.2
+            ],
+            "trial": [
+              4.919089504006691,
+              2.742241302925482,
+              -3.2375000000000003
+            ],
+            "signed_up": 0.03750000000000009,
+            "native_inverse": [
+              1.919089504006691,
+              3.6,
+              -2.2777586970745176
+            ]
+          },
+          {
+            "station": 28,
+            "id": "cb:yt-pipe/station/28",
+            "reference": [
+              5.080761184457488,
+              2.9392388155425113,
+              -3.2
+            ],
+            "trial": [
+              5.080761184457488,
+              2.9392388155425113,
+              -3.2
+            ],
+            "signed_up": 0.0,
+            "native_inverse": [
+              2.0807611844574883,
+              3.6,
+              -2.0807611844574883
+            ]
+          }
+        ],
+        "trial_source": "docs/architecture/inspectioning/one-working-machine/register.json#/deformationTrial",
+        "first_missing": "Station 27 to 28 requires the directed mounted receiver, same-occurrence support and eligible LOCK.",
+        "return_order": [
+          28,
+          27,
+          26,
+          25,
+          24
+        ]
+      },
+      "half": {
+        "points": [
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.0,
+            1.5199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.5,
+            1.5199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "chart": "B",
+        "chord": 0.7071067811865476,
+        "developed": 1.0,
+        "order": [
+          {
+            "id": "half-here",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "office": "HALF FOR HERE"
+          },
+          {
+            "id": "half-across",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+          }
+        ],
+        "inverse": [
+          [
+            6.5,
+            1.5199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.0,
+            1.5199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "projectedOne": null,
+        "firstSupportedRoadReceipt": null
+      }
+    }
+  },
+  "monitorGlassBellowsJoin": null
+}
