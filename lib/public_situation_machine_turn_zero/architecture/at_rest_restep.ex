@@ -1007,11 +1007,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   end
 
   defp interpolation_appointment(
-         %{"pocket" => pocket, "address" => address} = plan,
+         %{"pocket" => pocket} = plan,
          {:gallery, extent, locality},
          %{"identity" => _} = frame
        ) do
-    with %{"source" => ^pocket, "address" => ^address} <- frame[locality],
+    with %{"source" => ^pocket} <- frame[locality],
          {:ok, viewed, read} <- FurnishingSurface.gallery_extent(plan, extent) do
       {:ok, viewed, Map.put(read, :locality, locality)}
     else

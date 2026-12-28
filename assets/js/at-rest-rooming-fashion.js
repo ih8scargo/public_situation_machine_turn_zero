@@ -392,7 +392,8 @@ export class AtRestRoomingFashion {
   }
 
   regard(locality) {
-    const current = this.reading?.frame?.[locality]
+    const active = this.reading?.galleryLocality
+    const current = active?.key === locality ? active : this.reading?.frame?.[locality]
     if (!current) return
     this.locality = locality
     if (this.measurePanel.open) this.requestMeasure()
@@ -408,7 +409,8 @@ export class AtRestRoomingFashion {
     this.road.textContent = road.text
     this.road.title = road.placement
     if (this.galleryLocality) {
-      const elected = frame[this.locality]
+      const active = this.reading.galleryLocality
+      const elected = active?.key === this.locality ? active : frame[this.locality]
       this.galleryLocality.textContent = `${frame.room.id} · ${elected.office} · ${elected.source} ${point(elected.address)}`
     }
     this.scope.textContent = `${road.reciprocal}. ${standing.office} · ${regarding.office}. ` +
@@ -734,7 +736,7 @@ export class AtRestRoomingFashion {
     const live = Boolean(record && !this.inFlight)
     const enabled = {
       one: live, poof: live && !!record.one && this.locality === "one",
-      two: live && !!record.two, save: live && !!stringRevision,
+      two: live && Boolean(record.two || this.reading.galleryLocality?.key === "two"), save: live && !!stringRevision,
       pending: live && this.locality === "two" && !!record.two,
       elect: live && !!record.pending?.headComputation, confirm: live && !!record.election,
       rooming: live, pocketing: live, return: true

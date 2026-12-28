@@ -77,6 +77,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
 
     %{
       "frame" => frame,
+      "galleryLocality" => gallery_locality(cards, frame),
       "revision" => saved["revision"] || 0,
       "stringRevision" => FurnishingSurface.digest(text),
       "road" => %{
@@ -124,6 +125,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
         "helical" => "RoundaboutRegarding · native placed course"
       }
     }
+  end
+
+  defp gallery_locality(cards, frame) do
+    case AtRestNativeIII.locative_receipts(cards).successor do
+      %{"source" => pocket, "address" => address} ->
+        [%{}, %{"key" => second} = source] =
+          InauguralComingAboard.pockets(frame["anchor"]["door"])
+
+        if pocket == second, do: Map.put(locality("TWO", source, address), "key", "two")
+
+      _ ->
+        Map.put(frame["one"], "key", "one")
+    end
   end
 
   defp reserved_zeros(frame, cards, head, tail) do
