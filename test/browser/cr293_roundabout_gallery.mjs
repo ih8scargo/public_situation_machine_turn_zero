@@ -182,9 +182,12 @@ try {
       }
     }
     await settle()
-    const returned = await camera()
-    assert.ok(original.camera.every((value, i) => Math.abs(value - returned.camera[i]) < 1e-8))
-    assert.deepEqual(returned.target, original.target)
+    await page.waitForFunction(expected => {
+      const node = document.querySelector("#at-rest-hook")
+      const app = window.liveSocket.owner(node).getHook(node).appliance
+      return app.camera.matrixWorld.toArray().every((value, i) => Math.abs(value - expected[i]) < 1e-8)
+    }, original.camera, {timeout:10000})
+    assert.deepEqual((await camera()).target, original.target)
     await panel.getByText(/1.23 through the SIXTH. 1.32 through the SEVENTH/).waitFor()
     await panel.getByText(/parallel to the transported Collar face. Signed gap -0.490233987/).waitFor()
     await panel.getByLabel("Civic Letter").selectOption("inscription-letter-13")
