@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="752" viewBox="0 0 1240 752" role="img" aria-labelledby="title desc">
+<title id="title">J · Voicing Boxing · one Cage occurrence and two Regardings</title><desc id="desc">Civic I11 frame with two opposite-side readings</desc><style>
+text{font-family:system-ui,sans-serif;fill:#15283b}.title{font-size:29px;font-weight:700}.head{font-size:18px;font-weight:660}.label{font-size:15px}.small{font-size:13px}.mono{font-family:monospace;font-size:14px}.muted{font-size:13px;fill:#445b70}.panel{fill:#fff;stroke:#a3b5c5}.line,.dash,.green,.warm,.grid,.fine{fill:none;stroke-linejoin:round}.line{stroke:#205d92;stroke-width:2.1}.dash{stroke:#875711;stroke-width:2;stroke-dasharray:7 4}.green{stroke:#246c52;stroke-width:2}.warm{stroke:#9c3b44;stroke-width:2}.grid{stroke:#b3c2cf;stroke-width:1}.fine{stroke:#6b5198;stroke-width:1.6;stroke-dasharray:3 3}.mark{fill:#15283b}.gold{fill:#9a5621}
+</style><rect width="1240" height="752" fill="#f2f6fa"/>
+<text x="28" y="43" class="title">J · Voicing Boxing · one Cage occurrence and two Regardings</text>
+<text x="29" y="70" class="muted">Machine Atlas · CR-292 · Station 26 · Civic I11 frame with two opposite-side readings</text>
+<rect x="28" y="91" width="581" height="421" rx="10" class="panel"/>
+<rect x="631" y="91" width="581" height="421" rx="10" class="panel"/>
+<text x="48" y="121" class="head">A civic Cage plan · X / Z</text>
+<text x="651" y="121" class="head">Local face section · across and signed depth</text>
+<g transform="translate(-36 0)"><polyline class="line" points="380.6,197.44 380.6,193.66 380.6,189.91 380.6,186.17 380.6,182.45 380.6,178.75 380.6,175.08 380.6,171.43 380.6,167.8"/>
+<polyline class="green" points="295.1,197.44 295.1,193.66 295.1,189.91 295.1,186.17 295.1,182.45 295.1,178.75 295.1,175.08 295.1,171.43 295.1,167.8"/>
+<polyline class="warm" points="466.1,197.44 466.1,193.66 466.1,189.91 466.1,186.17 466.1,182.45 466.1,178.75 466.1,175.08 466.1,171.43 466.1,167.8"/>
+<polyline class="dash" points="124.1,182.45 637.1,182.45"/>
+<circle cx="380.6" cy="182.45" r="4" class="mark"/><text x="382.6" y="216.44784806195634" class="small">I11 civic center</text>
+<circle cx="295.1" cy="182.45" r="4" class="mark"/><text x="221.10000000000002" y="166.44784806195634" class="small">+depth face</text>
+<circle cx="466.1" cy="182.45" r="4" class="mark"/><text x="476.1" y="166.44784806195634" class="small">−depth face</text>
+</g><text x="48" y="478" class="muted">X / Z scale 171 / 110. Endpoints are prepared optical controls.</text>
+<polyline class="line" points="831.5,358 1008.5,358 1008.5,276 831.5,276 831.5,358"/>
+<polyline class="dash" points="920,194 920,440"/>
+<circle cx="920" cy="276" r="4" class="mark"/><text x="932" y="269" class="small">+.5 depth</text>
+<circle cx="920" cy="358" r="4" class="mark"/><text x="932" y="378" class="small">−.5 depth</text>
+<text x="652" y="478" class="muted">Section units 177 across / 82 depth per local EX-TENT.</text>
+<rect x="28" y="527" width="1184" height="166" rx="10" class="panel"/>
+<text x="48" y="557" class="head">Cage identity survives reversal. Optical incidence and actual mounting retain distinct qualifications.</text>
+<text x="48" y="584" class="label">Occurrence key: civic inscription-letter-11 / SITUATION · native frame from its ordered tangent and transported transverse.</text>
+<text x="48" y="611" class="label">Two view origins ±1.5 from the same center. First face at t=1/3 in either direction; reverse the same face at t=2/3.</text>
+<text x="48" y="638" class="label">Signed depths +.5 and −.5 in one frame; same UV (.5,.5) at the corresponding faces. Resolve locally then apply B→A.</text>
+<text x="48" y="665" class="label">Voice terminus, neck and rear Cup retain their native path; the physical join into this exact I11 remains unevidenced.</text>
+<text x="29" y="726" class="muted">A→B point (x+3, z+5.02, .40−y) · B→A (X′−3, .40−Z′, Y′−5.02) · both signed registrations · AT REST YELLOW</text>
+<a href="return.md#sheet-j"><text x="1018" y="726" class="muted">Source and table →</text></a>
+</svg>
