@@ -1,0 +1,685 @@
+{
+  "comparison": {
+    "source": "twentieth-c-relationings.json#/seam/halfSections/1/path",
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "dA": [
+      0.0,
+      -0.688646456533651,
+      -0.7250972747870773
+    ],
+    "dB": [
+      0.0,
+      -0.7250972747870773,
+      0.688646456533651
+    ],
+    "marks": [
+      {
+        "t": -0.5,
+        "A": [
+          3.0,
+          1.890842940596221,
+          -1.1332277446278416
+        ],
+        "B": [
+          6.0,
+          3.8867722553721578,
+          -1.4908429405962211
+        ]
+      },
+      {
+        "t": -0.02,
+        "A": [
+          3.0,
+          1.5602926414600684,
+          -1.4812744365256387
+        ],
+        "B": [
+          6.0,
+          3.538725563474361,
+          -1.1602926414600683
+        ]
+      },
+      {
+        "t": 0,
+        "A": [
+          3.0,
+          1.5465197123293954,
+          -1.4957763820213803
+        ],
+        "B": [
+          6.0,
+          3.5242236179786195,
+          -1.1465197123293955
+        ]
+      },
+      {
+        "t": 0.02,
+        "A": [
+          3.0,
+          1.5327467831987225,
+          -1.5102783275171219
+        ],
+        "B": [
+          6.0,
+          3.5097216724828777,
+          -1.1327467831987224
+        ]
+      },
+      {
+        "t": 0.5,
+        "A": [
+          3.0,
+          1.2021964840625698,
+          -1.858325019414919
+        ],
+        "B": [
+          6.0,
+          3.1616749805850803,
+          -0.8021964840625698
+        ]
+      },
+      {
+        "t": 1,
+        "A": [
+          3.0,
+          0.8578732557957445,
+          -2.2208736568084575
+        ],
+        "B": [
+          6.0,
+          2.799126343191542,
+          -0.45787325579574445
+        ]
+      }
+    ],
+    "terminal_segment": 0.03262995481436111,
+    "enteringOffsets": [
+      {
+        "t": -0.49300255039455554,
+        "cross": -0.07239226126869344
+      },
+      {
+        "t": -0.4665370369058087,
+        "cross": -0.06436403552191672
+      },
+      {
+        "t": -0.3812298389754188,
+        "cross": -0.04299569482989557
+      },
+      {
+        "t": -0.2949769025189568,
+        "cross": -0.02583891904589375
+      },
+      {
+        "t": -0.20798601841521097,
+        "cross": -0.012935040345530932
+      },
+      {
+        "t": -0.120466755323489,
+        "cross": -0.004315145302842625
+      },
+      {
+        "t": -0.03262995481436111,
+        "cross": 3.469446951953614e-18
+      },
+      {
+        "t": 0.0,
+        "cross": 0.0
+      }
+    ],
+    "developed": 0.5,
+    "chord": 0.4982892274443941,
+    "roles": [
+      "UP FOR PRETENDING",
+      "FROM DOWN UNDER",
+      "BACK"
+    ],
+    "modelOnly": true
+  },
+  "early": [
+    {
+      "input": "keyboard",
+      "sequence": [
+        [
+          "opened",
+          "A",
+          "500",
+          ""
+        ],
+        [
+          "immediate B",
+          "B",
+          "500",
+          "B · Volume · 50.0% · (6.000000, 2.670000, -0.440000) · Pan margin +0.170555. The Seat trial remains detached from the GAP."
+        ],
+        [
+          "before toggle handler",
+          "B",
+          "500",
+          "B · Volume · 50.0% · (6.000000, 2.670000, -0.440000) · Pan margin +0.170555. The Seat trial remains detached from the GAP."
+        ]
+      ],
+      "low": "0",
+      "high": "1000",
+      "returned": "500",
+      "side": "A",
+      "focus": true,
+      "first": true
+    }
+  ],
+  "course": [
+    {
+      "input": "pointer",
+      "chart": "A",
+      "chosen": "ROOMING/01",
+      "prior": {
+        "seatA": [
+          3,
+          1,
+          -3
+        ],
+        "seatB": [
+          6,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "camera": [
+          -0.6332377902572628,
+          0,
+          0.773957299203321,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -0.773957299203321,
+          0,
+          -0.6332377902572628,
+          0,
+          3,
+          1.63,
+          -3,
+          1
+        ],
+        "eye": [
+          3,
+          1.63,
+          -3
+        ]
+      },
+      "current": {
+        "seatA": [
+          3,
+          1,
+          -3
+        ],
+        "seatB": [
+          6,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "camera": [
+          -0.6332377902572628,
+          0,
+          0.773957299203321,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -0.773957299203321,
+          0,
+          -0.6332377902572628,
+          0,
+          3,
+          1.63,
+          -3,
+          1
+        ],
+        "eye": [
+          3,
+          1.63,
+          -3
+        ]
+      },
+      "way": "27 → 28 · FIRST TOUCH [omitted] Station addresses 27 (cb:yt-pipe/station/27) → 28 (cb:yt-pipe/station/28). Curved source twentieth-c-relationings.json#/seam/halfSections/0–1 at (3, 2.4, -1) starts inside Monitor stock. First stock boundary (3, 2.364037314, -1.01).\n\nPreceding filed SEAM HALF 0.5 · chord 0.498367205 · shared curved joint (3, 1.938515603, -1.18815425). Entering HALF 0.5 · chord 0.498289227 · terminal (3, 1.546519712, -1.495776382) · signed terminal tangent (0, -0.688646457, -0.725097275). Curved ONE chord 0.987027265. Seated joint (3, 1, -3.5) · separation 2.495083627. Road receipt, operative Loop and supported side NIL. The entering HALF needs a directed finite Road receipt, load support and the same owner’s ordered source occurrence.\n\nPRETEND ONE FROM THERE · new origin (3, 1.546519712, -1.495776382) · OVER ACROSS · direction (0, -0.688646457, -0.725097275). Finite trial face (3.1, 0.785363528, -2.152009011) → (2.9, 0.785363528, -2.152009011) → (2.9, 0.930382983, -2.289738302) → (3.1, 0.930382983, -2.289738302). Positive control inside within ONE · travel 1 · signed incidence 1 · point (3, 0.857873256, -2.220873657). Reversed face refused · travel 1 · signed incidence -1 · point (3, 0.857873256, -2.220873657). Fixed original origin refused · travel 1.947232279 · signed incidence 1 · point (3, 1.059045391, -2.411932819). Actual Stitching Purchase NIL.\n\nArchived Cloth parallel-miss · gap -0.490233987 · lateral 1.343373037 · vertical -0.085 · fixed-origin shortfall 0.152552086. Inverse 28 → 27 restores (3, 1.546519712, -1.495776382) then (3, 2.4, -1) from local parent (0, 0.277441582, -0.947232279). The original FIRST TOUCH and COB mark are retained."
+    },
+    {
+      "input": "pointer",
+      "after": {
+        "seatA": [
+          3,
+          1,
+          -3
+        ],
+        "seatB": [
+          6,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "camera": [
+          -0.6332377902572628,
+          0,
+          0.773957299203321,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -0.773957299203321,
+          0,
+          -0.6332377902572628,
+          0,
+          3,
+          1.63,
+          -3,
+          1
+        ],
+        "eye": [
+          3,
+          1.63,
+          -3
+        ]
+      },
+      "standing": true
+    },
+    {
+      "build": "81302a558185ba4ff9c4ec209cb824b12f8a2e12",
+      "input": "pointer",
+      "chart": "A",
+      "station": 26,
+      "glass": "YT",
+      "bounds": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "opposed": true,
+      "withheld": true,
+      "passageReturned": true,
+      "earlyKeyboard": false,
+      "returned": true,
+      "turn": 0
+    },
+    {
+      "input": "touch",
+      "chart": "B",
+      "chosen": "ROOMING/05",
+      "prior": {
+        "seatA": [
+          3,
+          1,
+          -3
+        ],
+        "seatB": [
+          6,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "camera": [
+          0.813733471206735,
+          0,
+          -0.5812381937190965,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0.5812381937190965,
+          0,
+          0.813733471206735,
+          0,
+          3,
+          1.63,
+          -3,
+          1
+        ],
+        "eye": [
+          3,
+          1.63,
+          -3
+        ]
+      },
+      "current": {
+        "seatA": [
+          3,
+          1,
+          -3
+        ],
+        "seatB": [
+          6,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "camera": [
+          0.813733471206735,
+          0,
+          -0.5812381937190965,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0.5812381937190965,
+          0,
+          0.813733471206735,
+          0,
+          3,
+          1.63,
+          -3,
+          1
+        ],
+        "eye": [
+          3,
+          1.63,
+          -3
+        ]
+      },
+      "way": "27 → 28 · FIRST TOUCH [omitted] Station addresses 27 (cb:yt-pipe/station/27) → 28 (cb:yt-pipe/station/28). Curved source twentieth-c-relationings.json#/seam/halfSections/0–1 at (6, 4.02, -2) starts inside Monitor stock. First stock boundary (6, 4.01, -1.964037314).\n\nPreceding filed SEAM HALF 0.5 · chord 0.498367205 · shared curved joint (6, 3.83184575, -1.538515603). Entering HALF 0.5 · chord 0.498289227 · terminal (6, 3.524223618, -1.146519712) · signed terminal tangent (0, -0.725097275, 0.688646457). Curved ONE chord 0.987027265. Seated joint (6, 1.52, -0.6) · separation 2.495083627. Road receipt, operative Loop and supported side NIL. The entering HALF needs a directed finite Road receipt, load support and the same owner’s ordered source occurrence.\n\nPRETEND ONE FROM THERE · new origin (6, 3.524223618, -1.146519712) · OVER ACROSS · direction (0, -0.725097275, 0.688646457). Finite trial face (6.1, 2.867990989, -0.385363528) → (5.9, 2.867990989, -0.385363528) → (5.9, 2.730261698, -0.530382983) → (6.1, 2.730261698, -0.530382983). Positive control inside within ONE · travel 1 · signed incidence 1 · point (6, 2.799126343, -0.457873256). Reversed face refused · travel 1 · signed incidence -1 · point (6, 2.799126343, -0.457873256). Fixed original origin refused · travel 1.947232279 · signed incidence 1 · point (6, 2.608067181, -0.659045391). Actual Stitching Purchase NIL.\n\nArchived Cloth parallel-miss · gap -0.490233987 · lateral 1.343373037 · vertical -0.085 · fixed-origin shortfall 0.152552086. Inverse 28 → 27 restores (6, 3.524223618, -1.146519712) then (6, 4.02, -2) from local parent (0, 0.277441582, -0.947232279). The original FIRST TOUCH and COB mark are retained."
+    },
+    {
+      "input": "touch",
+      "after": {
+        "seatA": [
+          3,
+          1,
+          -3
+        ],
+        "seatB": [
+          6,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "camera": [
+          0.813733471206735,
+          0,
+          -0.5812381937190965,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0.5812381937190965,
+          0,
+          0.813733471206735,
+          0,
+          3,
+          1.63,
+          -3,
+          1
+        ],
+        "eye": [
+          3,
+          1.63,
+          -3
+        ]
+      },
+      "standing": true
+    },
+    {
+      "build": "81302a558185ba4ff9c4ec209cb824b12f8a2e12",
+      "input": "touch",
+      "chart": "B",
+      "station": 26,
+      "glass": "YT",
+      "bounds": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "opposed": true,
+      "withheld": true,
+      "passageReturned": true,
+      "earlyKeyboard": false,
+      "returned": true,
+      "turn": 0
+    },
+    {
+      "input": "keyboard",
+      "chart": "B",
+      "chosen": "ROOMING/03",
+      "prior": {
+        "seatA": [
+          3,
+          1,
+          -3
+        ],
+        "seatB": [
+          6,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "camera": [
+          -0.8741572761215382,
+          0,
+          -0.4856429311786321,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0.4856429311786321,
+          0,
+          -0.8741572761215382,
+          0,
+          3,
+          1.63,
+          -3,
+          1
+        ],
+        "eye": [
+          3,
+          1.63,
+          -3
+        ]
+      },
+      "current": {
+        "seatA": [
+          3,
+          1,
+          -3
+        ],
+        "seatB": [
+          6,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "camera": [
+          -0.8741572761215382,
+          0,
+          -0.4856429311786321,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0.4856429311786321,
+          0,
+          -0.8741572761215382,
+          0,
+          3,
+          1.63,
+          -3,
+          1
+        ],
+        "eye": [
+          3,
+          1.63,
+          -3
+        ]
+      },
+      "way": "27 → 28 · FIRST TOUCH [omitted] Station addresses 27 (cb:yt-pipe/station/27) → 28 (cb:yt-pipe/station/28). Curved source twentieth-c-relationings.json#/seam/halfSections/0–1 at (6, 4.02, -2) starts inside Monitor stock. First stock boundary (6, 4.01, -1.964037314).\n\nPreceding filed SEAM HALF 0.5 · chord 0.498367205 · shared curved joint (6, 3.83184575, -1.538515603). Entering HALF 0.5 · chord 0.498289227 · terminal (6, 3.524223618, -1.146519712) · signed terminal tangent (0, -0.725097275, 0.688646457). Curved ONE chord 0.987027265. Seated joint (6, 1.52, -0.6) · separation 2.495083627. Road receipt, operative Loop and supported side NIL. The entering HALF needs a directed finite Road receipt, load support and the same owner’s ordered source occurrence.\n\nPRETEND ONE FROM THERE · new origin (6, 3.524223618, -1.146519712) · OVER ACROSS · direction (0, -0.725097275, 0.688646457). Finite trial face (6.1, 2.867990989, -0.385363528) → (5.9, 2.867990989, -0.385363528) → (5.9, 2.730261698, -0.530382983) → (6.1, 2.730261698, -0.530382983). Positive control inside within ONE · travel 1 · signed incidence 1 · point (6, 2.799126343, -0.457873256). Reversed face refused · travel 1 · signed incidence -1 · point (6, 2.799126343, -0.457873256). Fixed original origin refused · travel 1.947232279 · signed incidence 1 · point (6, 2.608067181, -0.659045391). Actual Stitching Purchase NIL.\n\nArchived Cloth parallel-miss · gap -0.490233987 · lateral 1.343373037 · vertical -0.085 · fixed-origin shortfall 0.152552086. Inverse 28 → 27 restores (6, 3.524223618, -1.146519712) then (6, 4.02, -2) from local parent (0, 0.277441582, -0.947232279). The original FIRST TOUCH and COB mark are retained."
+    },
+    {
+      "input": "keyboard",
+      "after": {
+        "seatA": [
+          3,
+          1,
+          -3
+        ],
+        "seatB": [
+          6,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "camera": [
+          -0.8741572761215382,
+          0,
+          -0.4856429311786321,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0.4856429311786321,
+          0,
+          -0.8741572761215382,
+          0,
+          3,
+          1.63,
+          -3,
+          1
+        ],
+        "eye": [
+          3,
+          1.63,
+          -3
+        ]
+      },
+      "standing": true
+    },
+    {
+      "build": "81302a558185ba4ff9c4ec209cb824b12f8a2e12",
+      "input": "keyboard",
+      "chart": "B",
+      "station": 26,
+      "glass": "YT",
+      "bounds": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "opposed": true,
+      "withheld": true,
+      "passageReturned": true,
+      "earlyKeyboard": true,
+      "returned": true,
+      "turn": 0
+    }
+  ],
+  "settled": [
+    {
+      "input": "pointer",
+      "chart": "A",
+      "start": [
+        "500",
+        "A · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "lo": [
+        "0",
+        "A · Volume · 0.0% · (3.000000, 0.240000, -2.350000) · Pan margin +0.664400. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "hi": [
+        "1000",
+        "A · Volume · 100.0% · (3.000000, 1.490000, -3.000000) · Pan margin +0.200000. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "end": [
+        "500",
+        "A · Entering trial restored · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "summaryFocus": true,
+      "same": true,
+      "turn": 0
+    },
+    {
+      "input": "pointer",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    },
+    {
+      "input": "touch",
+      "chart": "B",
+      "start": [
+        "500",
+        "A · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "lo": [
+        "0",
+        "B · Volume · 0.0% · (6.000000, 2.670000, 0.160000) · Pan margin +0.664400. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "hi": [
+        "1000",
+        "B · Volume · 100.0% · (6.000000, 2.020000, -1.090000) · Pan margin +0.200000. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "end": [
+        "500",
+        "A · Entering trial restored · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "summaryFocus": true,
+      "same": true,
+      "turn": 0
+    },
+    {
+      "input": "touch",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    },
+    {
+      "input": "keyboard",
+      "chart": "B",
+      "start": [
+        "500",
+        "A · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "lo": [
+        "0",
+        "B · Volume · 0.0% · (6.000000, 2.670000, 0.160000) · Pan margin +0.664400. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "hi": [
+        "1000",
+        "B · Volume · 100.0% · (6.000000, 2.020000, -1.090000) · Pan margin +0.200000. The Seat trial remains detached from the GAP.",
+        "B"
+      ],
+      "end": [
+        "500",
+        "A · Entering trial restored · Volume · 50.0% · (3.000000, 0.840000, -2.350000) · Pan margin +0.170555. The Seat trial remains detached from the GAP.",
+        "A"
+      ],
+      "summaryFocus": true,
+      "same": true,
+      "turn": 0
+    },
+    {
+      "input": "keyboard",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    }
+  ]
+}
