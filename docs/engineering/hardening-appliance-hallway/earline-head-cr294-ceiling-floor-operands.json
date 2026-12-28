@@ -1,0 +1,349 @@
+{
+  "browser": {
+    "build": "f8f98c559404683a9b16f92224eba146066e17d5",
+    "turn": 0,
+    "chart": "A",
+    "halves": [
+      {
+        "id": "human-retained",
+        "extent": 0.5,
+        "A": [
+          [
+            3,
+            1,
+            -3
+          ],
+          [
+            3,
+            1,
+            -3.5
+          ]
+        ],
+        "actual": null
+      },
+      {
+        "id": "cob-toward-finger",
+        "extent": 0.5,
+        "A": [
+          [
+            3,
+            1,
+            -3.5
+          ],
+          [
+            3.5,
+            1,
+            -3.5
+          ]
+        ],
+        "actual": null
+      }
+    ],
+    "chain": [
+      [
+        3,
+        1,
+        -3
+      ],
+      [
+        3,
+        1,
+        -3.5
+      ],
+      [
+        3.5,
+        1,
+        -3.5
+      ]
+    ],
+    "preparedPurchase": true,
+    "installedPurchase": null,
+    "placement": {
+      "signed": "PRETEND address (-0.125, 0.675, -3.18) through A · directed tangent (0.714586843, 0.049046782, 0.697825234) · incidence 0.994949012 · HIT · finite margin 0.015070423 · inverse residual 0.000000e+0 · depth -3.18 · veiling NIL. Ordered Square (6.294243704, 0, 0.237955901) → (6.826163448, 0, -0.41216823) → (6.826163448, 2.05, -0.41216823) → (6.294243704, 2.05, 0.237955901) · axes (0.63323779, 0, -0.773957299) / (0, 1, 0) / (0.773957299, 0, 0.63323779) · scale (0.84, 2.05) · hand 1 · negative depth. I (6.560203576, 1.025, -0.087106165) · LEFT (5.293727996, 1.025, 1.460808434) · XT (5.293727996, -0.975, 1.460808434). Ordered surveyed outline and proposed Footing. File-to-material marks held.",
+      "exactSyntheticBindingFingerprint": "ace7f6b5404a374adeede124cf9be2fd00cc6ab21e09f775f4715ba46e520ca3",
+      "retainedONE": true,
+      "acts": "Issuing / FIRST PINNING · NIL. This proposed address has no qualified native Issuing receipt. Confirmationing · Held for /01 registered opening ONE and its exact current native prospective LOCK. Filing guard · The Lanterning Bugs have not qualified this UN-BUTTONING. Fitted Footing NIL."
+    },
+    "closure": "Ceiling 1.75 · signed Footing distances (0, 0) · TOGETHER at equal further travel · Both required · trial condition reached. Prospective mark (3.8882919, 1.75, -1.827454692) from midpoint of simultaneous Footings · displayed trial mark (3.8882919, 1.75, -1.827454692). Prepared COB (5.321871898, 2.15, -0.600286629) · actual NIL · ResponsiveApproach.cob_base/2 · Pointing-able Thing.",
+    "opening": "Succeeding opening 1.82 · signed gap or overlap 0.07 · inverse -0.07 · trial positions (4.019864641, 1.77, -2.004057675) / (3.756719159, 1.81, -1.650851708). Parents ROOMING/01/PRETEND/Pocketing/1 + ROOMING/01/PRETEND/Pocketing/2. Actual preceding Purchase and succeeding Stitching NIL.",
+    "openingReadback": "1.820, +.070; inverse −.070",
+    "firstRestored": true,
+    "withheld": true,
+    "reclasp": "PRETEND · RE-CLASPING · AT REST. Material standing retained. No TURN.",
+    "retainedFromHere": true,
+    "foreign": "Recover the current owner’s signed Door, Holding and original FIRST TOUCH.",
+    "navControlCount": 0,
+    "realNavReceipt": null,
+    "pairedGlass": {
+      "condition": null,
+      "localRequestVisible": false
+    }
+  },
+  "preparedPurchase": {
+    "developed": 1.0,
+    "chord": 0.7071067811865476,
+    "twoChords": 1.4142135623730951,
+    "vector": [
+      0.5,
+      0,
+      -0.5
+    ],
+    "inverse": [
+      [
+        3.5,
+        1,
+        -3.5
+      ],
+      [
+        3,
+        1,
+        -3.5
+      ],
+      [
+        3,
+        1,
+        -3
+      ]
+    ],
+    "actualJoint": null,
+    "commissionedReservation": 1.5,
+    "physical": {
+      "openingStock": null,
+      "issue": null,
+      "payout": null,
+      "allocation": null,
+      "securing": null,
+      "release": null,
+      "gather": null,
+      "remainder": null
+    },
+    "roadBinding": null
+  },
+  "projectionSource": {
+    "sacral": [
+      3,
+      1.0999999999999999,
+      -3.175
+    ],
+    "HERE": [
+      3,
+      1.75,
+      -2.0875
+    ],
+    "monitor": [
+      3,
+      2.4,
+      -1
+    ],
+    "understagePathCenter": [
+      3.0,
+      2.75,
+      -1.0875
+    ],
+    "understageOtherPoint": [
+      3,
+      1.7,
+      -1
+    ],
+    "outUp": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "outUpLength": 1.4142135623730951,
+    "downGround": [
+      3,
+      0,
+      -2.0875
+    ],
+    "downDoors": [
+      "ROOMING/02"
+    ],
+    "diagonalGround": [
+      3,
+      0,
+      -3.8375
+    ],
+    "diagonalDoors": [
+      "ROOMING/04"
+    ],
+    "galleryFloor": {
+      "corners": [
+        [
+          3.4,
+          -0.32,
+          -2.15
+        ],
+        [
+          4.3,
+          -0.32,
+          -2.15
+        ],
+        [
+          4.3,
+          -0.32,
+          -3.0500000000000003
+        ],
+        [
+          3.4,
+          -0.32,
+          -3.0500000000000003
+        ]
+      ],
+      "directAtPlane": [
+        3,
+        -0.32,
+        -2.0875
+      ],
+      "diagonalAtPlane": [
+        3,
+        -0.32,
+        -4.1575
+      ],
+      "signedXMargin": -0.4
+    },
+    "wall": {
+      "endpoints": [
+        [
+          3,
+          3.3,
+          -1
+        ],
+        [
+          3,
+          3.936396103067893,
+          -0.3636038969321072
+        ]
+      ],
+      "verticalSeparation": 0.4624999999999999,
+      "normalSeparation": 0.32703688629877814,
+      "supportedReceivingFace": null
+    },
+    "ordinaryFrame": {
+      "ceilingDatum": 1.75,
+      "proposedFloorDatum": 1.82,
+      "offsetA": [
+        0,
+        0.07,
+        0
+      ],
+      "offsetB": [
+        0,
+        0,
+        -0.07
+      ],
+      "inverseA": [
+        0,
+        -0.07,
+        0
+      ],
+      "receivedFloor": null
+    }
+  },
+  "sameFrameAdverse": {
+    "aperture": [
+      [
+        6.294243704427226,
+        0,
+        0.23795590084880286
+      ],
+      [
+        6.826163448243326,
+        0,
+        -0.41216823048198653
+      ],
+      [
+        6.826163448243326,
+        2.05,
+        -0.41216823048198653
+      ],
+      [
+        6.294243704427226,
+        2.05,
+        0.23795590084880286
+      ]
+    ],
+    "origin": [
+      3,
+      1.63,
+      -3
+    ],
+    "trialAcross": 0.02,
+    "center": {
+      "t": 3.0666666666666664,
+      "point": [
+        6.521364991866163,
+        1.63,
+        -0.039636783798786546
+      ],
+      "margin": 0.3586666666666646,
+      "finiteSegmentHit": false
+    },
+    "orderedCorners": [
+      {
+        "t": 3.0666666666666664,
+        "point": [
+          6.812654375384504,
+          1.323333333333333,
+          -0.3956571414323138
+        ],
+        "margin": 0.0213333333333351,
+        "finiteSegmentHit": false
+      },
+      {
+        "t": 3.0666666666666664,
+        "point": [
+          6.230075608347823,
+          1.323333333333333,
+          0.31638357383474025
+        ],
+        "margin": -0.10133333333333402,
+        "finiteSegmentHit": false
+      },
+      {
+        "t": 3.0666666666666664,
+        "point": [
+          6.230075608347823,
+          1.9366666666666668,
+          0.31638357383474025
+        ],
+        "margin": -0.10133333333333402,
+        "finiteSegmentHit": false
+      },
+      {
+        "t": 3.0666666666666664,
+        "point": [
+          6.812654375384504,
+          1.9366666666666668,
+          -0.3956571414323138
+        ],
+        "margin": 0.0213333333333351,
+        "finiteSegmentHit": false
+      }
+    ],
+    "clippedProjection": [
+      [
+        6.812654375384504,
+        1.323333333333333,
+        -0.3956571414323138
+      ],
+      [
+        6.294243704427226,
+        1.323333333333333,
+        0.23795590084880314
+      ],
+      [
+        6.294243704427226,
+        1.9366666666666668,
+        0.2379559008488032
+      ],
+      [
+        6.812654375384504,
+        1.9366666666666668,
+        -0.3956571414323138
+      ]
+    ],
+    "allOutlineRaysReachedPlaneWithinSegment": false,
+    "materialReceipt": null
+  }
+}
