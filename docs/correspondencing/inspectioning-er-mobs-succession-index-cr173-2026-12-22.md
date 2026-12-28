@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+- [Station 30 · Groundward SIX + SIX Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/436c5c54667f43a915f2a4969fd6f4e3f738bb4b/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-groundward-1750-station-30.md) · 3d464d8e standing, focus and first-key replay.
+
 - [Station 30 Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/98274a21d29c41a851391ff1a5a49a0a9c365c68/docs/correspondencing/inspectioning-er-mobs-cr292-register-standing-worked-return.md) · [Body crosswalk](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/98274a21d29c41a851391ff1a5a49a0a9c365c68/docs/correspondencing/inspectioning-er-mobs-cr292-register-standing/body.json) · [Invariants](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/98274a21d29c41a851391ff1a5a49a0a9c365c68/docs/architecture/constitutional-invariants/rounds/independent-cr292-register-standing/return.json) · CR-292 · REGISTER WHAT STANDS. Historical 29 + reciprocal recovered, live Gallery 31. ce71f06b ordinary refuses 02 first, detached confirmation accepts it. Legitimate successor verified. AT REST YELLOW · TURN ZERO.
 
 - [Station 30 · REGISTER WHAT STANDS Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/940903a37531b1424bda559d3cb876ec5e4a3690/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-register-standing-station-30.md) · independent ce71f06b replay and B census.
