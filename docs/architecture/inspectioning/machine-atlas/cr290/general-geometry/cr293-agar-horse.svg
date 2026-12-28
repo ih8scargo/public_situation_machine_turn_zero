@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1215" height="930" viewBox="0 0 1215 930" role="img" aria-labelledby="title desc"><title id="title">CR-293 Agar and Horse signed cutaway</title><desc id="desc">Plan, elevation, longitudinal and oblique views of the retained Seat, Horse, Axle, separate axes and Diagonal A.</desc><style>text{font-family:system-ui,sans-serif}</style><rect width="1215" height="930" fill="#eff5ef"/>
+<view id="plan" viewBox="25 114 580 396"/><view id="elevation" viewBox="610 114 580 396"/><view id="longitudinal" viewBox="25 516 580 396"/><view id="oblique" viewBox="610 516 580 396"/>
+<text x="30" y="34" font-size="13" fill="#1b6964" font-weight="700">CR-293  /  STATION 25  /  NATIVE A EX-TENTS</text>
+<text x="30" y="70" font-size="32" fill="#173339" font-weight="700">Agar, the Horse and the next File</text>
+<text x="31" y="96" font-size="13" fill="#173339" font-weight="400">Signed cutaway from one retained Seat. Prepared courses are dashed. Physical mounts remain unplaced.</text>
+<rect x="30" y="119" width="570" height="386" rx="9" fill="#fffdf8" stroke="#cedbd6"/>
+<text x="50" y="149" font-size="21" fill="#173339" font-weight="700">Plan</text>
+<text x="50" y="173" font-size="12" fill="#173339" font-weight="400">A +X right · +Z up · footprint, retained source and signed depth</text>
+<polyline points="124.50,444.00 468.50,444.00 468.50,252.00 124.50,252.00 124.50,444.00" fill="none" stroke="#80918f" stroke-width="2"/>
+<polyline points="124.50,348.00 468.50,348.00" fill="none" stroke="#80918f" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="167.50,420.00 425.50,420.00 425.50,276.00 167.50,276.00 167.50,420.00" fill="none" stroke="#173339" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="146.00,312.00 318.00,312.00 318.00,408.00 146.00,408.00 146.00,312.00" fill="none" stroke="#1b6964" stroke-width="2"/>
+<polyline points="216.95,351.60 247.05,351.60 247.05,368.40 216.95,368.40 216.95,351.60" fill="#e0efec" stroke="#173339" stroke-width="1"/>
+<polyline points="180.40,312.24 283.60,312.24 283.60,312.24 180.40,312.24 180.40,312.24" fill="none" stroke="#ad4e32" stroke-width="2"/>
+<polyline points="232.00,360.00 281.92,337.20" fill="none" stroke="#946b22" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="232.00" cy="360.00" r="4" fill="#173339" stroke="#fffdf8"/>
+<text x="240.0" y="381.0" font-size="12" fill="#173339" font-weight="650">XT / Horse</text>
+<circle cx="281.92" cy="337.20" r="4" fill="#946b22" stroke="#fffdf8"/>
+<text x="289.92024579861425" y="329.20343955073855" font-size="12" fill="#946b22" font-weight="650">YT prepared</text>
+<polyline points="197.60,312.82 266.40,312.82" fill="none" stroke="#80918f" stroke-width="4" stroke-dasharray="5 4"/>
+<text x="51" y="460" font-size="12" fill="#173339" font-weight="400">EIGHT split Z=−2.5. The darker dashed outline is fixed SIX.</text>
+<text x="51" y="481" font-size="12" fill="#946b22" font-weight="650">Parallel XT and YT comparison axes have 1.50 plan separation.</text>
+<text x="485" y="255" font-size="12" fill="#1b6964" font-weight="650">File Pointer</text>
+<text x="485" y="273" font-size="12" fill="#173339" font-weight="400">Garden Notes</text>
+<text x="485" y="291" font-size="11" fill="#ad4e32" font-weight="400">Native angle NIL</text>
+<rect x="615" y="119" width="570" height="386" rx="9" fill="#fffdf8" stroke="#cedbd6"/>
+<text x="635" y="149" font-size="21" fill="#173339" font-weight="700">Elevation</text>
+<text x="635" y="173" font-size="12" fill="#173339" font-weight="400">A +X right · +Y up · source and proposed sections</text>
+<polyline points="738.50,443.00 1114.50,443.00 1114.50,219.00 738.50,219.00 738.50,443.00" fill="none" stroke="#80918f" stroke-width="1"/>
+<polyline points="715.00,275.00 997.00,275.00" fill="none" stroke="#1b6964" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="856.00,443.00 856.00,275.00" fill="none" stroke="#173339" stroke-width="2"/>
+<polyline points="856.00,443.00 856.00,416.68" fill="none" stroke="#ad4e32" stroke-width="4"/>
+<polyline points="856.00,375.80 856.00,207.80" fill="none" stroke="#1b6964" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="910.56,397.36 910.56,229.36" fill="none" stroke="#946b22" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="864.79,409.96 856.00,412.20 848.59,409.96 864.79,409.96" fill="none" stroke="#1b6964" stroke-width="2"/>
+<circle cx="856.00" cy="207.80" r="4" fill="#1b6964" stroke="#fffdf8"/>
+<text x="862.0" y="200.79999999999998" font-size="12" fill="#1b6964" font-weight="650">P(n) trial</text>
+<circle cx="910.56" cy="397.36" r="4" fill="#946b22" stroke="#fffdf8"/>
+<text x="920.5639895938341" y="383.36" font-size="12" fill="#946b22" font-weight="650">YT origin</text>
+<circle cx="856.00" cy="397.36" r="4" fill="#173339" stroke="#fffdf8"/>
+<text x="864" y="383.36" font-size="12" fill="#173339" font-weight="650">Eye</text>
+<text x="635" y="468" font-size="12" fill="#173339" font-weight="400">Fixed Post and native Axle remain separate courses.</text>
+<text x="635" y="485" font-size="12" fill="#946b22" font-weight="650">Axial issue can keep a center. A stock mark sweeps its own arc.</text>
+<rect x="30" y="521" width="570" height="386" rx="9" fill="#fffdf8" stroke="#cedbd6"/>
+<text x="50" y="551" font-size="21" fill="#173339" font-weight="700">Longitudinal</text>
+<text x="50" y="575" font-size="12" fill="#173339" font-weight="400">A +Z right · +Y up · finite Pan / Monitor and Frame comparison</text>
+<polyline points="118.00,827.00 448.00,827.00" fill="none" stroke="#1b6964" stroke-width="2"/>
+<polyline points="162.00,827.00 162.00,665.00 426.00,665.00" fill="none" stroke="#1b6964" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="265.40,797.30 337.56,786.50" fill="none" stroke="#ad4e32" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="234.60,797.30 265.40,797.30" fill="none" stroke="#173339" stroke-width="4"/>
+<polyline points="337.56,786.50 337.56,737.90" fill="none" stroke="#ad4e32" stroke-width="4"/>
+<polyline points="336.50,779.75 336.50,744.65" fill="none" stroke="#80918f" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="250.00,827.00 250.00,800.00" fill="none" stroke="#173339" stroke-width="2"/>
+<polyline points="294.00,827.00 250.00,827.00" fill="none" stroke="#946b22" stroke-width="3"/>
+<text x="290" y="849" font-size="11" fill="#946b22" font-weight="400">XT ground reference</text>
+<circle cx="250.00" cy="782.99" r="4" fill="#173339" stroke="#fffdf8"/>
+<text x="218" y="772.99" font-size="12" fill="#173339" font-weight="650">Eye</text>
+<circle cx="337.56" cy="737.90" r="4" fill="#ad4e32" stroke="#fffdf8"/>
+<text x="343.56" y="730.9" font-size="12" fill="#ad4e32" font-weight="650">Monitor</text>
+<circle cx="448.00" cy="661.49" r="4" fill="#80918f" stroke="#fffdf8"/>
+<text x="455.0" y="656.49" font-size="12" fill="#80918f" font-weight="650">Filed COB</text>
+<circle cx="162.00" cy="827.00" r="4" fill="#1b6964" stroke="#fffdf8"/>
+<text x="104" y="732" font-size="12" fill="#1b6964" font-weight="650">Frame ruled section</text>
+<text x="52" y="873" font-size="12" fill="#173339" font-weight="400">Pan and Monitor planes are perpendicular. Their finite surfaces miss.</text>
+<text x="52" y="892" font-size="12" fill="#1b6964" font-weight="650">The Groundward square meets the prepared near ruled face at Z=−5.</text>
+<rect x="615" y="521" width="570" height="386" rx="9" fill="#fffdf8" stroke="#cedbd6"/>
+<text x="635" y="551" font-size="21" fill="#173339" font-weight="700">Oblique</text>
+<text x="635" y="575" font-size="12" fill="#173339" font-weight="400">Native point IDs · body support, initial/turned mark and Diagonal A</text>
+<polyline points="832.00,766.00 1008.00,802.00 928.00,838.00 752.00,802.00 832.00,766.00" fill="none" stroke="#1b6964" stroke-width="1"/>
+<polyline points="867.00,657.79 972.60,679.39 972.60,742.39 867.00,720.79 867.00,657.79" fill="none" stroke="#80918f" stroke-width="1"/>
+<polyline points="775.92,765.90 951.92,801.90 1020.58,699.17 844.58,663.17 775.92,765.90" fill="#e0efec" stroke="#1b6964" stroke-width="1"/>
+<polyline points="775.92,765.90 1020.58,699.17" fill="none" stroke="#1b6964" stroke-width="2.5"/>
+<polyline points="809.66,751.21 1032.93,730.29" fill="none" stroke="#946b22" stroke-width="2.5" stroke-dasharray="5 4"/>
+<polyline points="844.58,663.17 951.92,801.90" fill="none" stroke="#80918f" stroke-width="1" stroke-dasharray="5 4"/>
+<circle cx="775.92" cy="765.90" r="4" fill="#1b6964" stroke="#fffdf8"/>
+<text x="781.9155100739583" y="758.9011076307393" font-size="12" fill="#1b6964" font-weight="650">LL</text>
+<circle cx="809.66" cy="751.21" r="4" fill="#946b22" stroke="#fffdf8"/>
+<text x="817.6638284274273" y="761.2072430413049" font-size="12" fill="#946b22" font-weight="650">LL′</text>
+<circle cx="1020.58" cy="699.17" r="4" fill="#1b6964" stroke="#fffdf8"/>
+<text x="1026.5844899260417" y="692.1738923692607" font-size="12" fill="#1b6964" font-weight="650">UR</text>
+<circle cx="1032.93" cy="730.29" r="4" fill="#946b22" stroke="#fffdf8"/>
+<text x="1040.9262436151614" y="740.2927569586951" font-size="12" fill="#946b22" font-weight="650">UR′</text>
+<polyline points="885.80,763.48 876.50,765.08 871.85,759.83 885.80,763.48" fill="none" stroke="#ad4e32" stroke-width="2"/>
+<circle cx="876.50" cy="765.08" r="4" fill="#ad4e32" stroke="#fffdf8"/>
+<text x="878.5" y="785.075" font-size="12" fill="#ad4e32" font-weight="650">P</text>
+<text x="1026" y="619" font-size="12" fill="#173339" font-weight="650">Stock mark · enlarged</text>
+<polyline points="1100.00,674.00 1124.00,650.00 1133.94,674.00" fill="none" stroke="#946b22" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="1100.00" cy="674.00" r="4" fill="#173339" stroke="#fffdf8"/>
+<text x="1069" y="691" font-size="12" fill="#173339" font-weight="650">axis</text>
+<circle cx="1124.00" cy="650.00" r="4" fill="#1b6964" stroke="#fffdf8"/>
+<text x="1127.0" y="643.0" font-size="12" fill="#1b6964" font-weight="650">0°</text>
+<circle cx="1133.94" cy="674.00" r="4" fill="#946b22" stroke="#fffdf8"/>
+<text x="1139.9411254969543" y="687.0" font-size="12" fill="#946b22" font-weight="650">45°</text>
+<text x="637" y="861" font-size="12" fill="#1b6964" font-weight="650">LL → UR is Diagonal A. BACK returns to the same LL.</text>
+<text x="637" y="882" font-size="12" fill="#173339" font-weight="400">The Hip triangle is shown. Its supported apex remains NIL.</text>
+</svg>
