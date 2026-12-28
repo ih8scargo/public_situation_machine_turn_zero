@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-292
 
+[Station 30 · Independent conjoint FIVE Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/67777e2834f1ec275bc4c474320985834844b220/docs/correspondencing/inspectioning-er-mobs-cr292-conjoint-five-worked-return.md) · [Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/67777e2834f1ec275bc4c474320985834844b220/docs/architecture/constitutional-invariants/rounds/independent-cr292-conjoint-five/return.json) · Served b53f38bd. Original /01 P recovered on both charts. Valve hit, Collar parallel. Card TWO withdrawal verified both directions. Material support HELD.
+
 [Station 30 · CR-292 conjoint FIVE · continuing Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5404fc40cb8ef66a67ace00a062820a054e757a8/docs/correspondencing/inspectioning-er-mobs-receiving-cr292-conjoint-five-station-30.md)
 
 [Station 30 · EYE BAR connected Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4f8899e2c959e5150923ba4bae6766c6948f768f/docs/correspondencing/inspectioning-er-mobs-cr292-eye-bar-worked-return.md) · [Invariants receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4f8899e2c959e5150923ba4bae6766c6948f768f/docs/architecture/constitutional-invariants/rounds/independent-cr292-eye-bar/return.json) · Independent served 425c4705. Two seated view Returns verified. Forward bearing and both transverse bars differentiated. Material joints HELD.
