@@ -1756,3 +1756,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-293 · Station 28 · ROUNDABOUT GALLERY](gobbs-groundward-standing/cr293-roundabout-gallery-return.md) · Eight ordinary Camera courses, signed finite sightlines and reversible PRETEND THROUGH, detached fold, finite Valve–Collar miss and prepared Station and Civic Letter selections at TURN ZERO.
 
 [Gobbs CR-293 · Station 28 · DRAWBRIDGE](gobbs-groundward-standing/cr293-drawbridge-return.md) · Owner-local Station row, bounded reversible OAG STEP comparison, paired HALF provenance, four finite Glass slices and held Road reception at TURN ZERO.
+
+[Gobbs CR-293 · Station 28 · HALF FOR Passageway](gobbs-groundward-standing/cr293-half-passageway-return.md) · Ordinary 27→28→27, detached ONE FROM THERE and finite control, Road receipt held, repaired early and settled SCOOPING Return at TURN ZERO.
