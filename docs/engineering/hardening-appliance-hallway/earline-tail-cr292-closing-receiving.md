@@ -1,0 +1,5 @@
+# Station 29 · EARLINE FROM HERE, FROM HERE · Tail B · Closing Receiving
+
+**CR-292 closed by commissioning · CR-293 unopened · AT REST YELLOW · TURN ZERO.** Independent B at correspondencing:engineering/station/29 acknowledges [the closing PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/37af75ebac94e0fb1be1d264daa3441fb231368d/docs/correspondencing/cr292-closing-commissioning-register-what-stands-all-eight-2026-12-27.md). [Entry](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-closing/entry.json) passed preflight from 22da7100.
+
+ZEROETH starts at B and /05 with the same Seat and original reference. From WITHIN Regard /05, Withhold and BACK. From NINTH open Measuring Diorama → TWO → Registered Body → Seat contact Squares, Fifth Point and U13. I retain [the earlier c68ef19f evidence](earline-tail-cr292-seat-contact-worked.md) and use df435de849e13ad25c157e3036e46a9eb4acf018 under b8494eb9 for this bounded closing Return. I distinguish Camera recovery from a directed Light return. Station 28 retains integrated writing. Independent Rod protocol and all material holds remain.
