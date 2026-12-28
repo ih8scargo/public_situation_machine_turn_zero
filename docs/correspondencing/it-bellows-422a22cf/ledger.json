@@ -1,0 +1,4554 @@
+{
+  "tableTrials": [
+    {
+      "offset": -25.66169891307351,
+      "dot": -0.01080856328915436,
+      "origin": [
+        8.0,
+        4.414213562373095,
+        -0.5857864376269051
+      ],
+      "b": {
+        "left": [
+          -0.8661132714097746,
+          1.8027334248545621,
+          0.0
+        ],
+        "target": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "axes": [
+          [
+            -0.9013667124272811,
+            -0.4330566357048875,
+            0.0
+          ],
+          [
+            -0.41860011243562223,
+            0.871276817069516,
+            -0.25622383555418704
+          ],
+          [
+            0.11095943221249849,
+            -0.23095163629898607,
+            -0.9666174766131124
+          ]
+        ],
+        "eye": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "camera": [
+          9.0,
+          3.0199999999999996,
+          -5.6
+        ]
+      },
+      "left": [
+        -0.8661132714097746,
+        0.0,
+        1.8027334248545621
+      ],
+      "two": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "axes": [
+        [
+          -0.9013667124272811,
+          0.0,
+          -0.4330566357048872
+        ],
+        [
+          -0.418600112435622,
+          0.2562238355541869,
+          0.8712768170695154
+        ],
+        [
+          0.1109594322124984,
+          0.9666174766131125,
+          -0.23095163629898566
+        ]
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "door": 1,
+      "aim": -25.66169891307351
+    },
+    {
+      "offset": 136.17900055117784,
+      "dot": 1.7201675130421803,
+      "origin": [
+        8.0,
+        4.414213562373095,
+        -0.5857864376269051
+      ],
+      "b": {
+        "left": [
+          1.3848153187478252,
+          -1.4430130051255112,
+          0.0
+        ],
+        "target": [
+          7.020794323559794,
+          5.0823829706793795,
+          -1.23
+        ],
+        "axes": [
+          [
+            -0.7215065025627556,
+            -0.692407659373913,
+            0.0
+          ],
+          [
+            -0.5794553984398516,
+            0.6038073557670947,
+            -0.547401240718782
+          ],
+          [
+            0.37902481182446746,
+            -0.394953554689522,
+            -0.8368702896264977
+          ]
+        ],
+        "eye": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "camera": [
+          9.0,
+          3.0199999999999996,
+          -5.6
+        ]
+      },
+      "left": [
+        1.3848153187478254,
+        -0.0,
+        -1.4430130051255114
+      ],
+      "two": [
+        4.020794323559794,
+        1.63,
+        0.06238297067938037
+      ],
+      "axes": [
+        [
+          -0.7215065025627557,
+          0.0,
+          -0.6924076593739127
+        ],
+        [
+          -0.5794553984398516,
+          0.5474012407187822,
+          0.6038073557670947
+        ],
+        [
+          0.3790248118244676,
+          0.8368702896264976,
+          -0.3949535546895216
+        ]
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "door": 2,
+      "aim": -43.82099944882219
+    },
+    {
+      "offset": 111.74452248402392,
+      "dot": 3.749834453371264,
+      "origin": [
+        8.0,
+        4.414213562373095,
+        -0.5857864376269051
+      ],
+      "b": {
+        "left": [
+          1.8576899483472875,
+          -0.7409372819675459,
+          0.0
+        ],
+        "target": [
+          4.4323275793635055,
+          4.841810357145688,
+          -1.23
+        ],
+        "axes": [
+          [
+            -0.37046864098377297,
+            -0.9288449741736438,
+            0.0
+          ],
+          [
+            -0.6169975408673904,
+            0.24608868736015843,
+            -0.7474987575353871
+          ],
+          [
+            0.6943104641377871,
+            -0.27692484884119395,
+            -0.6642632064799712
+          ]
+        ],
+        "eye": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "camera": [
+          9.0,
+          3.0199999999999996,
+          -5.6
+        ]
+      },
+      "left": [
+        1.857689948347287,
+        -0.0,
+        -0.740937281967546
+      ],
+      "two": [
+        1.4323275793635057,
+        1.63,
+        -0.17818964285431171
+      ],
+      "axes": [
+        [
+          -0.3704686409837731,
+          0.0,
+          -0.9288449741736435
+        ],
+        [
+          -0.6169975408673904,
+          0.7474987575353871,
+          0.24608868736015838
+        ],
+        [
+          0.694310464137787,
+          0.6642632064799712,
+          -0.27692484884119367
+        ]
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "door": 3,
+      "aim": -68.25547751597608
+    },
+    {
+      "offset": 86.59406384448206,
+      "dot": 5.1345963266033054,
+      "origin": [
+        8.0,
+        4.414213562373095,
+        -0.5857864376269051
+      ],
+      "b": {
+        "left": [
+          1.9964673562042794,
+          0.1188195927054796,
+          0.0
+        ],
+        "target": [
+          2.834651175177261,
+          2.653069764964547,
+          -1.23
+        ],
+        "axes": [
+          [
+            0.0594097963527398,
+            -0.9982336781021397,
+            0.0
+          ],
+          [
+            -0.5765702359223321,
+            -0.03431453080637503,
+            -0.8163266968708087
+          ],
+          [
+            0.8148848011503178,
+            0.04849780281839955,
+            -0.5775904465761144
+          ]
+        ],
+        "eye": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "camera": [
+          9.0,
+          3.0199999999999996,
+          -5.6
+        ]
+      },
+      "left": [
+        1.9964673562042792,
+        -0.0,
+        0.11881959270547961
+      ],
+      "two": [
+        -0.16534882482273883,
+        1.63,
+        -2.3669302350354524
+      ],
+      "axes": [
+        [
+          0.05940979635273974,
+          0.0,
+          -0.9982336781021396
+        ],
+        [
+          -0.576570235922332,
+          0.8163266968708086,
+          -0.034314530806374956
+        ],
+        [
+          0.8148848011503176,
+          0.5775904465761144,
+          0.048497802818399445
+        ]
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "door": 4,
+      "aim": -93.40593615551795
+    },
+    {
+      "offset": 53.3596421911099,
+      "dot": 5.452765571810538,
+      "origin": [
+        8.0,
+        4.414213562373095,
+        -0.5857864376269051
+      ],
+      "b": {
+        "left": [
+          1.6047946183836324,
+          1.1935804257807394,
+          0.0
+        ],
+        "target": [
+          4.123742717921205,
+          -0.6067601949103114,
+          -1.23
+        ],
+        "axes": [
+          [
+            0.5967902128903697,
+            -0.8023973091918162,
+            0.0
+          ],
+          [
+            -0.4684547683462603,
+            -0.34841744573203925,
+            -0.8118838670174529
+          ],
+          [
+            0.6514534302710504,
+            0.4845243458396027,
+            -0.5838189672122573
+          ]
+        ],
+        "eye": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "camera": [
+          9.0,
+          3.0199999999999996,
+          -5.6
+        ]
+      },
+      "left": [
+        1.6047946183836321,
+        -0.0,
+        1.1935804257807396
+      ],
+      "two": [
+        1.1237427179212052,
+        1.63,
+        -5.626760194910311
+      ],
+      "axes": [
+        [
+          0.5967902128903698,
+          0.0,
+          -0.8023973091918161
+        ],
+        [
+          -0.4684547683462604,
+          0.8118838670174529,
+          -0.3484174457320389
+        ],
+        [
+          0.6514534302710505,
+          0.5838189672122573,
+          0.48452434583960247
+        ]
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "door": 5,
+      "aim": -126.64035780889012
+    },
+    {
+      "offset": 23.54249796755745,
+      "dot": 4.210410071076473,
+      "origin": [
+        8.0,
+        4.414213562373095,
+        -0.5857864376269051
+      ],
+      "b": {
+        "left": [
+          0.7988583392951472,
+          1.8335281164297967,
+          0.0
+        ],
+        "target": [
+          7.271585316479955,
+          -0.9470324051198933,
+          -1.23
+        ],
+        "axes": [
+          [
+            0.9167640582148984,
+            -0.3994291696475738,
+            0.0
+          ],
+          [
+            -0.2838251667800642,
+            -0.6514314213716377,
+            -0.7036194837779834
+          ],
+          [
+            0.28104614615329426,
+            0.6450530533873762,
+            -0.7105769641974076
+          ]
+        ],
+        "eye": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "camera": [
+          9.0,
+          3.0199999999999996,
+          -5.6
+        ]
+      },
+      "left": [
+        0.7988583392951472,
+        -0.0,
+        1.833528116429797
+      ],
+      "two": [
+        4.271585316479955,
+        1.63,
+        -5.967032405119893
+      ],
+      "axes": [
+        [
+          0.9167640582148985,
+          0.0,
+          -0.39942916964757363
+        ],
+        [
+          -0.28382516678006414,
+          0.7036194837779834,
+          -0.651431421371638
+        ],
+        [
+          0.2810461461532944,
+          0.7105769641974076,
+          0.6450530533873762
+        ]
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "door": 6,
+      "aim": -156.45750203244256
+    },
+    {
+      "offset": 5.7796171346513185,
+      "dot": 2.905452959917828,
+      "origin": [
+        8.0,
+        4.414213562373095,
+        -0.5857864376269051
+      ],
+      "b": {
+        "left": [
+          0.2014047277251505,
+          1.989833192920944,
+          0.0
+        ],
+        "target": [
+          8.723368882279267,
+          0.2869470749131935,
+          -1.23
+        ],
+        "axes": [
+          [
+            0.994916596460472,
+            -0.1007023638625757,
+            0.0
+          ],
+          [
+            -0.08525689556962712,
+            -0.8423188603663236,
+            -0.53219376098279
+          ],
+          [
+            0.0535931697638814,
+            0.5294884053344955,
+            -0.8466225846095727
+          ]
+        ],
+        "eye": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "camera": [
+          9.0,
+          3.0199999999999996,
+          -5.6
+        ]
+      },
+      "left": [
+        0.20140472772515072,
+        -0.0,
+        1.989833192920944
+      ],
+      "two": [
+        5.723368882279267,
+        1.63,
+        -4.733052925086806
+      ],
+      "axes": [
+        [
+          0.994916596460472,
+          0.0,
+          -0.10070236386257542
+        ],
+        [
+          -0.08525689556962722,
+          0.53219376098279,
+          -0.842318860366324
+        ],
+        [
+          0.0535931697638814,
+          0.8466225846095726,
+          0.5294884053344953
+        ]
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "door": 7,
+      "aim": -174.22038286534868
+    },
+    {
+      "offset": -16.881328860100563,
+      "dot": 0.8582290188992416,
+      "origin": [
+        8.0,
+        4.414213562373095,
+        -0.5857864376269051
+      ],
+      "b": {
+        "left": [
+          -0.5807807571665773,
+          1.9138165304189991,
+          0.0
+        ],
+        "target": [
+          9.214778211410643,
+          2.3122525646736944,
+          -1.23
+        ],
+        "axes": [
+          [
+            0.9569082652094996,
+            0.29039037858328864,
+            0.0
+          ],
+          [
+            0.28631849553636,
+            -0.9434904014304673,
+            -0.16687594650628945
+          ],
+          [
+            -0.04845916928240612,
+            0.15968497247652635,
+            -0.9859778995888446
+          ]
+        ],
+        "eye": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "camera": [
+          9.0,
+          3.0199999999999996,
+          -5.6
+        ]
+      },
+      "left": [
+        -0.5807807571665772,
+        -0.0,
+        1.9138165304189994
+      ],
+      "two": [
+        6.214778211410643,
+        1.63,
+        -2.707747435326305
+      ],
+      "axes": [
+        [
+          0.9569082652094997,
+          -0.0,
+          0.29039037858328853
+        ],
+        [
+          0.28631849553636024,
+          0.1668759465062895,
+          -0.9434904014304676
+        ],
+        [
+          -0.04845916928240602,
+          0.9859778995888446,
+          0.15968497247652677
+        ]
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "door": 8,
+      "aim": 163.11867113989945
+    }
+  ],
+  "steps": [
+    [
+      2,
+      4,
+      -49.58493670669577,
+      -49.58493670669577
+    ],
+    [
+      4,
+      6,
+      -63.05156587692461,
+      -63.05156587692461
+    ],
+    [
+      8,
+      1,
+      171.21962994702704,
+      -8.780370052972955
+    ],
+    [
+      1,
+      2,
+      -18.159300535748685,
+      161.84069946425132
+    ]
+  ],
+  "layouts": {
+    "a": [
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "door": "ROOMING/01",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (4.147567595, 1.75, -2.041700144) · normal (0, -1, 0). Proposed Floor (4.148271193, 1.82, -2.034664169) · normal (0, 1, 0). Signed offset (0.000703598, 0.07, 0.007035975) · height 0.07 · inverse (-0.000703598, -0.07, -0.007035975) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.172567595, 1.75, -2.041700144) → (4.173271193, 1.82, -2.034664169).",
+        "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "door": "ROOMING/01",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (4.049063939, 1.75, -1.889723074) · normal (0, -1, 0). Proposed Floor (4.135606437, 1.82, -2.019185023) · normal (0, 1, 0). Signed offset (0.086542498, 0.07, -0.129461948) · height 0.07 · inverse (-0.086542498, -0.07, 0.129461948) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.074063939, 1.75, -1.889723074) → (4.160606437, 1.82, -2.019185023).",
+        "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "door": "ROOMING/02",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (3.458530261, 1.75, -1.576975053) · normal (0, -1, 0). Proposed Floor (3.455367983, 1.82, -1.570650498) · normal (0, 1, 0). Signed offset (-0.003162278, 0.07, 0.006324555) · height 0.07 · inverse (0.003162278, -0.07, -0.006324555) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (3.483530261, 1.75, -1.576975053) → (3.480367983, 1.82, -1.570650498).",
+        "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "door": "ROOMING/02",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (3.294091822, 1.75, -1.501080389) · normal (0, -1, 0). Proposed Floor (3.436394317, 1.82, -1.564325942) · normal (0, 1, 0). Signed offset (0.142302495, 0.07, -0.063245553) · height 0.07 · inverse (-0.142302495, -0.07, 0.063245553) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (3.319091822, 1.75, -1.501080389) → (3.461394317, 1.82, -1.564325942).",
+        "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "door": "ROOMING/03",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (2.260851459, 1.75, -1.700419516) · normal (0, -1, 0). Proposed Floor (2.254052458, 1.82, -1.698476944) · normal (0, 1, 0). Signed offset (-0.006799001, 0.07, 0.001942572) · height 0.07 · inverse (0.006799001, -0.07, -0.001942572) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (2.285851459, 1.75, -1.700419516) → (2.279052458, 1.82, -1.698476944).",
+        "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "door": "ROOMING/03",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (2.09379029, 1.75, -1.770352098) · normal (0, -1, 0). Proposed Floor (2.236569312, 1.82, -1.708189803) · normal (0, 1, 0). Signed offset (0.142779022, 0.07, 0.062162295) · height 0.07 · inverse (-0.142779022, -0.07, -0.062162295) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (2.11879029, 1.75, -1.770352098) → (2.261569312, 1.82, -1.708189803).",
+        "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "door": "ROOMING/04",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (1.531090148, 1.75, -2.721515088) · normal (0, -1, 0). Proposed Floor (1.525206664, 1.82, -2.725437411) · normal (0, 1, 0). Signed offset (-0.005883484, 0.07, -0.003922323) · height 0.07 · inverse (0.005883484, -0.07, 0.003922323) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (1.556090148, 1.75, -2.721515088) → (1.550206664, 1.82, -2.725437411).",
+        "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "door": "ROOMING/04",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (1.47617763, 1.75, -2.894097287) · normal (0, -1, 0). Proposed Floor (1.521284341, 1.82, -2.745049024) · normal (0, 1, 0). Signed offset (0.045106711, 0.07, 0.149048263) · height 0.07 · inverse (-0.045106711, -0.07, -0.149048263) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (1.50117763, 1.75, -2.894097287) → (1.546284341, 1.82, -2.745049024).",
+        "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "door": "ROOMING/05",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (2.143254902, 1.75, -4.225250112) · normal (0, -1, 0). Proposed Floor (2.144417379, 1.82, -4.232224971) · normal (0, 1, 0). Signed offset (0.001162476, 0.07, -0.006974858) · height 0.07 · inverse (-0.001162476, -0.07, 0.006974858) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (2.168254902, 1.75, -4.225250112) → (2.169417379, 1.82, -4.232224971).",
+        "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "door": "ROOMING/05",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (2.278102163, 1.75, -4.346147657) · normal (0, -1, 0). Proposed Floor (2.160692048, 1.82, -4.243849735) · normal (0, 1, 0). Signed offset (-0.117410115, 0.07, 0.102297922) · height 0.07 · inverse (0.117410115, -0.07, -0.102297922) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (2.303102163, 1.75, -4.346147657) → (2.185692048, 1.82, -4.243849735).",
+        "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "door": "ROOMING/06",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (3.602696527, 1.75, -4.36821303) · normal (0, -1, 0). Proposed Floor (3.609261848, 1.82, -4.370839159) · normal (0, 1, 0). Signed offset (0.006565322, 0.07, -0.002626129) · height 0.07 · inverse (-0.006565322, -0.07, 0.002626129) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (3.627696527, 1.75, -4.36821303) → (3.634261848, 1.82, -4.370839159).",
+        "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "door": "ROOMING/06",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (3.776021018, 1.75, -4.315690457) · normal (0, -1, 0). Proposed Floor (3.627644749, 1.82, -4.362960773) · normal (0, 1, 0). Signed offset (-0.148376269, 0.07, -0.047270316) · height 0.07 · inverse (0.148376269, -0.07, 0.047270316) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (3.801021018, 1.75, -4.315690457) → (3.652644749, 1.82, -4.362960773).",
+        "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "door": "ROOMING/07",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (4.269327057, 1.75, -3.789973939) · normal (0, -1, 0). Proposed Floor (4.276229741, 1.82, -3.788440009) · normal (0, 1, 0). Signed offset (0.006902685, 0.07, 0.00153393) · height 0.07 · inverse (-0.006902685, -0.07, -0.00153393) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.294327057, 1.75, -3.789973939) → (4.301229741, 1.82, -3.788440009).",
+        "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "door": "ROOMING/07",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (4.382837875, 1.75, -3.648852381) · normal (0, -1, 0). Proposed Floor (4.286967251, 1.82, -3.771566779) · normal (0, 1, 0). Signed offset (-0.095870624, 0.07, -0.122714398) · height 0.07 · inverse (0.095870624, -0.07, 0.122714398) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.407837875, 1.75, -3.648852381) → (4.311967251, 1.82, -3.771566779).",
+        "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "door": "ROOMING/08",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (4.487502307, 1.75, -2.849710662) · normal (0, -1, 0). Proposed Floor (4.492029095, 1.82, -2.844278517) · normal (0, 1, 0). Signed offset (0.004526787, 0.07, 0.005432145) · height 0.07 · inverse (-0.004526787, -0.07, -0.005432145) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.512502307, 1.75, -2.849710662) → (4.517029095, 1.82, -2.844278517).",
+        "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "door": "ROOMING/08",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (4.491123737, 1.75, -2.668639169) · normal (0, -1, 0). Proposed Floor (4.49021838, 1.82, -2.824360653) · normal (0, 1, 0). Signed offset (-0.000905357, 0.07, -0.155721483) · height 0.07 · inverse (0.000905357, -0.07, 0.155721483) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.516123737, 1.75, -2.668639169) → (4.51521838, 1.82, -2.824360653).",
+        "purchase": "human-retained 0.5 · (3, 1, -3) → (3, 1, -3.5) / cob-toward-finger 0.5 · (3, 1, -3.5) → (3.5, 1, -3.5). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (3, 0.52, -2.5) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          4,
+          6
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (3, 1.63, -3) toward (3.948683298, 1.63, -0.153950106). Receiving aperture (4.056200738, 0, 1.496758833) → (4.853094709, 0, 1.231127509) → (4.853094709, 2.05, 1.231127509) → (4.056200738, 2.05, 1.496758833). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          4,
+          6
+        ],
+        "i": 4,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "forward": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "right": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-78.690067526° · Eye (3, 1.63, -3) toward (0.058257973, 1.63, -2.411651595). Receiving aperture (-1.593039885, 0, -2.509709662) → (-1.428302331, 0, -1.686021895) → (-1.428302331, 2.05, -1.686021895) → (-1.593039885, 2.05, -2.509709662). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          4,
+          6
+        ],
+        "i": 6,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "forward": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "right": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "156.801409486° · Eye (3, 1.63, -3) toward (4.181757896, 1.63, -5.75743509). Receiving aperture (5.198069686, 0, -7.062621033) → (4.425987861, 0, -7.393513243) → (4.425987861, 2.05, -7.393513243) → (5.198069686, 2.05, -7.062621033). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          4,
+          6
+        ],
+        "i": 4,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "forward": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "right": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-78.690067526° · Eye (3, 1.63, -3) toward (0.058257973, 1.63, -2.411651595). Receiving aperture (-1.593039885, 0, -2.509709662) → (-1.428302331, 0, -1.686021895) → (-1.428302331, 2.05, -1.686021895) → (-1.593039885, 2.05, -2.509709662). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          4,
+          6
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (3, 1.63, -3) toward (3.948683298, 1.63, -0.153950106). Receiving aperture (4.056200738, 0, 1.496758833) → (4.853094709, 0, 1.231127509) → (4.853094709, 2.05, 1.231127509) → (4.056200738, 2.05, 1.496758833). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 8,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "right": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "84.805571092° · Eye (3, 1.63, -3) toward (5.987679619, 1.63, -2.728392762). Receiving aperture (7.543083736, 0, -2.165260421) → (7.619133763, 0, -3.001810715) → (7.619133763, 2.05, -3.001810715) → (7.543083736, 2.05, -2.165260421). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 1,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "right": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "50.710593137° · Eye (3, 1.63, -3) toward (5.321871898, 1.63, -1.100286629). Receiving aperture (6.294243704, 0, 0.237955901) → (6.826163448, 0, -0.41216823) → (6.826163448, 2.05, -0.41216823) → (6.294243704, 2.05, 0.237955901). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (3, 1.63, -3) toward (3.948683298, 1.63, -0.153950106). Receiving aperture (4.056200738, 0, 1.496758833) → (4.853094709, 0, 1.231127509) → (4.853094709, 2.05, 1.231127509) → (4.056200738, 2.05, 1.496758833). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (3, 1.63, -3) toward (3.948683298, 1.63, -0.153950106). Receiving aperture (4.056200738, 0, 1.496758833) → (4.853094709, 0, 1.231127509) → (4.853094709, 2.05, 1.231127509) → (4.056200738, 2.05, 1.496758833). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 1,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "right": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "50.710593137° · Eye (3, 1.63, -3) toward (5.321871898, 1.63, -1.100286629). Receiving aperture (6.294243704, 0, 0.237955901) → (6.826163448, 0, -0.41216823) → (6.826163448, 2.05, -0.41216823) → (6.294243704, 2.05, 0.237955901). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 8,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "right": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "84.805571092° · Eye (3, 1.63, -3) toward (5.987679619, 1.63, -2.728392762). Receiving aperture (7.543083736, 0, -2.165260421) → (7.619133763, 0, -3.001810715) → (7.619133763, 2.05, -3.001810715) → (7.543083736, 2.05, -2.165260421). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (3, 1.63, -3) toward (3.948683298, 1.63, -0.153950106). Receiving aperture (4.056200738, 0, 1.496758833) → (4.853094709, 0, 1.231127509) → (4.853094709, 2.05, 1.231127509) → (4.056200738, 2.05, 1.496758833). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 3,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            -0.4856429311786321,
+            0,
+            0.8741572761215382
+          ],
+          "right": [
+            -0.8741572761215382,
+            0,
+            -0.4856429311786321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-29.054604099° · Eye (3, 1.63, -3) toward (1.543071206, 1.63, -0.377528172). Receiving aperture (0.398896461, 0, 0.817153439) → (1.133188573, 0, 1.225093501) → (1.133188573, 2.05, 1.225093501) → (0.398896461, 2.05, 0.817153439). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 4,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "forward": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "right": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-78.690067526° · Eye (3, 1.63, -3) toward (0.058257973, 1.63, -2.411651595). Receiving aperture (-1.593039885, 0, -2.509709662) → (-1.428302331, 0, -1.686021895) → (-1.428302331, 2.05, -1.686021895) → (-1.593039885, 2.05, -2.509709662). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 5,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "right": [
+            0.813733471206735,
+            0,
+            -0.5812381937190965
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-144.462322208° · Eye (3, 1.63, -3) toward (1.256285419, 1.63, -5.441200414). Receiving aperture (0.668072367, 0, -6.987294009) → (-0.015463749, 0, -6.499053926) → (-0.015463749, 2.05, -6.499053926) → (0.668072367, 2.05, -6.987294009). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 6,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "forward": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "right": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "156.801409486° · Eye (3, 1.63, -3) toward (4.181757896, 1.63, -5.75743509). Receiving aperture (5.198069686, 0, -7.062621033) → (4.425987861, 0, -7.393513243) → (4.425987861, 2.05, -7.393513243) → (5.198069686, 2.05, -7.062621033). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 7,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.8436614877321076,
+            0,
+            -0.5368754921931593
+          ],
+          "right": [
+            0.5368754921931593,
+            0,
+            0.8436614877321076
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "122.471192291° · Eye (3, 1.63, -3) toward (5.530984463, 1.63, -4.610626477). Receiving aperture (7.10633055, 0, -5.115289439) → (6.655355137, 0, -5.823965089) → (6.655355137, 2.05, -5.823965089) → (7.10633055, 2.05, -5.115289439). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 8,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "right": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "84.805571092° · Eye (3, 1.63, -3) toward (5.987679619, 1.63, -2.728392762). Receiving aperture (7.543083736, 0, -2.165260421) → (7.619133763, 0, -3.001810715) → (7.619133763, 2.05, -3.001810715) → (7.543083736, 2.05, -2.165260421). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 1,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "right": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "50.710593137° · Eye (3, 1.63, -3) toward (5.321871898, 1.63, -1.100286629). Receiving aperture (6.294243704, 0, 0.237955901) → (6.826163448, 0, -0.41216823) → (6.826163448, 2.05, -0.41216823) → (6.294243704, 2.05, 0.237955901). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (3, 1.63, -3) toward (3.948683298, 1.63, -0.153950106). Receiving aperture (4.056200738, 0, 1.496758833) → (4.853094709, 0, 1.231127509) → (4.853094709, 2.05, 1.231127509) → (4.056200738, 2.05, 1.496758833). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 1,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "right": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "50.710593137° · Eye (3, 1.63, -3) toward (5.321871898, 1.63, -1.100286629). Receiving aperture (6.294243704, 0, 0.237955901) → (6.826163448, 0, -0.41216823) → (6.826163448, 2.05, -0.41216823) → (6.294243704, 2.05, 0.237955901). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 8,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "right": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "84.805571092° · Eye (3, 1.63, -3) toward (5.987679619, 1.63, -2.728392762). Receiving aperture (7.543083736, 0, -2.165260421) → (7.619133763, 0, -3.001810715) → (7.619133763, 2.05, -3.001810715) → (7.543083736, 2.05, -2.165260421). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 7,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.8436614877321076,
+            0,
+            -0.5368754921931593
+          ],
+          "right": [
+            0.5368754921931593,
+            0,
+            0.8436614877321076
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "122.471192291° · Eye (3, 1.63, -3) toward (5.530984463, 1.63, -4.610626477). Receiving aperture (7.10633055, 0, -5.115289439) → (6.655355137, 0, -5.823965089) → (6.655355137, 2.05, -5.823965089) → (7.10633055, 2.05, -5.115289439). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 6,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "forward": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "right": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "156.801409486° · Eye (3, 1.63, -3) toward (4.181757896, 1.63, -5.75743509). Receiving aperture (5.198069686, 0, -7.062621033) → (4.425987861, 0, -7.393513243) → (4.425987861, 2.05, -7.393513243) → (5.198069686, 2.05, -7.062621033). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 5,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "right": [
+            0.813733471206735,
+            0,
+            -0.5812381937190965
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-144.462322208° · Eye (3, 1.63, -3) toward (1.256285419, 1.63, -5.441200414). Receiving aperture (0.668072367, 0, -6.987294009) → (-0.015463749, 0, -6.499053926) → (-0.015463749, 2.05, -6.499053926) → (0.668072367, 2.05, -6.987294009). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 4,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "forward": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "right": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-78.690067526° · Eye (3, 1.63, -3) toward (0.058257973, 1.63, -2.411651595). Receiving aperture (-1.593039885, 0, -2.509709662) → (-1.428302331, 0, -1.686021895) → (-1.428302331, 2.05, -1.686021895) → (-1.593039885, 2.05, -2.509709662). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 3,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            -0.4856429311786321,
+            0,
+            0.8741572761215382
+          ],
+          "right": [
+            -0.8741572761215382,
+            0,
+            -0.4856429311786321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-29.054604099° · Eye (3, 1.63, -3) toward (1.543071206, 1.63, -0.377528172). Receiving aperture (0.398896461, 0, 0.817153439) → (1.133188573, 0, 1.225093501) → (1.133188573, 2.05, 1.225093501) → (0.398896461, 2.05, 0.817153439). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-pointer-A",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (3, 1.63, -3) toward (3.948683298, 1.63, -0.153950106). Receiving aperture (4.056200738, 0, 1.496758833) → (4.853094709, 0, 1.231127509) → (4.853094709, 2.05, 1.231127509) → (4.056200738, 2.05, 1.496758833). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-pointer-A",
+        "circuit": true,
+        "drift": 0,
+        "firstRetained": true,
+        "foreignRefused": true,
+        "turn": 0
+      }
+    ],
+    "t": [
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "door": "ROOMING/05",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (5.144417379, 0.787775029, -1.35) · normal (0, 0, 1). Proposed Floor (5.144417379, 0.787775029, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (5.169417379, 0.787775029, -1.35) → (5.169417379, 0.787775029, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "door": "ROOMING/05",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (5.160692048, 0.776150265, -1.35) · normal (0, 0, 1). Proposed Floor (5.160692048, 0.776150265, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (5.185692048, 0.776150265, -1.35) → (5.185692048, 0.776150265, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "door": "ROOMING/04",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (4.525206664, 2.294562589, -1.35) · normal (0, 0, 1). Proposed Floor (4.525206664, 2.294562589, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.550206664, 2.294562589, -1.35) → (4.550206664, 2.294562589, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "door": "ROOMING/04",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (4.521284341, 2.274950976, -1.35) · normal (0, 0, 1). Proposed Floor (4.521284341, 2.274950976, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.546284341, 2.274950976, -1.35) → (4.546284341, 2.274950976, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "door": "ROOMING/03",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (5.254052458, 3.321523056, -1.35) · normal (0, 0, 1). Proposed Floor (5.254052458, 3.321523056, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (5.279052458, 3.321523056, -1.35) → (5.279052458, 3.321523056, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "door": "ROOMING/03",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (5.236569312, 3.311810197, -1.35) · normal (0, 0, 1). Proposed Floor (5.236569312, 3.311810197, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (5.261569312, 3.311810197, -1.35) → (5.261569312, 3.311810197, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "door": "ROOMING/02",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (6.455367983, 3.449349502, -1.35) · normal (0, 0, 1). Proposed Floor (6.455367983, 3.449349502, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (6.480367983, 3.449349502, -1.35) → (6.480367983, 3.449349502, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "door": "ROOMING/02",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (6.436394317, 3.455674058, -1.35) · normal (0, 0, 1). Proposed Floor (6.436394317, 3.455674058, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (6.461394317, 3.455674058, -1.35) → (6.461394317, 3.455674058, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "door": "ROOMING/01",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (7.148271193, 2.985335831, -1.35) · normal (0, 0, 1). Proposed Floor (7.148271193, 2.985335831, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.173271193, 2.985335831, -1.35) → (7.173271193, 2.985335831, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "door": "ROOMING/01",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (7.135606437, 3.000814977, -1.35) · normal (0, 0, 1). Proposed Floor (7.135606437, 3.000814977, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.160606437, 3.000814977, -1.35) → (7.160606437, 3.000814977, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "door": "ROOMING/08",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (7.492029095, 2.175721483, -1.35) · normal (0, 0, 1). Proposed Floor (7.492029095, 2.175721483, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.517029095, 2.175721483, -1.35) → (7.517029095, 2.175721483, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "door": "ROOMING/08",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (7.49021838, 2.195639347, -1.35) · normal (0, 0, 1). Proposed Floor (7.49021838, 2.195639347, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.51521838, 2.195639347, -1.35) → (7.51521838, 2.195639347, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "door": "ROOMING/07",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (7.276229741, 1.231559991, -1.35) · normal (0, 0, 1). Proposed Floor (7.276229741, 1.231559991, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.301229741, 1.231559991, -1.35) → (7.301229741, 1.231559991, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "door": "ROOMING/07",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (7.286967251, 1.248433221, -1.35) · normal (0, 0, 1). Proposed Floor (7.286967251, 1.248433221, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.311967251, 1.248433221, -1.35) → (7.311967251, 1.248433221, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "door": "ROOMING/06",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (6.609261848, 0.649160841, -1.35) · normal (0, 0, 1). Proposed Floor (6.609261848, 0.649160841, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (6.634261848, 0.649160841, -1.35) → (6.634261848, 0.649160841, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "door": "ROOMING/06",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (6.627644749, 0.657039227, -1.35) · normal (0, 0, 1). Proposed Floor (6.627644749, 0.657039227, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (6.652644749, 0.657039227, -1.35) → (6.652644749, 0.657039227, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          4,
+          6
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (6, 2.02, -1.23) toward (6.948683298, 4.866049894, -1.23). Receiving aperture (7.056200738, 6.516758833, 0.4) → (7.853094709, 6.251127509, 0.4) → (7.853094709, 6.251127509, -1.65) → (7.056200738, 6.516758833, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          4,
+          6
+        ],
+        "i": 4,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "forward": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "right": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-78.690067526° · Eye (6, 2.02, -1.23) toward (3.058257973, 2.608348405, -1.23). Receiving aperture (1.406960115, 2.510290338, 0.4) → (1.571697669, 3.333978105, 0.4) → (1.571697669, 3.333978105, -1.65) → (1.406960115, 2.510290338, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          4,
+          6
+        ],
+        "i": 6,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "forward": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "right": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "156.801409486° · Eye (6, 2.02, -1.23) toward (7.181757896, -0.73743509, -1.23). Receiving aperture (8.198069686, -2.042621033, 0.4) → (7.425987861, -2.373513243, 0.4) → (7.425987861, -2.373513243, -1.65) → (8.198069686, -2.042621033, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          4,
+          6
+        ],
+        "i": 4,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "forward": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "right": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-78.690067526° · Eye (6, 2.02, -1.23) toward (3.058257973, 2.608348405, -1.23). Receiving aperture (1.406960115, 2.510290338, 0.4) → (1.571697669, 3.333978105, 0.4) → (1.571697669, 3.333978105, -1.65) → (1.406960115, 2.510290338, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          4,
+          6
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (6, 2.02, -1.23) toward (6.948683298, 4.866049894, -1.23). Receiving aperture (7.056200738, 6.516758833, 0.4) → (7.853094709, 6.251127509, 0.4) → (7.853094709, 6.251127509, -1.65) → (7.056200738, 6.516758833, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 8,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "right": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "84.805571092° · Eye (6, 2.02, -1.23) toward (8.987679619, 2.291607238, -1.23). Receiving aperture (10.543083736, 2.854739579, 0.4) → (10.619133763, 2.018189285, 0.4) → (10.619133763, 2.018189285, -1.65) → (10.543083736, 2.854739579, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 1,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "right": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "50.710593137° · Eye (6, 2.02, -1.23) toward (8.321871898, 3.919713371, -1.23). Receiving aperture (9.294243704, 5.257955901, 0.4) → (9.826163448, 4.60783177, 0.4) → (9.826163448, 4.60783177, -1.65) → (9.294243704, 5.257955901, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (6, 2.02, -1.23) toward (6.948683298, 4.866049894, -1.23). Receiving aperture (7.056200738, 6.516758833, 0.4) → (7.853094709, 6.251127509, 0.4) → (7.853094709, 6.251127509, -1.65) → (7.056200738, 6.516758833, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (6, 2.02, -1.23) toward (6.948683298, 4.866049894, -1.23). Receiving aperture (7.056200738, 6.516758833, 0.4) → (7.853094709, 6.251127509, 0.4) → (7.853094709, 6.251127509, -1.65) → (7.056200738, 6.516758833, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 1,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "right": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "50.710593137° · Eye (6, 2.02, -1.23) toward (8.321871898, 3.919713371, -1.23). Receiving aperture (9.294243704, 5.257955901, 0.4) → (9.826163448, 4.60783177, 0.4) → (9.826163448, 4.60783177, -1.65) → (9.294243704, 5.257955901, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 8,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "right": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "84.805571092° · Eye (6, 2.02, -1.23) toward (8.987679619, 2.291607238, -1.23). Receiving aperture (10.543083736, 2.854739579, 0.4) → (10.619133763, 2.018189285, 0.4) → (10.619133763, 2.018189285, -1.65) → (10.543083736, 2.854739579, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (6, 2.02, -1.23) toward (6.948683298, 4.866049894, -1.23). Receiving aperture (7.056200738, 6.516758833, 0.4) → (7.853094709, 6.251127509, 0.4) → (7.853094709, 6.251127509, -1.65) → (7.056200738, 6.516758833, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 3,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            -0.4856429311786321,
+            0,
+            0.8741572761215382
+          ],
+          "right": [
+            -0.8741572761215382,
+            0,
+            -0.4856429311786321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-29.054604099° · Eye (6, 2.02, -1.23) toward (4.543071206, 4.642471828, -1.23). Receiving aperture (3.398896461, 5.837153439, 0.4) → (4.133188573, 6.245093501, 0.4) → (4.133188573, 6.245093501, -1.65) → (3.398896461, 5.837153439, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 4,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "forward": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "right": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-78.690067526° · Eye (6, 2.02, -1.23) toward (3.058257973, 2.608348405, -1.23). Receiving aperture (1.406960115, 2.510290338, 0.4) → (1.571697669, 3.333978105, 0.4) → (1.571697669, 3.333978105, -1.65) → (1.406960115, 2.510290338, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 5,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "right": [
+            0.813733471206735,
+            0,
+            -0.5812381937190965
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-144.462322208° · Eye (6, 2.02, -1.23) toward (4.256285419, -0.421200414, -1.23). Receiving aperture (3.668072367, -1.967294009, 0.4) → (2.984536251, -1.479053926, 0.4) → (2.984536251, -1.479053926, -1.65) → (3.668072367, -1.967294009, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 6,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "forward": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "right": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "156.801409486° · Eye (6, 2.02, -1.23) toward (7.181757896, -0.73743509, -1.23). Receiving aperture (8.198069686, -2.042621033, 0.4) → (7.425987861, -2.373513243, 0.4) → (7.425987861, -2.373513243, -1.65) → (8.198069686, -2.042621033, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 7,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.8436614877321076,
+            0,
+            -0.5368754921931593
+          ],
+          "right": [
+            0.5368754921931593,
+            0,
+            0.8436614877321076
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "122.471192291° · Eye (6, 2.02, -1.23) toward (8.530984463, 0.409373523, -1.23). Receiving aperture (10.10633055, -0.095289439, 0.4) → (9.655355137, -0.803965089, 0.4) → (9.655355137, -0.803965089, -1.65) → (10.10633055, -0.095289439, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 8,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "right": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "84.805571092° · Eye (6, 2.02, -1.23) toward (8.987679619, 2.291607238, -1.23). Receiving aperture (10.543083736, 2.854739579, 0.4) → (10.619133763, 2.018189285, 0.4) → (10.619133763, 2.018189285, -1.65) → (10.543083736, 2.854739579, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 1,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "right": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "50.710593137° · Eye (6, 2.02, -1.23) toward (8.321871898, 3.919713371, -1.23). Receiving aperture (9.294243704, 5.257955901, 0.4) → (9.826163448, 4.60783177, 0.4) → (9.826163448, 4.60783177, -1.65) → (9.294243704, 5.257955901, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (6, 2.02, -1.23) toward (6.948683298, 4.866049894, -1.23). Receiving aperture (7.056200738, 6.516758833, 0.4) → (7.853094709, 6.251127509, 0.4) → (7.853094709, 6.251127509, -1.65) → (7.056200738, 6.516758833, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 1,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "right": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "50.710593137° · Eye (6, 2.02, -1.23) toward (8.321871898, 3.919713371, -1.23). Receiving aperture (9.294243704, 5.257955901, 0.4) → (9.826163448, 4.60783177, 0.4) → (9.826163448, 4.60783177, -1.65) → (9.294243704, 5.257955901, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 8,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "right": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "84.805571092° · Eye (6, 2.02, -1.23) toward (8.987679619, 2.291607238, -1.23). Receiving aperture (10.543083736, 2.854739579, 0.4) → (10.619133763, 2.018189285, 0.4) → (10.619133763, 2.018189285, -1.65) → (10.543083736, 2.854739579, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 7,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.8436614877321076,
+            0,
+            -0.5368754921931593
+          ],
+          "right": [
+            0.5368754921931593,
+            0,
+            0.8436614877321076
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "122.471192291° · Eye (6, 2.02, -1.23) toward (8.530984463, 0.409373523, -1.23). Receiving aperture (10.10633055, -0.095289439, 0.4) → (9.655355137, -0.803965089, 0.4) → (9.655355137, -0.803965089, -1.65) → (10.10633055, -0.095289439, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 6,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "forward": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "right": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "156.801409486° · Eye (6, 2.02, -1.23) toward (7.181757896, -0.73743509, -1.23). Receiving aperture (8.198069686, -2.042621033, 0.4) → (7.425987861, -2.373513243, 0.4) → (7.425987861, -2.373513243, -1.65) → (8.198069686, -2.042621033, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 5,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "right": [
+            0.813733471206735,
+            0,
+            -0.5812381937190965
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-144.462322208° · Eye (6, 2.02, -1.23) toward (4.256285419, -0.421200414, -1.23). Receiving aperture (3.668072367, -1.967294009, 0.4) → (2.984536251, -1.479053926, 0.4) → (2.984536251, -1.479053926, -1.65) → (3.668072367, -1.967294009, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 4,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "forward": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "right": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-78.690067526° · Eye (6, 2.02, -1.23) toward (3.058257973, 2.608348405, -1.23). Receiving aperture (1.406960115, 2.510290338, 0.4) → (1.571697669, 3.333978105, 0.4) → (1.571697669, 3.333978105, -1.65) → (1.406960115, 2.510290338, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 3,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            -0.4856429311786321,
+            0,
+            0.8741572761215382
+          ],
+          "right": [
+            -0.8741572761215382,
+            0,
+            -0.4856429311786321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-29.054604099° · Eye (6, 2.02, -1.23) toward (4.543071206, 4.642471828, -1.23). Receiving aperture (3.398896461, 5.837153439, 0.4) → (4.133188573, 6.245093501, 0.4) → (4.133188573, 6.245093501, -1.65) → (3.398896461, 5.837153439, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-touch-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (6, 2.02, -1.23) toward (6.948683298, 4.866049894, -1.23). Receiving aperture (7.056200738, 6.516758833, 0.4) → (7.853094709, 6.251127509, 0.4) → (7.853094709, 6.251127509, -1.65) → (7.056200738, 6.516758833, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-touch-B",
+        "circuit": true,
+        "drift": 0,
+        "firstRetained": true,
+        "foreignRefused": true,
+        "turn": 0
+      }
+    ],
+    "k": [
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "door": "ROOMING/03",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (5.254052458, 3.321523056, -1.35) · normal (0, 0, 1). Proposed Floor (5.254052458, 3.321523056, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (5.279052458, 3.321523056, -1.35) → (5.279052458, 3.321523056, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "door": "ROOMING/03",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (5.236569312, 3.311810197, -1.35) · normal (0, 0, 1). Proposed Floor (5.236569312, 3.311810197, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (5.261569312, 3.311810197, -1.35) → (5.261569312, 3.311810197, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "door": "ROOMING/02",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (6.455367983, 3.449349502, -1.35) · normal (0, 0, 1). Proposed Floor (6.455367983, 3.449349502, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (6.480367983, 3.449349502, -1.35) → (6.480367983, 3.449349502, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "door": "ROOMING/02",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (6.436394317, 3.455674058, -1.35) · normal (0, 0, 1). Proposed Floor (6.436394317, 3.455674058, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (6.461394317, 3.455674058, -1.35) → (6.461394317, 3.455674058, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "door": "ROOMING/01",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (7.148271193, 2.985335831, -1.35) · normal (0, 0, 1). Proposed Floor (7.148271193, 2.985335831, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.173271193, 2.985335831, -1.35) → (7.173271193, 2.985335831, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "door": "ROOMING/01",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (7.135606437, 3.000814977, -1.35) · normal (0, 0, 1). Proposed Floor (7.135606437, 3.000814977, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.160606437, 3.000814977, -1.35) → (7.160606437, 3.000814977, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "door": "ROOMING/08",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (7.492029095, 2.175721483, -1.35) · normal (0, 0, 1). Proposed Floor (7.492029095, 2.175721483, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.517029095, 2.175721483, -1.35) → (7.517029095, 2.175721483, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "door": "ROOMING/08",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (7.49021838, 2.195639347, -1.35) · normal (0, 0, 1). Proposed Floor (7.49021838, 2.195639347, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.51521838, 2.195639347, -1.35) → (7.51521838, 2.195639347, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "door": "ROOMING/07",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (7.276229741, 1.231559991, -1.35) · normal (0, 0, 1). Proposed Floor (7.276229741, 1.231559991, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.301229741, 1.231559991, -1.35) → (7.301229741, 1.231559991, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "door": "ROOMING/07",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (7.286967251, 1.248433221, -1.35) · normal (0, 0, 1). Proposed Floor (7.286967251, 1.248433221, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (7.311967251, 1.248433221, -1.35) → (7.311967251, 1.248433221, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "door": "ROOMING/06",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (6.609261848, 0.649160841, -1.35) · normal (0, 0, 1). Proposed Floor (6.609261848, 0.649160841, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (6.634261848, 0.649160841, -1.35) → (6.634261848, 0.649160841, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "door": "ROOMING/06",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (6.627644749, 0.657039227, -1.35) · normal (0, 0, 1). Proposed Floor (6.627644749, 0.657039227, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (6.652644749, 0.657039227, -1.35) → (6.652644749, 0.657039227, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "door": "ROOMING/05",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (5.144417379, 0.787775029, -1.35) · normal (0, 0, 1). Proposed Floor (5.144417379, 0.787775029, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (5.169417379, 0.787775029, -1.35) → (5.169417379, 0.787775029, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "door": "ROOMING/05",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (5.160692048, 0.776150265, -1.35) · normal (0, 0, 1). Proposed Floor (5.160692048, 0.776150265, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (5.185692048, 0.776150265, -1.35) → (5.185692048, 0.776150265, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "door": "ROOMING/04",
+        "arrangement": "WITHIN",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.021333333) / (3.066666667, -0.101333333) / (3.066666667, -0.101333333) / (3.066666667, 0.021333333). Clipped receiver UV (0.974603175, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.974603175, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (4.525206664, 2.294562589, -1.35) · normal (0, 0, 1). Proposed Floor (4.525206664, 2.294562589, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.550206664, 2.294562589, -1.35) → (4.550206664, 2.294562589, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "door": "ROOMING/04",
+        "arrangement": "ALONGSIDE WITH",
+        "nav": "BEFORE · material TURN 0 · fitted support and carried Loop NIL. Ordered authored Ribbon marks are missing for this exact File and ONE. The finite outline also misses.",
+        "outline": "Surveyed ONE trial · finite segment MISS · extended outline MISS · first failed corner 1. Ordered extension parameters and signed margins (3.066666667, 0.082666667) / (3.066666667, -0.162666667) / (3.066666667, -0.162666667) / (3.066666667, 0.082666667). Clipped receiver UV (0.901587302, 0.645528455) → (0, 0.645528455) → (0, 0.944715447) → (0.901587302, 0.944715447). Authored mark order NIL.",
+        "floor": "Preceding ceiling (4.521284341, 2.274950976, -1.35) · normal (0, 0, 1). Proposed Floor (4.521284341, 2.274950976, -1.42) · normal (0, 0, -1). Signed offset (0, 0, -0.07) · height 0.07 · inverse (0, 0, 0.07) · residual 0.000000e+0. Finite trial bounds at preceding and succeeding faces · (4.546284341, 2.274950976, -1.35) → (4.546284341, 2.274950976, -1.42).",
+        "purchase": "human-retained 0.5 · (6, 2.02, -0.6) → (6, 1.52, -0.6) / cob-toward-finger 0.5 · (6, 1.52, -0.6) → (6.5, 1.52, -0.6). Prepared ONE 1 · chord 0.707106781 · bend 90° · reservation per new Pocketing 1.5. Pointing-able Thing · prepared (6, 2.52, -0.12) · actual NIL. Actual payout, securing and debit NIL.",
+        "fileRetained": true,
+        "turn": 0
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          4,
+          6
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (6, 2.02, -1.23) toward (6.948683298, 4.866049894, -1.23). Receiving aperture (7.056200738, 6.516758833, 0.4) → (7.853094709, 6.251127509, 0.4) → (7.853094709, 6.251127509, -1.65) → (7.056200738, 6.516758833, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          4,
+          6
+        ],
+        "i": 4,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "forward": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "right": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-78.690067526° · Eye (6, 2.02, -1.23) toward (3.058257973, 2.608348405, -1.23). Receiving aperture (1.406960115, 2.510290338, 0.4) → (1.571697669, 3.333978105, 0.4) → (1.571697669, 3.333978105, -1.65) → (1.406960115, 2.510290338, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          4,
+          6
+        ],
+        "i": 6,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "forward": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "right": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "156.801409486° · Eye (6, 2.02, -1.23) toward (7.181757896, -0.73743509, -1.23). Receiving aperture (8.198069686, -2.042621033, 0.4) → (7.425987861, -2.373513243, 0.4) → (7.425987861, -2.373513243, -1.65) → (8.198069686, -2.042621033, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          4,
+          6
+        ],
+        "i": 4,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "forward": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "right": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-78.690067526° · Eye (6, 2.02, -1.23) toward (3.058257973, 2.608348405, -1.23). Receiving aperture (1.406960115, 2.510290338, 0.4) → (1.571697669, 3.333978105, 0.4) → (1.571697669, 3.333978105, -1.65) → (1.406960115, 2.510290338, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          4,
+          6
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (6, 2.02, -1.23) toward (6.948683298, 4.866049894, -1.23). Receiving aperture (7.056200738, 6.516758833, 0.4) → (7.853094709, 6.251127509, 0.4) → (7.853094709, 6.251127509, -1.65) → (7.056200738, 6.516758833, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 8,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "right": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "84.805571092° · Eye (6, 2.02, -1.23) toward (8.987679619, 2.291607238, -1.23). Receiving aperture (10.543083736, 2.854739579, 0.4) → (10.619133763, 2.018189285, 0.4) → (10.619133763, 2.018189285, -1.65) → (10.543083736, 2.854739579, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 1,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "right": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "50.710593137° · Eye (6, 2.02, -1.23) toward (8.321871898, 3.919713371, -1.23). Receiving aperture (9.294243704, 5.257955901, 0.4) → (9.826163448, 4.60783177, 0.4) → (9.826163448, 4.60783177, -1.65) → (9.294243704, 5.257955901, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (6, 2.02, -1.23) toward (6.948683298, 4.866049894, -1.23). Receiving aperture (7.056200738, 6.516758833, 0.4) → (7.853094709, 6.251127509, 0.4) → (7.853094709, 6.251127509, -1.65) → (7.056200738, 6.516758833, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (6, 2.02, -1.23) toward (6.948683298, 4.866049894, -1.23). Receiving aperture (7.056200738, 6.516758833, 0.4) → (7.853094709, 6.251127509, 0.4) → (7.853094709, 6.251127509, -1.65) → (7.056200738, 6.516758833, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 1,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "right": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "50.710593137° · Eye (6, 2.02, -1.23) toward (8.321871898, 3.919713371, -1.23). Receiving aperture (9.294243704, 5.257955901, 0.4) → (9.826163448, 4.60783177, 0.4) → (9.826163448, 4.60783177, -1.65) → (9.294243704, 5.257955901, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          8,
+          1,
+          2
+        ],
+        "i": 8,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "right": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "84.805571092° · Eye (6, 2.02, -1.23) toward (8.987679619, 2.291607238, -1.23). Receiving aperture (10.543083736, 2.854739579, 0.4) → (10.619133763, 2.018189285, 0.4) → (10.619133763, 2.018189285, -1.65) → (10.543083736, 2.854739579, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (6, 2.02, -1.23) toward (6.948683298, 4.866049894, -1.23). Receiving aperture (7.056200738, 6.516758833, 0.4) → (7.853094709, 6.251127509, 0.4) → (7.853094709, 6.251127509, -1.65) → (7.056200738, 6.516758833, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 3,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            -0.4856429311786321,
+            0,
+            0.8741572761215382
+          ],
+          "right": [
+            -0.8741572761215382,
+            0,
+            -0.4856429311786321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-29.054604099° · Eye (6, 2.02, -1.23) toward (4.543071206, 4.642471828, -1.23). Receiving aperture (3.398896461, 5.837153439, 0.4) → (4.133188573, 6.245093501, 0.4) → (4.133188573, 6.245093501, -1.65) → (3.398896461, 5.837153439, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 4,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "forward": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "right": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-78.690067526° · Eye (6, 2.02, -1.23) toward (3.058257973, 2.608348405, -1.23). Receiving aperture (1.406960115, 2.510290338, 0.4) → (1.571697669, 3.333978105, 0.4) → (1.571697669, 3.333978105, -1.65) → (1.406960115, 2.510290338, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 5,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "right": [
+            0.813733471206735,
+            0,
+            -0.5812381937190965
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-144.462322208° · Eye (6, 2.02, -1.23) toward (4.256285419, -0.421200414, -1.23). Receiving aperture (3.668072367, -1.967294009, 0.4) → (2.984536251, -1.479053926, 0.4) → (2.984536251, -1.479053926, -1.65) → (3.668072367, -1.967294009, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 6,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "forward": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "right": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "156.801409486° · Eye (6, 2.02, -1.23) toward (7.181757896, -0.73743509, -1.23). Receiving aperture (8.198069686, -2.042621033, 0.4) → (7.425987861, -2.373513243, 0.4) → (7.425987861, -2.373513243, -1.65) → (8.198069686, -2.042621033, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 7,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.8436614877321076,
+            0,
+            -0.5368754921931593
+          ],
+          "right": [
+            0.5368754921931593,
+            0,
+            0.8436614877321076
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "122.471192291° · Eye (6, 2.02, -1.23) toward (8.530984463, 0.409373523, -1.23). Receiving aperture (10.10633055, -0.095289439, 0.4) → (9.655355137, -0.803965089, 0.4) → (9.655355137, -0.803965089, -1.65) → (10.10633055, -0.095289439, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 8,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "right": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "84.805571092° · Eye (6, 2.02, -1.23) toward (8.987679619, 2.291607238, -1.23). Receiving aperture (10.543083736, 2.854739579, 0.4) → (10.619133763, 2.018189285, 0.4) → (10.619133763, 2.018189285, -1.65) → (10.543083736, 2.854739579, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 1,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "right": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "50.710593137° · Eye (6, 2.02, -1.23) toward (8.321871898, 3.919713371, -1.23). Receiving aperture (9.294243704, 5.257955901, 0.4) → (9.826163448, 4.60783177, 0.4) → (9.826163448, 4.60783177, -1.65) → (9.294243704, 5.257955901, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (6, 2.02, -1.23) toward (6.948683298, 4.866049894, -1.23). Receiving aperture (7.056200738, 6.516758833, 0.4) → (7.853094709, 6.251127509, 0.4) → (7.853094709, 6.251127509, -1.65) → (7.056200738, 6.516758833, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 1,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.773957299203321,
+            0,
+            0.6332377902572628
+          ],
+          "right": [
+            -0.6332377902572628,
+            0,
+            0.773957299203321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "50.710593137° · Eye (6, 2.02, -1.23) toward (8.321871898, 3.919713371, -1.23). Receiving aperture (9.294243704, 5.257955901, 0.4) → (9.826163448, 4.60783177, 0.4) → (9.826163448, 4.60783177, -1.65) → (9.294243704, 5.257955901, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 8,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.995893206467704,
+            0,
+            0.09053574604251846
+          ],
+          "right": [
+            -0.09053574604251846,
+            0,
+            0.995893206467704
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "84.805571092° · Eye (6, 2.02, -1.23) toward (8.987679619, 2.291607238, -1.23). Receiving aperture (10.543083736, 2.854739579, 0.4) → (10.619133763, 2.018189285, 0.4) → (10.619133763, 2.018189285, -1.65) → (10.543083736, 2.854739579, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 7,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.8436614877321076,
+            0,
+            -0.5368754921931593
+          ],
+          "right": [
+            0.5368754921931593,
+            0,
+            0.8436614877321076
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "122.471192291° · Eye (6, 2.02, -1.23) toward (8.530984463, 0.409373523, -1.23). Receiving aperture (10.10633055, -0.095289439, 0.4) → (9.655355137, -0.803965089, 0.4) → (9.655355137, -0.803965089, -1.65) → (10.10633055, -0.095289439, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 6,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -2.9999999999999996
+          ],
+          "forward": [
+            0.3939192985791677,
+            0,
+            -0.9191450300180579
+          ],
+          "right": [
+            0.9191450300180579,
+            0,
+            0.3939192985791677
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "156.801409486° · Eye (6, 2.02, -1.23) toward (7.181757896, -0.73743509, -1.23). Receiving aperture (8.198069686, -2.042621033, 0.4) → (7.425987861, -2.373513243, 0.4) → (7.425987861, -2.373513243, -1.65) → (8.198069686, -2.042621033, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 5,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "right": [
+            0.813733471206735,
+            0,
+            -0.5812381937190965
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-144.462322208° · Eye (6, 2.02, -1.23) toward (4.256285419, -0.421200414, -1.23). Receiving aperture (3.668072367, -1.967294009, 0.4) → (2.984536251, -1.479053926, 0.4) → (2.984536251, -1.479053926, -1.65) → (3.668072367, -1.967294009, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 4,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3.0000000000000004
+          ],
+          "forward": [
+            -0.98058067569092,
+            0,
+            0.19611613513818393
+          ],
+          "right": [
+            -0.19611613513818393,
+            0,
+            -0.98058067569092
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-78.690067526° · Eye (6, 2.02, -1.23) toward (3.058257973, 2.608348405, -1.23). Receiving aperture (1.406960115, 2.510290338, 0.4) → (1.571697669, 3.333978105, 0.4) → (1.571697669, 3.333978105, -1.65) → (1.406960115, 2.510290338, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 3,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            -0.4856429311786321,
+            0,
+            0.8741572761215382
+          ],
+          "right": [
+            -0.8741572761215382,
+            0,
+            -0.4856429311786321
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "-29.054604099° · Eye (6, 2.02, -1.23) toward (4.543071206, 4.642471828, -1.23). Receiving aperture (3.398896461, 5.837153439, 0.4) → (4.133188573, 6.245093501, 0.4) → (4.133188573, 6.245093501, -1.65) → (3.398896461, 5.837153439, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "owner": "synthetic-keyboard-B",
+        "path": [
+          2,
+          3,
+          4
+        ],
+        "i": 2,
+        "pose": {
+          "eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "forward": [
+            0.31622776601683805,
+            0,
+            0.9486832980505138
+          ],
+          "right": [
+            -0.9486832980505138,
+            0,
+            0.31622776601683805
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        },
+        "raw": "18.434948823° · Eye (6, 2.02, -1.23) toward (6.948683298, 4.866049894, -1.23). Receiving aperture (7.056200738, 6.516758833, 0.4) → (7.853094709, 6.251127509, 0.4) → (7.853094709, 6.251127509, -1.65) → (7.056200738, 6.516758833, -1.65). Current framing.",
+        "drift": 0,
+        "sameFile": true,
+        "bound": true,
+        "sameRaw": true,
+        "turn": 0,
+        "firstSame": true
+      },
+      {
+        "build": "422a22cfcfde20eacb72b4fdca330e548561d8f1",
+        "owner": "synthetic-keyboard-B",
+        "circuit": true,
+        "drift": 0,
+        "firstRetained": true,
+        "foreignRefused": true,
+        "turn": 0
+      }
+    ]
+  },
+  "cancel": [
+    {
+      "input": "pointer",
+      "cancelled": true,
+      "phase": "rest",
+      "turn": 0,
+      "empty": true
+    },
+    {
+      "input": "pointer",
+      "cancelled": true,
+      "same": true,
+      "phase": "seated",
+      "turn": 0
+    },
+    {
+      "input": "touch",
+      "cancelled": true,
+      "phase": "rest",
+      "turn": 0,
+      "empty": true
+    },
+    {
+      "input": "touch",
+      "cancelled": true,
+      "same": true,
+      "phase": "seated",
+      "turn": 0
+    }
+  ],
+  "reentry": [
+    {
+      "input": "pointer",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    },
+    {
+      "input": "touch",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    },
+    {
+      "input": "keyboard",
+      "before": "held",
+      "after": "idle",
+      "renewed": "held",
+      "same": true,
+      "turn": 0,
+      "paired": true,
+      "six": false,
+      "seven": false
+    }
+  ]
+}
