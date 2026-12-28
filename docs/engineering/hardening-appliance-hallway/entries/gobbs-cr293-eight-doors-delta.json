@@ -1,0 +1,95 @@
+{
+  "office": "Gobbs FROM HERE · Station 28 · CR-293 Eight Doors",
+  "authority": {
+    "commit": "ed5e436d529ea0c5d46586e9943d52fdecd09677",
+    "path": "docs/correspondencing/cr293-wire-all-eight-gallery-doors-two-pocketings-1275-2026-12-28.md"
+  },
+  "antecedent": "847503e286c8b5423b39da6ca459d5e7b7ee3fd5",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "gobbs-cr293-eight-doors-delta"
+  },
+  "holds": [
+    "Keep the exact originating first receipt, FILE, TERM, TURN, original E and P, .01, Seat, Eye and earlier independent returns.",
+    "Keep recorded Wall and optical measurements as comparisons. Gallery input has no named Wall prerequisite or fixed count of screen views.",
+    "Preserve same-occurrence supported receiving mate, physical UPSTAGING, alternate Pocketing, general POOFING, finite last-edge and protected screen sweep, operative SOUNDING, material LOCK and acquisition as separate holds.",
+    "Preserve proposed Letter I language as proposal and preserve protection for all operative conditions.",
+    "Treat equal-unit 26/25 placement, maximum prospective amount, 360-degree dial and Grip as read-only comparisons until their distinct source, receiving support and execution qualify.",
+    "Retain the original P and occurrence; hold J repinning, physical second Pocketing support, fitted Footings and Class Bell SOUNDING until their signed witnesses qualify.",
+    "Keep the historical TWENTY-NINE count and fitted TENTH corner open independently while registering existing signed readback.",
+    "Four ordered CAP candidates and opposite envelope marks remain separate from appointed same-occurrence 1.750 pairs and fitted ROOMING/05 support.",
+    "Preserve archived contacts, opposite pitch, finite ROOMING trials and prepared U13 separately from each owner’s supported Fifth Point, W/M S-E-A-M, installed maximum, physical pressure and native B.",
+    "Keep original FIRST, selected ordinary locality and TURN distinct from a Gallery regard. Hold loaded W/M, independent B, additional native receivers, mounted Flooring/Fifth Point, physical Ribbon pin and actual returning Light.",
+    "Preserve the separate established candidate CUBICAL frames and every unresolved loaded face and actual returning Light.",
+    "A Groundward File read and detached angular trial cannot append material, appoint an owner-local receiver or qualify an installed axle or YT join. Retain the earlier CR-293 seal and exact backout.",
+    "The File read, detached PRE-REFERENCING and adjacent or nested preview do not create a new FIRST, issue another owner’s Aperturing, or elect material or tonal actions.",
+    "The Groundward PITTONING File stands FROM HERE. ALCOVE is Human-appointed and its physical join remains NIL. A display break, reflected trial and projected parent supply no physical aperture, installed Light or operation.",
+    "Hold HERE at the first unsupported Water Table orientation, fitted tip, finite COB clearance or receiving joint. A detached HEAD rehearsal neither issues nor authorizes TURN.",
+    "Hold physical Square mounting, Card admission, directed issuing HEAD and RE-STEP until the same occurrence has its supported receiver and own provenance.",
+    "Keep the Human seated and Glass fixed. PRETEND deflection grants no physical alteration, installed Camera, fitted receiver or pin. Whole-Screen admission needs both actual boundary crossings.",
+    "Keep the Human seated and Glass fixed. Prepared Gallery course and FIVE pivot do not admit mounted Purchase, another owner’s FIRST, actual directed HEAD or consequential TURN.",
+    "The appointed 1.750 plane, detached hinges, prepared U13 and helix leave mounted receiving, actual B ownership, reliable ceiling election and consequential TURN held.",
+    "FIRST TOUCH binds inaugural Seat and prepared Regarding Bar references atomically. Physical Finger, installed I attachment, mounted Purchase, material LOCK and consequential TURN remain held.",
+    "No mounted Cupping transform, finite Collar reception, same-owner crosswalk of Detents or material advancement from a prepared Gallery reading.",
+    "Prospective STEP and YT comparisons are reversible; owner-local authored I, Cage/Detent attachment, actual HALF passage and supported new material STEP remain held.",
+    "Prepared joint and succeeding detached origin carry no Road receipt, authored transfer, loaded support, STEP or TURN.",
+    "Centered ONE and finite .04 faces are detached. Prospective pin and relabeling of the same line move no Stanchion or material. Directed Road receipt, actual RE-STEP and TURN remain held.",
+    "The same .01 carries a prepared identity in three independently available Regardings. Actual attachment, bodily load transfer, binding to Road/Caging and material TURN remain held.",
+    "The Human authorizes reversible first-pass framing on every Door. Physical Stock, fitted Square, loaded Footings, actual closure, acquisition and material TURN remain held."
+  ],
+  "fitments": [
+    {
+      "id": "AC-01",
+      "affordmenting": "Ordinary eight Doors with individually editable two Pocketings, reversible Footings and successive conditionings.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_gallery_course.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-gallery-course.mjs",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "affordmenting": "Ordinary eight Doors with individually editable two Pocketings, reversible Footings and successive conditionings.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_gallery_course.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-gallery-course.mjs",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-31",
+      "affordmenting": "Ordinary eight Doors with individually editable two Pocketings, reversible Footings and successive conditionings.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_gallery_course.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-gallery-course.mjs",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "affordmenting": "Ordinary eight Doors with individually editable two Pocketings, reversible Footings and successive conditionings.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_gallery_course.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-gallery-course.mjs",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "plan": "carry"
+    }
+  ]
+}
