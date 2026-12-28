@@ -1869,6 +1869,8 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-292 Closing · EARLINE FROM HERE · Head A · Station 27.** [Worked Return](earline-head-cr292-closing-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-closing-worked/return.json).
 
+- **CR-293 Opening · EARLINE FROM HERE · Head A · Station 27.** [Worked Return](earline-head-cr293-opening-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr293-opening-worked/return.json) · [Ordinary trace and signed geometry](earline-head-cr293-opening-trace.json).
+
 - **CR-293 Opening · EARLINE FROM HERE · Head A · Station 27.** [Receiving](earline-head-cr293-opening-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr293-opening-receiving/return.json).
 
 - **CR-292 Closing · EARLINE FROM HERE · Head A · Station 27.** [Receiving](earline-head-cr292-closing-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-closing-receiving/return.json).

@@ -1,0 +1,2616 @@
+{
+  "commission": "3bb117d496d71438c4bf3351f5bb816193b2b24b",
+  "station": "EARLINE FROM HERE · Head A · 27",
+  "comparisonScope": "Owner A synthetic standing, native chart A. Source geometry and ordinary observations.",
+  "ordinary": {
+    "build": "a010b4bb70c6eff0a57090b5d9be7e40f13acf9a",
+    "initial": {
+      "phase": "within",
+      "turn": 0,
+      "existingFirst": false
+    },
+    "rows": [
+      {
+        "door": "ROOMING/01",
+        "bearing": 50.71059313749964,
+        "doorCenter": [
+          6.560203576335276,
+          1.025,
+          -0.08710616481659184
+        ],
+        "pivot": [
+          3,
+          1,
+          -3
+        ],
+        "parentTurn": 0,
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "parentOffset": [
+          0,
+          0,
+          0
+        ],
+        "offset": [
+          1.3374253673305265,
+          0,
+          1.0942571187249763
+        ],
+        "forward": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        ],
+        "inverse": [
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "inverseResidual": 0,
+        "wrongOrder": 0,
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "tableCamera": [
+          6,
+          6,
+          -2
+        ],
+        "finiteJambMargin": -0.25968412251551204,
+        "nativeReceivers": [
+          "rooming:pretend/01/pocketing/01",
+          "rooming:pretend/01/pocketing/02"
+        ],
+        "ownerLocalSupport": null,
+        "pin": null,
+        "actualMark": null
+      },
+      {
+        "door": "ROOMING/02",
+        "bearing": 18.43494882292201,
+        "doorCenter": [
+          4.454647723677454,
+          1.025,
+          1.3639431710323633
+        ],
+        "pivot": [
+          3,
+          1,
+          -3
+        ],
+        "parentTurn": -32.27564431457763,
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "parentOffset": [
+          -0.686594299779725,
+          0,
+          0.4731682616898767
+        ],
+        "offset": [
+          0.546452674534537,
+          0,
+          1.6393580236036094
+        ],
+        "forward": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            3.4743416490252566,
+            1.63,
+            -1.576975052924229
+          ],
+          [
+            4.020794323559794,
+            1.63,
+            0.06238297067938037
+          ]
+        ],
+        "inverse": [
+          [
+            4.020794323559794,
+            1.63,
+            0.06238297067938037
+          ],
+          [
+            3.4743416490252566,
+            1.63,
+            -1.576975052924229
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "inverseResidual": 0,
+        "wrongOrder": 0.9606106376927351,
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "tableCamera": [
+          6,
+          6,
+          -2
+        ],
+        "finiteJambMargin": 0.29251867533104975,
+        "nativeReceivers": [],
+        "ownerLocalSupport": null,
+        "pin": null,
+        "actualMark": null
+      },
+      {
+        "door": "ROOMING/03",
+        "bearing": -29.054604099077146,
+        "doorCenter": [
+          0.7660425165782927,
+          1.025,
+          1.0211234701590728
+        ],
+        "pivot": [
+          3,
+          1,
+          -3
+        ],
+        "parentTurn": -79.7651972365768,
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "parentOffset": [
+          -1.88940034557293,
+          0,
+          0.36137922879641216
+        ],
+        "offset": [
+          -0.8392080238685458,
+          0,
+          1.5105744429633818
+        ],
+        "forward": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            2.2715356032320515,
+            1.63,
+            -1.6887640858176935
+          ],
+          [
+            1.4323275793635057,
+            1.63,
+            -0.17818964285431171
+          ]
+        ],
+        "inverse": [
+          [
+            1.4323275793635057,
+            1.63,
+            -0.17818964285431171
+          ],
+          [
+            2.2715356032320515,
+            1.63,
+            -1.6887640858176935
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "inverseResidual": 0,
+        "wrongOrder": 2.2160895817055315,
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "tableCamera": [
+          6,
+          6,
+          -2
+        ],
+        "finiteJambMargin": 0.12287996176623599,
+        "nativeReceivers": [],
+        "ownerLocalSupport": null,
+        "pin": null,
+        "actualMark": null
+      },
+      {
+        "door": "ROOMING/04",
+        "bearing": -78.69006752597979,
+        "doorCenter": [
+          -1.510671108178233,
+          1.025,
+          -2.0978657783643535
+        ],
+        "pivot": [
+          3,
+          1,
+          -3
+        ],
+        "parentTurn": -129.40066066347944,
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "parentOffset": [
+          -2.631806962341362,
+          0,
+          -0.6556824826786185
+        ],
+        "offset": [
+          -1.6944778112863585,
+          0,
+          0.3388955622572718
+        ],
+        "forward": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            1.5291289864636197,
+            1.63,
+            -2.705825797292724
+          ],
+          [
+            -0.16534882482273883,
+            1.63,
+            -2.3669302350354524
+          ]
+        ],
+        "inverse": [
+          [
+            -0.16534882482273883,
+            1.63,
+            -2.3669302350354524
+          ],
+          [
+            1.5291289864636197,
+            1.63,
+            -2.705825797292724
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "inverseResidual": 0,
+        "wrongOrder": 3.1245812464227076,
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "tableCamera": [
+          6,
+          6,
+          -2
+        ],
+        "finiteJambMargin": -0.18755266465292075,
+        "nativeReceivers": [],
+        "ownerLocalSupport": null,
+        "pin": null,
+        "actualMark": null
+      },
+      {
+        "door": "ROOMING/05",
+        "bearing": -144.46232220802563,
+        "doorCenter": [
+          0.32630430889215667,
+          1.025,
+          -6.74317396755098
+        ],
+        "pivot": [
+          3,
+          1,
+          -3
+        ],
+        "parentTurn": 164.82708465447476,
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "parentOffset": [
+          -2.0327932393836265,
+          0,
+          -2.170456892195997
+        ],
+        "offset": [
+          -1.0043999915001498,
+          0,
+          -1.4061599881002085
+        ],
+        "forward": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            2.128142709421355,
+            1.63,
+            -4.2206002068101025
+          ],
+          [
+            1.1237427179212052,
+            1.63,
+            -5.626760194910311
+          ]
+        ],
+        "inverse": [
+          [
+            1.1237427179212052,
+            1.63,
+            -5.626760194910311
+          ],
+          [
+            2.128142709421355,
+            1.63,
+            -4.2206002068101025
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "inverseResidual": 0,
+        "wrongOrder": 3.425818401399358,
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "tableCamera": [
+          6,
+          6,
+          -2
+        ],
+        "finiteJambMargin": 0.33895935824306844,
+        "nativeReceivers": [],
+        "ownerLocalSupport": null,
+        "pin": null,
+        "actualMark": null
+      },
+      {
+        "door": "ROOMING/06",
+        "bearing": 156.80140948635182,
+        "doorCenter": [
+          4.812028773464171,
+          1.025,
+          -7.228067138083065
+        ],
+        "pivot": [
+          3,
+          1,
+          -3
+        ],
+        "parentTurn": 106.09081634885217,
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "parentOffset": [
+          -0.5700570009362296,
+          0,
+          -2.328574230412981
+        ],
+        "offset": [
+          0.6807063686112031,
+          0,
+          -1.5883148600928063
+        ],
+        "forward": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            3.590878947868752,
+            1.63,
+            -4.3787175450270865
+          ],
+          [
+            4.271585316479955,
+            1.63,
+            -5.967032405119893
+          ]
+        ],
+        "inverse": [
+          [
+            4.271585316479955,
+            1.63,
+            -5.967032405119893
+          ],
+          [
+            3.590878947868752,
+            1.63,
+            -4.3787175450270865
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "inverseResidual": 0,
+        "wrongOrder": 2.761787874695895,
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "tableCamera": [
+          6,
+          6,
+          -2
+        ],
+        "finiteJambMargin": -0.28410084183826123,
+        "nativeReceivers": [],
+        "ownerLocalSupport": null,
+        "pin": null,
+        "actualMark": null
+      },
+      {
+        "door": "ROOMING/07",
+        "bearing": 122.47119229084849,
+        "doorCenter": [
+          6.880842843567693,
+          1.025,
+          -5.469627264088532
+        ],
+        "pivot": [
+          3,
+          1,
+          -3
+        ],
+        "parentTurn": 71.76059915334885,
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "parentOffset": [
+          0.10455628279317963,
+          0,
+          -1.7551699236756328
+        ],
+        "offset": [
+          1.457876650681106,
+          0,
+          -0.9277396867970671
+        ],
+        "forward": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.050143314614106
+          ],
+          [
+            4.265492231598161,
+            1.63,
+            -3.805313238289739
+          ],
+          [
+            5.723368882279267,
+            1.63,
+            -4.733052925086806
+          ]
+        ],
+        "inverse": [
+          [
+            5.723368882279267,
+            1.63,
+            -4.733052925086806
+          ],
+          [
+            4.265492231598161,
+            1.63,
+            -3.805313238289739
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.050143314614106
+          ]
+        ],
+        "inverseResidual": 0,
+        "wrongOrder": 2.0255812976037646,
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "tableCamera": [
+          6,
+          6,
+          -2
+        ],
+        "finiteJambMargin": -0.620923338414996,
+        "nativeReceivers": [],
+        "ownerLocalSupport": null,
+        "pin": null,
+        "actualMark": null
+      },
+      {
+        "door": "ROOMING/08",
+        "bearing": 84.8055710922652,
+        "doorCenter": [
+          7.581108749751437,
+          1.025,
+          -2.5835355682044145
+        ],
+        "pivot": [
+          3,
+          1,
+          -3
+        ],
+        "parentTurn": 34.09497795476556,
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "parentOffset": [
+          0.3329038608965744,
+          0,
+          -0.8140530663221162
+        ],
+        "offset": [
+          1.7209384017090867,
+          0,
+          0.15644894560991673
+        ],
+        "forward": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.493839809701556,
+            1.63,
+            -2.864196380936222
+          ],
+          [
+            6.214778211410643,
+            1.63,
+            -2.707747435326305
+          ]
+        ],
+        "inverse": [
+          [
+            6.214778211410643,
+            1.63,
+            -2.707747435326305
+          ],
+          [
+            4.493839809701556,
+            1.63,
+            -2.864196380936222
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "inverseResidual": 0,
+        "wrongOrder": 1.0131961395009639,
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "tableCamera": [
+          6,
+          6,
+          -2
+        ],
+        "finiteJambMargin": 0.14661318263892473,
+        "nativeReceivers": [],
+        "ownerLocalSupport": null,
+        "pin": null,
+        "actualMark": null
+      }
+    ],
+    "transitions": [
+      {
+        "from": "seated original",
+        "toward": "ROOMING/01",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            5.321871897609963,
+            1.63,
+            -1.1002866292282119
+          ],
+          "yaw": -2.256525837701183
+        },
+        "camera": {
+          "center": [
+            6.560203576335276,
+            1.025,
+            -0.08710616481659184
+          ],
+          "yaw": -2.85670225695728
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          1,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": true,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/01",
+        "toward": "ROOMING/02",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            3.948683298050514,
+            1.63,
+            -0.15395010584845892
+          ],
+          "yaw": -2.819842099193151
+        },
+        "camera": {
+          "center": [
+            4.454647723677454,
+            1.025,
+            1.3639431710323633
+          ],
+          "yaw": 2.7109598467908125
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/02",
+        "toward": "ROOMING/03",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            1.543071206464104,
+            1.63,
+            -0.37752817163538666
+          ],
+          "yaw": 2.6344941491974563
+        },
+        "camera": {
+          "center": [
+            0.7660425165782927,
+            1.025,
+            1.0211234701590728
+          ],
+          "yaw": 2.094294318319534
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/03",
+        "toward": "ROOMING/04",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            0.05825797292723944,
+            1.63,
+            -2.411651594585448
+          ],
+          "yaw": 1.7681918866447774
+        },
+        "camera": {
+          "center": [
+            -1.510671108178233,
+            1.025,
+            -2.0978657783643535
+          ],
+          "yaw": 1.5577668333258317
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/04",
+        "toward": "ROOMING/05",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            1.2562854188427106,
+            1.63,
+            -5.441200413620205
+          ],
+          "yaw": 0.6202494859828215
+        },
+        "camera": {
+          "center": [
+            0.32630430889215667,
+            1.025,
+            -6.74317396755098
+          ],
+          "yaw": 0.8744900391266142
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/05",
+        "toward": "ROOMING/06",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            4.181757895737503,
+            1.63,
+            -5.757435090054173
+          ],
+          "yaw": -0.4048917862850835
+        },
+        "camera": {
+          "center": [
+            4.812028773464171,
+            1.025,
+            -7.228067138083065
+          ],
+          "yaw": 0.22343552296460145
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/06",
+        "toward": "ROOMING/07",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            5.530984463196322,
+            1.63,
+            -4.610626476579478
+          ],
+          "yaw": -1.0040671092713902
+        },
+        "camera": {
+          "center": [
+            6.880842843567693,
+            1.025,
+            -5.469627264088532
+          ],
+          "yaw": -0.24862000679889823
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/07",
+        "toward": "ROOMING/08",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            5.987679619403112,
+            1.63,
+            -2.7283927618724446
+          ],
+          "yaw": -1.6614562139956417
+        },
+        "camera": {
+          "center": [
+            7.581108749751437,
+            1.025,
+            -2.5835355682044145
+          ],
+          "yaw": -1.2172370281477598
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/08",
+        "toward": "ROOMING/07",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            5.530984463196322,
+            1.63,
+            -4.610626476579478
+          ],
+          "yaw": -1.0040671092713902
+        },
+        "camera": {
+          "center": [
+            6.880842843567693,
+            1.025,
+            -5.469627264088532
+          ],
+          "yaw": -0.24862000679889823
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/07",
+        "toward": "ROOMING/06",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            4.181757895737503,
+            1.63,
+            -5.757435090054173
+          ],
+          "yaw": -0.4048917862850835
+        },
+        "camera": {
+          "center": [
+            4.812028773464171,
+            1.025,
+            -7.228067138083065
+          ],
+          "yaw": 0.22343552296460145
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/06",
+        "toward": "ROOMING/05",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            1.2562854188427106,
+            1.63,
+            -5.441200413620205
+          ],
+          "yaw": 0.6202494859828215
+        },
+        "camera": {
+          "center": [
+            0.32630430889215667,
+            1.025,
+            -6.74317396755098
+          ],
+          "yaw": 0.8744900391266142
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/05",
+        "toward": "ROOMING/04",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            0.05825797292723944,
+            1.63,
+            -2.411651594585448
+          ],
+          "yaw": 1.7681918866447774
+        },
+        "camera": {
+          "center": [
+            -1.510671108178233,
+            1.025,
+            -2.0978657783643535
+          ],
+          "yaw": 1.5577668333258317
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/04",
+        "toward": "ROOMING/03",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            1.543071206464104,
+            1.63,
+            -0.37752817163538666
+          ],
+          "yaw": 2.6344941491974563
+        },
+        "camera": {
+          "center": [
+            0.7660425165782927,
+            1.025,
+            1.0211234701590728
+          ],
+          "yaw": 2.094294318319534
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/03",
+        "toward": "ROOMING/02",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            3.948683298050514,
+            1.63,
+            -0.15395010584845892
+          ],
+          "yaw": -2.819842099193151
+        },
+        "camera": {
+          "center": [
+            4.454647723677454,
+            1.025,
+            1.3639431710323633
+          ],
+          "yaw": 2.7109598467908125
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/02",
+        "toward": "ROOMING/01",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            5.321871897609963,
+            1.63,
+            -1.1002866292282119
+          ],
+          "yaw": -2.256525837701183
+        },
+        "camera": {
+          "center": [
+            6.560203576335276,
+            1.025,
+            -0.08710616481659184
+          ],
+          "yaw": -2.85670225695728
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": true,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/01",
+        "toward": "ROOMING/05",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            1.2562854188427106,
+            1.63,
+            -5.441200413620205
+          ],
+          "yaw": 0.6202494859828215
+        },
+        "camera": {
+          "center": [
+            0.32630430889215667,
+            1.025,
+            -6.74317396755098
+          ],
+          "yaw": 0.8744900391266142
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/05",
+        "toward": "ROOMING/01",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            5.321871897609963,
+            1.63,
+            -1.1002866292282119
+          ],
+          "yaw": -2.256525837701183
+        },
+        "camera": {
+          "center": [
+            6.560203576335276,
+            1.025,
+            -0.08710616481659184
+          ],
+          "yaw": -2.85670225695728
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": true,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/01",
+        "toward": "ROOMING/02",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            3.948683298050514,
+            1.63,
+            -0.15395010584845892
+          ],
+          "yaw": -2.819842099193151
+        },
+        "camera": {
+          "center": [
+            4.454647723677454,
+            1.025,
+            1.3639431710323633
+          ],
+          "yaw": 2.7109598467908125
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/02",
+        "toward": "ROOMING/06",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            4.181757895737503,
+            1.63,
+            -5.757435090054173
+          ],
+          "yaw": -0.4048917862850835
+        },
+        "camera": {
+          "center": [
+            4.812028773464171,
+            1.025,
+            -7.228067138083065
+          ],
+          "yaw": 0.22343552296460145
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/06",
+        "toward": "ROOMING/02",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            3.948683298050514,
+            1.63,
+            -0.15395010584845892
+          ],
+          "yaw": -2.819842099193151
+        },
+        "camera": {
+          "center": [
+            4.454647723677454,
+            1.025,
+            1.3639431710323633
+          ],
+          "yaw": 2.7109598467908125
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/02",
+        "toward": "ROOMING/03",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            1.543071206464104,
+            1.63,
+            -0.37752817163538666
+          ],
+          "yaw": 2.6344941491974563
+        },
+        "camera": {
+          "center": [
+            0.7660425165782927,
+            1.025,
+            1.0211234701590728
+          ],
+          "yaw": 2.094294318319534
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/03",
+        "toward": "ROOMING/07",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            5.530984463196322,
+            1.63,
+            -4.610626476579478
+          ],
+          "yaw": -1.0040671092713902
+        },
+        "camera": {
+          "center": [
+            6.880842843567693,
+            1.025,
+            -5.469627264088532
+          ],
+          "yaw": -0.24862000679889823
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/07",
+        "toward": "ROOMING/03",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            1.543071206464104,
+            1.63,
+            -0.37752817163538666
+          ],
+          "yaw": 2.6344941491974563
+        },
+        "camera": {
+          "center": [
+            0.7660425165782927,
+            1.025,
+            1.0211234701590728
+          ],
+          "yaw": 2.094294318319534
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/03",
+        "toward": "ROOMING/04",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            0.05825797292723944,
+            1.63,
+            -2.411651594585448
+          ],
+          "yaw": 1.7681918866447774
+        },
+        "camera": {
+          "center": [
+            -1.510671108178233,
+            1.025,
+            -2.0978657783643535
+          ],
+          "yaw": 1.5577668333258317
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/04",
+        "toward": "ROOMING/08",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            5.987679619403112,
+            1.63,
+            -2.7283927618724446
+          ],
+          "yaw": -1.6614562139956417
+        },
+        "camera": {
+          "center": [
+            7.581108749751437,
+            1.025,
+            -2.5835355682044145
+          ],
+          "yaw": -1.2172370281477598
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      },
+      {
+        "from": "ROOMING/08",
+        "toward": "ROOMING/04",
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "selection": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "prospect": {
+          "center": [
+            0.05825797292723944,
+            1.63,
+            -2.411651594585448
+          ],
+          "yaw": 1.7681918866447774
+        },
+        "camera": {
+          "center": [
+            -1.510671108178233,
+            1.025,
+            -2.0978657783643535
+          ],
+          "yaw": 1.5577668333258317
+        },
+        "back": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225
+        },
+        "standingRetained": true,
+        "viewMarkerRestored": true,
+        "sequence": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "focus": "regard-rooming",
+        "nextTab": "door",
+        "gotPreparedOpening": false,
+        "turn": 0
+      }
+    ],
+    "withholds": [
+      {
+        "door": "ROOMING/01",
+        "proposed": "Door · frame A\nROOMING/01\nSurvey source\npriv/grounding/eighteenth/responsive-registration.json#/doors/0\nDoor center · original Mark\n6.560204, 1.025000, -0.087106\nPositive Door-edge direction\n0.633238, 0.000000, -0.773957\nProposed Mark\n6.623527, 1.025000, -0.164502 · +0.10 EX-TENT along the ordered Door edge\nStanding COB Mark\n3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000\nCustody\nCurrent owner-local Standing · TURN 0 · material receipt empty\nReadiness\nCenter held for PRETEND · Native LOCK absent · Loaded Detent UNKNOWN",
+        "focus": "ROOMING/01",
+        "nextTab": "ROOMING/02",
+        "exactBack": true,
+        "viewMarkerRestored": true
+      },
+      {
+        "door": "ROOMING/02",
+        "proposed": "Door · frame A\nROOMING/02\nSurvey source\npriv/grounding/eighteenth/responsive-registration.json#/doors/1\nDoor center · original Mark\n4.454648, 1.025000, 1.363943\nPositive Door-edge direction\n0.948683, 0.000000, -0.316228\nProposed Mark\n4.549516, 1.025000, 1.332320 · +0.10 EX-TENT along the ordered Door edge\nStanding COB Mark\n3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000\nCustody\nCurrent owner-local Standing · TURN 0 · material receipt empty\nReadiness\nCenter held for PRETEND · Native LOCK absent · Loaded Detent UNKNOWN",
+        "focus": "ROOMING/02",
+        "nextTab": "ROOMING/03",
+        "exactBack": true,
+        "viewMarkerRestored": true
+      },
+      {
+        "door": "ROOMING/03",
+        "proposed": "Door · frame A\nROOMING/03\nSurvey source\npriv/grounding/eighteenth/responsive-registration.json#/doors/2\nDoor center · original Mark\n0.766043, 1.025000, 1.021123\nPositive Door-edge direction\n0.874157, 0.000000, 0.485643\nProposed Mark\n0.853458, 1.025000, 1.069688 · +0.10 EX-TENT along the ordered Door edge\nStanding COB Mark\n3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000\nCustody\nCurrent owner-local Standing · TURN 0 · material receipt empty\nReadiness\nCenter held for PRETEND · Native LOCK absent · Loaded Detent UNKNOWN",
+        "focus": "ROOMING/03",
+        "nextTab": "ROOMING/04",
+        "exactBack": true,
+        "viewMarkerRestored": true
+      },
+      {
+        "door": "ROOMING/04",
+        "proposed": "Door · frame A\nROOMING/04\nSurvey source\npriv/grounding/eighteenth/responsive-registration.json#/doors/3\nDoor center · original Mark\n-1.510671, 1.025000, -2.097866\nPositive Door-edge direction\n0.196116, 0.000000, 0.980581\nProposed Mark\n-1.491059, 1.025000, -1.999808 · +0.10 EX-TENT along the ordered Door edge\nStanding COB Mark\n3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000\nCustody\nCurrent owner-local Standing · TURN 0 · material receipt empty\nReadiness\nCenter held for PRETEND · Native LOCK absent · Loaded Detent UNKNOWN",
+        "focus": "ROOMING/04",
+        "nextTab": "ROOMING/05",
+        "exactBack": true,
+        "viewMarkerRestored": true
+      },
+      {
+        "door": "ROOMING/05",
+        "proposed": "Door · frame A\nROOMING/05\nSurvey source\npriv/grounding/eighteenth/responsive-registration.json#/doors/4\nDoor center · original Mark\n0.326304, 1.025000, -6.743174\nPositive Door-edge direction\n-0.813733, 0.000000, 0.581238\nProposed Mark\n0.244931, 1.025000, -6.685050 · +0.10 EX-TENT along the ordered Door edge\nStanding COB Mark\n3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000\nCustody\nCurrent owner-local Standing · TURN 0 · material receipt empty\nReadiness\nCenter held for PRETEND · Native LOCK absent · Loaded Detent UNKNOWN",
+        "focus": "ROOMING/05",
+        "nextTab": "ROOMING/06",
+        "exactBack": true,
+        "viewMarkerRestored": true
+      },
+      {
+        "door": "ROOMING/06",
+        "proposed": "Door · frame A\nROOMING/06\nSurvey source\npriv/grounding/eighteenth/responsive-registration.json#/doors/5\nDoor center · original Mark\n4.812029, 1.025000, -7.228067\nPositive Door-edge direction\n-0.919145, 0.000000, -0.393919\nProposed Mark\n4.720114, 1.025000, -7.267459 · +0.10 EX-TENT along the ordered Door edge\nStanding COB Mark\n3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000\nCustody\nCurrent owner-local Standing · TURN 0 · material receipt empty\nReadiness\nCenter held for PRETEND · Native LOCK absent · Loaded Detent UNKNOWN",
+        "focus": "ROOMING/06",
+        "nextTab": "ROOMING/07",
+        "exactBack": true,
+        "viewMarkerRestored": true
+      },
+      {
+        "door": "ROOMING/07",
+        "proposed": "Door · frame A\nROOMING/07\nSurvey source\npriv/grounding/eighteenth/responsive-registration.json#/doors/6\nDoor center · original Mark\n6.880843, 1.025000, -5.469627\nPositive Door-edge direction\n-0.536875, 0.000000, -0.843661\nProposed Mark\n6.827155, 1.025000, -5.553993 · +0.10 EX-TENT along the ordered Door edge\nStanding COB Mark\n3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000\nCustody\nCurrent owner-local Standing · TURN 0 · material receipt empty\nReadiness\nCenter held for PRETEND · Native LOCK absent · Loaded Detent UNKNOWN",
+        "focus": "ROOMING/07",
+        "nextTab": "ROOMING/08",
+        "exactBack": true,
+        "viewMarkerRestored": true
+      },
+      {
+        "door": "ROOMING/08",
+        "proposed": "Door · frame A\nROOMING/08\nSurvey source\npriv/grounding/eighteenth/responsive-registration.json#/doors/7\nDoor center · original Mark\n7.581109, 1.025000, -2.583536\nPositive Door-edge direction\n0.090536, 0.000000, -0.995893\nProposed Mark\n7.590162, 1.025000, -2.683125 · +0.10 EX-TENT along the ordered Door edge\nStanding COB Mark\n3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000\nCustody\nCurrent owner-local Standing · TURN 0 · material receipt empty\nReadiness\nCenter held for PRETEND · Native LOCK absent · Loaded Detent UNKNOWN",
+        "focus": "ROOMING/08",
+        "nextTab": "regard-rooming",
+        "exactBack": true,
+        "viewMarkerRestored": true
+      }
+    ]
+  },
+  "hipSquareGeometry": {
+    "L": {
+      "center": [
+        3.175,
+        1.0999999999999999,
+        -3.09
+      ],
+      "middle": [
+        3.175,
+        1.14,
+        -3.09
+      ],
+      "archivedHip": [
+        3.175,
+        1.18,
+        -3.09
+      ],
+      "civicHip": [
+        3.187101451878825,
+        1.18,
+        -3.121679772085675
+      ],
+      "civicMinusArchive": [
+        0.012101451878825387,
+        0.0,
+        -0.03167977208567496
+      ],
+      "civicToSquarePlan": 0.033912432778788325,
+      "civicToSquareVertical": 0.08000000000000007,
+      "civicToSquareLength": 0.0868910415231389,
+      "archiveAscend": [
+        [
+          0,
+          0.04,
+          0
+        ],
+        [
+          0,
+          0.04,
+          0
+        ]
+      ],
+      "archiveDescend": [
+        [
+          0,
+          -0.04,
+          0
+        ],
+        [
+          0,
+          -0.04,
+          0
+        ]
+      ],
+      "civicStraightHalfLength": 0.04344552076156945,
+      "trials": [
+        {
+          "trial": "yaw",
+          "signedDegrees": 180,
+          "pivot": [
+            3,
+            1,
+            -3
+          ],
+          "firstHalf": [
+            0.0,
+            0.040000000000000036,
+            0.0
+          ],
+          "secondHalf": [
+            0.0,
+            0.040000000000000036,
+            0.0
+          ],
+          "panRearFront": [
+            -2.220446049250313e-16,
+            -2.220446049250313e-16
+          ],
+          "civicHipPanDistance": 0.07999999999999985,
+          "inverseResidual": 0.0
+        },
+        {
+          "trial": "pitch",
+          "signedDegrees": -45,
+          "pivot": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "firstHalf": [
+            0.0,
+            0.028284271247462023,
+            -0.028284271247462023
+          ],
+          "secondHalf": [
+            0.0,
+            0.0282842712474618,
+            -0.028284271247462023
+          ],
+          "panRearFront": [
+            0.01767766952966343,
+            0.10253048327204928
+          ],
+          "civicHipPanDistance": 0.09427163722755516,
+          "inverseResidual": 2.220446049250313e-16
+        },
+        {
+          "trial": "pitch",
+          "signedDegrees": -1,
+          "pivot": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "firstHalf": [
+            0.0,
+            0.03999390780625567,
+            -0.0006980962574916205
+          ],
+          "secondHalf": [
+            0.0,
+            0.03999390780625567,
+            -0.0006980962574911764
+          ],
+          "panRearFront": [
+            0.00043631016093192976,
+            0.002530598933405903
+          ],
+          "civicHipPanDistance": 0.08091838190140055,
+          "inverseResidual": 0.0
+        },
+        {
+          "trial": "pitch",
+          "signedDegrees": 0,
+          "pivot": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "firstHalf": [
+            0.0,
+            0.040000000000000036,
+            0.0
+          ],
+          "secondHalf": [
+            0.0,
+            0.040000000000000036,
+            0.0
+          ],
+          "panRearFront": [
+            -2.220446049250313e-16,
+            -2.220446049250313e-16
+          ],
+          "civicHipPanDistance": 0.07999999999999985,
+          "inverseResidual": 0.0
+        },
+        {
+          "trial": "pitch",
+          "signedDegrees": 1,
+          "pivot": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "firstHalf": [
+            0.0,
+            0.03999390780625567,
+            0.0006980962574911764
+          ],
+          "secondHalf": [
+            0.0,
+            0.03999390780625567,
+            0.0006980962574916205
+          ],
+          "panRearFront": [
+            -0.00043631016093237385,
+            -0.0025305989334063472
+          ],
+          "civicHipPanDistance": 0.07905724932362168,
+          "inverseResidual": 0.0
+        },
+        {
+          "trial": "pitch",
+          "signedDegrees": 45,
+          "pivot": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "firstHalf": [
+            0.0,
+            0.0282842712474618,
+            0.02828427124746158
+          ],
+          "secondHalf": [
+            0.0,
+            0.028284271247462023,
+            0.028284271247462023
+          ],
+          "panRearFront": [
+            -0.017677669529663875,
+            -0.10253048327204961
+          ],
+          "civicHipPanDistance": 0.018865447762292264,
+          "inverseResidual": 2.220446049250313e-16
+        }
+      ]
+    },
+    "R": {
+      "center": [
+        2.825,
+        1.0999999999999999,
+        -3.09
+      ],
+      "middle": [
+        2.825,
+        1.14,
+        -3.09
+      ],
+      "archivedHip": [
+        2.825,
+        1.18,
+        -3.09
+      ],
+      "civicHip": [
+        2.842418738324553,
+        1.18,
+        -3.0609029099022496
+      ],
+      "civicMinusArchive": [
+        0.017418738324552763,
+        0.0,
+        0.0290970900977503
+      ],
+      "civicToSquarePlan": 0.033912432778788394,
+      "civicToSquareVertical": 0.08000000000000007,
+      "civicToSquareLength": 0.08689104152313892,
+      "archiveAscend": [
+        [
+          0,
+          0.04,
+          0
+        ],
+        [
+          0,
+          0.04,
+          0
+        ]
+      ],
+      "archiveDescend": [
+        [
+          0,
+          -0.04,
+          0
+        ],
+        [
+          0,
+          -0.04,
+          0
+        ]
+      ],
+      "civicStraightHalfLength": 0.04344552076156946,
+      "trials": [
+        {
+          "trial": "yaw",
+          "signedDegrees": 180,
+          "pivot": [
+            3,
+            1,
+            -3
+          ],
+          "firstHalf": [
+            0.0,
+            0.040000000000000036,
+            0.0
+          ],
+          "secondHalf": [
+            0.0,
+            0.040000000000000036,
+            0.0
+          ],
+          "panRearFront": [
+            -2.220446049250313e-16,
+            -2.220446049250313e-16
+          ],
+          "civicHipPanDistance": 0.07999999999999985,
+          "inverseResidual": 0.0
+        },
+        {
+          "trial": "pitch",
+          "signedDegrees": -45,
+          "pivot": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "firstHalf": [
+            0.0,
+            0.028284271247462023,
+            -0.028284271247462023
+          ],
+          "secondHalf": [
+            0.0,
+            0.0282842712474618,
+            -0.028284271247462023
+          ],
+          "panRearFront": [
+            0.01767766952966343,
+            0.10253048327204928
+          ],
+          "civicHipPanDistance": 0.1372473686166953,
+          "inverseResidual": 2.220446049250313e-16
+        },
+        {
+          "trial": "pitch",
+          "signedDegrees": -1,
+          "pivot": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "firstHalf": [
+            0.0,
+            0.03999390780625567,
+            -0.0006980962574916205
+          ],
+          "secondHalf": [
+            0.0,
+            0.03999390780625567,
+            -0.0006980962574911764
+          ],
+          "panRearFront": [
+            0.00043631016093192976,
+            0.002530598933405903
+          ],
+          "civicHipPanDistance": 0.08197908440220836,
+          "inverseResidual": 0.0
+        },
+        {
+          "trial": "pitch",
+          "signedDegrees": 0,
+          "pivot": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "firstHalf": [
+            0.0,
+            0.040000000000000036,
+            0.0
+          ],
+          "secondHalf": [
+            0.0,
+            0.040000000000000036,
+            0.0
+          ],
+          "panRearFront": [
+            -2.220446049250313e-16,
+            -2.220446049250313e-16
+          ],
+          "civicHipPanDistance": 0.07999999999999985,
+          "inverseResidual": 0.0
+        },
+        {
+          "trial": "pitch",
+          "signedDegrees": 1,
+          "pivot": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "firstHalf": [
+            0.0,
+            0.03999390780625567,
+            0.0006980962574911764
+          ],
+          "secondHalf": [
+            0.0,
+            0.03999390780625567,
+            0.0006980962574916205
+          ],
+          "panRearFront": [
+            -0.00043631016093237385,
+            -0.0025305989334063472
+          ],
+          "civicHipPanDistance": 0.07799654682281387,
+          "inverseResidual": 0.0
+        },
+        {
+          "trial": "pitch",
+          "signedDegrees": 45,
+          "pivot": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "firstHalf": [
+            0.0,
+            0.0282842712474618,
+            0.02828427124746158
+          ],
+          "secondHalf": [
+            0.0,
+            0.028284271247462023,
+            0.028284271247462023
+          ],
+          "panRearFront": [
+            -0.017677669529663875,
+            -0.10253048327204961
+          ],
+          "civicHipPanDistance": -0.024110283626848084,
+          "inverseResidual": 2.220446049250313e-16
+        }
+      ]
+    }
+  },
+  "locativeSuccessor": {
+    "separateSyntheticHolding": true,
+    "cancelPreservedFirst": true,
+    "confirmPreservedFirst": true,
+    "address": [
+      0.12,
+      -0.08
+    ],
+    "turn": 0
+  }
+}
