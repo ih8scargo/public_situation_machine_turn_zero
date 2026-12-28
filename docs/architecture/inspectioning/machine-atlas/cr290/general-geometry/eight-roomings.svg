@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1110" role="img" aria-labelledby="title desc">
+<title id="title">Eight Roomings · Station 25 signed plan and section</title>
+<desc id="desc">Both signed plans with fixed Horse Stanchion and Table Camera. Section compares eight Door rays and reserved Pocketings. Rooming Four exceeds the EIGHT plan boundary at its second trial face.</desc>
+<style>text{font:14px sans-serif;fill:#213836}.title{font:bold 30px sans-serif}.heading{font:bold 18px sans-serif}.muted{fill:#405b54}.small{font:12px sans-serif}.door{stroke:#7b2226;stroke-width:3}.course{stroke:#6b8378;stroke-dasharray:3 5}.plan{fill:#f9f8ed;stroke:#2b5142}.six{fill:none;stroke:#818356;stroke-dasharray:5 4}.section{stroke:#a3aaa0}.bad{fill:#a32936}.good{fill:#17584d}</style>
+<rect width="1200" height="1110" fill="#f2f1e4" />
+<text x="34.00" y="46.00" class="title">Eight Roomings · signed Gallery survey</text>
+<text x="34.00" y="72.00" class="muted">Bill Green XXVI · Station 25 · AT REST YELLOW · TURN ZERO</text>
+<text x="34.00" y="95.00" class="small">Survey Door, EIGHT plan cut, and prepared first and second face. Native EX-TENT.</text>
+<text x="84.00" y="125.00" class="heading">A chart · +X right / +Z up</text>
+<rect x="161.00" y="194.00" width="304.00" height="304.00" class="plan" />
+<rect x="199.00" y="232.00" width="228.00" height="228.00" class="six" />
+<line x1="256.00" y1="365.00" x2="465.00" y2="194.00" class="course" />
+<line x1="381.18" y1="241.96" x2="401.39" y2="266.66" class="door" />
+<circle cx="465.00" cy="194.00" r="2.8" fill="#73875a" stroke="#73875a" stroke-width="1.6" />
+<circle cx="300.12" cy="328.91" r="3.5" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="350.94" cy="287.32" r="4.5" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="398.29" y="247.31" class="small">01</text>
+<line x1="256.00" y1="365.00" x2="313.00" y2="194.00" class="course" />
+<line x1="296.14" y1="194.12" x2="326.42" y2="204.22" class="door" />
+<circle cx="313.00" cy="194.00" r="2.8" fill="#73875a" stroke="#73875a" stroke-width="1.6" />
+<circle cx="274.02" cy="310.93" r="3.5" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="294.79" cy="248.63" r="4.5" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="318.28" y="192.17" class="small">02</text>
+<line x1="256.00" y1="365.00" x2="161.00" y2="194.00" class="course" />
+<line x1="157.16" y1="219.95" x2="185.06" y2="204.45" class="door" />
+<circle cx="161.00" cy="194.00" r="2.8" fill="#73875a" stroke="#73875a" stroke-width="1.6" />
+<circle cx="228.32" cy="315.17" r="3.5" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="196.43" cy="257.77" r="4.5" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="178.11" y="205.20" class="small">03</text>
+<line x1="256.00" y1="365.00" x2="161.00" y2="346.00" class="course" />
+<line x1="81.46" y1="346.37" x2="87.72" y2="315.07" class="door" />
+<circle cx="161.00" cy="346.00" r="2.8" fill="#73875a" stroke="#73875a" stroke-width="1.6" />
+<circle cx="200.11" cy="353.82" r="3.5" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="135.72" cy="340.94" r="4.5" fill="#f2f1e4" stroke="#a32936" stroke-width="1.6" />
+<text x="91.59" y="323.72" class="small">04</text>
+<line x1="256.00" y1="365.00" x2="161.00" y2="498.00" class="course" />
+<line x1="167.39" y1="516.52" x2="141.41" y2="497.96" class="door" />
+<circle cx="161.00" cy="498.00" r="2.8" fill="#73875a" stroke="#73875a" stroke-width="1.6" />
+<circle cx="222.87" cy="411.38" r="3.5" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="184.70" cy="464.82" r="4.5" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="161.40" y="500.24" class="small">05</text>
+<line x1="256.00" y1="365.00" x2="313.00" y2="498.00" class="course" />
+<line x1="339.53" y1="519.38" x2="310.19" y2="531.95" class="door" />
+<circle cx="313.00" cy="498.00" r="2.8" fill="#73875a" stroke="#73875a" stroke-width="1.6" />
+<circle cx="278.45" cy="417.39" r="3.5" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="304.32" cy="477.75" r="4.5" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="331.86" y="518.67" class="small">06</text>
+<line x1="256.00" y1="365.00" x2="465.00" y2="498.00" class="course" />
+<line x1="412.04" y1="445.38" x2="394.90" y2="472.31" class="door" />
+<circle cx="465.00" cy="498.00" r="2.8" fill="#73875a" stroke="#73875a" stroke-width="1.6" />
+<circle cx="304.09" cy="395.60" r="3.5" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="359.49" cy="430.86" r="4.5" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="410.47" y="451.85" class="small">07</text>
+<line x1="256.00" y1="365.00" x2="465.00" y2="346.00" class="course" />
+<line x1="428.64" y1="333.28" x2="431.53" y2="365.07" class="door" />
+<circle cx="465.00" cy="346.00" r="2.8" fill="#73875a" stroke="#73875a" stroke-width="1.6" />
+<circle cx="312.77" cy="359.84" r="3.5" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="378.16" cy="353.89" r="4.5" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="437.08" y="342.17" class="small">08</text>
+<circle cx="256.00" cy="365.00" r="4" fill="#243d56" stroke="#243d56" stroke-width="1.6" />
+<text x="238.00" y="378.00" class="small">H</text>
+<circle cx="313.00" cy="346.00" r="4" fill="#243d56" stroke="#243d56" stroke-width="1.6" />
+<text x="321.00" y="359.00" class="small">M</text>
+<circle cx="370.00" cy="327.00" r="4" fill="#243d56" stroke="#243d56" stroke-width="1.6" />
+<text x="378.00" y="340.00" class="small">Camera</text>
+<text x="635.00" y="125.00" class="heading">B chart · +X′ right / +Y′ up</text>
+<rect x="712.00" y="194.00" width="304.00" height="304.00" class="plan" />
+<rect x="750.00" y="232.00" width="228.00" height="228.00" class="six" />
+<line x1="807.00" y1="365.00" x2="1016.00" y2="194.00" class="course" />
+<line x1="932.18" y1="241.96" x2="952.39" y2="266.66" class="door" />
+<circle cx="1016.00" cy="194.00" r="2.8" fill="#73875a" stroke="#73875a" stroke-width="1.6" />
+<circle cx="851.12" cy="328.91" r="3.5" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="901.94" cy="287.32" r="4.5" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="949.29" y="247.31" class="small">01</text>
+<line x1="807.00" y1="365.00" x2="864.00" y2="194.00" class="course" />
+<line x1="847.14" y1="194.12" x2="877.42" y2="204.22" class="door" />
+<circle cx="864.00" cy="194.00" r="2.8" fill="#73875a" stroke="#73875a" stroke-width="1.6" />
+<circle cx="825.02" cy="310.93" r="3.5" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="845.79" cy="248.63" r="4.5" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="869.28" y="192.17" class="small">02</text>
+<line x1="807.00" y1="365.00" x2="712.00" y2="194.00" class="course" />
+<line x1="708.16" y1="219.95" x2="736.06" y2="204.45" class="door" />
+<circle cx="712.00" cy="194.00" r="2.8" fill="#73875a" stroke="#73875a" stroke-width="1.6" />
+<circle cx="779.32" cy="315.17" r="3.5" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="747.43" cy="257.77" r="4.5" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="729.11" y="205.20" class="small">03</text>
+<line x1="807.00" y1="365.00" x2="712.00" y2="346.00" class="course" />
+<line x1="632.46" y1="346.37" x2="638.72" y2="315.07" class="door" />
+<circle cx="712.00" cy="346.00" r="2.8" fill="#73875a" stroke="#73875a" stroke-width="1.6" />
+<circle cx="751.11" cy="353.82" r="3.5" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="686.72" cy="340.94" r="4.5" fill="#f2f1e4" stroke="#a32936" stroke-width="1.6" />
+<text x="642.59" y="323.72" class="small">04</text>
+<line x1="807.00" y1="365.00" x2="712.00" y2="498.00" class="course" />
+<line x1="718.39" y1="516.52" x2="692.41" y2="497.96" class="door" />
+<circle cx="712.00" cy="498.00" r="2.8" fill="#73875a" stroke="#73875a" stroke-width="1.6" />
+<circle cx="773.87" cy="411.38" r="3.5" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="735.70" cy="464.82" r="4.5" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="712.40" y="500.24" class="small">05</text>
+<line x1="807.00" y1="365.00" x2="864.00" y2="498.00" class="course" />
+<line x1="890.53" y1="519.38" x2="861.19" y2="531.95" class="door" />
+<circle cx="864.00" cy="498.00" r="2.8" fill="#73875a" stroke="#73875a" stroke-width="1.6" />
+<circle cx="829.45" cy="417.39" r="3.5" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="855.32" cy="477.75" r="4.5" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="882.86" y="518.67" class="small">06</text>
+<line x1="807.00" y1="365.00" x2="1016.00" y2="498.00" class="course" />
+<line x1="963.04" y1="445.38" x2="945.90" y2="472.31" class="door" />
+<circle cx="1016.00" cy="498.00" r="2.8" fill="#73875a" stroke="#73875a" stroke-width="1.6" />
+<circle cx="855.09" cy="395.60" r="3.5" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="910.49" cy="430.86" r="4.5" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="961.47" y="451.85" class="small">07</text>
+<line x1="807.00" y1="365.00" x2="1016.00" y2="346.00" class="course" />
+<line x1="979.64" y1="333.28" x2="982.53" y2="365.07" class="door" />
+<circle cx="1016.00" cy="346.00" r="2.8" fill="#73875a" stroke="#73875a" stroke-width="1.6" />
+<circle cx="863.77" cy="359.84" r="3.5" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="929.16" cy="353.89" r="4.5" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="988.08" y="342.17" class="small">08</text>
+<circle cx="807.00" cy="365.00" r="4" fill="#243d56" stroke="#243d56" stroke-width="1.6" />
+<text x="789.00" y="378.00" class="small">H</text>
+<circle cx="864.00" cy="346.00" r="4" fill="#243d56" stroke="#243d56" stroke-width="1.6" />
+<text x="872.00" y="359.00" class="small">M</text>
+<circle cx="921.00" cy="327.00" r="4" fill="#243d56" stroke="#243d56" stroke-width="1.6" />
+<text x="929.00" y="340.00" class="small">Camera</text>
+<text x="43.00" y="565.00" class="heading">Section along each surveyed H ray</text>
+<text x="43.00" y="589.00" class="small">All rows share the same section scale. Face center y=1.63 · Door height 2.05 · Table structural height 3.</text>
+<text x="43.00" y="609.00" class="small">Solid green · first plane      Open green · prepared second plane      Red open · outside EIGHT      Green tick · EIGHT plan cut</text>
+<text x="48.00" y="644.00" class="small">ROOMING/01</text>
+<line x1="180.00" y1="652.00" x2="989.95" y2="652.00" class="section" />
+<line x1="626.20" y1="652.00" x2="626.20" y2="623.30" class="door" />
+<line x1="471.00" y1="652.00" x2="471.00" y2="623.30" class="course" />
+<line x1="869.31" y1="652.00" x2="869.31" y2="632.40" class="six" />
+<circle cx="325.50" cy="629.18" r="4" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="493.12" cy="629.18" r="4" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="1005.00" y="640.00" class="small">H +50.711°</text>
+<text x="1095.00" y="640.00" class="small">M +45°</text>
+<text x="48.00" y="690.00" class="small">ROOMING/02</text>
+<line x1="180.00" y1="698.00" x2="989.95" y2="698.00" class="section" />
+<line x1="626.20" y1="698.00" x2="626.20" y2="669.30" class="door" />
+<line x1="471.00" y1="698.00" x2="471.00" y2="669.30" class="course" />
+<line x1="640.11" y1="698.00" x2="640.11" y2="678.40" class="six" />
+<circle cx="325.50" cy="675.18" r="4" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="493.12" cy="675.18" r="4" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="1005.00" y="686.00" class="small">H +18.435°</text>
+<text x="1095.00" y="686.00" class="small">M +0°</text>
+<text x="48.00" y="736.00" class="small">ROOMING/03</text>
+<line x1="180.00" y1="744.00" x2="989.95" y2="744.00" class="section" />
+<line x1="626.20" y1="744.00" x2="626.20" y2="715.30" class="door" />
+<line x1="471.00" y1="744.00" x2="471.00" y2="715.30" class="course" />
+<line x1="679.34" y1="744.00" x2="679.34" y2="724.40" class="six" />
+<circle cx="325.50" cy="721.18" r="4" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="493.12" cy="721.18" r="4" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="1005.00" y="732.00" class="small">H -29.055°</text>
+<text x="1095.00" y="732.00" class="small">M -45°</text>
+<text x="48.00" y="782.00" class="small">ROOMING/04</text>
+<line x1="180.00" y1="790.00" x2="989.95" y2="790.00" class="section" />
+<line x1="626.20" y1="790.00" x2="626.20" y2="761.30" class="door" />
+<line x1="471.00" y1="790.00" x2="471.00" y2="761.30" class="course" />
+<line x1="427.30" y1="790.00" x2="427.30" y2="770.40" class="six" />
+<circle cx="325.50" cy="767.18" r="4" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="493.12" cy="767.18" r="4" fill="#f2f1e4" stroke="#a32936" stroke-width="1.6" />
+<text x="1005.00" y="778.00" class="small">H -78.690°</text>
+<text x="1095.00" y="778.00" class="small">M -90°</text>
+<text x="48.00" y="828.00" class="small">ROOMING/05</text>
+<line x1="180.00" y1="836.00" x2="989.95" y2="836.00" class="section" />
+<line x1="626.20" y1="836.00" x2="626.20" y2="807.30" class="door" />
+<line x1="471.00" y1="836.00" x2="471.00" y2="807.30" class="course" />
+<line x1="597.21" y1="836.00" x2="597.21" y2="816.40" class="six" />
+<circle cx="325.50" cy="813.18" r="4" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="493.12" cy="813.18" r="4" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="1005.00" y="824.00" class="small">H -144.462°</text>
+<text x="1095.00" y="824.00" class="small">M -135°</text>
+<text x="48.00" y="874.00" class="small">ROOMING/06</text>
+<line x1="180.00" y1="882.00" x2="989.95" y2="882.00" class="section" />
+<line x1="626.20" y1="882.00" x2="626.20" y2="853.30" class="door" />
+<line x1="471.00" y1="882.00" x2="471.00" y2="853.30" class="course" />
+<line x1="549.36" y1="882.00" x2="549.36" y2="862.40" class="six" />
+<circle cx="325.50" cy="859.18" r="4" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="493.12" cy="859.18" r="4" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="1005.00" y="870.00" class="small">H +156.801°</text>
+<text x="1095.00" y="870.00" class="small">M +180°</text>
+<text x="48.00" y="920.00" class="small">ROOMING/07</text>
+<line x1="180.00" y1="928.00" x2="989.95" y2="928.00" class="section" />
+<line x1="626.20" y1="928.00" x2="626.20" y2="899.30" class="door" />
+<line x1="471.00" y1="928.00" x2="471.00" y2="899.30" class="course" />
+<line x1="812.36" y1="928.00" x2="812.36" y2="908.40" class="six" />
+<circle cx="325.50" cy="905.18" r="4" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="493.12" cy="905.18" r="4" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="1005.00" y="916.00" class="small">H +122.471°</text>
+<text x="1095.00" y="916.00" class="small">M +135°</text>
+<text x="48.00" y="966.00" class="small">ROOMING/08</text>
+<line x1="180.00" y1="974.00" x2="989.95" y2="974.00" class="section" />
+<line x1="626.20" y1="974.00" x2="626.20" y2="945.30" class="door" />
+<line x1="471.00" y1="974.00" x2="471.00" y2="945.30" class="course" />
+<line x1="715.70" y1="974.00" x2="715.70" y2="954.40" class="six" />
+<circle cx="325.50" cy="951.18" r="4" fill="#17584d" stroke="#17584d" stroke-width="1.6" />
+<circle cx="493.12" cy="951.18" r="4" fill="#f2f1e4" stroke="#17584d" stroke-width="1.6" />
+<text x="1005.00" y="962.00" class="small">H +84.806°</text>
+<text x="1095.00" y="962.00" class="small">M +90°</text>
+<text x="43.00" y="1047.00" class="small">Along H: 1.50 first approach · 3.00 threshold · 4.60 Door center · 3.228035 prepared second face.</text>
+<text x="43.00" y="1068.00" class="small bad">ROOMING/04 second face is 0.678525 EX-TENT past the EIGHT cut. Its four corners are outside.</text>
+<text x="43.00" y="1089.00" class="small">One native two-face registry belongs to ROOMING/01. Mounted support and material acquisition remain held.</text>
+</svg>
