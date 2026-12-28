@@ -1972,3 +1972,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **Station 29 · CR-293 · Tail B** · [THREE marks](earline-tail-cr293-three-marks.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-three-marks/return.json)
 - **Station 29 · CR-293 · Tail B** · [Gallery bearings and return to TWO](earline-tail-cr293-gallery-bearings.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-gallery-bearings/return.json)
 - **Station 29 · CR-293 · Tail B** · [1.750 Elevationings](earline-tail-cr293-elevations.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-elevations/return.json)
+- **Station 29 · CR-293 · Tail B** · [Inaugural Holding](earline-tail-cr293-inaugural-holding.md) · [Invariants](../../architecture/constitutional-invariants/rounds/earline-tail-cr293-inaugural-holding/return.json)

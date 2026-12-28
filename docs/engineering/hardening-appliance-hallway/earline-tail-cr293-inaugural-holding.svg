@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390">
+<rect width="900" height="390" fill="#102435"/>
+<g font-family="sans-serif" fill="#f6f4e9" font-size="17">
+<text x="36" y="42" font-size="23">29   /   OVER ACROSS     •     B depth +Y′ and projected lengths</text>
+<path stroke="#8d9eae" d="M80 120H800 M80 97v46 M215 97v46 M440 97v46 M590 97v46 M740 97v46"/>
+<path stroke="#6ae0d3" stroke-width="6" d="M80 120H215 M740 120H875"/>
+<path stroke="#ffb561" stroke-width="6" d="M440 120H575 M590 120H725"/>
+<text x="50" y="85">Near</text><text x="190" y="85">Rear</text><text x="411" y="85">Front</text><text x="560" y="85">Centre</text><text x="724" y="85">Far</text>
+<text y="167" x="52">3.986</text><text y="167" x="190">3.995</text><text y="167" x="417">4.010</text><text y="167" x="566">4.020</text><text y="167" x="719">4.030</text>
+<text x="36" y="207">Each coloured run adds .009 once. Only the far-face trial clears the Monitor.</text>
+<path stroke="#6ae0d3" stroke-width="10" d="M80 268h492.854"/><path stroke="#ffb561" stroke-width="10" d="M80 314h529.759"/>
+<path stroke="white" stroke-dasharray="4 3" d="M480 238v99"/>
+<text x="458" y="233">1 px</text><text x="630" y="274">O → P   1.232135</text><text x="630" y="320">P → Q   1.324398</text>
+<text x="36" y="367">Flat canvas comparison at t = 0   /   400 diagram units per pixel   /   lengths only</text>
+</g></svg>
