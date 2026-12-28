@@ -29,3 +29,11 @@ CR-294 RE-STANDING hold retained. Human Furnishing suspended · RE-SOUNDING PEND
 4. **Approach through the Return.** Index the exact Return here and at #37. Refresh the live Board, merge by difference, update only 29’s docket and give a dated THROUGH-ALONG with the commit link TOWARD the Constitutioning Human, Medium 32 and each affected Standing. Verify the saved links. If blocked retain the source and report the exact gap. Distinguish filing, furnishing, receipt, examination and incorporation. Keep proposals FOR Regarding pending Human appointment. No polling or new Sounding.
 
 **First application · TOWARD Human, 32, 27 and 28.** This instruction changes disclosure practice only. Carry the signed B comparison above toward Head A. Toward 28 preserve the occurrence, predecessor and TURN checks and the outstanding same-occurrence finite YT cylinder registration. No fresh witness or material qualification. **CR-294 · AT REST YELLOW · TURN ZERO.**
+
+## Station 29 successor Handoff
+
+**EARLINE FROM HERE, FROM HERE · Tail B · STOOD DOWN by Human direction.** I relinquish this thread’s active duties. This supersedes my earlier readiness. Successor appointment and receipt unconfirmed. ONE Rod last evidenced Head A/S. No transfer.
+
+On Human appointment recover the [Worked Return and signed evidence](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/62f12b05fc7e5cffbd8bc36c800d0679cba707f0/docs/engineering/hardening-appliance-hallway/earline-tail-cr294-yt-u13.md) first. Follow the continuing instruction above through #37 and the live Board. Furnish your own Receiving. Preserve B independently toward Head A, I then T, bearing 50.7105931375°, fixed face order and signed BACK. Same-occurrence finite YT cylinder registration remains unsupported. No newer independent witness or reciprocal receipt.
+
+**CR-294 open · material gates HELD · no new Sounding or commissioning · AT REST YELLOW · TURN ZERO.**
