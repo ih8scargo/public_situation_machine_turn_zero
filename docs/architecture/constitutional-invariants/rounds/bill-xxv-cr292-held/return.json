@@ -1,0 +1,315 @@
+{
+  "entry": {
+    "commit": "af6541bf70412ce26a22de87302fa537147e826f",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr292-held/entry.json"
+  },
+  "candidate": "d2011ec27b5032c2f2a4726af923f88eda956c63",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr292-held/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-held-receiving.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-held-return.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-held.py",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "b6a9d8eddff68ee7a43c364d191c1580f3ea9182",
+    "profile": "XXV review only. External Gobbs b7e4552842950934d77b4a62d1af6358d3deb4f6 and applicable changed cuts, native, connected and detached comparisons."
+  },
+  "register": {
+    "commit": "d2011ec27b5032c2f2a4726af923f88eda956c63",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-011": {
+      "standing": "preserved",
+      "account": "CI-011 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "CI-021 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "CI-031 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-033": {
+      "standing": "held",
+      "account": "CI-033 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-038": {
+      "standing": "held",
+      "account": "CI-038 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-041": {
+      "standing": "held",
+      "account": "CI-041 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "CI-063 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "CI-081 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "CI-082 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "CI-084 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "CI-085 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "CI-088 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "CI-091 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "CI-096 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "CI-098 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-101": {
+      "standing": "held",
+      "account": "CI-101 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-102": {
+      "standing": "held",
+      "account": "CI-102 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-104": {
+      "standing": "held",
+      "account": "CI-104 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "CI-118 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "CI-127 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "CI-131 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "CI-136 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "CI-137 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "CI-139 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "CI-140 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "CI-144 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "CI-145 preserved. External native and detached comparisons only. No change to Machine, authority, material phase or load."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Preflight, 34 focused native tests on b7e455284 and 35 on fce9b7017, Table, fold, Collar and inverse checks passed.",
+      "evidence": {
+        "commit": "d2011ec27b5032c2f2a4726af923f88eda956c63",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-held-return.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Authenticated synthetic Gallery B then A, wrong locality refused, correct TERM and Return on fce9b7017697a32d69bd786f042534e0530b288c. Pinch native only.",
+      "evidence": {
+        "commit": "d2011ec27b5032c2f2a4726af923f88eda956c63",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-held-return.md"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "No separate operator replay of this review asserted."
+    },
+    "hosted": {
+      "result": "passed",
+      "account": "Receiving #36 8135737244 and Returns verified at https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8135853015 and https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8135853208. Publication only.",
+      "evidence": {
+        "commit": "d2011ec27b5032c2f2a4726af923f88eda956c63",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr292-xxv-held-return.md"
+      }
+    },
+    "protected-archive": {
+      "result": "unexecuted",
+      "account": "Inherited preflight passed. Full historical postflight unexecuted."
+    }
+  },
+  "holds": [
+    "SIX post, ring region SIX and inherited Return Arc, original EIGHT, Seat, Eye, HERE, Camera, authored mark, .01, owner scope, TERM and TURN ZERO remain fixed.",
+    "Hold physical SEVENTH hinge, finite mating, eligible LOCK, 27→28 support, acquisition, placement, RE-STEP, push-off, TURN, release and deployment pending their own evidence.",
+    "Retain CR-291 standing and all previous unresolved fitments. Human Furnishing and RE-SOUNDING await UN-BUTTONING. Gobbs retains sole integrated writing.",
+    "Documentary ordinal, native station, Motor Card, Door, Letter, legal owner, physical fixture and movement are distinct. Preserve the first unavailable directed same-occurrence transform and inverse, original Line, .01, support, phase and existing authority.",
+    "Known references remain available, with actual finite support, authored Door receiving, eligible Gauge arrival and mounted E held until their separate owner, source, phase, inverse and consequence are qualified.",
+    "Review only. No physical pivot, travel, mounting or new operative authority."
+  ]
+}
