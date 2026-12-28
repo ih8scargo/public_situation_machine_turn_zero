@@ -1,0 +1,266 @@
+{
+  "entry": {
+    "commit": "959cea12c46097b12984cad2fc0b0b55fd83ec77",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr292-register-standing/entry.json"
+  },
+  "candidate": "3d464d8e3239814985663b174ef20276610223fc",
+  "executable": {
+    "commit": "3d464d8e3239814985663b174ef20276610223fc",
+    "profile": "gobbs-cr292-register-standing"
+  },
+  "register": {
+    "commit": "3d464d8e3239814985663b174ef20276610223fc",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/appliance-encompassing-cards.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr292-register-standing/entry.json",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/README.md",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/index.html",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/render.py",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/standing-geometry.exs",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/standing-geometry.json",
+    "docs/architecture/inspectioning/machine-atlas/cr292-letter-i/standing-geometry.svg",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-register-standing.json",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+    "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+    "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+    "lib/public_situation_machine_turn_zero/grounding.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+    "test/browser/cr292_register_standing.mjs",
+    "test/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry_test.exs",
+    "test/public_situation_machine_turn_zero/architecture/rooming_fashion_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Exact initial receipt, P, E and original .01 retain separate sources."
+    },
+    "CI-004": {
+      "standing": "integrated",
+      "account": "Opening confirmation checks the first ordinal and owner-local successor at the authoritative transaction."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Registered body, fixed Seat and ordered native stock are read in both world charts."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Existing TWO, FIVE and TENTH references stay at separate signed sources."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Body yaw, hip pitch, Eye Bar, Camera and existing supports stay in their registered scopes."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Finite near and far Glass and Monitor retain separate face and segment classification."
+    },
+    "CI-041": {
+      "standing": "integrated",
+      "account": "Recognized ordinary sessions read the native signed Card under current scope and revision."
+    },
+    "CI-044": {
+      "standing": "integrated",
+      "account": "Reciprocal Card and view recover entering Standing through Exact Return."
+    },
+    "CI-105": {
+      "standing": "integrated",
+      "account": "The ordinary read was replayed with pointer, touch and keyboard at wide, phone and square."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Stale geometry, foreign owner and nonopening first key receive their exact refusals."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Fitted TENTH corners, post-PINCH same-occurrence path and mounted receiver remain held."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Verify the exact seal and hosted branch range after publication."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Stations 27 and 29 witness the entering cut, adverse and archived Body scope. The exact changed runtime independent replay remains due."
+    },
+    "local": {
+      "result": "passed",
+      "account": "26 focused native and 355 JavaScript tests passed, including authoritative opening-order refusal and foreign and stale successor cases. The signed Atlas and Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "a9b4a182cad7f2fbd00c890d45b8870883f16cba",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/register-standing-return.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "The exact candidate read both signed views of Card TWO, FIVE and NINE at wide pointer, phone touch and square keyboard, with Exact Return. An authenticated disposable owner confirmed its own second and retained the exact first at TURN ZERO. U13 and Eight ROOMINGS ordinary regressions passed.",
+      "evidence": {
+        "commit": "a9b4a182cad7f2fbd00c890d45b8870883f16cba",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/register-standing-return.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Preflight, local gates through Eighteenth and exact inherited archive pins passed.",
+      "evidence": {
+        "commit": "a9b4a182cad7f2fbd00c890d45b8870883f16cba",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/register-standing-return.md"
+      }
+    }
+  },
+  "holds": [
+    "Keep the exact originating first receipt, FILE, TERM, TURN, original E and P, .01, Seat, Eye and earlier independent returns.",
+    "Keep recorded Wall and optical measurements as comparisons. Gallery input has no named Wall prerequisite or fixed count of screen views.",
+    "Preserve same-occurrence supported receiving mate, physical UPSTAGING, alternate Pocketing, general POOFING, finite last-edge and protected screen sweep, operative SOUNDING, material LOCK and acquisition as separate holds.",
+    "Preserve proposed Letter I language as proposal and preserve protection for all operative conditions.",
+    "Treat equal-unit 26/25 placement, maximum prospective amount, 360-degree dial and Grip as read-only comparisons until their distinct source, receiving support and execution qualify.",
+    "Retain the original P and occurrence; hold J repinning, physical second Pocketing support, fitted Footings and Class Bell SOUNDING until their signed witnesses qualify.",
+    "Keep the historical TWENTY-NINE count and fitted TENTH corner open independently while registering existing signed readback."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr292-register-standing.json"
+}

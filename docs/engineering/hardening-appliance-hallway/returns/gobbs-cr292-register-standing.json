@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "959cea12c46097b12984cad2fc0b0b55fd83ec77",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr292-register-standing.json"
+  },
+  "candidate": "3d464d8e3239814985663b174ef20276610223fc",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Ordinary NINTH Card exact reciprocal geometry and Return."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Current signed body, native stock, separate Glass, Table and TENTH offices."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Opening ordinal and own successor preserve the original receipt and signed source."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Fitted TENTH corners, supported body and actual post-PINCH receiving remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "26 focused native and 355 JavaScript tests passed, including authoritative opening-order refusal and foreign and stale successor cases. The signed Atlas and Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "a9b4a182cad7f2fbd00c890d45b8870883f16cba",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/register-standing-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "The exact candidate read both signed views of Card TWO, FIVE and NINE at wide pointer, phone touch and square keyboard, with Exact Return. An authenticated disposable owner confirmed its own second and retained the exact first at TURN ZERO. U13 and Eight ROOMINGS ordinary regressions passed.",
+      "evidence": {
+        "commit": "a9b4a182cad7f2fbd00c890d45b8870883f16cba",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/register-standing-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr292-register-standing",
+      "served": "3d464d8e3239814985663b174ef20276610223fc",
+      "check": "test/browser/cr292_register_standing.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
