@@ -100,7 +100,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWaterTable do
       courses: incoming(world["stock"], optics, chart),
       original: %{
         first: if(local_first, do: local_first["address"]),
-        touch_offset: get_in(standing, ["firstTouch", "presentation", "local"]),
+        touch_offset: nil,
+        touch_presentation: get_in(standing, ["firstTouch", "presentation", "local"]),
         head: standing["firstHead"],
         occasion: FurnishingSurface.ordinary_occasion(cards),
         wheel_at_issuing: nil,

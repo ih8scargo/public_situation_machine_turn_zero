@@ -128,7 +128,7 @@ export function showWaterAgar(host, data, trace = null) {
   host.replaceChildren(
     element("p", `HERE Landinging ${landing.native_locality ?? "Gallery"} (${point(landing.here)}). ${nextLine}`),
     element("p", "Cartridge transport and mounted receiving address NIL. NEXT stops at HERE pending finite support and clearance."),
-    element("p", `FIRST ${original.first?.join(", ") ?? "NIL in this locality"} · original HEAD ${retainedHead} · occasion ${original.occasion ?? "NIL"} · FIRST TOUCH presentation (${point(original.touch_offset)}) · U13 ${original.u13.map(p => `(${point(p)})`).join(" → ")}.`),
+    element("p", `FIRST ${original.first?.join(", ") ?? "NIL in this locality"} · original HEAD ${retainedHead} · occasion ${original.occasion ?? "NIL"} · FIRST TOUCH offset ${point(original.touch_offset)} · signed screen presentation (${point(original.touch_presentation)}) · U13 ${original.u13.map(p => `(${point(p)})`).join(" → ")}.`),
     element("p", trace ? `Available FOR Regarding · File ${trace.file.id} · signed revision ${trace.file.revision} · Holding ${trace.holding_revision} · TURN ${trace.turn}.`
       : "Available FOR Regarding · elect the authorized Groundward File."),
     read, label, ...controls, head, status

@@ -151,6 +151,7 @@ try {
     await press(file)
     const detail = modal.locator("#at-rest-groundward-agar-glass")
     const fileWater = detail.locator("[data-water-agar]")
+    await detail.waitFor({state:"visible"})
     await reveal(detail, fileWater.getByRole("button", {name:"Take hold"}))
     await fileWater.getByText(/Available FOR Regarding · File/).waitFor()
     assert.match(await fileWater.textContent(), /Idle HERE · no Issuing/)
