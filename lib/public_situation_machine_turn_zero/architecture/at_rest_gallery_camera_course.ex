@@ -139,6 +139,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryCameraCourse 
       target: CardRelationings.point(target, chart),
       axes: Enum.map([right, up, scale(forward, -1)], &ClaspedSections.vector(&1, chart)),
       forward: ClaspedSections.vector(forward, chart),
+      pitch: pitch(forward),
+      handedness: hand([right, up, scale(forward, -1)], chart),
       depth: cut && cut.parameter,
       state: if(cut && cut.inside, do: "finite HIT", else: "MISS"),
       obstruction: nil,
@@ -158,8 +160,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryCameraCourse 
       target: sign.(native.target.point),
       axes: Enum.map(native.aimed.axes, vector),
       forward: vector.(native.aimed.forward),
-      pitch:
-        degrees(:math.atan2(Enum.at(native.aimed.forward, 1), norm(plan(native.aimed.forward)))),
+      pitch: pitch(native.aimed.forward),
+      handedness: hand(native.aimed.axes, chart),
       depth: ray.cut && ray.cut.parameter,
       state: ray.state,
       obstruction: ray.obstruction && sign.(ray.obstruction.point),
@@ -220,6 +222,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryCameraCourse 
        )}
     end)
   end
+
+  defp hand(axes, chart) do
+    [right, up, back] = Enum.map(axes, &ClaspedSections.vector(&1, chart))
+    dot(cross(right, up), back)
+  end
+
+  defp pitch(forward),
+    do: degrees(:math.atan2(Enum.at(forward, 1), norm(plan(forward))))
 
   defp plan([x, _, z]), do: [x, 0, z]
   defp azimuth([x, _, z]), do: degrees(:math.atan2(x, z))
