@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+December 28 Pacific · **[CR-293 continuing · Drawbridge · OAG · new STEP · HALF passage · Bellows · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/02728bd43b0942a6975598c8b81020ac02a9d706/docs/correspondencing/cr293-drawbridge-oag-new-step-bellows-all-eight-2026-12-28.md)** · Medium XXXVII 6b3244c6 FROM HERE TOWARD XXVI OVER ACROSS · New appointment through 1.17–1.32, 1.17 wording open. FIVE pivots, SIX regards, SEVENTH particularizes. Three actual Glass slice elevations and YT PRETEND. XXV Return posted. Gobbs successor unconfirmed. Detent binding and finite Cloth held. FOR Human hand-delivery · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Roundabout Gallery · 9f79a063 replay and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ffec7f9b9b28ba3532be3b2a2090a7b4bb0abb7e/docs/correspondencing/it-work-mobs-cr293-roundabout-gallery-runtime-2026-12-28.md). Paired Touch and eight Cameras verified. Hand resumes idle. Detent assignments open. SOUNDING held.
 
 ## CR-293 · Constitutional Appointmenting · 1.32 THROUGHBY the SEVENTH
