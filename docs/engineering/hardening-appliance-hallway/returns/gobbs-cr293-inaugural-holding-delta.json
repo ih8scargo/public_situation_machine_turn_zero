@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "2c61531377b4a44e17cb36d6fd4f33579ed6741e",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr293-inaugural-holding-delta.json"
+  },
+  "candidate": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Read the same authorized File from the ordinary Gallery with exact Back."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Ordinary owner-local FIRST TOUCH, visible reference receipt and Both Pocket sources while TURN remains held."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "B-first /05 remains a defined refusal and owned /01 retains its lawful successor."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Actual fitted I, Groundward origin, whole-Turn acquisition, mounted Purchase and receiver remain unqualified."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "27 focused native and 362 JavaScript tests, assets build and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "7a30082fc86c9473685e14647c8de946da328790",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-inaugural-holding-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Ordinary Come Aboard, same-occurrence Seat and Regarding Bar registrations, owner-local Holding, Purchase and directed SQUEEZE previews, Withhold, BACK and retained relinquishment receipt.",
+      "evidence": {
+        "commit": "7a30082fc86c9473685e14647c8de946da328790",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-inaugural-holding-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr293-inaugural-holding-delta",
+      "served": "9f79a063ed02c470a9c7cd60a6479abac827c913",
+      "check": "test/browser/cr293_inaugural_holding.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
