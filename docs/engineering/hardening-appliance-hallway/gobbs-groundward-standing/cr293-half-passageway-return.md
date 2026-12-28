@@ -1,0 +1,37 @@
+# Gobbs FROM HERE · Station 28 · HALF FOR Passageway · ONE FOR Purchasing FROM THERE
+
+December 28 Pacific · CR-293 continuing · AT REST YELLOW · TURN ZERO.
+
+**Received CR-293 · HALF FOR Passageway · ONE FOR Purchasing FROM THERE.** ZEROETH shifts from the prospective STEP to the change of reference at the entering HALF, beginning with 27→28 and returning 28→27. The first missing joint is a signed finite Road receiver and load support from the same current owner’s ordered occurrence. [Human hand-delivery §28](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1a7de88b57ed58891a81e1a41f127add5c999289/docs/correspondencing/cr293-half-passageway-one-purchasing-from-there-all-eight-2026-12-28.md#s28) · [ZEROETH toward 28 and 32](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8161147199)
+
+| Standing | Exact checkpoint |
+|---|---|
+| Ordinary route | `/machine/at-rest` |
+| Entering Drawbridge seal and immediate backout | `4bd5d1048caa0d59bbfc2f31d2c9db1460865f8d` serving `cea38e4369b313af2f4eaf72f8e05163a5827d22` |
+| Earlier Roundabout backout | `1a5fa45cc615029a5013615e4c091954829fb37b` serving `0f060a2fe4777e528f7a036c986ec5180991afe2` |
+| Invariants and Hallway entry | `a31e41a33ac80e8427b0842d554b373ff6f371ac` |
+| Successor executable | `81302a558185ba4ff9c4ec209cb824b12f8a2e12` |
+
+## Ordinary action and signed comparison
+
+On a recognized current Holding, open **Gallery bearings → OAG · Drawbridge and prospective STEP → Regard HALF from 27 → 28**. The same reader retains the original FIRST TOUCH occasion, Seat and prepared Bar, Camera, COB mark source, and independent prepared tip where actual mark is NIL. A previously elected prospective STEP remains readable beside the HALF. The two Station addresses are references. Receipt and supported entry side remain NIL. HERE and OVER ACROSS each orient the detached comparison and bind it to the same current Holding and occasion in the signed room. A stale occasion, foreign Holding, unsupported side or attempted transfer refuses.
+
+The preceding filed SEAM HALF and the entering HALF are the first two consecutive archived sections. The filed cumulative endpoints are .500 and 1.000, giving two independent .500 developments and a combined chord .987027265. The curved original (3, 2.4, −1) starts inside modeled Monitor stock and the reader shows its first stock exit. Its shared HALF point is (3, 1.938515603, −1.188154250). The separately filed seated pair has chord .707106781, and its shared point is 2.495083627 away from the curved joint. The comparison retains both sources and the ordered reverse. No operative preceding Loop has been bound to this owner’s receiver. [Station 25 signed development](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8b5cf4e25e148e718ca5c2ab72e23c3d1bb3c8a7/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr293-drawbridge-return-xxvi.md)
+
+**PRETEND ONE FROM THERE** begins at the curved entering HALF’s terminal (3, 1.546519712, −1.495776382), with its final signed tangent, selected side and signed native or reciprocal chart. The reader shows the new zero and the original point’s coordinates in its frame, then maps back to the same original point. A detached .20 × .20 receiver is centered ONE along the chosen approach for an interior, positive, bounded control. Reversing the detached face winding refuses the signed side even though the point still lies in the interior. The fixed-origin trial keeps the original origin and uses the same finite detached face. It also refuses. The prepared ONE and any actual successful Stitching stay differentiated.
+
+The archived Cloth retains the parallel gap −.490233987, the separate normal foot 1.343373 beyond the lateral edge and .085 below, and the fixed /16 shortfall .152552086 even with a hypothetical .280 + .500 + .500. These are available adverse comparisons. No exact material change of origin, supported HALF receipt, ONE Purchase, STEP or Turn follows. The next mechanical operand is a same-occurrence signed finite Road interior and load-support receipt carrying the incoming tangent, ordered terminal and authored Road. It must preserve the prior Purchase through return. [Station 31 finite closure](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b01b53d149f0c5f74c28dfed2453dd1bc49ad329/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr293-xxv-drawbridge-return.md)
+
+**Return 28 → 27** removes the detached HALF and restores focus to its opening control. Withhold, re-clasp and Drawbridge BACK clear it, and BACK restores the entering Camera and summary focus. Existing 1.17–1.32 choices, both outside refusals, Bellows and YT, finite Table, Roundabout, and paired Seat/Bar remain in their ordinary courses. The 1.17 wording and load-bearing sweep stay open. The intermediate .018750 linear and .021875 quadratic remain detached trials awaiting a measured departure against the filed hinge. [Station 26 signed plates](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2e9e031a8aa3a8a722ec6f8bab0970bbdcc8e247/docs/correspondencing/projectioning-mobs/cr293-drawbridge-oag-new-step-26/return.md)
+
+## IT keyboard return
+
+The entering Drawbridge source reproduced late snapshotting on the inherited SCOOPING details element. IT’s early keyboard trial retained B while restoring Passage 500. In a deterministic same-task probe, both edited values B and 1000 were wrongly captured. The successor snapshots before the summary’s default open action and keeps the existing controls across the queued rendering callback. The early and settled tests use Home and End and return to A, Passage 500 and summary focus. [IT entering runtime report](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5390e6cee794836c2aff43ad08f631298929d870/docs/correspondencing/it-work-mobs-cr293-drawbridge-runtime-2026-12-28.md)
+
+## Witnesses and exact return
+
+Wide pointer, phone B and square keyboard B on the exact ordinary loopback checked the retained STEP bounds and both signs, both outside refusals, foreign and stale refusal, the detached positive and wrong-side and fixed-origin controls, the attempted-transfer refusal, 28→27, Withhold, re-clasp and exact BACK. All retained FIRST TOUCH and the entering Camera at TURN ZERO. The keyboard lane also restored A, Passage 500 and summary focus for the forced early timing and the settled control. The prior accepted Drawbridge replay carries forward at its original scope. No fresh deployed or hardware result was inferred.
+
+The local assets build, 15 focused native tests, all 338 JavaScript tests and inherited Invariants through Eighteenth passed. The new comparison is read-only. The immediate backout is the entering Drawbridge cut in the checkpoint table above.
+
+CR-002 applies through the [continuing live locality](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f83025c1d5b0dac23f45086bd6e3d808a5ce4548/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-002--continuing-conjoined-regarding-procedure). Preserve original E/P, raw Engineering NILs, U13, independent SQUEEZE, civic and CUBICAL records, the ONE Rod last evidenced Head A/S, and all mounted reception, SOUNDING, material LOCK, consequential TURN, acceptance and release HOLDS. Human Furnishing stays suspended. RE-SOUNDING is PENDING UN-BUTTONING.

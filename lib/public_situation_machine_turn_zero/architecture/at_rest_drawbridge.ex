@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDrawbridge do
   @moduledoc "Owner-local, prospective OAG comparison with filed Glass and HALF references."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestHalfPassageway,
     AtRestInauguralHolding,
     AtRestRoundaboutGallery,
     AtRestStagePlate,
@@ -32,7 +33,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDrawbridge do
          true <- chart in ~w(A B),
          station when is_integer(station) and station in 24..28 <- params["station"],
          %{door: door} <- gallery,
-         {:ok, choice} <- choice(params) do
+         {:ok, choice} <- choice(params),
+         {:ok, passage} <- AtRestHalfPassageway.read(touch, chart, params) do
       mark = AtRestStagePlate.standing_cob(cards, "A")
       sign = &CardRelationings.point(&1, chart)
       slice_offset = if choice, do: choice.elevation - @midpoint, else: 0
@@ -62,6 +64,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDrawbridge do
          bridge: %{lower: @lower, upper: @upper, sixth: 1.23, midpoint: @midpoint},
          bellows: bellows(chart, slice_offset, not is_nil(choice)),
          halves: halves(touch, chart),
+         passage: passage,
          material_step: nil,
          receiving_face: nil
        }}
