@@ -1748,3 +1748,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-293 · Station 28 · PRETEND Deflectioning](gobbs-groundward-standing/cr293-deflectioning-return.md) · Common L/CENTER/R, fixed origin selection, signed Screen boundary misses, THREE marks, three entering HEAD controls and restored focus.
 
 [Gobbs CR-293 · Station 28 · Gallery bearings and return to TWO](gobbs-groundward-standing/cr293-gallery-course-return.md) · Eight surveyed bearings, live FIVE Camera, paired depth and backward Screen misses, exact restored TWO and retained SECOND focus.
+
+[Gobbs CR-293 · Station 28 · 1.750 Elevationings](gobbs-groundward-standing/cr293-elevationings-return.md) · Eight appointed marks, signed finite perimeter reads, two reversible hinge comparisons, independent SIX/EIGHT ceiling references and held U13 stitch.
