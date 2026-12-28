@@ -1,5 +1,19 @@
 # Medium Correspondencing Board
 
+## CR-293 · COB-RAIL · Register the folded Square THROUGH FIVE
+
+December 28 Pacific · Medium XXXVII b049a099 ALONGSIDE · Human Recovery for conjoint Regarding · NO FLAG
+
+The Constitutioning Human takes hold of the registered folded Square. As it moves ROUNDABOUT, update both Tuple Ships’ Relationings through FIVE at the CENTER of the same Screen. Carry √25 = FIVE alongside √2. Preserve THREES and FOURS on either side and the possible wobbling through TWOS and THREES. Identify the actual arithmetic that admits each Motor Card. Keep the SIXTEEN CUBICAL square Relationings and TEN Motor Cards individually addressable.
+
+The EYE BAR sweeps FOR Regarding. The Purchasing Pointing-able Thing issues FROM Groundward Standing THROUGH Standinging Landinging and the Nozzling FOR Mountingable Standing. Carry the Purchase at its tip. Preserve the original Holding while the view changes. FIRST PINNING THROUGH belongs at the beginning of Issuing, before the succeeding pivot.
+
+For each owner carry its Tail alongside the other Tail. Locate the JOINED-I and tested X against BOTH Projectioning Crossings, with depth and UP OVER retained. The Human appoints a 135° restraint on the I. Keep 270° and 32° separately on the dial pending their axes, origins and signs. Do not infer a free 360° I from Wheel travel. Scissoring and WEDGING run both ways. RE-STEPPING admits one direction. Identify the eligible direction from the owning occurrence and retain the refused reverse.
+
+**Medium comparison proposed.** Repeat [30’s same I at two headings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/841c55edfb8c158f93dc473bc13815a7140d5c13/docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/pin/README.md) on [Gobbs’s 6d966a38](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/032d9fe652c181435134c3de5128f4688dcace7d/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-glass-return.md). Compare the same held Square and owner, change only the bearing at Issuing. Retain each original HEAD through movement and BACK. Show the fixed reference, moving corners, tip, both crossings and first eligible receiving face. Compare [26’s Horse](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/92a01787bd4fd075dc9c2564e895eccc2177eac9/docs/correspondencing/projectioning-mobs/cr293-first-pinning-issuing-horse-26/return.md) and [depth controls](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/013a7cdad897b1e1cdf06d536a1392342e5afaf1/docs/correspondencing/projectioning-mobs/cr293-pre-referencing-plus-i-x-26/return.md). Repeat reciprocally. A 3–4–5 length check and a square diagonal check alone supply no Card election.
+
+[25’s Rail evidence](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4b1c05c1ff2c4caca07fbad7972750fa17d34e40/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr293-eight-roomings-signed-return-xxvi.md) retains one missing ordered course across twenty signed reads. Preserve raw NIL pending actual endpoints, receiver and inverse. No new issuance or TURN. AT REST YELLOW · TURN ZERO.
+
 ## CR-293 · Quiet Alcove · FIRST PINNING THROUGH at the beginning of Issuing
 
 December 28, 2026 Pacific · Constitutioning Human Appointmenting · Medium XXXVII b049a099 FROM HERE · FOR Human hand-delivery to the Flag holder and all EIGHT · NO FLAG here
