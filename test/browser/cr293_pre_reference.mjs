@@ -98,20 +98,21 @@ try {
     const eligible = process.env.PSM_PREREF_ELIGIBLE === "1"
     if (!eligible) {
       await reveal(native, action("touch"))
-    await press(action("touch"))
-    await page.waitForFunction(() => window.liveSocket.owner(document.querySelector("#at-rest-hook"))
-      .getHook(document.querySelector("#at-rest-hook")).appliance.context.native_iii.phase === "seated")
-    const samples = Array.from({length:9}, (_, index) => {
-      const angle = index * Math.PI / 5
-      return [275 + 90 * Math.cos(angle), 272 + 90 * Math.sin(angle)]
-    })
-    assert.equal((await send("swirl", {samples})).context?.native_iii?.phase, "within")
+      await press(action("touch"))
+      await page.waitForFunction(() => window.liveSocket.owner(document.querySelector("#at-rest-hook"))
+        .getHook(document.querySelector("#at-rest-hook")).appliance.context.native_iii.phase === "seated")
+      const samples = Array.from({length:9}, (_, index) => {
+        const angle = index * Math.PI / 5
+        return [275 + 90 * Math.cos(angle), 272 + 90 * Math.sin(angle)]
+      })
+      assert.equal((await send("swirl", {samples})).context?.native_iii?.phase, "within")
     }
     await reveal(page.locator("#at-rest-things"), door)
     await press(door)
     await page.locator(`#at-rest-aperture[data-selected="${start}"][data-renderer="three"]`).waitFor()
     const initial = await read()
     if (eligible) assert.ok(initial.native.receipt)
+    await reveal(native, action("regard-rooming"))
     await press(action("regard-rooming"))
     const chartControl = page.locator("#at-rest-gallery-regard-chart")
     await chartControl.selectOption(chart)
