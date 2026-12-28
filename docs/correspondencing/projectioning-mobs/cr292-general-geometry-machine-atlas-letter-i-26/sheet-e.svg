@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="752" viewBox="0 0 1240 752" role="img" aria-labelledby="title desc">
+<title id="title">E · Glass, .04 CUBICAL and E-MERGING-MENTING</title><desc id="desc">Native optical section and a separately dimensioned cube</desc><style>
+text{font-family:system-ui,sans-serif;fill:#15283b}.title{font-size:29px;font-weight:700}.head{font-size:18px;font-weight:660}.label{font-size:15px}.small{font-size:13px}.mono{font-family:monospace;font-size:14px}.muted{font-size:13px;fill:#445b70}.panel{fill:#fff;stroke:#a3b5c5}.line,.dash,.green,.warm,.grid,.fine{fill:none;stroke-linejoin:round}.line{stroke:#205d92;stroke-width:2.1}.dash{stroke:#875711;stroke-width:2;stroke-dasharray:7 4}.green{stroke:#246c52;stroke-width:2}.warm{stroke:#9c3b44;stroke-width:2}.grid{stroke:#b3c2cf;stroke-width:1}.fine{stroke:#6b5198;stroke-width:1.6;stroke-dasharray:3 3}.mark{fill:#15283b}.gold{fill:#9a5621}
+</style><rect width="1240" height="752" fill="#f2f6fa"/>
+<text x="28" y="43" class="title">E · Glass, .04 CUBICAL and E-MERGING-MENTING</text>
+<text x="29" y="70" class="muted">Machine Atlas · CR-292 · Station 26 · Native optical section and a separately dimensioned cube</text>
+<rect x="28" y="91" width="581" height="421" rx="10" class="panel"/>
+<rect x="631" y="91" width="581" height="421" rx="10" class="panel"/>
+<text x="48" y="121" class="head">A elevation · finite depth section</text>
+<text x="651" y="121" class="head">A plan detail · .04 cubical comparison</text>
+<polyline class="line" points="-103.98,260 -103.98,124.8"/>
+<polyline class="line" points="-99.75,260 -99.75,124.8"/>
+<polyline class="grid" points="-92.7,286 -92.7,98.8"/>
+<polyline class="grid" points="-83.3,286 -83.3,98.8"/>
+<polyline class="green" points="-130.3,196 -41,188.4"/>
+<polyline class="dash" points="-126.54,272.48 -45.7,272.48"/>
+<circle cx="-99.75" cy="193.4" r="4" class="mark"/><text x="-222.74999999999994" y="180.40100000000004" class="small">far Glass cut</text>
+<circle cx="-88" cy="192.4" r="4" class="mark"/><text x="-65" y="213.4" class="small">Cross</text>
+<text x="48" y="471" class="muted">Z depth enlarged (470/unit), Y 104/unit. Green = aimed.</text>
+<polyline class="fine" points="844,383 992,383 992,235 844,235 844,383"/>
+<polyline class="line" points="733,342.3 1103,342.3"/>
+<polyline class="green" points="733,309 1103,309"/>
+<circle cx="918" cy="309" r="4" class="mark"/><text x="930" y="299" class="small">chosen display datum</text>
+<text x="651" y="437" class="muted">X and Z 3700/unit. Compare equal .04 cube axes X, Y, Z.</text>
+<text x="651" y="463" class="muted">The physical datum and the E-MERGING-MENTING Line remain open.</text>
+<rect x="28" y="527" width="1184" height="166" rx="10" class="panel"/>
+<text x="48" y="557" class="head">Two ordered courses and finite differences</text>
+<text x="48" y="584" class="label">A far Glass cut (3, 2.390375, −1.025) · B (6, 3.995, −1.990375). Signed offset A −.009625 / B +.009625.</text>
+<text x="48" y="611" class="label">Glass stock depth .009. The .04 display cube is separate. A/B axes map (+X,+Y,+Z) → (+X′,−Z′,+Y′).</text>
+<text x="48" y="638" class="label">Filed Light shadow trial: .005 Across → +.0068 X at near Glass. Separate .005 depth makes the shadow miss below.</text>
+<text x="48" y="665" class="label">The nominal Cross → Table direction turns 102.736703° from Eye → Cross; actual receiving transfer remains unqualified.</text>
+<text x="29" y="726" class="muted">A→B point (x+3, z+5.02, .40−y) · B→A (X′−3, .40−Z′, Y′−5.02) · both signed registrations · AT REST YELLOW</text>
+<a href="return.md#sheet-e"><text x="1018" y="726" class="muted">Source and table →</text></a>
+</svg>
