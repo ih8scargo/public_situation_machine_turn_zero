@@ -63,7 +63,7 @@ export function showAgar(host, geometry, cob) {
     for (const canvas of [assembly, trial]) {
       canvas.width = 420
       canvas.height = 208
-      canvas.className = "max-w-full"
+      canvas.className = "max-w-full pointer-events-none"
       canvas.setAttribute("role", "img")
     }
     const legend = node("p", "Light lines show filed geometry. Dashed lines show prepared comparisons. The plots depict separate frames.")
