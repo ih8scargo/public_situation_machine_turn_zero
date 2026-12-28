@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="752" viewBox="0 0 1240 752" role="img" aria-labelledby="title desc">
+<title id="title">K · Road Unrolling and RE-Scrolling</title><desc id="desc">Retain the marked interval through a geometric presentation change</desc><style>
+text{font-family:system-ui,sans-serif;fill:#15283b}.title{font-size:29px;font-weight:700}.head{font-size:18px;font-weight:660}.label{font-size:15px}.small{font-size:13px}.mono{font-family:monospace;font-size:14px}.muted{font-size:13px;fill:#445b70}.panel{fill:#fff;stroke:#a3b5c5}.line,.dash,.green,.warm,.grid,.fine{fill:none;stroke-linejoin:round}.line{stroke:#205d92;stroke-width:2.1}.dash{stroke:#875711;stroke-width:2;stroke-dasharray:7 4}.green{stroke:#246c52;stroke-width:2}.warm{stroke:#9c3b44;stroke-width:2}.grid{stroke:#b3c2cf;stroke-width:1}.fine{stroke:#6b5198;stroke-width:1.6;stroke-dasharray:3 3}.mark{fill:#15283b}.gold{fill:#9a5621}
+</style><rect width="1240" height="752" fill="#f2f6fa"/>
+<text x="28" y="43" class="title">K · Road Unrolling and RE-Scrolling</text>
+<text x="29" y="70" class="muted">Machine Atlas · CR-292 · Station 26 · Retain the marked interval through a geometric presentation change</text>
+<rect x="28" y="91" width="581" height="421" rx="10" class="panel"/>
+<rect x="631" y="91" width="581" height="421" rx="10" class="panel"/>
+<text x="48" y="121" class="head">Placed Road · A plan X / Z</text>
+<text x="651" y="121" class="head">Developed strip and reverse address</text>
+<polyline class="line" points="498.5,445 498.21,442.15 497.33,439.32 495.88,436.51 493.85,433.74 491.26,431.02 488.11,428.35 484.42,425.76 480.21,423.25 475.5,420.83 470.29,418.52 464.63,416.32 458.52,414.24 452,412.29 445.1,410.49 437.84,408.83 430.25,407.33 422.37,405.99 414.24,404.81 405.88,403.81 397.33,402.98 388.63,402.34 379.82,401.87 370.93,401.59 362,401.5 353.07,401.59 344.18,401.87 335.37,402.34 326.67,402.98 318.12,403.81 309.76,404.81 301.63,405.99 293.75,407.33 286.16,408.83 278.9,410.49 272,412.29 265.48,414.24 259.37,416.32 253.71,418.52 248.5,420.83 243.79,423.25 239.58,425.76 235.89,428.35 232.74,431.02 230.15,433.74 228.12,436.51 226.67,439.32 225.79,442.15 225.5,445 225.79,447.85 226.67,450.68 228.12,453.49 230.15,456.26 232.74,458.98 235.89,461.65 239.58,464.24 243.79,466.75 248.5,469.17 253.71,471.48 259.37,473.68 265.48,475.76 272,477.71 278.9,479.51 286.16,481.17 293.75,482.67 301.63,484.01 309.76,485.19 318.12,486.19 326.67,487.02 335.37,487.66 344.18,488.13 353.07,488.41 362,488.5 370.93,488.41 379.82,488.13 388.63,487.66 397.33,487.02 405.88,486.19 414.24,485.19 422.37,484.01 430.25,482.67 437.84,481.17 445.1,479.51 452,477.71 458.52,475.76 464.63,473.68 470.29,471.48 475.5,469.17 480.21,466.75 484.42,464.24 488.11,461.65 491.26,458.98 493.85,456.26 495.88,453.49 497.33,450.68 498.21,447.85 498.5,445 498.21,442.15 497.33,439.32 495.88,436.51 493.85,433.74 491.26,431.02 488.11,428.35 484.42,425.76 480.21,423.25 475.5,420.83 470.29,418.52 464.63,416.32 458.52,414.24 452,412.29 445.1,410.49 437.84,408.83 430.25,407.33 422.37,405.99 414.24,404.81 405.88,403.81 397.33,402.98 388.63,402.34 379.82,401.87 370.93,401.59 362,401.5 353.07,401.59 344.18,401.87 335.37,402.34 326.67,402.98 318.12,403.81 309.76,404.81 301.63,405.99 293.75,407.33 286.16,408.83 278.9,410.49 272,412.29 265.48,414.24 259.37,416.32 253.71,418.52 248.5,420.83 243.79,423.25 239.58,425.76 235.89,428.35 232.74,431.02 230.15,433.74 228.12,436.51 226.67,439.32 225.79,442.15 225.5,445"/>
+<circle cx="268.61" cy="476.69" r="4" class="mark"/><text x="276.6092228660227" y="467.69317057060084" class="small">I11 .42</text>
+<circle cx="362" cy="488.5" r="4" class="mark"/><text x="370.0000000000005" y="505.5" class="small">U13 .50</text>
+<circle cx="481.56" cy="424.05" r="4" class="mark"/><text x="489.55987932941923" y="415.0533414321514" class="small">N18→M19 .72</text>
+<circle cx="225.5" cy="445" r="4" class="mark"/><text x="233.5" y="462" class="small">terminal 1</text>
+<text x="48" y="473" class="muted">Plotted 145 vertices. X / Z scale 91 / 29 per native unit.</text>
+<polyline class="line" points="674,260 1164,260"/>
+<polyline class="grid" points="674,253 674,267"/>
+<text x="662" y="282" class="small">HEAD</text>
+<polyline class="grid" points="870,253 870,267"/>
+<text x="858" y="308" class="small">I11 FROM</text>
+<polyline class="grid" points="879.8,253 879.8,267"/>
+<text x="867.8" y="242" class="small">I11 .42</text>
+<polyline class="grid" points="889.6,253 889.6,267"/>
+<text x="877.6" y="282" class="small">I11 TOWARD</text>
+<polyline class="grid" points="919,253 919,267"/>
+<text x="907" y="213" class="small">U13 .50</text>
+<polyline class="grid" points="1026.8,253 1026.8,267"/>
+<text x="1014.8" y="242" class="small">N18→M19</text>
+<polyline class="grid" points="1164,253 1164,267"/>
+<text x="1132" y="282" class="small">TAIL</text>
+<text x="652" y="350" class="label">s = q × 14.214012619927; store source interval and segment bracket.</text>
+<text x="652" y="378" class="label">Reverse bearing reads s′ = 14.214012619927 − s.</text>
+<text x="652" y="406" class="label">RE-Scroll by the same native bracket; no authored FILE is changed.</text>
+<text x="652" y="473" class="muted">Normalized strip scale 490 drawing units; source length is separate.</text>
+<rect x="28" y="527" width="1184" height="166" rx="10" class="panel"/>
+<text x="48" y="557" class="head">Road transformation preserves the source extent and I11 identity</text>
+<text x="48" y="584" class="label">I11 spans [.40,.44] of the developed chord; midpoint .42 lies in dense segment 60→61.</text>
+<text x="48" y="611" class="label">U13 [.48,.52] midpoint .50 lies in prepared segment 72→73. Civic ordinal identity and placed metric remain separate.</text>
+<text x="48" y="638" class="label">Archived rug unroll and ordinary Monitor scroll have different producers. No same-authored material swap / RE-Scroll is witnessed.</text>
+<text x="48" y="665" class="label">Preserve owner, FILE/TERM/TURN, interval and retained HEAD before TAIL in the first connected replay.</text>
+<text x="29" y="726" class="muted">A→B point (x+3, z+5.02, .40−y) · B→A (X′−3, .40−Z′, Y′−5.02) · both signed registrations · AT REST YELLOW</text>
+<a href="return.md#sheet-k"><text x="1018" y="726" class="muted">Source and table →</text></a>
+</svg>
