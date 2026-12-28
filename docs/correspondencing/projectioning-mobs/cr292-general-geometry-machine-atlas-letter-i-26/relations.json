@@ -1,0 +1,2341 @@
+{
+  "schema": "cr292-station26-atlas-register/1",
+  "workingCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+  "enteringCut": "dc28ce6d118f3e2daa3940f61a3fe28309236a0a",
+  "station": 26,
+  "census": {
+    "uniqueIdentified": 21,
+    "applicable": 21,
+    "registered": 13,
+    "unregistered": 8,
+    "unassessedOutsideScopedDenominator": "A/B/C/G/H/L/M/N/O/P/Q/R and complete narrative/operation inventory",
+    "excludedWithinScopedDenominator": 0,
+    "scope": "IDs on Station 26 plates D/E/F/I/J/K only. Registered means a source-addressable documentary control, prepared reference or connected observation as marked individually."
+  },
+  "records": [
+    {
+      "id": "D01",
+      "sheet": "D",
+      "clause": "fixed Eye to Cross through Glass",
+      "registration": "registered",
+      "kind": "geometry",
+      "standing": [
+        "BANKED"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex"
+        },
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "filed Eye, Cross, directed stock faces",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": {
+        "t": 0.9875,
+        "cut": [
+          3,
+          2.3903749999999997,
+          -1.025
+        ],
+        "B": [
+          6,
+          3.9949999999999997,
+          -1.9903749999999998
+        ],
+        "uv": [
+          0.4999999999999999,
+          0.4925961538461536
+        ]
+      },
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "signed optical read",
+      "actualConsumer": "Card/Rooming optics",
+      "trigger": "aimed and reciprocal",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "no installed passage",
+      "visibleResult": "geometry",
+      "evidence": "sheet-d",
+      "return": "same corners, reverse 1−t and B inverse",
+      "reasonIfNil": null,
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "D02",
+      "sheet": "D",
+      "clause": "Eye and Light to prepared EIGHTH",
+      "registration": "registered",
+      "kind": "prepared trial",
+      "standing": [
+        "BANKED"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "a83f5f532ed71c135f54c2e1106e48e81ce440b9",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a83f5f532ed71c135f54c2e1106e48e81ce440b9/docs/architecture/inspectioning/machine-atlas/cr290/measurements.json"
+        },
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "filed Eye and separate Light through named opening",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": {
+        "eye": {
+          "from": [
+            3,
+            1.63,
+            -3
+          ],
+          "toward": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "through": true,
+          "hits": [
+            {
+              "signed": 4.5,
+              "parameter": 0.4444444444444444,
+              "point": [
+                3.6666666666666665,
+                3.7944444444444443,
+                -1
+              ],
+              "inside": true,
+              "uv": [
+                0.42745098039215684,
+                0.34384384384384353
+              ]
+            },
+            {
+              "signed": 4.5,
+              "parameter": 0.47111111111111115,
+              "point": [
+                3.706666666666667,
+                3.9243111111111113,
+                -0.8799999999999999
+              ],
+              "inside": true,
+              "uv": [
+                0.450980392156863,
+                0.5193393393393394
+              ]
+            },
+            {
+              "signed": 4.5,
+              "parameter": 1,
+              "point": [
+                4.5,
+                6.5,
+                1.5
+              ],
+              "inside": true,
+              "uv": [
+                0.45098039215686286,
+                0.43126177024482076
+              ]
+            }
+          ]
+        },
+        "aimed_light": {
+          "from": [
+            3,
+            3.63,
+            -1
+          ],
+          "toward": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "through": true,
+          "hits": [
+            {
+              "signed": 2.5,
+              "parameter": 0,
+              "point": [
+                3,
+                3.63,
+                -1
+              ],
+              "inside": true,
+              "uv": [
+                0.03529411764705886,
+                0.12162162162162139
+              ]
+            },
+            {
+              "signed": 2.5,
+              "parameter": 0.048,
+              "point": [
+                3.072,
+                3.76776,
+                -0.88
+              ],
+              "inside": true,
+              "uv": [
+                0.07764705882352949,
+                0.3077837837837836
+              ]
+            },
+            {
+              "signed": 2.5,
+              "parameter": 1,
+              "point": [
+                4.5,
+                6.5,
+                1.5
+              ],
+              "inside": true,
+              "uv": [
+                0.45098039215686286,
+                0.43126177024482076
+              ]
+            }
+          ]
+        },
+        "reciprocal_eye": {
+          "from": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "toward": [
+            3,
+            1.63,
+            -3
+          ],
+          "through": true,
+          "hits": [
+            {
+              "signed": -4.5,
+              "parameter": 0.5288888888888889,
+              "point": [
+                3.706666666666667,
+                3.9243111111111113,
+                -0.8799999999999999
+              ],
+              "inside": true,
+              "uv": [
+                0.450980392156863,
+                0.5193393393393394
+              ]
+            },
+            {
+              "signed": -4.5,
+              "parameter": 0.5555555555555556,
+              "point": [
+                3.6666666666666665,
+                3.7944444444444443,
+                -1
+              ],
+              "inside": true,
+              "uv": [
+                0.42745098039215684,
+                0.34384384384384353
+              ]
+            }
+          ]
+        },
+        "five_control": {
+          "from": [
+            7.305752794152563,
+            3.5962937759963376,
+            -1.564749068615812
+          ],
+          "toward": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "through": false,
+          "hits": [
+            {
+              "signed": 3.064749068615812,
+              "parameter": 0.18427253128129015,
+              "point": [
+                6.7887296246245175,
+                4.131367071990729,
+                -1
+              ],
+              "inside": false,
+              "uv": [
+                2.2639586027203045,
+                0.7991446918793631
+              ]
+            },
+            {
+              "signed": 3.064749068615812,
+              "parameter": 0.22342744977978823,
+              "point": [
+                6.678870602642541,
+                4.245061452535174,
+                -0.88
+              ],
+              "inside": false,
+              "uv": [
+                2.1993356486132596,
+                0.9527857466691543
+              ]
+            },
+            {
+              "signed": 3.064749068615812,
+              "parameter": 1,
+              "point": [
+                4.5,
+                6.5,
+                1.5
+              ],
+              "inside": true,
+              "uv": [
+                0.45098039215686286,
+                0.43126177024482076
+              ]
+            }
+          ]
+        }
+      },
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "independent prepared optical paths",
+      "actualConsumer": "NinthPerch",
+      "trigger": "choose exact prepared bearing",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "FIVE finite face miss",
+      "visibleResult": "prepared trial",
+      "evidence": "sheet-d",
+      "return": "reverse ordered Eye faces",
+      "reasonIfNil": null,
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "D03",
+      "sheet": "D",
+      "clause": "held-CENTER independent EYE BAR issue",
+      "registration": "unregistered",
+      "kind": "required relation",
+      "standing": [
+        "AWAITING APPOINTMENTING / INHERITANCE"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "ad33826768a326530c16c53ebe9286edd2b326ff",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ad33826768a326530c16c53ebe9286edd2b326ff/docs/correspondencing/projectioning-mobs/cr292-held-square-circular-table-tenth-26/return.md"
+        },
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "owner-local issuing origin, direction, phase and same-occurrence receiving face",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": null,
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "prospective incidence source",
+      "actualConsumer": "ordinary signed optical read",
+      "trigger": "qualified held PINCH and direction",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "prepared fixed-Eye rays only",
+      "visibleResult": "Held or absent at this boundary",
+      "evidence": "sheet-d",
+      "return": "reuse same standing and entering pose",
+      "reasonIfNil": "prepared fixed-Eye rays only",
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "E01",
+      "sheet": "E",
+      "clause": "ONE appointed deterministic EX-TENT",
+      "registration": "registered",
+      "kind": "Human appointment",
+      "standing": [
+        "BANKED"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "84d20e6b5634a8c8025c04dd9931730ba109ace9",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/84d20e6b5634a8c8025c04dd9931730ba109ace9/docs/correspondencing/cr292-supplement-one-deterministic-extent-04-cube-pointing-bar-2026-12-27.md"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "1.10(1−1/√2)",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": 0.3221825406947978,
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "Human PRINT",
+      "actualConsumer": "Station 25 calibration",
+      "trigger": "recover each ordered native interval",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "world length correspondence unappointed",
+      "visibleResult": "Human appointment",
+      "evidence": "sheet-e",
+      "return": "retain expression and exact source scale",
+      "reasonIfNil": null,
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "E02",
+      "sheet": "E",
+      "clause": ".04 CUBICAL display axes",
+      "registration": "unregistered",
+      "kind": "detached trial",
+      "standing": [
+        "UNMOUNTED"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "84d20e6b5634a8c8025c04dd9931730ba109ace9",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/84d20e6b5634a8c8025c04dd9931730ba109ace9/docs/correspondencing/cr292-supplement-one-deterministic-extent-04-cube-pointing-bar-2026-12-27.md"
+        },
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "far Glass cut used as detached cube center, edge .04 native units in comparison",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": {
+        "center": [
+          3,
+          2.3903749999999997,
+          -1.025
+        ],
+        "cornersA": [
+          [
+            2.98,
+            2.3703749999999997,
+            -1.045
+          ],
+          [
+            2.98,
+            2.3703749999999997,
+            -1.005
+          ],
+          [
+            2.98,
+            2.4103749999999997,
+            -1.045
+          ],
+          [
+            2.98,
+            2.4103749999999997,
+            -1.005
+          ],
+          [
+            3.02,
+            2.3703749999999997,
+            -1.045
+          ],
+          [
+            3.02,
+            2.3703749999999997,
+            -1.005
+          ],
+          [
+            3.02,
+            2.4103749999999997,
+            -1.045
+          ],
+          [
+            3.02,
+            2.4103749999999997,
+            -1.005
+          ]
+        ],
+        "cornersB": [
+          [
+            5.98,
+            3.9749999999999996,
+            -1.9703749999999998
+          ],
+          [
+            5.98,
+            4.015,
+            -1.9703749999999998
+          ],
+          [
+            5.98,
+            3.9749999999999996,
+            -2.010375
+          ],
+          [
+            5.98,
+            4.015,
+            -2.010375
+          ],
+          [
+            6.02,
+            3.9749999999999996,
+            -1.9703749999999998
+          ],
+          [
+            6.02,
+            4.015,
+            -1.9703749999999998
+          ],
+          [
+            6.02,
+            3.9749999999999996,
+            -2.010375
+          ],
+          [
+            6.02,
+            4.015,
+            -2.010375
+          ]
+        ],
+        "installedDatum": null
+      },
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "documentary geometry",
+      "actualConsumer": "Glass/cube registration needed",
+      "trigger": "elect the physical datum and axes",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "no installed datum",
+      "visibleResult": "detached trial",
+      "evidence": "sheet-e",
+      "return": "B inverse and preserve each cube axis",
+      "reasonIfNil": null,
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "E03",
+      "sheet": "E",
+      "clause": "E-MERGING-MENTING common line",
+      "registration": "unregistered",
+      "kind": "required relation",
+      "standing": [
+        "AWAITING APPOINTMENTING / INHERITANCE"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "84d20e6b5634a8c8025c04dd9931730ba109ace9",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/84d20e6b5634a8c8025c04dd9931730ba109ace9/docs/correspondencing/cr292-supplement-one-deterministic-extent-04-cube-pointing-bar-2026-12-27.md"
+        },
+        {
+          "cut": "ad33826768a326530c16c53ebe9286edd2b326ff",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ad33826768a326530c16c53ebe9286edd2b326ff/docs/correspondencing/projectioning-mobs/cr292-held-square-circular-table-tenth-26/return.md"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "Eye to Cross, Cross to Table, exact Monitor exit and ordered Table face",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": null,
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "current optical and Table readers",
+      "actualConsumer": "same-occurrence Table register",
+      "trigger": "elect continuous supported interval",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "far cuts differ .07909655886952328",
+      "visibleResult": "Held or absent at this boundary",
+      "evidence": "sheet-e",
+      "return": "return each segment independently",
+      "reasonIfNil": "far cuts differ .07909655886952328",
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "E04",
+      "sheet": "E",
+      "clause": "point Light shadow and .005 depth",
+      "registration": "registered",
+      "kind": "detached trial",
+      "standing": [
+        "BANKED"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "a83f5f532ed71c135f54c2e1106e48e81ce440b9",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a83f5f532ed71c135f54c2e1106e48e81ce440b9/docs/architecture/inspectioning/machine-atlas/cr290/measurements.json"
+        },
+        {
+          "cut": "e24e9e4e8ba41ed4a9897542c857d92a9d9353f9",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e24e9e4e8ba41ed4a9897542c857d92a9d9353f9/assets/js/at-rest-aperture.js"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "filed Light and declared test occluders on/off far Glass",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": [
+        {
+          "p": [
+            3,
+            2.4,
+            -1.025
+          ],
+          "cut": [
+            3,
+            1.9571999999999925,
+            -1.034
+          ],
+          "B": [
+            6,
+            3.9859999999999998,
+            -1.5571999999999924
+          ],
+          "t": 1.360000000000006,
+          "uv": [
+            0.4999999999999999,
+            0.1593846153846096
+          ]
+        },
+        {
+          "p": [
+            3.005,
+            2.4,
+            -1.025
+          ],
+          "cut": [
+            3.0067999999999997,
+            1.9571999999999925,
+            -1.034
+          ],
+          "B": [
+            6.0068,
+            3.9859999999999998,
+            -1.5571999999999924
+          ],
+          "t": 1.360000000000006,
+          "uv": [
+            0.5042499999999996,
+            0.1593846153846096
+          ]
+        },
+        {
+          "p": [
+            3,
+            2.4,
+            -1.02
+          ],
+          "cut": [
+            3,
+            1.5390000000000001,
+            -1.034
+          ],
+          "B": [
+            6,
+            3.9859999999999998,
+            -1.1390000000000002
+          ],
+          "t": 1.7,
+          "uv": [
+            0.4999999999999999,
+            -0.16230769230769218
+          ]
+        }
+      ],
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "Station 26 ray projection",
+      "actualConsumer": "Sheet E finite face controls",
+      "trigger": "hold Light while moving the occluder",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "depth control near Glass V<0",
+      "visibleResult": "detached trial",
+      "evidence": "sheet-e",
+      "return": "inverse ray and signed axes",
+      "reasonIfNil": null,
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "F01",
+      "sheet": "F",
+      "clause": "held center and ±.01 folded images",
+      "registration": "registered",
+      "kind": "native PRETEND reader",
+      "standing": [
+        "BANKED"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/at_rest_wobbling_square.ex"
+        },
+        {
+          "cut": "ad33826768a326530c16c53ebe9286edd2b326ff",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ad33826768a326530c16c53ebe9286edd2b326ff/docs/correspondencing/projectioning-mobs/cr292-held-square-circular-table-tenth-26/return.md"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "CENTER, Diagonal B, reference lever, alternate folds",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": null,
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "AtRestWobblingSquare",
+      "actualConsumer": "prepared Bar",
+      "trigger": "read alternate fold sense",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "contact normal and mount unqualified",
+      "visibleResult": "Held or absent at this boundary",
+      "evidence": "sheet-f",
+      "return": "negative angle in same fold domain",
+      "reasonIfNil": "contact normal and mount unqualified",
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "F02",
+      "sheet": "F",
+      "clause": "CR-290 O/P/Q projected distances",
+      "registration": "registered",
+      "kind": "detached trial",
+      "standing": [
+        "BANKED"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "68b84cc37d7689227b8b7c194dfa6063abd7220e",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/68b84cc37d7689227b8b7c194dfa6063abd7220e/docs/correspondencing/cr290-conjoint-four-by-four-wall-fold-five-through-six-head-tail-interpolationing-all-seven-2026-12-26.md"
+        },
+        {
+          "cut": "e24e9e4e8ba41ed4a9897542c857d92a9d9353f9",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e24e9e4e8ba41ed4a9897542c857d92a9d9353f9/assets/js/at-rest-aperture.js"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "fixed P, Q(t), explicitly frozen display mapper",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": [
+        {
+          "t": 0,
+          "O": [
+            0,
+            0
+          ],
+          "P": [
+            0.0375,
+            -0.02
+          ],
+          "Q": [
+            0.075,
+            -0.025
+          ],
+          "po": [
+            406,
+            120
+          ],
+          "pp": [
+            407.1075,
+            120.54
+          ],
+          "pq": [
+            408.42499999999995,
+            120.675
+          ],
+          "native": 0.037831864876053896,
+          "canvas": 1.3243984483530007,
+          "bearing": 23.25371787938749,
+          "correction": -0.03
+        },
+        {
+          "t": 0.5,
+          "O": [
+            0,
+            0
+          ],
+          "P": [
+            0.0375,
+            -0.02
+          ],
+          "Q": [
+            0.075,
+            -0.02391304347826087
+          ],
+          "po": [
+            406,
+            120
+          ],
+          "pp": [
+            407.1075,
+            120.54
+          ],
+          "pq": [
+            408.4402173913043,
+            120.64565217391305
+          ],
+          "native": 0.03770360605118243,
+          "canvas": 1.3368986599355577,
+          "bearing": 22.87843948120535,
+          "correction": -0.03217391304347826
+        },
+        {
+          "t": 1,
+          "O": [
+            0,
+            0
+          ],
+          "P": [
+            0.0375,
+            -0.02
+          ],
+          "Q": [
+            0.075,
+            -0.02282608695652174
+          ],
+          "po": [
+            406,
+            120
+          ],
+          "pp": [
+            407.1075,
+            120.54
+          ],
+          "pq": [
+            408.4554347826087,
+            120.61630434782609
+          ],
+          "native": 0.037606339458737835,
+          "canvas": 1.3500927863163412,
+          "bearing": 22.5,
+          "correction": -0.03434782608695652
+        },
+        {
+          "t": 0.5,
+          "O": [
+            0,
+            0
+          ],
+          "P": [
+            0.0375,
+            -0.02
+          ],
+          "Q": [
+            0.075,
+            -0.02391304347826087
+          ],
+          "po": [
+            406,
+            120
+          ],
+          "pp": [
+            407.1075,
+            120.54
+          ],
+          "pq": [
+            408.4402173913043,
+            120.64565217391305
+          ],
+          "native": 0.03770360605118243,
+          "canvas": 1.3368986599355577,
+          "bearing": 22.87843948120535,
+          "correction": -0.03217391304347826
+        },
+        {
+          "t": 0,
+          "O": [
+            0,
+            0
+          ],
+          "P": [
+            0.0375,
+            -0.02
+          ],
+          "Q": [
+            0.075,
+            -0.025
+          ],
+          "po": [
+            406,
+            120
+          ],
+          "pp": [
+            407.1075,
+            120.54
+          ],
+          "pq": [
+            408.42499999999995,
+            120.675
+          ],
+          "native": 0.037831864876053896,
+          "canvas": 1.3243984483530007,
+          "bearing": 23.25371787938749,
+          "correction": -0.03
+        }
+      ],
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "filed formula and display",
+      "actualConsumer": "Sheet F",
+      "trigger": "prepared ZERO→HALF→ONE and reverse",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "raster perception unverified",
+      "visibleResult": "detached trial",
+      "evidence": "sheet-f",
+      "return": "analytic inverse with known depth",
+      "reasonIfNil": null,
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "F03",
+      "sheet": "F",
+      "clause": "separate .005 Across and .005 normal depth",
+      "registration": "registered",
+      "kind": "detached trial",
+      "standing": [
+        "BANKED"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "68b84cc37d7689227b8b7c194dfa6063abd7220e",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/68b84cc37d7689227b8b7c194dfa6063abd7220e/docs/correspondencing/cr290-conjoint-four-by-four-wall-fold-five-through-six-head-tail-interpolationing-all-seven-2026-12-26.md"
+        },
+        {
+          "cut": "e24e9e4e8ba41ed4a9897542c857d92a9d9353f9",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e24e9e4e8ba41ed4a9897542c857d92a9d9353f9/assets/js/at-rest-aperture.js"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "oblique image displacement computed for one basis vector at a time",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": {
+        "acrossCanvas": [
+          0.07,
+          -0.135
+        ],
+        "depthCanvas": [
+          0,
+          -0.7
+        ],
+        "originalReserve": 0.01
+      },
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "prepared oblique mapper",
+      "actualConsumer": "Sheet F and visual test",
+      "trigger": "hold viewport model fixed",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "subpixel vectors do not determine painted coverage",
+      "visibleResult": "detached trial",
+      "evidence": "sheet-f",
+      "return": "subtract the declared perturbation",
+      "reasonIfNil": null,
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "F04",
+      "sheet": "F",
+      "clause": "XT lower-left YT upper-right grip",
+      "registration": "unregistered",
+      "kind": "trial positions with absent owner contact",
+      "standing": [
+        "AWAITING APPOINTMENTING / INHERITANCE"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "68b84cc37d7689227b8b7c194dfa6063abd7220e",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/68b84cc37d7689227b8b7c194dfa6063abd7220e/docs/correspondencing/cr290-conjoint-four-by-four-wall-fold-five-through-six-head-tail-interpolationing-all-seven-2026-12-26.md"
+        },
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/at_rest_wobbling_square.ex"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "native fixed/moving sign and actual paired same-owner contacts",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": null,
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "AtRestWobblingSquare",
+      "actualConsumer": "held Square and Door grant",
+      "trigger": "elect ordered contacts, caller and occasion",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "fold sense alone does not appoint owners",
+      "visibleResult": "Held or absent at this boundary",
+      "evidence": "sheet-f",
+      "return": "carry fixed and moving inverses separately",
+      "reasonIfNil": "fold sense alone does not appoint owners",
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "F05",
+      "sheet": "F",
+      "clause": "Human ONE + Machine HALF Pointing Bar",
+      "registration": "unregistered",
+      "kind": "Human appointment with detached scalar comparison",
+      "standing": [
+        "AWAITING APPOINTMENTING / INHERITANCE"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "84d20e6b5634a8c8025c04dd9931730ba109ace9",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/84d20e6b5634a8c8025c04dd9931730ba109ace9/docs/correspondencing/cr292-supplement-one-deterministic-extent-04-cube-pointing-bar-2026-12-27.md"
+        },
+        {
+          "cut": "ad33826768a326530c16c53ebe9286edd2b326ff",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ad33826768a326530c16c53ebe9286edd2b326ff/docs/correspondencing/projectioning-mobs/cr292-held-square-circular-table-tenth-26/return.md"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "common registered collinear direction and shared endpoint",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": {
+        "comparison": [
+          0.3221825406947978,
+          0.1610912703473989,
+          0.4832738110421967
+        ],
+        "installedEndpoints": null
+      },
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "Human PRINT",
+      "actualConsumer": "Pointing Bar or qualifying receiving reader",
+      "trigger": "pair ordered ends and register collinearity",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "perpendicular HALFs keep separate chord",
+      "visibleResult": "Human appointment with detached scalar comparison",
+      "evidence": "sheet-f",
+      "return": "reverse common endpoints after qualification",
+      "reasonIfNil": null,
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "I01",
+      "sheet": "I",
+      "clause": "civic Letter I identities",
+      "registration": "registered",
+      "kind": "filed source",
+      "standing": [
+        "BANKED"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/priv/grounding/eighteenth/civic-registration.json"
+        },
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "PUBLIC I08, SITUATION I11/I16 and MACHINE I23",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": [
+        "inscription-letter-8",
+        "inscription-letter-11",
+        "inscription-letter-16",
+        "inscription-letter-23"
+      ],
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "CivicInstrument.source",
+      "actualConsumer": "InscriptionResolution",
+      "trigger": "choose exact glyph id and authored scope",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "narrated Letter I identity still unset",
+      "visibleResult": "filed source",
+      "evidence": "sheet-i",
+      "return": "lookup exact occurrence id",
+      "reasonIfNil": null,
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "I02",
+      "sheet": "I",
+      "clause": "placed U13 and prepared NEXT TWO",
+      "registration": "registered",
+      "kind": "prepared trial",
+      "standing": [
+        "BANKED"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/at_rest_center_regarding.ex"
+        },
+        {
+          "cut": "a83f5f532ed71c135f54c2e1106e48e81ce440b9",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a83f5f532ed71c135f54c2e1106e48e81ce440b9/docs/architecture/inspectioning/machine-atlas/cr290/measurements.json"
+        },
+        {
+          "cut": "f5630ea72ee9b69eb4087adf9c80ea5b7200fce1",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f5630ea72ee9b69eb4087adf9c80ea5b7200fce1/docs/correspondencing/cr283-addendum-bunting-cubical-letter-caging-helical-coiling-u13-two-2026-12-26.md"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "distinct U ordinal, placed chord, dense sample 72, .50",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": {
+        "id": "inscription-letter-13",
+        "native": [
+          3.0000000000000044,
+          -0.7500000000000006,
+          -4.5
+        ],
+        "interval": [
+          0.48,
+          0.52
+        ],
+        "point": [
+          3.0000000000000044,
+          -0.7500000000000006,
+          -4.5
+        ],
+        "purchase": 0.5,
+        "dense_segment": [
+          72,
+          73
+        ],
+        "developed_address": 7.1070063099632526,
+        "native_return": [
+          3.0000000000000044,
+          -0.7500000000000006,
+          -4.5
+        ],
+        "segment_parameter": 4.980750899278196e-14,
+        "centerline_residual": 4.9164205652118054e-15,
+        "historical_trial": {
+          "source": "inscription-resolution-v1",
+          "point": [
+            1.6,
+            0.2893567291376131,
+            2.517722298161674
+          ]
+        },
+        "letters_after": 12,
+        "letters_before": 12,
+        "mounted": null,
+        "original_civic": {
+          "source": "civic-registration.json#/registration/inscription/letters",
+          "point": [
+            1.6,
+            0.2893567291376131,
+            2.517722298161674
+          ]
+        },
+        "prepared_next": {
+          "index": 2,
+          "degrees": 90,
+          "point": [
+            2.9999999999999996,
+            -0.75,
+            -4.5
+          ],
+          "dense_sample": 72
+        }
+      },
+      "predecessor": "separate civic reference with the same U13 ordinal",
+      "producer": "AtRestCenterRegarding.caging_return",
+      "actualConsumer": "elected native optical read",
+      "trigger": "choose exact prepared TWO reference",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "mount nil; U13 is a separate glyph",
+      "visibleResult": "prepared trial",
+      "evidence": "sheet-i",
+      "return": "signed address q=.50 through stored bracket",
+      "reasonIfNil": null,
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "I03",
+      "sheet": "I",
+      "clause": "Table UP ONE and seated COB reference",
+      "registration": "registered",
+      "kind": "filed static geometry",
+      "standing": [
+        "BANKED"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "ad33826768a326530c16c53ebe9286edd2b326ff",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ad33826768a326530c16c53ebe9286edd2b326ff/docs/correspondencing/projectioning-mobs/cr292-held-square-circular-table-tenth-26/return.md"
+        },
+        {
+          "cut": "a16449610ee042cc0292daabd19ab1b437b0b3d3",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a16449610ee042cc0292daabd19ab1b437b0b3d3/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/longhouse-upstaging-return.md"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "structural Table → prepared COB one native unit up",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": {
+        "A": [
+          [
+            6,
+            3,
+            -2
+          ],
+          [
+            6,
+            4,
+            -2
+          ]
+        ],
+        "B": [
+          [
+            9,
+            3.02,
+            -2.6
+          ],
+          [
+            9,
+            3.02,
+            -3.6
+          ]
+        ]
+      },
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "Table and body reference",
+      "actualConsumer": "Table and native standing read",
+      "trigger": "select prepared up-by relation",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "narrated OUT-by-ONE actual fit open",
+      "visibleResult": "filed static geometry",
+      "evidence": "sheet-i",
+      "return": "same table origin and reverse displacement",
+      "reasonIfNil": null,
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "I04",
+      "sheet": "I",
+      "clause": "authored Letter I from ZERO to NINTH",
+      "registration": "unregistered",
+      "kind": "required relation",
+      "standing": [
+        "AWAITING APPOINTMENTING / INHERITANCE"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "a16449610ee042cc0292daabd19ab1b437b0b3d3",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a16449610ee042cc0292daabd19ab1b437b0b3d3/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/longhouse-upstaging-return.md"
+        },
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+        },
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/priv/grounding/eighteenth/civic-registration.json"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "authorized exact I, current FILE/TERM/TURN, owner and ordered receiver",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": null,
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "authored INPUT via existing Rooming",
+      "actualConsumer": "COB and NINTH out-read",
+      "trigger": "elect same Letter I across registers",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "generic bounded Gallery scope only",
+      "visibleResult": "Held or absent at this boundary",
+      "evidence": "sheet-i",
+      "return": "original exact authored source and saved view",
+      "reasonIfNil": "generic bounded Gallery scope only",
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "J01",
+      "sheet": "J",
+      "clause": "I11 two opposite Cage Regards",
+      "registration": "registered",
+      "kind": "detached source-backed trial",
+      "standing": [
+        "BANKED"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex"
+        },
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/priv/grounding/eighteenth/civic-registration.json"
+        },
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/workshop/one_cubical_doorway.ex"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "same center and basis; opposite controlled native depths",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": {
+        "id": "inscription-letter-11",
+        "word": "SITUATION",
+        "glyph": "I",
+        "frames": [
+          {
+            "p": [
+              1.6,
+              0.02430759518046717,
+              1.8778370842670886
+            ],
+            "basis": [
+              [
+                0,
+                0.18438021954266287,
+                0.9828549916653012
+              ],
+              [
+                0,
+                0.9828549916653013,
+                -0.1843802195426629
+              ],
+              [
+                -1,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "p": [
+              1.6,
+              0.03074355135483131,
+              1.9121445152258052
+            ],
+            "basis": [
+              [
+                0,
+                0.19509032201612783,
+                0.9807852804032305
+              ],
+              [
+                0,
+                0.9807852804032303,
+                -0.19509032201612778
+              ],
+              [
+                -1,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "p": [
+              1.6,
+              0.037926388608106626,
+              1.9463033823009646
+            ],
+            "basis": [
+              [
+                0,
+                0.2164396139381023,
+                0.9762960071199335
+              ],
+              [
+                0,
+                0.9762960071199336,
+                -0.2164396139381023
+              ],
+              [
+                -1,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "p": [
+              1.6,
+              0.04585268829878171,
+              1.980297427721877
+            ],
+            "basis": [
+              [
+                0,
+                0.2376858923261721,
+                0.9713420698132617
+              ],
+              [
+                0,
+                0.9713420698132615,
+                -0.2376858923261721
+              ],
+              [
+                -1,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "p": [
+              1.6,
+              0.054518677937490705,
+              2.0141104721640333
+            ],
+            "basis": [
+              [
+                0,
+                0.25881904510252024,
+                0.9659258262890683
+              ],
+              [
+                0,
+                0.9659258262890684,
+                -0.25881904510252024
+              ],
+              [
+                -1,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "p": [
+              1.6,
+              0.06392023298251406,
+              2.0477264224495872
+            ],
+            "basis": [
+              [
+                0,
+                0.2798290140309909,
+                0.9600498543859293
+              ],
+              [
+                0,
+                0.9600498543859293,
+                -0.2798290140309909
+              ],
+              [
+                -1,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "p": [
+              1.6,
+              0.07405287880283691,
+              2.0811292792068374
+            ],
+            "basis": [
+              [
+                0,
+                0.3007057995042728,
+                0.9537169507482269
+              ],
+              [
+                0,
+                0.9537169507482272,
+                -0.3007057995042728
+              ],
+              [
+                -1,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "p": [
+              1.6,
+              0.0849117928078309,
+              2.1143031444850586
+            ],
+            "basis": [
+              [
+                0,
+                0.321439465303163,
+                0.946930129495105
+              ],
+              [
+                0,
+                0.9469301294951054,
+                -0.3214394653031631
+              ],
+              [
+                -1,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "p": [
+              1.6,
+              0.09649180674254652,
+              2.14723222932107
+            ],
+            "basis": [
+              [
+                0,
+                0.33174954175335264,
+                0.943367500789825
+              ],
+              [
+                0,
+                0.9433675007898249,
+                -0.3317495417533527
+              ],
+              [
+                -1,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "center": [
+          1.6,
+          0.054518677937490705,
+          2.0141104721640333
+        ],
+        "B": [
+          4.6,
+          7.034110472164032,
+          0.3454813220625093
+        ],
+        "basis": [
+          [
+            0,
+            0.25881904510252024,
+            0.9659258262890683
+          ],
+          [
+            0,
+            0.9659258262890684,
+            -0.25881904510252024
+          ],
+          [
+            -1,
+            0,
+            0
+          ]
+        ],
+        "bBasis": [
+          [
+            0,
+            0.9659258262890683,
+            -0.25881904510252024
+          ],
+          [
+            0,
+            -0.25881904510252024,
+            -0.9659258262890684
+          ],
+          [
+            -1,
+            0,
+            0
+          ]
+        ],
+        "views": [
+          {
+            "from": [
+              0.10000000000000009,
+              0.054518677937490705,
+              2.0141104721640333
+            ],
+            "toward": [
+              3.1,
+              0.054518677937490705,
+              2.0141104721640333
+            ],
+            "forward": [
+              1.1,
+              0.054518677937490705,
+              2.0141104721640333
+            ],
+            "b": [
+              4.1,
+              7.034110472164032,
+              0.3454813220625093
+            ],
+            "depth": 0.5,
+            "t": 0.3333333333333333,
+            "tR": 0.6666666666666666,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "from": [
+              3.1,
+              0.054518677937490705,
+              2.0141104721640333
+            ],
+            "toward": [
+              0.10000000000000009,
+              0.054518677937490705,
+              2.0141104721640333
+            ],
+            "forward": [
+              2.1,
+              0.054518677937490705,
+              2.0141104721640333
+            ],
+            "b": [
+              5.1,
+              7.034110472164032,
+              0.3454813220625093
+            ],
+            "depth": -0.5,
+            "t": 0.3333333333333333,
+            "tR": 0.6666666666666666,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "ordered native I11 tangent frame",
+      "actualConsumer": "Sheet J two face cuts",
+      "trigger": "read either orientation",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "physical fit and actual transparency unqualified",
+      "visibleResult": "detached source-backed trial",
+      "evidence": "sheet-j",
+      "return": "reverse t and resolve same local face",
+      "reasonIfNil": null,
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "J02",
+      "sheet": "J",
+      "clause": "Voice/Cage joined actual input",
+      "registration": "unregistered",
+      "kind": "required relation",
+      "standing": [
+        "AWAITING APPOINTMENTING / INHERITANCE"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex"
+        },
+        {
+          "cut": "a16449610ee042cc0292daabd19ab1b437b0b3d3",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a16449610ee042cc0292daabd19ab1b437b0b3d3/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/longhouse-upstaging-return.md"
+        },
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "same newly authored I, voice path phase and ordered receiving section",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": null,
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "EncompassingCards and Glass Voice",
+      "actualConsumer": "Cage/Stringing plus current source",
+      "trigger": "bind same signed occurrence",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "source-backed prospective Voice/Cage view only",
+      "visibleResult": "Held or absent at this boundary",
+      "evidence": "sheet-j",
+      "return": "return originating FILE/TERM/TURN",
+      "reasonIfNil": "source-backed prospective Voice/Cage view only",
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "K01",
+      "sheet": "K",
+      "clause": "unroll / re-scroll I11 developed coordinates",
+      "registration": "registered",
+      "kind": "detached source-backed trial",
+      "standing": [
+        "BANKED"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/at_rest_center_regarding.ex"
+        },
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex"
+        },
+        {
+          "cut": "a83f5f532ed71c135f54c2e1106e48e81ce440b9",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a83f5f532ed71c135f54c2e1106e48e81ce440b9/docs/architecture/inspectioning/machine-atlas/cr290/measurements.json"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "placed 145-point Road with source order and stable ordinal",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": [
+        {
+          "q": 0.4,
+          "s": 5.685605047970603,
+          "bracket": [
+            57,
+            58
+          ],
+          "t": 0.6000000000000594,
+          "point": [
+            1.7871002263563645,
+            -0.6000000000000006,
+            -3.8812274259196147
+          ],
+          "b": [
+            4.7871002263563645,
+            1.138772574080385,
+            1.0000000000000007
+          ],
+          "returnError": 0
+        },
+        {
+          "q": 0.42,
+          "s": 5.969885300369133,
+          "bracket": [
+            60,
+            61
+          ],
+          "t": 0.48000000000005544,
+          "point": [
+            1.973727723802447,
+            -0.6300000000000006,
+            -4.0928679507103745
+          ],
+          "b": [
+            4.9737277238024475,
+            0.9271320492896251,
+            1.0300000000000007
+          ],
+          "returnError": 4.577566798522237e-16
+        },
+        {
+          "q": 0.44,
+          "s": 6.254165552767663,
+          "bracket": [
+            63,
+            64
+          ],
+          "t": 0.36000000000005833,
+          "point": [
+            2.1966525763011866,
+            -0.6600000000000006,
+            -4.265864545854043
+          ],
+          "b": [
+            5.196652576301187,
+            0.7541354541459562,
+            1.0600000000000005
+          ],
+          "returnError": 1.1102230246251565e-16
+        },
+        {
+          "q": 0.48,
+          "s": 6.822726057564723,
+          "bracket": [
+            69,
+            70
+          ],
+          "t": 0.12000000000006335,
+          "point": [
+            2.718986060339107,
+            -0.7200000000000006,
+            -4.473096645179551
+          ],
+          "b": [
+            5.718986060339107,
+            0.5469033548204489,
+            1.1200000000000006
+          ],
+          "returnError": 1.1102230246251565e-16
+        },
+        {
+          "q": 0.5,
+          "s": 7.107006309963253,
+          "bracket": [
+            72,
+            73
+          ],
+          "t": 6.29860033895455e-14,
+          "point": [
+            3.0000000000000058,
+            -0.7500000000000007,
+            -4.5
+          ],
+          "b": [
+            6.000000000000005,
+            0.5199999999999996,
+            1.1500000000000008
+          ],
+          "returnError": 4.577566798522237e-16
+        },
+        {
+          "q": 0.52,
+          "s": 7.391286562361784,
+          "bracket": [
+            74,
+            75
+          ],
+          "t": 0.8800000000000637,
+          "point": [
+            3.281013939660905,
+            -0.7800000000000007,
+            -4.473096645179549
+          ],
+          "b": [
+            6.281013939660905,
+            0.5469033548204507,
+            1.1800000000000006
+          ],
+          "returnError": 4.577566798522237e-16
+        },
+        {
+          "q": 0.72,
+          "s": 10.234089086347085,
+          "bracket": [
+            103,
+            104
+          ],
+          "t": 0.6800000000000439,
+          "point": [
+            4.3138448277958155,
+            -1.0800000000000005,
+            -2.2777014286948756
+          ],
+          "b": [
+            7.3138448277958155,
+            2.742298571305124,
+            1.4800000000000004
+          ],
+          "returnError": 0
+        },
+        {
+          "q": 1,
+          "s": 14.214012619926507,
+          "bracket": [
+            143,
+            144
+          ],
+          "t": 1,
+          "point": [
+            1.5,
+            -1.4999999999999998,
+            -2.9999999999999996
+          ],
+          "b": [
+            4.5,
+            2.02,
+            1.9
+          ],
+          "returnError": 2.220446049250313e-16
+        }
+      ],
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "native placed chord and address sampler",
+      "actualConsumer": "Sheet K developed coordinate strip",
+      "trigger": "sample normalized q in same signed section",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "physical change of material unqualified",
+      "visibleResult": "detached source-backed trial",
+      "evidence": "sheet-k",
+      "return": "same arc bracket, reverse s' = L−s",
+      "reasonIfNil": null,
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "K02",
+      "sheet": "K",
+      "clause": "ordinary bounded Road and COB Exact Return",
+      "registration": "registered",
+      "kind": "connected executable witness",
+      "standing": [
+        "BANKED"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "a16449610ee042cc0292daabd19ab1b437b0b3d3",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a16449610ee042cc0292daabd19ab1b437b0b3d3/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/longhouse-upstaging-return.md"
+        },
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex"
+        },
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "recognized eligible by exact Pocketing, signed File and available amount",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": {
+        "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+        "first": 0.0555855604,
+        "preparedSuccessor": 0.1095347733,
+        "physicalEffect": "none"
+      },
+      "predecessor": "existing authorized first locative receipt",
+      "producer": "FurnishingSurface.road_registration",
+      "actualConsumer": "RoomingFashion and COB",
+      "trigger": "current signed measure and frame",
+      "ownerAuthority": "recognized current owner and holding in named synthetic scope",
+      "inhibition": "wrong locality, stale or foreign and overflow refused",
+      "visibleResult": "connected executable witness",
+      "evidence": "sheet-k",
+      "return": "restore the original view, held source and amount",
+      "reasonIfNil": null,
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    },
+    {
+      "id": "K03",
+      "sheet": "K",
+      "clause": "Road material change with same IN-STRINGING-MENTING",
+      "registration": "unregistered",
+      "kind": "required relation",
+      "standing": [
+        "AWAITING APPOINTMENTING / INHERITANCE"
+      ],
+      "sourceCut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+      "sources": [
+        {
+          "cut": "6255a055f6c6ac164bc69edf0d96ed1db3347788",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6255a055f6c6ac164bc69edf0d96ed1db3347788/assets/js/elementary_opening.js"
+        },
+        {
+          "cut": "87f1b64ca8c815d47a05ee96cc87a687d4852159",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87f1b64ca8c815d47a05ee96cc87a687d4852159/lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex"
+        },
+        {
+          "cut": "a16449610ee042cc0292daabd19ab1b437b0b3d3",
+          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a16449610ee042cc0292daabd19ab1b437b0b3d3/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/longhouse-upstaging-return.md"
+        }
+      ],
+      "frame": "A native, B proper signed point map, or explicitly declared local/drawing frame",
+      "operands": "old/prospective material identity, exact authorized authored interval, same consumer and RE-Scroll trigger",
+      "precision": "Source operands kept at available decimal precision, units are native EX-TENTS except appointed or logical canvas rows",
+      "currentValue": null,
+      "predecessor": "see ordered operands and receipt scope in plate text",
+      "producer": "older rug drag and separate Monitor scroll are independent",
+      "actualConsumer": "ordinary performed source-preserving material change unbound",
+      "trigger": "existing authority and controlled replay",
+      "ownerAuthority": "documentary read or documented Human appointment",
+      "inhibition": "no linked same-authored runtime swap",
+      "visibleResult": "Held or absent at this boundary",
+      "evidence": "sheet-k",
+      "return": "same FILE/TERM/TURN, material identity or explained substitution, exact view",
+      "reasonIfNil": "no linked same-authored runtime swap",
+      "accountableStanding": "Station 26 documentary; Station 25 cross-sheet census; Station 28 integration; independent replay assigned separately"
+    }
+  ],
+  "transforms": {
+    "pointB": "(x+3,z+5.02,.40-y)",
+    "pointA": "(X-3,.40-Z,Y-5.02)",
+    "vectorB": "(x,z,-y)"
+  },
+  "rawControls": {
+    "cubeDisplayA": [
+      [
+        2.98,
+        2.3703749999999997,
+        -1.045
+      ],
+      [
+        2.98,
+        2.3703749999999997,
+        -1.005
+      ],
+      [
+        2.98,
+        2.4103749999999997,
+        -1.045
+      ],
+      [
+        2.98,
+        2.4103749999999997,
+        -1.005
+      ],
+      [
+        3.02,
+        2.3703749999999997,
+        -1.045
+      ],
+      [
+        3.02,
+        2.3703749999999997,
+        -1.005
+      ],
+      [
+        3.02,
+        2.4103749999999997,
+        -1.045
+      ],
+      [
+        3.02,
+        2.4103749999999997,
+        -1.005
+      ]
+    ],
+    "cubeDisplayB": [
+      [
+        5.98,
+        3.9749999999999996,
+        -1.9703749999999998
+      ],
+      [
+        5.98,
+        4.015,
+        -1.9703749999999998
+      ],
+      [
+        5.98,
+        3.9749999999999996,
+        -2.010375
+      ],
+      [
+        5.98,
+        4.015,
+        -2.010375
+      ],
+      [
+        6.02,
+        3.9749999999999996,
+        -1.9703749999999998
+      ],
+      [
+        6.02,
+        4.015,
+        -1.9703749999999998
+      ],
+      [
+        6.02,
+        3.9749999999999996,
+        -2.010375
+      ],
+      [
+        6.02,
+        4.015,
+        -2.010375
+      ]
+    ],
+    "turnAngleDegrees": 102.73670319128466,
+    "distinctFarCutDifference": [
+      0.07499999999999973,
+      0.025125000000000064,
+      0
+    ],
+    "developedRoad": 14.214012619926507,
+    "roadResampledVertexResidual": 0,
+    "foldTrial": [
+      {
+        "deg": -0.4385271927410902,
+        "local": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            3.999941420498348,
+            3.999941420498348,
+            -0.021647844005847877
+          ],
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            2,
+            2,
+            0
+          ],
+          [
+            2.5411690399448967,
+            3.306535904675076,
+            -0.010000000000000002
+          ]
+        ],
+        "points": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            4.999941420498348,
+            2.7946398428669443,
+            -0.38193208482629554
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            3,
+            1.75,
+            -2.0875
+          ],
+          [
+            3.5411690399448967,
+            2.4288941628746317,
+            -0.9711493445964786
+          ]
+        ],
+        "B": [
+          [
+            4,
+            1.215775503697917,
+            -0.3239117953136975
+          ],
+          [
+            8,
+            1.215775503697917,
+            -0.3239117953136975
+          ],
+          [
+            7.999941420498348,
+            4.638067915173704,
+            -2.3946398428669444
+          ],
+          [
+            4,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          [
+            6,
+            2.9324999999999997,
+            -1.35
+          ],
+          [
+            6.541169039944897,
+            4.048850655403521,
+            -2.0288941628746318
+          ]
+        ],
+        "res": 4.44092597968927e-16
+      },
+      {
+        "deg": 0,
+        "local": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            4,
+            4,
+            0
+          ],
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            2,
+            2,
+            0
+          ],
+          [
+            2.5411961001461973,
+            3.3065629648763766,
+            0
+          ]
+        ],
+        "points": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            3,
+            1.75,
+            -2.0875
+          ],
+          [
+            3.5411961001461973,
+            2.4203244234698067,
+            -0.9659956761178234
+          ]
+        ],
+        "B": [
+          [
+            4,
+            1.215775503697917,
+            -0.3239117953136975
+          ],
+          [
+            8,
+            1.215775503697917,
+            -0.3239117953136975
+          ],
+          [
+            8,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          [
+            4,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          [
+            6,
+            2.9324999999999997,
+            -1.35
+          ],
+          [
+            6.541196100146197,
+            4.054004323882176,
+            -2.020324423469807
+          ]
+        ],
+        "res": 0
+      },
+      {
+        "deg": 0.4385271927410902,
+        "local": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            3.999941420498348,
+            3.999941420498348,
+            0.021647844005847877
+          ],
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            2,
+            2,
+            0
+          ],
+          [
+            2.5411690399448967,
+            3.306535904675076,
+            0.010000000000000002
+          ]
+        ],
+        "points": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            4.999941420498348,
+            2.757476458769979,
+            -0.359719487435006
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            3,
+            1.75,
+            -2.0875
+          ],
+          [
+            3.5411690399448967,
+            2.4117269179116105,
+            -0.9608884625496156
+          ]
+        ],
+        "B": [
+          [
+            4,
+            1.215775503697917,
+            -0.3239117953136975
+          ],
+          [
+            8,
+            1.215775503697917,
+            -0.3239117953136975
+          ],
+          [
+            7.999941420498348,
+            4.660280512564993,
+            -2.357476458769979
+          ],
+          [
+            4,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          [
+            6,
+            2.9324999999999997,
+            -1.35
+          ],
+          [
+            6.541169039944897,
+            4.059111537450384,
+            -2.0117269179116106
+          ]
+        ],
+        "res": 4.44092597968927e-16
+      }
+    ],
+    "voidCategorization": "JSON null denotes missing value only; E02 and F05 preserve their nil Datum/endpoint with detached alternatives."
+  }
+}
