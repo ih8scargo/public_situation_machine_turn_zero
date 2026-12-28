@@ -1640,3 +1640,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Bill Green XXV · Station 31 · [CR-292 EYE BAR reciprocal Return](bill-xxii-janusite-atlas/cr292-xxv-eye-return.md).
 - Bill Green XXV · Station 31 · [CR-292 conjoint Receiving](bill-xxii-janusite-atlas/cr292-xxv-conjoint-receiving.md).
 - Bill Green XXV · Station 31 · [Five conjoint Relationings Return](bill-xxii-janusite-atlas/cr292-xxv-conjoint-return.md).
+- Bill Green XXV · Station 31 · [CR-292 SIXTEEN Receiving](bill-xxii-janusite-atlas/cr292-xxv-sixteen-receiving.md).
