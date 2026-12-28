@@ -1,0 +1,90 @@
+{
+  "office": "Gobbs FROM HERE · CR-292 FIVE Screens",
+  "authority": {
+    "commit": "e5b246cc958460e34505af44f9ece31e6dd51fdf",
+    "path": "docs/correspondencing/cr292-recommissioning-five-screens-human-consoling-surfacing-longhouse-gallery-all-eight-2026-12-27.md",
+    "section": "SIX — Eight differentiated charges FOR Human hand-delivery",
+    "sha256": "f21b132a9862f1d326e74a57f0ff22dc0cadc3d38eea1f98da6d7a9db83b18c3"
+  },
+  "antecedent": "93a4241c42969d64294918402a5f43456090b3d5",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "gobbs-cr292-five-screens"
+  },
+  "holds": [
+    "Keep original P, E, .01, both purchases, Card TWO withdrawal, Camera Return and prior signed Card/NAV geometry.",
+    "Keep five functional offices, Glass/Monitor and Gallery Wall distinct. The mounting, same-occurrence finite receiver, and 180° composition are held.",
+    "Keep alternate Pocketing, general POOFING, finite last-edge and screen-sweep guards, operative SOUNDING and material acquisition held."
+  ],
+  "fitments": [
+    {
+      "id": "AC-01",
+      "affordmenting": "Carry the authorized ordinary NINTH entrance and exact Return.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "affordmenting": "Use five existing named offices and preserve the four signed Squares.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-31",
+      "affordmenting": "Read a Human EX-TENT, anchored output and inverse on the signed ordered Road.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "affordmenting": "Keep actual material and physical mounting held.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "plan": "carry"
+    }
+  ]
+}
