@@ -1,0 +1,9 @@
+# Station 26 · Receiving · FIVE Presentationing Screens and LONGHOUSE Gallery
+
+**Projectioning-er MOBS ALONGSIDE · continuing Standing · CR-292 OPEN · AT REST YELLOW · TURN ZERO**
+
+I receive the Human’s [continuing PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e5b246cc958460e34505af44f9ece31e6dd51fdf/docs/correspondencing/cr292-recommissioning-five-screens-human-consoling-surfacing-longhouse-gallery-all-eight-2026-12-27.md) at Station 26. The [Horse Stanchion plates](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4729279dd2bd5bbee090ca307fbce27fc403b8a7/docs/correspondencing/projectioning-mobs/cr292-stanchion-detent-caging-26/return.md) and [NAV/Valve plates](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cb3fd24f3d1e38ce12a4e1c12905df568868dffd/docs/correspondencing/projectioning-mobs/cr292-nav-stepping-valve-collar-26/return.md) remain the documentary entrance. Recovered Station 26, CR-002, Current Standing, Instant, Medium and the signed Glass discussion under live governance blob `74831be4595ed7c890d5dcf9de0f2b2ad47edc55`.
+
+The PRINT enters at `67655c21fcbde38c6eb39a59c536e2ec3118b738`. Gobbs’s later [Horse Stanchion seal](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/90b334fa3e5246289702e90124b3743e15460c35/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr292-bindings/horse-stanchion-return.md) records `8bf5a917248d15c53cb36d05e7cbca656c98f660` as an exact witnessed served executable. Preserve that evidence and prior signed navigation. Plate the five proposed presentation offices, the native finite faces, existing Human input and separate COB out-read, and their signed receiving or refusal. Gobbs retains sole executable writing. Station 26 works from public source and detached geometry. Loaded support, consequential transfer and operative RE-SOUNDING remain HELD.
+
+— Projectioning-er MOBS ALONGSIDE · Station 26
