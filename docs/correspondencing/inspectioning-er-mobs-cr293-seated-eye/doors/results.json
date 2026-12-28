@@ -1,0 +1,3002 @@
+{
+  "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+  "matrix": [
+    {
+      "owner": "a",
+      "door": "ROOMING/01",
+      "arrangement": "WITHIN",
+      "visit": 0,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      ],
+      "mark": "Original prepared COB reference (3, 0.52, -2.5) \u00b7 actual NIL \u00b7 prospective (3, 1.275, -2.5) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0.755, 0).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (3, 0, -3) \u2192 (3, 1, -3) \u00b7 after (3, 0, -3) \u2192 (3, 1, -3) \u00b7 orientation (0, 1, 0) \u2192 (0, 1, 0). Live RE-STEP remains held.",
+      "moving": 0,
+      "inverse": 0,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "a",
+      "door": "ROOMING/01",
+      "arrangement": "ALONGSIDE WITH",
+      "visit": 0,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      ],
+      "mark": "Original prepared COB reference (3, 0.52, -2.5) \u00b7 actual NIL \u00b7 prospective (3, 1.275, -2.5) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0.755, 0).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (3, 0, -3) \u2192 (3, 1, -3) \u00b7 after (3, 0, -3) \u2192 (3, 1, -3) \u00b7 orientation (0, 1, 0) \u2192 (0, 1, 0). Live RE-STEP remains held.",
+      "moving": 0,
+      "inverse": 0,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "a",
+      "door": "ROOMING/02",
+      "arrangement": "WITHIN",
+      "visit": 1,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+        ],
+        [
+          4.020794323559794,
+          1.63,
+          0.06238297067938037
+        ]
+      ],
+      "mark": "Original prepared COB reference (3, 0.52, -2.5) \u00b7 actual NIL \u00b7 prospective (3, 1.275, -2.5) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0.755, 0).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (3, 0, -3) \u2192 (3, 1, -3) \u00b7 after (3, 0, -3) \u2192 (3, 1, -3) \u00b7 orientation (0, 1, 0) \u2192 (0, 1, 0). Live RE-STEP remains held.",
+      "moving": -32.27564431457763,
+      "inverse": 32.27564431457763,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "a",
+      "door": "ROOMING/02",
+      "arrangement": "ALONGSIDE WITH",
+      "visit": 1,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+        ],
+        [
+          4.020794323559794,
+          1.63,
+          0.06238297067938037
+        ]
+      ],
+      "mark": "Original prepared COB reference (3, 0.52, -2.5) \u00b7 actual NIL \u00b7 prospective (3, 1.275, -2.5) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0.755, 0).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (3, 0, -3) \u2192 (3, 1, -3) \u00b7 after (3, 0, -3) \u2192 (3, 1, -3) \u00b7 orientation (0, 1, 0) \u2192 (0, 1, 0). Live RE-STEP remains held.",
+      "moving": -32.27564431457763,
+      "inverse": 32.27564431457763,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "a",
+      "door": "ROOMING/03",
+      "arrangement": "WITHIN",
+      "visit": 2,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          2.2715356032320515,
+          1.63,
+          -1.6887640858176935
+        ],
+        [
+          1.4323275793635057,
+          1.63,
+          -0.17818964285431171
+        ]
+      ],
+      "mark": "Original prepared COB reference (3, 0.52, -2.5) \u00b7 actual NIL \u00b7 prospective (3, 1.275, -2.5) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0.755, 0).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (3, 0, -3) \u2192 (3, 1, -3) \u00b7 after (3, 0, -3) \u2192 (3, 1, -3) \u00b7 orientation (0, 1, 0) \u2192 (0, 1, 0). Live RE-STEP remains held.",
+      "moving": -79.7651972365768,
+      "inverse": 79.7651972365768,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "a",
+      "door": "ROOMING/03",
+      "arrangement": "ALONGSIDE WITH",
+      "visit": 2,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          2.2715356032320515,
+          1.63,
+          -1.6887640858176935
+        ],
+        [
+          1.4323275793635057,
+          1.63,
+          -0.17818964285431171
+        ]
+      ],
+      "mark": "Original prepared COB reference (3, 0.52, -2.5) \u00b7 actual NIL \u00b7 prospective (3, 1.275, -2.5) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0.755, 0).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (3, 0, -3) \u2192 (3, 1, -3) \u00b7 after (3, 0, -3) \u2192 (3, 1, -3) \u00b7 orientation (0, 1, 0) \u2192 (0, 1, 0). Live RE-STEP remains held.",
+      "moving": -79.7651972365768,
+      "inverse": 79.7651972365768,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "a",
+      "door": "ROOMING/04",
+      "arrangement": "WITHIN",
+      "visit": 3,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          1.5291289864636197,
+          1.63,
+          -2.705825797292724
+        ],
+        [
+          -0.16534882482273883,
+          1.63,
+          -2.3669302350354524
+        ]
+      ],
+      "mark": "Original prepared COB reference (3, 0.52, -2.5) \u00b7 actual NIL \u00b7 prospective (3, 1.275, -2.5) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0.755, 0).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (3, 0, -3) \u2192 (3, 1, -3) \u00b7 after (3, 0, -3) \u2192 (3, 1, -3) \u00b7 orientation (0, 1, 0) \u2192 (0, 1, 0). Live RE-STEP remains held.",
+      "moving": -129.40066066347944,
+      "inverse": 129.40066066347944,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "a",
+      "door": "ROOMING/04",
+      "arrangement": "ALONGSIDE WITH",
+      "visit": 3,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          1.5291289864636197,
+          1.63,
+          -2.705825797292724
+        ],
+        [
+          -0.16534882482273883,
+          1.63,
+          -2.3669302350354524
+        ]
+      ],
+      "mark": "Original prepared COB reference (3, 0.52, -2.5) \u00b7 actual NIL \u00b7 prospective (3, 1.275, -2.5) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0.755, 0).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (3, 0, -3) \u2192 (3, 1, -3) \u00b7 after (3, 0, -3) \u2192 (3, 1, -3) \u00b7 orientation (0, 1, 0) \u2192 (0, 1, 0). Live RE-STEP remains held.",
+      "moving": -129.40066066347944,
+      "inverse": 129.40066066347944,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "a",
+      "door": "ROOMING/05",
+      "arrangement": "WITHIN",
+      "visit": 4,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          2.128142709421355,
+          1.63,
+          -4.2206002068101025
+        ],
+        [
+          1.1237427179212052,
+          1.63,
+          -5.626760194910311
+        ]
+      ],
+      "mark": "Original prepared COB reference (3, 0.52, -2.5) \u00b7 actual NIL \u00b7 prospective (3, 1.275, -2.5) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0.755, 0).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (3, 0, -3) \u2192 (3, 1, -3) \u00b7 after (3, 0, -3) \u2192 (3, 1, -3) \u00b7 orientation (0, 1, 0) \u2192 (0, 1, 0). Live RE-STEP remains held.",
+      "moving": 164.82708465447476,
+      "inverse": -164.82708465447476,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "a",
+      "door": "ROOMING/05",
+      "arrangement": "ALONGSIDE WITH",
+      "visit": 4,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          2.128142709421355,
+          1.63,
+          -4.2206002068101025
+        ],
+        [
+          1.1237427179212052,
+          1.63,
+          -5.626760194910311
+        ]
+      ],
+      "mark": "Original prepared COB reference (3, 0.52, -2.5) \u00b7 actual NIL \u00b7 prospective (3, 1.275, -2.5) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0.755, 0).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (3, 0, -3) \u2192 (3, 1, -3) \u00b7 after (3, 0, -3) \u2192 (3, 1, -3) \u00b7 orientation (0, 1, 0) \u2192 (0, 1, 0). Live RE-STEP remains held.",
+      "moving": 164.82708465447476,
+      "inverse": -164.82708465447476,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "a",
+      "door": "ROOMING/06",
+      "arrangement": "WITHIN",
+      "visit": 5,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          3.590878947868752,
+          1.63,
+          -4.3787175450270865
+        ],
+        [
+          4.271585316479955,
+          1.63,
+          -5.967032405119893
+        ]
+      ],
+      "mark": "Original prepared COB reference (3, 0.52, -2.5) \u00b7 actual NIL \u00b7 prospective (3, 1.275, -2.5) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0.755, 0).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (3, 0, -3) \u2192 (3, 1, -3) \u00b7 after (3, 0, -3) \u2192 (3, 1, -3) \u00b7 orientation (0, 1, 0) \u2192 (0, 1, 0). Live RE-STEP remains held.",
+      "moving": 106.09081634885217,
+      "inverse": -106.09081634885217,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "a",
+      "door": "ROOMING/06",
+      "arrangement": "ALONGSIDE WITH",
+      "visit": 5,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          3.590878947868752,
+          1.63,
+          -4.3787175450270865
+        ],
+        [
+          4.271585316479955,
+          1.63,
+          -5.967032405119893
+        ]
+      ],
+      "mark": "Original prepared COB reference (3, 0.52, -2.5) \u00b7 actual NIL \u00b7 prospective (3, 1.275, -2.5) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0.755, 0).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (3, 0, -3) \u2192 (3, 1, -3) \u00b7 after (3, 0, -3) \u2192 (3, 1, -3) \u00b7 orientation (0, 1, 0) \u2192 (0, 1, 0). Live RE-STEP remains held.",
+      "moving": 106.09081634885217,
+      "inverse": -106.09081634885217,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "a",
+      "door": "ROOMING/07",
+      "arrangement": "WITHIN",
+      "visit": 6,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+        ],
+        [
+          5.723368882279267,
+          1.63,
+          -4.733052925086806
+        ]
+      ],
+      "mark": "Original prepared COB reference (3, 0.52, -2.5) \u00b7 actual NIL \u00b7 prospective (3, 1.275, -2.5) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0.755, 0).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (3, 0, -3) \u2192 (3, 1, -3) \u00b7 after (3, 0, -3) \u2192 (3, 1, -3) \u00b7 orientation (0, 1, 0) \u2192 (0, 1, 0). Live RE-STEP remains held.",
+      "moving": 71.76059915334885,
+      "inverse": -71.76059915334885,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "a",
+      "door": "ROOMING/07",
+      "arrangement": "ALONGSIDE WITH",
+      "visit": 6,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+        ],
+        [
+          5.723368882279267,
+          1.63,
+          -4.733052925086806
+        ]
+      ],
+      "mark": "Original prepared COB reference (3, 0.52, -2.5) \u00b7 actual NIL \u00b7 prospective (3, 1.275, -2.5) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0.755, 0).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (3, 0, -3) \u2192 (3, 1, -3) \u00b7 after (3, 0, -3) \u2192 (3, 1, -3) \u00b7 orientation (0, 1, 0) \u2192 (0, 1, 0). Live RE-STEP remains held.",
+      "moving": 71.76059915334885,
+      "inverse": -71.76059915334885,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "a",
+      "door": "ROOMING/08",
+      "arrangement": "WITHIN",
+      "visit": 7,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+        ],
+        [
+          6.214778211410643,
+          1.63,
+          -2.707747435326305
+        ]
+      ],
+      "mark": "Original prepared COB reference (3, 0.52, -2.5) \u00b7 actual NIL \u00b7 prospective (3, 1.275, -2.5) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0.755, 0).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (3, 0, -3) \u2192 (3, 1, -3) \u00b7 after (3, 0, -3) \u2192 (3, 1, -3) \u00b7 orientation (0, 1, 0) \u2192 (0, 1, 0). Live RE-STEP remains held.",
+      "moving": 34.09497795476556,
+      "inverse": -34.09497795476556,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "a",
+      "door": "ROOMING/08",
+      "arrangement": "ALONGSIDE WITH",
+      "visit": 7,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+        ],
+        [
+          6.214778211410643,
+          1.63,
+          -2.707747435326305
+        ]
+      ],
+      "mark": "Original prepared COB reference (3, 0.52, -2.5) \u00b7 actual NIL \u00b7 prospective (3, 1.275, -2.5) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0.755, 0).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (3, 0, -3) \u2192 (3, 1, -3) \u00b7 after (3, 0, -3) \u2192 (3, 1, -3) \u00b7 orientation (0, 1, 0) \u2192 (0, 1, 0). Live RE-STEP remains held.",
+      "moving": 34.09497795476556,
+      "inverse": -34.09497795476556,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "b",
+      "door": "ROOMING/05",
+      "arrangement": "WITHIN",
+      "visit": 17,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          2.128142709421355,
+          1.63,
+          -4.2206002068101025
+        ],
+        [
+          1.1237427179212052,
+          1.63,
+          -5.626760194910311
+        ]
+      ],
+      "mark": "Original prepared COB reference (6, 2.52, -0.12) \u00b7 actual NIL \u00b7 prospective (6, 2.52, -0.875) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0, -0.755).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 after (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 orientation (0, 0, -1) \u2192 (0, 0, -1). Live RE-STEP remains held.",
+      "moving": 164.82708465447476,
+      "inverse": -164.82708465447476,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "b",
+      "door": "ROOMING/05",
+      "arrangement": "ALONGSIDE WITH",
+      "visit": 17,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          2.128142709421355,
+          1.63,
+          -4.2206002068101025
+        ],
+        [
+          1.1237427179212052,
+          1.63,
+          -5.626760194910311
+        ]
+      ],
+      "mark": "Original prepared COB reference (6, 2.52, -0.12) \u00b7 actual NIL \u00b7 prospective (6, 2.52, -0.875) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0, -0.755).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 after (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 orientation (0, 0, -1) \u2192 (0, 0, -1). Live RE-STEP remains held.",
+      "moving": 164.82708465447476,
+      "inverse": -164.82708465447476,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "b",
+      "door": "ROOMING/04",
+      "arrangement": "WITHIN",
+      "visit": 18,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          1.5291289864636197,
+          1.63,
+          -2.705825797292724
+        ],
+        [
+          -0.16534882482273883,
+          1.63,
+          -2.3669302350354524
+        ]
+      ],
+      "mark": "Original prepared COB reference (6, 2.52, -0.12) \u00b7 actual NIL \u00b7 prospective (6, 2.52, -0.875) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0, -0.755).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 after (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 orientation (0, 0, -1) \u2192 (0, 0, -1). Live RE-STEP remains held.",
+      "moving": -129.40066066347944,
+      "inverse": 129.40066066347944,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "b",
+      "door": "ROOMING/04",
+      "arrangement": "ALONGSIDE WITH",
+      "visit": 18,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          1.5291289864636197,
+          1.63,
+          -2.705825797292724
+        ],
+        [
+          -0.16534882482273883,
+          1.63,
+          -2.3669302350354524
+        ]
+      ],
+      "mark": "Original prepared COB reference (6, 2.52, -0.12) \u00b7 actual NIL \u00b7 prospective (6, 2.52, -0.875) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0, -0.755).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 after (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 orientation (0, 0, -1) \u2192 (0, 0, -1). Live RE-STEP remains held.",
+      "moving": -129.40066066347944,
+      "inverse": 129.40066066347944,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "b",
+      "door": "ROOMING/03",
+      "arrangement": "WITHIN",
+      "visit": 19,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          2.2715356032320515,
+          1.63,
+          -1.6887640858176935
+        ],
+        [
+          1.4323275793635057,
+          1.63,
+          -0.17818964285431171
+        ]
+      ],
+      "mark": "Original prepared COB reference (6, 2.52, -0.12) \u00b7 actual NIL \u00b7 prospective (6, 2.52, -0.875) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0, -0.755).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 after (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 orientation (0, 0, -1) \u2192 (0, 0, -1). Live RE-STEP remains held.",
+      "moving": -79.7651972365768,
+      "inverse": 79.7651972365768,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "b",
+      "door": "ROOMING/03",
+      "arrangement": "ALONGSIDE WITH",
+      "visit": 19,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          2.2715356032320515,
+          1.63,
+          -1.6887640858176935
+        ],
+        [
+          1.4323275793635057,
+          1.63,
+          -0.17818964285431171
+        ]
+      ],
+      "mark": "Original prepared COB reference (6, 2.52, -0.12) \u00b7 actual NIL \u00b7 prospective (6, 2.52, -0.875) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0, -0.755).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 after (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 orientation (0, 0, -1) \u2192 (0, 0, -1). Live RE-STEP remains held.",
+      "moving": -79.7651972365768,
+      "inverse": 79.7651972365768,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "b",
+      "door": "ROOMING/02",
+      "arrangement": "WITHIN",
+      "visit": 20,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+        ],
+        [
+          4.020794323559794,
+          1.63,
+          0.06238297067938037
+        ]
+      ],
+      "mark": "Original prepared COB reference (6, 2.52, -0.12) \u00b7 actual NIL \u00b7 prospective (6, 2.52, -0.875) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0, -0.755).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 after (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 orientation (0, 0, -1) \u2192 (0, 0, -1). Live RE-STEP remains held.",
+      "moving": -32.27564431457763,
+      "inverse": 32.27564431457763,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "b",
+      "door": "ROOMING/02",
+      "arrangement": "ALONGSIDE WITH",
+      "visit": 20,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+        ],
+        [
+          4.020794323559794,
+          1.63,
+          0.06238297067938037
+        ]
+      ],
+      "mark": "Original prepared COB reference (6, 2.52, -0.12) \u00b7 actual NIL \u00b7 prospective (6, 2.52, -0.875) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0, -0.755).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 after (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 orientation (0, 0, -1) \u2192 (0, 0, -1). Live RE-STEP remains held.",
+      "moving": -32.27564431457763,
+      "inverse": 32.27564431457763,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "b",
+      "door": "ROOMING/01",
+      "arrangement": "WITHIN",
+      "visit": 21,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      ],
+      "mark": "Original prepared COB reference (6, 2.52, -0.12) \u00b7 actual NIL \u00b7 prospective (6, 2.52, -0.875) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0, -0.755).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 after (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 orientation (0, 0, -1) \u2192 (0, 0, -1). Live RE-STEP remains held.",
+      "moving": 0,
+      "inverse": 0,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "b",
+      "door": "ROOMING/01",
+      "arrangement": "ALONGSIDE WITH",
+      "visit": 21,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      ],
+      "mark": "Original prepared COB reference (6, 2.52, -0.12) \u00b7 actual NIL \u00b7 prospective (6, 2.52, -0.875) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0, -0.755).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 after (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 orientation (0, 0, -1) \u2192 (0, 0, -1). Live RE-STEP remains held.",
+      "moving": 0,
+      "inverse": 0,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "b",
+      "door": "ROOMING/08",
+      "arrangement": "WITHIN",
+      "visit": 22,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+        ],
+        [
+          6.214778211410643,
+          1.63,
+          -2.707747435326305
+        ]
+      ],
+      "mark": "Original prepared COB reference (6, 2.52, -0.12) \u00b7 actual NIL \u00b7 prospective (6, 2.52, -0.875) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0, -0.755).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 after (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 orientation (0, 0, -1) \u2192 (0, 0, -1). Live RE-STEP remains held.",
+      "moving": 34.09497795476556,
+      "inverse": -34.09497795476556,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "b",
+      "door": "ROOMING/08",
+      "arrangement": "ALONGSIDE WITH",
+      "visit": 22,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+        ],
+        [
+          6.214778211410643,
+          1.63,
+          -2.707747435326305
+        ]
+      ],
+      "mark": "Original prepared COB reference (6, 2.52, -0.12) \u00b7 actual NIL \u00b7 prospective (6, 2.52, -0.875) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0, -0.755).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 after (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 orientation (0, 0, -1) \u2192 (0, 0, -1). Live RE-STEP remains held.",
+      "moving": 34.09497795476556,
+      "inverse": -34.09497795476556,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "b",
+      "door": "ROOMING/07",
+      "arrangement": "WITHIN",
+      "visit": 23,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+        ],
+        [
+          5.723368882279267,
+          1.63,
+          -4.733052925086806
+        ]
+      ],
+      "mark": "Original prepared COB reference (6, 2.52, -0.12) \u00b7 actual NIL \u00b7 prospective (6, 2.52, -0.875) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0, -0.755).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 after (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 orientation (0, 0, -1) \u2192 (0, 0, -1). Live RE-STEP remains held.",
+      "moving": 71.76059915334885,
+      "inverse": -71.76059915334885,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "b",
+      "door": "ROOMING/07",
+      "arrangement": "ALONGSIDE WITH",
+      "visit": 23,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+        ],
+        [
+          5.723368882279267,
+          1.63,
+          -4.733052925086806
+        ]
+      ],
+      "mark": "Original prepared COB reference (6, 2.52, -0.12) \u00b7 actual NIL \u00b7 prospective (6, 2.52, -0.875) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0, -0.755).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 after (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 orientation (0, 0, -1) \u2192 (0, 0, -1). Live RE-STEP remains held.",
+      "moving": 71.76059915334885,
+      "inverse": -71.76059915334885,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "b",
+      "door": "ROOMING/06",
+      "arrangement": "WITHIN",
+      "visit": 24,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          3.590878947868752,
+          1.63,
+          -4.3787175450270865
+        ],
+        [
+          4.271585316479955,
+          1.63,
+          -5.967032405119893
+        ]
+      ],
+      "mark": "Original prepared COB reference (6, 2.52, -0.12) \u00b7 actual NIL \u00b7 prospective (6, 2.52, -0.875) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0, -0.755).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 after (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 orientation (0, 0, -1) \u2192 (0, 0, -1). Live RE-STEP remains held.",
+      "moving": 106.09081634885217,
+      "inverse": -106.09081634885217,
+      "status": "blocked before fashioning"
+    },
+    {
+      "owner": "b",
+      "door": "ROOMING/06",
+      "arrangement": "ALONGSIDE WITH",
+      "visit": 24,
+      "firstFailure": "place or adjust ONE in this Door",
+      "pair": "prepared views only",
+      "footings": [
+        null,
+        null
+      ],
+      "closure": null,
+      "upperOpening": null,
+      "actual": null,
+      "regardings": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "back": "FIRST and Standing unchanged",
+      "build": "ba8366d145a20feb4776ec14920b58aa657522e7",
+      "first": 1,
+      "prepared": [
+        [
+          3.590878947868752,
+          1.63,
+          -4.3787175450270865
+        ],
+        [
+          4.271585316479955,
+          1.63,
+          -5.967032405119893
+        ]
+      ],
+      "mark": "Original prepared COB reference (6, 2.52, -0.12) \u00b7 actual NIL \u00b7 prospective (6, 2.52, -0.875) \u00b7 source ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing. Apparent miss comparison. Signed difference -0.755 EX-TENT TOWARD HERE \u00b7 UP displacement 0.755 \u00b7 vector (0, 0, -0.755).",
+      "fixed": "Horse Stanchion fixed \u00b7 before (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 after (6, 2.02, 0.4) \u2192 (6, 2.02, -0.6) \u00b7 orientation (0, 0, -1) \u2192 (0, 0, -1). Live RE-STEP remains held.",
+      "moving": 106.09081634885217,
+      "inverse": -106.09081634885217,
+      "status": "blocked before fashioning"
+    }
+  ],
+  "diagonal": [
+    4.0,
+    0.0,
+    -4.0
+  ],
+  "trialE": 0.5857864376269051,
+  "offset": [
+    -0.4142135623730951,
+    -0.0,
+    0.4142135623730951
+  ],
+  "doors": {
+    "ROOMING/01": {
+      "door": "ROOMING/01",
+      "yaw": 50.71059313749964,
+      "rotation": 0.0,
+      "fixed": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          4.0,
+          4.02,
+          -2.0
+        ]
+      ],
+      "eye": [
+        [
+          3,
+          1.63,
+          -3
+        ],
+        [
+          6,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "moving": [
+        [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ]
+      ],
+      "second": [
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      ],
+      "finiteFaces": [
+        [
+          [
+            4.255921617343571,
+            1.5299999999999998,
+            -2.1662369094946037
+          ],
+          [
+            4.065950280266392,
+            1.5299999999999998,
+            -1.9340497197336075
+          ],
+          [
+            4.065950280266392,
+            1.73,
+            -1.9340497197336075
+          ],
+          [
+            4.255921617343571,
+            1.73,
+            -2.1662369094946037
+          ]
+        ],
+        [
+          [
+            5.593346984674097,
+            1.5299999999999998,
+            -1.0719797907696276
+          ],
+          [
+            5.403375647596919,
+            1.5299999999999998,
+            -0.8397926010086314
+          ],
+          [
+            5.403375647596919,
+            1.73,
+            -0.8397926010086314
+          ],
+          [
+            5.593346984674097,
+            1.73,
+            -1.0719797907696276
+          ]
+        ]
+      ],
+      "depth": 1.728035085019827,
+      "aperture": [
+        [
+          6.294243704427226,
+          0,
+          0.23795590084880286
+        ],
+        [
+          6.826163448243326,
+          0,
+          -0.41216823048198653
+        ],
+        [
+          6.826163448243326,
+          2.05,
+          -0.41216823048198653
+        ],
+        [
+          6.294243704427226,
+          2.05,
+          0.23795590084880286
+        ]
+      ],
+      "offsetTrial": [
+        -0.4142135623730951,
+        -0.0,
+        0.4142135623730951
+      ],
+      "residuals": {
+        "existing": [
+          0.4142135623730951,
+          0.0,
+          -0.4142135623730951
+        ],
+        "omitted": [
+          0.4142135623730951,
+          0.0,
+          -0.4142135623730951
+        ],
+        "reversed": [
+          0.8284271247461902,
+          0.0,
+          -0.8284271247461902
+        ],
+        "once": [
+          -0.0,
+          -0.0,
+          0.0
+        ],
+        "double": [
+          -0.4142135623730951,
+          -0.0,
+          0.4142135623730951
+        ]
+      },
+      "lower": [
+        [
+          4.1609359488049815,
+          1.2749887294397706,
+          -2.0501433146141057
+        ],
+        [
+          7.1609359488049815,
+          2.969856685385894,
+          -0.8749887294397706
+        ]
+      ],
+      "upper": [
+        [
+          4.1609359488049815,
+          1.2750112705602294,
+          -2.0501433146141057
+        ],
+        [
+          7.1609359488049815,
+          2.969856685385894,
+          -0.8750112705602294
+        ]
+      ],
+      "shellMargin": 3.8783001167561206
+    },
+    "ROOMING/02": {
+      "door": "ROOMING/02",
+      "yaw": 18.43494882292201,
+      "rotation": -32.27564431457763,
+      "fixed": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          4.0,
+          4.02,
+          -2.0
+        ]
+      ],
+      "eye": [
+        [
+          3,
+          1.63,
+          -3
+        ],
+        [
+          6,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "moving": [
+        [
+          3.4743416490252566,
+          1.63,
+          -1.576975052924229
+        ],
+        [
+          6.4743416490252566,
+          3.4430249470757706,
+          -1.23
+        ]
+      ],
+      "second": [
+        [
+          4.020794323559794,
+          1.63,
+          0.06238297067938037
+        ],
+        [
+          7.020794323559794,
+          5.0823829706793795,
+          -1.23
+        ]
+      ],
+      "finiteFaces": [
+        [
+          [
+            3.6166441437328336,
+            1.5299999999999998,
+            -1.6244092178267548
+          ],
+          [
+            3.33203915431768,
+            1.5299999999999998,
+            -1.5295408880217032
+          ],
+          [
+            3.33203915431768,
+            1.73,
+            -1.5295408880217032
+          ],
+          [
+            3.6166441437328336,
+            1.73,
+            -1.6244092178267548
+          ]
+        ],
+        [
+          [
+            4.16309681826737,
+            1.5299999999999998,
+            0.014948805776854535
+          ],
+          [
+            3.8784918288522165,
+            1.5299999999999998,
+            0.1098171355819062
+          ],
+          [
+            3.8784918288522165,
+            1.73,
+            0.1098171355819062
+          ],
+          [
+            4.16309681826737,
+            1.73,
+            0.014948805776854535
+          ]
+        ]
+      ],
+      "depth": 1.728035085019827,
+      "aperture": [
+        [
+          4.056200738496239,
+          0,
+          1.4967588327594352
+        ],
+        [
+          4.85309470885867,
+          0,
+          1.2311275093052914
+        ],
+        [
+          4.85309470885867,
+          2.05,
+          1.2311275093052914
+        ],
+        [
+          4.056200738496239,
+          2.05,
+          1.4967588327594352
+        ]
+      ],
+      "offsetTrial": [
+        -0.5714001097164603,
+        -0.0,
+        0.1290258312262975
+      ],
+      "residuals": {
+        "existing": [
+          0.5714001097164603,
+          0.0,
+          -0.1290258312262975
+        ],
+        "omitted": [
+          0.5714001097164603,
+          0.0,
+          -0.1290258312262975
+        ],
+        "reversed": [
+          1.1428002194329205,
+          0.0,
+          -0.258051662452595
+        ],
+        "once": [
+          -0.0,
+          -0.0,
+          0.0
+        ],
+        "double": [
+          -0.5714001097164603,
+          -0.0,
+          0.1290258312262975
+        ]
+      },
+      "lower": [
+        [
+          3.4743416490252566,
+          1.2749887294397706,
+          -1.576975052924229
+        ],
+        [
+          6.4743416490252566,
+          3.4430249470757706,
+          -0.8749887294397706
+        ]
+      ],
+      "upper": [
+        [
+          3.4743416490252566,
+          1.2750112705602294,
+          -1.576975052924229
+        ],
+        [
+          6.4743416490252566,
+          3.4430249470757706,
+          -0.8750112705602294
+        ]
+      ],
+      "shellMargin": 1.5153814052327417
+    },
+    "ROOMING/03": {
+      "door": "ROOMING/03",
+      "yaw": -29.054604099077146,
+      "rotation": -79.7651972365768,
+      "fixed": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          4.0,
+          4.02,
+          -2.0
+        ]
+      ],
+      "eye": [
+        [
+          3,
+          1.63,
+          -3
+        ],
+        [
+          6,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "moving": [
+        [
+          2.2715356032320515,
+          1.63,
+          -1.6887640858176935
+        ],
+        [
+          5.271535603232051,
+          3.3312359141823062,
+          -1.23
+        ]
+      ],
+      "second": [
+        [
+          1.4323275793635057,
+          1.63,
+          -0.17818964285431171
+        ],
+        [
+          4.4323275793635055,
+          4.841810357145688,
+          -1.23
+        ]
+      ],
+      "finiteFaces": [
+        [
+          [
+            2.402659194650282,
+            1.5299999999999998,
+            -1.6159176461408986
+          ],
+          [
+            2.1404120118138206,
+            1.5299999999999998,
+            -1.761610525494488
+          ],
+          [
+            2.1404120118138206,
+            1.73,
+            -1.761610525494488
+          ],
+          [
+            2.402659194650282,
+            1.73,
+            -1.6159176461408986
+          ]
+        ],
+        [
+          [
+            1.5634511707817365,
+            1.5299999999999998,
+            -0.105343203177517
+          ],
+          [
+            1.3012039879452755,
+            1.5299999999999998,
+            -0.25103608253110643
+          ],
+          [
+            1.3012039879452755,
+            1.73,
+            -0.25103608253110643
+          ],
+          [
+            1.5634511707817365,
+            1.73,
+            -0.105343203177517
+          ]
+        ]
+      ],
+      "depth": 1.728035085019827,
+      "aperture": [
+        [
+          0.39889646060724687,
+          0,
+          0.8171534390640474
+        ],
+        [
+          1.1331885725493385,
+          0,
+          1.2250935012540982
+        ],
+        [
+          1.1331885725493385,
+          2.05,
+          1.2250935012540982
+        ],
+        [
+          0.39889646060724687,
+          2.05,
+          0.8171534390640474
+        ]
+      ],
+      "offsetTrial": [
+        -0.4812210525542333,
+        -0.0,
+        -0.33402402471411496
+      ],
+      "residuals": {
+        "existing": [
+          0.4812210525542333,
+          0.0,
+          0.33402402471411496
+        ],
+        "omitted": [
+          0.4812210525542333,
+          0.0,
+          0.33402402471411496
+        ],
+        "reversed": [
+          0.9624421051084666,
+          0.0,
+          0.6680480494282299
+        ],
+        "once": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "double": [
+          -0.4812210525542333,
+          -0.0,
+          -0.33402402471411496
+        ]
+      },
+      "lower": [
+        [
+          2.2715356032320515,
+          1.2749887294397706,
+          -1.6887640858176935
+        ],
+        [
+          5.271535603232051,
+          3.3312359141823062,
+          -0.8749887294397706
+        ]
+      ],
+      "upper": [
+        [
+          2.2715356032320515,
+          1.2750112705602294,
+          -1.6887640858176935
+        ],
+        [
+          5.271535603232051,
+          3.3312359141823062,
+          -0.8750112705602294
+        ]
+      ],
+      "shellMargin": 1.9197799854736735
+    },
+    "ROOMING/04": {
+      "door": "ROOMING/04",
+      "yaw": -78.69006752597979,
+      "rotation": -129.40066066347944,
+      "fixed": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          4.0,
+          4.02,
+          -2.0
+        ]
+      ],
+      "eye": [
+        [
+          3,
+          1.63,
+          -3
+        ],
+        [
+          6,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "moving": [
+        [
+          1.5291289864636197,
+          1.63,
+          -2.705825797292724
+        ],
+        [
+          4.52912898646362,
+          2.3141742027072754,
+          -1.23
+        ]
+      ],
+      "second": [
+        [
+          -0.16534882482273883,
+          1.63,
+          -2.3669302350354524
+        ],
+        [
+          2.834651175177261,
+          2.653069764964547,
+          -1.23
+        ]
+      ],
+      "finiteFaces": [
+        [
+          [
+            1.558546406734347,
+            1.5299999999999998,
+            -2.5587386959390863
+          ],
+          [
+            1.4997115661928917,
+            1.5299999999999998,
+            -2.852912898646362
+          ],
+          [
+            1.4997115661928917,
+            1.73,
+            -2.852912898646362
+          ],
+          [
+            1.558546406734347,
+            1.73,
+            -2.5587386959390863
+          ]
+        ],
+        [
+          [
+            -0.1359314045520117,
+            1.5299999999999998,
+            -2.2198431336818145
+          ],
+          [
+            -0.19476624509346685,
+            1.5299999999999998,
+            -2.5140173363890908
+          ],
+          [
+            -0.19476624509346685,
+            1.73,
+            -2.5140173363890908
+          ],
+          [
+            -0.1359314045520117,
+            1.73,
+            -2.2198431336818145
+          ]
+        ]
+      ],
+      "depth": 1.728035085019827,
+      "aperture": [
+        [
+          -1.5930398849362701,
+          0,
+          -2.50970966215454
+        ],
+        [
+          -1.4283023314201957,
+          0,
+          -1.6860218945741672
+        ],
+        [
+          -1.4283023314201957,
+          2.05,
+          -1.6860218945741672
+        ],
+        [
+          -1.5930398849362701,
+          2.05,
+          -2.50970966215454
+        ]
+      ],
+      "offsetTrial": [
+        -0.057156016897520756,
+        -0.0,
+        -0.5829913723547118
+      ],
+      "residuals": {
+        "existing": [
+          0.057156016897520756,
+          0.0,
+          0.5829913723547118
+        ],
+        "omitted": [
+          0.057156016897520756,
+          0.0,
+          0.5829913723547118
+        ],
+        "reversed": [
+          0.11431203379504151,
+          0.0,
+          1.1659827447094235
+        ],
+        "once": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "double": [
+          -0.057156016897520756,
+          -0.0,
+          -0.5829913723547118
+        ]
+      },
+      "lower": [
+        [
+          1.5291289864636197,
+          1.2749887294397706,
+          -2.705825797292724
+        ],
+        [
+          4.52912898646362,
+          2.3141742027072754,
+          -0.8749887294397706
+        ]
+      ],
+      "upper": [
+        [
+          1.5291289864636197,
+          1.2750112705602294,
+          -2.705825797292724
+        ],
+        [
+          4.52912898646362,
+          2.3141742027072754,
+          -0.8750112705602294
+        ]
+      ],
+      "shellMargin": -0.6785253282234347
+    },
+    "ROOMING/05": {
+      "door": "ROOMING/05",
+      "yaw": -144.46232220802563,
+      "rotation": 164.82708465447476,
+      "fixed": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          4.0,
+          4.02,
+          -2.0
+        ]
+      ],
+      "eye": [
+        [
+          3,
+          1.63,
+          -3
+        ],
+        [
+          6,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "moving": [
+        [
+          2.128142709421355,
+          1.63,
+          -4.2206002068101025
+        ],
+        [
+          5.128142709421355,
+          0.7993997931898971,
+          -1.23
+        ]
+      ],
+      "second": [
+        [
+          1.1237427179212052,
+          1.63,
+          -5.626760194910311
+        ],
+        [
+          4.123742717921205,
+          -0.6067601949103114,
+          -1.23
+        ]
+      ],
+      "finiteFaces": [
+        [
+          [
+            2.006082688740345,
+            1.5299999999999998,
+            -4.133414477752238
+          ],
+          [
+            2.250202730102365,
+            1.5299999999999998,
+            -4.307785935867967
+          ],
+          [
+            2.250202730102365,
+            1.73,
+            -4.307785935867967
+          ],
+          [
+            2.006082688740345,
+            1.73,
+            -4.133414477752238
+          ]
+        ],
+        [
+          [
+            1.001682697240195,
+            1.5299999999999998,
+            -5.539574465852446
+          ],
+          [
+            1.2458027386022152,
+            1.5299999999999998,
+            -5.713945923968176
+          ],
+          [
+            1.2458027386022152,
+            1.73,
+            -5.713945923968176
+          ],
+          [
+            1.001682697240195,
+            1.73,
+            -5.539574465852446
+          ]
+        ]
+      ],
+      "depth": 1.7280350850198267,
+      "aperture": [
+        [
+          0.6680723667989854,
+          0,
+          -6.9872940089130005
+        ],
+        [
+          -0.015463749014672012,
+          0,
+          -6.49905392618896
+        ],
+        [
+          -0.015463749014672012,
+          2.05,
+          -6.49905392618896
+        ],
+        [
+          0.6680723667989854,
+          2.05,
+          -6.9872940089130005
+        ]
+      ],
+      "offsetTrial": [
+        0.5081875593502592,
+        -0.0,
+        -0.2913608673608155
+      ],
+      "residuals": {
+        "existing": [
+          -0.5081875593502592,
+          0.0,
+          0.2913608673608155
+        ],
+        "omitted": [
+          -0.5081875593502592,
+          0.0,
+          0.2913608673608155
+        ],
+        "reversed": [
+          -1.0163751187005183,
+          0.0,
+          0.582721734721631
+        ],
+        "once": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "double": [
+          0.5081875593502592,
+          -0.0,
+          -0.2913608673608155
+        ]
+      },
+      "lower": [
+        [
+          2.128142709421355,
+          1.2749887294397706,
+          -4.2206002068101025
+        ],
+        [
+          5.128142709421355,
+          0.7993997931898971,
+          -0.8749887294397706
+        ]
+      ],
+      "upper": [
+        [
+          2.128142709421355,
+          1.2750112705602294,
+          -4.2206002068101025
+        ],
+        [
+          5.128142709421355,
+          0.7993997931898971,
+          -0.8750112705602294
+        ]
+      ],
+      "shellMargin": 1.0731275485014864
+    },
+    "ROOMING/06": {
+      "door": "ROOMING/06",
+      "yaw": 156.80140948635182,
+      "rotation": 106.09081634885219,
+      "fixed": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          4.0,
+          4.02,
+          -2.0
+        ]
+      ],
+      "eye": [
+        [
+          3,
+          1.63,
+          -3
+        ],
+        [
+          6,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "moving": [
+        [
+          3.590878947868752,
+          1.63,
+          -4.3787175450270865
+        ],
+        [
+          6.590878947868752,
+          0.641282454972913,
+          -1.23
+        ]
+      ],
+      "second": [
+        [
+          4.271585316479955,
+          1.63,
+          -5.967032405119893
+        ],
+        [
+          7.271585316479955,
+          -0.9470324051198933,
+          -1.23
+        ]
+      ],
+      "finiteFaces": [
+        [
+          [
+            3.453007193366043,
+            1.5299999999999998,
+            -4.437805439813962
+          ],
+          [
+            3.7287507023714603,
+            1.5299999999999998,
+            -4.319629650240212
+          ],
+          [
+            3.7287507023714603,
+            1.73,
+            -4.319629650240212
+          ],
+          [
+            3.453007193366043,
+            1.73,
+            -4.437805439813962
+          ]
+        ],
+        [
+          [
+            4.133713561977245,
+            1.5299999999999998,
+            -6.0261202999067685
+          ],
+          [
+            4.409457070982663,
+            1.5299999999999998,
+            -5.907944510333018
+          ],
+          [
+            4.409457070982663,
+            1.73,
+            -5.907944510333018
+          ],
+          [
+            4.133713561977245,
+            1.73,
+            -6.0261202999067685
+          ]
+        ]
+      ],
+      "depth": 1.7280350850198272,
+      "aperture": [
+        [
+          5.198069686071755,
+          0,
+          -7.0626210326798144
+        ],
+        [
+          4.425987860856586,
+          0,
+          -7.393513243486316
+        ],
+        [
+          4.425987860856586,
+          2.05,
+          -7.393513243486316
+        ],
+        [
+          5.198069686071755,
+          2.05,
+          -7.0626210326798144
+        ]
+      ],
+      "offsetTrial": [
+        0.5127898632406724,
+        -0.0,
+        0.283182461789625
+      ],
+      "residuals": {
+        "existing": [
+          -0.5127898632406724,
+          0.0,
+          -0.283182461789625
+        ],
+        "omitted": [
+          -0.5127898632406724,
+          0.0,
+          -0.283182461789625
+        ],
+        "reversed": [
+          -1.0255797264813449,
+          0.0,
+          -0.56636492357925
+        ],
+        "once": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "double": [
+          0.5127898632406724,
+          -0.0,
+          0.283182461789625
+        ]
+      },
+      "lower": [
+        [
+          3.590878947868752,
+          1.2749887294397706,
+          -4.3787175450270865
+        ],
+        [
+          6.590878947868752,
+          0.641282454972913,
+          -0.8749887294397706
+        ]
+      ],
+      "upper": [
+        [
+          3.590878947868752,
+          1.2750112705602294,
+          -4.3787175450270865
+        ],
+        [
+          6.590878947868752,
+          0.641282454972913,
+          -0.8750112705602294
+        ]
+      ],
+      "shellMargin": 0.5798514679121269
+    },
+    "ROOMING/07": {
+      "door": "ROOMING/07",
+      "yaw": 122.47119229084849,
+      "rotation": 71.76059915334885,
+      "fixed": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          4.0,
+          4.02,
+          -2.0
+        ]
+      ],
+      "eye": [
+        [
+          3,
+          1.63,
+          -3
+        ],
+        [
+          6,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "moving": [
+        [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+        ],
+        [
+          7.265492231598161,
+          1.2146867617102606,
+          -1.23
+        ]
+      ],
+      "second": [
+        [
+          5.723368882279267,
+          1.63,
+          -4.733052925086806
+        ],
+        [
+          8.723368882279267,
+          0.2869470749131935,
+          -1.23
+        ]
+      ],
+      "finiteFaces": [
+        [
+          [
+            4.184960907769188,
+            1.5299999999999998,
+            -3.9318624614495548
+          ],
+          [
+            4.346023555427135,
+            1.5299999999999998,
+            -3.678764015129923
+          ],
+          [
+            4.346023555427135,
+            1.73,
+            -3.678764015129923
+          ],
+          [
+            4.184960907769188,
+            1.73,
+            -3.9318624614495548
+          ]
+        ],
+        [
+          [
+            5.642837558450294,
+            1.5299999999999998,
+            -4.859602148246622
+          ],
+          [
+            5.803900206108242,
+            1.5299999999999998,
+            -4.60650370192699
+          ],
+          [
+            5.803900206108242,
+            1.73,
+            -4.60650370192699
+          ],
+          [
+            5.642837558450294,
+            1.73,
+            -4.859602148246622
+          ]
+        ]
+      ],
+      "depth": 1.7280350850198265,
+      "aperture": [
+        [
+          7.1063305502888205,
+          0,
+          -5.115289439241047
+        ],
+        [
+          6.655355136846566,
+          0,
+          -5.823965088936018
+        ],
+        [
+          6.655355136846566,
+          2.05,
+          -5.823965088936018
+        ],
+        [
+          7.1063305502888205,
+          2.05,
+          -5.115289439241047
+        ]
+      ],
+      "offsetTrial": [
+        0.2637583252451208,
+        -0.0,
+        0.5230461704013413
+      ],
+      "residuals": {
+        "existing": [
+          -0.2637583252451208,
+          0.0,
+          -0.5230461704013413
+        ],
+        "omitted": [
+          -0.2637583252451208,
+          0.0,
+          -0.5230461704013413
+        ],
+        "reversed": [
+          -0.5275166504902415,
+          0.0,
+          -1.0460923408026825
+        ],
+        "once": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "double": [
+          0.2637583252451208,
+          -0.0,
+          0.5230461704013413
+        ]
+      },
+      "lower": [
+        [
+          4.265492231598161,
+          1.2749887294397706,
+          -3.805313238289739
+        ],
+        [
+          7.265492231598161,
+          1.2146867617102606,
+          -0.8749887294397706
+        ]
+      ],
+      "upper": [
+        [
+          4.265492231598161,
+          1.2750112705602294,
+          -3.805313238289739
+        ],
+        [
+          7.265492231598161,
+          1.2146867617102606,
+          -0.8750112705602294
+        ]
+      ],
+      "shellMargin": 3.2911673201828235
+    },
+    "ROOMING/08": {
+      "door": "ROOMING/08",
+      "yaw": 84.8055710922652,
+      "rotation": 34.09497795476556,
+      "fixed": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          4.0,
+          4.02,
+          -2.0
+        ]
+      ],
+      "eye": [
+        [
+          3,
+          1.63,
+          -3
+        ],
+        [
+          6,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "moving": [
+        [
+          4.493839809701556,
+          1.63,
+          -2.864196380936222
+        ],
+        [
+          7.493839809701556,
+          2.1558036190637777,
+          -1.23
+        ]
+      ],
+      "second": [
+        [
+          6.214778211410643,
+          1.63,
+          -2.707747435326305
+        ],
+        [
+          9.214778211410643,
+          2.3122525646736944,
+          -1.23
+        ]
+      ],
+      "finiteFaces": [
+        [
+          [
+            4.507420171607934,
+            1.5299999999999998,
+            -3.0135803619063775
+          ],
+          [
+            4.480259447795179,
+            1.5299999999999998,
+            -2.7148123999660667
+          ],
+          [
+            4.480259447795179,
+            1.73,
+            -2.7148123999660667
+          ],
+          [
+            4.507420171607934,
+            1.73,
+            -3.0135803619063775
+          ]
+        ],
+        [
+          [
+            6.228358573317021,
+            1.5299999999999998,
+            -2.8571314162964607
+          ],
+          [
+            6.201197849504265,
+            1.5299999999999998,
+            -2.55836345435615
+          ],
+          [
+            6.201197849504265,
+            1.73,
+            -2.55836345435615
+          ],
+          [
+            6.228358573317021,
+            1.73,
+            -2.8571314162964607
+          ]
+        ]
+      ],
+      "depth": 1.7280350850198272,
+      "aperture": [
+        [
+          7.543083736413579,
+          0,
+          -2.1652604214879787
+        ],
+        [
+          7.6191337630892955,
+          0,
+          -3.0018107149208504
+        ],
+        [
+          7.6191337630892955,
+          2.05,
+          -3.0018107149208504
+        ],
+        [
+          7.543083736413579,
+          2.05,
+          -2.1652604214879787
+        ]
+      ],
+      "offsetTrial": [
+        -0.1108199640654603,
+        -0.0,
+        0.5752083849111989
+      ],
+      "residuals": {
+        "existing": [
+          0.1108199640654603,
+          0.0,
+          -0.5752083849111989
+        ],
+        "omitted": [
+          0.1108199640654603,
+          0.0,
+          -0.5752083849111989
+        ],
+        "reversed": [
+          0.2216399281309206,
+          0.0,
+          -1.1504167698223977
+        ],
+        "once": [
+          -0.0,
+          -0.0,
+          0.0
+        ],
+        "double": [
+          -0.1108199640654603,
+          -0.0,
+          0.5752083849111989
+        ]
+      },
+      "lower": [
+        [
+          4.493839809701556,
+          1.2749887294397706,
+          -2.864196380936222
+        ],
+        [
+          7.493839809701556,
+          2.1558036190637777,
+          -0.8749887294397706
+        ]
+      ],
+      "upper": [
+        [
+          4.493839809701556,
+          1.2750112705602294,
+          -2.864196380936222
+        ],
+        [
+          7.493839809701556,
+          2.1558036190637777,
+          -0.8750112705602294
+        ]
+      ],
+      "shellMargin": 2.294645423573803
+    }
+  },
+  "pairedTrials": [
+    {
+      "doors": [
+        "ROOMING/01",
+        "ROOMING/05"
+      ],
+      "midpoint": [
+        [
+          3.1445393291131682,
+          1.275,
+          -3.135371760712104
+        ],
+        [
+          6.144539329113169,
+          1.8846282392878955,
+          -0.8749999999999999
+        ]
+      ],
+      "signedSeparation": [
+        -2.0327932393836265,
+        2.254112045885215e-05,
+        -2.170456892195997
+      ],
+      "signedB": [
+        -2.0327932393836265,
+        -2.170456892195997,
+        -2.254112045885215e-05
+      ],
+      "distance": 2.973740317423999,
+      "residualAfterReversal": 15.172915345525242
+    },
+    {
+      "doors": [
+        "ROOMING/02",
+        "ROOMING/06"
+      ],
+      "midpoint": [
+        [
+          3.532610298447004,
+          1.275,
+          -2.977846298975658
+        ],
+        [
+          6.532610298447004,
+          2.0421537010243416,
+          -0.8749999999999999
+        ]
+      ],
+      "signedSeparation": [
+        0.1165372988434954,
+        2.254112045885215e-05,
+        -2.8017424921028575
+      ],
+      "signedB": [
+        0.1165372988434954,
+        -2.8017424921028575,
+        -2.254112045885215e-05
+      ],
+      "distance": 2.80416510472985,
+      "residualAfterReversal": 41.6335393365702
+    },
+    {
+      "doors": [
+        "ROOMING/03",
+        "ROOMING/07"
+      ],
+      "midpoint": [
+        [
+          3.268513917415106,
+          1.275,
+          -2.747038662053716
+        ],
+        [
+          6.268513917415106,
+          2.2729613379462834,
+          -0.8749999999999999
+        ]
+      ],
+      "signedSeparation": [
+        1.9939566283661097,
+        2.254112045885215e-05,
+        -2.1165491524720457
+      ],
+      "signedB": [
+        1.9939566283661097,
+        -2.1165491524720457,
+        -2.254112045885215e-05
+      ],
+      "distance": 2.9078588946411035,
+      "residualAfterReversal": 28.474203610074348
+    },
+    {
+      "doors": [
+        "ROOMING/04",
+        "ROOMING/08"
+      ],
+      "midpoint": [
+        [
+          3.0114843980825876,
+          1.275,
+          -2.785011089114473
+        ],
+        [
+          6.011484398082588,
+          2.2349889108855265,
+          -0.8749999999999999
+        ]
+      ],
+      "signedSeparation": [
+        2.964710823237936,
+        2.254112045885215e-05,
+        -0.15837058364349765
+      ],
+      "signedB": [
+        2.964710823237936,
+        -0.15837058364349765,
+        -2.254112045885215e-05
+      ],
+      "distance": 2.968937774305121,
+      "residualAfterReversal": 16.504361381755025
+    }
+  ],
+  "xt": [
+    3.1871014518788257,
+    1.1942716372275552,
+    -3.1938654477622923
+  ],
+  "yt": [
+    2.8424187383245525,
+    1.2372473686166958,
+    -3.1508897163731517
+  ],
+  "delta": 0.0024768584451635017,
+  "excess": 0.0029757313891405693,
+  "ten": 0.0049887294397706755,
+  "lo": 1.2749887294397706,
+  "hi": 1.2750112705602294,
+  "remaining": 1.1270560229324593e-05,
+  "together": 2.2541120458649186e-05,
+  "closureTrials": [
+    {
+      "gaps": [
+        0.004999999999999893,
+        0.004999999999999893
+      ],
+      "either": false,
+      "both": false,
+      "simultaneous": false,
+      "elected": false,
+      "actual": null
+    },
+    {
+      "gaps": [
+        0.0,
+        0.004999999999999893
+      ],
+      "either": true,
+      "both": false,
+      "simultaneous": false,
+      "elected": false,
+      "actual": null
+    },
+    {
+      "gaps": [
+        0.004999999999999893,
+        0.0
+      ],
+      "either": true,
+      "both": false,
+      "simultaneous": false,
+      "elected": false,
+      "actual": null
+    },
+    {
+      "gaps": [
+        0.0,
+        0.0
+      ],
+      "either": true,
+      "both": true,
+      "simultaneous": true,
+      "elected": false,
+      "actual": null
+    },
+    {
+      "gaps": [
+        -0.004999999999999893,
+        0.0
+      ],
+      "either": true,
+      "both": true,
+      "simultaneous": false,
+      "elected": false,
+      "actual": null
+    },
+    {
+      "gaps": [
+        -0.004999999999999893,
+        -0.004999999999999893
+      ],
+      "either": true,
+      "both": true,
+      "simultaneous": false,
+      "elected": false,
+      "actual": null
+    }
+  ],
+  "installed": null
+}
