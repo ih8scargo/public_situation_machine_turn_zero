@@ -75,7 +75,8 @@ function mount(host, binding) {
       `Forward vector residual ${measured == null ? "NIL for this target" : number(measured)}. Chart selection keeps this Camera.`
   })
   const controls = [start, next, withhold, back, sampleCamera]
-  box.replaceChildren(...controls, status, sample, report, residuals, detail)
+  const roundabout = roundaboutCourse()
+  box.replaceChildren(...controls, status, sample, roundabout.host, report, residuals, detail)
 
   function returnTwo(close) {
     if (latest.commands.pending()) return
@@ -119,6 +120,7 @@ function mount(host, binding) {
     for (const control of controls) control.disabled = !packet
     next.disabled = !packet || index < 0 || index >= packet.sequence.length - 1 ||
       packet.sequence[index] !== latest.door
+    roundabout.update(packet, latest)
     if (!packet) return
     const scene = packet.charts[latest.chart]
     const row = scene.tuple[latest.door]
@@ -168,7 +170,10 @@ function mount(host, binding) {
     })
   }
 
-  host.ontoggle = () => { if (host.open) load() }
+  host.ontoggle = () => {
+    if (host.open) load()
+    else roundabout.clear()
+  }
   function reset() {
     packet = request = startFromTwo = target = finish = null
     index = -1
@@ -184,6 +189,156 @@ function mount(host, binding) {
     if (target != null && packet.sequence[target] === door) return arrived()
     sample.textContent = ""
     if (host.open) load()
+    render()
+  }}
+}
+
+function select(label, values, onChange) {
+  const field = tag("label", label + " ")
+  const control = tag("select")
+  for (const [id, name] of values) {
+    const option = tag("option", name)
+    option.value = id
+    control.append(option)
+  }
+  control.onchange = onChange
+  field.append(control)
+  return {field, control}
+}
+
+function roundaboutCourse() {
+  const host = tag("details")
+  host.dataset.roundaboutGallery = ""
+  const reading = tag("p")
+  const sight = tag("div")
+  const status = tag("p")
+  status.setAttribute("role", "status")
+  status.tabIndex = -1
+  const fold = tag("div")
+  const cloth = tag("div")
+  const registered = tag("p")
+  const letterReading = tag("p")
+  const pair = button("Regard opposite ROOMING", () => choosePair(row().opposite, pair))
+  const left = button("Regard first 135° flank", () => choosePair(row().flanks[0], left))
+  const right = button("Regard second 135° flank", () => choosePair(row().flanks[1], right))
+  const camera = select("Comparison Camera", [["seated", "Seated"], ["table", "Table"]], restore)
+  const pocket = select("Sightline target", [["0", "Pocket ONE"], ["1", "Pocket TWO"]], restore)
+  const station = select("Prepared Station", [24, 25, 26, 27, 28].map(n => [n, `Station ${n}`]), render)
+  const letter = select("Civic Letter", [], render)
+  const through = button("PRETEND THROUGH", () => {
+    projected = true
+    paint()
+    render()
+    status.focus({preventScroll: true})
+  })
+  const back = button("Restore material sightline", () => {
+    restore()
+    through.focus({preventScroll: true})
+  })
+  host.append(tag("summary", "Roundabout Gallery · Valve–Collar and Detents"),
+    reading, pair, left, right, camera.field, pocket.field, through, back, status, sight,
+    tag("h4", "FOUR–FIVE–SIX fold and transverse comparisons"), fold,
+    tag("h4", "Valve–Collar and four ordered Sailcloth Purchases"), cloth,
+    station.field, registered, letter.field, letterReading)
+
+  let scene
+  let latest
+  let projected = false
+
+  function row() {
+    return scene.courses[latest.door]
+  }
+
+  function choosePair(door, control) {
+    if (latest.commands.pending()) return
+    restore()
+    latest.commands.navigate(door, control)
+  }
+
+  function paint() {
+    const native = scene && latest.native.courses[latest.door]
+    latest.commands.projectRoundabout(projected ? native.courses[pocket.control.value][camera.control.value] : null)
+  }
+
+  function restore() {
+    projected = false
+    if (!scene) return
+    paint()
+    render()
+  }
+
+  function render() {
+    if (!scene) return
+    const current = row()
+    const m = scene.fold
+    const collar = scene.collar
+    const comparison = collar.comparison
+    const finite = comparison.finiteParallel
+    const course = current.courses[pocket.control.value]
+    const ray = course[camera.control.value]
+    const center = ray.samples[0]
+    const count = ray.samples.length
+    const visibility = ray.visible === count ? "Exposed at all samples" :
+      ray.visible === 0 ? "Occluded at all samples" : "Partially occluded across the samples"
+    reading.textContent = `${latest.door} · ${current.office}. Centered bearing ${current.centered}° · opposite ${current.opposite} · 135° flanks ${current.flanks.join(" / ")}. Surveyed bearing extends to ${point(current.extended)}.`
+    through.disabled = projected || ray.visible === count || !ray.samples.some(sample => sample.cuts.length)
+    back.disabled = !projected
+    status.textContent = projected
+      ? "PRETEND THROUGH · projected sights are drawn across the original stock. Material sightline retained."
+      : `${visibility}. ${ray.visible} of ${count} rays clear. ${scene.first_missing}`
+    const samples = tag("ol")
+    for (const [index, sample] of ray.samples.entries()) {
+      const cuts = sample.cuts.map(cut =>
+        `${cut.stock.replace("cb:", "")} at ${point(cut.interval)}; ${cut.faces.map(face => `(${point(face.point)})`).join(" → ")}`)
+      samples.append(tag("li", `${index === 0 ? "Center" : `Corner ${index}`} depth ${number(sample.depth)} · ${cuts.join(" · ") || "clear of tested stock"}.`))
+    }
+    sight.replaceChildren(
+      tag("p", `${course.source} · comparison ray (${point(ray.origin)}) → (${point(center.point)}). Aperture depth ${ray.aperture_depth == null ? "NIL" : number(ray.aperture_depth)}, ${ray.inside_aperture ? "inside footprint" : "no inside cut"}.`),
+      samples,
+      tag("p", `Prepared COB mark (${point(current.cob.mark)}) · signed Camera-course depth ${number(current.cob.signed_depth)} · lateral residual ${number(current.cob.residual)}. Same-occurrence Netting and Macaroni Tunnel join NIL.`)
+    )
+    fold.replaceChildren(
+      tag("p", `Original ${m.original.map(point).join(" / ")} · folded ${m.folded.map(point).join(" / ")} · inverse ${m.returned.map(point).join(" / ")}.`),
+      tag("p", `SIX (${point(m.six_transverse)}) divides ${number(m.width)} into ${point(m.division)}. TWO extended (${point(m.two_extended)}), gap ${number(m.two_gap)}. Pivoting the entire material gives signed depth ${number(m.adverse_depth)} behind the origin.`),
+      tag("p", `EIGHT (${point(m.eight_transverse)}) divides the same course into ${point(m.eight_division)}. Signed transverse depth ${number(m.eight_transverse_depth)}. Pocket separation X component ${number(m.eight_pockets_x)}.`),
+      tag("p", `1.23 through the SIXTH. 1.32 through the SEVENTH, UP OVER ACROSS 1.23. The ${number(m.interval)} interval retains ${m.lower} numerically. The detached ${number(m.rise_trial)} rise is separate from the Wall hinge trial. A physical Wall-to-Floor fit remains open.`)
+    )
+    const ordered = tag("ol")
+    for (const route of collar.ordered) ordered.append(tag("li", route.map(point).join(" → ")))
+    cloth.replaceChildren(
+      tag("p", `Station 24 section (${point(collar.section)}) · Valve exit (${point(comparison.archivedExit)}) · Cup (${point(collar.cup)}) · Collar (${point(collar.origin)}). Collar elevation equals the arithmetic midpoint ${collar.arithmetic_midpoint}.`),
+      tag("p", `${comparison.why} Signed gap ${number(comparison.planeSeparation)}. Detached projection (${point(collar.detached_projection)}) · lateral excess ${number(finite.signedLateralExcess)} · vertical excess ${number(finite.signedVerticalExcess)}. Native Station 24 occupied Pan margin ${number(collar.station_24_pan_margin)}.`),
+      ordered
+    )
+    const filed = scene.stations.find(item => String(item.station) === station.control.value)
+    registered.textContent = `Station ${filed.station} · ${filed.id} · sample ${filed.sample}, bearing ${filed.bearing}° · helical UP ${filed.helical_up} · trial UP ${number(filed.signed_up)} · filed Letter ${filed.letter}. Reference (${point(filed.reference)}) → trial (${point(filed.trial)}).`
+    if (!letter.control.options.length) {
+      for (const item of scene.letters) {
+        const option = tag("option", [item.id, item.letter || item.glyph].filter(Boolean).join(" · "))
+        option.value = item.id
+        letter.control.append(option)
+      }
+    }
+    letterReading.textContent = `${letter.control.value}. Existing E Detent in its local frame (${point(scene.existing_e.local_e)}). ${scene.detent_refusal}`
+  }
+
+  host.ontoggle = () => {
+    if (!host.open) restore()
+  }
+
+  return {host, clear: restore, update(packet, current) {
+    host.hidden = !packet
+    if (!packet) {
+      if (latest) restore()
+      scene = latest = null
+      host.open = false
+      return
+    }
+    const native = packet.charts.A.roundabout
+    scene = packet.charts[current.chart].roundabout
+    if (current.door !== latest?.door) projected = false
+    latest = {...current, native}
+    if (host.open) paint()
     render()
   }}
 }

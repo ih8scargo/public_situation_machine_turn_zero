@@ -18,8 +18,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatBackCap do
     {[0, 0, 1], ["Z−", "Z+"]}
   ]
 
-  def read(origin, target) do
-    bounds = Computatorium.native_world()["stock"]["cb:seat-back"]["bounds"]
+  def read(origin, target), do: read_stock(origin, target, "cb:seat-back")
+
+  def read_stock(origin, target, stock) when stock in ["cb:seat-back", "cb:monitor"] do
+    bounds = Computatorium.native_world()["stock"][stock]["bounds"]
     vector = sub(target, origin)
     extent = norm(vector)
 
@@ -59,7 +61,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatBackCap do
           end)
 
         %{
-          source: @source,
+          source:
+            if(stock == "cb:seat-back", do: @source, else: "source-world.json#/stock/cb:monitor"),
           state: state,
           interval: [enter, finish],
           length: finish - enter,

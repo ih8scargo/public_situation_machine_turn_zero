@@ -4618,6 +4618,21 @@ class Aperture {
       }, reply),
       navigate: (door, focus) => this.readRooming(door, focus),
       pending: () => Boolean(this.roomingRequest),
+      projectRoundabout: ray => {
+        const group = this.roomingRegard?.roundaboutDrawing
+        if (!group) return
+        for (const child of [...group.children]) {
+          child.removeFromParent()
+          discard(child)
+        }
+        if (ray) {
+          for (const sample of ray.samples) {
+            group.add(stroke([ray.origin, sample.point], 0xdbb5ff, {dashed: true}))
+            group.add(marker(sample.point, 0xdbb5ff))
+          }
+        }
+        this.invalidate()
+      },
       capture: () => {
         const view = this.model.view
         return {view: {...view, center: view.center.clone()},
@@ -4722,9 +4737,10 @@ class Aperture {
       const comparison = new THREE.Group()
       const virtualDrawing = new THREE.Group()
       const capDrawing = new THREE.Group()
-      drawing.add(comparison, virtualDrawing, capDrawing)
+      const roundaboutDrawing = new THREE.Group()
+      drawing.add(comparison, virtualDrawing, capDrawing, roundaboutDrawing)
       this.scene.add(drawing)
-      this.roomingRegard = {...request, reading, drawing, cameraDrawings, comparison, virtualDrawing, capDrawing, previousDoor, tableCamera: false}
+      this.roomingRegard = {...request, reading, drawing, cameraDrawings, comparison, virtualDrawing, capDrawing, roundaboutDrawing, previousDoor, tableCamera: false}
       this.element("rooming-source-join-values").replaceChildren()
       this.element("rooming-virtual").open = false
       this.element("rooming-closure").open = false
