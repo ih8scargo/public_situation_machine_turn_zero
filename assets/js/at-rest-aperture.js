@@ -4598,7 +4598,9 @@ class Aperture {
     this.element("rooming-agar-file").disabled = !reading.agar_holding
     showWaterAgar(panel.querySelector("[data-water-agar]"), reading.water[chart])
     showFoldedSquare(panel.querySelector("[data-folded-square]"), this.roomingRegard, (degrees, reply) =>
-      this.sendPreference("at-rest-folded-square", {degrees, rooming: reading.room.id}, reply))
+      this.sendPreference("at-rest-folded-square", {
+        degrees, rooming: reading.room.id, source: this.context?.selected?.source
+      }, reply))
     showAgar(panel.querySelector("[data-agar-view]"), reading.agar[chart], reading.marks[chart])
   }
 
