@@ -69,7 +69,7 @@ pending = staged["record"]["pending"]
 
 {:ok, lock} = AtRestRestep.lock(issuer.token, cards.(issuer), holding)
 
-{:error, "Sweep TOWARD HERE, downward from the top of the Monitor."} =
+{:error, "Sweep TOWARD HERE from the upper Monitor to strictly below its equator."} =
   AtRestRestep.sweep(issuer.token, cards.(issuer), holding, lock, %{
     "token" => lock.token,
     "face" => "A",
@@ -82,7 +82,7 @@ pending = staged["record"]["pending"]
     "token" => lock.token,
     "face" => "A",
     "from" => [300, 0],
-    "toward" => [300, 54]
+    "toward" => [300, 360]
   })
 
 {:ok, _} = Fixture.appoint(issuer.token, cards.(issuer))

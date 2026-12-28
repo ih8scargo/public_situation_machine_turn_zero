@@ -171,10 +171,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
 
   def tongue_source(_, _), do: nil
 
-  def upper_sweep?(from, toward),
-    do:
-      InauguralComingAboard.upper_rooming_origin?(from) &&
-        InauguralComingAboard.downward?(from, toward)
+  def upper_sweep?(from, [_, y] = toward) when is_number(y) and y > 300 do
+    InauguralComingAboard.upper_rooming_origin?(from) &&
+      InauguralComingAboard.downward?(from, toward)
+  end
+
+  def upper_sweep?(_, _), do: false
 
   def lock(owner, cards, holding) do
     with {:ok, _} <- eligibility(cards, holding),
@@ -258,7 +260,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
         _ -> {:error, @stale}
       end
     else
-      {:error, "Sweep TOWARD HERE, downward from the top of the Monitor."}
+      {:error, "Sweep TOWARD HERE from the upper Monitor to strictly below its equator."}
     end
   end
 

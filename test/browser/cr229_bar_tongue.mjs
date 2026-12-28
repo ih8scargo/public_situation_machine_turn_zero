@@ -151,7 +151,7 @@ async function check(profile, charts) {
   assert.equal(locked.context.restep.elected_line.road, preparedTongue.source.road)
   assert.equal(locked.context.restep.elected_line.charts.A.length, 4)
   assert.equal(locked.context.standing.turn, 1)
-  const sweep = {token: locked.context.restep.token, face: "A", from: [300, 0], toward: [300, 54]}
+  const sweep = {token: locked.context.restep.token, face: "A", from: [300, 0], toward: [300, 360]}
   const refused = await native("restep-sweep", sweep)
   assert.match(refused.refusal, /saved ROOMING receiver election and PINNING reference/)
   assert.equal(refused.context.restep.token, sweep.token)

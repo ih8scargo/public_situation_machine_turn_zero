@@ -4366,9 +4366,14 @@ class Aperture {
       return
     }
     if (action === "restep-accessible")
-      return this.nativeAction("restep-sweep", {from: [300, 0], toward: [300, 54]})
+      return this.nativeAction("restep-sweep", {from: [300, 0], toward: [300, 360]})
     if (["material-lock", "restep-sweep"].includes(action) && this.onOnDrag?.pair) return
     if (action === "restep-sweep") {
+      if (data.toward[1] <= 300) {
+        this.element("restep-status").textContent =
+          "Sweep TOWARD HERE from the upper Monitor to strictly below its equator."
+        return
+      }
       if (this.embodiedSweepRequired()) {
         const handoff = this.docenting?.furnishing?.embodied?.consumeSweep()
         if (!handoff) {

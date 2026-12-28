@@ -8,6 +8,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDioramaTest 
     CardMotor,
     CardRelationings,
     CardThreshold,
+    CollarRegistration,
+    InauguralComingAboard,
     ProjectioningManifold
   }
 
@@ -40,6 +42,69 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDioramaTest 
         assert Enum.all?(ship.halves, &(is_nil(&1.endpoints) and is_nil(&1.support)))
         assert is_nil(ship.purchasing)
       end
+    end
+  end
+
+  test "the signed Card Rail retains all nine joints and the separate downward NINTH sightline" do
+    a = Enum.map(0..9, &CardMotor.nav_regard(&1, "A"))
+    b = Enum.map(0..9, &CardMotor.nav_regard(&1, "B"))
+
+    for course <- [a, b] do
+      for [from, toward] <- Enum.chunk_every(course, 2, 1, :discard) do
+        assert List.last(from.interval) == hd(toward.interval)
+        assert List.last(from.path) == hd(toward.path)
+      end
+
+      for card <- course do
+        [from, toward] = card.interval
+        assert_in_delta toward - from, 0.60, 1.0e-12
+        assert card.total == 6
+        assert card.cob_course == nil
+        assert card.permanent_stock_length == nil
+        assert card.anchored_turn_index == nil
+      end
+
+      ninth = List.last(course)
+      [left, right] = ninth.path
+      assert norm(cross(ninth.ninth.direction, sub(left, right))) > 0.1
+    end
+
+    for {here, across} <- Enum.zip(a, b) do
+      assert across.path == Enum.map(here.path, &CardRelationings.point(&1, "B"))
+    end
+  end
+
+  test "the filed Valve enters, the transported Collar misses and its projected control is in-plane" do
+    [first | _] = InauguralComingAboard.pockets(InauguralComingAboard.prepared())
+
+    plane =
+      ProjectioningManifold.receiving(
+        first,
+        [0, 0],
+        0,
+        ProjectioningManifold.inherited_plane(nil)
+      )
+
+    collar =
+      CollarRegistration.prospective(%{"plane" => plane}, %{"nativePin" => [3, 1, -3]}, "A")
+
+    for chart <- ~w(A B) do
+      joint = CollarRegistration.ordered_comparison(collar, chart)
+      line = joint["lineReturn"]
+      assert %{inside: true, parameter: parameter, uv: [u, v]} = joint["valveEntry"]
+      assert_in_delta parameter, 0.270, 1.0e-9
+      assert_in_delta u, 0.50, 1.0e-9
+      assert_in_delta v, 0.50, 1.0e-9
+      assert joint["standing"] == "parallel-miss"
+      assert_in_delta joint["planeSeparation"], -0.490233987, 1.0e-9
+      assert joint["planeSeparation"] == line["reverseDirectionGap"]
+      assert joint["planeSeparation"] == -line["oppositeNormalGap"]
+      assert_in_delta line["projectedControl"]["planeGap"], 0, 1.0e-12
+      assert_in_delta line["projectedControl"]["signedIncidence"], 0, 1.0e-12
+      assert line["pretending"]["return"] == Enum.reverse(line["pretending"]["points"])
+      assert joint["parameter"] == nil
+      assert joint["support"] == nil
+      assert line["real"] == nil
     end
   end
 

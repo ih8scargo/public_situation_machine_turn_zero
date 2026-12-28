@@ -77,7 +77,7 @@ end
 %{staged: %{preceding: 0} = stage, confirmed: nil} = read.(profile, staged_cards, lock_read, "A")
 %{staged: nil, confirmed: nil} = read.(profile, staged_cards, lock_read, "B")
 nil = read.(pair[:issuer], staged_cards, lock_read, "A")
-sweep = %{"token" => lock.token, "face" => "A", "from" => [300, 0], "toward" => [300, 54]}
+sweep = %{"token" => lock.token, "face" => "A", "from" => [300, 0], "toward" => [300, 360]}
 
 for bad <- [%{"token" => "other"}, %{"face" => "B"}, %{"toward" => [300, -54]}] do
   {:error, _} =

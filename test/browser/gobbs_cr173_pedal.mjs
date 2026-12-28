@@ -89,7 +89,7 @@ try {
         hook.pushEvent("at-rest-native-iii",{scope,geometry_revision,receiver_revision,...data},
           reply => resolve({refused:Boolean(reply.refusal),turn:reply.context.standing.turn,
             sequence:reply.context.standing.sequence, receipt:reply.context.restep.acquired}))
-      }),{action:"restep-sweep",face:"A",token:held.token,from:[300,0],toward:[300,54],...patch})
+      }),{action:"restep-sweep",face:"A",token:held.token,from:[300,0],toward:[300,360],...patch})
       return result
     }
     for (const patch of [{scope:"expired"},{face:"B"},{paired_preview:true},{token:"expired"}])
@@ -136,7 +136,7 @@ try {
       await stroke(.02)
       assert.deepEqual(await read(),held)
       assert.ok(!actions.slice(probeCount).includes("restep-sweep"))
-      await stroke(.17)
+      await stroke(.48)
     }
     await $("restep-status").filter({hasText:released ? /RE-CLASPED/ : empty ? /Insufficient/ : /HELD/}).waitFor()
     const after = await read()

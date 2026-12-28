@@ -120,7 +120,7 @@ acquire = fn profile ->
   nil = AtRestStorybooking.local(staged_cards, "B", lock_read, nil)
   nil = TheatreStanding.current_turn(staged_cards)
 
-  sweep = %{"token" => lock.token, "face" => "A", "from" => [300, 0], "toward" => [300, 54]}
+  sweep = %{"token" => lock.token, "face" => "A", "from" => [300, 0], "toward" => [300, 360]}
   {:ok, _} = AtRestRestep.sweep(profile.token, staged_cards, holding, lock, sweep)
   next = cards.(profile)
   %{"index" => 1} = TheatreStanding.current_turn(next)
@@ -361,7 +361,7 @@ verify_cr135 =
 
 {:ok, _} = AtRestRestep.regard(issuer.token, cards.(issuer), holding, 17)
 {:ok, lock} = AtRestRestep.lock(issuer.token, cards.(issuer), holding)
-sweep = %{"token" => lock.token, "face" => "A", "from" => [300, 0], "toward" => [300, 54]}
+sweep = %{"token" => lock.token, "face" => "A", "from" => [300, 0], "toward" => [300, 360]}
 {:ok, _} = AtRestRestep.sweep(issuer.token, cards.(issuer), holding, lock, sweep)
 second = cards.(issuer)
 

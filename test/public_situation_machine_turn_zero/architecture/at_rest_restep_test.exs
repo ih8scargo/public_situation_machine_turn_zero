@@ -30,14 +30,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestepTest do
     assert adverse.refusal == equal.refusal
   end
 
-  test "the Monitor sweep starts in the upper band and travels predominantly downward" do
-    assert AtRestRestep.upper_sweep?([300, 60], [302, 120])
-    refute AtRestRestep.upper_sweep?([300, 120], [302, 180])
+  test "the Monitor sweep starts in the upper band and crosses strictly below the equator" do
+    assert AtRestRestep.upper_sweep?([300, 60], [302, 320])
+    assert AtRestRestep.upper_sweep?([300, 0], [300, 360])
+    refute AtRestRestep.upper_sweep?([300, 60], [302, 92])
+    refute AtRestRestep.upper_sweep?([300, 60], [302, 300])
+    refute AtRestRestep.upper_sweep?([300, 120], [302, 320])
     refute AtRestRestep.upper_sweep?([300, 60], [302, 91])
     refute AtRestRestep.upper_sweep?([300, 60], [302, 20])
-    refute AtRestRestep.upper_sweep?([300, 60], [380, 120])
+    refute AtRestRestep.upper_sweep?([0, 60], [380, 320])
     refute AtRestRestep.upper_sweep?([300, 60], [302, 601])
-    refute AtRestRestep.upper_sweep?([300, "60"], [302, 120])
+    refute AtRestRestep.upper_sweep?([300, "60"], [302, 320])
   end
 
   test "AT REST has no material to acquire and refuses missing, stale and reciprocal locks" do
@@ -45,7 +48,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestepTest do
     refute AtRestRestep.synthetic?()
     assert %{prepared: nil, acquired: nil, token: nil} = AtRestRestep.read(cards, nil, nil)
 
-    sweep = %{"token" => "current", "face" => "A", "from" => [300, 60], "toward" => [302, 120]}
+    sweep = %{"token" => "current", "face" => "A", "from" => [300, 60], "toward" => [302, 320]}
     lock = %{token: "current", command: %{}}
 
     assert {:error, _} = AtRestRestep.sweep(nil, cards, nil, nil, sweep)

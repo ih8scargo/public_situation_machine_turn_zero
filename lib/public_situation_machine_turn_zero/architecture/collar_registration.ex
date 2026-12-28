@@ -258,8 +258,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CollarRegistration do
   def ordered_comparison(%{"cupToCollar" => %{"transported" => [a, b, _, d] = section}}, face) do
     fitting = ClaspedSections.valve()
     [lead, valve, upstanding] = fitting.route.addresses
-    [_, exit] = fitting.route.closure_rail
-    direction = unit(sub(fitting.route.toward, exit))
+    [start, exit] = fitting.route.closure_rail
+    terminal = fitting.route.toward
+    direction = unit(sub(terminal, exit))
     normal = unit(cross(sub(b, a), sub(d, a)))
     hit = ProjectioningManifold.incidence(section, exit, direction)
     separation = dot(sub(exit, a), normal)
@@ -283,9 +284,41 @@ defmodule PublicSituationMachineTurnZero.Architecture.CollarRegistration do
           {"finite-comparison", "The ray enters the face. Matched stock and support remain held."}
       end
 
+    lead_direction = unit(sub(exit, start))
+    valve_hit = ProjectioningManifold.incidence(fitting.flap.outline, start, lead_direction)
+    path = Enum.map([start, exit, terminal], point)
+
+    [projected_from, projected_toward] =
+      Enum.map([exit, terminal], &sub(&1, scale(normal, dot(sub(&1, a), normal))))
+
+    projected = Enum.map([projected_from, projected_toward], point)
+
     %{
       "source" => "operating-witness.json#/route/ribbon",
       "addresses" => [lead, valve, upstanding],
+      "valveEntry" => valve_hit && %{valve_hit | point: point.(valve_hit.point)},
+      "lineReturn" => %{
+        "pretending" => %{
+          "points" => path,
+          "return" => Enum.reverse(path),
+          "outgoingExtent" => norm(sub(terminal, exit))
+        },
+        "real" => nil,
+        "projectedControl" => %{
+          "points" => projected,
+          "return" => Enum.reverse(projected),
+          "signedIncidence" =>
+            dot(
+              scale(sub(projected_toward, projected_from), 1 / norm(sub(terminal, exit))),
+              normal
+            ),
+          "planeGap" => dot(sub(projected_from, a), normal)
+        },
+        "reverseDirectionGap" => separation,
+        "oppositeNormalGap" => -separation,
+        "refusal" =>
+          "The REAL Line needs its own authorized originating point and finite receiving joint."
+      },
       "archivedExit" => point.(exit),
       "direction" => ClaspedSections.vector(direction, face),
       "valveSection" => Enum.map(fitting.flap.outline, point),

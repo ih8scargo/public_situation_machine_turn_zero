@@ -176,6 +176,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   def face(n, "A"), do: Map.fetch!(@cards, {n, "here"})
   def face(n, "B"), do: Map.fetch!(@cards, {n, "across"})
 
+  @doc "The elected Card Rail interval and the independent downward NINTH reference."
+  def nav_regard(ordinal, chart) when ordinal in 0..9 and chart in ~w(A B) do
+    card = face(ordinal, chart)
+    first = face(0, chart)
+    last = face(9, chart)
+    [from, toward] = card["probeInterval"]
+    [origin, _] = first["probeInterval"]
+    [_, terminal] = last["probeInterval"]
+    path = hd(card["paths"])
+    sign = &CardRelationings.point(&1, chart)
+    sight = NinthPerch.reciprocal_regard()
+    direction = if chart == "A", do: sight.direction, else: sight.directionB
+
+    %{
+      source: card["filing"],
+      card: card["id"],
+      interval: [from, toward],
+      total: terminal - origin,
+      path: [sign.(hd(path)), sign.(List.last(path))],
+      permanent_stock_length: card["permanentStockLength"],
+      anchored_turn_index: card["anchoredTurnIndex"],
+      cob_course: nil,
+      cob_refusal: "An ordered COB course needs its own signed endpoints and common receiver.",
+      ninth: %{
+        source: sight.source,
+        from: sign.(sight.from),
+        away: sign.(sight.away),
+        toward: sign.(sight.toward),
+        direction: direction
+      }
+    }
+  end
+
   @doc "The continuing owner-local instrument, independently of the elected Motor Card."
   def originating_bar(cards, chart, receiver) when chart in ~w(A B) do
     sign = &CardRelationings.point(&1, chart)

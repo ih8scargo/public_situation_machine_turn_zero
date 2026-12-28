@@ -122,7 +122,7 @@ if AtRestRestep.synthetic?() do
   end
 
   before = snapshot.()
-  swipe = %{"token" => lock.token, "face" => "A", "from" => [300, 0], "toward" => [300, 54]}
+  swipe = %{"token" => lock.token, "face" => "A", "from" => [300, 0], "toward" => [300, 360]}
 
   for change <- [
         %{"face" => "B"},

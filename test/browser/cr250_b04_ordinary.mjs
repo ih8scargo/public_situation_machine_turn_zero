@@ -205,7 +205,7 @@ async function check(profile, charts) {
       assert.match(electedFrame.cells[2].phase, /^elected/)
       assert.equal(electedFrame.cells[2].term, beforeLock.cells[2].term)
       continuation.preparedThenElected = true
-      const nextSweep={token:updated.context.restep.token,face:"A",from:[300,0],toward:[300,54]}
+      const nextSweep={token:updated.context.restep.token,face:"A",from:[300,0],toward:[300,360]}
       const result=await native("restep-sweep",nextSweep)
       continuation.deliberateSweep={turn:result.context.standing.turn,refusal:result.refusal??null,
         exactSameCorners:JSON.stringify(result.context.restep.acquired?.signed_corners)===JSON.stringify(updated.context.restep.elected_line.charts)}

@@ -144,7 +144,7 @@ try {
     const locked = await issuer.send(event, {action: "material-lock"})
     assert.ok(locked.context?.restep?.token, locked.refusal)
     const gesture = {action: "restep-sweep", token: locked.context.restep.token,
-      face: "A", from: [300, 0], toward: [300, 54]}
+      face: "A", from: [300, 0], toward: [300, 360]}
     assert.ok((await issuer.send(event, {...gesture, face: "B"})).refusal)
     const confirmed = await issuer.send(event, gesture)
     assert.equal(confirmed.context?.restep?.acquired?.turn, 2, confirmed.refusal)

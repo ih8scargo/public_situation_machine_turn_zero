@@ -913,7 +913,7 @@ try {
       await docentInput("stand-pause")
       assert.equal(await docent("stand-next").isDisabled(), true)
       const blocked = await send("at-rest-native-iii", {action: "restep-sweep",
-        token: before.restep.token, face: "A", from: [300, 0], toward: [300, 54]})
+        token: before.restep.token, face: "A", from: [300, 0], toward: [300, 360]})
       assert.match(blocked.refusal, /frozen Regarding Stand/)
       assert.equal(blocked.context.standing.turn, 0)
       const foreign = await send("at-rest-docenting-stand", {view: "A", station: 1, source: "other"})
@@ -932,7 +932,7 @@ try {
       await standPanel.locator("[data-docent-stand-status]").getByText(/Elect a native Regard/).waitFor()
       assert.deepEqual((await data()).restep, before.restep)
       const wrongView = await send("at-rest-native-iii", {action:"restep-sweep",
-        token:before.restep.token, face:"B", from:[300,0], toward:[300,54]})
+        token:before.restep.token, face:"B", from:[300,0], toward:[300,360]})
       assert.match(wrongView.refusal, /originating Face/)
       assert.equal(wrongView.context.standing.turn, 0)
       if (await $("understage").getAttribute("open") !== null) {
@@ -955,7 +955,7 @@ try {
     })
     let start = await monitorPoint()
     assert.ok(start, "The top Monitor band has an exposed canvas hit")
-    let finish = {x: start.x, y: start.y + start.height * .17}
+    let finish = {x: start.x, y: start.y + start.height * .48}
     await page.mouse.move(start.x, start.y)
     await page.mouse.down()
     assert.ok(await $("hook").evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.restepContact), "The Monitor has current sweep capture")
@@ -989,13 +989,22 @@ try {
     await canvas.evaluate(el => el.scrollIntoView({block: "center"}))
     start = await monitorPoint()
     assert.ok(start)
-    finish = {x: start.x, y: start.y + start.height * .17}
+    finish = {x: start.x, y: start.y + start.height * .48}
     const refused = await send("at-rest-native-iii", {
       action: "restep-sweep", token: returned.restep.token, face: "A",
       from: [300, 86], toward: [300, 42]
     })
-    assert.match(refused.refusal, /downward from the top/i)
+    assert.match(refused.refusal, /strictly below its equator/i)
     assert.equal(refused.context.standing.turn, 0)
+    for (const y of [92, 300]) {
+      const short = await send("at-rest-native-iii", {
+        action: "restep-sweep", token: returned.restep.token, face: "A",
+        from: [300, 60], toward: [300, y]
+      })
+      assert.match(short.refusal, /strictly below its equator/i)
+      assert.equal(short.context.restep.token, returned.restep.token)
+      assert.equal(short.context.standing.turn, 0)
+    }
     const buttoning = groundwardUpstanding && !isolated && !touch && Boolean(saved)
     const dispatch = async () => {
       if (buttoning) {

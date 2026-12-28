@@ -153,7 +153,7 @@ acquire = fn profile, foreign, current ->
   before = turn.(profile)
   before_foreign = cards.(foreign)
   {:ok, lock} = AtRestRestep.lock(profile.token, cards.(profile), holding)
-  swipe = %{"token" => lock.token, "face" => "A", "from" => [300, 0], "toward" => [300, 54]}
+  swipe = %{"token" => lock.token, "face" => "A", "from" => [300, 0], "toward" => [300, 360]}
   {:error, _} = AtRestRestep.sweep(foreign.token, cards.(foreign), holding, lock, swipe)
 
   {:error, _} =

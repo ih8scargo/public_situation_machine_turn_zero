@@ -153,8 +153,11 @@ export class AtRestEmbodiedCob {
     if (contact.phase === "lifted" && Math.hypot(dx,dy) <= 48 && event.timeStamp - contact.started < 650)
       return this.offer("tap")
     if (contact.phase === "ready" && contact.from[1] <= 108 && dy >= 32 &&
-       dy > Math.abs(dx) && event.timeStamp - contact.started < 650)
-      return this.offer("sweep",[contact.from,toward])
+       dy > Math.abs(dx) && event.timeStamp - contact.started < 650) {
+      if (toward[1] > 300) return this.offer("sweep",[contact.from,toward])
+      this.part("status").textContent = "Sweep from the upper Pad to strictly below its equator."
+      return
+    }
     this.clear()
     this.offer("read")
     this.part("status").textContent = "That contact did not qualify. Lift before a fresh deliberate act."

@@ -177,7 +177,7 @@ paired =
         "token" => lock.token,
         "face" => "A",
         "from" => [300, 0],
-        "toward" => [300, 54]
+        "toward" => [300, 360]
       })
 
     %{"index" => 1, "reciprocalSuccession" => %{"authoredPlacement" => accepted}} =

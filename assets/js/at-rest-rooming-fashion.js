@@ -108,6 +108,18 @@ function reciprocalRows(read, chart) {
   const attachment = read.charts[chart].attachment
   if (attachment?.comparison) {
     const joint = attachment.comparison
+    const entry = joint.valveEntry
+    const line = joint.lineReturn
+    if (entry?.inside && entry.parameter > 0)
+      rows.push(["Finite Valve entry", `${point(entry.point)} · ${extent(entry.parameter)} EX-TENTS · UV ${point(entry.uv)}.`])
+    if (line) {
+      const pretend = line.pretending
+      const control = line.projectedControl
+      rows.push(["PRETENDING Line and REAL Return", `${pair(pretend.points)} · Return ${pair(pretend.return)} · ` +
+        `reverse direction gap ${extent(line.reverseDirectionGap)} EX-TENTS · ${line.refusal}`],
+        ["Projected plane control", `${pair(control.points)} · Return ${pair(control.return)} · ` +
+        `gap ${extent(control.planeGap)} · signed incidence ${extent(control.signedIncidence)}.`])
+    }
     rows.push(["Directed Valve exit → Collar entry", `${joint.archivedExit && point(joint.archivedExit)} · ` +
       `direction ${point(joint.direction)} · incidence ${extent(joint.signedIncidence)} · plane offset ${extent(joint.planeSeparation)} · ` +
       `intersection ${point(joint.intersection)} · ${joint.why} ${joint.supportWhy} ${joint.source}${joint.addresses[1]}.`],

@@ -133,7 +133,7 @@ export class EncompassingCards {
     on("helical","input",()=>{
       if (this.reading?.conjoint) showStation(this.item,this.reading.conjoint)
     })
-    on("card", "change", () => this.elect({ordinal: Number(this.item("card").value)}))
+    on("card", "change", () => this.elect({ordinal: Number(this.item("card").value), travel: "direct"}))
     on("local-reading", "click", () => this.focusLocalReading())
     for (const key of ["bilateral-side", "bilateral-target"])
       on(key, "change", () => this.showBilateral(this.reading?.door_bilateral))
@@ -166,8 +166,8 @@ export class EncompassingCards {
     }
     on("open", "pointerdown", () => { this.focusBeforeOpen = document.activeElement })
     on("open", "click", () => this.entry ? this.close() : this.open())
-    on("back", "click", () => this.elect({ordinal: this.state.ordinal - 1}))
-    on("next", "click", () => this.elect({ordinal: this.state.ordinal + 1}))
+    on("back", "click", () => this.elect({ordinal: this.state.ordinal - 1, travel: "down"}))
+    on("next", "click", () => this.elect({ordinal: this.state.ordinal + 1, travel: "up"}))
     on("mode", "click", () => this.elect({mode: this.state.mode === "thing" ? "pretending" : "thing"}))
     on("reciprocal", "click", () => this.elect({chart: this.state.chart === "A" ? "B" : "A"}))
     on("under", "click", () => this.underside())
@@ -452,7 +452,8 @@ export class EncompassingCards {
       this.roadNav = null
     }
     const token = ++this.token
-    const signed = {...context, ...state, source: card.charts[state.chart], elected: true}
+    const {ordinal, chart, mode} = state
+    const signed = {...context, ordinal, chart, mode, source: card.charts[chart], elected: true}
     if (this.cageRequest) signed.cage = this.cageRequest
     if (Number.isInteger(this.windingStation)) signed.winding = this.windingStation
     if (!this.item("line").open) this.follow = false
@@ -562,6 +563,19 @@ export class EncompassingCards {
     this.item("office").textContent = reading.office
     this.item("standing").textContent = reading.standing
     this.showSquareRelation(reading.square_office_binding)
+    const nav = reading.nav_regard
+    const travel = this.state.travel
+    const downward = travel === "down" || (reading.ordinal === 9 && travel !== "up")
+    const ordered = values => downward ? values.toReversed() : values
+    const movement = travel === "down" ? "DOWN THROUGH" : travel === "up" ? "UP THROUGH" : "Direct Regard"
+    this.item("nav-interval").textContent =
+      `${movement} · ${reading.chart} · ${ordered(nav.interval).map(value => value.toFixed(2)).join(" → ")}` +
+      ` of ${nav.total.toFixed(2)} EX-TENTS · ${ordered(nav.path).map(point).join(" → ")}. ${nav.cob_refusal}`
+    const ninth = nav.ninth
+    this.item("nav-bearing").textContent =
+      `FROM NINTH ${point(ninth.from)} · AWAY FROM TWO ${point(ninth.away)} · TOWARD ZERO ${point(ninth.toward)}` +
+      ` · signed sightline ${point(ninth.direction)}. The Card Rail has its own filed endpoints.`
+    this.item("nav-bearing").hidden = !downward
     this.compareDoorMovement(reading)
     this.showBilateral(reading.door_bilateral)
     this.showCage(reading.cage_addressing)

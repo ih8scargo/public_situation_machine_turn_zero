@@ -148,7 +148,7 @@ steps = if grant == 2, do: [1, 2, 3], else: [1]
     current = cards.(profile)
     {:ok, lock} = AtRestRestep.lock(owner, current, holding)
     current = cards.(profile)
-    swipe = %{"token" => lock.token, "face" => "A", "from" => [300, 0], "toward" => [300, 54]}
+    swipe = %{"token" => lock.token, "face" => "A", "from" => [300, 0], "toward" => [300, 360]}
     sweep = fn -> AtRestRestep.sweep(owner, current, holding, lock, swipe) end
     pre = row.()
     history = lane.()["continuity"] || []

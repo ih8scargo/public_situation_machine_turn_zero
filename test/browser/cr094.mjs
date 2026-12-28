@@ -242,7 +242,7 @@ async function furnish(actor, pivot = 9) {
     assert.equal(await regard(actor,"B"),null)
     assert.deepEqual(await state(),lock)
     await record("immediately before guarded RE-STEP")
-    const sweep = {action:"restep-sweep", token:lock.token, from:[300,0], toward:[300,54]}
+    const sweep = {action:"restep-sweep", token:lock.token, from:[300,0], toward:[300,360]}
     if (isolatedWitness) {
       const moved = await send("at-rest-native-iii", {...sweep, face:"A", paired_preview:[1,0]})
       assert.match(moved.refusal, /no exact election/)
