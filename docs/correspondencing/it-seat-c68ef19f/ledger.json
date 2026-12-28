@@ -1,0 +1,193 @@
+{
+  "groundward_reciprocal": [
+    {
+      "build": "c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5",
+      "input": "pointer",
+      "chart": "A",
+      "options": 10,
+      "landmarks": 29,
+      "cap": 4,
+      "focus": "ninth-course-open",
+      "exactReturn": true
+    },
+    {
+      "build": "c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5",
+      "input": "touch",
+      "chart": "B",
+      "options": 10,
+      "landmarks": 29,
+      "cap": 4,
+      "focus": "ninth-course-open",
+      "exactReturn": true
+    },
+    {
+      "build": "c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5",
+      "input": "keyboard",
+      "chart": "B",
+      "options": 10,
+      "landmarks": 29,
+      "cap": 4,
+      "focus": "ninth-course-open",
+      "exactReturn": true
+    },
+    {
+      "build": "c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5",
+      "input": "pointer",
+      "chart": "A",
+      "reciprocalRoomings": [
+        "ROOMING/01",
+        "ROOMING/05"
+      ],
+      "exactReturn": true
+    },
+    {
+      "build": "c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5",
+      "input": "touch",
+      "chart": "B",
+      "reciprocalRoomings": [
+        "ROOMING/01",
+        "ROOMING/05"
+      ],
+      "exactReturn": true
+    },
+    {
+      "build": "c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5",
+      "input": "keyboard",
+      "chart": "B",
+      "reciprocalRoomings": [
+        "ROOMING/01",
+        "ROOMING/05"
+      ],
+      "exactReturn": true
+    }
+  ],
+  "eight_roomings": [
+    {
+      "build": "c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5",
+      "input": "pointer",
+      "first": "A",
+      "width": 1440,
+      "rooms": [
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04",
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08"
+      ],
+      "opening": "rooming:pretend/01/pocketing/01",
+      "unsupportedDoors": 7,
+      "wrongRoomRefused": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "exactViewReturn": true,
+      "receipt": null
+    },
+    {
+      "build": "c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5",
+      "input": "touch",
+      "first": "B",
+      "width": 390,
+      "rooms": [
+        "ROOMING/08",
+        "ROOMING/07",
+        "ROOMING/06",
+        "ROOMING/05",
+        "ROOMING/04",
+        "ROOMING/03",
+        "ROOMING/02",
+        "ROOMING/01"
+      ],
+      "opening": "rooming:pretend/01/pocketing/01",
+      "unsupportedDoors": 7,
+      "wrongRoomRefused": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "exactViewReturn": true,
+      "receipt": null
+    },
+    {
+      "build": "c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5",
+      "input": "pointer",
+      "first": "B",
+      "width": 900,
+      "rooms": [
+        "ROOMING/08",
+        "ROOMING/07",
+        "ROOMING/06",
+        "ROOMING/05",
+        "ROOMING/04",
+        "ROOMING/03",
+        "ROOMING/02",
+        "ROOMING/01"
+      ],
+      "opening": "rooming:pretend/01/pocketing/01",
+      "unsupportedDoors": 7,
+      "wrongRoomRefused": true,
+      "staleRefused": true,
+      "foreignRefused": true,
+      "exactViewReturn": true,
+      "receipt": null
+    }
+  ],
+  "register_standing_isolated_retry": [
+    {
+      "build": "c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5",
+      "input": "pointer",
+      "chart": "A",
+      "width": 1440,
+      "cards": [
+        2,
+        5,
+        9
+      ],
+      "signedBodyPoints": 9,
+      "firstMissing": "fitted TENTH corners",
+      "exactReturn": true,
+      "staleAndForeignRefused": true
+    },
+    {
+      "build": "c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5",
+      "input": "touch",
+      "chart": "B",
+      "width": 390,
+      "cards": [
+        2,
+        5,
+        9
+      ],
+      "signedBodyPoints": 9,
+      "firstMissing": "fitted TENTH corners",
+      "exactReturn": true,
+      "staleAndForeignRefused": true
+    },
+    {
+      "build": "c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5",
+      "input": "keyboard",
+      "chart": "A",
+      "width": 900,
+      "cards": [
+        2,
+        5,
+        9
+      ],
+      "signedBodyPoints": 9,
+      "firstMissing": "fitted TENTH corners",
+      "exactReturn": true,
+      "staleAndForeignRefused": true
+    },
+    {
+      "build": "c68ef19fe1fbf84aa031ea7b75e238ba33d7cfb5",
+      "ordinaryOwnSuccessor": true,
+      "firstReceiptRetained": true,
+      "turn": 0
+    }
+  ],
+  "recursive_cards_return": {
+    "wide": "state restored, focus BODY",
+    "phone": "state restored, focus BODY",
+    "square": "state restored, focus BODY"
+  }
+}
