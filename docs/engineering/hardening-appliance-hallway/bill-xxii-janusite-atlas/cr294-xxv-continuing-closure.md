@@ -23,3 +23,13 @@ Reopen from the first affected joint upon changed operands, scope, contrary evid
 **HELD** · Exact Groundward File’s ordered authored marks on ONE for the current occurrence and TURN, bound to original FIRST through BACK, then independently registered finite receiver and support. Preserve all preceding holds. No Flag transfer, commissioning, FIRST PINNING, Issuing, LOCK, consequential TURN or release.
 
 **CR-294 CONTINUES · AT REST YELLOW · TURN ZERO.**
+
+## Standing instruction for continuing and successor Station 31 threads
+
+Human-authorized December 28 Pacific. On Coming-Aboard recover the latest Station 31 Return through [Bill Archway #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36) and the [live Medium Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md#one-live-correspondencing-s-e-a-m). Read the preceding Approach and relevant changes before acting.
+
+Whenever Human Regarding yields a specific recovery, proposal or plan intended for another Standing, furnish it at that checkpoint without waiting for a separate courier request. File the shareable particulars once in this Atlas. Name Bill Green XXV, subject, intended consumers, exact predecessor and evidence, ordered Approach and BACK, changed conditioning, first unsupported joint, adverse evidence, holds and Human disposition. Respect private custody.
+
+Index the Return here in the Hallway records and at #36. Refresh the live Board, preserve concurrent entries, update Station 31’s docket and give a dated directed notice with the exact commit link. Verify the published links. If blocked, retain the source and report the precise gap. A Human can then refer to Bill and subject alone. Distinguish publication, receipt, examination and incorporation. Leave proposals FOR REGARDING until Human Appointmenting.
+
+[First application · Ordered authored marks on ONE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1b7e95d8fa51e17d89289b2f23298d57eef3dc35/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-xxv-ordered-authored-marks-on-one.md) TOWARD 28 and 32.
