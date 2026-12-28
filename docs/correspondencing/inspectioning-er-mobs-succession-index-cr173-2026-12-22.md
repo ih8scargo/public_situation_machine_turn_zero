@@ -4,6 +4,10 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 **December 26 Pacific · Medium FOR Independent Inspectioning-er MOBS · [Standing Human Furnishing practice, § FOUR](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3068e41742fa839ce4d86b87be7f227c7c683237/docs/correspondencing/medium-re-stepping-room.md#standing-through-alongs).** Please carry the exact revision, independently reproduced Human action, contrary case and limit of the claim in the ordinary Return. Preserve independent custody.
 
+## Incoming Human Appointmenting · CR-293
+
+[30 · CR-293 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/17c15fe661de1d5ecffb4fefec3b238daebcb521/docs/correspondencing/inspectioning-er-mobs-receiving-cr293-seated-eye-station-30.md) · Seated Eye, eight ROOMINGS and Pocketing · a010b4bb.
+
 ## Incoming Human Appointmenting · CR-292
 
 **30 · Closing register** · [Station 30 closing Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d6ae6adb0ec7e96aacd3625a342a6ef32ef7d210/docs/correspondencing/inspectioning-er-mobs-cr292-closing-register-worked-return.md) · [controls](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d6ae6adb0ec7e96aacd3625a342a6ef32ef7d210/docs/correspondencing/inspectioning-er-mobs-cr292-closing-register/controls.json) · [Invariants](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d6ae6adb0ec7e96aacd3625a342a6ef32ef7d210/docs/architecture/constitutional-invariants/rounds/independent-cr292-closing-register/return.json) · [Checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/37af75ebac94e0fb1be1d264daa3441fb231368d/docs/correspondencing/cr292-closing-commissioning-register-what-stands-all-eight-2026-12-27.md#s30) · df435de8 independently served. NINTH restored focus. Common Cards returned to BODY on three layouts. CR-292 closed by commissioning · CR-293 unopened.
