@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1250 1100" role="img" aria-labelledby="title desc">
+<title id="title">Groundward SIX plus SIX, signed CAP rows and reciprocal ROOMINGS</title>
+<desc id="desc">Two signed plans show the candidate ground squares and separate surveyed envelope. Elevation compares the four equal CAP heights and the inclined FOUR. Sections distinguish the Ribbon axis from Seat yaw.</desc>
+<style>text{font:14px sans-serif;fill:#1b3530}.title{font:bold 30px sans-serif}.head{font:bold 19px sans-serif}.sub{font:13px sans-serif;fill:#3e574b}.small{font:12px sans-serif}.ground{fill:#e1ebdf;stroke:#345d49;stroke-width:1.5}.bounds{fill:none;stroke:#846246;stroke-dasharray:6 4}.six{fill:none;stroke:#6f784a;stroke-dasharray:3 4}.four{fill:none;stroke:#1f6b5b;stroke-width:2}.eye{fill:none;stroke:#926123;stroke-width:1.8}.door{fill:none;stroke:#9c3649;stroke-width:3}.axis{fill:none;stroke:#6c8378;stroke-dasharray:3 4}.native{fill:none;stroke:#254e68;stroke-width:2}.tilt{fill:none;stroke:#936843;stroke-width:2}.miss{fill:none;stroke:#9c3649;stroke-dasharray:3 3}.call{font:bold 13px sans-serif;fill:#7f2f3a}</style>
+<rect width="1250" height="1100" fill="#f5f1e6"/>
+<text x="43.00" y="54.00" class="title">Groundward SIX + SIX · FOUR · reciprocal ROOMINGS</text>
+<text x="43.00" y="79.00" class="sub">Bill Green XXVI · Station 25 · A-first · AT REST YELLOW · TURN ZERO</text>
+<text x="43.00" y="103.00" class="sub">Candidate ground squares, fixed envelopes, CAP elevations and signed finite Door comparisons.</text>
+<text x="55.00" y="140.00" class="head">A plan · +X right / +Z up</text>
+<polyline points="172.00,524.00 358.00,524.00 358.00,338.00 172.00,338.00 172.00,524.00" class="ground"/>
+<polyline points="172.00,338.00 358.00,338.00 358.00,152.00 172.00,152.00 172.00,338.00" class="ground"/>
+<polyline points="187.50,539.50 435.50,539.50 435.50,291.50 187.50,291.50 187.50,539.50" class="bounds"/>
+<polyline points="218.50,508.50 404.50,508.50 404.50,322.50 218.50,322.50 218.50,508.50" class="six"/>
+<polyline points="203.00,369.00 327.00,369.00 327.00,493.00 203.00,493.00 203.00,369.00" class="four"/>
+<polyline points="311.50,431.00 310.61,421.93 307.96,413.21 303.66,405.17 297.88,398.12 290.83,392.34 282.79,388.04 274.07,385.39 265.00,384.50 255.93,385.39 247.21,388.04 239.17,392.34 232.12,398.12 226.34,405.17 222.04,413.21 219.39,421.93 218.50,431.00 219.39,440.07 222.04,448.79 226.34,456.83 232.12,463.88 239.17,469.66 247.21,473.96 255.93,476.61 265.00,477.50 274.07,476.61 282.79,473.96 290.83,469.66 297.88,463.88 303.66,456.83 307.96,448.79 310.61,440.07 311.50,431.00" class="axis"/>
+<polyline points="358.00,338.00 172.00,338.00" class="native"/>
+<polyline points="367.12,330.62 383.61,350.78" class="native"/>
+<polyline points="265.00,431.00 435.50,291.50" class="eye"/>
+<circle cx="435.50" cy="291.50" r="4" fill="#963849"/>
+<text x="442.50" y="287.50" class="small">01 shell</text>
+<polyline points="192.71,554.61 171.52,539.47" class="door"/>
+<polyline points="265.00,431.00 187.50,539.50" class="eye"/>
+<circle cx="187.50" cy="539.50" r="4" fill="#963849"/>
+<text x="194.50" y="535.50" class="small">05 shell</text>
+<circle cx="265.00" cy="431.00" r="4" fill="#244d63"/>
+<text x="269.00" y="446.00" class="small">H</text>
+<circle cx="311.50" cy="415.50" r="4" fill="#244d63"/>
+<text x="317.50" y="408.50" class="small">M</text>
+<circle cx="358.00" cy="400.00" r="4" fill="#244d63"/>
+<text x="365.00" y="413.00" class="small">T plan</text>
+<circle cx="265.00" cy="338.00" r="4" fill="#244d63"/>
+<text x="272.00" y="331.00" class="small">candidate common center</text>
+<text x="123.00" y="204.00" class="small">NEXT</text>
+<text x="130.00" y="388.00" class="small">HERE</text>
+<text x="55.00" y="566.00" class="small">Solid green · Groundward FOUR. Dashed · fixed SIX and EIGHT envelopes.</text>
+<text x="55.00" y="589.00" class="call">M exchanges the shell cuts. The transformed Door centers miss by 2.795849474.</text>
+<text x="650.00" y="140.00" class="head">B plan · +X′ right / +Y′ up</text>
+<polyline points="767.00,524.00 953.00,524.00 953.00,338.00 767.00,338.00 767.00,524.00" class="ground"/>
+<polyline points="767.00,338.00 953.00,338.00 953.00,152.00 767.00,152.00 767.00,338.00" class="ground"/>
+<polyline points="782.50,539.50 1030.50,539.50 1030.50,291.50 782.50,291.50 782.50,539.50" class="bounds"/>
+<polyline points="813.50,508.50 999.50,508.50 999.50,322.50 813.50,322.50 813.50,508.50" class="six"/>
+<polyline points="798.00,369.00 922.00,369.00 922.00,493.00 798.00,493.00 798.00,369.00" class="four"/>
+<polyline points="906.50,431.00 905.61,421.93 902.96,413.21 898.66,405.17 892.88,398.12 885.83,392.34 877.79,388.04 869.07,385.39 860.00,384.50 850.93,385.39 842.21,388.04 834.17,392.34 827.12,398.12 821.34,405.17 817.04,413.21 814.39,421.93 813.50,431.00 814.39,440.07 817.04,448.79 821.34,456.83 827.12,463.88 834.17,469.66 842.21,473.96 850.93,476.61 860.00,477.50 869.07,476.61 877.79,473.96 885.83,469.66 892.88,463.88 898.66,456.83 902.96,448.79 905.61,440.07 906.50,431.00" class="axis"/>
+<polyline points="953.00,338.00 767.00,338.00" class="native"/>
+<polyline points="962.12,330.62 978.61,350.78" class="native"/>
+<polyline points="860.00,431.00 1030.50,291.50" class="eye"/>
+<circle cx="1030.50" cy="291.50" r="4" fill="#963849"/>
+<text x="1037.50" y="287.50" class="small">01 shell</text>
+<polyline points="787.71,554.61 766.52,539.47" class="door"/>
+<polyline points="860.00,431.00 782.50,539.50" class="eye"/>
+<circle cx="782.50" cy="539.50" r="4" fill="#963849"/>
+<text x="789.50" y="535.50" class="small">05 shell</text>
+<circle cx="860.00" cy="431.00" r="4" fill="#244d63"/>
+<text x="864.00" y="446.00" class="small">H</text>
+<circle cx="906.50" cy="415.50" r="4" fill="#244d63"/>
+<text x="912.50" y="408.50" class="small">M</text>
+<circle cx="953.00" cy="400.00" r="4" fill="#244d63"/>
+<text x="960.00" y="413.00" class="small">T plan</text>
+<circle cx="860.00" cy="338.00" r="4" fill="#244d63"/>
+<text x="867.00" y="331.00" class="small">candidate common center</text>
+<text x="718.00" y="204.00" class="small">NEXT</text>
+<text x="725.00" y="388.00" class="small">HERE</text>
+<text x="650.00" y="566.00" class="small">Solid green · Groundward FOUR. Dashed · fixed SIX and EIGHT envelopes.</text>
+<text x="650.00" y="589.00" class="call">M exchanges the shell cuts. The transformed Door centers miss by 2.795849474.</text>
+<text x="55.00" y="645.00" class="head">A depth section · the CAP shares an elevation with inclined FOUR CENTER</text>
+<polyline points="145.00,929.00 145.00,780.25" class="axis"/>
+<polyline points="153.40,929.00 153.40,780.25" class="axis"/>
+<polyline points="145.00,780.25 153.40,780.25" class="native"/>
+<polyline points="88.41,867.47 569.09,693.03" class="tilt"/>
+<polyline points="145.00,780.25 328.75,780.25" class="miss"/>
+<circle cx="328.75" cy="780.25" r="4" fill="#963849"/>
+<circle cx="201.00" cy="790.45" r="4" fill="#276b57"/>
+<circle cx="621.00" cy="929.00" r="4" fill="#274a6d"/>
+<text x="115.00" y="771.25" class="small">CAP 1.750</text>
+<text x="336.75" y="772.25" class="small">Inclined FOUR center</text>
+<text x="208.00" y="809.45" class="small">Common Eye</text>
+<text x="561.00" y="949.00" class="small">Groundward common-center candidate</text>
+<text x="55.00" y="990.00" class="small">CAP A elevation +1.750. The equivalent B heights lie at Z′=−1.350.</text>
+<text x="55.00" y="1011.00" class="small">Ordered top and foot coordinates use C once. The actual 4↔4 owner join is unset.</text>
+<text x="55.00" y="1032.00" class="call">CAP→inclined center separates by 1.2525–1.3125 in A depth and B Y′.</text>
+<text x="657.00" y="645.00" class="head">A section frames · Ribbon 24, 27, 30</text>
+<polyline points="680.20,770.80 725.80,770.80 725.80,763.20 680.20,763.20 680.20,770.80" class="native"/>
+<polyline points="680.20,770.80 725.80,770.80 725.80,763.20 680.20,763.20 680.20,770.80" class="miss"/>
+<circle cx="703.00" cy="767.00" r="3" fill="#406544"/>
+<text x="675.00" y="824.00" class="small">snail:coil/24</text>
+<text x="666.00" y="845.00" class="small">0.120 × 0.020000</text>
+<polyline points="869.20,770.80 914.80,770.80 914.80,763.20 869.20,763.20 869.20,770.80" class="native"/>
+<polyline points="895.80,789.80 895.80,744.20 888.20,744.20 888.20,789.80 895.80,789.80" class="miss"/>
+<circle cx="892.00" cy="767.00" r="3" fill="#406544"/>
+<text x="864.00" y="824.00" class="small">snail:coil/27</text>
+<text x="855.00" y="845.00" class="small">0.120 × 0.020000</text>
+<polyline points="1060.20,770.80 1105.80,770.80 1105.80,763.20 1060.20,763.20 1060.20,770.80" class="native"/>
+<polyline points="1105.80,763.20 1060.20,763.20 1060.20,770.80 1105.80,770.80 1105.80,763.20" class="miss"/>
+<circle cx="1083.00" cy="767.00" r="3" fill="#406544"/>
+<text x="1055.00" y="824.00" class="small">snail:coil/30</text>
+<text x="1046.00" y="845.00" class="small">0.120 × 0.020000</text>
+<text x="657.00" y="872.00" class="small">Blue · filed section. Dashed · one local test sense around its filed normal.</text>
+<text x="657.00" y="896.00" class="small">The opposite sense and reverse preserve the same centerline.</text>
+<text x="657.00" y="934.00" class="small">Plan bearing span 9.508437303° from +X toward +Z.</text>
+<text x="657.00" y="956.00" class="call">Seat half-turn brings 24 to a center 4.432349213 EX-TENTS from filed 30.</text>
+<text x="657.00" y="981.00" class="small">No same-course mounted receiver or occupied transfer at 30.</text>
+<text x="657.00" y="1005.00" class="small">Independent Pan 24 remains at its own refused native contact.</text>
+</svg>
