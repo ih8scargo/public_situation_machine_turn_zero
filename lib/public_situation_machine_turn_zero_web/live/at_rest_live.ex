@@ -4861,8 +4861,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
       {"bind", nil, %{} = source} ->
         case gallery_file_read(socket, frame, gallery, source, nil) do
-          %{placement: %{source: registered}} = result ->
-            next = Map.put(bindings, key, {source, registered})
+          {result, binding} ->
+            next = Map.put(bindings, key, {source, binding})
             {result, assign(socket, :gallery_files, next)}
 
           refusal ->
@@ -4898,7 +4898,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     with %{files: %{comparison: %{status: "registered"} = exact}} <-
            current_groundward_registration(socket, source),
-         true <- is_nil(retained) or exact == retained,
+         true <- is_nil(retained) or exact == retained.registered,
          %{} = placement <- AtRestGalleryFile.placement(frame, gallery, exact) do
       filing =
         case Grounding.pocketing_offer(
@@ -4912,15 +4912,22 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           {:error, reason} -> reason
         end
 
-      %{
+      current =
+        AtRestGalleryNav.mark_binding(socket.assigns.cards, source, holding, frame, placement, context)
+
+      binding = retained || %{registered: exact, marks: current}
+
+      result = %{
         placement: placement,
         label: source["descriptor"]["label"],
-        marks: AtRestGalleryNav.ordered_marks(socket.assigns.cards, source, holding, frame.first.source),
+        marks: AtRestGalleryNav.recover_marks(current, binding.marks),
         retained: true,
         issuing: "NIL. This proposed address has no qualified native Issuing receipt.",
         confirmation: gallery_confirmation(socket.assigns, frame, placement),
         filing: filing
       }
+
+      if retained, do: result, else: {result, binding}
     else
       _ ->
         gallery_file_refusal(

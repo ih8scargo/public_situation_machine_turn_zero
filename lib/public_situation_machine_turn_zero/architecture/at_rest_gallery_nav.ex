@@ -57,16 +57,67 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryNav do
     }
   end
 
-  def ordered_marks(cards, exact, holding, pocket) do
+  # Keep the binding on the socket. A replay can reproduce both the text and
+  # termOrder, so neither replaces the original record and local generation.
+  def mark_binding(cards, source, holding, frame, placement, context) do
+    touch = get_in(cards, ~w(inaugural_coming_aboard firstTouch))
+    turn = get_in(TheatreStanding.current_turn(cards), ["index"]) || 0
+    parent = get_in(cards, ~w(piece id))
+
+    region = %{
+      "holding" => holding,
+      "pocket" => frame.first.source,
+      "predecessor" => parent,
+      "turn" => turn
+    }
+
+    with %{generation: generation, scope: scope, receiver_revision: [_, _, sequence, _]}
+         when is_integer(generation) and not is_nil(scope) <- context,
+         true <- sequence == cards["sequence"],
+         %{"descriptor" => %{"revision" => revision}, "path" => path}
+         when not is_nil(revision) and is_list(path) <- source,
+         %{status: "registered", revision: ^revision} <- placement.source,
+         %{"holding" => ^holding, "occasion" => occasion} when not is_nil(occasion) <- touch,
+         true <- occasion == frame.occasion and context.standing.turn == turn,
+         nil <- get_in(cards, ~w(inaugural_coming_aboard firstTouchRelease)),
+         true <- placement.original_point == frame.first.center,
+         true <- placement.original_chart == frame.chart,
+         %{} = record <- ordered_marks(cards, source, region) do
+      %{
+        record: record,
+        first: touch,
+        door: frame.door,
+        source: source,
+        placement:
+          Map.take(placement, [:source, :original_chart, :original_point, :original_outline]),
+        region: region,
+        sequence: cards["sequence"],
+        session: Map.take(context, [:scope, :generation, :receiver_revision])
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  def recover_marks(%{record: record} = current, retained) when current === retained do
+    Map.merge(record, %{back: Enum.reverse(record.forward), positions: nil})
+  end
+
+  def recover_marks(_, _), do: nil
+
+  defp ordered_marks(cards, exact, region) do
     draft = FurnishingSurface.read(cards)
 
     with %{
            "source" => ^exact,
-           "region" => %{"holding" => ^holding, "pocket" => ^pocket},
+           "region" => ^region,
+           "termOrder" => %{"count" => serial, "digest" => digest} = order,
            "marks" => marks,
            "revision" => term,
            "count" => count
          } <- draft["authoredMarks"],
+         true <- draft["draftRegion"] == region and draft["draftSource"] == exact,
+         true <- is_integer(serial) and serial > 0 and is_binary(digest) and digest != "",
          true <- is_list(marks) and is_integer(count) and count > 0 and count == length(marks),
          true <-
            Enum.with_index(marks, 1)
@@ -74,14 +125,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryNav do
              {%{"address" => index, "cumulativeCount" => index, "identity" => id, "mark" => ch},
               index}
              when is_binary(id) and is_binary(ch) ->
-               String.length(ch) == 1
+               id != "" and String.length(ch) == 1
 
              _ ->
                false
            end),
          true <- length(Enum.uniq_by(marks, & &1["identity"])) == count,
-         ^term <- FurnishingSurface.digest(Enum.map_join(marks, & &1["mark"])) do
-      %{count: count, term: term, ordered_addresses: Enum.map(marks, & &1["address"])}
+         true <-
+           is_binary(draft["text"]) and
+             Enum.map(marks, & &1["mark"]) == String.graphemes(draft["text"]),
+         ^term <- FurnishingSurface.digest(draft["text"]) do
+      %{
+        count: count,
+        term: term,
+        order: order,
+        forward: Enum.map(marks, &Map.take(&1, ~w(identity address cumulativeCount mark))),
+        ordered_addresses: Enum.map(marks, & &1["address"])
+      }
     else
       _ -> nil
     end
@@ -112,6 +172,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryNav do
 
     %{
       halves: halves,
+      forward: chain,
       available: if(chain, do: Enum.sum(Enum.map(halves, & &1.extent))),
       bend: bend(chain),
       chord: if(chain, do: norm(sub(List.last(chain), hd(chain)))),

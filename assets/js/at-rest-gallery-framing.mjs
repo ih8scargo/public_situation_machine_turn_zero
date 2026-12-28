@@ -113,12 +113,17 @@ export function galleryFraming(regard) {
   const navStatus = tag("p")
   navStatus.dataset.navStatus = ""
   const navLandings = tag("p")
+  const order = tag("details")
+  const visits = tag("p")
+  const identities = tag("ol")
+  identities.style.overflowWrap = "anywhere"
+  order.append(tag("summary", "Authored marks on ONE and BACK"), visits, identities)
   const navOutline = tag("p")
   navOutline.dataset.navOutline = ""
   const before = button("BEFORE · retained ceiling", () => restoreNav("BEFORE · retained ceiling."))
   const withhold = button("Withhold NAV-STEP", () => restoreNav("NAV-STEP withheld. ONE and its Purchase retained."))
   const reclasp = button("Dry re-clasp NAV-STEP", () => restoreNav("NAV-STEP dry re-clasped at BEFORE."))
-  nav.append(tag("summary", "Ceiling, Floor and NAV-STEPPING"), navOutline, navGeometry, navLandings, navPurchase,
+  nav.append(tag("summary", "Ceiling, Floor and NAV-STEPPING"), navOutline, order, navGeometry, navLandings, navPurchase,
     before,
     button("Try NAV-STEP · prepared TURN ONE", () => tryNav("within")),
     button("Try NAV-STEP · prepared TURN TWO", () => tryNav("along")),
@@ -283,6 +288,17 @@ export function galleryFraming(regard) {
       `${landing.name} · ${landing.outline.map(point).join(" → ")}`).join(" / ") + ". Filed comparison · fitted interlock NIL."
     navPurchase.textContent = p.halves.map(half => `${half.office} ${number(half.extent)} · ${half.endpoints?.map(point).join(" → ") ?? "NIL"}`).join(" / ") +
       `. Prepared ONE ${number(p.available)} · chord ${number(p.chord)} · bend ${number(p.bend)}° · reservation per new Pocketing ${number(p.reservation_per_new_pocketing)}. Pointing-able Thing · prepared ${point(n.pointing.prepared)} · actual ${point(n.pointing.actual)}. Actual payout, securing and debit NIL.`
+    const marks = file?.marks
+    identities.replaceChildren()
+    visits.textContent = "Order withheld. Recover the original authored File, FIRST, TURN and signed ONE."
+    if (marks) {
+      const path = rows => rows.map(row => row.address).join(" → ")
+      const legs = points => points?.map(point).join(" → ") ?? "NIL"
+      visits.textContent = `ONE ${path(marks.forward)} · BACK ${path(marks.back)}. Prepared COB then Human ${legs(p.inverse)} · BACK ${legs(p.forward)}. Mark positions NIL.`
+      for (const row of marks.forward) {
+        identities.append(tag("li", `${JSON.stringify(row.mark)} · cumulative ${row.cumulativeCount} · identity ${row.identity}`))
+      }
+    }
     const outline = file?.placement?.outline_incidence
     navOutline.textContent = outline
       ? `Surveyed ONE trial · finite segment ${outline.segment_receives ? "HIT" : "MISS"} · extended outline ${outline.extension_receives ? "HIT" : "MISS"} · first failed corner ${outline.first_miss == null ? "NIL" : outline.first_miss + 1}. Ordered extension parameters and signed margins ${outline.rays.map(ray => point([ray.parameter, ray.edge_margin])).join(" / ")}. Clipped receiver UV ${outline.clipped_uv?.map(point).join(" → ") || "NIL"}. Authored mark order ${file.marks ? file.marks.ordered_addresses.join(", ") : "NIL"}.`
