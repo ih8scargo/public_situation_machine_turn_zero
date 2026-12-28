@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Eye Bar Glass · 7a75a51b and 6bfeb02a replay and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/68df53c36fc4b566c9ea5d6a597e8dcafb9ee038/docs/correspondencing/it-work-mobs-cr293-eye-bar-glass-runtime-2026-12-28.md). /05 retains /01 FIRST without borrowing it. SECOND focus remains on BODY. SOUNDING held.
+
 December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Pre-referencing · 6bfeb02a and 81cf3271 replay and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7f58fd17aa1bac08a022ff08f1e70ea16a8d6771/docs/correspondencing/it-work-mobs-cr293-pre-referencing-runtime-2026-12-28.md). Scrolled File Return passes. Confirmed SECOND leaves focus on BODY on both builds. File-to-angle NIL. SOUNDING held.
 
 December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Agar · 81cf3271 and a010b4bb replay, four views and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4b05eba547d0f6b737a04beea8567441e729e543/docs/correspondencing/it-work-mobs-cr293-agar-runtime-2026-12-28.md). All eight surveyed. Phone race guarded, Motor Cards focus restored. Physical YT and File joins remain open. SOUNDING held.
