@@ -1,3 +1,5 @@
+import {drawbridgeCourse} from "./at-rest-drawbridge.mjs"
+
 const courses = new WeakMap()
 const two = "ROOMING/02"
 const five = "ROOMING/05"
@@ -76,7 +78,8 @@ function mount(host, binding) {
   })
   const controls = [start, next, withhold, back, sampleCamera]
   const roundabout = roundaboutCourse()
-  box.replaceChildren(...controls, status, sample, roundabout.host, report, residuals, detail)
+  const drawbridge = drawbridgeCourse()
+  box.replaceChildren(...controls, status, sample, roundabout.host, drawbridge.host, report, residuals, detail)
 
   function returnTwo(close) {
     if (latest.commands.pending()) return
@@ -121,6 +124,7 @@ function mount(host, binding) {
     next.disabled = !packet || index < 0 || index >= packet.sequence.length - 1 ||
       packet.sequence[index] !== latest.door
     roundabout.update(packet, latest)
+    drawbridge.update(latest, packet != null)
     if (!packet) return
     const scene = packet.charts[latest.chart]
     const row = scene.tuple[latest.door]
@@ -172,7 +176,10 @@ function mount(host, binding) {
 
   host.ontoggle = () => {
     if (host.open) load()
-    else roundabout.clear()
+    else {
+      roundabout.clear()
+      drawbridge.reset()
+    }
   }
   function reset() {
     packet = request = startFromTwo = target = finish = null
@@ -295,6 +302,7 @@ function roundaboutCourse() {
     sight.replaceChildren(
       tag("p", `${course.source} · comparison ray (${point(ray.origin)}) → (${point(center.point)}). Aperture depth ${ray.aperture_depth == null ? "NIL" : number(ray.aperture_depth)}, ${ray.inside_aperture ? "inside footprint" : "no inside cut"}.`),
       samples,
+      tag("p", `Separate finite Table stock · ${ray.samples.filter(sample => sample.table_stock).length} of ${count} intersect · ${ray.samples.flatMap(sample => sample.table_stock ? [point(sample.table_stock.interval)] : []).join(" / ") || "no interval"}.`),
       tag("p", `Signed depth of Valve exit, Cup, Collar and four transported Cloth corners · ${point(ray.cloth_depths)}.`),
       tag("p", `Prepared COB mark (${point(current.cob.mark)}) · signed Camera-course depth ${number(current.cob.signed_depth)} · lateral residual ${number(current.cob.residual)}. Same-occurrence Netting and Macaroni Tunnel join NIL.`)
     )
@@ -312,7 +320,7 @@ function roundaboutCourse() {
       ordered
     )
     const filed = scene.stations.find(item => String(item.station) === station.control.value)
-    registered.textContent = `Station ${filed.station} · ${filed.id} · sample ${filed.sample}, bearing ${filed.bearing}° · helical UP ${filed.helical_up} · trial UP ${number(filed.signed_up)} · filed Letter ${filed.letter}. Reference (${point(filed.reference)}) → trial (${point(filed.trial)}).`
+    registered.textContent = `Station ${filed.station} · ${filed.id} · sample ${filed.sample}, relative bearing ${filed.bearing}° · filed plan bearing ${filed.plan_bearing}° · helical UP ${filed.helical_up} · trial UP ${number(filed.signed_up)} · filed Letter ${filed.letter}. Reference (${point(filed.reference)}) → trial (${point(filed.trial)}).`
     if (!letter.control.options.length) {
       for (const item of scene.letters) {
         const option = tag("option", [item.id, item.letter || item.glyph].filter(Boolean).join(" · "))

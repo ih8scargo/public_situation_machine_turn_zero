@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestWaterTable,
     AtRestFoldedSquare,
     AtRestDeflectioning,
+    AtRestDrawbridge,
     AtRestGalleryCourse,
     AtRestElevationings,
     AtRestInauguralHolding,
@@ -1167,6 +1168,20 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       {:reply, %{elevationings: elevationings}, socket}
     else
       _ -> {:reply, %{refusal: "Recover the signed ROOMING and a bounded PRETEND hinge address."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-drawbridge", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+    %{cards: cards, owner: owner, holding: holding} = socket.assigns
+
+    with :recognized <- socket.assigns.identity,
+         %{} = gallery <- seated_rooming(socket, params),
+         {:ok, reading} <- AtRestDrawbridge.read(cards, owner, holding, gallery, params) do
+      {:reply, %{drawbridge: reading}, socket}
+    else
+      {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
+      _ -> {:reply, %{refusal: "Recover the signed ROOMING, source and current Holding."}, socket}
     end
   end
 

@@ -129,7 +129,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoundaboutGallery do
           end)
           |> Enum.sort_by(&hd(&1.interval))
 
-        %{point: sign.(target), depth: dot(sub(target, origin), forward), cuts: cuts}
+        table = SeatBackCap.read_stock(origin, target, "cb:table")
+
+        table =
+          if table && table.length > 1.0e-9,
+            do: %{interval: table.interval, faces: table.charts[chart].forward}
+
+        %{
+          point: sign.(target),
+          depth: dot(sub(target, origin), forward),
+          cuts: cuts,
+          table_stock: table
+        }
       end)
 
     visible = Enum.count(samples, &(&1.depth > 0 and &1.cuts == []))
@@ -261,7 +272,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoundaboutGallery do
     }
   end
 
-  defp stations(chart) do
+  def stations(chart) do
     body = AtRestBendingableOne.references(chart)
     frame = AtRestFiveStations.read(chart, body.hips, %{}, nil)
 
@@ -269,6 +280,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRoundaboutGallery do
       Map.merge(Map.take(row, [:station, :id, :reference, :trial, :signed_up]), %{
         sample: sample,
         bearing: bearing,
+        plan_bearing: bearing - 90,
         helical_up: helix,
         letter: letter,
         detent: nil

@@ -4618,6 +4618,23 @@ class Aperture {
       }, reply),
       navigate: (door, focus) => this.readRooming(door, focus),
       pending: () => Boolean(this.roomingRequest),
+      touch: this.context?.native_iii?.first_touch,
+      drawbridge: (data, callback) => this.sendPreference("at-rest-drawbridge", {
+        ...data, rooming: reading.room.id, source: this.context?.selected?.source
+      }, callback),
+      paintDrawbridge: mark => {
+        const group = this.roomingRegard?.drawbridgeDrawing
+        if (!group) return
+        for (const child of [...group.children]) {
+          child.removeFromParent()
+          discard(child)
+        }
+        if (mark) {
+          group.add(stroke([mark.from, mark.toward], 0xf9bc79, {dashed: true}))
+          group.add(marker(mark.from, 0x82cbbf), marker(mark.toward, 0xf9bc79))
+        }
+        this.invalidate()
+      },
       projectRoundabout: ray => {
         const group = this.roomingRegard?.roundaboutDrawing
         if (!group) return
@@ -4738,9 +4755,10 @@ class Aperture {
       const virtualDrawing = new THREE.Group()
       const capDrawing = new THREE.Group()
       const roundaboutDrawing = new THREE.Group()
-      drawing.add(comparison, virtualDrawing, capDrawing, roundaboutDrawing)
+      const drawbridgeDrawing = new THREE.Group()
+      drawing.add(comparison, virtualDrawing, capDrawing, roundaboutDrawing, drawbridgeDrawing)
       this.scene.add(drawing)
-      this.roomingRegard = {...request, reading, drawing, cameraDrawings, comparison, virtualDrawing, capDrawing, roundaboutDrawing, previousDoor, tableCamera: false}
+      this.roomingRegard = {...request, reading, drawing, cameraDrawings, comparison, virtualDrawing, capDrawing, roundaboutDrawing, drawbridgeDrawing, previousDoor, tableCamera: false}
       this.element("rooming-source-join-values").replaceChildren()
       this.element("rooming-virtual").open = false
       this.element("rooming-closure").open = false
