@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "1582c1a2d6cae6fcaaf2b222c531476a5eea0404",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr293-roomings.json"
+  },
+  "candidate": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Ordinary current view, selection and focus Return recovered."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Signed Hip elevations, CUBICAL floor candidates and the original seated reference, with separate letter and optical witnesses."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Preserved own /01 opening and authenticated successor; finite /05 trial without own opening."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Loaded W/M, physical Ribbon PINNING, supported returning Light, /05 own initializer and fitted TENTH remain open."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "34 focused native tests, 355 JavaScript tests and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "e60da90e0f531feea9604c827e2a988c8fdfb679",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-rooming-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "All eight Gallery paths, both signed charts, the fixed-Eye depth sequence, the corrected EIGHT and five NIL reads, Withhold and BACK, both focus routes, and cancellation and confirmation of the own /01 SECOND passed on the ordinary cut.",
+      "evidence": {
+        "commit": "e60da90e0f531feea9604c827e2a988c8fdfb679",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-rooming-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr293-roomings",
+      "served": "81cf3271c66c95041a1684bcfe4227c0a6ceaaf2",
+      "check": "test/browser/cr293_roomings.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}
