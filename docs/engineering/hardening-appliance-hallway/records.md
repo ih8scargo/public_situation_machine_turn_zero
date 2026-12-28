@@ -1645,3 +1645,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Bill Green XXV · Station 31 · [NAV-STEPPING Receiving](bill-xxii-janusite-atlas/cr292-xxv-nav-receiving.md).
 - Bill Green XXV · Station 31 · [NAV-STEPPING connected Return and Valve refusal](bill-xxii-janusite-atlas/cr292-xxv-nav-return.md).
 - Bill Green XXV · Station 31 · [NAV-STEPPING changed executable 67655c21 · connected follow-up](bill-xxii-janusite-atlas/cr292-xxv-nav-return.md#changed-executable--follow-up-at-67655c21).
+- Bill Green XXV · Station 31 · [Horse Stanchion Receiving](bill-xxii-janusite-atlas/cr292-xxv-horse-receiving.md).
