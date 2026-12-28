@@ -1,5 +1,11 @@
 # File an entry and an exact Return
 
+## Received CR-294 · ZEROETH HEAD 45°
+
+December 28 Pacific · Station 28 FROM HERE TOWARD the Human, 32 and 25–31 with IT · [PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/04a167653b062251ecd033804d23c2846c52971b/docs/correspondencing/cr294-zeroeth-head-45-voicing-wedge-road-all-eight-2026-12-28.md) · [Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md)
+
+[Held marks Return](gobbs-groundward-standing/cr294-marks-return.md) fb86aef4127925fd1aabc14415bd361f0c1bc7d8 serving candidate 5de660e9ad4ef1d08a5252a492d86f964ed3b133 recovered locally. BACK to that candidate, earlier [U13](gobbs-groundward-standing/cr294-u13-netting-return.md) f73bf55d serving bd5bcb04. OTP 27 and Mix 1.18.3 available. Enter through the original Gallery and compare the seated EYE to the new rearward UP trial, preserving the archived HEAD, ordered ledger and inverse. First missing physical registration remains the same-occurrence receiving purchase and authored I. Ordinary authenticated File with measure through BACK awaits IT. No release of material holds. AT REST YELLOW · TURN ZERO.
+
 [Station 28 · CR-294 · Ordered authored marks on ONE · interim Worked Return](gobbs-groundward-standing/cr294-marks-return.md) · [Automatic Disclosureing](gobbs-groundward-standing/automatic-disclosure.md)
 
 **Station 28 · CR-294** · [Automatic Disclosureing for continuing and succeeding Gobbs](gobbs-groundward-standing/automatic-disclosure.md) · [Ordered marks Receiving](gobbs-groundward-standing/cr294-marks-receiving.md)
