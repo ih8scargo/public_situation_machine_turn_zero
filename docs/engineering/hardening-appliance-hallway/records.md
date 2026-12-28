@@ -1738,3 +1738,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-293 · Station 28 · Agar Horse File Worked Return](gobbs-groundward-standing/cr293-agar-file-return.md) · Authorized File walk and retained Holding, signed AT REST cutaway, detached XT detent and YT issue, exact Return and held physical joins.
 
 [Gobbs CR-293 · Station 28 · PRE-REFERENCING Worked Return](gobbs-groundward-standing/cr293-pre-referencing-return.md) · Authorized File before, aim, limit and exact BACK; the retained FIRST and independent placement of both SECOND previews.
+
+[Gobbs CR-293 · Station 28 · EYE BAR, Glass Return and Groundward PITTONING File](gobbs-groundward-standing/cr293-glass-return.md) · Ordinary split and zero-gap Camera bearings, sixteen-square corner detail, finite Glass comparison, Folder placement controls and focus after SECOND.
