@@ -423,6 +423,60 @@ seat_door_table = table(("Elected ROOMING", "Reversed bearing", "Jamb margin", "
 seat_max = seat_a["prepared"]["maximum"]
 
 closing_a, closing_b = (standing["charts"][chart]["closing_register"] for chart in ["A", "B"])
+seated_routes = table(("FROM", "TOWARD", "Parent turn", "Signed A local offset", "Own opening", "Inverse residual"), [
+    (e(row["from"].replace("_", " ")), e(row["toward"]),
+     e(num(row["charts"]["A"]["ordered"]["parent_degrees"])),
+     e(signed(row["charts"]["A"]["ordered"]["local_offset"])),
+     e(row["available"]["opening"]["receiver"] if row["available"]["opening"] else row["available"]["refusal"]),
+     e(num(row["charts"]["A"]["ordered"]["inverse_residual"])))
+    for row in standing["seated_rooming_routes"]
+])
+def flooring_plate(floor, chart):
+    depth, up = (2, 1) if chart == "A" else (1, 2)
+    eight = floor["computatorium"]
+
+    def outline(points, axes, dx, dy):
+        return " ".join(f"{dx + 15 * point[axes[0]]:.2f},{dy + 15 * point[axes[1]]:.2f}" for point in points)
+
+    plan = [f'<polygon points="{outline(eight["floor"], (0, depth), 30, 150)}" stroke="#155952" fill="#e2eadc"/>']
+    for trial, color in [(floor["here"], "#ad501b"), (floor["over_across_trial"], "#8e621b")]:
+        plan.append(f'<polygon points="{outline(trial, (0, depth), 30, 150)}" stroke="{color}" fill="none" stroke-width="2"/>')
+    lo, hi = floor["enclosing_six"]
+    walls = [lo, [lo[0], lo[1], hi[2]], hi, [hi[0], hi[1], lo[2]]]
+    if chart == "B":
+        walls = [lo, [lo[0], hi[1], lo[2]], hi, [hi[0], lo[1], hi[2]]]
+    plan.append(f'<polygon points="{outline(walls, (0, depth), 30, 150)}" stroke="#656880" fill="none" stroke-dasharray="6 4"/>')
+    plan.append(f'<polyline points="{outline(eight["seam"], (0, depth), 30, 150)}" stroke="#155952" stroke-dasharray="4 3" fill="none"/>')
+
+    post = standing["charts"][chart]["closing_register"]["post"]["forward"]
+    level = standing["charts"][chart]["closing_register"]["ceiling"]["proposed_fifth_point"]
+    dx, dy = (365, 185) if chart == "A" else (290, 63)
+    def section(points):
+        return " ".join(f"{dx + 15 * p[depth]:.2f},{dy - 15 * p[up]:.2f}" for p in points)
+
+    section_lines = []
+    for points, color in [(eight["floor"][:2], "#155952"), (eight["ceiling"][1:3], "#155952"), (post, "#60467e")]:
+        if points[0][depth] == points[-1][depth] and points is not post:
+            end = eight["ceiling"][-1] if points[0] in eight["ceiling"] else eight["floor"][-1]
+            points = [points[0], end]
+        section_lines.append(f'<polyline points="{section(points)}" stroke="{color}" stroke-width="2" fill="none"/>')
+    px, py = section([level]).split(",")
+    section_lines.append(f'<circle cx="{px}" cy="{py}" r="4" fill="#ad501b"/>')
+    return f"""<svg viewBox="0 0 570 285" role="img" aria-label="Chart {chart} floor plan and longitudinal section">
+    <rect width="570" height="285" rx="8" fill="#f5f3e9"/>
+    <text x="18" y="23" fill="#155952">Chart {chart} · signed plan</text>
+    {''.join(plan)}
+    <text x="245" y="23" fill="#155952">Signed section · floor, ceiling and Post</text>
+    {''.join(section_lines)}
+    <text x="245" y="226" fill="#155952">Violet · native Post. Ochre point · trial 1.750.</text>
+    <text x="18" y="263" fill="#155952">Green · native EIGHT and split. Dashed violet · fixed SIX. Ochre · local FOUR outlines.</text>
+    </svg>"""
+
+flooring_plates = "".join(flooring_plate(standing["charts"][chart]["rooming_floor_trials"], chart) for chart in ("A", "B"))
+source_joins = table(("Sheet", "Join", "Prepared witness", "First missing"), [
+    (e(row["sheet"]), e(row["id"]), e(row["witness"]), e(row["first_missing"]))
+    for row in standing["charts"]["A"]["rooming_joins"]["rows"]
+])
 closing_glass = table(("Native Glass Z", "Signed A cut", "Signed B cut", "Vertical shortfall"), [
     (e(num(a["native_z"])), e(signed(a["cut"]["point"])), e(signed(b["cut"]["point"])), e(num(a["shortfall"])))
     for a, b in zip(closing_a["ceiling"]["glass"], closing_b["ceiling"]["glass"])
@@ -492,10 +546,18 @@ details.cells {{display:none}}}} </style></head><body id="top">
 <header><p>Gobbs FROM HERE · Station 28 · AT REST YELLOW · TURN ZERO</p>
 <h1>Machine Atlas · Letter I</h1><p>Integrated executive source and ordinary readback at <code>{BASE}</code>.</p>
 <p><a href="{PRINT}">Human PRINT</a> · <a href="{OLD}">Retained earlier Atlas</a> · <a href="plates.svg">SVG sheets</a> ·
-<a href="atlas.json">Machine-readable operands and 320 cells</a> · <a href="#closing-register">CR-292 Closing Register</a> · <a href="#seat-contact">Seat contact and Fifth Point</a> · <a href="#groundward-reciprocal">Groundward and ROOMING/01–/05</a> · <a href="#standing-geometry">Standing Body and TWO–FIVE–TEN</a> · <a href="#eight-roomings">Eight ROOMINGS, J and Footings</a> · <a href="#u13-center">U13 Center and prepared dial</a> · <a href="#letter-i">Exact Letter I boundary</a> · <a href="#events">Executive events</a></p></header>
+<a href="atlas.json">Machine-readable operands and 320 cells</a> · <a href="#seated-rooming-paths">CR-293 seated ROOMING paths</a> · <a href="#closing-register">CR-292 Closing Register</a> · <a href="#seat-contact">Seat contact and Fifth Point</a> · <a href="#groundward-reciprocal">Groundward and ROOMING/01–/05</a> · <a href="#standing-geometry">Standing Body and TWO–FIVE–TEN</a> · <a href="#eight-roomings">Eight ROOMINGS, J and Footings</a> · <a href="#u13-center">U13 Center and prepared dial</a> · <a href="#letter-i">Exact Letter I boundary</a> · <a href="#events">Executive events</a></p></header>
 <nav aria-label="A through R">{nav}</nav>
 <p class="scope">The assessed denominator covers 10 Cards, 20 signed faces, 16 unique ordered Square comparisons, and 320 response cells. The whole-Machine denominator and cross-office reconciliation remain unassessed. Index-only sheets mark geometry still due.</p>
 <section><h2>Platings A–R</h2><div class="two">{''.join(plates_html)}</div></section>
+<section id="seated-rooming-paths"><h2>CR-293 · Eight ROOMINGS from the seated Eye</h2>
+<p>From WITHIN, choose a Door and use <strong>Regard ROOMING FROM WITHIN</strong>. Previous, Next and Opposite move through the surveyed read from the fixed Seat, Eye Bar, Sacral and Camera references. Withhold retains the proposed geometry for comparison. BACK recovers the entering selection and view. Select an eligible Door separately for Pocketing.</p>
+{seated_routes}
+<p>The Computatorium signed EIGHT provides an 8 × 8 floor and ceiling with two 4 × 8 trial halves. The Groundward FOUR overlaps the fixed native SIX in 14 of 16 square EX-TENTS. The opposite working FOUR starts 0.50 beyond that face. Independent reciprocal support and installed RE-STEPPING faces remain unset.</p>
+{flooring_plates}
+{source_joins}
+<p>The ordinary Gallery keeps the signed depth plan and the selected Pocketing label visible through ONE → TWO → ONE → Door. Camera clipping is displayed separately from the unchanged world coordinates.</p>
+<p>The <a href="standing-geometry.json">signed ledger</a> retains both chart readings, ordered rotation and displacement, the fixed references, finite Door, proposed mark, wrong-order inverse and missing physical YT offset. The ordinary Card shows the paired Hip .04 rises and separate civic displacement, paired Flooring candidates, and letter I, numeral 1, letter O, numeral 0, + and E in their registered offices. The physical Ribbon pin and the supported returning Light remain open.</p></section>
 <section id="closing-register"><h2>CR-292 Closing Register · two CUBICAL frames</h2>
 <p>The two candidate SIX frames share the ordered face at Z=0. The geometric ledger distinguishes its four candidate edges from the native Post foot and roof and the fixed native SIX envelope. The upper candidate center is (3,1.750,0). The direct Eye line misses both finite Glass faces; reversing its coordinates only recovers the reference line. Actual returning Light needs its own measured, supported receiver and origin. <a href="standing-geometry.json">Signed exact coordinates and inverse</a> · <a href="#plate-C">Groundward and Seat</a> · <a href="#plate-E">Glass</a> · <a href="#plate-M">Gallery</a> · <a href="#plate-N">Motor Cards</a></p>
 {closing_glass}

@@ -362,6 +362,29 @@
           </button>
           <fieldset id="at-rest-rooming-options" hidden>
             <legend>Gallery Regard</legend>
+            <fieldset class="at-rest-native-doors" id="at-rest-rooming-route" aria-label="ROOMING navigation" hidden>
+              <label>
+                ROOMING to regard
+                <select id="at-rest-rooming-route-door">
+                  <option :for={ordinal <- 1..8} value={"ROOMING/0#{ordinal}"}>/0{ordinal}</option>
+                </select>
+              </label>
+              <button type="button" id="at-rest-rooming-route-previous">Previous ROOMING</button>
+              <button type="button" id="at-rest-rooming-route-next">Next ROOMING</button>
+              <button type="button" id="at-rest-rooming-route-opposite">Opposite ROOMING</button>
+              <button type="button" id="at-rest-rooming-route-withhold">Withhold ROOMING prospect</button>
+              <button type="button" id="at-rest-rooming-route-elect" hidden>Select this Door for Pocketing</button>
+            </fieldset>
+            <p id="at-rest-rooming-route-reading" class="whitespace-pre-line text-sm"></p>
+            <section aria-label="Signed Pocketing depth plan">
+              <p id="at-rest-rooming-depth" class="whitespace-pre-line text-sm" aria-live="polite"></p>
+              <canvas id="at-rest-rooming-depth-plan" width="380" height="210" class="max-w-full"
+                aria-label="Signed plan with the seated Eye, Door and prepared Pocketings ONE and TWO"></canvas>
+            </section>
+            <details id="at-rest-rooming-source-joins">
+              <summary>Five missing source joins in this Standing</summary>
+              <ul id="at-rest-rooming-source-join-values"></ul>
+            </details>
             <p id="at-rest-rooming-registration" class="whitespace-pre-line text-sm"></p>
             <label>
               Target

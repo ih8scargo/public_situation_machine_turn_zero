@@ -1,0 +1,80 @@
+{
+  "office": "Gobbs FROM HERE · CR-292 Groundward SIX–FOUR–EIGHT",
+  "authority": {
+    "commit": "3bb117d496d71438c4bf3351f5bb816193b2b24b",
+    "path": "docs/correspondencing/cr293-opening-eight-roomings-seated-eye-pocketing-2026-12-27.md"
+  },
+  "antecedent": "39d2cda517b49c146a1d2fab28f38b362cdad84c",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "gobbs-cr293-roomings"
+  },
+  "holds": [
+    "Keep the exact originating first receipt, FILE, TERM, TURN, original E and P, .01, Seat, Eye and earlier independent returns.",
+    "Keep recorded Wall and optical measurements as comparisons. Gallery input has no named Wall prerequisite or fixed count of screen views.",
+    "Preserve same-occurrence supported receiving mate, physical UPSTAGING, alternate Pocketing, general POOFING, finite last-edge and protected screen sweep, operative SOUNDING, material LOCK and acquisition as separate holds.",
+    "Preserve proposed Letter I language as proposal and preserve protection for all operative conditions.",
+    "Treat equal-unit 26/25 placement, maximum prospective amount, 360-degree dial and Grip as read-only comparisons until their distinct source, receiving support and execution qualify.",
+    "Retain the original P and occurrence; hold J repinning, physical second Pocketing support, fitted Footings and Class Bell SOUNDING until their signed witnesses qualify.",
+    "Keep the historical TWENTY-NINE count and fitted TENTH corner open independently while registering existing signed readback.",
+    "Four ordered CAP candidates and opposite envelope marks remain separate from appointed same-occurrence 1.750 pairs and fitted ROOMING/05 support.",
+    "Preserve archived contacts, opposite pitch, finite ROOMING trials and prepared U13 separately from each owner’s supported Fifth Point, W/M S-E-A-M, installed maximum, physical pressure and native B.",
+    "Keep both candidate CUBICAL frames, shared face, ceiling, projected Fifth Point and adverse ray separate from each owner’s mounted support and returning Light. CR-293 remains unopened.",
+    "Keep original FIRST, selected ordinary locality and TURN distinct from a Gallery regard. Hold loaded W/M, independent B, additional native receivers, mounted Flooring/Fifth Point, physical Ribbon pin and actual returning Light."
+  ],
+  "fitments": [
+    {
+      "id": "AC-01",
+      "affordmenting": "Regard all eight from the fixed seated locality, preserve separate owner-local opening and successor, and expose signed Body and glyph readback with exact Return.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "affordmenting": "Regard all eight from the fixed seated locality, preserve separate owner-local opening and successor, and expose signed Body and glyph readback with exact Return.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-31",
+      "affordmenting": "Regard all eight from the fixed seated locality, preserve separate owner-local opening and successor, and expose signed Body and glyph readback with exact Return.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "affordmenting": "Regard all eight from the fixed seated locality, preserve separate owner-local opening and successor, and expose signed Body and glyph readback with exact Return.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_standing_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_rooming_survey.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+        "assets/js/appliance-encompassing-cards.js"
+      ],
+      "plan": "carry"
+    }
+  ]
+}

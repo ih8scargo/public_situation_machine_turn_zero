@@ -45,6 +45,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestInheritedOffices,
     AtRestInscriptioning,
     AtRestNativeIII,
+    AtRestRoomingSequence,
     AtRestRoomingSurvey,
     AtRestOnOn,
     AtRestScore,
@@ -1134,12 +1135,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   end
 
   def handle_event("at-rest-native-iii", %{"action" => "inspect-rooming-ray"} = params, socket) do
-    %{address: selected, context: context} = socket.assigns
-
-    with true <-
-           current_packet?(socket, params) &&
-             params["source"] == get_in(context, [:selected, :source]),
-         %{} = gallery <- CardThreshold.gallery_rotation(selected),
+    with %{} = gallery <- seated_rooming(socket, params),
          %{} = proposal <- GalleryInspection.pretend(gallery, params) do
       {:reply, %{rooming_inspection: proposal}, socket}
     else
@@ -1151,18 +1147,28 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   def handle_event("at-rest-native-iii", %{"action" => "regard-rooming"} = params, socket) do
     socket = refresh_context(socket)
-    %{address: selected, context: context} = socket.assigns
+    %{address: selected, context: context, cards: cards, identity: identity} = socket.assigns
 
-    with true <-
-           current_packet?(socket, params) &&
-             params["source"] == get_in(context, [:selected, :source]),
-         %{} = room <- ResponsiveApproach.rooming(selected),
-         %{regarding: regarding} = gallery <- CardThreshold.gallery_rotation(selected) do
+    with %{door: door, regarding: regarding} = gallery <- seated_rooming(socket, params),
+         %{} = room <- ResponsiveApproach.rooming(door) do
+      survey = AtRestRoomingSurvey.read(gallery)
+      route = AtRestRoomingSequence.regard(gallery, survey, selected, params["prior_rooming"])
+
+      marks =
+        Map.new(~w(A B), fn chart ->
+          {chart, if(identity == :recognized, do: AtRestStagePlate.standing_cob(cards, chart))}
+        end)
+
       reading = %{
         office: "ROOMING Regard FROM WITHIN",
         room: Map.take(room, ~w(id thresholdSource floorSource tableSource)),
         gallery: gallery,
-        survey: AtRestRoomingSurvey.read(gallery),
+        survey: survey,
+        route: route,
+        joins: AtRestRoomingSequence.source_joins(),
+        marks: marks,
+        identity: identity,
+        phase: context.native_iii.phase,
         eye: regarding.eye,
         toward: regarding.toward
       }
@@ -4628,6 +4634,21 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       else
         %{read | e: %{comparison | choices: choices}}
       end
+    end
+  end
+
+  defp seated_rooming(socket, params) do
+    %{address: selected, context: context, identity: identity} = socket.assigns
+    target = Map.get(params, "rooming", selected)
+
+    with true <- current_packet?(socket, params),
+         true <- params["source"] == get_in(context, [:selected, :source]),
+         %{} <- ResponsiveApproach.rooming(selected),
+         true <-
+           target == selected or
+             (identity == :recognized and context.native_iii.phase in ~w(within rooming confirmed)),
+         %{} <- ResponsiveApproach.rooming(target) do
+      CardThreshold.gallery_rotation(target)
     end
   end
 

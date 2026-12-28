@@ -258,7 +258,7 @@ export class EncompassingCards {
     this.item("winding").value = "0"
     this.item("bearings").open = false
     this.item("conjoint").open = false
-    for (const section of ["standing-geometry", "groundward-geometry", "historical-body", "seat-contact", "closing-register"])
+    for (const section of ["standing-geometry", "groundward-geometry", "historical-body", "seat-contact", "closing-register", "rooming-witness"])
       this.item(section).open = false
     this.item("stanchion").open = false
     this.item("stanchion-letter").replaceChildren()
@@ -615,7 +615,8 @@ export class EncompassingCards {
       `left/right Hip offsets ${point(row.from_left_hip)} / ${point(row.from_right_hip)} · native inverse ${point(row.inverse)}.`
     ))
     this.showSeatContact(read.seat_contact)
-    this.showClosingRegister(read.closing_register)
+    this.showClosingRegister(read.closing_register, read.rooming_floor_trials, read.rooming_joins)
+    this.showRoomingWitness(read.rooming_floor_trials, read.rooming_marks, read.seat_contact.hip_halves)
     this.localityValues("geometry-route", [
       `TWO · Eye to Cross ${course(two.forward)} · Return ${course(two.inverse)} · signed direction ${point(two.direction)}.`,
       ...two.faces.map(face => {
@@ -633,9 +634,43 @@ export class EncompassingCards {
     ])
   }
 
-  showClosingRegister({floor, post, ceiling, measures}) {
+  showRoomingWitness(floor, marks, hips) {
+    const chain = values => values.map(point).join(" → ")
+    const occurrence = rows => rows.map(row => row.letter).join("")
+    this.localityValues("rooming-witness-values", [
+      `Grounded HERE FOUR ${chain(floor.here)}. OVER ACROSS FOUR trial ${chain(floor.over_across_trial)} · reverse ${chain(floor.inverse)}.`,
+      `Common joint center ${point(floor.shared_floor_center)} · internal level ${extent(floor.appointed_internal_level)}. Independent B support and ceiling unset.`,
+      ...hips.flatMap(row => [
+        `${row.side} Hip · archived contact → midpoint → Hip ${chain(row.levels)} · signed rises ${chain(row.ascending)} · descent ${chain(row.descending)}.`,
+        `${row.side} civic Hip ${point(row.civic)} · plan residual ${extent(row.civic_plan_residual)} · vertical ${extent(row.civic_vertical)} · length ${extent(row.civic_true_length)}. Owner-local HALF offices unset.`
+      ]),
+      `Prepared Ribbon receiver ${point(marks.prepared_ribbon_receiver.point)}. Physical I Pin and actual directed entry unset.`,
+      `Filed ${occurrence(marks.situation.forward)} · reversed ${occurrence(marks.situation.inverse)}. Four forward and four reciprocal ROOMING joins require their own sources.`,
+      "The EYE BAR FOR REGARDING retains its optical office. Installed E and the terminal joined to the next origin remain unset."
+    ])
+    const rows = [...marks.offices, {glyph:"E", codepoint:"U+0045", office:"LETTER E · E-MERGING-MENTING line"}]
+    const fields = rows.flatMap(row => {
+      const key = document.createElement("dt")
+      key.style.fontSize = "1.5rem"
+      key.textContent = row.glyph
+      const value = document.createElement("dd")
+      value.textContent = `${row.office} · ${row.codepoint}.` +
+        (row.glyph === "E" ? ` Filed E IDs ${marks.catalogue_e.map(letter => letter.id).join(", ")}.` : "")
+      return [key, value]
+    })
+    this.item("rooming-glyphs").replaceChildren(...fields)
+  }
+
+  showClosingRegister({floor, post, ceiling, measures}, floors, joins) {
     const course = values => values.map(point).join(" → ")
+    const eight = floors.computatorium
+    this.localityValues("source-join-values", joins.rows.map(row =>
+      `${row.sheet} · ${row.id} · ${row.witness}. First missing: ${row.first_missing}.`))
     this.localityValues("closing-values", [
+      `Computatorium EIGHT × EIGHT floor ${course(eight.floor)} · ceiling ${course(eight.ceiling)} · signed normals ${point(eight.floor_normal)} / ${point(eight.ceiling_normal)}.`,
+      `Two 4 × 8 floor halves ${eight.halves.map(half => course(half.floor)).join(" / ")} · common S-E-A-M ${course(eight.seam)}. Owner-bound support and receiving faces unset.`,
+      `Local HERE FOUR overlaps the fixed native SIX by ${extent(floors.fixed_six_overlap_area)} square EX-TENTS; the opposite trial starts ${extent(floors.opposite_trial_beyond_fixed_six)} beyond that face.`,
+      `Detached .040 Eye lift · Glass still falls short by ${point(joins.eye_lift_control.remaining_glass_gaps)} EX-TENTS.`,
       `Two candidate SIX CUBICAL frames · shared section ${course(floor.shared_face)} · length ${floor.length}. ` +
         `Four THREE intervals ${course(floor.threes)}. Eight 1.50 intervals ${course(floor.one_and_a_halves)}.`,
       `Fixed native SIX ${course(floor.fixed_six)} · the two reference ONEs ${course(floor.reference_ones.forward)}.`,

@@ -52,3 +52,7 @@ The [Seat contact section](index.html#seat-contact) indexes the two ordered sign
 ## CR-292 Closing Register
 
 The [closing A–R crosswalk](index.html#closing-register) records the two CUBICAL candidate frames, the known Groundward Post, the direct Eye/Glass miss and both ROOMING inverse orders. The [signed readback](standing-geometry.json) retains exact values and raw NIL for the OVER ACROSS mate, installed ceiling, supported Fifth Point and returning Light.
+
+## CR-293 · Seated ROOMING routes
+
+The [eight-row signed comparison](index.html#seated-rooming-paths) follows the ordinary Gallery from the original seated view. The [source ledger](standing-geometry.json) preserves distinct bearings, fixed references, four reciprocal Door pairs, offset order and missing receivers. The ordinary Card exposes the two .04 rises at each Hip, separate Flooring trials and the glyph offices at Ribbon and EYE BAR.

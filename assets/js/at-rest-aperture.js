@@ -354,6 +354,29 @@ class Aperture {
     this.abort = new AbortController()
     const scoop = this.element("scoop")
     if (scoop) mountScoop(scoop, this.abort.signal)
+    this.listen(this.element("rooming-route-door"), "change", event => this.readRooming(event.target.value, event.target))
+    for (const name of ["previous", "next", "opposite"]) {
+      const button = this.element(`rooming-route-${name}`)
+      this.listen(button, "click", () => this.readRooming(this.roomingRegard?.reading.route[name], button))
+    }
+    this.listen(this.element("rooming-route-withhold"), "click", () => {
+      const regard = this.roomingRegard
+      if (!regard) return
+      this.restoreRoomingRay(false)
+      regard.withheld = true
+      regard.closure = null
+      this.updateRoomingView()
+    })
+    this.listen(this.element("rooming-route-elect"), "click", () => {
+      const regard = this.roomingRegard
+      if (!regard?.reading.route.available.opening || this.native.phase !== "within" || this.native.token) return
+      const door = regard.reading.room.id
+      this.backToGallery()
+      this.select(door, false, () => {
+        if (this.selected !== door) return
+        this.element("native-iii").querySelector('[data-native-iii="door"]:not([hidden])')?.focus({preventScroll: true})
+      })
+    })
     this.listen(this.element("rooming-pocketing"), "change", () => {
       if (this.roomingRegard?.virtual || this.roomingRegard?.inspectionRequest) this.inspectRoomingRay()
       else this.updateRoomingView()
@@ -370,7 +393,10 @@ class Aperture {
       })
     }
     this.listen(this.element("rooming-ray"), "change", () => this.updateRoomingRay())
-    this.listen(this.element("gallery-regard-chart"), "change", () => this.renderNative())
+    this.listen(this.element("gallery-regard-chart"), "change", () => {
+      this.renderNative()
+      this.invalidate()
+    })
     this.contacts = new Map()
     this.offsets = new Map()
     this.placements = new Map()
@@ -1069,6 +1095,7 @@ class Aperture {
       if (label.textContent!==status) label.textContent=status
     }
     this.renderer.render(this.scene, this.camera)
+    if (this.roomingRegard) this.renderRoomingDepth()
     this.renderCrossBearing()
     this.readStoryScreen?.()
     this.placeLabels()
@@ -4402,15 +4429,7 @@ class Aperture {
       return
     }
     if (action === "back-gallery" || (action === "return" && this.roomingRegard)) {
-      const previous = this.roomingRegard
-      this.roomingRegard = this.roomingRequest = null
-      if (!previous) return
-      previous.drawing.removeFromParent()
-      discard(previous.drawing)
-      this.model.view = previous.view
-      this.invalidate()
-      this.renderNative()
-      previous.focus.focus({preventScroll: true})
+      this.backToGallery()
       return
     }
     if (this.roomingRegard) return
@@ -4517,25 +4536,54 @@ class Aperture {
     })
   }
 
-  readRooming() {
-    if (this.roomingRegard || this.roomingRequest || !this.context?.selected) return
+  setRoomingRequest(request = null) {
+    this.roomingRequest = request
+    this.element("rooming-route").disabled = Boolean(request)
+  }
+
+  backToGallery() {
+    const previous = this.roomingRegard
+    this.roomingRegard = null
+    this.setRoomingRequest()
+    if (!previous) return
+    previous.drawing.removeFromParent()
+    discard(previous.drawing)
+    this.model.view = previous.view
+    this.invalidate()
+    this.renderNative()
+    previous.focus.focus({preventScroll: true})
+  }
+
+  readRooming(target, control) {
+    const prior = this.roomingRegard
+    if (this.roomingRequest || !this.context?.selected || (prior && (!target || target === prior.reading.room.id))) return
     const context = this.context
     const view = this.model.view
     const request = {
-      view: {...view, center: view.center.clone()},
-      focus: this.element("native-iii").querySelector('[data-native-iii="regard-rooming"]')
+      view: prior?.view ?? {...view, center: view.center.clone()},
+      focus: prior?.focus ?? this.element("native-iii").querySelector('[data-native-iii="regard-rooming"]')
     }
-    this.roomingRequest = request
+    const previousDoor = prior?.reading.room.id ?? context.selected.id
+    request.binding = JSON.stringify([context.scope, context.geometry_revision, context.receiver_revision])
+    this.setRoomingRequest(request)
 
     this.sendPreference("at-rest-native-iii", {
-      action: "regard-rooming", source: context.selected.source
+      action: "regard-rooming", source: context.selected.source, ...(target ? {rooming: target, prior_rooming: previousDoor} : {})
     }, ({rooming_regard: reading, refusal}) => {
       if (this.roomingRequest !== request) return
-      this.roomingRequest = null
+      this.setRoomingRequest()
       if (context !== this.context) return
       if (!reading) {
         this.element("native-status").textContent = refusal
+        if (prior) {
+          this.element("rooming-route-door").value = prior.reading.room.id
+          control?.focus({preventScroll: true})
+        }
         return
+      }
+      if (prior) {
+        prior.drawing.removeFromParent()
+        discard(prior.drawing)
       }
       const {pivot, pockets} = reading.gallery
       const drawing = new THREE.Group()
@@ -4561,7 +4609,8 @@ class Aperture {
       const capDrawing = new THREE.Group()
       drawing.add(comparison, virtualDrawing, capDrawing)
       this.scene.add(drawing)
-      this.roomingRegard = {...request, reading, drawing, cameraDrawings, comparison, virtualDrawing, capDrawing, tableCamera: false}
+      this.roomingRegard = {...request, reading, drawing, cameraDrawings, comparison, virtualDrawing, capDrawing, previousDoor, tableCamera: false}
+      this.element("rooming-source-join-values").replaceChildren()
       this.element("rooming-virtual").open = false
       this.element("rooming-closure").open = false
       this.element("rooming-closure-mode").value = "bearing"
@@ -4583,7 +4632,9 @@ class Aperture {
         if (["linear", "angular"].includes(option.value)) option.disabled = !reading.gallery.selected_plan.half
       }
       this.updateRoomingView()
-      this.element("native-iii").querySelector('[data-native-iii="back-gallery"]').focus({preventScroll: true})
+      this.element("rooming-route-door").value = reading.room.id
+      const returnFocus = control ?? this.element("native-iii").querySelector('[data-native-iii="back-gallery"]')
+      returnFocus.focus({preventScroll: true})
     })
   }
 
@@ -4608,6 +4659,82 @@ class Aperture {
       : (pocket ? pocket.eye_cap : gallery.opening_cap))
     this.invalidate()
     this.renderNative()
+  }
+
+  renderRoomingDepth() {
+    const read = this.roomingRegard.reading
+    const chart = this.element("gallery-regard-chart").value
+    const selected = Number(this.element("rooming-pocketing").value)
+    const {gallery} = read
+    const [first, second] = gallery.pockets.map(row => row.center)
+    const eyes = gallery.plan.charts[chart].eye
+    const signed = read.route.charts[chart]
+    const sign = value => chart === "A" ? value : [value[0] + 3, value[2] + 5.02, .4 - value[1]]
+    const surveyedDoor = gallery.selected_plan.door_center
+    const points = [eyes, sign(surveyedDoor), sign(first), sign(second)]
+    const labels = ["Eye", "Door", "ONE", "TWO"]
+    const active = selected + 1
+    const plane = chart === "A" ? 2 : 1
+    const canvas = this.element("rooming-depth-plan")
+    const ctx = canvas.getContext("2d")
+    const extent = axis => {
+      const values = [...points, ...signed.finite_door].map(point => point[axis])
+      return [Math.min(...values), Math.max(...values)]
+    }
+    const [minX, maxX] = extent(0)
+    const [minZ, maxZ] = extent(plane)
+    const gap = 42
+    const scale = Math.min((canvas.width - gap * 2) / Math.max(.5, maxX - minX),
+      (canvas.height - gap * 2) / Math.max(.5, maxZ - minZ))
+    const position = point => [canvas.width / 2 + (point[0] - (minX + maxX) / 2) * scale,
+      canvas.height / 2 + (point[plane] - (minZ + maxZ) / 2) * scale]
+
+    ctx.fillStyle = "#142620"
+    ctx.fillRect(0, 0, canvas.width, canvas.height)
+    ctx.font = "13px system-ui"
+    ctx.fillStyle = "#d8eee7"
+    ctx.fillText(`Signed ${chart} plan · ${chart === "A" ? "X / Z" : "X′ / Y′"} · selected ${labels[active]}`, 13, 20)
+    const line = (vertices, color, width = 1) => {
+      ctx.beginPath()
+      vertices.forEach((point, index) => ctx[index ? "lineTo" : "moveTo"](...position(point)))
+      ctx.strokeStyle = color
+      ctx.lineWidth = width
+      ctx.stroke()
+    }
+    line(signed.finite_door, "#e7b075", 2)
+    line([points[0], points[3]], "#a9cebe")
+    points.forEach((point, index) => {
+      const [x, y] = position(point)
+      ctx.beginPath()
+      ctx.arc(x, y, index === active ? 5 : 3, 0, 2 * Math.PI)
+      ctx.fillStyle = index === active ? "#ffce75" : "#dce9e4"
+      ctx.fill()
+      ctx.fillText(labels[index], x + 7, y + (index % 2 ? 14 : -7))
+    })
+
+    const distance = vector(first).distanceTo(vector(second))
+    const eyeDepth = vector(selected ? [first, second][selected - 1] : surveyedDoor)
+      .distanceTo(vector(gallery.plan.charts.A.eye))
+    const clipped = (p, camera) => {
+      const ndc = vector(p).project(camera)
+      return Math.max(Math.abs(ndc.x), Math.abs(ndc.y), Math.abs(ndc.z)) > 1
+    }
+    const table = this.camera.clone()
+    table.position.copy(vector(gallery.plan.charts.A.camera))
+    table.lookAt(vector(surveyedDoor))
+    table.updateMatrixWorld()
+    const frames = points.slice(2).map((_, index) => {
+      const p = [first, second][index]
+      return `${labels[index + 2]} ${clipped(p, this.camera) ? "clipped" : "in frame"}`
+    })
+    const label = [
+      `Selected ${labels[active]} · ${eyeDepth.toFixed(9)} EX-TENTS from the seated Eye · signed ${chart} ${formatValue(points[active])}.`,
+      `ONE to TWO in world space · ${distance.toFixed(9)} EX-TENTS. Current view: ${frames.join(" · ")}.`,
+      `Invariant TABLE Camera aimed at Door: ONE ${clipped(first, table) ? "clipped" : "in frame"} · TWO ${clipped(second, table) ? "clipped" : "in frame"}.`
+    ].join("\n")
+    const output = this.element("rooming-depth")
+    if (output.textContent !== label) output.textContent = label
+    canvas.setAttribute("aria-label", label.replaceAll("\n", " "))
   }
 
   drawRoomingCap(cap) {
@@ -4672,6 +4799,7 @@ class Aperture {
     regard.inspectionRequest = request
     this.sendPreference("at-rest-native-iii", {
       action: "inspect-rooming-ray",
+      rooming: regard.reading.room.id,
       source: this.context.selected.source,
       target: Number(this.element("rooming-pocketing").value),
       pitch, yaw: yaw % 360, offset
@@ -4854,7 +4982,18 @@ class Aperture {
     visible["material-lock"] = Boolean(restep?.prepared && !restep.token)
     visible["material-unlock"] = visible["restep-accessible"] = Boolean(restep?.token)
     visible["reclasp-unstaged"] = Boolean(restep && !restep.token && !restep.prepared && this.context.standing.holding)
-    const regarding = this.roomingRegard
+    let regarding = this.roomingRegard
+    if (regarding && regarding.binding !== JSON.stringify([
+      this.context.scope, this.context.geometry_revision, this.context.receiver_revision
+    ])) {
+      this.roomingRegard = null
+      this.setRoomingRequest()
+      regarding.drawing.removeFromParent()
+      discard(regarding.drawing)
+      this.model.view = regarding.view
+      this.invalidate()
+      regarding = null
+    }
     if (regarding) {
       for (const office of Object.keys(visible)) visible[office] = false
     }
@@ -4970,6 +5109,35 @@ class Aperture {
       }
       const survey = regarding.reading.survey
       const signedSurvey = survey.charts[chart]
+      const route = regarding.reading.route
+      const routeChart = route.charts[chart]
+      const mark = regarding.reading.marks[chart]
+      const incoming = routeChart.from_prior_door
+      const jumpAllowed = this.context.standing.identity === "recognized" &&
+        ["within", "rooming", "confirmed"].includes(native.phase)
+      this.element("rooming-route").hidden = !jumpAllowed
+      const electDoor = this.element("rooming-route-elect")
+      electDoor.hidden = native.phase !== "within" || !route.available.opening || Boolean(native.token)
+      const sourceRows = this.element("rooming-source-join-values")
+      if (!sourceRows.children.length) {
+        sourceRows.replaceChildren(...regarding.reading.joins.rows.map(row => {
+          const item = document.createElement("li")
+          item.textContent = `${row.sheet} · ${row.id} · ${row.witness}. First missing: ${row.first_missing}.`
+          return item
+        }))
+      }
+      this.element("rooming-route-reading").textContent = [
+        `FROM ${regarding.previousDoor} · TOWARD ${room.id} · entering selected Thing ${route.from}.`,
+        incoming && `Prior Door comparison ${incoming.degrees.toFixed(6)}° · first ${formatValue(incoming.from_first)} → turned first ${formatValue(incoming.turned_to_first)} → local second ${formatValue(incoming.toward_second)} · inverse ${formatValue(incoming.origin_recovered)}.`,
+        `View ${chart} · seated Eye ${formatValue(routeChart.regard_origin)} · toward ${formatValue(routeChart.regard_toward)} · ray ${formatValue(routeChart.direction)}.`,
+        `Fixed Seat ${formatValue(routeChart.fixed.seat)} · Sacral ${formatValue(routeChart.fixed.sacral)} · Eye Bar ${formatValue(routeChart.fixed.eye_bar)} · invariant Camera ${formatValue(routeChart.fixed.camera)}.`,
+        `XT Table ${formatValue(routeChart.fixed.xt_table)} · prepared Ribbon face ${formatValue(routeChart.fixed.prepared_ribbon_face)}. Supported YT offset and new occupation unset.`,
+        `${mark ? "Standing COB mark " + formatValue(mark.point) : "Standing COB mark unavailable"} · ${regarding.withheld ? "Withheld proposed mark" : "Surveyed proposed mark"} ${formatValue(routeChart.proposed_mark)}.`,
+        route.available.opening
+          ? `Own opening ${route.available.opening.receiver}. ${route.available.successor ? "Pocketing TWO needs the authenticated FIRST and its own successor controls." : "Further receiver unset."}`
+          : route.available.refusal,
+        "Back to Gallery restores the entering view and Standing."
+      ].filter(Boolean).join("\n")
       const {pair, repinning, reciprocal, door_height_trial: heightTrial} = survey
       const trialRay = heightTrial.charts[chart]
       const reciprocalRows = []

@@ -64,6 +64,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatContact do
       },
       pitch: Enum.map([-45, 0, 45], &pose(patches, pan, refs, chart, :pitch, &1)),
       yaw: Enum.map([-45, 0, 45], &pose(patches, pan, refs, chart, :yaw, &1)),
+      hip_halves: hip_halves(landmarks, patches, refs, chart),
       contact_pressure: nil,
       load: nil,
       wm: %{
@@ -77,6 +78,42 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatContact do
       head: head(landmarks, chart),
       prepared: prepared(patches, reciprocal, glass, tenth, chart)
     }
+  end
+
+  defp hip_halves(landmarks, patches, refs, chart) do
+    sign = &CardRelationings.point(&1, chart)
+
+    for {side, civic_id} <- [{"L", "left-hip"}, {"R", "right-hip"}] do
+      contact = center(patches[side])
+      hip = landmarks[side <> "hip"]
+      civic = refs[civic_id]
+      half = center([contact, hip])
+      [dx, dy, dz] = sub(civic, contact)
+
+      %{
+        side: side,
+        source:
+          "body-witness.json#/contactPatches and /landmarks · civic comparison from EmbodiedRegarding",
+        levels: Enum.map([contact, half, hip], sign),
+        ascending:
+          Enum.map([{contact, half}, {half, hip}], fn {from, toward} ->
+            ClaspedSections.vector(sub(toward, from), chart)
+          end),
+        descending:
+          Enum.map([{hip, half}, {half, contact}], fn {from, toward} ->
+            ClaspedSections.vector(sub(toward, from), chart)
+          end),
+        native_inverse:
+          Enum.map([hip, half, contact], &CardRelationings.native_point(sign.(&1), chart)),
+        civic: sign.(civic),
+        civic_from_contact: ClaspedSections.vector([dx, dy, dz], chart),
+        civic_plan_residual: norm([dx, 0, dz]),
+        civic_vertical: dy,
+        civic_true_length: norm([dx, dy, dz]),
+        owner_local_face: nil,
+        appointed_half_offices: nil
+      }
+    end
   end
 
   defp patch(points, pan, chart) do

@@ -1,6 +1,7 @@
 alias PublicSituationMachineTurnZero.Architecture.{
   AtRestGroundwardReciprocal,
   AtRestRoomingSurvey,
+  AtRestRoomingSequence,
   AtRestScene,
   AtRestStandingGeometry,
   CardThreshold,
@@ -54,6 +55,8 @@ data = %{
     mismatch_to_30: yaw_miss,
     installed_twist: nil
   },
+  seated_rooming_routes: AtRestRoomingSequence.all(plan),
+  seated_rooming_transitions: AtRestRoomingSequence.transitions(plan),
   reciprocal_roomings: reciprocal,
   door_height_trials:
     Enum.map(plan.doors, &AtRestGroundwardReciprocal.door_height_trial(plan, &1.door)),
