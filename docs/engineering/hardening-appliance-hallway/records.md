@@ -1845,6 +1845,8 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-292 FIVE Relationings · Head A independent A-side witness.** [Worked Return](earline-head-cr292-five-relationings-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-five-relationings/return.json).
 
+- **CR-292 TWO PUFFINGS · EARLINE FROM HERE · Head A · Station 27.** [Receiving](earline-head-cr292-two-puffings-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-head-cr292-two-puffings-receiving/return.json).
+
 - **CR-292 ONE Original Purchase · Station 29 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving](earline-tail-cr292-original-e-reciprocal-receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-original-e-reciprocal/entry.json).
 
 - **CR-292 ONE Original Purchase Worked Return · Station 29 · EARLINE FROM HERE, FROM HERE · Tail B.** [Worked Return](earline-tail-cr292-original-e-reciprocal-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr292-original-e-reciprocal/return.json).
