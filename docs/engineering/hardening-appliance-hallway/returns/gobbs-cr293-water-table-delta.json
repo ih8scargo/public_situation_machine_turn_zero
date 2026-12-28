@@ -1,0 +1,61 @@
+{
+  "entry": {
+    "commit": "afeb1ca4b2508ea3cf82279305cf38edcc80a4cb",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr293-water-table-delta.json"
+  },
+  "candidate": "9169b2e82d19fb41e83c5765f80c3ed487ca34a1",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Read the same authorized File from the ordinary Gallery with exact Back."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "Signed section, native stock bore control, separate mounting reference and reversible held previews."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "B-first /05 remains a defined refusal and owned /01 retains its lawful successor."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Mounted Water Table plane, fitted Nozzling, directed actual HEAD and whole finite COB clearance remain unqualified."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "14 focused native and 362 JavaScript tests, assets build and inherited local Invariants through Eighteenth passed.",
+      "evidence": {
+        "commit": "f783ef89ddb832e09f644578531bf4cd263032d7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-water-table-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Ordinary COB Docenting section and exact Back, same-I counterexample and detached two-heading rehearsal, stale/foreign File refusals, reversible SQUEEZE trials and separate native SECOND focus replay.",
+      "evidence": {
+        "commit": "f783ef89ddb832e09f644578531bf4cd263032d7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr293-water-table-return.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "gobbs-cr293-water-table-delta",
+      "served": "9169b2e82d19fb41e83c5765f80c3ed487ca34a1",
+      "check": "test/browser/cr293_water_table.mjs",
+      "covers": [
+        "AC-01",
+        "AC-23",
+        "AC-31",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ]
+}

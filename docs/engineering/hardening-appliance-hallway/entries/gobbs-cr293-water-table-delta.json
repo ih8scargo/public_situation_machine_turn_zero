@@ -1,0 +1,84 @@
+{
+  "office": "Gobbs FROM HERE · Station 28 · CR-293 Water Table and FIRST PINNING",
+  "authority": {
+    "commit": "3c658db8e71e1440e2e974c1865c274a93c94b4f",
+    "path": "docs/correspondencing/cr293-water-table-nozzling-45-squeeze-all-eight-2026-12-28.md"
+  },
+  "antecedent": "032d9fe652c181435134c3de5128f4688dcace7d",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "gobbs-cr293-water-table-delta"
+  },
+  "holds": [
+    "Keep the exact originating first receipt, FILE, TERM, TURN, original E and P, .01, Seat, Eye and earlier independent returns.",
+    "Keep recorded Wall and optical measurements as comparisons. Gallery input has no named Wall prerequisite or fixed count of screen views.",
+    "Preserve same-occurrence supported receiving mate, physical UPSTAGING, alternate Pocketing, general POOFING, finite last-edge and protected screen sweep, operative SOUNDING, material LOCK and acquisition as separate holds.",
+    "Preserve proposed Letter I language as proposal and preserve protection for all operative conditions.",
+    "Treat equal-unit 26/25 placement, maximum prospective amount, 360-degree dial and Grip as read-only comparisons until their distinct source, receiving support and execution qualify.",
+    "Retain the original P and occurrence; hold J repinning, physical second Pocketing support, fitted Footings and Class Bell SOUNDING until their signed witnesses qualify.",
+    "Keep the historical TWENTY-NINE count and fitted TENTH corner open independently while registering existing signed readback.",
+    "Four ordered CAP candidates and opposite envelope marks remain separate from appointed same-occurrence 1.750 pairs and fitted ROOMING/05 support.",
+    "Preserve archived contacts, opposite pitch, finite ROOMING trials and prepared U13 separately from each owner’s supported Fifth Point, W/M S-E-A-M, installed maximum, physical pressure and native B.",
+    "Keep original FIRST, selected ordinary locality and TURN distinct from a Gallery regard. Hold loaded W/M, independent B, additional native receivers, mounted Flooring/Fifth Point, physical Ribbon pin and actual returning Light.",
+    "Preserve the separate established candidate CUBICAL frames and every unresolved loaded face and actual returning Light.",
+    "A Groundward File read and detached angular trial cannot append material, appoint an owner-local receiver or qualify an installed axle or YT join. Retain the earlier CR-293 seal and exact backout.",
+    "The File read, detached PRE-REFERENCING and adjacent or nested preview do not create a new FIRST, issue another owner’s Aperturing, or elect material or tonal actions.",
+    "The Groundward PITTONING File stands FROM HERE. ALCOVE is Human-appointed and its physical join remains NIL. A display break, reflected trial and projected parent supply no physical aperture, installed Light or operation.",
+    "Hold HERE at the first unsupported Water Table orientation, fitted tip, finite COB clearance or receiving joint. A detached HEAD rehearsal neither issues nor authorizes TURN."
+  ],
+  "fitments": [
+    {
+      "id": "AC-01",
+      "affordmenting": "Continue native Agar and COB Docenting with the Water Table comparison and bounded FIRST PINNING rehearsal.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "affordmenting": "Continue native Agar and COB Docenting with the Water Table comparison and bounded FIRST PINNING rehearsal.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-31",
+      "affordmenting": "Continue native Agar and COB Docenting with the Water Table comparison and bounded FIRST PINNING rehearsal.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "affordmenting": "Continue native Agar and COB Docenting with the Water Table comparison and bounded FIRST PINNING rehearsal.",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "plan": "carry"
+    }
+  ]
+}

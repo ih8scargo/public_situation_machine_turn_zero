@@ -4,6 +4,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   alias PublicSituationMachineTurnZero.Architecture.{
     ApplianceShell,
     AtRestAgar,
+    AtRestWaterTable,
+    AtRestFoldedSquare,
     AtRestPreReference,
     AtRestArrangement,
     AtRestBoundedFurnishing,
@@ -1137,6 +1139,18 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
      }, socket}
   end
 
+  def handle_event("at-rest-folded-square", %{"degrees" => degrees} = params, socket) do
+    socket = refresh_context(socket)
+
+    with :recognized <- socket.assigns.identity,
+         %{door: door} <- seated_rooming(socket, params),
+         %{} = square <- AtRestFoldedSquare.read(socket.assigns.cards, door, degrees) do
+      {:reply, %{square: square}, socket}
+    else
+      _ -> {:reply, %{refusal: "Recover the signed ROOMING and a bounded ROUNDABOUT address."}, socket}
+    end
+  end
+
   def handle_event("at-rest-native-iii", %{"action" => "inspect-rooming-ray"} = params, socket) do
     with %{} = gallery <- seated_rooming(socket, params),
          %{} = proposal <- GalleryInspection.pretend(gallery, params) do
@@ -1170,6 +1184,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         route: route,
         joins: AtRestRoomingSequence.source_joins(),
         agar: Map.new(~w(A B), &{&1, AtRestAgar.read(&1)}),
+        water: Map.new(~w(A B), &{&1, AtRestWaterTable.read(cards, &1, door, route.next)}),
         agar_holding: if(identity == :recognized, do: socket.assigns.holding),
         marks: marks,
         identity: identity,
@@ -1554,6 +1569,17 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                context: socket.assigns.context
              }, socket}
         end
+    end
+  end
+
+  def handle_event("at-rest-water-table", %{"chart" => chart} = params, socket)
+      when chart in ~w(A B) do
+    socket = refresh_context(socket)
+
+    if current_packet?(socket, params) do
+      {:reply, %{water: AtRestWaterTable.read(socket.assigns.cards, chart)}, socket}
+    else
+      {:reply, %{refusal: "Return to the current signed COB Docenting context."}, socket}
     end
   end
 
