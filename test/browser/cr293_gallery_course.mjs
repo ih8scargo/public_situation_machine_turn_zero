@@ -143,7 +143,7 @@ try {
     })
     await settle()
     const original = await camera()
-    const first = await read()
+    const startAtTwo = await read()
     const next = section.getByRole("button", {name:"Next surveyed ROOMING"})
     const order = ["/03", "/04", "/05", "/06", "/07", "/08", "/01", "/02"]
     for (let index = 0; index < order.length; index++) {
@@ -183,8 +183,8 @@ try {
     assert.deepEqual(ended.target, original.target)
     ended.camera.forEach((n, i) => assert.ok(Math.abs(n - original.camera[i]) < 1e-8))
     const restored = await read()
-    assert.deepEqual(restored.native.receipt, first.native.receipt)
-    assert.equal(restored.standing.turn, first.standing.turn)
+    assert.deepEqual(restored.native.receipt, startAtTwo.native.receipt)
+    assert.equal(restored.standing.turn, startAtTwo.standing.turn)
     await press(section.getByRole("button", {name:"Withhold at original TWO"}))
     assert.match(await status.textContent(), /Withheld at original TWO/)
     await press(section.getByRole("button", {name:"BACK to original TWO"}))
