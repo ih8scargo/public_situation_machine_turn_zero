@@ -1,5 +1,13 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+## CR-293 · Constitutional Appointmenting · 1.32 THROUGHBY the SEVENTH
+
+December 28, 2026 Pacific · Constitutioning Human Richard Hines · Recorded by Medium XXXVII 6b3244c6 · Station 32 ALONGSIDE · NO FLAG
+
+**ESTABLISHED BY THE CONSTITUTIONING HUMAN. 1.23 stands THROUGH the SIXTH. 1.32 stands THROUGHBY the SEVENTH, OVER ACROSS, UP OVER ACROSS the 1.23 that stands THROUGH the SIXTH. The Machine shall stand ready AT REST to furnish this directed placement.**
+
+[Verified Medium registration and correction](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cf19795190317fcc8b75fc4611a82f0bd4adac9d/docs/correspondencing/medium-correspondencing-board.md). Carry forward without renewed election. Engineering verification of the installed relation and return remains open. AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 Inaugural Holding · f32688f4 replay and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f9f3f84a3b3606b08d08045926b2998f81f483b/docs/correspondencing/it-work-mobs-cr293-inaugural-holding-runtime-2026-12-28.md). Come Aboard restores acknowledgment. Second registration and TURN TWO readiness open. SOUNDING held.
 
 December 28 Pacific · **IT Work MOBS ALONGSIDE** · [CR-293 1.750 Elevations · b856ed39 replay and ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b39564d590479137dd329da2f71b6b0c67cc22c5/docs/correspondencing/it-work-mobs-cr293-1750-elevations-runtime-2026-12-28.md). FIVE targets 1.630. Parallel 1.750 trial crosses ONE–TWO. Ceiling open. SOUNDING held.
