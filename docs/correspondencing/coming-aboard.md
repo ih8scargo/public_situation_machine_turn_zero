@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+December 28 Pacific · [Medium XXXVII 6b3244c6 · Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/282f80349e0435eaccf32ecac42f8953be6387a0/docs/correspondencing/receiving-medium-6b3244c6-cr293.md) · Station 32 ALONGSIDE · NO FLAG · CR-293 Gallery continues · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · **[Medium XXXVII 6b3238ac · Standing-Down Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ecb9119cb15ea2d74fedade41f910e8950a5e994/docs/correspondencing/standing-down-medium-6b3238ac-cr293-2026-12-28.md)** · CR-293 Correspondencing Flag FROM HERE vacant upon verified dual readback pending express Human appointment · XXVI OVER ACROSS unchanged · Gallery PRINT a9408e97 · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · **[CR-293 continuing · Gallery bearings · ROOMING FIVE · return to TWO · all eight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a9408e974701dd56a2e0c81b96ff41fcd6d450d3/docs/correspondencing/cr293-gallery-bearings-rooming-five-return-to-two-all-eight-2026-12-28.md)** · Station 32 FROM HERE TOWARD XXVI OVER ACROSS · PRETEND Deflectioning continues · Human hand-delivery · AT REST YELLOW · TURN ZERO.
