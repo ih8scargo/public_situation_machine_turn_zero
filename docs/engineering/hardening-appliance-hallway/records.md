@@ -1714,3 +1714,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-292 · Station 28 · EIGHT ROOMINGS Receiving](gobbs-groundward-standing/cr292-bindings/eight-roomings-receiving.md) · Original seated origin, each opening Pocketing, exact P inheritance and the supported receiving hold.
 
 [Gobbs CR-292 · Station 28 · EIGHT ROOMINGS Worked Return](gobbs-groundward-standing/cr292-bindings/eight-roomings-return.md) · Eight surveyed Regards, guarded original opening and exact Return, nested inverse, prepared J vertex and seven unregistered initializers.
+
+[Gobbs CR-292 · Station 28 · Register What Stands Receiving](gobbs-groundward-standing/cr292-bindings/register-standing-receiving.md) · First-opening confirmation and existing TWO–FIVE–TEN and signed Body readback.
