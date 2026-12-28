@@ -64,7 +64,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDrawbridge do
          choice: choice,
          signed_delta: delta,
          bridge: %{lower: @lower, upper: @upper, sixth: 1.23, midpoint: @midpoint},
-         bellows: bellows(chart, slice_offset, not is_nil(choice)),
+         bellows: bellows_slices(chart, slice_offset, not is_nil(choice)),
          halves: halves(touch, chart),
          passage: passage,
          readiness: readiness,
@@ -181,7 +181,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDrawbridge do
     end
   end
 
-  defp bellows(chart, offset, preview?) do
+  def bellows_slices(chart, offset, preview?) do
     sign = &CardRelationings.point(&1, chart)
     vector = &ClaspedSections.vector(&1, chart)
     faces = glass_faces()

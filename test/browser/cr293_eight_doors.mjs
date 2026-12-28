@@ -202,6 +202,68 @@ try {
     const bind = page.getByRole("button", {name:"Use this exact File for ONE"})
     const pickFile = id => press(groundwardEntries.locator(`[data-id="${id}"]`))
 
+    async function testCameraCourses() {
+      const controls = nav.locator("[data-gallery-camera-courses]")
+      const stop = controls.locator("[data-camera-course-stop]")
+      const offsets = controls.locator("[data-camera-course-step]")
+      const readings = controls.locator("[data-camera-course-bearings]")
+      const selectCourse = controls.getByLabel("Camera course", {exact:true})
+      const cameraSelect = controls.getByLabel("Compare Camera")
+      const peek = controls.getByRole("button", {name:"Regard this Camera"})
+      const advance = controls.getByRole("button",{name:"Next Camera stop"})
+      const reverse = controls.getByRole("button",{name:"Previous Camera stop"})
+      const cabinet = await fileRead.textContent()
+      const original = await read()
+      const arrived = []
+
+      await reveal(nav, onward)
+      await reveal(controls, advance)
+      for (const [id, path] of [
+        ["0", [2,4,6]], ["1",[8,1,2]], ["2",[2,3,4,5,6,7,8,1,2]]
+      ]) {
+        await selectCourse.selectOption(id)
+        await stop.getByText(new RegExp(`^${room(path[0])} · stop 1`)).waitFor()
+        for (const [i, door] of path.slice(1).entries()) {
+          await press(advance)
+          await stop.getByText(new RegExp(`^${room(door)} · stop ${i + 2}`)).waitFor()
+          if (id === "1" && door === 1) {
+            await offsets.getByText(/Δ raw aim 171\.219629.*Δ LEFT -8\.78037.*comparison -90/).waitFor()
+          }
+          if (id === "1" && door === 2) {
+            await offsets.getByText(/Δ raw aim -18\.1593.*Δ LEFT 161\.840699/).waitFor()
+          }
+        }
+        if (id !== "0") arrived.push(await readings.textContent())
+        for (const [i, door] of path.slice(0,-1).reverse().entries()) {
+          await press(reverse)
+          await stop.getByText(new RegExp(`^${room(door)} · stop ${path.length - i - 1}`)).waitFor()
+        }
+      }
+      assert.equal(arrived[0], arrived[1])
+
+      await cameraSelect.selectOption("center_camera")
+      await press(peek)
+      await stop.getByText(/prepared Camera/).waitFor()
+      assert.notDeepEqual((await read()).view, original.view)
+      await press(controls.getByRole("button",{name:"Withhold Camera course"}))
+      await stop.getByText(/entering view restored/).waitFor()
+      assert.deepEqual((await read()).view, original.view)
+      await cameraSelect.selectOption("table")
+      await press(peek)
+      await stop.getByText(/prepared Camera/).waitFor()
+      await controls.getByLabel("Bellows slice").selectOption("3")
+      await controls.locator("[data-camera-course-bellows]").getByText(/YT .*\+\.005 PRETEND/).waitFor()
+      await press(controls.getByRole("button",{name:"BACK from Camera course"}))
+      assert.equal(await controls.getAttribute("open"), null)
+      assert.ok(await controls.locator("summary").evaluate(el => el === document.activeElement))
+      const returned = await read()
+      assert.deepEqual(returned.view, original.view)
+      assert.deepEqual(returned.native.first_touch, original.native.first_touch)
+      assert.equal(await fileRead.textContent(), cabinet)
+      console.log(JSON.stringify({build,owner,cameraCourses:true,forwardAndReverse:3,
+        sameTwoArrival:true,firstRetained:true,drift:0,turn:0}))
+    }
+
     for (const index of targets) {
       await go(index)
       await fileRead.getByText(/Elect the exact File/).waitFor()
@@ -211,11 +273,13 @@ try {
       await press(bind)
       await fileRead.getByText(/Antecedent File.*revision sha256:.*authorized parent/).waitFor()
       await addressRead.getByText(/PRETEND address/).waitFor()
+      if (index === first) await testCameraCourses()
       if (index === 1) {
         const accepted = await fileRead.textContent()
         await press(browse)
         await pickFile("garden")
         await pickFile("plans")
+        await groundwardEntries.locator('[data-id="garden-log"]').waitFor({state:"visible"})
         const wrong = await send("file", {id:"garden-log", revision:"wrong-revision"}, "at-rest-groundward")
         assert.match(wrong.refusal, /exact source revision/)
         await pickFile("garden-log")
