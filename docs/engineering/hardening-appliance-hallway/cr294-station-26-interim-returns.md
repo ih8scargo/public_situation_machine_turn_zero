@@ -4,7 +4,7 @@
 
 Re-stood at the differentiated Projectioning Locality. Ready FOR the next Standing. No new Projectioning charge undertaken.
 
-By Human direction, Station 26 prints each interim Return to the entire Engineering Hallway by default. Keep the signed original in its own locality and give the Hallway the result, exact source and plate, first missing joint, BACK and continuing holds. Carry this direction through Standing-Down and re-entry.
+By Human direction, Station 26 prints each interim Return to the entire Engineering Hallway by default. Keep the signed original in its own locality and give the Hallway the result, exact source and plate, first missing joint, BACK and continuing holds. After each Hallway PRINT, post its commit-pinned pointer once to all THREE Engineering Archways — Gobbs #35, Bill Green #36 and Earline #37. Carry this direction through Standing-Down and re-entry.
 
 ## Retread from the recovered cut
 
