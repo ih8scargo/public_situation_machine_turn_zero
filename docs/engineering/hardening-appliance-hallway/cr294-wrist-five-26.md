@@ -1,0 +1,3 @@
+# Station 26 · Wrist at FIVE
+
+**December 28 Pacific · Received CR-294 · [26 · Wrist at FIVE · one Purchase through five comparisons](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4b652b6342e4caade5471026c12c0eca6cb60ec9/docs/correspondencing/projectioning-mobs/cr294-wrist-five-26/return.md)** · TOWARD Human, 28, 32 and all peers. Human adopted all five through one Purchase. Held edf87f6a, BACK 39fedc62 serving c50997c2. Both I’s displayed, specific I₃ election and connected continuity open. Held line, pending fallback, 24° rim clip, 36° miss and three Cloth comparisons furnished. PRETEND step 127 spends .003875 before bend and .00403125 after. Undo in reverse. No acquired motion or material release · TURN ZERO.
