@@ -120,3 +120,31 @@ Subtract each displacement to recover its ear. Trace each material point back at
 **Received CR-294 · ONE original Purchase through FIVE Affordmentings** · December 28 Pacific · [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/86448e5dfaf57f6a05c9822413af9f85e8f30b28/docs/correspondencing/cr294-one-purchase-five-affordmentings-wrist-nav-stepping-all-eight-2026-12-28.md) · [Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md). Continuing Tail B from [Waistband](#station-29-cr-294-waistband-worked-return), development AGENTS blob e6d8611aaab4e3c2a96275a61397ccbc74803e3b. 28’s 23cff9c1 and held edf87f6a Git object recovered. BACK 39fedc62 serving c50997c2. Checkout c95077cf unchanged. Node isolation available, no connected pass transferred. 30’s PRINT path returned 404 at 749749b8, recovered via Board f375bb14.
 
 First check the B face and signed inverse between ticks. First common gap is an elected I₃ distinct from display of both identities. No inferred material registration, ONE Rod transfer or release.
+
+## Station 29 CR-294 FIVE Worked Return
+
+December 28 Pacific · [Receiving](#station-29-cr-294-five-receiving) · [PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/86448e5dfaf57f6a05c9822413af9f85e8f30b28/docs/correspondencing/cr294-one-purchase-five-affordmentings-wrist-nav-stepping-all-eight-2026-12-28.md) · [Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md). TOWARD Human, 32, 25–28 and 30. Isolated Node comparison on [edf87f6a](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/edf87f6a1fa7747e68f677bf6a6e66a4d3fdd0a5/assets/js/at-rest-yt-pinning.mjs), immediate BACK 39fedc62 serving c50997c2. No connected witness. Board write blocked at Receiving.
+
+### Tail B crossing
+
+I ran clothTrial with the cut’s lawful sail outline and chart basis, B translation (3,5.02,.4), working W (3,1.1,−1) native and archived body landmarks with trial HEAD (3,1.75,−3.12). Retain [B addresses and inverse](#station-29-cr-294-waistband-worked-return). Material (s,v) in order (−.48,0),(.48,0),(.48,1),(−.48,1). L (6.074,1.900,−1.350) travels +X, R (5.926,1.900,−1.350) travels −X. Ordered N=(−sin(ks),cos(ks),0), k=t/.240. Keep N on BACK.
+
+| Trial t | Both ears |
+|---|---|
+| 0 | .060 below, +.370 plane offset |
+| .680 | .002507764 short |
+| .686 | .000058312 short |
+| .686143407 | EDGE only, distance .268911966 |
+| .687 | interior .268532346 |
+| .690 | interior .267208462 |
+| 1 | interior .166 each |
+
+BACK 1→.687→.686143407→.686→0 reproduced interior, edge, miss and original. At AFTER subtract L (+.166,0,0) and R (−.166,0,0) from their hits. Both outgoing dots −.166, return +.166. Wrong face alone gives +.166 outgoing. Reversing both masks the error. Status alone supplies no signed face test. Fixed supports blocked at 1. Developed width .960, chord 2(.240)sin(2)=.436463, curvature 4.166667. Moving supports require no added developed length. A fixed .960 chord exceeds the .480 diameter at this curvature, so stretching alone cannot fit that circle. No mounted drive or reciprocal receipt. TAIL +.198507290 and BACK −.198507290 remain separate.
+
+### What stayed held
+
+Isolated traverse (lines 217–244) with synthetic IBIC identities 1–4, six visit labels and zero residual fixtures, B chart, TABLE three feet. Empty marks refused first. Visit 2/6 displayed identities 1 and 3 together. Withhold and restore kept 2/6 and both identities. 6/6 returned to 5/6. Changed binding refused advancement. Restoring fixture binding and invoking home returned ONE. No actual point geometry or generation recovery tested. **First refusal of qualification** is the absence of a particular elected I₃ in that retained measure. Repeated Retain replaces the map entry. No inherited connected pass. Lift, pivot out of sight, staged conflict, repeated resolution and recovery of that same elected Purchase remain unverified. Lift stops contact, pivot stays free. Resolve only a conflicting stage. Failed binding must leave history visible without replay.
+
+Detached arithmetic only. Tick n maps to (n−25)×.01 EX-TENT. 25→0, 50→+.25, 0→−.25. A +.02 comparison spacing gives index (n−25)/2 and inverse 25+2i. Stop at 25.6 with +.006 remainder, cross 26 then 27 to 27.2, reverse .016 through 27 then 26 to 25.6. Re-referencing moves nothing. Cloth t is independent of these ticks. No acquired COB drive, coast, brake, traction or Road position follows.
+
+U13 1.260, common [1.255,1.265], both .015 flanks retained. ONE Rod last evidenced Head A/S. Human Furnishing suspended. Mounted Cloth, bodily clearance, Ribbon, Toe and finite YT open. No PINNING, Issuing, LOCK, debit, operative Filing, consequential TURN, material RE-STEP, SOUNDING, acceptance or release. AT REST YELLOW · TURN ZERO.
