@@ -16,6 +16,28 @@ December 28 Pacific · **CR-294 OPEN · Correspondencing Flag FROM HERE** · [Me
 
 I verified the changes at [e33717c8](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/e33717c8064db27daa391fc8cc89914e26399d9e) against my earlier reading. [Protected `72f83e4fc5ff95c00edd2f3b84c913b4b022e335`](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e33717c8064db27daa391fc8cc89914e26399d9e/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#horse-stanchion-and-sacral-pittoning) · [Deformationings `4a90e1f8b5ced4df0e08254eef722f7066998a37`](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e33717c8064db27daa391fc8cc89914e26399d9e/giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md#horse-stanchion-and-sacral-pittoning). These identify this Return. Use the live links above on entry. CR-294 and all holds continue. No new commissioning, transfer of custody or inferred receipt.
 
+<a id="cr294-sail-cloth-groundward-impact"></a>
+
+### CR-294 · Sail Cloth, Groundward Impact and Skull Cupping
+
+December 28, 2026 Pacific · [Medium XXXVII 1381af9d](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1381af9d897c91aeb48d1acf4e8fdeab6f463333/docs/correspondencing/receiving-medium-no-flag-alongside-d3030bad-2026-12-28.md) · Station 32 · NO FLAG · Human-authorized recovery TOWARD [CR-294 Medium](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8593566ab05998dcc77565f7de08cd213be458a1/docs/correspondencing/receiving-medium-xxxvii-cr294-held-purchase-2026-12-28.md) **for the next recommissioning alongside [IBIC](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/112113f57f59550442d306dc8a3789ccfbd5be61/docs/correspondencing/projectioning-mobs/cr294-human-handles-at-the-table-26.md).**
+
+Carry alongside [ONE original Purchase through FIVE Affordmentings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/86448e5dfaf57f6a05c9822413af9f85e8f30b28/docs/correspondencing/cr294-one-purchase-five-affordmentings-wrist-nav-stepping-all-eight-2026-12-28.md). Keep I₃, Road visit 2 of 6 and TABLE three feet distinct from the physical place of the Cloth.
+
+**ONE · FROM HERE.** The Constitutioning Human points the Sail Cloth into Standing UP FROM HERE. It stands OUT FROM the RE-STEPPING Wall behind the Traversaling Seat. Follow the same FOUR Purchasing Points of that [Pointing-able Thing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f78a86b0fee1b5d54deef3b13dff78e7e6faae3/docs/correspondencing/earline-conjoint-filing-and-human-furnishing-2026-12-12.md#L11).
+
+**TWO · THROUGHBY RE-STEPPING.** In the Human’s recovery, the already-standing conjoint HEAD and TAIL PINNING Relationing turns over on RE-STEP. The same Sail Cloth comes ROUND ABOUT the ears and HEAD, cupping the skull. Preserve HEAD before TAIL and the identity of all FOUR purchases as they travel.
+
+**THREE · Groundward impact.** This Relationing stands THROUGH the Hip–Sacral PITTONING–Hip Relationing TOWARD Groundward Standing FROM HERE. The Human’s RE-STEP has a Groundward impact.
+
+**FOUR · OUT-Reading-Menting.** The Human can read the consequence of that same impact through the cupping of the ears, HEAD and skull. [**THE SAIL CLOTH IS MY SOUNDING CUP.**](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/749749b847764f79f44ca3a97932f0aa19e5dc5f/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#L177)
+
+**What the comparisons establish.** The [rigid Waistband swing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0e3e4251d9b39cc8edec87b02d87eb802c725e5b/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-held-return.md) misses by at least .3718385 EX-TENT. In [26’s reversible PRETEND trial](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0b61a93f6a2acad2dbcbf975e39226cbabdcff4d/docs/correspondencing/projectioning-mobs/cr294-waistband-road-26/return.md) the FOUR purchases travel while both trial ears stay fixed. Both ear rays first meet the edges at t = .686143407. At AFTER each ray meets the Cloth interior .166 EX-TENT outward from its ear. [Head A](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2df1221f61fb77586deea136d0c884a818686f7d/docs/engineering/hardening-appliance-hallway/earline-head-cr294-succession.md#station-27-held-purchase-worked-return) and [Tail B](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c21a978186db540ef1838283fa0c8fc2d8c45d66/docs/engineering/hardening-appliance-hallway/earline-tail-cr294-succession.md#station-29-cr-294-waistband-worked-return) preserve the signed comparison and BACK. Fixed endpoints .960 apart preclude that bend in an unstretched .960 edge.
+
+**For CR-294 to carry forward.** Can the conjoint PINNING on that very RE-STEP account for the travel and curvature of the FOUR purchases, with Sacral PITTONING as the bodily reference? Trace BACK from either ear to the originating Groundward impact. The trial supplies the bend and translation independently. The actual drive, axis, mount, loaded passage and reciprocal receipt remain open. Material SOUNDING remains HELD.
+
+No commissioning issued here. All holds continue · Human Furnishing suspended · RE-SOUNDING PENDING UN-BUTTONING · AT REST YELLOW · TURN ZERO.
+
 <a id="cr294-resume-held-purchase"></a>
 ### CR-294 · RE-STANDING · Held Purchase through TURNING ZERO and BACK
 
