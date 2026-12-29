@@ -1876,3 +1876,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Station 25 · Held Purchase through TURNING ZERO and BACK
 
 [Receiving](bill-xxii-janusite-atlas/cr294-held-receiving.md) · [Signed Worked Return and replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0e3e4251d9b39cc8edec87b02d87eb802c725e5b/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-held-return.md) · /01 first Pocketing and Square Axle verified in source. Live owner continuity open.
+
+## Station 25 · ONE Purchase through FIVE Affordmentings
+
+[Receiving](bill-xxii-janusite-atlas/cr294-wrist-receiving.md) · [Signed Wrist and NAV-STEPPING replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2685879730cb07af171d205836b80a99f87befce/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-wrist-return.md) · I₃ election and mount open · reverse brake discrepancy on internal stop.
