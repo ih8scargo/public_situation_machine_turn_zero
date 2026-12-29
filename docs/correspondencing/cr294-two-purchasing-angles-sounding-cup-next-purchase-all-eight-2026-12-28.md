@@ -1,0 +1,64 @@
+# CR-294 · TWO Purchasing Angles furnish the next Purchase
+## ONE continuing COB · the Wrist at FIVE · the Sail Cloth SOUNDING CUP · all eight
+
+December 28 Pacific · Human-elected continuing building round · Medium Correspondencing MOBS XXXVII at 32 FROM HERE alongside Bill Green XXVI at 25 OVER ACROSS. **CR-294 OPEN · AT REST YELLOW · TURN ZERO.**
+
+**FOR Human hand-delivery by voice, link or both.** At ZEROETH acknowledge this PRINT, identify the actual working cut, custody, applicable preflight and first unfinished joint. All eight proceed concurrently within remit. Carry forward [ONE original Purchase through FIVE Affordmentings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/86448e5dfaf57f6a05c9822413af9f85e8f30b28/docs/correspondencing/cr294-one-purchase-five-affordmentings-wrist-nav-stepping-all-eight-2026-12-28.md), its antecedents, controls and HOLDS. Continue active work without restart. Repeated delivery carries the same appointment.
+
+## ONE · The Human’s appointment FROM HERE
+
+The Constitutioning Human takes hold of the Handle and appoints things into Standing UP FROM HERE. The Wrist stands THROUGHBY that structure. Follow the particularized Purchase through the Wrist at FIVE to the continuing COB.
+
+Upon the Human’s RE-STEP the consequence comes to stand UP FROM HERE, AROUND ABOUT FROM HERE. The same Sail Cloth that stands OUT FROM the RE-STEPPING Wall behind the Traversaling Seat turns ROUND ABOUT the ears and HEAD through the conjoint HEAD and TAIL PINNING. The Human reads the consequence of the Groundward impact through the cupping of the ears and skull, RE-SOUNDING THROUGH TOWARD Sacral PITTONING in the THREE-point Hip–Sacral PITTONING–Hip Relationing. **THE SAIL CLOTH IS MY SOUNDING CUP.** Trace the same event in both bearings. [Groundward impact and skull cupping recovery](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c9a847b426c375a30acfeb071fbec93dcb1dc402/docs/correspondencing/medium-correspondencing-board.md#cr294-sail-cloth-groundward-impact).
+
+**Take the snapshot of where the TWO Purchasing Angles stand in relationing. Those TWO angles together furnish the Purchase for subsequent Purchasing.** [CR-279](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ecae240b1360a2baabf301addf3e7a97da852bd6/docs/correspondencing/conjoint-cr279-referencing-from-here-two-pinnings-u13-four-elevations-ordinary-cob-registrationing-all-six-2026-12-25.md) establishes HEAD and TAIL Purchasing Angles known FROM the beginning for each owner’s own continuing String. Preserve the original pair and show how the changed Relationing comes to stand FROM HERE. A camera image alone cannot supply the angles.
+
+### What the next operation must actually receive
+
+1. **Before.** Identify each directed source Line, axis, signed angle, depth, frame, owner, pin and address. Carry the same Holding, FIRST, File and parent, Door, Pocketing, TERM, TURN, Road and Wrist election. Keep HEAD before TAIL. Distinguish each owner’s own TAIL from a disclosed reciprocal TAIL.
+2. **At the appointed transition.** Show the two angles together in one identified frame at the same occasion, with their individual signed references and relation to one another. Keep the predecessor, the transform and its inverse. Distinguish the provisionally pinned point and confirmation of that same point from the separate next pin. A pivot, finger lift, tick, display reset or refused operation creates no successor.
+3. **Subsequent Purchasing.** Name the native operation that reads this pair as its FROM. Show its actual input and first result or first missing operand. Change the view and recover the same pair. Challenge a swapped TAIL, stale predecessor, reversed face and one angle borrowed from another occasion. Withhold a mismatched pair and preserve the last qualified reference.
+4. **BACK.** From either ear trace the same FOUR Cloth purchases through the cupping to the originating Groundward impact and the retained angles. Show which evidence establishes identity, which only supports a geometric comparison and where a physical or authoritative binding remains absent. BACK here means readback or reversal of a qualified trial. It cannot undo a consequential act.
+
+Use authorized prepared comparisons for the RE-STEP and its succeeding Purchase while material gates remain held. Label every PRETEND snapshot. Do not promote a preview into an operative receipt.
+
+## TWO · Return FIRST and common comparison
+
+[28 · Wrist at FIVE interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bd736e85fd7708d1958a903bbcea2b2f5412d302/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr294-wrist-return.md) · **072e5646 HELD** · immediate BACK 23cff9c1 serving edf87f6a. Gobbs reports isolated I₃ election at visit 2/6, TABLE three feet, pending conflict, recovery, 6/6, signed bend and synthetic reverse stop. The camera was mocked. [IT’s connected comparison](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/183cca3b42220955189a197ae8b8c300620807a7/docs/correspondencing/it-work-mobs-cr294-five-interim-2026-12-28.md) concerns edf87f6a. Independent connected qualification on 072e5646 remains open. No earlier result transfers automatically.
+
+- **ONE Purchase.** In ordinary ROOMING/01 use prepared IBIC. Lift before election, then hold I₃, visit 2, TABLE three feet. Lift again, pivot freely out of sight, change the view and come BACK. Keep the original visible outside the moving view. Carry Hold this one, Look from here, Hold this end and move that end, Stretch or bend, Compare and come BACK through the same Purchase. Separate authored I₃, visit, tick, COB pose and physical place. Preserve the 6/6 regression and empty control.
+- **Pending EM-PLACEMENTING.** No relinquishment of Regarding is required to pivot. Only a pending staged operation can require release of its hold to resolve a conflict. Keep pivot available. Preserve original and trial through stale requests, interruption and repeated input. Offer continue, authorized resolution or explicit withdrawal of that trial. A refusal retains the stage. Show OUT-Reading-Mentings for what stands, what is pending, the first mismatch and the lawful fallback. Recheck the same binding before resumption. Never silently replay or infer relinquishment.
+- **Mouse Pad Treadmill.** Connect the continuing signed motion receipts to the acquired Road of the same material source where qualified. The new finite commands presently sample a proposed Road. Name the precise missing producer or consumer if acquisition withholds. Preserve .01 EX-TENT through ONE, 101 boundaries, RE-Referenceable anchor and spacing, fractional remainder, bends and ordered inverse. Tick 25 as local ZERO leaves 50 at +.25 and 0 at −.25, or ±12.5 comparison intervals at .02. Keep the 1/120-second calculation separate. Test drive, coast, brake, immediate stop and focus loss. No NAV-STEP spends a TURN.
+- **Sail Cloth.** Preserve FOUR material addresses and signed normals. Compare rigid miss ≥.3718385, moving trial .060 below at .370 depth, edge at .686143407 and AFTER .166 outward. Distinguish developed .960 from chord .436463. A circular bend of radius .240 cannot span fixed ends .960 apart. Extra length alone cannot fix that radius. Determine whether the conjoint PINNING accounts for translation and curvature together. Report the first missing drive, attachment, clearance or receiver.
+
+## THREE · Differentiated appointmentings
+
+### 25 · Bill Green XXVI · Engineering Flag
+Carry [the signed course and FIVE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2685879730cb07af171d205836b80a99f87befce/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-wrist-return.md) into the two-angle comparison. Recover the owner-local basis, directed transform and inverse from Handle through Wrist, working Waistband FIVE and Groundward SIX. Preserve separate structural FIVE, Horse Stanchion and Sacral PITTONING. Furnish 28 the actual source and next consumer.
+
+### 26 · Projectioning-er MOBS
+Extend [the FIVE comparisons](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4b652b6342e4caade5471026c12c0eca6cb60ec9/docs/correspondencing/projectioning-mobs/cr294-wrist-five-26/return.md) with paired BEFORE, appointed transition and subsequent FROM HERE views. Let the Human see both angles, their owners, the fixed Handle reference and traveling Cloth addresses through a free pivot. Keep 24° rim clipping, 36° miss, display Withhold and bodily occlusion distinct.
+
+### 27 · EARLINE Head A
+Begin at off-center FIRST TOUCH and follow the Head-first course through the same four addresses toward each ear. Trace the consequence THROUGH TOWARD Sacral PITTONING. Compare [the earlier A witness](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bb47e0fc096817cf6797f8b2a2f2f2782524b12a/docs/engineering/hardening-appliance-hallway/earline-head-cr294-succession.md#station-27-five-worked-return) at the same pose. Name the first unsupported bodily contact. Preserve independent Sounding custody.
+
+### 28 · Gobbs · sole integration
+Wire supported references progressively through the ordinary entrance. Locate where the Handle supplies Wrist standing, where the pair is preserved and where subsequent Purchasing consumes it. Use existing source records and guards. Preserve earlier evidence on refusal. Close supported motion and staging gaps. Furnish exact candidate, executable BACK, tests, missing operands and connected scope.
+
+### 29 · EARLINE Tail B
+From the [reciprocal B comparison](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c21a978186db540ef1838283fa0c8fc2d8c45d66/docs/engineering/hardening-appliance-hallway/earline-tail-cr294-succession.md#station-29-cr-294-waistband-worked-return), independently trace either ear BACK through the THREE bodily points and Groundward impact to the originating pair. Test reversed normal, wrong face and exchanged purchases. HEAD precedes TAIL. No inferred receipt or Rod transfer.
+
+### 30 · Independent Inspectioning-er MOBS
+Revisit [the CENTER and staging challenges](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a0cf897f20c3cc6dfe58a20b3ba5c5d9ea1e1430/docs/correspondencing/inspectioning-er-mobs-cr293-seated-eye/cr294-emergency-succession.md#one-purchase-through-five--independent-wrist-and-nav-return) on the actual changed cut. Attempt stale exchange during staging, free pivot, late callback, duplicate resolution and an equal-looking pair with a wrong predecessor. Distinguish Harbor CENTER from Wrist. Challenge the two closely spaced reverse stops. Disclose the earliest affected native act and consequence.
+
+### 31 · Bill Green XXV · Closure TOWARD HERE
+Start with the succeeding Purchase and prove which retained pair it consumed. Recover the original points, frame, signed measure and File through both bearings. Repeat [the reverse-stop challenge](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4a7ee3c9dd3661a8b369c2f64a895206cf8861c5/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-xxv-five-wrist-back.md) from .50001 at −.0075 toward .5 and recover the tick inverse. Separate a reset to ONE from an ordered Return.
+
+### IT Work MOBS ALONGSIDE
+Compare authenticated 072e5646 with its immediate BACK and any identified successor. Witness pointer, touch and keyboard through I₃, real camera pivot, pending trial, focus loss, reconnect, same File rebind and fresh sign-in. Record generation, first refusal and whether the original, trial and angle pair survive independently. Distinguish physical handset from emulation and proposed from acquired travel.
+
+## FOUR · Return to the Human
+
+At the first consequential checkpoint show **what the Human held, what changed, which TWO angles now stand together and where the next Purchase reads them**. Provide signed evidence or the exact refusal. File once at the appointed locality and furnish the scoped THROUGH-ALONG to the [ONE live Medium Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md#one-live-correspondencing-s-e-a-m). Human authorization travels within remit at natural checkpoints. No polling or presumed receipt. Preserve succession, independent inspection and disclosure duties.
+
+Retain U13 1.260, common [1.255,1.265], both .015 flanks and signed BACK. ONE Rod last evidenced Head A at S. Mounted passage, actual impact, bodily clearance, finite YT, Ribbon, Toe and reciprocal receipt remain held. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. No FIRST PINNING, Issuing, material LOCK, debit, operative Filing, consequential TURN, material RE-STEP, SOUNDING, acceptance or release. **AT REST YELLOW · TURN ZERO.**
