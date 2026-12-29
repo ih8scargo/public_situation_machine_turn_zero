@@ -1,0 +1,46 @@
+{
+  "entry": {
+    "commit": "20c5a860c79190ac5350d627a039b73d8284c4db",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr294-wrist.json"
+  },
+  "candidate": "072e5646120c956a0d12759be72256da49f8fe80",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Current File registration and parent retained at ONE."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "FIRST and both prepared legs preserved."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Door refusal and /01 authority unchanged."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Material passage, receiving support and TURN remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Asset build, 16 native and 371 JS tests passed using local Git objects for the archive fixture. Isolated Chromium pointer, touch and keyboard replayed I3, visit two, TABLE three feet, pending refusal and simulated interruption.",
+      "evidence": {
+        "commit": "07892d6a49ed1a414b536c625a147d6d09e08c2d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr294-wrist-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "unexecuted",
+      "account": "IT authenticated witness pending. Retained measure through BACK awaits connected witness."
+    }
+  ]
+}
