@@ -1,3 +1,4 @@
+import {wristPanel} from "./at-rest-wrist.mjs"
 export function ytPinning({tag, button, select, labeled, point}) {
   const host = tag("details")
   host.dataset.ytPinning = ""
@@ -214,7 +215,22 @@ export function ytPinning({tag, button, select, labeled, point}) {
   let roadKey
   let obscured = false
 
+  const wrist = wristPanel({tag,button,labeled,select,check(accept,reject) {
+    if (!commands) return reject("Gallery unavailable")
+    commands({address:1260,direction:"here",angle:0},packet=>{
+      result=packet.yt
+      accept()
+    },reject)
+  }})
   function traverse(step, home = false) {
+    readVisit(step,home)
+    const h=current.yt?.head_trial ?? result?.head_trial
+    wrist.update(current,measures.get(key),h ? {
+      cloth:clothTrial(h,0).purchases,bent:clothTrial(h,1).purchases,
+      curvature:1/.240,five:h.waistband.center
+    } : null)
+  }
+  function readVisit(step, home) {
     const file = current?.file
     const marks = file?.marks
     const path = marks?.road?.visits
@@ -257,6 +273,7 @@ export function ytPinning({tag, button, select, labeled, point}) {
       }, refusal => {
         if (expected !== roadKey || measureAtRequest !== measures.get(key)) return
         heldI.textContent = ""
+        wrist.interrupt(refusal)
         roadRead.textContent = withheldRoad(refusal, measureAtRequest)
       })
   }
@@ -264,7 +281,7 @@ export function ytPinning({tag, button, select, labeled, point}) {
     button("Unscroll one visit",()=>roadAction(1)),button("RE-Roll one visit",()=>roadAction(-1)),
     button("Withhold I from sight",()=>roadAction(0,true)),
     button("Regard the retained I",()=>roadAction(0,false)),
-    button("BACK to original ONE",()=>roadAction(0,false,true)),heldI,roadRead)
+    button("BACK to original ONE",()=>roadAction(0,false,true)),heldI,roadRead,wrist.host)
   host.append(summary,
     labeled("Groundward address", address), labeled("Netting approach", approach), preview, hold, back,
     status, ledger, direction, geometry, mark,
@@ -355,7 +372,14 @@ export function ytPinning({tag, button, select, labeled, point}) {
   host.ontoggle = () => { if (host.open && !result) previewAt() }
 
   return {
-    host,
+    host,wrist,
+    axis() {
+      const h=current?.yt?.head_trial ?? result?.head_trial
+      if (!h) return null
+      const [a,b]=h.axle
+      const center=a.map((x,i)=>(x+b[i])/2-h.waistband.zero[i])
+      return h.waistband.basis.map(v=>v.reduce((sum,x,i)=>sum+x*center[i],0))
+    },
     close() { host.open = false },
     update(packet, request) {
       const identity = JSON.stringify([packet.occasion, packet.door, packet.draft.first, packet.file?.election, packet.file?.placement?.source ?? null])

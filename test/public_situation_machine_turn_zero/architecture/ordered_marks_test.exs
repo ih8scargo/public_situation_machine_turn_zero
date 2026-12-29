@@ -190,6 +190,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrderedMarksTest do
     assert AtRestGalleryNav.divergence(changed, first, nil) =~ "continuity lost"
     refute AtRestGalleryNav.recover_marks(changed, first)
     marks = AtRestGalleryNav.recover_marks(first, first)
+    assert marks.wrist.pocket == frame.first.source
+    assert marks.wrist.revision == source["descriptor"]["revision"]
+    assert marks.wrist.predecessor == first.region["predecessor"]
+    assert byte_size(marks.wrist.ancestry) == 64
     assert Enum.map_join(marks.back, & &1["mark"]) == "CIBI"
     refute hd(marks.forward)["identity"] == Enum.at(marks.forward, 2)["identity"]
   end

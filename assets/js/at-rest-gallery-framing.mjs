@@ -90,6 +90,10 @@ export function galleryFraming(regard) {
   const acts = tag("p")
   const browseFile = button("Choose Groundward File for ONE", () => {
     if (!packet || pending) return
+    if (pinning.wrist.pending) {
+      status.textContent="File replacement withheld. Continue or withdraw the pending trial."
+      return
+    }
     latest.commands.openFramingFile(browseFile, done =>
       request(packet.draft, frameView, "", false, result => done(result.file), "bind"))
   })
@@ -182,7 +186,23 @@ export function galleryFraming(regard) {
       close()
       summary.focus({preventScroll:true})
     }))
-  host.append(summary, labeled("Approach surveyed Door", door), identity, status, work)
+  let originalView
+  const pivot = numeric(-180,180,1)
+  pivot.value=0
+  pivot.type="range"
+  pivot.oninput=()=>{
+    if (!latest?.commands.pivotWrist) return
+    originalView ??= latest.commands.capture()
+    latest.commands.pivotWrist(originalView,Number(pivot.value),pinning.axis())
+    status.textContent=(pinning.axis()?"Square Axle":"View center · Axle unavailable")+" · free Regarding "+pivot.value+"°. Visual Detent and physical occlusion unverified."
+  }
+  const restoreView=()=>{
+    if (originalView) latest.commands.restore(originalView)
+    originalView=null
+    pivot.value=0
+  }
+  host.append(summary, labeled("Approach surveyed Door", door), identity, status,
+    labeled("Free Regarding in degrees",pivot),button("BACK to Wrist view",restoreView),work)
 
   let latest
   let packet
@@ -217,17 +237,27 @@ export function galleryFraming(regard) {
   }
 
   function request(draft, view = "current", feedback = "", sync = false, apply, fileAction, mode, yt, reject) {
-    if (!latest?.commands.touch || pending || latest.commands.pending() || !host.open) return
+    if (fileAction && pinning.wrist.pending) {
+      status.textContent="File change withheld. Continue staging or withdraw the pending trial first. Regarding remains free."
+      return
+    }
+    if (!latest?.commands.touch || pending || latest.commands.pending() || !host.open) {
+      reject?.("Gallery busy or unavailable")
+      return
+    }
     const active = pending = {}
+    setTimeout(()=>{ if(pending===active) interrupt("Gallery reply missing") },10000)
     const {holding, occasion} = latest.commands.touch
     latest.commands.frame({draft, view, holding, occasion, chart:latest.chart, file_action:fileAction, yt, nav_mode:mode ?? (view === "current" ? "zero" : navMode)}, reply => {
       if (pending !== active) return
       pending = null
       if (reply.refusal) {
+        pinning.wrist.interrupt(reply.refusal)
         status.textContent = reply.refusal
         reject?.(reply.refusal)
         return
       }
+      pinning.wrist.verified()
       packet = reply.framing
       frameView = packet.view
       navMode = packet.nav.mode
@@ -343,9 +373,18 @@ export function galleryFraming(regard) {
     else close()
   }
 
-  return {host, close, update(current) {
+  function interrupt(reason) {
+    pending=null
+    pinning.wrist.interrupt(reason)
+  }
+  return {host, close, interrupt, wrist:pinning.wrist.read, update(current) {
     const changedDoor = !latest || current.door !== latest.door
     const changedChart = !latest || current.chart !== latest.chart
+    if (latest && (changedDoor || changedChart)) {
+      originalView=null
+      pivot.value=0
+      interrupt("Door or chart changed")
+    }
     latest = current
     cameraCourse.update(current, changedDoor || changedChart ? null : packet)
     door.value = current.door

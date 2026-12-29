@@ -214,6 +214,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryNav do
 
   def recover_marks(%{record: record} = current, retained) when current === retained do
     Map.merge(record, %{
+      wrist: %{
+        holding: current.region["holding"],
+        pocket: current.region["pocket"],
+        predecessor: current.region["predecessor"],
+        revision: current.source["descriptor"]["revision"],
+        ancestry: FurnishingSurface.digest(:erlang.term_to_binary(current.source["path"], [:deterministic]))
+      },
       back: Enum.reverse(record.forward),
       positions: nil,
       road: current.road,

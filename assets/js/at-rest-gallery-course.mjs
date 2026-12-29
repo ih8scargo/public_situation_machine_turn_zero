@@ -81,7 +81,8 @@ function mount(host, binding) {
   const roundabout = roundaboutCourse()
   const drawbridge = drawbridgeCourse()
   const framing = galleryFraming(mode => drawbridge.regard(mode))
-  box.replaceChildren(...controls, status, sample, roundabout.host, framing.host, drawbridge.host, report, residuals, detail)
+  host.onwristdisconnect = () => framing.interrupt("Connection lost")
+  box.replaceChildren(...controls, status, sample, roundabout.host, framing.wrist, framing.host, drawbridge.host, report, residuals, detail)
 
   function returnTwo(close) {
     if (latest.commands.pending()) return
@@ -186,6 +187,7 @@ function mount(host, binding) {
     }
   }
   function reset() {
+    framing.interrupt("Gallery reset")
     packet = request = startFromTwo = target = finish = null
     index = -1
     sample.textContent = ""

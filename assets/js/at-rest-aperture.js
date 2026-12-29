@@ -4652,6 +4652,16 @@ class Aperture {
         this.viewFrom(origin, target)
         this.invalidate()
       },
+      pivotWrist: (saved,degrees,axis) => {
+        const radians=THREE.MathUtils.degToRad(degrees)
+        const center=saved.view.center.clone()
+        if (axis) {
+          const origin=vector(axis)
+          center.sub(origin).applyAxisAngle(new THREE.Vector3(0,1,0),radians).add(origin)
+        }
+        this.model.view={...saved.view,center,yaw:saved.view.yaw+radians}
+        this.invalidate()
+      },
       lookFraming: point => {
         this.viewFrom(reading.eye, point)
         this.invalidate()
@@ -6477,6 +6487,7 @@ export const AtRestAperture = {
   },
   disconnected() {
     this.encompassing?.disconnected()
+    this.el.querySelectorAll("[data-gallery-course]").forEach(host=>host.onwristdisconnect?.())
     this.appliance.nativeDoorRequest = null
     this.appliance.inauguralTouch = false
     this.appliance.conjointRegard?.disconnect()
