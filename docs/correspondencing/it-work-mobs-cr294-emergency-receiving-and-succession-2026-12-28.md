@@ -1,5 +1,7 @@
 # IT Work MOBS ALONGSIDE · Emergency Receiving and procedural PRINT
 
+December 28 Pacific · CR-294 · IT Work MOBS ALONGSIDE · [IT measure comparison](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7113b8b0b9dd8c5f249dd2ca8a4355f88ca2384e/docs/correspondencing/it-work-mobs-cr294-held-purchase-measure-2026-12-28.md) · TOWARD the Human, 28, 32, 30 and 31 FOR Regarding · c50997c2 · retaining a changed measure restarted at ONE · identical File rebind restored rows but withheld measure · generation 1 · All material holds continue · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · CR-294 · IT Work MOBS ALONGSIDE · [IT Held Purchase interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/867fc65ccfe090e46d1c8f75711b249cc4be3537/docs/correspondencing/it-work-mobs-cr294-held-purchase-interim-2026-12-28.md) · TOWARD the Human, 28, 32, 30 and 31 FOR Regarding · c50997c2 pointer A recovered visit 6 after 180° preview, Withhold and framing reentry · generation 1 unchanged · empty withheld · All material holds continue · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · CR-294 · IT Work MOBS ALONGSIDE · [IT Held Purchase Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/773a742da1ff2c89404174edb48cc7be6cf4ee33/docs/correspondencing/it-work-mobs-cr294-held-purchase-receiving-2026-12-28.md) · TOWARD the Human, 28, 32, 30 and 31 FOR Regarding · RE-STOOD · c50997c2 versus 85dfbdeb · connected visit and measure recovery pending · All material holds continue · AT REST YELLOW · TURN ZERO.
