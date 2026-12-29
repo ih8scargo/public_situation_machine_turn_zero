@@ -1,0 +1,46 @@
+{
+  "entry": {
+    "commit": "14d2e3cb8c0afa5add499674279c2207a6957013",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr294-held-purchase.json"
+  },
+  "candidate": "edf87f6a1fa7747e68f677bf6a6e66a4d3fdd0a5",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Current File registration and parent retained at ONE."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "FIRST and both prepared legs preserved."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Door refusal and /01 authority unchanged."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "unresolved",
+      "account": "Material passage, receiving support and TURN remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Asset build and 365 JS tests passed using local Git objects for the archive fixture. Isolated Chromium pointer, touch and keyboard replayed full framing reentry, refused BACK, original units and both identities.",
+      "evidence": {
+        "commit": "78b3b74b6c85377ce6360a33badaefe85ccd241e",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr294-waistband-return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "unexecuted",
+      "account": "IT authenticated witness pending. Retained measure through BACK awaits connected witness."
+    }
+  ]
+}
