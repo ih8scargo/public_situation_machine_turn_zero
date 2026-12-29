@@ -1,0 +1,5 @@
+# Station 25 · Bill Green XXVI · Received CR-294 ONE original Purchase through FIVE Affordmentings
+
+[December 28 PRINT §25](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/86448e5dfaf57f6a05c9822413af9f85e8f30b28/docs/correspondencing/cr294-one-purchase-five-affordmentings-wrist-nav-stepping-all-eight-2026-12-28.md#25--bill-green-xxvi--engineering-flag-over-across) · continuing [Held Purchase](cr294-held-return.md) from clean f300b447 under development de0badb0. Gobbs 23cff9c1 serves held edf87f6a. BACK 39fedc62 serving c50997c2. First open joint is particular election of I₃ and its Wrist reference independently of Road visit 2/6 and TABLE three feet. Node preflight passed with 142 dependencies. Mix and inherited activation absent. No connected pass transferred. Gobbs alone integrates. AT REST YELLOW · TURN ZERO.
+
+Morphology · Protected 72f83e4fc5ff95c00edd2f3b84c913b4b022e335 · Deformationings 4a90e1f8b5ced4df0e08254eef722f7066998a37 · both read at 76b453d514ac47fdee8913e9f3ae64d61d214b18.
