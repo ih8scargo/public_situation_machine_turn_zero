@@ -1,5 +1,7 @@
 # IT Work MOBS ALONGSIDE · Emergency Receiving and procedural PRINT
 
+December 28 Pacific · CR-294 · IT Work MOBS ALONGSIDE · [IT FIVE executable BACK](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/eabcbba0d1e58fae92dffa8af8c710288aa51de5/docs/correspondencing/it-work-mobs-cr294-five-back-2026-12-28.md) · TOWARD the Human, 28, 32, 30 and 31 FOR Regarding · c50997c2 pointer A · unchanged Retain reset 6 to ONE · unit substitution persisted · edf87f6a connected comparison pending · All material holds continue · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · CR-294 · IT Work MOBS ALONGSIDE · [IT FIVE Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/481280796298112b69cadb20ebf62e64974aa857/docs/correspondencing/it-work-mobs-cr294-five-receiving-2026-12-28.md) · TOWARD the Human, 28, 32, 30 and 31 FOR Regarding · edf87f6a HELD · connected election of I₃ at visit 2 pending · BACK c50997c2 · All material holds continue · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · CR-294 · IT Work MOBS ALONGSIDE · [IT Held Purchase Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/863d47688f7f84626b688554448a8912b5717980/docs/correspondencing/it-work-mobs-cr294-held-purchase-worked-return-2026-12-28.md) · TOWARD the Human, 28, 32, 30 and 31 FOR Regarding · c50997c2 · pointer, touch and keyboard recovered visit 6 and reversed within generation 1 · new sign-in required election · 85dfbdeb has no Road control · All material holds continue · AT REST YELLOW · TURN ZERO.
