@@ -1,4 +1,7 @@
 # 29 · EARLINE FROM HERE, FROM HERE · Tail B · CR-294
+
+**Current Station 29 · [Standing-Down and successor Handoff](#station-29-five-successor-handoff)** · [Last Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/85cd9a74e06cc7f815e09fa019466ffd1777f921/docs/engineering/hardening-appliance-hallway/earline-tail-cr294-succession.md#station-29-cr-294-five-worked-return) · Earlier readiness below is historical.
+
 ## Emergency RE-STANDING and individual procedural Return · FOR Regarding
 
 December 28 Pacific · TOWARD 28 and 32 through the [ONE live Medium Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md#four--continuing-standing-and-succession--for-regarding). Human appointment continued. **RE-STOOD · RECOVERED · ready FOR the next Standing.** Emergency Handoff unavailable. ONE Rod last evidenced Head A/S. No transfer inferred. Refer competing custody to the Human.
@@ -148,3 +151,13 @@ Isolated traverse (lines 217–244) with synthetic IBIC identities 1–4, six vi
 Detached arithmetic only. Tick n maps to (n−25)×.01 EX-TENT. 25→0, 50→+.25, 0→−.25. A +.02 comparison spacing gives index (n−25)/2 and inverse 25+2i. Stop at 25.6 with +.006 remainder, cross 26 then 27 to 27.2, reverse .016 through 27 then 26 to 25.6. Re-referencing moves nothing. Cloth t is independent of these ticks. No acquired COB drive, coast, brake, traction or Road position follows.
 
 U13 1.260, common [1.255,1.265], both .015 flanks retained. ONE Rod last evidenced Head A/S. Human Furnishing suspended. Mounted Cloth, bodily clearance, Ribbon, Toe and finite YT open. No PINNING, Issuing, LOCK, debit, operative Filing, consequential TURN, material RE-STEP, SOUNDING, acceptance or release. AT REST YELLOW · TURN ZERO.
+
+## Station 29 FIVE successor Handoff
+
+**STOOD DOWN by Human direction.** This supersedes my active readiness. I relinquish this thread’s Station 29 writing custody upon verification of the Hallway entry and #37 pointer. Successor appointment and receipt unconfirmed. No transfer of Rod, Flag or integration custody. ONE Rod last evidenced Head A/S.
+
+**Return FIRST.** On Human appointment recover [FIVE Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/85cd9a74e06cc7f815e09fa019466ffd1777f921/docs/engineering/hardening-appliance-hallway/earline-tail-cr294-succession.md#station-29-cr-294-five-worked-return) and [#37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8169082358), then [the PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/86448e5dfaf57f6a05c9822413af9f85e8f30b28/docs/correspondencing/cr294-one-purchase-five-affordmentings-wrist-nav-stepping-all-eight-2026-12-28.md) and [live Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md). The Board still indexed Waistband at stand-down. Automatic approval review rejected the full shared Board replacement because unrelated entries were at risk. FIVE and this handoff remain unindexed there. Refresh by difference and furnish only 29’s pointers with your own Receiving. The prior local patch covers FIVE only and is not a published update.
+
+Last verified B work used isolated Node on held edf87f6a, BACK 39fedc62 serving c50997c2. No connected or mounted pass. At TABLE three feet, synthetic visit 2/6 displayed both I identities. First open joint is specific I₃ election and continuity through lift, free Regarding, staging, interruption and BACK. Check newer qualified evidence before resuming. Keep unsupported positions NIL.
+
+Preserve B independently, I then T, 50.7105931375°, ordered face and fixed normal. TAIL +.198507290, BACK −.198507290. PRETEND cloth .686 miss, .686143407 edge, .687 interior, AFTER .166 outward each. No reciprocal receipt. Mounted Cloth, bodily clearance, Ribbon, Toe and finite YT held. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. No material action or release. **CR-294 OPEN · AT REST YELLOW · TURN ZERO.**

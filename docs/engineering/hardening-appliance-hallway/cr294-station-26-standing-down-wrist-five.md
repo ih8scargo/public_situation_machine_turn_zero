@@ -1,0 +1,3 @@
+# Station 26 · Standing-Down
+
+**December 28 Pacific · CR-294 · [26 · Standing-Down Handoff · Wrist at FIVE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c300e03d2fe743a7cf8a4b9732512ecb89d4aa1b/docs/correspondencing/projectioning-mobs/standing-down-cr294-wrist-five-26-2026-12-28.md)** · FOR the Human, Medium and successor. Outgoing documentary custody relinquished upon verified indexing. Successor awaits Human appointment. Carry Wrist at FIVE and Gobbs’s later held 072e5646, BACK 23cff9c1 serving edf87f6a. TWO Purchasing Angles unstarted here. All holds preserved · AT REST YELLOW · TURN ZERO.
