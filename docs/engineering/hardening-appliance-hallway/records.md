@@ -1880,3 +1880,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Station 25 · ONE Purchase through FIVE Affordmentings
 
 [Receiving](bill-xxii-janusite-atlas/cr294-wrist-receiving.md) · [Signed Wrist and NAV-STEPPING replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2685879730cb07af171d205836b80a99f87befce/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-wrist-return.md) · I₃ election and mount open · reverse brake discrepancy on internal stop.
+
+## Station 25 · Bill Green XXVI · Standing-Down after Wrist at FIVE
+
+[Successor Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/53e0164604cfa6966d0977b16f89f2a979b8e009/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr294-wrist-standing-down-xxvi.md) · Last Station 25 checkpoint 5a4dca23. TWO Purchasing Angles awaits successor recovery. Flag and outgoing writing custody relinquished upon verified publication. CR-294 OPEN · AT REST YELLOW · TURN ZERO.
