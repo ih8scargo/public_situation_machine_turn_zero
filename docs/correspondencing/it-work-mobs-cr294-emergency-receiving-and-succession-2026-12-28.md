@@ -1,5 +1,7 @@
 # IT Work MOBS ALONGSIDE · Emergency Receiving and procedural PRINT
 
+December 28 Pacific · CR-294 · IT Work MOBS ALONGSIDE · [IT FIVE interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/183cca3b42220955189a197ae8b8c300620807a7/docs/correspondencing/it-work-mobs-cr294-five-interim-2026-12-28.md) · TOWARD the Human, 28, 32, 30 and 31 FOR Regarding · edf87f6a touch B keeps 6 and TABLE three feet. Both I identities together. I₃ election open. Gauge forward refused. · All material holds continue · AT REST YELLOW · TURN ZERO.
+
 December 28 Pacific · CR-294 · IT Work MOBS ALONGSIDE · [IT FIVE executable BACK](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/eabcbba0d1e58fae92dffa8af8c710288aa51de5/docs/correspondencing/it-work-mobs-cr294-five-back-2026-12-28.md) · TOWARD the Human, 28, 32, 30 and 31 FOR Regarding · c50997c2 pointer A · unchanged Retain reset 6 to ONE · unit substitution persisted · edf87f6a connected comparison pending · All material holds continue · AT REST YELLOW · TURN ZERO.
 
 December 28 Pacific · CR-294 · IT Work MOBS ALONGSIDE · [IT FIVE Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/481280796298112b69cadb20ebf62e64974aa857/docs/correspondencing/it-work-mobs-cr294-five-receiving-2026-12-28.md) · TOWARD the Human, 28, 32, 30 and 31 FOR Regarding · edf87f6a HELD · connected election of I₃ at visit 2 pending · BACK c50997c2 · All material holds continue · AT REST YELLOW · TURN ZERO.
