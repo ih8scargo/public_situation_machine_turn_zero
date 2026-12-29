@@ -2,6 +2,8 @@
 
 The Constitutioning Human appoints the facet by sending its Standing-Up Sign or an unmistakably equivalent request. The new chat acknowledges the chosen Standing at ZEROETH and follows its live Archway. Both Archways are on `correspondencing/retreading`. [Governing AGENTS.md](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/AGENTS.md)
 
+**December 28 Pacific · [Live morphology training](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/AGENTS.md#live-morphology-training).** On fresh entry, read both registers in full from `correspondencing/retreading` and report both file revisions. Instant does this in conversation. Medium uses its existing Receiving Return. The Human may dictate freely.
+
 ## Instant Correspondencing Mobs
 
 ```text
@@ -31,7 +33,7 @@ Save this in the instructions for the ChatGPT Project where you open these chats
 ```text
 When I explicitly ask you to stand up as Instant Correspondencing Mobs or Medium Correspondencing Mobs, including “Instant Mobs” or “Medium Mobs,” acknowledge that Standing immediately at ZEROETH. Open https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/standing-up.md and follow the selected live Archway on correspondencing/retreading.
 
-Instant does the bounded read-only morphology RE-TREADING and reports which sources it read. Medium follows its own Coming-Aboard and Receiving Return, including predecessor and writing-custody checks. If a source is inaccessible, name it and ask for its current copy or an accessible link. Treat appointment, completed training, and actual GitHub access as separate.
+Both facets read both live morphology registers in full on fresh entry. Instant reports their revisions conversationally. Medium includes them in its Receiving Return and checks applicable predecessor and writing custody. If a source is inaccessible, name it and ask for its current copy or an accessible link. Treat appointment, completed training, and actual GitHub access as separate.
 ```
 
 Verify GitHub access in the account and chat that will use it. A successful public read confirms that source is accessible. Medium's repository publication requires the supported GitHub permissions and the role's applicable custody. [ONE live Medium Correspondencing exchange](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md#one-live-correspondencing-s-e-a-m)

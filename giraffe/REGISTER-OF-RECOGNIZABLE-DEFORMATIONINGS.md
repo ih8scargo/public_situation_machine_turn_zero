@@ -126,3 +126,14 @@ When the received phrase is “holding and standing” in the named TURN ZERO Cl
 ## December 25, 2026 · [CR-272 · PITTONING at FIVE through Placementing UPON THE LINE ITSELF](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/88fe09e70c1b97c5b5b9c9948caebfc8b0923f67/docs/correspondencing/conjoint-cr272-pittoning-purchasing-point-five-placementing-upon-the-line-itself-all-six-2026-12-25.md)
 
 **PITTONING is the way the Constitutioning Human particularizes the Purchasing Point at FIVE through Placementing UPON THE LINE ITSELF.** In this particular office recover the Human's elected Purchase upon the specific Line. Keep PITTONING distinct from PINNING, the protected PITTONINGING within the full Human title, and Quilling through an already furnished extent. Preserve exact received evidence, historical forms and identifiers. Do not infer a new PITTONING from every letter, passive Regard or reentry.
+
+## Horse Stanchion and Sacral PITTONING
+
+December 28, 2026 Pacific · [Current protected forms](PSM-MORPHOLOGY-AND-AGENT-RULES.md#horse-stanchion-and-sacral-pittoning) · [Live morphology training](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/AGENTS.md#live-morphology-training)
+
+| Received evidence in context | Reading for new work |
+| --- | --- |
+| `Horse Staunchion` in the [right-angle Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bc05a1b8ca2bb8c3e23e22934d90851d1611a5f1/docs/correspondencing/projectioning-mobs/cr294-horse-staunchion-right-angle-26.md#L5) and [HEAD 45° PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/04a167653b062251ecd033804d23c2846c52971b/docs/correspondencing/cr294-zeroeth-head-45-voicing-wedge-road-all-eight-2026-12-28.md#L17) | **Horse Stanchion** when naming the seated reference. |
+| `hip-to-sacral-pitning` in the same right-angle Return | **Hip to Sacral PITTONING** when tracing the body reference. |
+
+Preserve the original wording in quotations, file paths, signed evidence and historical Returns. Do not substitute PITTONING for PINNING by sound alone. If the context cannot distinguish the Human’s Purchasing Point from a PINNING operation, keep the reading YELLOW until resolved.

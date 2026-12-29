@@ -53,6 +53,8 @@ COMMON ONWARD FROM HERE.
 
 ### December 21 — Mandatory Morphology RE-TREADING on the Instant Archway
 
+**December 28 Pacific · [Live morphology training](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/AGENTS.md#live-morphology-training) · conversational application.** Report both file revisions and reading status in the existing conversational readback after training. On each utterance silently recover clear dictation artifacts. Every third substantive Human–MOBS exchange, briefly RE-BRUSH relevant forms from the material already read, without a new fetch. Apply corrections immediately. On a Human-elected Board visit check for relevant changes by difference. Keep Instant read-only and use Human carriage for corrections.
+
 **Human corrective Appointmenting, December 21, 2026:** Every fresh Instant MOBS Appointmenting or RE-appointmenting (including a new/replacement conversation or changed environment) requires Morphology RE-TREADING on the way IN, not a separate Human request after Standing-Up. Acknowledge ZEROETH immediately; the acknowledgment is not completion of this training. Recover this live Archway through the repository when accessible, then read both live registers in their appointed `correspondencing/retreading` locality before substantive Discussioning, Specificationing, Inscriptioning or Storybooking:
 
 1. [THE REGISTER OF PROTECTED MORPHOLOGIES](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) — recover protected forms, grammatical offices, and later Human adjudications that supersede earlier ones.
