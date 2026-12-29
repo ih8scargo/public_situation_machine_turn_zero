@@ -1,4 +1,4 @@
-import {treadmillStep} from "./elementary_opening.js"
+import {fitmentTreadmillStep} from "./elementary_opening_fitment.js"
 
 const fmt = n => Number(n.toFixed(9))
 const xyz = p => "(" + p.map(fmt).join(", ") + ")"
@@ -12,7 +12,7 @@ export function reference(distance,anchor,spacing) {
 }
 
 // Only a signed proposal is sampled. A visit index is never a distance.
-export function advance(visits,state,command,count) {
+export function advance(visits,state,command,count,stops=[]) {
   if (!["forward","reverse","rest","brake","stop"].includes(command) ||
       !Number.isInteger(count) || count<1 || count>120) throw new RangeError("Invalid drive")
   const legs = []
@@ -26,23 +26,35 @@ export function advance(visits,state,command,count) {
     length+=span
   }
   if (!legs.length) throw new RangeError("No developed Road")
-  const course = {length,stations:[length]}
+  if (stops.some(x=>!Number.isFinite(x) || x<0 || x>length)) throw new RangeError("Stop outside course")
+  const course = {length,stations:[0,...stops,length]}
   let drive = {distance:state?.distance ?? 0,velocity:state?.velocity ?? 0,reverse:command==="reverse"}
-  const crossings = []
+  const crossings = [], spans=[]
   for (let i=0;i<count;i++) {
     const before = drive.distance
     if (command==="stop") drive.velocity=0
-    else drive = treadmillStep(drive,course,["forward","reverse"].includes(command)?"working":command,1/120)
+    else drive = fitmentTreadmillStep(drive,course,["forward","reverse"].includes(command)?"working":command,1/120)
     const after = drive.distance
     const direction = Math.sign(after-before)
+    // Split each increment at bends. A repeated vertex contributes no distance.
+    for (const leg of direction<0 ? [...legs].reverse() : legs) {
+      const lo=Math.max(leg.start,Math.min(before,after))
+      const hi=Math.min(leg.start+leg.span,Math.max(before,after))
+      if (hi<=lo) continue
+      const amount=direction*(hi-lo)
+      if (spans.at(-1)?.leg===leg.i && Math.sign(spans.at(-1).amount)===direction)
+        spans.at(-1).amount+=amount
+      else spans.push({leg:leg.i,amount})
+    }
     const tick = n => direction>0 ? Math.floor(n*100+1e-9) : Math.ceil(n*100-1e-9)
     if (direction) for(let k=tick(before)+direction;direction*(tick(after)-k)>=0;k+=direction) crossings.push(k)
+    if (direction && !drive.velocity && course.stations.includes(after)) break
   }
   const d = drive.distance
   const leg = legs.find(l=>d<l.start+l.span) ?? legs.at(-1)
   const pose = leg.from.map((x,i)=>x+leg.v[i]*(d-leg.start)/leg.span)
   const inverse = leg.start+Math.hypot(...delta(pose,leg.from))
-  return {...drive,leg:leg.i,pose,inverse,crossings,length}
+  return {...drive,leg:leg.i,pose,inverse,crossings,length,spans}
 }
 
 export function wristPanel({tag,button,labeled,select,check}) {
@@ -80,6 +92,7 @@ export function wristPanel({tag,button,labeled,select,check}) {
     const d=drive
     motion.textContent=d ? "PRETEND COB · signed segment "+d.leg+" "+xyz(d.pose)+" · distance "+fmt(d.distance)+
       " · inverse "+fmt(d.inverse)+" · velocity "+fmt(d.velocity)+" · crossings "+(d.crossings.join(" → ")||"none")+
+      " · signed spans "+(d.spans.map(s=>s.leg+" → "+fmt(s.amount)).join(" / ")||"none")+
       " · remainder "+fmt(d.distance-Math.floor(d.distance*100+1e-9)/100)+" EX-TENT. Acquired Road receipt NIL." : "COB parked. No acquired Road receipt."
     showScale()
   }

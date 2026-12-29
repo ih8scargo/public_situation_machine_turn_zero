@@ -85,3 +85,26 @@ test("the Wrist keeps I3 through a pending conflict and fails closed on lost ord
   refresh()
   assert.match(panel.read.textContent,/Historical/)
 })
+
+test("reverse and forward brake stop by signed travel even at final zero velocity",()=>{
+  for(const sign of [-1,1]) {
+    const before={distance:.5-sign*.00001,velocity:sign*.0075}
+    const result=advance(road,before,"brake",1,[.5])
+    assert.equal(result.distance,.5)
+    assert.equal(result.velocity,0)
+    assert.deepEqual(result.crossings,[50])
+  }
+})
+
+test("one increment divides across the bend and inverts in reverse order",()=>{
+  const path=[[0,0,0],[.5,0,0],[.5,.5,0]].map(point=>({point}))
+  const a=advance(path,null,"forward",120)
+  const b=advance(path,a,"forward",6)
+  const c=advance(path,b,"forward",1)
+  assert.deepEqual(c.spans.map(s=>s.leg),[1,2])
+  near(c.spans[0].amount,.003875)
+  near(c.spans[1].amount,.00403125)
+  const d=advance(path,{distance:c.distance,velocity:-c.velocity},"forward",1)
+  assert.deepEqual(d.spans.map(s=>s.leg),[2,1])
+  near(d.distance,b.distance)
+})
