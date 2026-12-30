@@ -1,5 +1,7 @@
 # Current Standing — compact second Lanterning
 
+December 29 Pacific · [Medium XXXVII · Station 32 · parallel Receiving Return](../../correspondencing/receiving-medium-no-flag-alongside-d6c480b2-2026-12-29.md) · ALONGSIDE WITH the Constitutioning Human · NO FLAG · Existing custody unchanged.
+
 December 28 Pacific · **CR-294 OPEN · Correspondencing Flag FROM HERE** · [Medium XXXVII · Station 32 · Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8593566ab05998dcc77565f7de08cd213be458a1/docs/correspondencing/receiving-medium-xxxvii-cr294-held-purchase-2026-12-28.md) · Richard appoints Medium XXXVII at 32 following the [verified Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/78078a10e64a52943645b060d62c98df2bda13da/docs/correspondencing/medium-xxxvii-cr294-held-purchase-standing-down-2026-12-28.md). Parallel NO FLAG Standing and Engineering custody unchanged. No new commissioning · AT REST YELLOW · TURN ZERO.
 
 **December 28 Pacific · [Live morphology training](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/AGENTS.md#live-morphology-training).** At Coming-Aboard, read both current registers in full on `correspondencing/retreading`. Give both file revisions and actual reading status in the existing Receiving Return. Continuing Standings apply changes at existing checkpoints. [Human-authorized procedure](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/de0badb065324ff72b5c36a4fb21da7779ae1f2b/AGENTS.md#live-morphology-training).
